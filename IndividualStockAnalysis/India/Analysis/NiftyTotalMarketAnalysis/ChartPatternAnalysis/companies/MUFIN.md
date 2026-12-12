@@ -12,6 +12,19 @@ It passes the pattern's own rules and the general rules, and fails only the rule
 
 **Listed on NSE** on 2023-11-06 (3.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
+## Volume — the last 3 weeks against the weeks before
+
+The last 3 weeks traded 1.27x the average day of the 10 weeks before them — heavier — week by week 0.65x → 1.65x → 1.59x (mixed), while the price went -7.0%: **selling — heavier volume as the price falls**.
+
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,182,042 shares):
+
+| Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
+|---|---:|---:|---:|---:|
+| 2026-11-27 | 4 | 766,098 | 0.65x | -2.6% |
+| 2026-12-04 | 5 | 1,950,653 | 1.65x | -2.9% |
+| 2026-12-08 (in progress) | 2 | 1,878,623 | 1.59x | -1.7% |
+| **The 3 weeks** | 11 | 1,506,809 | **1.27x** | **-7.0%** |
+
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |

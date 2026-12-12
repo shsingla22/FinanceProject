@@ -8,7 +8,47 @@
 
 **Together:** a pattern, but none that passes its core rules; the earnings are one core rule short of qualifying. Price and earnings both rising.
 
+**Rating: B+ 68** — earnings A+ 86, chart C 51 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/MANORAMA.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — A+ 86
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **92** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹13.91 against ₹9.19 in Sep 2025 — +51.4% | 88 |
+|  | … with exceptional items taken out | profit without exceptional items ₹88 cr against ₹55 cr, per share +51.4% (no exceptional items in either quarter) | 88 |
+|  | Sales | Sep 2026: sales ₹456 cr against ₹323 cr — +41.2% | 100 |
+| **Quality of the earnings** (15%) — **88** | Operating profit | Sep 2026: operating profit ₹120 cr against ₹88 cr — +36.4%; other income ₹15 cr of a profit before tax of ₹118 cr | 100 |
+|  | Operating margin | Sep 2026: operating margin 26% against 27% a year earlier | 60 |
+|  | Profit against sales | Sep 2026: PAT +60.0% against sales +41.2% (PAT margin 19.3% against 17.0%) | 98 |
+|  | Dilution | shares (profit ÷ EPS) 6.3 crore against 6.0 crore a year earlier: +5.7%; EPS +51.4% | 100 |
+| **Trend of quarterly growth** (15%) — **77** | The last three quarters at 25%+ | 3 of 3 | 100 |
+|  | Acceleration and deceleration | neither accelerating nor decelerating | 65 |
+| **Annual record** (25%) — **98** | EPS higher in each of the last 3 years | 3 of 3 years | 100 |
+|  | EPS growth a year over 3 years | EPS compounded +98.4% a year over 3 years (Mar 2023 ₹5.00 → Mar 2026 ₹39.06) | 100 |
+|  | Growth against its earlier rate | EPS +93.9% a year from Mar 2023 to Mar 2025, then +107.8% in Mar 2026 | 100 |
+|  | Stability | log EPS deviates 0.131 on average from its trend (trend +105.3% a year) | 90 |
+| **Return on equity** (10%) — **94** | Return on equity | 40.3% (Mar 2026: profit ₹233 cr on average equity ₹578 cr) | 94 |
+| **Industry group** (5%) — **0** | Other strong companies in the industry | industry Other Food Products: 0 other companies strong now | 0 |
+
+### Chart — C 51
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **34** | The pattern's core rules, and whether its breakout holds | Flat base, forming: passes 7 of 12 core rules | 34 |
+| **Price trend** (20%) — **79** | Against the 30-week average, and the 52-week high | uptrend; 17.1% below the 52-week high | 79 |
+| **Relative strength** (25%) — **45** | The RS line against the Nifty 500 over 26 weeks | +6.5% | 63 |
+|  | The RS line against its 52-week high | 21.1% below it | 17 |
+| **Volume** (20%) — **58** | The last 3 weeks against the 10 before | 0.68x, the price -4.4%: selling drying up — lighter volume as the price falls | 65 |
+|  | Volume on up days against down days, 50 sessions | 1.12x | 56 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 0 down | 50 |
 
 ## The connections
 
@@ -74,7 +114,7 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---:|---:|---:|---:|---:|---:|
 | ₹1,790.90 | ₹2,161.00 | ₹1,060.60 | 17.1% | ₹1,881.90 | ₹1,757.01 |
 
-**Volume.** Normal volume (the average of the last 50 sessions) is 155,440 shares a day. The last 10 sessions averaged 0.68x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.12x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out. Inside the flat base (forming) — dry-up near the low: the quietest week near the low (2026-12-08) traded 40.3% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 0.68x the average day of the 10 weeks before them — lighter — week by week 0.60x → 0.73x → 0.75x (rising), while the price went -4.4%: **selling drying up — lighter volume as the price falls**. Normal volume (the average of the last 50 sessions) is 155,440 shares a day. The last 10 sessions averaged 0.68x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.12x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out. Inside the flat base (forming) — dry-up near the low: the quietest week near the low (2026-12-08) traded 40.3% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
 **What a breakout will take.** A close above the pivot ₹2,161.00 — 20.7% above the last close ₹1,790.90 — on at least 217,616 shares — 40% above today's normal volume of 155,440 (a major breakout: 200%+ above, 466,320+). Even then the flat base would not qualify as it stands: it fails flat length, flat depth, consolidation, rs in base, rs recovery. The Nifty 500 is in an uptrend today.
 
@@ -117,7 +157,7 @@ Industry: Other Food Products (Food Products).
 
 **Annual growth against its earlier rate:** EPS +93.9% a year from Mar 2023 to Mar 2025, then +107.8% in Mar 2026.
 
-**P/E 36.6** — the close of 2026-12-08 (₹1,790.90) ÷ the EPS of the four quarters to Sep 2026 (₹48.97); in the range at which most of the biggest winners began; a year ago 45.6. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 36.6** — the close of 2026-12-08 (₹1,790.90) ÷ the EPS of the four quarters to Sep 2026 (₹48.97); in the range at which most of the biggest winners began; a year ago 44.1. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 
@@ -148,7 +188,7 @@ Industry: Other Food Products (Food Products).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹13.91 against ₹9.19 in Sep 2025 — +51.4% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +51.4% | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +40.6%; Jun 2026 +61.1%; Sep 2026 +51.4% | ✅ pass |

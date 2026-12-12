@@ -10,6 +10,19 @@
 
 **Listed on NSE** on 1995-05-25 (31.5 years ago).
 
+## Volume — the last 3 weeks against the weeks before
+
+The last 3 weeks traded 1.44x the average day of the 10 weeks before them — heavier — week by week 1.28x → 1.67x → 1.21x (mixed), while the price went -7.1%: **selling — heavier volume as the price falls**.
+
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (18,478,399 shares):
+
+| Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
+|---|---:|---:|---:|---:|
+| 2026-11-27 | 4 | 23,602,900 | 1.28x | -7.3% |
+| 2026-12-04 | 5 | 30,892,676 | 1.67x | -1.9% |
+| 2026-12-08 (in progress) | 2 | 22,351,480 | 1.21x | +2.2% |
+| **The 3 weeks** | 11 | 26,688,904 | **1.44x** | **-7.1%** |
+
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |

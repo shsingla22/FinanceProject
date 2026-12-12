@@ -8,7 +8,47 @@
 
 **Together:** a ascending base (breakout 2026-06-29) one core rule short — it fails three pullbacks; the latest quarter is strong, but the earnings fail more than one core rule. Price and earnings both rising.
 
+**Rating: B+ 71** — earnings A 77, chart B+ 66 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/CEIGALL.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — A 77
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **87** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹5.22 against ₹3.33 in Sep 2025 — +56.8% | 91 |
+|  | … with exceptional items taken out | profit without exceptional items ₹91 cr against ₹58 cr, per share +56.8% (no exceptional items in either quarter) | 91 |
+|  | Sales | Sep 2026: sales ₹1,022 cr against ₹807 cr — +26.6% | 80 |
+| **Quality of the earnings** (15%) — **100** | Operating profit | Sep 2026: operating profit ₹174 cr against ₹114 cr — +52.6%; other income ₹6 cr of a profit before tax of ₹124 cr | 100 |
+|  | Operating margin | Sep 2026: operating margin 17% against 14% a year earlier | 100 |
+|  | Profit against sales | Sep 2026: PAT +64.3% against sales +26.6% (PAT margin 9.0% against 6.9%) | 100 |
+|  | Dilution | shares (profit ÷ EPS) 17.4 crore against 17.4 crore a year earlier: +0.1%; EPS +56.8% | 100 |
+| **Trend of quarterly growth** (15%) — **79** | The last three quarters at 25%+ | 2 of 3 | 67 |
+|  | Acceleration and deceleration | accelerating | 85 |
+| **Annual record** (25%) — **51** | EPS higher in each of the last 3 years | 2 of 3 years | 55 |
+|  | EPS growth a year over 3 years | EPS compounded +18.9% a year over 3 years (Mar 2023 ₹10.64 → Mar 2026 ₹17.90) | 49 |
+|  | Growth against its earlier rate | EPS +26.0% a year from Mar 2023 to Mar 2025, then +6.0% in Mar 2026 — half the earlier rate or less, and under 25% | 15 |
+|  | Stability | log EPS deviates 0.140 on average from its trend (trend +15.2% a year) | 87 |
+| **Return on equity** (10%) — **60** | Return on equity | 15.7% (Mar 2026: profit ₹312 cr on average equity ₹1,985 cr) | 60 |
+| **Industry group** (5%) — **100** | Other strong companies in the industry | industry Civil Construction: 5 other companies strong now — WELENT (+221.9%), SIMPLEXINF (+169.4%), PSPPROJECT (+87.0%), TECHNOE (+52.3%), GRINFRA (+51.9%) | 100 |
+
+### Chart — B+ 66
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **71** | The pattern's core rules, and whether its breakout holds | Ascending base, breakout 2026-06-29: passes 12 of 13 core rules; the last close -2.1% from the pivot — back under it | 71 |
+| **Price trend** (20%) — **92** | Against the 30-week average, and the 52-week high | uptrend; 6.9% below the 52-week high | 92 |
+| **Relative strength** (25%) — **44** | The RS line against the Nifty 500 over 26 weeks | -6.2% | 38 |
+|  | The RS line against its 52-week high | 12.6% below it | 54 |
+| **Volume** (20%) — **57** | The last 3 weeks against the 10 before | 0.53x, the price -0.3%: quiet — lighter volume with the price flat | 55 |
+|  | Volume on up days against down days, 50 sessions | 1.33x | 66 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 0 down | 50 |
 
 ## The connections
 
@@ -82,7 +122,7 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---:|---:|---:|---:|---:|---:|
 | ₹378.10 | ₹405.90 | ₹222.61 | 6.9% | ₹381.19 | ₹364.18 |
 
-**Volume.** Normal volume (the average of the last 50 sessions) is 298,590 shares a day. The last 10 sessions averaged 0.51x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.33x the volume of the down days (more on the way up). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out. Inside the base on top of base (forming) — dry-up near the low: the quietest week near the low (2026-10-30) traded 59.1% of the base's average weekly volume; accumulation: 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-09-11); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 0.53x the average day of the 10 weeks before them — lighter — week by week 0.42x → 0.63x → 0.54x (mixed), while the price went -0.3%: **quiet — lighter volume with the price flat**. Normal volume (the average of the last 50 sessions) is 298,590 shares a day. The last 10 sessions averaged 0.51x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.33x the volume of the down days (more on the way up). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out. Inside the base on top of base (forming) — dry-up near the low: the quietest week near the low (2026-10-30) traded 59.1% of the base's average weekly volume; accumulation: 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-09-11); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
 **What a breakout will take.** A close above the pivot ₹405.90 — 7.3% above the last close ₹378.10 — on at least 418,027 shares — 40% above today's normal volume of 298,590 (a major breakout: 200%+ above, 895,770+). Even then the base on top of base would not qualify as it stands: it fails clear uptrend, rs outperform. The Nifty 500 is in an uptrend today.
 
@@ -131,7 +171,7 @@ Industry: Civil Construction (Construction).
 
 **Annual growth slowing — a red flag:** EPS +26.0% a year from Mar 2023 to Mar 2025, then +6.0% in Mar 2026 — half the earlier rate or less, and under 25%.
 
-**P/E 18.6** — the close of 2026-12-08 (₹378.10) ÷ the EPS of the four quarters to Sep 2026 (₹20.38 with exceptional items taken out; ₹20.26 as reported); under the 25–50 at which most of the biggest winners began; a year ago 15.6. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **A lower P/E that the earnings explain:** the earnings are decelerating, as at the document's Gillette and Coca-Cola — "so low P/E was justified".
+**P/E 18.6** — the close of 2026-12-08 (₹378.10) ÷ the EPS of the four quarters to Sep 2026 (₹20.38 with exceptional items taken out; ₹20.26 as reported); under the 25–50 at which most of the biggest winners began; a year ago 15.5. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **A lower P/E that the earnings explain:** the earnings are decelerating, as at the document's Gillette and Coca-Cola — "so low P/E was justified".
 
 ### Quarterly results
 
@@ -162,7 +202,7 @@ Industry: Civil Construction (Construction).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹5.22 against ₹3.33 in Sep 2025 — +56.8% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +56.8% | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +71.1%; Jun 2026 +15.4%; Sep 2026 +56.8% | ❌ **fail** |

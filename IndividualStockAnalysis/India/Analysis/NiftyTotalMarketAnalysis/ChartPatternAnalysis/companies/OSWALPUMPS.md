@@ -10,6 +10,19 @@
 
 **Listed on NSE** on 2025-06-20 (1.5 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
+## Volume — the last 3 weeks against the weeks before
+
+The last 3 weeks traded 1.76x the average day of the 10 weeks before them — heavier — week by week 0.72x → 1.10x → 5.47x (rising), while the price went +4.2%: **buying — heavier volume as the price rises**.
+
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (490,530 shares):
+
+| Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
+|---|---:|---:|---:|---:|
+| 2026-11-27 | 4 | 352,936 | 0.72x | -0.9% |
+| 2026-12-04 | 5 | 540,095 | 1.10x | +1.3% |
+| 2026-12-08 (in progress) | 2 | 2,685,424 | 5.47x | +3.8% |
+| **The 3 weeks** | 11 | 862,097 | **1.76x** | **+4.2%** |
+
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |

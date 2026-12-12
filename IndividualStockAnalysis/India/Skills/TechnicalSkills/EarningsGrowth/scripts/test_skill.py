@@ -392,7 +392,7 @@ def test_the_market_cycle_in_words():
 # ---------------------------------------------------------------- §2 the P/E: shown, never a rule
 
 def priced(c, now=1000.0, then=500.0):
-    c.closes = [("2025-12-08", then * 0.9), ("2025-12-09", then), ("2025-12-10", then * 3), ("2026-12-08", now), ("2026-12-10", now * 3)]
+    c.closes = [("2025-12-07", then * 0.9), ("2025-12-08", then), ("2025-12-09", then * 3), ("2026-12-08", now), ("2026-12-10", now * 3)]
     return c
 
 
@@ -404,8 +404,9 @@ def test_the_pe_is_the_last_close_over_four_quarters_of_eps():
     assert x["pe_year_ago"] == pytest.approx(500 / sum(c.eps_q[q] for q in QUARTERS[-8:-4])) and x["why"] == ""
     assert R.eps_4q(c, "Sep 2026")[0] == pytest.approx(four) and R.eps_4q(c, "Mar 2024") == (None, None)   # only two quarters before it
     assert R.pe(company(), AS_OF)["pe"] is None and R.pe(company(), AS_OF)["why"] == "no price on file"
-    assert D.close_on(c, dt.date(2026, 12, 8)) == ("2026-12-08", 1000.0) and D.close_on(c, dt.date(2026, 12, 7)) == ("2025-12-10", 1500.0)
-    assert D.close_on(c, dt.date(2025, 12, 7)) is None
+    assert D.close_on(c, dt.date(2026, 12, 8)) == ("2026-12-08", 1000.0) and D.close_on(c, dt.date(2026, 12, 7)) == ("2025-12-09", 1500.0)
+    assert D.close_on(c, dt.date(2025, 12, 6)) is None
+    assert R.pe(c, dt.date(2026, 12, 9))["pe_year_ago"] == R.pe(c, dt.date(2026, 12, 8))["pe_year_ago"]      # a year before the last close, whatever the day of the run
     c.late_action = "2026-11-30"
     assert R.pe(c, AS_OF)["pe"] is None and R.pe(c, AS_OF)["pe_year_ago"] is None and "2026-11-30" in R.pe(c, AS_OF)["why"]
 

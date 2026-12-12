@@ -24,9 +24,13 @@ verify.py — checks of the last run (analyse.py) against things its own code di
   T10 P/E, the low   the P/E on the day of every breakout re-worked by separate code — that day's close ÷ the four
                      quarters whose results had a first tradable session by then, exceptional items out — and each
                      stock's change since the market's last low re-worked from the bars
+  T11 ratings        every rating added up again from its parts and its parts from their measures; the grade against
+                     the score; the measures the documents give figures for (EPS, sales, the 3-year rate, return on
+                     equity), the pattern's share of core rules, the relative strength and the 3-week volume reading
+                     scored again from the record by separate code; the report's count of each grade against a recount
 
   python3 verify.py                → TECHNICAL_ANALYSIS_EVAL.md and _eval.json beside the report
-Exit code 1 when a hard check fails (T1, T2, T3, T5, T6, T7, T8, T9 or T10).
+Exit code 1 when a hard check fails (T1, T2, T3, T5, T6, T7, T8, T9, T10 or T11).
 """
 from __future__ import annotations
 
@@ -42,6 +46,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+
+import numpy as np                                 # noqa: E402
 
 import analyse as A                                # noqa: E402
 import results as RS                               # noqa: E402
@@ -448,6 +454,109 @@ def t10_pe(recs: dict[str, dict], as_of: str, low: str | None) -> dict:
     return {"patterns": n, "since_low": m, "bad": bad}
 
 
+# ---------------------------------------------------------------- T11
+
+def _line(x, pts) -> float:
+    """A score read off the line through the points, flat beyond them (numpy's own interpolation)."""
+    return float(np.interp(x, [a for a, _ in pts], [b for _, b in pts]))
+
+
+def _grade(score: float) -> str:
+    for floor, g in sorted(T.GRADES, reverse=True):
+        if score >= floor:
+            return g
+    return T.GRADES[-1][1]
+
+
+def _close(a, b, tol=1e-6) -> bool:
+    return (a is None and b is None) or (a is not None and b is not None and abs(a - b) <= tol)
+
+
+def rating_faults(r: dict) -> list[str]:
+    """What does not add up in one company's rating."""
+    x, out = r.get("rating"), []
+    if not x:
+        return ["no rating"]
+    item = lambda part, name: next(i for p in part["parts"] for i in p["items"] if i["name"].startswith(name))       # noqa: E731
+    for k in ("earnings", "chart"):
+        part = x[k]
+        if part is None:
+            continue
+        for p in part["parts"]:
+            have = [(i["weight"], i["score"]) for i in p["items"] if i["score"] is not None]
+            mine = sum(w * v for w, v in have) / sum(w for w, _ in have) if have else None
+            if not _close(mine, p["score"]):
+                out.append(f"{k} · {p['name']}: {p['score']} against {mine} from its measures")
+            if any(i["score"] is not None and not 0 <= i["score"] <= 100 for i in p["items"]):
+                out.append(f"{k} · {p['name']}: a score outside 0–100")
+        have = [(p["weight"], p["score"]) for p in part["parts"] if p["score"] is not None]
+        mine = sum(w * v for w, v in have) / sum(w for w, _ in have) if have else None
+        if mine is not None and part.get("stale"):
+            mine *= T.RATE_STALE
+        if not _close(mine, part["score"]):
+            out.append(f"{k}: {part['score']} against {mine} from its parts")
+        if part["score"] is not None and part["grade"] != _grade(part["score"]):
+            out.append(f"{k}: grade {part['grade']} for a score of {part['score']:.1f}")
+    e, c, o = x["earnings"], x["chart"], x["overall"]
+    both = e and c and e["score"] is not None and c["score"] is not None
+    if not _close((e["score"] + c["score"]) / 2 if both else None, o["score"]):
+        out.append(f"overall {o['score']} is not the average of {e and e['score']} and {c and c['score']}")
+    if o["score"] is not None and o["grade"] != _grade(o["score"]):
+        out.append(f"overall: grade {o['grade']} for a score of {o['score']:.1f}")
+    # ---- measures scored again from the record
+    ev = r["earnings"]
+    if e:
+        if ev["eps_kind"] == "growth" and ev["eps_growth"] is not None and not _close(item(e, "EPS on the same quarter")["score"], _line(ev["eps_growth"], T.RATE_EPS)):
+            out.append(f"EPS growth {ev['eps_growth']:.3f} scored {item(e, 'EPS on the same quarter')['score']}")
+        if ev["sales_kind"] == "growth" and ev["sales_growth"] is not None and not _close(item(e, "Sales")["score"], _line(ev["sales_growth"], T.RATE_SALES)):
+            out.append(f"sales growth {ev['sales_growth']:.3f} scored {item(e, 'Sales')['score']}")
+        if ev["eps_cagr"] is not None and not _close(item(e, "EPS growth a year over 3 years")["score"], _line(ev["eps_cagr"], T.RATE_ANNUAL)):
+            out.append(f"3-year EPS growth {ev['eps_cagr']:.3f} scored {item(e, 'EPS growth a year over 3 years')['score']}")
+        if not _close(item(e, "Return on equity")["score"], _line(ev["roe"], T.RATE_ROE) if ev["roe"] is not None else 0.0):
+            out.append(f"return on equity {ev['roe']} scored {item(e, 'Return on equity')['score']}")
+    if c:
+        p = A.lead(r)
+        want = 0.0
+        if p is not None:
+            core = [k for k in p["checks"] if k["core"] and k["result"] != "n/a"]
+            want = 100.0 * (sum(1 for k in core if k["result"] == "pass") / len(core)) ** T.RATE_PATTERN_POWER if core else 0.0
+            if p["stage"] == "breakout":
+                want *= _line(p["outcome"]["now_vs_pivot"], T.RATE_FAILED_BREAKOUT)
+            if p["qualifies"] and p["stage"] == "forming" and not _close(want, 100.0):
+                out.append("a qualifying pattern still forming does not score 100")
+        if not _close(c["parts"][0]["score"], want):
+            out.append(f"the pattern scored {c['parts'][0]['score']} against {want}")
+        if r["rs_26w"] is not None and not _close(item(c, "The RS line against the Nifty 500")["score"], _line(r["rs_26w"], T.RATE_RS_CHANGE)):
+            out.append(f"relative strength {r['rs_26w']:.3f} scored {item(c, 'The RS line against the Nifty 500')['score']}")
+        w = r.get("recent_volume")
+        if w:
+            with CP:
+                heavy, light, flat = CP.K.RECENT_VOL_HEAVY, CP.K.DRYUP_RATIO, CP.K.RECENT_PRICE_FLAT
+            level = "heavier" if w["vs_before"] >= heavy else "lighter" if w["vs_before"] <= light else "same"
+            move = "up" if w["price"] > flat else "down" if w["price"] < -flat else "flat"
+            want = {("heavier", "up"): 100, ("heavier", "flat"): 65, ("heavier", "down"): 0, ("lighter", "down"): 65, ("lighter", "flat"): 55,
+                    ("lighter", "up"): 40}.get((level, move), 50)
+            if not _close(item(c, "The last 3 weeks")["score"], float(want)):
+                out.append(f"the last 3 weeks' volume ({w['vs_before']:.2f}x, price {w['price']:+.1%}) scored {item(c, 'The last 3 weeks')['score']}")
+    return out
+
+
+def t11_ratings(recs: dict[str, dict], md: str | None = None) -> dict:
+    bad = [f"{s}: {x}" for s, r in recs.items() for x in rating_faults(r)]
+    md = (A.OUT / A.REPORT).read_text() if md is None else md
+    part = md.split("### 1.1 Ratings", 1)[1].split("### 1.2", 1)[0] if "### 1.1 Ratings" in md else ""
+    grades = Counter()
+    for k in ("overall", "earnings", "chart"):
+        grades.update((k, (r["rating"][k] or {}).get("grade", "—") if r.get("rating") else "—") for r in recs.values())
+    for _, g in T.GRADES:
+        row = re.search(rf"^\| {re.escape(g)} \| (\d+) \| (\d+) \| (\d+) \|", part, flags=re.M)
+        want = [grades[(k, g)] for k in ("overall", "earnings", "chart")]
+        if not row or [int(x) for x in row.groups()] != want:
+            bad.append(f"the report's count of grade {g} ({row.groups() if row else 'missing'}) against a recount {want}")
+    return {"rated": sum(1 for r in recs.values() if (r.get("rating") or {}).get("overall", {}).get("score") is not None),
+            "grades": {g: grades[("overall", g)] for _, g in T.GRADES}, "bad": bad}
+
+
 # ---------------------------------------------------------------- run
 
 def evaluate() -> dict:
@@ -466,12 +575,13 @@ def evaluate() -> dict:
             "t1": t1_coverage(recs, universe), "t2": t2_patterns(recs, as_of), "t3": t3_earnings(recs), "t4": t4_dates(recs),
             "t5": t5_lookahead(recs, days), "t6": t6_today(recs), "t7": t7_reactions(recs, index), "t8": t8_report(recs),
             "t9": t9_sections(recs, as_of),
-            "t10": t10_pe(recs, as_of, ((record["meta"].get("market_cycle") or {}).get("last_fall") or {}).get("low"))}
+            "t10": t10_pe(recs, as_of, ((record["meta"].get("market_cycle") or {}).get("last_fall") or {}).get("low")),
+            "t11": t11_ratings(recs)}
 
 
 def hard_fails(ev: dict) -> list[str]:
     out = []
-    for k, field in (("t1", "gaps"), ("t2", "diffs"), ("t3", "diffs"), ("t5", "bad"), ("t6", "bad"), ("t7", "bad"), ("t8", "bad"), ("t9", "bad"), ("t10", "bad")):
+    for k, field in (("t1", "gaps"), ("t2", "diffs"), ("t3", "diffs"), ("t5", "bad"), ("t6", "bad"), ("t7", "bad"), ("t8", "bad"), ("t9", "bad"), ("t10", "bad"), ("t11", "bad")):
         if ev[k].get(field):
             out.append(k.upper())
     return out
@@ -490,7 +600,7 @@ def _res(xs: list | None, skipped: str | None = None) -> str:
 
 
 def render(ev: dict) -> str:
-    t1, t2, t3, t4, t5, t6, t7, t8, t9, t10 = (ev[f"t{i}"] for i in range(1, 11))
+    t1, t2, t3, t4, t5, t6, t7, t8, t9, t10, t11 = (ev[f"t{i}"] for i in range(1, 12))
     how = t4["how"]
     routes = (f"; a named filing and a board meeting's outcome fall on the same day in {t4['routes_agree']:,} of {t4['both_routes']:,} quarters "
               f"that have both ({t4['routes_agree'] / t4['both_routes']:.1%})" if t4.get("both_routes") else "")
@@ -515,6 +625,8 @@ def render(ev: dict) -> str:
           f"{t9['breaking_out']} breaking out, {t9['qualify']} whose earnings qualify, {t9['one_short']} one rule short; {t9['volumes']:,} volumes re-worked |",
           f"| T10 the P/E and the market's low | the P/E on each pattern's day and each stock's change since the market's low, worked again | {_res(t10['bad'])} — "
           f"{t10['patterns']:,} patterns and {t10['since_low']:,} stocks re-worked |",
+          f"| T11 ratings | each rating added up again from its parts, its measures scored again, the grades recounted | {_res(t11['bad'])} — "
+          f"{t11['rated']:,} companies rated: " + ", ".join(f"{g} {n}" for g, n in t11["grades"].items()) + " |",
           ""]
     A_ += ["## T1 — gaps", ""] + _lines(t1["gaps"]) + [""]
     A_ += ["## T2 — patterns that differ from the ChartPattern skill's scan", ""] + ([f"- not checked: {t2['skipped']}"] if t2.get("skipped") else _lines(t2["diffs"])) + [""]
@@ -534,6 +646,7 @@ def render(ev: dict) -> str:
     A_ += ["## T8 — the report against the records", ""] + _lines(t8["bad"]) + [""]
     A_ += ["## T9 — the two closer looks against the records and the price files", ""] + _lines(t9["bad"]) + [""]
     A_ += ["## T10 — the P/E on a pattern's day and the change since the market's low, worked again", ""] + _lines(t10["bad"]) + [""]
+    A_ += ["## T11 — ratings that do not add up", ""] + _lines(t11["bad"]) + [""]
     return "\n".join(A_)
 
 

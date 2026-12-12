@@ -8,7 +8,47 @@
 
 **Together:** a pattern, but none that passes its core rules; the latest quarter is not strong. Neither rising.
 
+**Rating: C 41** — earnings C 54, chart D 28 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/CONCORDBIO.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — C 54
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **45** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹3.38 against ₹3.04 in Sep 2025 — +11.2% | 27 |
+|  | … with exceptional items taken out | profit without exceptional items ₹71 cr against ₹64 cr, per share +11.2% (no exceptional items in either quarter) | 27 |
+|  | Sales | Sep 2026: sales ₹309 cr against ₹247 cr — +25.1% | 78 |
+| **Quality of the earnings** (15%) — **60** | Operating profit | Sep 2026: operating profit ₹104 cr against ₹88 cr — +18.2%; other income ₹10 cr of a profit before tax of ₹95 cr | 89 |
+|  | Operating margin | Sep 2026: operating margin 34% against 36% a year earlier — deteriorating | 45 |
+|  | Profit against sales | Sep 2026: PAT +11.1% against sales +25.1% (PAT margin 22.7% against 25.5%) | 21 |
+|  | Dilution | shares (profit ÷ EPS) 21.0 crore against 21.1 crore a year earlier: -0.2%; EPS +11.2% | 100 |
+| **Trend of quarterly growth** (15%) — **67** | The last three quarters at 25%+ | 1 of 3 | 33 |
+|  | Acceleration and deceleration | accelerating | 85 |
+| **Annual record** (25%) — **47** | EPS higher in each of the last 3 years | 2 of 3 years | 55 |
+|  | EPS growth a year over 3 years | EPS compounded +2.8% a year over 3 years (Mar 2023 ₹11.48 → Mar 2026 ₹12.47) | 7 |
+|  | Growth against its earlier rate | EPS +24.4% a year from Mar 2023 to Mar 2025, then -29.8% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from | 100 |
+|  | Stability | log EPS deviates 0.151 on average from its trend (trend +4.4% a year) | 83 |
+| **Return on equity** (10%) — **52** | Return on equity | 13.6% (Mar 2026: profit ₹261 cr on average equity ₹1,914 cr) | 52 |
+| **Industry group** (5%) — **100** | Other strong companies in the industry | industry Pharmaceuticals: 36 other companies strong now — PPLPHARMA (turnaround), PANACEABIO (turnaround), SOLARA (turnaround), SHUKRAMED (+620.0%), ONESOURCE (+444.6%) | 100 |
+
+### Chart — D 28
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **17** | The pattern's core rules, and whether its breakout holds | Cup with handle, breakout 2026-09-21: passes 13 of 20 core rules; the last close -25.4% from the pivot — back under it | 17 |
+| **Price trend** (20%) — **40** | Against the 30-week average, and the 52-week high | sideways; 29.4% below the 52-week high | 40 |
+| **Relative strength** (25%) — **4** | The RS line against the Nifty 500 over 26 weeks | -21.7% | 7 |
+|  | The RS line against its 52-week high | 29.7% below it | 0 |
+| **Volume** (20%) — **64** | The last 3 weeks against the 10 before | 1.63x, the price +4.0%: buying — heavier volume as the price rises | 100 |
+|  | Volume on up days against down days, 50 sessions | 0.81x | 31 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 1 up, 1 down | 50 |
 
 ## The connections
 
@@ -75,7 +115,7 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---:|---:|---:|---:|---:|---:|
 | ₹569.95 | ₹807.50 | ₹493.50 | 29.4% | ₹602.88 | ₹652.20 |
 
-**Volume.** Normal volume (the average of the last 50 sessions) is 357,924 shares a day. The last 10 sessions averaged 1.68x the 50 before them — volume is rising. Over those 50 sessions the up days traded 0.81x the volume of the down days. In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-12-04) against 1 such down week (2026-11-08) — neither buying nor selling stands out. Inside the cup with handle (broke out 2026-09-21) — dry-up near the low: the quietest week near the low (2026-09-11) traded 63.9% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 1 such down week(s) (2026-09-04); heavy selling: 1 down week(s) on 2x+ the 10-week average volume (2026-09-04); 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 1.63x the average day of the 10 weeks before them — heavier — week by week 0.82x → 1.95x → 2.48x (rising), while the price went +4.0%: **buying — heavier volume as the price rises**. Normal volume (the average of the last 50 sessions) is 357,924 shares a day. The last 10 sessions averaged 1.68x the 50 before them — volume is rising. Over those 50 sessions the up days traded 0.81x the volume of the down days. In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-12-04) against 1 such down week (2026-11-08) — neither buying nor selling stands out. Inside the cup with handle (broke out 2026-09-21) — dry-up near the low: the quietest week near the low (2026-09-11) traded 63.9% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 1 such down week(s) (2026-09-04); heavy selling: 1 down week(s) on 2x+ the 10-week average volume (2026-09-04); 0 up week(s) on such volume.
 
 **What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹807.50 is 41.7% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 501,095 shares — 40% above today's normal volume of 357,924 (a major breakout: 200%+ above, 1,073,772+). The Nifty 500 is in an uptrend today.
 
@@ -158,7 +198,7 @@ Industry: Pharmaceuticals (Pharmaceuticals & Biotechnology).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹3.38 against ₹3.04 in Sep 2025 — +11.2% | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +11.2% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -36.8%; Jun 2026 +32.7%; Sep 2026 +11.2% | ❌ **fail** |

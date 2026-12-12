@@ -69,7 +69,7 @@ python3 scan.py --only VARROC,PGIL       # some companies (joins the same day's 
 python3 scan.py --as-of 2026-06-30       # as things stood that day (nothing later is read)
 python3 evaluate.py                      # the evaluation
 python3 backtest.py --start 2022-04-01 --end 2025-03-31   # replay the skill day by day over a past period (store Backtest2022to2025)
-python3 -m pytest -q test_skill.py       # 43 offline tests
+python3 -m pytest -q test_skill.py       # 45 offline tests
 ```
 
 Needs `numpy` and `matplotlib`.
@@ -78,15 +78,15 @@ Needs `numpy` and `matplotlib`.
 
 | File | What |
 |---|---|
-| `CHART_PATTERN_REPORT.md` | The general market · the seven patterns at a glance · qualifying breakouts of the last month · qualifying patterns forming now (with §11's sell signal) · earlier qualifying breakouts and what followed · near misses by pattern · why each pattern fails · what sections 9–11 change · newer stocks (§12) · how every rule is read · every company |
-| `companies/<SYMBOL>.md` | The chart; the market around the stock; where it stands; the pattern's points; every rule with the document's words, the measurement and the result; the other patterns found |
+| `CHART_PATTERN_REPORT.md` | The general market · the seven patterns at a glance · qualifying breakouts of the last month · qualifying patterns forming now (with §11's sell signal) · earlier qualifying breakouts and what followed · near misses by pattern · why each pattern fails · what sections 9–11 change · newer stocks (§12) · volume in the last 3 weeks against the 10 before · how every rule is read · every company |
+| `companies/<SYMBOL>.md` | The chart; the market around the stock; the last 3 weeks' volume against the 10 weeks before, week by week, with the price's move; where it stands; the pattern's points; every rule with the document's words, the measurement and the result; the other patterns found |
 | `charts/<SYMBOL>.png` | Price (the pattern drawn on it), weekly volume, and the general market, with corrections shaded |
 | `_patterns.csv`, `chart_pattern_latest.json.gz` | Every pattern found, every rule's result |
 | `CHART_PATTERN_EVAL.md`, `_eval.json` | The evaluation |
 
 ## Tests and evaluation
 
-- **Tests:** a synthetic price path built to pass each pattern, and variants that break its defining rules; for sections 9–12, paths and markets built to pass and fail each check (`test_skill.py`).
+- **Tests:** a synthetic price path built to pass each pattern, and variants that break its defining rules; weeks of known volume for the last-three-weeks reading (a short week, each level and each price move at its edge); for sections 9–12, paths and markets built to pass and fail each check (`test_skill.py`).
 - **Evaluation:** E1 coverage · E2 NSE vs BSE · E3 corporate actions · E4 a second price source · E5 every breakout of every pattern found forming the day before · E6 what the breakouts did afterwards, by pattern (`evaluate.py`).
 - **Reviewed exceptions** are kept in `evals/reviewed_exceptions.csv`.
 

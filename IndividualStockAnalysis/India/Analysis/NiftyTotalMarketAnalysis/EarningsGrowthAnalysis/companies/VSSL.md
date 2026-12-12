@@ -1,6 +1,6 @@
 # VSSL — VARDHMAN SPC STEEL LTD
 
-*Earnings-growth skill · results to Sep 2026 (standalone figures) · as of 2026-12-11*
+*Earnings-growth skill · results to Sep 2026 (standalone figures) · as of 2026-12-12*
 
 **Sep 2026: EPS +51.7%, sales +38.9% on the same quarter a year earlier; EPS +0.7% a year over 3 years; return on equity 11.8%.** Does not qualify — fails eps each year, annual growth, roe.
 
@@ -14,7 +14,7 @@
 
 **Annual growth against its earlier rate:** EPS -4.0% a year from Mar 2023 to Mar 2025, then +10.8% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 23.1** — the close of 2026-12-08 (₹385.05) ÷ the EPS of the four quarters to Sep 2026 (₹16.68); under the 25–50 at which most of the biggest winners began; a year ago 26.2. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 23.1** — the close of 2026-12-08 (₹385.05) ÷ the EPS of the four quarters to Sep 2026 (₹16.68); under the 25–50 at which most of the biggest winners began; a year ago 25.2. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ## Quarterly results
 
@@ -47,7 +47,7 @@ Core rules must all pass for the company to qualify; the others strengthen it. W
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹5.43 against ₹3.58 in Sep 2025 — +51.7% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +51.7% | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +45.6%; Jun 2026 +75.3%; Sep 2026 +51.7% | ✅ pass |

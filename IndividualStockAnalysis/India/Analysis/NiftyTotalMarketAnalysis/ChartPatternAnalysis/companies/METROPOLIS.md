@@ -12,6 +12,19 @@
 
 **Listed on NSE** on 2019-04-15 (7.6 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹412.25 on 2026-04-02, with the Nifty 500 in a correction, and is +51.7% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
+## Volume — the last 3 weeks against the weeks before
+
+The last 3 weeks traded 2.64x the average day of the 10 weeks before them — heavier — week by week 2.54x → 2.83x → 2.39x (mixed), while the price went +10.5%: **buying — heavier volume as the price rises**.
+
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (243,650 shares):
+
+| Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
+|---|---:|---:|---:|---:|
+| 2026-11-27 | 4 | 619,474 | 2.54x | +2.6% |
+| 2026-12-04 | 5 | 689,461 | 2.83x | +6.8% |
+| 2026-12-08 (in progress) | 2 | 581,630 | 2.39x | +0.8% |
+| **The 3 weeks** | 11 | 644,405 | **2.64x** | **+10.5%** |
+
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |

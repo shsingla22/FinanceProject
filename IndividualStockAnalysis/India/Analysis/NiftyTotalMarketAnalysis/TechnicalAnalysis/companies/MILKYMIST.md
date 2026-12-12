@@ -8,7 +8,47 @@
 
 **Together:** a high tight flag (breakout 2026-11-25) one core rule short — it fails breakout volume; the earnings are one core rule short of qualifying. Too little history to compare.
 
+**Rating: B+ 68** — earnings A+ 90, chart C 45 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/MILKYMIST.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — A+ 90
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **100** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹1.01 against ₹0.43 in Sep 2025 — +134.9% | 100 |
+|  | … with exceptional items taken out | profit without exceptional items ₹78 cr against ₹28 cr, per share +134.9% (no exceptional items in either quarter) | 100 |
+|  | Sales | Sep 2026: sales ₹1,089 cr against ₹769 cr — +41.6% | 100 |
+| **Quality of the earnings** (15%) — **92** | Operating profit | Sep 2026: operating profit ₹157 cr against ₹105 cr — +49.5%; other income ₹8 cr of a profit before tax of ₹90 cr | 100 |
+|  | Operating margin | Sep 2026: operating margin 14% against 14% a year earlier | 75 |
+|  | Profit against sales | Sep 2026: PAT +178.6% against sales +41.6% (PAT margin 7.2% against 3.6%) | 100 |
+|  | Dilution | shares (profit ÷ EPS) 77.2 crore against 65.1 crore a year earlier: +18.6%; EPS +134.9% | 100 |
+| **Trend of quarterly growth** (15%) — **100** | The last three quarters at 25%+ | 2 of 2 | 100 |
+|  | Acceleration and deceleration | too few quarters | — |
+| **Annual record** (25%) — **73** | EPS higher in each of the last 3 years | 2 of 3 years | 55 |
+|  | EPS growth a year over 3 years | EPS compounded +64.5% a year over 3 years (Mar 2023 ₹0.42 → Mar 2026 ₹1.87) | 100 |
+|  | Growth against its earlier rate | EPS +25.4% a year from Mar 2023 to Mar 2025, then +183.3% in Mar 2026 | 100 |
+|  | Stability | log EPS deviates 0.371 on average from its trend (trend +71.2% a year) | 10 |
+| **Return on equity** (10%) — **89** | Return on equity | 31.7% (Mar 2026: profit ₹125 cr on average equity ₹394 cr) | 89 |
+| **Industry group** (5%) — **75** | Other strong companies in the industry | industry Dairy Products: 1 other company strong now — VADILALIND (+64.0%) | 75 |
+
+### Chart — C 45
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **40** | The pattern's core rules, and whether its breakout holds | High tight flag, breakout 2026-11-25: passes 8 of 9 core rules; the last close -6.6% from the pivot — back under it | 40 |
+| **Price trend** (20%) — not rated | Against the 30-week average, and the 52-week high | too little history; 14.0% below the 52-week high | — |
+| **Relative strength** (25%) — not rated | The RS line against the Nifty 500 over 26 weeks | — | — |
+|  | The RS line against its 52-week high | — | — |
+| **Volume** (20%) — **55** | The last 3 weeks against the 10 before | 0.79x, the price -1.1%: volume about the same as before | 50 |
+|  | Volume on up days against down days, 50 sessions | 1.31x | 66 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 0 down | 50 |
 
 ## The connections
 
@@ -63,7 +103,7 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---:|---:|---:|---:|---:|---:|
 | ₹319.95 | ₹372.00 | ₹165.00 | 14.0% | ₹315.35 | — |
 
-**Volume.** Normal volume (the average of the last 50 sessions) is 1,205,411 shares a day. The last 10 sessions averaged 0.69x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.31x the volume of the down days (more on the way up). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out. Inside the high tight flag (broke out 2026-11-25) — dry-up near the low: the quietest week near the low (2026-10-23) traded 80.0% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 0.79x the average day of the 10 weeks before them — about the same — week by week 1.10x → 0.49x → 0.96x (mixed), while the price went -1.1%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 1,205,411 shares a day. The last 10 sessions averaged 0.69x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.31x the volume of the down days (more on the way up). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out. Inside the high tight flag (broke out 2026-11-25) — dry-up near the low: the quietest week near the low (2026-10-23) traded 80.0% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
 **What a breakout will take.** It has already broken out (2026-11-25); the last close is -6.6% from the pivot ₹342.40. No new base is forming; the next breakout needs one. The Nifty 500 is in an uptrend today.
 
@@ -137,7 +177,7 @@ Industry: Dairy Products (Food Products).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹1.01 against ₹0.43 in Sep 2025 — +134.9% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +134.9% — over 70%, like three of four of the best performers | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. | only 2 quarter(s) with a year-earlier quarter | — n/a |

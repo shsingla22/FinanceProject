@@ -2,7 +2,7 @@
 
 The Nifty Total Market's members and the rest of the 1,250 largest listed companies by market value (the *size list*), judged by the document *Earnings growth*: §1 big or accelerating quarterly earnings per share and sales, §2 big annual earnings growth and return on equity. **NTM** marks an index member, **Size** the size list.
 
-*As of 2026-12-11 · 1254 companies · 1254 with quarterly results to judge · the latest quarter on file: Sep 2026 for 1247, Jun 2026 for 7 · consolidated figures where the company reports them · every growth figure is against the same quarter (or year) a year earlier, as the document asks.*
+*As of 2026-12-12 · 1254 companies · 1254 with quarterly results to judge · the latest quarter on file: Sep 2026 for 1247, Jun 2026 for 7 · consolidated figures where the company reports them · every growth figure is against the same quarter (or year) a year earlier, as the document asks.*
 
 **A company qualifies** when every core rule passes: EPS up 25%+ in the latest quarter, also without one-offs; operating profit up; the operating margin not deteriorating; profit up at least as much as sales; sales up 20%+; no two quarters of major deceleration; at least one other strong company in its industry; EPS up in each of the last 3 years, compounding 25%+ a year, and the latest year's growth not dropped to half an earlier rate of 25%+; return on equity of 17%+; results not out of date — and the annual rules can be judged (four consecutive years of EPS, a balance sheet). Each company is also marked a growth stock, a cyclical or a turnaround, and its P/E is shown — never judged.
 
@@ -31,33 +31,33 @@ Ordered by the strengtheners passed (EPS 40%+, three strong quarters, the operat
 
 | Company | Group | Industry | Kind | Quarter | EPS vs a year earlier | Sales | OPM (a year earlier) | EPS a year, 3 years | ROE | P/E (a year ago) | Strengtheners | Notes |
 |---|---|---|---|---|---:|---:|---|---:|---:|---:|---:|---|
-| [TDPOWERSYS](companies/TDPOWERSYS.md) — TD Power Systems Ltd. | NTM | Heavy Electrical Equipment | growth | Sep 2026 | +104.1% | +86.1% | 21% (18%) | +35.1% | 24.7% | 63.6 (50.9) | 8 of 9 | hold on, 70%+, accelerating |
-| [NETWEB](companies/NETWEB.md) — Netweb Technologies India Ltd. | NTM | IT Enabled Services | growth · young | Sep 2026 | +314.2% | +335.2% | 15% (15%) | +58.7% | 32.9% | 70.0 (133.0) | 7 of 9 | 70%+, accelerating |
-| [SKYGOLD](companies/SKYGOLD.md) — SKY GOLD AND DIAMONDS Ltd. | NTM | Gems, Jewellery And Watches | growth · young | Sep 2026 | +90.8% | +61.1% | 8% (7%) | +117.4% | 29.3% | 35.1 (25.7) | 7 of 9 | 70%+ |
-| [SOLARINDS](companies/SOLARINDS.md) — Solar Industries India Ltd. | NTM | Explosives | cyclical | Sep 2026 | +78.9% | +69.0% | 29% (26%) | +30.4% | 31.4% | 81.0 (85.4) | 7 of 9 | 70%+, accelerating |
-| [QPOWER](companies/QPOWER.md) — QUALITY POWER ELECTRICAL EQUIPMENTS Ltd. | NTM | Heavy Electrical Equipment | growth · young | Sep 2026 | +74.5% | +32.5% | 23% (18%) | +76.3% | 25.1% | 89.8 (64.4) | 7 of 9 | 70%+ |
-| [EBGNG](companies/EBGNG.md) — GNG ELECTRONICS LIMITED | Size | Computers Hardware & Equipments | growth · young | Sep 2026 | +72.7% | +42.0% | 15% (11%) | +50.8% | 26.8% | 35.4 (33.7) | 7 of 9 | 70%+ |
-| [SHRINGARMS](companies/SHRINGARMS.md) — SHRINGAR HOU OF MANGALS L | Size | Gems, Jewellery And Watches | growth · young | Sep 2026 | +72.6% | +54.8% | 7% (6%) | +54.6% | 26.2% | 19.6 (19.1) | 7 of 9 | 70%+, accelerating |
-| [RRKABEL](companies/RRKABEL.md) — R R Kabel Ltd. | NTM | Cables - Electricals | growth · young | Sep 2026 | +55.4% | +51.8% | 9% (8%) | +36.6% | 20.8% | 30.0 (39.5) | 6 of 9 |  |
-| [BSE](companies/BSE.md) — BSE Ltd. | NTM | Exchange and Data Platform | growth | Sep 2026 | +44.3% | +34.2% | 68% (64%) | +124.2% | 45.0% | 53.5 (61.0) | 6 of 9 |  |
-| [TVSHLTD](companies/TVSHLTD.md) — TVS HOLDINGS LIMITED | Size | Investment Company | growth | Sep 2026 | +43.3% | +38.7% | 15% (16%) | +37.7% | 30.4% | 11.3 (20.8) | 6 of 9 |  |
-| [PNGJL](companies/PNGJL.md) — P N Gadgil Jewellers Ltd. | NTM | Gems, Jewellery And Watches | growth · young | Sep 2026 | +40.9% | +22.4% | 8% (5%) | +68.6% | 23.3% | 16.6 (27.7) | 6 of 9 |  |
-| [VIJAYA](companies/VIJAYA.md) — Vijaya Diagnostic Centre Ltd. | NTM | Healthcare Service Provider | growth · young | Sep 2026 | +37.1% | +26.2% | 44% (41%) | +26.6% | 19.7% | 82.8 (67.1) | 6 of 9 | accelerating |
+| [TDPOWERSYS](companies/TDPOWERSYS.md) — TD Power Systems Ltd. | NTM | Heavy Electrical Equipment | growth | Sep 2026 | +104.1% | +86.1% | 21% (18%) | +35.1% | 24.7% | 63.6 (50.6) | 8 of 9 | hold on, 70%+, accelerating |
+| [NETWEB](companies/NETWEB.md) — Netweb Technologies India Ltd. | NTM | IT Enabled Services | growth · young | Sep 2026 | +314.2% | +335.2% | 15% (15%) | +58.7% | 32.9% | 70.0 (128.1) | 7 of 9 | 70%+, accelerating |
+| [SKYGOLD](companies/SKYGOLD.md) — SKY GOLD AND DIAMONDS Ltd. | NTM | Gems, Jewellery And Watches | growth · young | Sep 2026 | +90.8% | +61.1% | 8% (7%) | +117.4% | 29.3% | 35.1 (26.3) | 7 of 9 | 70%+ |
+| [SOLARINDS](companies/SOLARINDS.md) — Solar Industries India Ltd. | NTM | Explosives | cyclical | Sep 2026 | +78.9% | +69.0% | 29% (26%) | +30.4% | 31.4% | 81.0 (85.2) | 7 of 9 | 70%+, accelerating |
+| [QPOWER](companies/QPOWER.md) — QUALITY POWER ELECTRICAL EQUIPMENTS Ltd. | NTM | Heavy Electrical Equipment | growth · young | Sep 2026 | +74.5% | +32.5% | 23% (18%) | +76.3% | 25.1% | 89.8 (63.4) | 7 of 9 | 70%+ |
+| [EBGNG](companies/EBGNG.md) — GNG ELECTRONICS LIMITED | Size | Computers Hardware & Equipments | growth · young | Sep 2026 | +72.7% | +42.0% | 15% (11%) | +50.8% | 26.8% | 35.4 (36.7) | 7 of 9 | 70%+ |
+| [SHRINGARMS](companies/SHRINGARMS.md) — SHRINGAR HOU OF MANGALS L | Size | Gems, Jewellery And Watches | growth · young | Sep 2026 | +72.6% | +54.8% | 7% (6%) | +54.6% | 26.2% | 19.6 (20.1) | 7 of 9 | 70%+, accelerating |
+| [RRKABEL](companies/RRKABEL.md) — R R Kabel Ltd. | NTM | Cables - Electricals | growth · young | Sep 2026 | +55.4% | +51.8% | 9% (8%) | +36.6% | 20.8% | 30.0 (38.1) | 6 of 9 |  |
+| [BSE](companies/BSE.md) — BSE Ltd. | NTM | Exchange and Data Platform | growth | Sep 2026 | +44.3% | +34.2% | 68% (64%) | +124.2% | 45.0% | 53.5 (63.2) | 6 of 9 |  |
+| [TVSHLTD](companies/TVSHLTD.md) — TVS HOLDINGS LIMITED | Size | Investment Company | growth | Sep 2026 | +43.3% | +38.7% | 15% (16%) | +37.7% | 30.4% | 11.3 (20.3) | 6 of 9 |  |
+| [PNGJL](companies/PNGJL.md) — P N Gadgil Jewellers Ltd. | NTM | Gems, Jewellery And Watches | growth · young | Sep 2026 | +40.9% | +22.4% | 8% (5%) | +68.6% | 23.3% | 16.6 (27.4) | 6 of 9 |  |
+| [VIJAYA](companies/VIJAYA.md) — Vijaya Diagnostic Centre Ltd. | NTM | Healthcare Service Provider | growth · young | Sep 2026 | +37.1% | +26.2% | 44% (41%) | +26.6% | 19.7% | 82.8 (68.2) | 6 of 9 | accelerating |
 | [SSRETAIL](companies/SSRETAIL.md) — SS RETAIL LIMITED | Size | Speciality Retail | growth · young | Sep 2026 | +137.6% | +86.9% | 6% (5%) | +75.0% | 33.0% | — | 5 of 5 | 70%+ |
 | [ADVAIT](companies/ADVAIT.md) — ADVAIT ENRGY TRANSITION L | Size | Other Electrical Equipment | growth · young | Sep 2026 | +91.7% | +40.8% | 14% (11%) | +78.8% | 21.6% | 31.7 | 5 of 8 | 70%+, accelerating |
-| [LLOYDSME](companies/LLOYDSME.md) — Lloyds Metals And Energy Ltd. | NTM | Industrial Minerals | turnaround | Sep 2026 | +75.9% | +55.3% | 31% (28%) | — | 36.2% | 16.7 (37.5) | 5 of 9 | 70%+ |
-| [KALYANKJIL](companies/KALYANKJIL.md) — Kalyan Jewellers India Ltd. | NTM | Gems, Jewellery And Watches | growth · young | Sep 2026 | +64.3% | +31.4% | 6% (6%) | +46.0% | 24.3% | 46.3 (52.1) | 5 of 9 |  |
-| [LUMAXTECH](companies/LUMAXTECH.md) — Lumax Auto Technologies Ltd. | NTM | Auto Components & Equipments | cyclical | Sep 2026 | +57.8% | +34.6% | 13% (13%) | +44.2% | 26.0% | 42.8 (47.6) | 5 of 9 | a cyclical with a hint of slowdown |
-| [RUBICON](companies/RUBICON.md) — Rubicon Research Ltd. | NTM | Pharmaceuticals | turnaround | Sep 2026 | +56.7% | +39.8% | 25% (23%) | — | 27.0% | 99.2 (57.4) | 5 of 9 |  |
-| [TVSMOTOR](companies/TVSMOTOR.md) — TVS Motor Company Ltd. | NTM | 2/3 Wheelers | cyclical | Sep 2026 | +50.2% | +38.6% | 14% (15%) | +31.5% | 33.4% | 53.9 (66.4) | 5 of 9 | accelerating |
-| [HEROMOTOCO](companies/HEROMOTOCO.md) — Hero MotoCorp Ltd. | NTM | 2/3 Wheelers | cyclical | Sep 2026 | +42.2% | +22.5% | 13% (14%) | +26.8% | 28.1% | 18.3 (22.6) | 5 of 9 | accelerating, lowest P/E of its industry |
-| [APOLLOHOSP](companies/APOLLOHOSP.md) — Apollo Hospitals Enterprise Ltd. | NTM | Hospital | growth | Sep 2026 | +32.0% | +23.0% | 16% (15%) | +33.3% | 22.0% | 59.4 (60.0) | 5 of 9 |  |
-| [SPECTRUM](companies/SPECTRUM.md) — SPECTRUM ELECTRIC IND LTD | Size | Industrial Products | cyclical | Sep 2026 | +114.4% | +67.8% | 19% (13%) | +71.6% | 20.2% | 103.7 (61.3) | 4 of 8 | 70%+, a cyclical with a hint of slowdown |
-| [GVT&D](companies/GVT_D.md) — GE Vernova T&D India Ltd. | NTM | Heavy Electrical Equipment | turnaround | Sep 2026 | +44.0% | +31.8% | 27% (26%) | — | 55.3% | 73.8 (83.5) | 4 of 9 |  |
-| [EMMVEE](companies/EMMVEE.md) — Emmvee Photovoltaic Power Ltd. | NTM | Other Electrical Equipment | growth · young | Sep 2026 | +37.7% | +39.3% | 35% (35%) | +370.5% | 51.1% | 13.0 (16.2) | 4 of 9 |  |
+| [LLOYDSME](companies/LLOYDSME.md) — Lloyds Metals And Energy Ltd. | NTM | Industrial Minerals | turnaround | Sep 2026 | +75.9% | +55.3% | 31% (28%) | — | 36.2% | 16.7 (35.7) | 5 of 9 | 70%+ |
+| [KALYANKJIL](companies/KALYANKJIL.md) — Kalyan Jewellers India Ltd. | NTM | Gems, Jewellery And Watches | growth · young | Sep 2026 | +64.3% | +31.4% | 6% (6%) | +46.0% | 24.3% | 46.3 (52.7) | 5 of 9 |  |
+| [LUMAXTECH](companies/LUMAXTECH.md) — Lumax Auto Technologies Ltd. | NTM | Auto Components & Equipments | cyclical | Sep 2026 | +57.8% | +34.6% | 13% (13%) | +44.2% | 26.0% | 42.8 (47.9) | 5 of 9 | a cyclical with a hint of slowdown |
+| [RUBICON](companies/RUBICON.md) — Rubicon Research Ltd. | NTM | Pharmaceuticals | turnaround | Sep 2026 | +56.7% | +39.8% | 25% (23%) | — | 27.0% | 99.2 (55.4) | 5 of 9 |  |
+| [TVSMOTOR](companies/TVSMOTOR.md) — TVS Motor Company Ltd. | NTM | 2/3 Wheelers | cyclical | Sep 2026 | +50.2% | +38.6% | 14% (15%) | +31.5% | 33.4% | 53.9 (65.9) | 5 of 9 | accelerating |
+| [HEROMOTOCO](companies/HEROMOTOCO.md) — Hero MotoCorp Ltd. | NTM | 2/3 Wheelers | cyclical | Sep 2026 | +42.2% | +22.5% | 13% (14%) | +26.8% | 28.1% | 18.3 (23.3) | 5 of 9 | accelerating, lowest P/E of its industry |
+| [APOLLOHOSP](companies/APOLLOHOSP.md) — Apollo Hospitals Enterprise Ltd. | NTM | Hospital | growth | Sep 2026 | +32.0% | +23.0% | 16% (15%) | +33.3% | 22.0% | 59.4 (60.8) | 5 of 9 |  |
+| [SPECTRUM](companies/SPECTRUM.md) — SPECTRUM ELECTRIC IND LTD | Size | Industrial Products | cyclical | Sep 2026 | +114.4% | +67.8% | 19% (13%) | +71.6% | 20.2% | 103.7 (57.4) | 4 of 8 | 70%+, a cyclical with a hint of slowdown |
+| [GVT&D](companies/GVT_D.md) — GE Vernova T&D India Ltd. | NTM | Heavy Electrical Equipment | turnaround | Sep 2026 | +44.0% | +31.8% | 27% (26%) | — | 55.3% | 73.8 (76.8) | 4 of 9 |  |
+| [EMMVEE](companies/EMMVEE.md) — Emmvee Photovoltaic Power Ltd. | NTM | Other Electrical Equipment | growth · young | Sep 2026 | +37.7% | +39.3% | 35% (35%) | +370.5% | 51.1% | 13.0 (16.4) | 4 of 9 |  |
 | [HUDCO](companies/HUDCO.md) — Housing & Urban Development Corporation Ltd. | NTM | Financial Institution | growth | Sep 2026 | +28.2% | +25.5% | 28% (29%) | +33.3% | 20.2% | 6.7 (15.2) | 4 of 9 |  |
-| [SIGNATURE](companies/SIGNATURE.md) — Signatureglobal (India) Ltd. | NTM | Residential, Commercial Projects | turnaround | Sep 2026 | a loss a year ago, a profit now | +141.7% | 9% (-22%) | — | 85.0% | 123.0 (200.7) | 3 of 7 |  |
-| [MACPOWER](companies/MACPOWER.md) — MACPOWER CNC MACHINES LTD | Size | Industrial Products | cyclical | Sep 2026 | +43.5% | +39.5% | 17% (17%) | +38.0% | 21.3% | 60.4 (36.1) | 1 of 8 | a cyclical with a hint of slowdown |
+| [SIGNATURE](companies/SIGNATURE.md) — Signatureglobal (India) Ltd. | NTM | Residential, Commercial Projects | turnaround | Sep 2026 | a loss a year ago, a profit now | +141.7% | 9% (-22%) | — | 85.0% | 123.0 (200.6) | 3 of 7 |  |
+| [MACPOWER](companies/MACPOWER.md) — MACPOWER CNC MACHINES LTD | Size | Industrial Products | cyclical | Sep 2026 | +43.5% | +39.5% | 17% (17%) | +38.0% | 21.3% | 60.4 (32.3) | 1 of 8 | a cyclical with a hint of slowdown |
 
 ## 2. Near misses — one core rule fails
 
@@ -524,94 +524,94 @@ The Nifty 500's closes on file run from 2020-01-01 to 2026-12-08 (6.9 years). A 
 
 | | Companies | Median P/E today | A year ago |
 |---|---:|---:|---:|
-| All companies | 1050 | 28.1 | 32.7 |
-| Growth stocks | 234 | 27.7 | 29.6 |
-| Cyclicals | 226 | 30.1 | 33.8 |
-| Turnarounds | 90 | 39.7 | 44.0 |
-| Other | 500 | 25.7 | 30.9 |
-| Companies that qualify | 25 | 53.5 | 50.9 |
+| All companies | 1049 | 28.1 | 32.2 |
+| Growth stocks | 233 | 27.8 | 29.4 |
+| Cyclicals | 226 | 30.1 | 33.5 |
+| Turnarounds | 90 | 39.7 | 43.5 |
+| Other | 500 | 25.7 | 30.5 |
+| Companies that qualify | 25 | 53.5 | 50.6 |
 
-**Earnings rising, the P/E compressed** (121): "companies whose profits have risen quarter [on] quarter but they are held by the general bear market. It compresses the P/E ratio of the stocks to the extent that it attracts institutions." EPS up on a year earlier in each of the last four quarters, a strong latest quarter, and a P/E lower than a year ago — those failing the fewest core rules first.
+**Earnings rising, the P/E compressed** (120): "companies whose profits have risen quarter [on] quarter but they are held by the general bear market. It compresses the P/E ratio of the stocks to the extent that it attracts institutions." EPS up on a year earlier in each of the last four quarters, a strong latest quarter, and a P/E lower than a year ago — those failing the fewest core rules first.
 
 | Company | Group | Industry | Kind | Quarter | EPS | Sales | P/E | A year ago | Change | Qualifies / fails |
 |---|---|---|---|---|---:|---:|---:|---:|---:|---|
-| [LLOYDSME](companies/LLOYDSME.md) — Lloyds Metals And Energy Ltd. | NTM | Industrial Minerals | turnaround | Sep 2026 | +75.9% | +55.3% | 16.7 | 37.5 | -55.6% | **qualifies** |
-| [NETWEB](companies/NETWEB.md) — Netweb Technologies India Ltd. | NTM | IT Enabled Services | growth · young | Sep 2026 | +314.2% | +335.2% | 70.0 | 133.0 | -47.4% | **qualifies** |
-| [TVSHLTD](companies/TVSHLTD.md) — TVS HOLDINGS LIMITED | Size | Investment Company | growth | Sep 2026 | +43.3% | +38.7% | 11.3 | 20.8 | -45.6% | **qualifies** |
-| [PNGJL](companies/PNGJL.md) — P N Gadgil Jewellers Ltd. | NTM | Gems, Jewellery And Watches | growth · young | Sep 2026 | +40.9% | +22.4% | 16.6 | 27.7 | -40.1% | **qualifies** |
-| [RRKABEL](companies/RRKABEL.md) — R R Kabel Ltd. | NTM | Cables - Electricals | growth · young | Sep 2026 | +55.4% | +51.8% | 30.0 | 39.5 | -24.0% | **qualifies** |
+| [LLOYDSME](companies/LLOYDSME.md) — Lloyds Metals And Energy Ltd. | NTM | Industrial Minerals | turnaround | Sep 2026 | +75.9% | +55.3% | 16.7 | 35.7 | -53.4% | **qualifies** |
+| [NETWEB](companies/NETWEB.md) — Netweb Technologies India Ltd. | NTM | IT Enabled Services | growth · young | Sep 2026 | +314.2% | +335.2% | 70.0 | 128.1 | -45.4% | **qualifies** |
+| [TVSHLTD](companies/TVSHLTD.md) — TVS HOLDINGS LIMITED | Size | Investment Company | growth | Sep 2026 | +43.3% | +38.7% | 11.3 | 20.3 | -44.2% | **qualifies** |
+| [PNGJL](companies/PNGJL.md) — P N Gadgil Jewellers Ltd. | NTM | Gems, Jewellery And Watches | growth · young | Sep 2026 | +40.9% | +22.4% | 16.6 | 27.4 | -39.5% | **qualifies** |
+| [RRKABEL](companies/RRKABEL.md) — R R Kabel Ltd. | NTM | Cables - Electricals | growth · young | Sep 2026 | +55.4% | +51.8% | 30.0 | 38.1 | -21.3% | **qualifies** |
+| [EMMVEE](companies/EMMVEE.md) — Emmvee Photovoltaic Power Ltd. | NTM | Other Electrical Equipment | growth · young | Sep 2026 | +37.7% | +39.3% | 13.0 | 16.4 | -20.9% | **qualifies** |
 | [NESTLEIND](companies/NESTLEIND.md) — Nestle India Ltd. | NTM | Packaged Foods | other | Sep 2026 | +36.1% | +20.3% | 62.5 | 78.2 | -20.2% | not judged: eps each year, annual growth |
-| [EMMVEE](companies/EMMVEE.md) — Emmvee Photovoltaic Power Ltd. | NTM | Other Electrical Equipment | growth · young | Sep 2026 | +37.7% | +39.3% | 13.0 | 16.2 | -19.9% | **qualifies** |
-| [TVSMOTOR](companies/TVSMOTOR.md) — TVS Motor Company Ltd. | NTM | 2/3 Wheelers | cyclical | Sep 2026 | +50.2% | +38.6% | 53.9 | 66.4 | -18.8% | **qualifies** |
-| [BSE](companies/BSE.md) — BSE Ltd. | NTM | Exchange and Data Platform | growth | Sep 2026 | +44.3% | +34.2% | 53.5 | 61.0 | -12.2% | **qualifies** |
-| [GVT&D](companies/GVT_D.md) — GE Vernova T&D India Ltd. | NTM | Heavy Electrical Equipment | turnaround | Sep 2026 | +44.0% | +31.8% | 73.8 | 83.5 | -11.6% | **qualifies** |
-| [KALYANKJIL](companies/KALYANKJIL.md) — Kalyan Jewellers India Ltd. | NTM | Gems, Jewellery And Watches | growth · young | Sep 2026 | +64.3% | +31.4% | 46.3 | 52.1 | -11.2% | **qualifies** |
-| [LUMAXTECH](companies/LUMAXTECH.md) — Lumax Auto Technologies Ltd. | NTM | Auto Components & Equipments | cyclical | Sep 2026 | +57.8% | +34.6% | 42.8 | 47.6 | -10.2% | **qualifies** |
-| [SOLARINDS](companies/SOLARINDS.md) — Solar Industries India Ltd. | NTM | Explosives | cyclical | Sep 2026 | +78.9% | +69.0% | 81.0 | 85.4 | -5.1% | **qualifies** |
-| [APOLLOHOSP](companies/APOLLOHOSP.md) — Apollo Hospitals Enterprise Ltd. | NTM | Hospital | growth | Sep 2026 | +32.0% | +23.0% | 59.4 | 60.0 | -1.1% | **qualifies** |
-| [VENKEYS](companies/VENKEYS.md) — VENKY S (INDIA) LIMITED | Size | Meat Products including Poultry | turnaround | Sep 2026 | a loss a year ago, a profit now | +33.1% | 9.0 | 88.2 | -89.8% | fails roe |
-| [POLICYBZR](companies/POLICYBZR.md) — PB Fintech Ltd. | NTM | Financial Technology (Fintech) | turnaround | Sep 2026 | +41.5% | +34.9% | 68.8 | 194.0 | -64.5% | fails roe |
-| [SEAMECLTD](companies/SEAMECLTD.md) — SEAMEC LIMITED | Size | Shipping | turnaround | Sep 2026 | a loss a year ago, a profit now | +104.1% | 12.0 | 30.5 | -60.6% | fails eps each year |
-| [HINDCOPPER](companies/HINDCOPPER.md) — Hindustan Copper Ltd. | NTM | Copper | growth | Sep 2026 | +182.1% | +63.6% | 25.4 | 60.7 | -58.2% | fails eps each year |
-| [MUTHOOTFIN](companies/MUTHOOTFIN.md) — Muthoot Finance Ltd. | NTM | Non Banking Financial Company (NBFC) | growth | Sep 2026 | +34.1% | +37.3% | 8.6 | 20.5 | -58.0% | fails pat vs sales |
-| [NYKAA](companies/NYKAA.md) — FSN E-Commerce Ventures Ltd. | NTM | E-Retail/ E-Commerce | growth · young | Sep 2026 | +191.7% | +28.1% | 320.7 | 686.5 | -53.3% | fails roe |
-| [JSWSTEEL](companies/JSWSTEEL.md) — JSW Steel Ltd. | NTM | Iron & Steel | cyclical | Sep 2026 | +225.2% | +20.7% | 24.6 | 44.2 | -44.3% | fails eps each year |
-| [PTCIL](companies/PTCIL.md) — PTC Industries Ltd. | NTM | Castings & Forgings | growth · young | Sep 2026 | +83.3% | +79.2% | 264.4 | 439.7 | -39.9% | fails roe |
-| [GOLDIAM](companies/GOLDIAM.md) — GOLDIAM INTERNATIONAL LTD | Size | Gems, Jewellery And Watches | other | Sep 2026 | +57.7% | +42.0% | 18.7 | 29.2 | -36.0% | fails annual growth |
-| [DIACABS](companies/DIACABS.md) — Diamond Power Infrastructure Ltd. | NTM | Other Electrical Equipment | other | Sep 2026 | +291.3% | +135.6% | 76.5 | 116.6 | -34.4% | fails roe |
-| [LUMAXIND](companies/LUMAXIND.md) — LUMAX INDUSTRIES LTD | Size | Auto Components & Equipments | cyclical | Sep 2026 | +45.9% | +33.0% | 23.5 | 35.0 | -32.8% | fails annual growth |
-| [PRICOLLTD](companies/PRICOLLTD.md) — Pricol Ltd. | NTM | Auto Components & Equipments | cyclical | Sep 2026 | +33.1% | +34.7% | 26.7 | 39.3 | -32.1% | fails pat vs sales |
-| [FIEMIND](companies/FIEMIND.md) — Fiem Industries Ltd | NTM | Auto Components & Equipments | cyclical | Sep 2026 | +32.0% | +31.0% | 18.8 | 26.7 | -29.6% | fails annual growth |
-| [CGCL](companies/CGCL.md) — Capri Global Capital Ltd. | NTM | Non Banking Financial Company (NBFC) | growth | Sep 2026 | +77.6% | +59.2% | 16.3 | 23.1 | -29.2% | fails roe |
-| [NDRAUTO](companies/NDRAUTO.md) — NDR AUTO COMPONENTS LTD | Size | Auto Components & Equipments | cyclical | Sep 2026 | +33.3% | +22.0% | 23.8 | 33.4 | -28.8% | fails growth slowing |
-| [AGARWALEYE](companies/AGARWALEYE.md) — Dr. Agarwal's Health Care Ltd. | NTM | Hospital | other | Sep 2026 | +57.3% | +31.3% | 98.7 | 131.1 | -24.7% | fails roe |
-| [CHOLAFIN](companies/CHOLAFIN.md) — Cholamandalam Investment and Finance Company Ltd. | NTM | Non Banking Financial Company (NBFC) | other | Sep 2026 | +38.0% | +23.8% | 24.1 | 31.1 | -22.6% | fails annual growth |
-| [AVL](companies/AVL.md) — Aditya Vision Ltd. | NTM | Speciality Retail | other | Sep 2026 | +40.4% | +27.9% | 48.0 | 60.4 | -20.5% | fails annual growth |
+| [TVSMOTOR](companies/TVSMOTOR.md) — TVS Motor Company Ltd. | NTM | 2/3 Wheelers | cyclical | Sep 2026 | +50.2% | +38.6% | 53.9 | 65.9 | -18.2% | **qualifies** |
+| [BSE](companies/BSE.md) — BSE Ltd. | NTM | Exchange and Data Platform | growth | Sep 2026 | +44.3% | +34.2% | 53.5 | 63.2 | -15.4% | **qualifies** |
+| [KALYANKJIL](companies/KALYANKJIL.md) — Kalyan Jewellers India Ltd. | NTM | Gems, Jewellery And Watches | growth · young | Sep 2026 | +64.3% | +31.4% | 46.3 | 52.7 | -12.1% | **qualifies** |
+| [LUMAXTECH](companies/LUMAXTECH.md) — Lumax Auto Technologies Ltd. | NTM | Auto Components & Equipments | cyclical | Sep 2026 | +57.8% | +34.6% | 42.8 | 47.9 | -10.8% | **qualifies** |
+| [SOLARINDS](companies/SOLARINDS.md) — Solar Industries India Ltd. | NTM | Explosives | cyclical | Sep 2026 | +78.9% | +69.0% | 81.0 | 85.2 | -5.0% | **qualifies** |
+| [GVT&D](companies/GVT_D.md) — GE Vernova T&D India Ltd. | NTM | Heavy Electrical Equipment | turnaround | Sep 2026 | +44.0% | +31.8% | 73.8 | 76.8 | -3.8% | **qualifies** |
+| [EBGNG](companies/EBGNG.md) — GNG ELECTRONICS LIMITED | Size | Computers Hardware & Equipments | growth · young | Sep 2026 | +72.7% | +42.0% | 35.4 | 36.7 | -3.6% | **qualifies** |
+| [APOLLOHOSP](companies/APOLLOHOSP.md) — Apollo Hospitals Enterprise Ltd. | NTM | Hospital | growth | Sep 2026 | +32.0% | +23.0% | 59.4 | 60.8 | -2.3% | **qualifies** |
+| [VENKEYS](companies/VENKEYS.md) — VENKY S (INDIA) LIMITED | Size | Meat Products including Poultry | turnaround | Sep 2026 | a loss a year ago, a profit now | +33.1% | 9.0 | 83.3 | -89.1% | fails roe |
+| [POLICYBZR](companies/POLICYBZR.md) — PB Fintech Ltd. | NTM | Financial Technology (Fintech) | turnaround | Sep 2026 | +41.5% | +34.9% | 68.8 | 190.6 | -63.9% | fails roe |
+| [HINDCOPPER](companies/HINDCOPPER.md) — Hindustan Copper Ltd. | NTM | Copper | growth | Sep 2026 | +182.1% | +63.6% | 25.4 | 61.8 | -59.0% | fails eps each year |
+| [MUTHOOTFIN](companies/MUTHOOTFIN.md) — Muthoot Finance Ltd. | NTM | Non Banking Financial Company (NBFC) | growth | Sep 2026 | +34.1% | +37.3% | 8.6 | 20.8 | -58.5% | fails pat vs sales |
+| [SEAMECLTD](companies/SEAMECLTD.md) — SEAMEC LIMITED | Size | Shipping | turnaround | Sep 2026 | a loss a year ago, a profit now | +104.1% | 12.0 | 28.7 | -58.1% | fails eps each year |
+| [NYKAA](companies/NYKAA.md) — FSN E-Commerce Ventures Ltd. | NTM | E-Retail/ E-Commerce | growth · young | Sep 2026 | +191.7% | +28.1% | 320.7 | 694.9 | -53.8% | fails roe |
+| [JSWSTEEL](companies/JSWSTEEL.md) — JSW Steel Ltd. | NTM | Iron & Steel | cyclical | Sep 2026 | +225.2% | +20.7% | 24.6 | 44.8 | -45.0% | fails eps each year |
+| [PTCIL](companies/PTCIL.md) — PTC Industries Ltd. | NTM | Castings & Forgings | growth · young | Sep 2026 | +83.3% | +79.2% | 264.4 | 456.3 | -42.1% | fails roe |
+| [DIACABS](companies/DIACABS.md) — Diamond Power Infrastructure Ltd. | NTM | Other Electrical Equipment | other | Sep 2026 | +291.3% | +135.6% | 76.5 | 118.9 | -35.6% | fails roe |
+| [GOLDIAM](companies/GOLDIAM.md) — GOLDIAM INTERNATIONAL LTD | Size | Gems, Jewellery And Watches | other | Sep 2026 | +57.7% | +42.0% | 18.7 | 28.7 | -34.9% | fails annual growth |
+| [LUMAXIND](companies/LUMAXIND.md) — LUMAX INDUSTRIES LTD | Size | Auto Components & Equipments | cyclical | Sep 2026 | +45.9% | +33.0% | 23.5 | 35.3 | -33.3% | fails annual growth |
+| [PRICOLLTD](companies/PRICOLLTD.md) — Pricol Ltd. | NTM | Auto Components & Equipments | cyclical | Sep 2026 | +33.1% | +34.7% | 26.7 | 39.0 | -31.6% | fails pat vs sales |
+| [CGCL](companies/CGCL.md) — Capri Global Capital Ltd. | NTM | Non Banking Financial Company (NBFC) | growth | Sep 2026 | +77.6% | +59.2% | 16.3 | 23.3 | -29.9% | fails roe |
+| [FIEMIND](companies/FIEMIND.md) — Fiem Industries Ltd | NTM | Auto Components & Equipments | cyclical | Sep 2026 | +32.0% | +31.0% | 18.8 | 26.6 | -29.4% | fails annual growth |
+| [NDRAUTO](companies/NDRAUTO.md) — NDR AUTO COMPONENTS LTD | Size | Auto Components & Equipments | cyclical | Sep 2026 | +33.3% | +22.0% | 23.8 | 32.7 | -27.3% | fails growth slowing |
+| [AGARWALEYE](companies/AGARWALEYE.md) — Dr. Agarwal's Health Care Ltd. | NTM | Hospital | other | Sep 2026 | +57.3% | +31.3% | 98.7 | 129.4 | -23.7% | fails roe |
+| [CHOLAFIN](companies/CHOLAFIN.md) — Cholamandalam Investment and Finance Company Ltd. | NTM | Non Banking Financial Company (NBFC) | other | Sep 2026 | +38.0% | +23.8% | 24.1 | 31.2 | -22.8% | fails annual growth |
+| [MCX](companies/MCX.md) — Multi Commodity Exchange of India Ltd. | NTM | Exchange and Data Platform | growth | Sep 2026 | +130.4% | +113.9% | 58.3 | 74.6 | -21.8% | fails eps each year |
 | [TINNARUBR](companies/TINNARUBR.md) — TINNA RUBBER AND INFR LTD | Size | Rubber | cyclical | Sep 2026 | +44.9% | +30.8% | 25.1 | 31.3 | -20.0% | fails growth slowing |
-| [MANORAMA](companies/MANORAMA.md) — Manorama Industries Ltd. | NTM | Other Food Products | growth · young | Sep 2026 | +51.4% | +41.2% | 36.6 | 45.6 | -19.9% | fails group |
-| [MCX](companies/MCX.md) — Multi Commodity Exchange of India Ltd. | NTM | Exchange and Data Platform | growth | Sep 2026 | +130.4% | +113.9% | 58.3 | 72.8 | -19.9% | fails eps each year |
-| [RAMRAT](companies/RAMRAT.md) — RAM RATNA WIRES LIMITED | Size | Other Electrical Equipment | growth · young | Sep 2026 | +64.5% | +68.7% | 32.3 | 38.5 | -16.1% | fails pat vs sales |
-| [CARERATING](companies/CARERATING.md) — CARE RATINGS LIMITED | Size | Ratings | growth | Sep 2026 | +26.3% | +20.6% | 25.5 | 30.0 | -14.9% | fails group |
-| [BEPL](companies/BEPL.md) — BHANSALI ENG. POLYMERS LT | Size | Petrochemicals | cyclical | Sep 2026 | +54.0% | +24.0% | 12.5 | 13.3 | -5.9% | fails annual growth |
-| [AJANTPHARM](companies/AJANTPHARM.md) — Ajanta Pharmaceuticals Ltd. | NTM | Pharmaceuticals | other | Sep 2026 | +49.1% | +32.5% | 32.3 | 34.0 | -5.1% | fails annual growth |
-| [PAYTM](companies/PAYTM.md) — One 97 Communications Ltd. | NTM | Financial Technology (Fintech) | turnaround | Sep 2026 | +966.7% | +28.5% | 134.7 | 712.4 | -81.1% | fails excl one offs, roe |
-| … and 81 more | | | | | | | | | | |
+| [AVL](companies/AVL.md) — Aditya Vision Ltd. | NTM | Speciality Retail | other | Sep 2026 | +40.4% | +27.9% | 48.0 | 59.9 | -19.9% | fails annual growth |
+| [MANORAMA](companies/MANORAMA.md) — Manorama Industries Ltd. | NTM | Other Food Products | growth · young | Sep 2026 | +51.4% | +41.2% | 36.6 | 44.1 | -17.0% | fails group |
+| [CARERATING](companies/CARERATING.md) — CARE RATINGS LIMITED | Size | Ratings | growth | Sep 2026 | +26.3% | +20.6% | 25.5 | 30.4 | -16.0% | fails group |
+| [RAMRAT](companies/RAMRAT.md) — RAM RATNA WIRES LIMITED | Size | Other Electrical Equipment | growth · young | Sep 2026 | +64.5% | +68.7% | 32.3 | 38.3 | -15.7% | fails pat vs sales |
+| [BEPL](companies/BEPL.md) — BHANSALI ENG. POLYMERS LT | Size | Petrochemicals | cyclical | Sep 2026 | +54.0% | +24.0% | 12.5 | 13.4 | -6.6% | fails annual growth |
+| [AJANTPHARM](companies/AJANTPHARM.md) — Ajanta Pharmaceuticals Ltd. | NTM | Pharmaceuticals | other | Sep 2026 | +49.1% | +32.5% | 32.3 | 34.1 | -5.4% | fails annual growth |
+| … and 80 more | | | | | | | | | | |
 
-**A low P/E that the earnings explain** (314): "Gillete and Coca-Cola looked attractive buys because [the] P/Es looked more attractive but the earnings at both were showing a material decelartion. So low P/E was justified." A P/E under 25, or lower than a year ago, on a company with a major deceleration of quarterly earnings (one quarter or two) or annual growth dropped to half its earlier rate. The lowest P/Es:
+**A low P/E that the earnings explain** (311): "Gillete and Coca-Cola looked attractive buys because [the] P/Es looked more attractive but the earnings at both were showing a material decelartion. So low P/E was justified." A P/E under 25, or lower than a year ago, on a company with a major deceleration of quarterly earnings (one quarter or two) or annual growth dropped to half its earlier rate. The lowest P/Es:
 
 | Company | Group | Industry | P/E | A year ago | EPS, latest quarter | EPS a year: two years before → latest | Deceleration |
 |---|---|---|---:|---:|---:|---|---|
 | [BCG](companies/BCG.md) — BRIGHTCOM GROUP LIMITED | Size | IT Enabled Services | 1.6 | 2.8 | +13.9% | -28.0% → +35.5% | 1 quarter |
-| [MUKANDLTD](companies/MUKANDLTD.md) — MUKAND LTD. | Size | Iron & Steel Products | 3.1 | 29.3 | -55.9% | -33.6% → +696.4% | 1 quarter |
-| [KIRIINDUS](companies/KIRIINDUS.md) — KIRI INDUSTRIES LIMITED | Size | Dyes And Pigments | 3.9 | 25.6 | -206.1% | +52.1% → +1848.7% | 1 quarter |
-| [BFINVEST](companies/BFINVEST.md) — BF INVESTMENT LIMITED | Size | Holding Company | 4.0 | 18.7 | +16.4% | -7.4% → +26.9% | 1 quarter |
-| [ASHOKA](companies/ASHOKA.md) — Ashoka Buildcon Ltd. | NTM | Civil Construction | 4.8 | 3.1 | -252.2% | +140.7% → +50.5% | 2 quarters |
-| [PNCINFRA](companies/PNCINFRA.md) — PNC Infratech Ltd. | NTM | Civil Construction | 4.8 | 15.3 | -46.8% | +11.3% → +2.0% | 2 quarters |
-| [LICHSGFIN](companies/LICHSGFIN.md) — LIC Housing Finance Ltd. | NTM | Housing Finance Company | 5.6 | 5.3 | +11.7% | +37.2% → +3.0% | annual growth slowing |
-| [PRAKASH](companies/PRAKASH.md) — PRAKASH INDUSTRIES LTD | Size | Iron & Steel | 6.1 | 7.3 | +6.1% | +36.6% → -6.3% | annual growth slowing |
-| [GNFC](companies/GNFC.md) — Gujarat Narmada Valley Fertilizers and Chemicals Ltd. | NTM | Commodity Chemicals | 6.2 | 11.3 | +8.4% | -34.5% → +35.3% | 1 quarter |
+| [MUKANDLTD](companies/MUKANDLTD.md) — MUKAND LTD. | Size | Iron & Steel Products | 3.1 | 29.2 | -55.9% | -33.6% → +696.4% | 1 quarter |
+| [KIRIINDUS](companies/KIRIINDUS.md) — KIRI INDUSTRIES LIMITED | Size | Dyes And Pigments | 3.9 | 27.1 | -206.1% | +52.1% → +1848.7% | 1 quarter |
+| [BFINVEST](companies/BFINVEST.md) — BF INVESTMENT LIMITED | Size | Holding Company | 4.0 | 18.6 | +16.4% | -7.4% → +26.9% | 1 quarter |
+| [ASHOKA](companies/ASHOKA.md) — Ashoka Buildcon Ltd. | NTM | Civil Construction | 4.8 | 3.0 | -252.2% | +140.7% → +50.5% | 2 quarters |
+| [PNCINFRA](companies/PNCINFRA.md) — PNC Infratech Ltd. | NTM | Civil Construction | 4.8 | 15.0 | -46.8% | +11.3% → +2.0% | 2 quarters |
+| [LICHSGFIN](companies/LICHSGFIN.md) — LIC Housing Finance Ltd. | NTM | Housing Finance Company | 5.6 | 5.2 | +11.7% | +37.2% → +3.0% | annual growth slowing |
+| [PRAKASH](companies/PRAKASH.md) — PRAKASH INDUSTRIES LTD | Size | Iron & Steel | 6.1 | 6.7 | +6.1% | +36.6% → -6.3% | annual growth slowing |
+| [GNFC](companies/GNFC.md) — Gujarat Narmada Valley Fertilizers and Chemicals Ltd. | NTM | Commodity Chemicals | 6.2 | 11.5 | +8.4% | -34.5% → +35.3% | 1 quarter |
 | [PATELENG](companies/PATELENG.md) — PATEL ENGINEERING LTD. | Size | Civil Construction | 6.2 | 6.8 | +8.6% | +11.4% → -4.6% | 2 quarters |
 | [CENTRALBK](companies/CENTRALBK.md) — Central Bank of India | NTM | Public Sector Bank | 6.3 | 7.2 | +20.6% | +50.1% → +14.9% | annual growth slowing |
-| [BANKINDIA](companies/BANKINDIA.md) — Bank of India | NTM | Public Sector Bank | 6.4 | 6.4 | +28.4% | +49.8% → +8.0% | annual growth slowing |
+| [BANKINDIA](companies/BANKINDIA.md) — Bank of India | NTM | Public Sector Bank | 6.4 | 6.3 | +28.4% | +49.8% → +8.0% | annual growth slowing |
 | [GICRE](companies/GICRE.md) — General Insurance Corporation of India | NTM | General Insurance | 6.5 | 6.9 | +3.2% | +3.7% → +30.0% | 2 quarters |
-| [J&KBANK](companies/J_KBANK.md) — Jammu & Kashmir Bank Ltd. | NTM | Private Sector Bank | 6.6 | 5.4 | +11.8% | +28.6% → +13.3% | annual growth slowing |
+| [J&KBANK](companies/J_KBANK.md) — Jammu & Kashmir Bank Ltd. | NTM | Private Sector Bank | 6.6 | 5.3 | +11.8% | +28.6% → +13.3% | annual growth slowing |
 | [JPPOWER](companies/JPPOWER.md) — Jaiprakash Power Ventures Ltd. | NTM | Power Generation | 7.3 | 16.8 | -81.5% | +285.7% → -44.5% | annual growth slowing |
-| [UNIONBANK](companies/UNIONBANK.md) — Union Bank of India | NTM | Public Sector Bank | 7.4 | 6.2 | +30.5% | +37.7% → +7.7% | annual growth slowing |
-| [PNB](companies/PNB.md) — Punjab National Bank | NTM | Public Sector Bank | 7.5 | 7.9 | +15.0% | +130.0% → -0.5% | annual growth slowing |
-| [BBTC](companies/BBTC.md) — Bombay Burmah Trading Corporation Ltd. | NTM | Packaged Foods | 7.6 | 11.9 | +2.6% | — → — | 2 quarters |
-| [DBCORP](companies/DBCORP.md) — D.B.CORP LTD | Size | Print Media | 7.7 | 12.7 | -26.5% | +48.0% → -10.5% | annual growth slowing |
+| [UNIONBANK](companies/UNIONBANK.md) — Union Bank of India | NTM | Public Sector Bank | 7.4 | 6.1 | +30.5% | +37.7% → +7.7% | annual growth slowing |
+| [PNB](companies/PNB.md) — Punjab National Bank | NTM | Public Sector Bank | 7.5 | 7.8 | +15.0% | +130.0% → -0.5% | annual growth slowing |
+| [BBTC](companies/BBTC.md) — Bombay Burmah Trading Corporation Ltd. | NTM | Packaged Foods | 7.6 | 11.5 | +2.6% | — → — | 2 quarters |
+| [DBCORP](companies/DBCORP.md) — D.B.CORP LTD | Size | Print Media | 7.7 | 12.5 | -26.5% | +48.0% → -10.5% | annual growth slowing |
 | [ALEMBICLTD](companies/ALEMBICLTD.md) — ALEMBIC LIMITED | Size | Residential, Commercial Projects | 7.8 | 7.8 | +26.8% | +27.7% → +2.1% | annual growth slowing |
-| [NATIONALUM](companies/NATIONALUM.md) — National Aluminium Co. Ltd. | NTM | Aluminium | 8.0 | 7.9 | +28.2% | +91.6% → +10.0% | annual growth slowing |
-| [GKENERGY](companies/GKENERGY.md) — GK ENERGY LIMITED | Size | Civil Construction | 8.1 | 16.7 | +6.1% | +263.7% → +31.6% | 1 quarter |
-| [SAMHI](companies/SAMHI.md) — Samhi Hotels Ltd. | NTM | Hotels & Resorts | 8.1 | 29.4 | -63.9% | — → — | 2 quarters |
-| [PFS](companies/PFS.md) — PTC INDIA FIN SERV LTD | Size | Non Banking Financial Company (NBFC) | 8.5 | 6.1 | -49.6% | +11.1% → +47.0% | 2 quarters |
-| [INDIAGLYCO](companies/INDIAGLYCO.md) — India Glycols Ltd. | NTM | Breweries & Distilleries | 8.6 | 5.2 | -66.3% | +35.9% → +17.3% | annual growth slowing |
-| [RAMCOIND](companies/RAMCOIND.md) — RAMCO INDUSTRIES LIMITED | Size | Other Construction Materials | 8.6 | 11.9 | +23.8% | +20.8% → +69.2% | 1 quarter |
-| [VAIBHAVGBL](companies/VAIBHAVGBL.md) — Vaibhav Global Ltd. | NTM | Gems, Jewellery And Watches | 8.7 | 21.7 | -12.6% | +20.4% → +72.8% | 1 quarter |
-| [PTC](companies/PTC.md) — PTC India Ltd. | NTM | Power Trading | 8.7 | 7.1 | -24.9% | +42.1% → -32.7% | annual growth slowing |
+| [NATIONALUM](companies/NATIONALUM.md) — National Aluminium Co. Ltd. | NTM | Aluminium | 8.0 | 8.1 | +28.2% | +91.6% → +10.0% | annual growth slowing |
+| [GKENERGY](companies/GKENERGY.md) — GK ENERGY LIMITED | Size | Civil Construction | 8.1 | 15.0 | +6.1% | +263.7% → +31.6% | 1 quarter |
+| [SAMHI](companies/SAMHI.md) — Samhi Hotels Ltd. | NTM | Hotels & Resorts | 8.1 | 30.1 | -63.9% | — → — | 2 quarters |
+| [PFS](companies/PFS.md) — PTC INDIA FIN SERV LTD | Size | Non Banking Financial Company (NBFC) | 8.5 | 5.9 | -49.6% | +11.1% → +47.0% | 2 quarters |
+| [INDIAGLYCO](companies/INDIAGLYCO.md) — India Glycols Ltd. | NTM | Breweries & Distilleries | 8.6 | 4.9 | -66.3% | +35.9% → +17.3% | annual growth slowing |
+| [RAMCOIND](companies/RAMCOIND.md) — RAMCO INDUSTRIES LIMITED | Size | Other Construction Materials | 8.6 | 11.2 | +23.8% | +20.8% → +69.2% | 1 quarter |
+| [VAIBHAVGBL](companies/VAIBHAVGBL.md) — Vaibhav Global Ltd. | NTM | Gems, Jewellery And Watches | 8.7 | 20.8 | -12.6% | +20.4% → +72.8% | 1 quarter |
+| [PTC](companies/PTC.md) — PTC India Ltd. | NTM | Power Trading | 8.7 | 7.0 | -24.9% | +42.1% → -32.7% | annual growth slowing |
 | [JSFB](companies/JSFB.md) — Jana Small Finance Bank Ltd. | NTM | Other Bank | 8.7 | 11.2 | +125.8% | +32.0% → -35.1% | annual growth slowing |
 | [HINDALCO](companies/HINDALCO.md) — Hindalco Industries Ltd. | NTM | Aluminium | 8.9 | 10.3 | +58.9% | +25.9% → -16.3% | annual growth slowing |
-| … and 284 more | | | | | | | |
+| … and 281 more | | | | | | | |
 
 **The lowest P/E of each industry group** (110 industries with 3+ companies that have a P/E): "Another wrong use of P/E ratio is for buying the stock in an industry group with the lowest p/E. The difference is because of a reason." Of these 110 companies, 1 qualify; they fail a median of 5 core rules. The largest industries:
 

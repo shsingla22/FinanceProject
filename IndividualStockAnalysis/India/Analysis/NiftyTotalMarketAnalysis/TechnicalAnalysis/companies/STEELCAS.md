@@ -8,7 +8,47 @@
 
 **Together:** a qualifying base on top of base (breakout 2026-04-08); the latest quarter is not strong. Price ahead of the earnings.
 
+**Rating: B 63** — earnings C 43, chart A 83 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/STEELCAS.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — C 43
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **33** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹2.34 against ₹2.29 in Sep 2025 — +2.2% | 5 |
+|  | … with exceptional items taken out | profit without exceptional items ₹24 cr against ₹23 cr, per share +2.2% (no exceptional items in either quarter) | 5 |
+|  | Sales | Sep 2026: sales ₹138 cr against ₹107 cr — +29.0% | 83 |
+| **Quality of the earnings** (15%) — **44** | Operating profit | Sep 2026: operating profit ₹34 cr against ₹30 cr — +13.3%; other income ₹2 cr of a profit before tax of ₹32 cr | 81 |
+|  | Operating margin | Sep 2026: operating margin 24% against 28% a year earlier — deteriorating | 15 |
+|  | Profit against sales | Sep 2026: PAT +4.3% against sales +29.0% (PAT margin 17.4% against 21.5%) | 0 |
+|  | Dilution | shares (profit ÷ EPS) 10.1 crore against 10.1 crore a year earlier: -0.1%; EPS +2.2% | 100 |
+| **Trend of quarterly growth** (15%) — **0** | The last three quarters at 25%+ | 0 of 3 | 0 |
+|  | Acceleration and deceleration | two quarters of major deceleration | 0 |
+| **Annual record** (25%) — **54** | EPS higher in each of the last 3 years | 2 of 3 years | 55 |
+|  | EPS growth a year over 3 years | EPS compounded +7.2% a year over 3 years (Mar 2023 ₹6.97 → Mar 2026 ₹8.58) | 19 |
+|  | Growth against its earlier rate | EPS +1.1% a year from Mar 2023 to Mar 2025, then +20.3% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from | 100 |
+|  | Stability | log EPS deviates 0.040 on average from its trend (trend +6.0% a year) | 100 |
+| **Return on equity** (10%) — **83** | Return on equity | 24.1% (Mar 2026: profit ₹87 cr on average equity ₹360 cr) | 83 |
+| **Industry group** (5%) — **88** | Other strong companies in the industry | industry Castings & Forgings: 2 other companies strong now — PTCIL (+83.3%), HAPPYFORGE (+32.6%) | 88 |
+
+### Chart — A 83
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **100** | The pattern's core rules, and whether its breakout holds | Base on top of base, breakout 2026-04-08: passes every core rule; the last close +38.1% from the pivot | 100 |
+| **Price trend** (20%) — **86** | Against the 30-week average, and the 52-week high | uptrend; 11.8% below the 52-week high | 86 |
+| **Relative strength** (25%) — **68** | The RS line against the Nifty 500 over 26 weeks | +14.7% | 79 |
+|  | The RS line against its 52-week high | 13.0% below it | 52 |
+| **Volume** (20%) — **70** | The last 3 weeks against the 10 before | 0.24x, the price -4.9%: selling drying up — lighter volume as the price falls | 65 |
+|  | Volume on up days against down days, 50 sessions | 1.42x | 71 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 1 up, 0 down | 75 |
 
 ## The connections
 
@@ -82,7 +122,7 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---:|---:|---:|---:|---:|---:|
 | ₹351.80 | ₹399.00 | ₹176.02 | 11.8% | ₹356.46 | ₹330.98 |
 
-**Volume.** Normal volume (the average of the last 50 sessions) is 127,945 shares a day. The last 10 sessions averaged 0.24x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.42x the volume of the down days (more on the way up). In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-09-25) against 0 such down weeks — accumulation. Inside the base on top of base (forming) — dry-up near the low: the quietest week near the low (2026-10-30) traded 41.8% of the base's average weekly volume; accumulation: 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-09-25); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 0.24x the average day of the 10 weeks before them — lighter — week by week 0.25x → 0.23x → 0.22x (falling), while the price went -4.9%: **selling drying up — lighter volume as the price falls**. Normal volume (the average of the last 50 sessions) is 127,945 shares a day. The last 10 sessions averaged 0.24x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.42x the volume of the down days (more on the way up). In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-09-25) against 0 such down weeks — accumulation. Inside the base on top of base (forming) — dry-up near the low: the quietest week near the low (2026-10-30) traded 41.8% of the base's average weekly volume; accumulation: 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-09-25); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
 **What a breakout will take.** A close above the pivot ₹399.00 — 13.4% above the last close ₹351.80 — on at least 179,123 shares — 40% above today's normal volume of 127,945 (a major breakout: 200%+ above, 383,835+). Even then the base on top of base would not qualify as it stands: it fails on top, rs in base. The Nifty 500 is in an uptrend today.
 
@@ -127,7 +167,7 @@ Industry: Castings & Forgings (Industrial Products).
 
 **Annual growth against its earlier rate:** EPS +1.1% a year from Mar 2023 to Mar 2025, then +20.3% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 39.1** — the close of 2026-12-08 (₹351.80) ÷ the EPS of the four quarters to Sep 2026 (₹9.00); in the range at which most of the biggest winners began; a year ago 24.2. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 39.1** — the close of 2026-12-08 (₹351.80) ÷ the EPS of the four quarters to Sep 2026 (₹9.00); in the range at which most of the biggest winners began; a year ago 24.3. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 
@@ -158,7 +198,7 @@ Industry: Castings & Forgings (Industrial Products).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹2.34 against ₹2.29 in Sep 2025 — +2.2% | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +2.2% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -13.6%; Jun 2026 +19.4%; Sep 2026 +2.2% | ❌ **fail** |

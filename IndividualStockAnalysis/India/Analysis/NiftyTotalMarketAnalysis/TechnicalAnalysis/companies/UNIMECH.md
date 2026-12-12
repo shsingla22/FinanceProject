@@ -8,7 +8,47 @@
 
 **Together:** a pattern, but none that passes its core rules; the latest quarter is strong, but the earnings fail more than one core rule. Price and earnings both rising.
 
+**Rating: A 78** — earnings A 79, chart A 76 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/UNIMECH.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — A 79
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **100** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹6.24 against ₹3.08 in Sep 2025 — +102.6% | 100 |
+|  | … with exceptional items taken out | profit without exceptional items ₹32 cr against ₹16 cr, per share +102.6% (no exceptional items in either quarter) | 100 |
+|  | Sales | Sep 2026: sales ₹123 cr against ₹62 cr — +98.4% | 100 |
+| **Quality of the earnings** (15%) — **92** | Operating profit | Sep 2026: operating profit ₹49 cr against ₹19 cr — +157.9%; other income ₹7 cr of a profit before tax of ₹45 cr | 100 |
+|  | Operating margin | Sep 2026: operating margin 40% against 30% a year earlier | 100 |
+|  | Profit against sales | Sep 2026: PAT +100.0% against sales +98.4% (PAT margin 26.0% against 25.8%) | 72 |
+|  | Dilution | the share count cannot be read closely enough (a quarterly profit under ₹20 crore, or a loss) | — |
+| **Trend of quarterly growth** (15%) — **88** | The last three quarters at 25%+ | 2 of 3 | 67 |
+|  | Acceleration and deceleration | sales and earnings both accelerating for 3 quarters | 100 |
+| **Annual record** (25%) — **56** | EPS higher in each of the last 3 years | 2 of 3 years | 55 |
+|  | EPS growth a year over 3 years | EPS compounded +37.6% a year over 3 years (Mar 2023 ₹4.78 → Mar 2026 ₹12.44) | 87 |
+|  | Growth against its earlier rate | EPS +85.3% a year from Mar 2023 to Mar 2025, then -24.2% in Mar 2026 — half the earlier rate or less, and under 25% | 0 |
+|  | Stability | log EPS deviates 0.303 on average from its trend (trend +37.3% a year) | 32 |
+| **Return on equity** (10%) — **34** | Return on equity | 9.0% (Mar 2026: profit ₹63 cr on average equity ₹702 cr) | 34 |
+| **Industry group** (5%) — **100** | Other strong companies in the industry | industry Aerospace & Defense: 10 other companies strong now — IDEAFORGE (turnaround), SIGMAADV (+293.0%), MIDHANI (+115.9%), ASTRAMICRO (+113.5%), AXISCADES (+103.7%) | 100 |
+
+### Chart — A 76
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **59** | The pattern's core rules, and whether its breakout holds | Base on top of base, forming: passes 10 of 13 core rules | 59 |
+| **Price trend** (20%) — **95** | Against the 30-week average, and the 52-week high | uptrend; 4.5% below the 52-week high | 95 |
+| **Relative strength** (25%) — **99** | The RS line against the Nifty 500 over 26 weeks | +55.2% | 100 |
+|  | The RS line against its 52-week high | 2.5% below it | 98 |
+| **Volume** (20%) — **60** | The last 3 weeks against the 10 before | 0.53x, the price +8.5%: rising on lighter volume | 40 |
+|  | Volume on up days against down days, 50 sessions | 1.45x | 73 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 1 up, 0 down | 75 |
 
 ## The connections
 
@@ -76,7 +116,7 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---:|---:|---:|---:|---:|---:|
 | ₹1,934.20 | ₹2,025.60 | ₹695.00 | 4.5% | ₹1,788.08 | ₹1,484.30 |
 
-**Volume.** Normal volume (the average of the last 50 sessions) is 221,852 shares a day. The last 10 sessions averaged 0.53x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.45x the volume of the down days (more on the way up). In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-09-25) against 0 such down weeks — accumulation. Inside the base on top of base (forming) — dry-up near the low: the quietest week near the low (2026-11-27) traded 71.6% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 0.53x the average day of the 10 weeks before them — lighter — week by week 0.48x → 0.53x → 0.60x (rising), while the price went +8.5%: **rising on lighter volume**. Normal volume (the average of the last 50 sessions) is 221,852 shares a day. The last 10 sessions averaged 0.53x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.45x the volume of the down days (more on the way up). In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-09-25) against 0 such down weeks — accumulation. Inside the base on top of base (forming) — dry-up near the low: the quietest week near the low (2026-11-27) traded 71.6% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
 **What a breakout will take.** A close above the pivot ₹2,025.60 — 4.7% above the last close ₹1,934.20 (within 5% of the pivot) — on at least 310,594 shares — 40% above today's normal volume of 221,852 (a major breakout: 200%+ above, 665,556+). Even then the base on top of base would not qualify as it stands: it fails second length, market new lows, consolidation. The Nifty 500 is in an uptrend today.
 
@@ -149,7 +189,7 @@ Industry: Aerospace & Defense (Aerospace & Defense).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹6.24 against ₹3.08 in Sep 2025 — +102.6% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +102.6% — over 70%, like three of four of the best performers | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -10.6%; Jun 2026 +45.7%; Sep 2026 +102.6% | ❌ **fail** |

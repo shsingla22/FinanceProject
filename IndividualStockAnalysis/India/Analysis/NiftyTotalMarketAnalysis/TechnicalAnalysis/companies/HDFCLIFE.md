@@ -8,7 +8,47 @@
 
 **Together:** a pattern, but none that passes its core rules; the latest quarter is not strong. Neither rising.
 
+**Rating: C 44** — earnings B 56, chart D 33 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/HDFCLIFE.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — B 56
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **46** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹2.40 against ₹2.08 in Sep 2025 — +15.4% | 37 |
+|  | … with exceptional items taken out | profit without exceptional items ₹522 cr against ₹448 cr, per share +15.4% (no exceptional items in either quarter) | 37 |
+|  | Sales | Sep 2026: sales ₹24,437 cr against ₹20,651 cr — +18.3% | 64 |
+| **Quality of the earnings** (15%) — **74** | Operating profit | Sep 2026: operating profit ₹332 cr against ₹315 cr — +5.4%; other income ₹247 cr of a profit before tax of ₹579 cr | 69 |
+|  | Operating margin | Sep 2026: operating margin 1% against 2% a year earlier | 74 |
+|  | Profit against sales | Sep 2026: PAT +16.5% against sales +18.3% (PAT margin 2.1% against 2.2%) | 64 |
+|  | Dilution | shares (profit ÷ EPS) 217.5 crore against 215.4 crore a year earlier: +1.0%; EPS +15.4% | 100 |
+| **Trend of quarterly growth** (15%) — **55** | The last three quarters at 25%+ | 0 of 3 | 0 |
+|  | Acceleration and deceleration | accelerating | 85 |
+| **Annual record** (25%) — **72** | EPS higher in each of the last 3 years | 3 of 3 years | 100 |
+|  | EPS growth a year over 3 years | EPS compounded +11.6% a year over 3 years (Mar 2023 ₹6.37 → Mar 2026 ₹8.86) | 30 |
+|  | Growth against its earlier rate | EPS +14.9% a year from Mar 2023 to Mar 2025, then +5.4% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from | 100 |
+|  | Stability | log EPS deviates 0.022 on average from its trend (trend +11.9% a year) | 100 |
+| **Return on equity** (10%) — **43** | Return on equity | 11.3% (Mar 2026: profit ₹1,912 cr on average equity ₹16,952 cr) | 43 |
+| **Industry group** (5%) — **0** | Other strong companies in the industry | industry Life Insurance: 0 other companies strong now | 0 |
+
+### Chart — D 33
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **21** | The pattern's core rules, and whether its breakout holds | Base on top of base, forming: passes 6 of 13 core rules | 21 |
+| **Price trend** (20%) — **40** | Against the 30-week average, and the 52-week high | sideways; 25.5% below the 52-week high | 40 |
+| **Relative strength** (25%) — **27** | The RS line against the Nifty 500 over 26 weeks | -2.4% | 45 |
+|  | The RS line against its 52-week high | 25.9% below it | 0 |
+| **Volume** (20%) — **53** | The last 3 weeks against the 10 before | 0.86x, the price -1.0%: volume about the same as before | 50 |
+|  | Volume on up days against down days, 50 sessions | 1.69x | 85 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 1 down | 25 |
 
 ## The connections
 
@@ -72,7 +112,7 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---:|---:|---:|---:|---:|---:|
 | ₹582.70 | ₹782.20 | ₹508.05 | 25.5% | ₹564.82 | ₹561.38 |
 
-**Volume.** Normal volume (the average of the last 50 sessions) is 3,249,665 shares a day. The last 10 sessions averaged 0.88x the 50 before them — about the same. Over those 50 sessions the up days traded 1.69x the volume of the down days (more on the way up). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 1 such down week (2026-09-25) — distribution. Inside the base on top of base (forming) — dry-up near the low: the quietest week near the low (2026-12-08) traded 27.9% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 0.86x the average day of the 10 weeks before them — about the same — week by week 1.22x → 0.73x → 0.48x (falling), while the price went -1.0%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 3,249,665 shares a day. The last 10 sessions averaged 0.88x the 50 before them — about the same. Over those 50 sessions the up days traded 1.69x the volume of the down days (more on the way up). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 1 such down week (2026-09-25) — distribution. Inside the base on top of base (forming) — dry-up near the low: the quietest week near the low (2026-12-08) traded 27.9% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
 **What a breakout will take.** A close above the pivot ₹609.75 — 4.6% above the last close ₹582.70 (within 5% of the pivot) — on at least 4,549,531 shares — 40% above today's normal volume of 3,249,665 (a major breakout: 200%+ above, 9,748,995+). Even then the base on top of base would not qualify as it stands: it fails clear uptrend, prior uptrend, second length, market new lows, consolidation, rs recovery, rs outperform. The Nifty 500 is in an uptrend today.
 
@@ -113,7 +153,7 @@ Industry: Life Insurance (Insurance).
 
 **Annual growth against its earlier rate:** EPS +14.9% a year from Mar 2023 to Mar 2025, then +5.4% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 61.6** — the close of 2026-12-08 (₹582.70) ÷ the EPS of the four quarters to Sep 2026 (₹9.46); in the range the winners' P/Es expanded to; a year ago 88.2. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 61.6** — the close of 2026-12-08 (₹582.70) ÷ the EPS of the four quarters to Sep 2026 (₹9.46); in the range the winners' P/Es expanded to; a year ago 86.9. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 
@@ -144,7 +184,7 @@ Industry: Life Insurance (Insurance).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹2.40 against ₹2.08 in Sep 2025 — +15.4% | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +15.4% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +4.5%; Jun 2026 +10.6%; Sep 2026 +15.4% | ❌ **fail** |

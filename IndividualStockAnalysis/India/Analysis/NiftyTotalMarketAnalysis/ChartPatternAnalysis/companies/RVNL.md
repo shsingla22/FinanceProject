@@ -10,6 +10,19 @@
 
 **Listed on NSE** on 2019-04-11 (7.7 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings).
 
+## Volume — the last 3 weeks against the weeks before
+
+The last 3 weeks traded 1.04x the average day of the 10 weeks before them — about the same — week by week 1.60x → 0.81x → 0.49x (falling), while the price went -1.6%: **volume about the same as before**.
+
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (6,621,781 shares):
+
+| Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
+|---|---:|---:|---:|---:|
+| 2026-11-27 | 4 | 10,595,088 | 1.60x | -0.2% |
+| 2026-12-04 | 5 | 5,376,784 | 0.81x | -2.5% |
+| 2026-12-08 (in progress) | 2 | 3,253,105 | 0.49x | +1.0% |
+| **The 3 weeks** | 11 | 6,888,226 | **1.04x** | **-1.6%** |
+
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |

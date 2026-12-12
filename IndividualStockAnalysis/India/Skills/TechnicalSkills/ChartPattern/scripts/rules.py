@@ -149,6 +149,53 @@ def accumulation(b: Bars, start_i: int, end_i: int) -> Check:
     return Check("accumulation", "General", rule, measured, len(acc) >= 1 and len(acc) > len(dist), False, float(len(acc) - len(dist)))
 
 
+def recent_volume(b: Bars) -> dict | None:
+    """The volume of the last three weeks against the ten weeks before them, and how it is moving. Each week — the one
+    in progress included — is taken as its average volume a day, so that a short or unfinished week compares fairly
+    with the average day of the earlier weeks. With each week's price change: "big volume increases … signal
+    accumulation — high volume with price advancing"; heavy volume with the price falling is selling. None with under
+    13 weeks of prices."""
+    n, base, k1 = K.RECENT_VOL_WEEKS, K.RECENT_VOL_BASE_WEEKS, int(b.wk[-1])
+    first = k1 - n + 1
+    if first < base:
+        return None
+    days = lambda k: int(b.w_last[k] - b.w_first[k] + 1)                              # noqa: E731
+    before = float(b.w_v[first - base:first].sum()) / sum(days(k) for k in range(first - base, first))
+    if not before:
+        return None
+    weeks = [{"week": b.w_dates[k], "sessions": days(k), "daily": float(b.w_v[k]) / days(k), "vs_before": float(b.w_v[k]) / days(k) / before,
+              "price": float(b.w_c[k] / b.w_c[k - 1] - 1)} for k in range(first, k1 + 1)]
+    ratio = float(b.w_v[first:k1 + 1].sum()) / sum(w["sessions"] for w in weeks) / before
+    price = float(b.w_c[k1] / b.w_c[first - 1] - 1)
+    xs = [w["vs_before"] for w in weeks]
+    path = "rising" if all(y > x for x, y in zip(xs, xs[1:])) else "falling" if all(y < x for x, y in zip(xs, xs[1:])) else "mixed"
+    level = "heavier" if ratio >= K.RECENT_VOL_HEAVY else "lighter" if ratio <= K.DRYUP_RATIO else "about the same"
+    move = "up" if price > K.RECENT_PRICE_FLAT else "down" if price < -K.RECENT_PRICE_FLAT else "flat"
+    reading = {("heavier", "up"): "buying — heavier volume as the price rises",
+               ("heavier", "down"): "selling — heavier volume as the price falls",
+               ("heavier", "flat"): "heavier volume with the price flat",
+               ("lighter", "down"): "selling drying up — lighter volume as the price falls",
+               ("lighter", "up"): "rising on lighter volume",
+               ("lighter", "flat"): "quiet — lighter volume with the price flat"}.get((level, move), "volume about the same as before")
+    return {"weeks": weeks, "before_daily": before, "vs_before": ratio, "price": price, "path": path, "level": level, "move": move,
+            "reading": reading}
+
+
+def recent_volume_words(v: dict | None) -> str:
+    """The last three weeks' volume in a sentence."""
+    if not v:
+        return "Too little history: under 13 weeks of prices."
+    n = len(v["weeks"])
+    return (f"The last {n} weeks traded {v['vs_before']:.2f}x the average day of the {K.RECENT_VOL_BASE_WEEKS} weeks before them — {v['level']} — "
+            f"week by week {' → '.join(format(w['vs_before'], '.2f') + 'x' for w in v['weeks'])} ({v['path']}), while the price went "
+            f"{pct(v['price'], True)}: **{v['reading']}**.")
+
+
+def recent_volume_cell(v: dict | None) -> str:
+    """The same in a table cell: the three weeks together, then week by week."""
+    return "—" if not v else f"{v['vs_before']:.2f}x ({' → '.join(format(w['vs_before'], '.2f') for w in v['weeks'])})"
+
+
 def today(b: Bars) -> list[Check]:
     """The general rules as they stand on the last day, for a company with no
     base in the year: the rise into its latest high, its last weeks'

@@ -8,7 +8,47 @@
 
 **Together:** a base on top of base (breakout 2026-04-28) one core rule short — it fails prior uptrend; the latest quarter is strong, but the earnings fail more than one core rule. Earnings ahead of the price.
 
+**Rating: C 50** — earnings B+ 74, chart D 25 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/ONGC.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — B+ 74
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **86** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹13.31 against ₹8.57 in Sep 2025 — +55.3% | 90 |
+|  | … with exceptional items taken out | profit without exceptional items ₹16,825 cr against ₹10,785 cr, per share +56.1% (exceptional items after tax ₹-81 cr in Sep 2026, ₹-0 cr in Sep 2025) | 91 |
+|  | Sales | Sep 2026: sales ₹198,263 cr against ₹157,914 cr — +25.6% | 78 |
+| **Quality of the earnings** (15%) — **98** | Operating profit | Sep 2026: operating profit ₹37,130 cr against ₹26,430 cr — +40.5%; other income ₹5,094 cr of a profit before tax of ₹27,082 cr | 100 |
+|  | Operating margin | Sep 2026: operating margin 19% against 17% a year earlier | 92 |
+|  | Profit against sales | Sep 2026: PAT +46.9% against sales +25.6% (PAT margin 9.3% against 8.0%) | 100 |
+|  | Dilution | shares (profit ÷ EPS) 1,258.0 crore against 1,258.5 crore a year earlier: -0.0%; EPS +55.3% | 100 |
+| **Trend of quarterly growth** (15%) — **79** | The last three quarters at 25%+ | 2 of 3 | 67 |
+|  | Acceleration and deceleration | accelerating | 85 |
+| **Annual record** (25%) — **52** | EPS higher in each of the last 3 years | 2 of 3 years | 55 |
+|  | EPS growth a year over 3 years | EPS compounded +5.3% a year over 3 years (Mar 2023 ₹28.17 → Mar 2026 ₹32.93) | 14 |
+|  | Growth against its earlier rate | EPS +1.1% a year from Mar 2023 to Mar 2025, then +14.3% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from | 100 |
+|  | Stability | log EPS deviates 0.107 on average from its trend (trend +1.7% a year) | 98 |
+| **Return on equity** (10%) — **44** | Return on equity | 11.6% (Mar 2026: profit ₹41,424 cr on average equity ₹357,604 cr) | 44 |
+| **Industry group** (5%) — **88** | Other strong companies in the industry | industry Oil Exploration & Production: 2 other companies strong now — ANTELOPUS (+383.3%), OIL (+61.7%) | 88 |
+
+### Chart — D 25
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **34** | The pattern's core rules, and whether its breakout holds | Base on top of base, breakout 2026-04-28: passes 13 of 14 core rules; the last close -23.2% from the pivot — back under it | 34 |
+| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 26.8% below the 52-week high | 10 |
+| **Relative strength** (25%) — **12** | The RS line against the Nifty 500 over 26 weeks | -15.0% | 20 |
+|  | The RS line against its 52-week high | 32.5% below it | 0 |
+| **Volume** (20%) — **42** | The last 3 weeks against the 10 before | 1.03x, the price +0.7%: volume about the same as before | 50 |
+|  | Volume on up days against down days, 50 sessions | 0.73x | 23 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 1 up, 1 down | 50 |
 
 ## The connections
 
@@ -76,7 +116,7 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---:|---:|---:|---:|---:|---:|
 | ₹225.00 | ₹307.50 | ₹218.53 | 26.8% | ₹225.09 | ₹237.33 |
 
-**Volume.** Normal volume (the average of the last 50 sessions) is 12,448,772 shares a day. The last 10 sessions averaged 1.00x the 50 before them — about the same. Over those 50 sessions the up days traded 0.73x the volume of the down days (more on the way down). In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-11-08) against 1 such down week (2026-11-13) — neither buying nor selling stands out. Inside the flat base (forming) — dry-up near the low: the quietest week near the low (2026-12-08) traded 34.2% of the base's average weekly volume; accumulation: 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-11-08); 1 such down week(s) (2026-11-13); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 1.03x the average day of the 10 weeks before them — about the same — week by week 1.12x → 1.05x → 0.81x (falling), while the price went +0.7%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 12,448,772 shares a day. The last 10 sessions averaged 1.00x the 50 before them — about the same. Over those 50 sessions the up days traded 0.73x the volume of the down days (more on the way down). In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-11-08) against 1 such down week (2026-11-13) — neither buying nor selling stands out. Inside the flat base (forming) — dry-up near the low: the quietest week near the low (2026-12-08) traded 34.2% of the base's average weekly volume; accumulation: 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-11-08); 1 such down week(s) (2026-11-13); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
 **What a breakout will take.** A close above the pivot ₹254.20 — 13.0% above the last close ₹225.00 — on at least 17,428,282 shares — 40% above today's normal volume of 12,448,772 (a major breakout: 200%+ above, 37,346,316+). Even then the flat base would not qualify as it stands: it fails clear uptrend, prior uptrend, rs recovery, rs outperform. The Nifty 500 is in an uptrend today.
 
@@ -156,7 +196,7 @@ Industry: Oil Exploration & Production (Oil).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹13.31 against ₹8.57 in Sep 2025 — +55.3% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +55.3% | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +45.5%; Jun 2026 +21.4%; Sep 2026 +55.3% | ❌ **fail** |

@@ -1,6 +1,6 @@
 # VOGL — VEDANTA OIL AND GAS LTD
 
-*Earnings-growth skill · results to Sep 2026 (consolidated figures) · as of 2026-12-11*
+*Earnings-growth skill · results to Sep 2026 (consolidated figures) · as of 2026-12-12*
 
 **Sep 2026: EPS a loss a year ago, a profit now, sales +6.2% on the same quarter a year earlier; EPS — a year over 3 years; return on equity —.** Does not qualify — fails sales growth, roe.
 
@@ -41,7 +41,7 @@ Core rules must all pass for the company to qualify; the others strengthen it. W
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹1.91 against ₹-0.23 in Sep 2025 — a loss a year ago, a profit now | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: a loss a year ago, a profit now | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. | only 2 quarter(s) with a year-earlier quarter | — n/a |

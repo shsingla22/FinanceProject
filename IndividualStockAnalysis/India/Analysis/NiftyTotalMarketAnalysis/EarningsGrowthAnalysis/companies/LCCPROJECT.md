@@ -1,6 +1,6 @@
 # LCCPROJECT — LCC PROJECTS LIMITED
 
-*Earnings-growth skill · results to Jun 2026 (consolidated figures) · as of 2026-12-11*
+*Earnings-growth skill · results to Jun 2026 (consolidated figures) · as of 2026-12-12*
 
 **Jun 2026: EPS -17.3%, sales -15.1% on the same quarter a year earlier; EPS +59.2% a year over 3 years; return on equity 37.3%.** Does not qualify — fails eps latest, excl one offs, operations, pat vs sales, sales growth.
 
@@ -44,7 +44,7 @@ Core rules must all pass for the company to qualify; the others strengthen it. W
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Jun 2026, ended 164 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Jun 2026, ended 165 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Jun 2026: EPS ₹2.34 against ₹2.83 in Jun 2025 — -17.3% | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Jun 2026: -17.3% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. | only 1 quarter(s) with a year-earlier quarter | — n/a |

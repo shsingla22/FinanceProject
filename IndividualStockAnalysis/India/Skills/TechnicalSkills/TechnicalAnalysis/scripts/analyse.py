@@ -29,11 +29,14 @@ import multiprocessing as mp
 import sys
 from pathlib import Path
 
+import numpy as np
+
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
 import connect as CN                    # noqa: E402
 import cycles as CY                     # noqa: E402
+import rating as RT                     # noqa: E402
 import focus as FO                      # noqa: E402
 import results as RS                    # noqa: E402
 import settings as T                    # noqa: E402
@@ -171,9 +174,18 @@ def company_page(rec: dict, b, c, e: dict, judged: list, main, tl: list, views: 
         A += [f"**Chart:** {main.name}: {main.status}. {tag[0].upper() + tag[1:]}.", ""]
     with EG:
         A += ["**Earnings:** " + EG.S.headline(e).replace("**", "", 2), ""]
-    A += [together_line(rec), ""]
+    A += [together_line(rec), "", RT.line(rec), ""]
     if charts and b is not None:
         A += [f"![price, patterns and earnings on one time axis](../charts/{fname(sym)}.png)", ""]
+    x = rec["rating"]
+    A += ["## The rating, part by part", "",
+          "Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is "
+          "scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), "
+          "the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.", "",
+          f"### Earnings — {RT.short(x['earnings'])}" + (" (halved: the results are out of date)" if x["earnings"] and x["earnings"]["stale"] else ""), ""
+          ] + RT.table(x["earnings"]) + ["", f"### Chart — {RT.short(x['chart'])}", "",
+          "The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has "
+          "fallen back under its pivot.", ""] + RT.table(x["chart"]) + [""]
     A += ["## The connections", ""]
     if b is None:
         A += ["Too little price history for a chart: the earnings alone are judged below.", ""]
@@ -232,7 +244,7 @@ def run_one(job: tuple) -> dict:
     m, as_of, since, out_dir, charts = job
     sym = m["symbol"]
     c, e = _EARN[sym]
-    b, judged, main, pdicts, snap, lst, bnc, rs26 = None, [], None, [], None, None, None, None
+    b, judged, main, pdicts, snap, lst, bnc, rs26, rs_low, vol3 = None, [], None, [], None, None, None, None, None, None
     with CP:
         b = CP.D.load(sym, as_of)
         if b is not None:
@@ -244,10 +256,16 @@ def run_one(job: tuple) -> dict:
             rs = CP.OV.rs_weekly(b, CP.S._MKT)
             if rs is not None and len(rs) > 26 and rs[-27] and rs[-27] == rs[-27] and rs[-1] == rs[-1]:
                 rs26 = float(rs[-1] / rs[-27] - 1)
+                rs_low = float(1 - rs[-1] / np.nanmax(rs[max(0, len(rs) - 52):]))       # the RS line below its 52-week high
+            vol3 = CP.R.recent_volume(b)
     with EG:
         tl = RS.timeline(c, b, _INDEX, RS.announced().get(sym), as_of)
         views = [RS.view(c, k) for k in range(len(tl) + 1)]
         due = RS.next_due(c, tl, as_of)
+        gs = EG.R.eps_growths(c)[-EG.K.RECENT_QUARTERS:]
+        last3 = [(k == EG.R.GROWTH and g >= EG.K.EPS_MIN_GROWTH) or k == EG.R.TURNAROUND for _, g, k in gs]
+        ys = EG.R.annual_eps(c)
+        years_up = sum(1 for x, y in zip(ys, ys[1:]) if y[1] > x[1]) if len(ys) == EG.K.ANNUAL_YEARS + 1 else None
     last = len(b) - 1 if b is not None else -1
     today = views[RS.known(tl, last)] if b is not None else views[-1]
     for p, d in zip(judged, pdicts):
@@ -267,9 +285,11 @@ def run_one(job: tuple) -> dict:
            "trend": trend, "alignment": CN.alignment(trend, None if not e["latest"] else bool(e["_strong"])), "rs_26w": rs26,
            "snapshot": snap, "listing": lst, "bounce": bnc, "patterns": pdicts, "main": None if main is None else judged.index(main),
            "earnings": {k: e[k] for k in E_KEYS}, "volume": volume,
+           "recent_volume": vol3, "rs_below_high": rs_low,
            "since_market_low": CN.since_low(b, (_CYCLE or {}).get("last_fall")) if b is not None else None,
            "earnings_checks": [{k: x[k] for k in ("key", "core", "result", "measured")} for x in e["checks"]], "today": today, "results": [r.as_dict() for r in tl], "next_results": due,
            "hold_or_sell": sells[0] if sells else None, "sessions_in_year": len(in_year), "sessions_after_results": near}
+    rec["rating"] = RT.rate(rec, e, last3, years_up)
     out = Path(out_dir)
     if charts and b is not None:
         import figure                                             # noqa: PLC0415
@@ -291,11 +311,11 @@ def run_one(job: tuple) -> dict:
 def both_table(rows: list[dict]) -> list[str]:
     if not rows:
         return ["None."]
-    A = ["| Company | Group | Industry | Kind | Pattern | Stage | Pivot | Last close vs pivot | EPS, latest quarter | Sales | EPS a year, 3 years | ROE | "
-         "P/E (a year ago) | Earnings | Price trend | Connections |", "|---|---|---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|---|---|"]
+    A = ["| Company | Group | Industry | Rating (overall · earnings · chart) | Kind | Pattern | Stage | Pivot | Last close vs pivot | EPS, latest quarter | Sales | "
+         "EPS a year, 3 years | ROE | P/E (a year ago) | Earnings | Price trend | Connections |", "|---|---|---|---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|---|---|"]
     for r in rows:
         p, e = lead(r), r["earnings"]
-        A.append(f"| {co(r)} | {r['group']} | {r['industry']} | {kind_txt(r)} | {p['pattern'] if p else '—'} | {stage(p)} | "
+        A.append(f"| {co(r)} | {r['group']} | {r['industry']} | {RT.cell(r)} | {kind_txt(r)} | {p['pattern'] if p else '—'} | {stage(p)} | "
                  + (f"₹{p['pivot']:,.2f}" if p and p.get("pivot") else "—") + f" | {vs_pivot(p)} | {eg(r)} | {sg(r)} | {CN.pc(e['eps_cagr'])} | "
                  f"{CN.pc(e['roe'], False)} | {pe_pair(r)} | {e_status(e)} | {r['trend']} | {notes(r, p)} |")
     return A
@@ -353,6 +373,56 @@ def _by_recent(rows: list[dict]) -> list[dict]:
     return sorted(rows, key=key)
 
 
+GRADE_NAMES = [g for _, g in T.GRADES]
+
+
+def ratings_part(recs: list[dict]) -> list[str]:
+    """Section 1's ratings: how they are made, the grades across the companies and against the two verdicts, the
+    highest rated, and the companies rated high on earnings that fail a rule narrowly."""
+    rated = [r for r in recs if (r.get("rating") or {}).get("overall", {}).get("score") is not None]
+    sc = lambda r, k: r["rating"][k]["score"]                                        # noqa: E731
+    gr = lambda r, k: (r["rating"][k] or {}).get("grade", "—") if r.get("rating") else "—"   # noqa: E731
+    ew = " · ".join(f"{n.lower()} {w}%" for _, n, w in T.RATE_EARNINGS)
+    cw = " · ".join(f"{n.lower()} {w}%" for _, n, w in T.RATE_CHART)
+    A = ["### 1.1 Ratings", "",
+         "Pass and fail are the two skills' verdicts; a **rating** says how far a company is from each rule. Every measure is scored from 0 to "
+         "100 against the documents' own figures — a quarter's EPS up 25% scores 60, 40% scores 80, 70% scores 100; sales up 19.7% against the "
+         "20% rule scores 69, a point less than 20% — so a rule narrowly missed counts for nearly as much as one narrowly passed. "
+         f"**Earnings** ({ew}) grades every rule of the EarningsGrowth skill. **Chart** ({cw}): the pattern stays pass or fail, and its part is the "
+         "share of its core rules that pass (less for a breakout back under its pivot); the price trend, the relative-strength line and the "
+         "volume — the last 3 weeks against the 10 before among it — are graded beside it. **Overall** is the average of the two. Grades: "
+         + ", ".join(f"{g} {floor}+" for floor, g in T.GRADES[:-1]) + f", {T.GRADES[-1][1]} below. Each company's page gives its rating part by part.", "",
+         "| Grade | Overall | Earnings | Chart | Earnings qualify (by earnings grade) | A qualifying pattern in the year (by chart grade) |", "|---|---:|---:|---:|---:|---:|"]
+    qual_c = ("qualifies_now", "qualified_earlier")
+    for g in GRADE_NAMES:
+        A.append(f"| {g} | {sum(1 for r in recs if gr(r, 'overall') == g)} | {sum(1 for r in recs if gr(r, 'earnings') == g)} | "
+                 f"{sum(1 for r in recs if gr(r, 'chart') == g)} | {sum(1 for r in recs if gr(r, 'earnings') == g and r['earnings']['qualifies'])} | "
+                 f"{sum(1 for r in recs if gr(r, 'chart') == g and r['chart_state'] in qual_c)} |")
+    A.append(f"| Not rated | {len(recs) - len(rated)} | {sum(1 for r in recs if gr(r, 'earnings') == '—')} | {sum(1 for r in recs if gr(r, 'chart') == '—')} | | |")
+    top = sorted(rated, key=lambda r: -sc(r, "overall"))[:40]
+    A += ["", f"### 1.2 The highest rated — the first {len(top)} of {len(rated):,}", "",
+          "| Company | Group | Industry | Rating (overall · earnings · chart) | Kind | Pattern | Stage | Chart | EPS, latest quarter | Sales | Earnings |",
+          "|---|---|---|---|---|---|---|---|---:|---:|---|"]
+    short_c = {"qualifies_now": "**qualifies now**", "qualified_earlier": "**qualified earlier**", "one_short": "one rule short", "pattern": "fails more",
+               "none": "no pattern"}
+    for r in top:
+        p = lead(r)
+        A.append(f"| {co(r)} | {r['group']} | {r['industry']} | {RT.cell(r)} | {kind_txt(r)} | {p['pattern'] if p else '—'} | {stage(p)} | "
+                 f"{short_c[r['chart_state']]} | {eg(r)} | {sg(r)} | {e_status(r['earnings'])} |")
+    near = sorted([r for r in recs if r.get("rating") and r["rating"]["earnings"] and sc(r, "earnings") >= T.GRADES[1][0] and not r["earnings"]["qualifies"]],
+                  key=lambda r: -sc(r, "earnings"))
+    A += ["", f"### 1.3 Rated {T.GRADES[1][1]} or better on earnings without passing every rule — {len(near)}", "",
+          "Companies whose earnings fail a core rule and still rate highly: the rules they fail are missed narrowly, or outweighed by the rest. "
+          "Each failed rule is given with what was measured.", "",
+          "| Company | Group | Industry | Earnings rating | Chart rating | The earnings rules it fails, and what was measured |", "|---|---|---|---|---|---|"]
+    for r in near[:60]:
+        A.append(f"| {co(r)} | {r['group']} | {r['industry']} | {RT.short(r['rating']['earnings'])} | {RT.short(r['rating']['chart'])} | "
+                 f"{FO.e_failed(r) or 'not judged: ' + FO.keys(r['earnings']['not_judged'])} |")
+    if len(near) > 60:
+        A.append(f"| … and {len(near) - 60} more (section 15) | | | | | |")
+    return A + [""]
+
+
 def render(record: dict) -> str:
     meta, recs = record["meta"], record["companies"]
     n = len(recs)
@@ -380,6 +450,7 @@ def render(record: dict) -> str:
     A.append("| **All** | " + " | ".join(str(sum(len(X[(c, e)]) for c in cs)) for e in es) + f" | {n} |")
     A += ["", "*Strong latest quarter*: EPS up 25%+ (or a loss turned to profit) on sales up 20%+ on the same quarter a year earlier, "
           "the EarningsGrowth skill's own measure of a strong quarter.", ""]
+    A += ratings_part(recs)
     # ---- 2 where both agree
     both = _by_recent([r for c in qual_c for r in X[(c, "qualifies")]])
     now_near = _by_recent(X[("qualifies_now", "one_short")] + X[("qualifies_now", "strong_quarter")])
@@ -550,12 +621,12 @@ def render(record: dict) -> str:
     A += [f"| {a} | {b} |" for a, b in METHOD]
     # ---- 15 every company
     A += ["", "## 15. Every company", "",
-          "| Company | Group | Kind | Pattern | Stage | Chart | EPS, latest quarter | Sales | P/E | Earnings | Price trend | Price and earnings |",
-          "|---|---|---|---|---|---|---:|---:|---:|---|---|---|"]
+          "| Company | Group | Rating (overall · earnings · chart) | Kind | Pattern | Stage | Chart | EPS, latest quarter | Sales | P/E | Earnings | Price trend | "
+          "Price and earnings |", "|---|---|---|---|---|---|---|---:|---:|---:|---|---|---|"]
     short_c = {"qualifies_now": "**qualifies now**", "qualified_earlier": "**qualified earlier**", "one_short": "one rule short", "pattern": "fails more", "none": "no pattern"}
     for r in sorted(recs, key=lambda r: r["symbol"]):
         p = lead(r)
-        A.append(f"| {co(r)} | {r['group']} | {kind_txt(r)} | {p['pattern'] if p else '—'} | {stage(p)} | {short_c[r['chart_state']]} | {eg(r)} | {sg(r)} | "
+        A.append(f"| {co(r)} | {r['group']} | {RT.cell(r)} | {kind_txt(r)} | {p['pattern'] if p else '—'} | {stage(p)} | {short_c[r['chart_state']]} | {eg(r)} | {sg(r)} | "
                  f"{pe_txt(r['earnings']['pe'])} | {e_status(r['earnings'])} | {r['trend']} | {CN.ALIGNMENTS[r['alignment']]} |")
     A += ["", "*Sources: the exchanges' daily price and volume files and NSE's index files (`PriceVolume/`); the companies' reported results "
           "(`QuarterlyResults/`, `ProfitStatement/`, `BalanceSheet/`); NSE's corporate-announcement and board-meeting feeds for the day and time "
@@ -592,6 +663,10 @@ METHOD = [
     ("The P/E a move begins from", "The breakout day's close ÷ the EPS of the four quarters known that day, exceptional items out (the "
      "EarningsGrowth skill's four-quarter EPS on the quarters announced by then); beside it the P/E today. Shown against the document's 25–50 and "
      "60–115; no rule reads it"),
+    ("Ratings", "A score from 0 to 100 and a grade for the earnings, the chart and overall (their average). Each measure of the two skills is "
+     "read off a line through the documents' own figures where they give them (a quarter's EPS: 25% → 60, 40% → 80, 70% → 100; the 3-year "
+     "rate: 25% → 65, 36% → 85, 50% → 100; return on equity: 17% → 65, 25% → 85, 50% → 100) and this skill's where they do not; all are in "
+     "`settings.py`. Pass and fail are unchanged"),
     ("Annual growth slowing", "The EarningsGrowth skill's core rule: EPS compounding 25%+ over the two years before the latest, then half that "
      "rate or less and under 25%. Judged on the annual figures as they stand today, not as of each day"),
 ]
@@ -604,7 +679,8 @@ def write_csv(path: Path, recs: list[dict]) -> None:
             "pattern_qualifies", "breakout_date", "pivot", "last_vs_pivot", "chart_failed_core", "latest_quarter", "eps_growth", "sales_growth",
             "eps_cagr_3y", "roe", "earnings_qualify", "earnings_failed_core", "breakout_on_results", "sessions_results_to_breakout",
             "eps_growth_known_then", "drastic_earnings", "hold_or_sell", "results_dated", "results_estimated", "next_results", "next_results_expected",
-            "kind", "young", "growth_slowing", "cyclical_slowdown", "pe", "pe_year_ago", "pe_at_breakout", "since_market_low"]
+            "kind", "young", "growth_slowing", "cyclical_slowdown", "pe", "pe_year_ago", "pe_at_breakout", "since_market_low",
+            "rating", "rating_grade", "earnings_rating", "earnings_grade", "chart_rating", "chart_grade", "volume_3_weeks_vs_10_before"]
     with open(path, "w", newline="") as fh:
         w = csv.writer(fh, lineterminator="\n")
         w.writerow(cols)
@@ -623,7 +699,11 @@ def write_csv(path: Path, recs: list[dict]) -> None:
                         sum(1 for x in inside if x["how"] != RS.ESTIMATED), sum(1 for x in inside if x["how"] == RS.ESTIMATED),
                         (r["next_results"] or {}).get("quarter", ""), (r["next_results"] or {}).get("expected", ""),
                         e["kind"], "" if e["young"] is None else e["young"], e["growth_slowing"], e["cyclical_slowdown"], f(e["pe"]), f(e["pe_year_ago"]),
-                        f(L.get("pe")) if p and p["stage"] == "breakout" else "", f(r.get("since_market_low"))])
+                        f(L.get("pe")) if p and p["stage"] == "breakout" else "", f(r.get("since_market_low"))]
+                       + [x for k in ("overall", "earnings", "chart") for x in (
+                           "" if not r["rating"][k] or r["rating"][k]["score"] is None else round(r["rating"][k]["score"], 1),
+                           "" if not r["rating"][k] or r["rating"][k]["score"] is None else r["rating"][k]["grade"])]
+                       + [f((r.get("recent_volume") or {}).get("vs_before"))])
 
 
 def main() -> None:

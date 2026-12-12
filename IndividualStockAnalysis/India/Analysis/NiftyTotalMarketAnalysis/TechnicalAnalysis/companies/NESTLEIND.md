@@ -8,7 +8,47 @@
 
 **Together:** a pattern, but none that passes its core rules; the latest quarter is strong, but the earnings fail more than one core rule. Earnings ahead of the price.
 
+**Rating: C 46** — earnings B 63, chart D 29 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/NESTLEIND.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — B 63
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **73** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹5.32 against ₹3.91 in Sep 2025 — +36.1% | 75 |
+|  | … with exceptional items taken out | profit without exceptional items ₹1,030 cr against ₹753 cr, per share +36.5% (exceptional items after tax ₹-3 cr in Sep 2026, ₹0 cr in Sep 2025) | 75 |
+|  | Sales | Sep 2026: sales ₹6,788 cr against ₹5,644 cr — +20.3% | 70 |
+| **Quality of the earnings** (15%) — **96** | Operating profit | Sep 2026: operating profit ₹1,615 cr against ₹1,233 cr — +31.0%; other income ₹17 cr of a profit before tax of ₹1,399 cr | 100 |
+|  | Operating margin | Sep 2026: operating margin 24% against 22% a year earlier | 92 |
+|  | Profit against sales | Sep 2026: PAT +36.4% against sales +20.3% (PAT margin 15.1% against 13.3%) | 94 |
+|  | Dilution | shares (profit ÷ EPS) 193.0 crore against 192.6 crore a year earlier: +0.2%; EPS +36.1% | 100 |
+| **Trend of quarterly growth** (15%) — **77** | The last three quarters at 25%+ | 3 of 3 | 100 |
+|  | Acceleration and deceleration | neither accelerating nor decelerating | 65 |
+| **Annual record** (25%) — **0** | EPS higher in each of the last 3 years | under four years of EPS on file | 0 |
+|  | EPS growth a year over 3 years | under 4 years of EPS | 0 |
+|  | Growth against its earlier rate | only 2 consecutive year(s) of EPS on file | — |
+|  | Stability | only 2 year(s) of EPS | — |
+| **Return on equity** (10%) — **100** | Return on equity | 75.2% (Mar 2026: profit ₹3,545 cr on average equity ₹4,713 cr) | 100 |
+| **Industry group** (5%) — **100** | Other strong companies in the industry | industry Packaged Foods: 4 other companies strong now — ZYDUSWELL (turnaround), SUNDROP (turnaround), TASTYBITE (+148.1%), GOPAL (+78.6%) | 100 |
+
+### Chart — D 29
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **29** | The pattern's core rules, and whether its breakout holds | Base on top of base, breakout 2026-07-30: passes 12 of 14 core rules; the last close -13.8% from the pivot — back under it | 29 |
+| **Price trend** (20%) — **21** | Against the 30-week average, and the 52-week high | downtrend; 15.9% below the 52-week high | 21 |
+| **Relative strength** (25%) — **30** | The RS line against the Nifty 500 over 26 weeks | -11.7% | 27 |
+|  | The RS line against its 52-week high | 17.2% below it | 34 |
+| **Volume** (20%) — **36** | The last 3 weeks against the 10 before | 0.77x, the price -1.4%: volume about the same as before | 50 |
+|  | Volume on up days against down days, 50 sessions | 0.79x | 29 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 1 down | 25 |
 
 ## The connections
 
@@ -73,7 +113,7 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---:|---:|---:|---:|---:|---:|
 | ₹1,306.00 | ₹1,553.00 | ₹1,147.40 | 15.9% | ₹1,271.94 | ₹1,374.86 |
 
-**Volume.** Normal volume (the average of the last 50 sessions) is 1,782,592 shares a day. The last 10 sessions averaged 0.81x the 50 before them — about the same. Over those 50 sessions the up days traded 0.79x the volume of the down days (more on the way down). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 1 such down week (2026-10-16) — distribution. Inside the base on top of base (broke out 2026-07-30) — dry-up near the low: the quietest week near the low (2026-06-25) traded 62.3% of the base's average weekly volume; accumulation: 3 up week(s) on volume ≥ 1.5x the 10-week average (2026-04-24, 2026-07-24, 2026-07-31); 1 such down week(s) (2026-05-29); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 0.77x the average day of the 10 weeks before them — about the same — week by week 0.82x → 0.83x → 0.53x (mixed), while the price went -1.4%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 1,782,592 shares a day. The last 10 sessions averaged 0.81x the 50 before them — about the same. Over those 50 sessions the up days traded 0.79x the volume of the down days (more on the way down). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 1 such down week (2026-10-16) — distribution. Inside the base on top of base (broke out 2026-07-30) — dry-up near the low: the quietest week near the low (2026-06-25) traded 62.3% of the base's average weekly volume; accumulation: 3 up week(s) on volume ≥ 1.5x the 10-week average (2026-04-24, 2026-07-24, 2026-07-31); 1 such down week(s) (2026-05-29); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
 **What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹1,553.00 is 18.9% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 2,495,629 shares — 40% above today's normal volume of 1,782,592 (a major breakout: 200%+ above, 5,347,776+). The Nifty 500 is in an uptrend today.
 
@@ -149,7 +189,7 @@ Industry: Packaged Foods (Food Products).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹5.32 against ₹3.91 in Sep 2025 — +36.1% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +36.1% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +25.9%; Jun 2026 +48.0%; Sep 2026 +36.1% | ✅ pass |

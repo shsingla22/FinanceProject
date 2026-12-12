@@ -8,7 +8,47 @@
 
 **Together:** no pattern in the last year; the latest quarter is not strong. Too little history to compare.
 
+**Rating: C 43** — earnings B 64, chart E 21 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/GLASSWALL.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — B 64
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **44** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹3.25 against ₹2.58 in Sep 2025 — +26.0% | 61 |
+|  | … with exceptional items taken out | profit without exceptional items ₹29 cr against ₹22 cr, per share +26.0% (no exceptional items in either quarter) | 61 |
+|  | Sales | Sep 2026: sales ₹131 cr against ₹127 cr — +3.1% | 11 |
+| **Quality of the earnings** (15%) — **100** | Operating profit | Sep 2026: operating profit ₹38 cr against ₹28 cr — +35.7%; other income ₹2 cr of a profit before tax of ₹38 cr | 100 |
+|  | Operating margin | Sep 2026: operating margin 29% against 22% a year earlier | 100 |
+|  | Profit against sales | Sep 2026: PAT +31.8% against sales +3.1% (PAT margin 22.1% against 17.3%) | 100 |
+|  | Dilution | shares (profit ÷ EPS) 8.8 crore against 8.4 crore a year earlier: +4.2%; EPS +26.0% | 100 |
+| **Trend of quarterly growth** (15%) — **50** | The last three quarters at 25%+ | 1 of 2 | 50 |
+|  | Acceleration and deceleration | too few quarters | — |
+| **Annual record** (25%) — **77** | EPS higher in each of the last 3 years | 2 of 3 years | 55 |
+|  | EPS growth a year over 3 years | EPS compounded +67.8% a year over 3 years (Mar 2023 ₹1.90 → Mar 2026 ₹8.97) | 100 |
+|  | Growth against its earlier rate | EPS +65.1% a year from Mar 2023 to Mar 2025, then +73.2% in Mar 2026 | 100 |
+|  | Stability | log EPS deviates 0.282 on average from its trend (trend +81.4% a year) | 39 |
+| **Return on equity** (10%) — **87** | Return on equity | 28.3% (Mar 2026: profit ₹76 cr on average equity ₹269 cr) | 87 |
+| **Industry group** (5%) — **0** | Other strong companies in the industry | industry Other Construction Materials: 0 other companies strong now | 0 |
+
+### Chart — E 21
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **0** | No pattern in the year | none formed or broke out | 0 |
+| **Price trend** (20%) — not rated | Against the 30-week average, and the 52-week high | too little history; 20.1% below the 52-week high | — |
+| **Relative strength** (25%) — not rated | The RS line against the Nifty 500 over 26 weeks | — | — |
+|  | The RS line against its 52-week high | — | — |
+| **Volume** (20%) — **59** | The last 3 weeks against the 10 before | 0.09x, the price -8.5%: selling drying up — lighter volume as the price falls | 65 |
+|  | Volume on up days against down days, 50 sessions | 1.20x | 60 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 0 down | 50 |
 
 ## The connections
 
@@ -41,7 +81,7 @@ Each quarter's results on the first session that could trade on them (published 
 |---:|---:|---:|---:|---:|---:|
 | ₹254.00 | ₹317.90 | ₹185.20 | 20.1% | ₹248.11 | — |
 
-**Volume.** Normal volume (the average of the last 50 sessions) is 3,313,782 shares a day. Over those 50 sessions the up days traded 1.20x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out.
+**Volume.** The last 3 weeks traded 0.09x the average day of the 10 weeks before them — lighter — week by week 0.10x → 0.10x → 0.04x (mixed), while the price went -8.5%: **selling drying up — lighter volume as the price falls**. Normal volume (the average of the last 50 sessions) is 3,313,782 shares a day. Over those 50 sessions the up days traded 1.20x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out.
 
 **What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹317.90 is 25.2% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 4,639,296 shares — 40% above today's normal volume of 3,313,782 (a major breakout: 200%+ above, 9,941,346+). The Nifty 500 is in an uptrend today.
 
@@ -84,7 +124,7 @@ Industry: Other Construction Materials (Other Construction Materials).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹3.25 against ₹2.58 in Sep 2025 — +26.0% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +26.0% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. | only 2 quarter(s) with a year-earlier quarter | — n/a |

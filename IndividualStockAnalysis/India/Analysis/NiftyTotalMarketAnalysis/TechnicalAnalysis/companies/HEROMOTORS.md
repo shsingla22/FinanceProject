@@ -8,7 +8,47 @@
 
 **Together:** a pattern, but none that passes its core rules; the latest quarter is strong, but the earnings fail more than one core rule. Too little history to compare.
 
+**Rating: C 53** — earnings B+ 73, chart D 33 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/HEROMOTORS.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — B+ 73
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **75** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹0.40 against ₹0.29 in Sep 2025 — +37.9% | 77 |
+|  | … with exceptional items taken out | profit without exceptional items ₹18 cr against ₹11 cr, per share +37.9% (no exceptional items in either quarter) | 77 |
+|  | Sales | Sep 2026: sales ₹365 cr against ₹301 cr — +21.3% | 72 |
+| **Quality of the earnings** (15%) — **94** | Operating profit | Sep 2026: operating profit ₹42 cr against ₹32 cr — +31.2%; other income ₹5 cr of a profit before tax of ₹23 cr | 100 |
+|  | Operating margin | Sep 2026: operating margin 12% against 11% a year earlier | 83 |
+|  | Profit against sales | Sep 2026: PAT +63.6% against sales +21.3% (PAT margin 4.9% against 3.7%) | 100 |
+|  | Dilution | the share count cannot be read closely enough (a quarterly profit under ₹20 crore, or a loss) | — |
+| **Trend of quarterly growth** (15%) — **100** | The last three quarters at 25%+ | 2 of 2 | 100 |
+|  | Acceleration and deceleration | too few quarters | — |
+| **Annual record** (25%) — **42** | EPS higher in each of the last 3 years | 2 of 3 years | 55 |
+|  | EPS growth a year over 3 years | EPS compounded +10.4% a year over 3 years (Mar 2023 ₹1.27 → Mar 2026 ₹1.71) | 27 |
+|  | Growth against its earlier rate | EPS -30.1% a year from Mar 2023 to Mar 2025, then +175.8% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from | 100 |
+|  | Stability | log EPS deviates 0.487 on average from its trend (trend +11.7% a year) | 0 |
+| **Return on equity** (10%) — **55** | Return on equity | 14.5% (Mar 2026: profit ₹66 cr on average equity ₹456 cr) | 55 |
+| **Industry group** (5%) — **100** | Other strong companies in the industry | industry Auto Components & Equipments: 32 other companies strong now — RKFORGE (turnaround), RML (+1421.2%), SSWL (+229.2%), ASAHIINDIA (+195.5%), DIVGIITTS (+146.0%) | 100 |
+
+### Chart — D 33
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **14** | The pattern's core rules, and whether its breakout holds | Flat base, forming: passes 3 of 8 core rules | 14 |
+| **Price trend** (20%) — not rated | Against the 30-week average, and the 52-week high | too little history; 38.5% below the 52-week high | — |
+| **Relative strength** (25%) — not rated | The RS line against the Nifty 500 over 26 weeks | — | — |
+|  | The RS line against its 52-week high | — | — |
+| **Volume** (20%) — **67** | The last 3 weeks against the 10 before | — | — |
+|  | Volume on up days against down days, 50 sessions | 1.69x | 84 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 0 down | 50 |
 
 ## The connections
 
@@ -121,7 +161,7 @@ Industry: Auto Components & Equipments (Auto Components).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹0.40 against ₹0.29 in Sep 2025 — +37.9% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +37.9% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. | only 2 quarter(s) with a year-earlier quarter | — n/a |

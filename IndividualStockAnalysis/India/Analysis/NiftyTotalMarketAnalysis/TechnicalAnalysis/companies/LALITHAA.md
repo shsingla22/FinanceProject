@@ -8,7 +8,47 @@
 
 **Together:** no pattern in the last year; the latest quarter is not strong. Too little history to compare.
 
+**Rating: D 34** — earnings C 51, chart E 17 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/LALITHAA.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — C 51
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **9** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹4.52 against ₹4.84 in Sep 2025 — -6.6% | 0 |
+|  | … with exceptional items taken out | profit without exceptional items ₹253 cr against ₹242 cr, per share -6.6% (no exceptional items in either quarter) | 0 |
+|  | Sales | Sep 2026: sales ₹7,020 cr against ₹6,530 cr — +7.5% | 26 |
+| **Quality of the earnings** (15%) — **66** | Operating profit | Sep 2026: operating profit ₹441 cr against ₹402 cr — +9.7%; other income ₹4 cr of a profit before tax of ₹344 cr | 76 |
+|  | Operating margin | Sep 2026: operating margin 6% against 6% a year earlier | 75 |
+|  | Profit against sales | Sep 2026: PAT +4.5% against sales +7.5% (PAT margin 3.6% against 3.7%) | 60 |
+|  | Dilution | shares (profit ÷ EPS) 56.0 crore against 50.0 crore a year earlier: +11.9%; EPS -6.6% | 39 |
+| **Trend of quarterly growth** (15%) — **0** | The last three quarters at 25%+ | 0 of 2 | 0 |
+|  | Acceleration and deceleration | too few quarters | — |
+| **Annual record** (25%) — **96** | EPS higher in each of the last 3 years | 3 of 3 years | 100 |
+|  | EPS growth a year over 3 years | EPS compounded +63.0% a year over 3 years (Mar 2023 ₹4.66 → Mar 2026 ₹20.18) | 100 |
+|  | Growth against its earlier rate | EPS +24.8% a year from Mar 2023 to Mar 2025, then +178.0% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from | 100 |
+|  | Stability | log EPS deviates 0.181 on average from its trend (trend +55.4% a year) | 73 |
+| **Return on equity** (10%) — **94** | Return on equity | 40.1% (Mar 2026: profit ₹1,009 cr on average equity ₹2,514 cr) | 94 |
+| **Industry group** (5%) — **100** | Other strong companies in the industry | industry Gems, Jewellery And Watches: 8 other companies strong now — SKYGOLD (+90.8%), SENCO (+77.5%), KDDL (+75.1%), SHRINGARMS (+72.6%), KALYANKJIL (+64.3%) | 100 |
+
+### Chart — E 17
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **0** | No pattern in the year | none formed or broke out | 0 |
+| **Price trend** (20%) — not rated | Against the 30-week average, and the 52-week high | too little history; 23.7% below the 52-week high | — |
+| **Relative strength** (25%) — not rated | The RS line against the Nifty 500 over 26 weeks | — | — |
+|  | The RS line against its 52-week high | — | — |
+| **Volume** (20%) — **47** | The last 3 weeks against the 10 before | 0.62x, the price -0.2%: quiet — lighter volume with the price flat | 55 |
+|  | Volume on up days against down days, 50 sessions | 0.82x | 32 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 0 down | 50 |
 
 ## The connections
 
@@ -41,7 +81,7 @@ Each quarter's results on the first session that could trade on them (published 
 |---:|---:|---:|---:|---:|---:|
 | ₹315.90 | ₹414.10 | ₹240.35 | 23.7% | ₹341.76 | — |
 
-**Volume.** Normal volume (the average of the last 50 sessions) is 3,773,604 shares a day. The last 10 sessions averaged 0.63x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 0.82x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out.
+**Volume.** The last 3 weeks traded 0.62x the average day of the 10 weeks before them — lighter — week by week 0.64x → 0.57x → 0.71x (mixed), while the price went -0.2%: **quiet — lighter volume with the price flat**. Normal volume (the average of the last 50 sessions) is 3,773,604 shares a day. The last 10 sessions averaged 0.63x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 0.82x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out.
 
 **What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹414.10 is 31.1% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 5,283,046 shares — 40% above today's normal volume of 3,773,604 (a major breakout: 200%+ above, 11,320,812+). The Nifty 500 is in an uptrend today.
 
@@ -86,7 +126,7 @@ Industry: Gems, Jewellery And Watches (Consumer Durables).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹4.52 against ₹4.84 in Sep 2025 — -6.6% | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: -6.6% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. | only 2 quarter(s) with a year-earlier quarter | — n/a |

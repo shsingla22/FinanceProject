@@ -8,7 +8,47 @@
 
 **Together:** a pattern, but none that passes its core rules; the latest quarter is not strong. Price ahead of the earnings. **§11 — the time to sell:** extended from its base with high relative strength, and earnings have decelerated for two quarters.
 
+**Rating: B+ 66** — earnings B 61, chart B+ 71 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/INDHOTEL.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — B 61
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **62** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹2.46 against ₹2.00 in Sep 2025 — +23.0% | 55 |
+|  | … with exceptional items taken out | profit without exceptional items ₹352 cr against ₹285 cr, per share +24.1% (exceptional items after tax ₹-3 cr in Sep 2026, ₹0 cr in Sep 2025) | 58 |
+|  | Sales | Sep 2026: sales ₹2,484 cr against ₹2,041 cr — +21.7% | 73 |
+| **Quality of the earnings** (15%) — **83** | Operating profit | Sep 2026: operating profit ₹706 cr against ₹570 cr — +23.9%; other income ₹78 cr of a profit before tax of ₹545 cr | 98 |
+|  | Operating margin | Sep 2026: operating margin 28% against 28% a year earlier | 75 |
+|  | Profit against sales | Sep 2026: PAT +19.5% against sales +21.7% (PAT margin 15.3% against 15.6%) | 62 |
+|  | Dilution | shares (profit ÷ EPS) 141.9 crore against 142.5 crore a year earlier: -0.4%; EPS +23.0% | 100 |
+| **Trend of quarterly growth** (15%) — **0** | The last three quarters at 25%+ | 0 of 3 | 0 |
+|  | Acceleration and deceleration | two quarters of major deceleration | 0 |
+| **Annual record** (25%) — **76** | EPS higher in each of the last 3 years | 3 of 3 years | 100 |
+|  | EPS growth a year over 3 years | EPS compounded +27.5% a year over 3 years (Mar 2023 ₹7.06 → Mar 2026 ₹14.64) | 70 |
+|  | Growth against its earlier rate | EPS +37.8% a year from Mar 2023 to Mar 2025, then +9.3% in Mar 2026 — half the earlier rate or less, and under 25% | 22 |
+|  | Stability | log EPS deviates 0.056 on average from its trend (trend +29.7% a year) | 100 |
+| **Return on equity** (10%) — **66** | Return on equity | 17.2% (Mar 2026: profit ₹2,084 cr on average equity ₹12,106 cr) | 66 |
+| **Industry group** (5%) — **88** | Other strong companies in the industry | industry Hotels & Resorts: 2 other companies strong now — ITCHOTELS (+51.6%), THELEELA (+26.3%) | 88 |
+
+### Chart — B+ 71
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **31** | The pattern's core rules, and whether its breakout holds | Base on top of base, breakout 2026-11-20: passes 8 of 14 core rules; the last close -0.6% from the pivot — back under it | 31 |
+| **Price trend** (20%) — **97** | Against the 30-week average, and the 52-week high | uptrend; 2.3% below the 52-week high | 97 |
+| **Relative strength** (25%) — **99** | The RS line against the Nifty 500 over 26 weeks | +23.9% | 98 |
+|  | The RS line against its 52-week high | 1.6% below it | 100 |
+| **Volume** (20%) — **82** | The last 3 weeks against the 10 before | 0.66x, the price -0.8%: quiet — lighter volume with the price flat | 55 |
+|  | Volume on up days against down days, 50 sessions | 2.56x | 100 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 4 up, 1 down | 100 |
 
 ## The connections
 
@@ -76,7 +116,7 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---:|---:|---:|---:|---:|---:|
 | ₹904.50 | ₹925.75 | ₹565.00 | 2.3% | ₹846.76 | ₹757.76 |
 
-**Volume.** Normal volume (the average of the last 50 sessions) is 5,388,143 shares a day. The last 10 sessions averaged 0.69x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 2.56x the volume of the down days (more on the way up). In the last 13 weeks: 4 up weeks on 1.5x+ the 10-week average volume (2026-10-16, 2026-10-23, 2026-10-30, 2026-11-08) against 1 such down week (2026-10-01) — accumulation. Inside the base on top of base (broke out 2026-11-20) — dry-up near the low: the quietest week near the low (2026-11-13) traded 100.8% of the base's average weekly volume; accumulation: 4 up week(s) on volume ≥ 1.5x the 10-week average (2026-10-16, 2026-10-23, 2026-10-30, 2026-11-08); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 0.66x the average day of the 10 weeks before them — lighter — week by week 0.67x → 0.76x → 0.42x (mixed), while the price went -0.8%: **quiet — lighter volume with the price flat**. Normal volume (the average of the last 50 sessions) is 5,388,143 shares a day. The last 10 sessions averaged 0.69x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 2.56x the volume of the down days (more on the way up). In the last 13 weeks: 4 up weeks on 1.5x+ the 10-week average volume (2026-10-16, 2026-10-23, 2026-10-30, 2026-11-08) against 1 such down week (2026-10-01) — accumulation. Inside the base on top of base (broke out 2026-11-20) — dry-up near the low: the quietest week near the low (2026-11-13) traded 100.8% of the base's average weekly volume; accumulation: 4 up week(s) on volume ≥ 1.5x the 10-week average (2026-10-16, 2026-10-23, 2026-10-30, 2026-11-08); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
 **What a breakout will take.** It has already broken out (2026-11-20); the last close is -0.6% from the pivot ₹909.65. No new base is forming; the next breakout needs one. The Nifty 500 is in an uptrend today.
 
@@ -121,7 +161,7 @@ Industry: Hotels & Resorts (Leisure Services).
 
 **Annual growth slowing — a red flag:** EPS +37.8% a year from Mar 2023 to Mar 2025, then +9.3% in Mar 2026 — half the earlier rate or less, and under 25%.
 
-**P/E 64.4** — the close of 2026-12-08 (₹904.50) ÷ the EPS of the four quarters to Sep 2026 (₹14.05 with exceptional items taken out; ₹15.53 as reported); in the range the winners' P/Es expanded to; a year ago 61.5. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 64.4** — the close of 2026-12-08 (₹904.50) ÷ the EPS of the four quarters to Sep 2026 (₹14.05 with exceptional items taken out; ₹15.53 as reported); in the range the winners' P/Es expanded to; a year ago 60.6. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 
@@ -152,7 +192,7 @@ Industry: Hotels & Resorts (Leisure Services).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹2.46 against ₹2.00 in Sep 2025 — +23.0% | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +23.0% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +14.7%; Jun 2026 +20.7%; Sep 2026 +23.0% | ❌ **fail** |

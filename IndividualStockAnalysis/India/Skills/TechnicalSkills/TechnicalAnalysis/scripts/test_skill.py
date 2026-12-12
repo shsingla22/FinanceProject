@@ -21,6 +21,7 @@ sys.path.insert(0, str(HERE))
 import connect as CN                                  # noqa: E402
 import cycles as CY                                   # noqa: E402
 import focus as FO                                    # noqa: E402
+import rating as RT                                   # noqa: E402
 import results as RS                                  # noqa: E402
 import settings as T                                  # noqa: E402
 import studies as ST                                  # noqa: E402
@@ -840,7 +841,7 @@ def test_the_two_sections_come_from_the_run(run):
     for head in ("- **Where the price is.**", "- **The base forming.**", "- **Breakouts.**", "- **Volume.**", "- **What a breakout will take.**"):
         assert any(x.startswith(head) for x in block[:10]), head
     page = (run.out / "companies" / "APOLLOHOSP.md").read_text()
-    assert "**What a breakout will take.**" in page and "**Volume.** Normal volume" in page
+    assert "**What a breakout will take.**" in page and "**Volume.** The last 3 weeks traded" in page and "Normal volume (the average of the last 50 sessions)" in page
 
 
 def test_volume_in_words():
@@ -1099,3 +1100,166 @@ def test_the_run_carries_the_kind_and_the_pe(run):
     assert later != RS.pe_known(c, old["link"]["known_at_end"], 100.0)                        # a quarter announced after the breakout changes it
     page = (run.out / "companies" / "APOLLOHOSP.md").read_text()
     assert "### The market cycle, weeding out, and the P/E (§2)" in page and "**A growth stock**" in page and "**P/E " in page
+
+
+# ---------------------------------------------------------------- ratings
+
+def test_a_score_is_read_off_a_line_and_a_grade_off_the_score():
+    pts = ((0.0, 0), (0.25, 60), (0.40, 80), (0.70, 100))
+    assert [RT.scale(x, pts) for x in (-1.0, 0.0, 0.25, 0.40, 0.70, 5.0)] == [0.0, 0.0, 60.0, 80.0, 100.0, 100.0]
+    assert RT.scale(0.125, pts) == pytest.approx(30.0) and RT.scale(0.55, pts) == pytest.approx(90.0) and RT.scale(None, pts) is None
+    assert RT.scale(0.197, T.RATE_SALES) == pytest.approx(68.95) and RT.scale(0.20, T.RATE_SALES) == 70.0      # 19.7% against the 20% rule
+    assert RT.scale(0.10, ((0.05, 60), (0.25, 0))) == pytest.approx(45.0)                                      # a falling line
+    assert [RT.grade(x) for x in (100, 85, 84.99, 75, 74.99, 65, 64.99, 55, 54.99, 40, 39.99, 25, 24.99, 0, None)] == \
+        ["A+", "A+", "A", "A", "B+", "B+", "B", "B", "C", "C", "D", "D", "E", "E", "—"]
+    assert sum(w for _, _, w in T.RATE_EARNINGS) == 100 and sum(w for _, _, w in T.RATE_CHART) == 100
+
+
+def erec(**over):
+    """An earnings record that stands exactly on every minimum of the document; `over` changes a rule: key=(result, value)."""
+    base = {"fresh": ("pass", 70), "eps_latest": ("pass", 0.25), "excl_one_offs": ("pass", 0.25), "sales_growth": ("pass", 0.20),
+            "operations": ("pass", 0.0), "margin_steady": ("pass", 0.0), "pat_vs_sales": ("pass", 0.0), "no_dilution": ("pass", 0.01),
+            "decelerating": ("pass", None), "group": ("pass", 1.0), "annual_growth": ("pass", 0.25), "roe": ("pass", 0.17),
+            "growth_slowing": ("pass", 0.0), "stability": ("pass", 0.10), "eps_each_year": ("pass", None)}
+    flags = {k: over.pop(k) for k in ("hold", "accelerating", "one_quarter_decel", "eps_cagr", "roe", "annual_latest", "latest") if k in over}
+    base.update(over)
+    e = {"latest": "Sep 2026", "hold": False, "accelerating": False, "one_quarter_decel": False, "eps_cagr": 0.25, "roe": 0.17, "annual_latest": 0.25,
+         "checks": [{"key": k, "result": r, "value": v, "measured": k.upper()} for k, (r, v) in base.items()]}
+    e.update(flags)
+    return e
+
+
+def test_the_earnings_rating_part_by_part():
+    r = RT.earnings(erec(), [True, True, True], 3)
+    parts = {p["key"]: p for p in r["parts"]}
+    assert [p["key"] for p in r["parts"]] == ["growth", "quality", "trend", "annual", "roe", "group"]
+    assert parts["growth"]["score"] == pytest.approx(0.40 * 60 + 0.25 * 60 + 0.35 * 70)                 # 63.5
+    assert parts["quality"]["score"] == pytest.approx(0.30 * 60 + 0.30 * 75 + 0.25 * 70 + 0.15 * 100)    # 73
+    assert parts["trend"]["score"] == pytest.approx(0.35 * 100 + 0.65 * 65)                            # 77.25
+    assert parts["annual"]["score"] == pytest.approx(0.30 * 100 + 0.40 * 65 + 0.15 * 100 + 0.15 * 100)  # 86
+    assert parts["roe"]["score"] == 65.0 and parts["group"]["score"] == 75.0
+    assert r["score"] == pytest.approx(0.30 * 63.5 + 0.15 * 73 + 0.15 * 77.25 + 0.25 * 86 + 0.10 * 65 + 0.05 * 75) and r["grade"] == "B+" and not r["stale"]
+    # the eMudhra case: sales up 19.7% fails the 20% rule and costs a tenth of a point; sales flat costs seven
+    near = RT.earnings(erec(sales_growth=("FAIL", 0.197)), [True] * 3, 3)
+    assert r["score"] - near["score"] == pytest.approx(0.30 * 0.35 * (70 - 68.95)) and near["grade"] == "B+"
+    assert r["score"] - RT.earnings(erec(sales_growth=("FAIL", 0.0)), [True] * 3, 3)["score"] == pytest.approx(0.30 * 0.35 * 70)
+    best = RT.earnings(erec(eps_latest=("pass", 0.90), excl_one_offs=("pass", 0.90), sales_growth=("pass", 0.50), operations=("pass", 0.40),
+                            margin_steady=("pass", 0.04), pat_vs_sales=("pass", 0.30), group=("pass", 5.0), stability=("pass", 0.02),
+                            hold=True, eps_cagr=0.60, roe=0.55), [True] * 3, 3)
+    assert best["score"] == pytest.approx(100.0) and best["grade"] == "A+"
+
+
+def test_the_earnings_rating_on_a_turnaround_a_loss_and_rules_not_judged():
+    s = lambda e, last3=(True, True, True), up=3: {p["key"]: p for p in RT.earnings(e, list(last3), up)["parts"]}       # noqa: E731
+    it = lambda part, i: part["items"][i]["score"]                                                                   # noqa: E731
+    turn = s(erec(eps_latest=("pass", None), excl_one_offs=("pass", None), operations=("pass", None), pat_vs_sales=("pass", None)))
+    assert it(turn["growth"], 0) == 80 and it(turn["growth"], 1) == 80 and it(turn["quality"], 0) == 80 and it(turn["quality"], 2) == 85
+    loss = s(erec(eps_latest=("FAIL", None), excl_one_offs=("FAIL", None), operations=("FAIL", None), pat_vs_sales=("FAIL", None)))
+    assert it(loss["growth"], 0) == 0 and it(loss["growth"], 1) == 0 and it(loss["quality"], 0) == 0 and it(loss["quality"], 2) == 0
+    bank = s(erec(margin_steady=("n/a", None), no_dilution=("n/a", None)))                # a lender: no margin; too small a profit: no share count
+    assert it(bank["quality"], 1) is None and bank["quality"]["score"] == pytest.approx((0.30 * 60 + 0.25 * 70) / 0.55)
+    assert it(s(erec(no_dilution=("FAIL", 0.15)))["quality"], 3) == pytest.approx(30.0)
+    assert it(s(erec(margin_steady=("FAIL", -0.03)))["quality"], 1) == pytest.approx(30.0)
+    for flags, want in (({}, 65), ({"accelerating": True}, 85), ({"hold": True, "accelerating": True}, 100), ({"one_quarter_decel": True, "accelerating": True}, 35)):
+        assert it(s(erec(**flags))["trend"], 1) == want
+    assert it(s(erec(decelerating=("FAIL", None), hold=True))["trend"], 1) == 0 and it(s(erec(decelerating=("n/a", None)))["trend"], 1) is None
+    assert it(s(erec(), (True, False, True))["trend"], 0) == pytest.approx(200 / 3) and it(s(erec(), ())["trend"], 0) is None
+    assert [it(s(erec(), up=k)["annual"], 0) for k in (0, 1, 2, 3, None)] == [0, 25, 55, 100, 0]
+    assert it(s(erec(eps_cagr=None))["annual"], 1) == 75 and it(s(erec(eps_cagr=None, annual_growth=("FAIL", None)))["annual"], 1) == 0
+    assert it(s(erec(eps_cagr=0.36))["annual"], 1) == 85
+    assert it(s(erec(growth_slowing=("FAIL", -0.3), annual_latest=0.10))["annual"], 2) == pytest.approx(24.0)
+    assert it(s(erec(growth_slowing=("n/a", None)))["annual"], 2) is None
+    assert it(s(erec(stability=("FAIL", 0.25)))["annual"], 3) == pytest.approx(50.0) and it(s(erec(stability=("FAIL", None)))["annual"], 3) == 0
+    assert s(erec(roe=None))["roe"]["score"] == 0 and s(erec(roe=0.25))["roe"]["score"] == 85
+    assert s(erec(group=("n/a", None)))["group"]["score"] == 0 and s(erec(group=("FAIL", 0.0)))["group"]["score"] == 0 and s(erec(group=("pass", 3.0)))["group"]["score"] == 100
+    stale = RT.earnings(erec(fresh=("FAIL", 300)), [True] * 3, 3)
+    assert stale["stale"] and stale["score"] == pytest.approx(RT.earnings(erec(), [True] * 3, 3)["score"] / 2)
+    assert RT.earnings(erec(latest=None), [], None) is None
+
+
+def crec(patterns, trend="uptrend", below=0.0, rs=0.25, rs_low=0.0, reading="buying — heavier volume as the price rises", ud=2.0, up=2, down=0, **kw):
+    return {"price_history": True, "patterns": patterns, "main": 0 if patterns else None, "trend": trend, "snapshot": {"below_high": below},
+            "rs_26w": rs, "rs_below_high": rs_low, "recent_volume": {"reading": reading, "vs_before": 1.5, "price": 0.05},
+            "volume": {"up_vs_down": ud, "up_weeks": ["w"] * up, "down_weeks": ["w"] * down}, **kw}
+
+
+def cpat(passed=14, failed=0, na=1, **kw):
+    p = pat(qualifies=failed == 0, failed=failed, **kw)
+    p["checks"] = ([{"key": f"p{i}", "core": True, "result": "pass"} for i in range(passed)] + [{"key": f"f{i}", "core": True, "result": "FAIL"} for i in range(failed)]
+                   + [{"key": f"n{i}", "core": True, "result": "n/a"} for i in range(na)] + [{"key": "soft", "core": False, "result": "FAIL"}])
+    return p
+
+
+def test_the_chart_rating_part_by_part():
+    top = RT.chart(crec([cpat(stage="forming")]))
+    assert [p["score"] for p in top["parts"]] == [100.0, 100.0, 100.0, 100.0] and top["score"] == 100.0 and top["grade"] == "A+"
+    part = lambda rec, k: next(p for p in RT.chart(rec)["parts"] if p["key"] == k)                                    # noqa: E731
+    assert part(crec([cpat(12, 2, stage="forming")]), "pattern")["score"] == pytest.approx(100 * (12 / 14) ** 2)     # the rules not judged do not count
+    assert part(crec([cpat(12, 2, now=0.05)]), "pattern")["score"] == pytest.approx(100 * (12 / 14) ** 2)            # a breakout above its pivot keeps it all
+    assert part(crec([cpat(14, 0, now=-0.04)]), "pattern")["score"] == pytest.approx(70.0)                           # 4% under the pivot: 70% of it
+    assert part(crec([cpat(14, 0, now=-0.20)]), "pattern")["score"] == pytest.approx(40.0)                           # 8%+ under: 40%
+    assert "back under it" in part(crec([cpat(14, 0, now=-0.04)]), "pattern")["items"][0]["measured"]
+    assert part(crec([]), "pattern")["score"] == 0.0
+    assert part(crec([], trend="sideways", below=0.125), "trend")["score"] == pytest.approx(40 + 15) and part(crec([], trend="downtrend", below=0.5), "trend")["score"] == 10
+    assert part(crec([], trend="too little history"), "trend")["score"] is None
+    weak = part(crec([], rs=-0.031, rs_low=0.305), "rs")
+    assert weak["items"][0]["score"] == pytest.approx(50 - 50 * 0.031 / 0.25) and weak["items"][1]["score"] == 0.0
+    assert weak["score"] == pytest.approx(0.6 * (50 - 6.2))
+    assert part(crec([], rs=None, rs_low=None), "rs")["score"] is None and part(crec([], rs_low=0.02), "rs")["items"][1]["score"] == 100.0
+    vol = part(crec([], reading="rising on lighter volume", ud=0.81, up=1, down=1), "volume")
+    assert [i["score"] for i in vol["items"]] == [40.0, pytest.approx(31.0), 50.0] and vol["score"] == pytest.approx(0.4 * 40 + 0.3 * 31 + 0.3 * 50)
+    assert part(crec([], reading="selling — heavier volume as the price falls", ud=0.4, up=0, down=3), "volume")["score"] == 0.0
+    assert set(T.RATE_VOLUME_3W) == {"buying — heavier volume as the price rises", "heavier volume with the price flat",
+                                     "selling drying up — lighter volume as the price falls", "quiet — lighter volume with the price flat",
+                                     "volume about the same as before", "rising on lighter volume", "selling — heavier volume as the price falls"}
+    new = RT.chart(crec([], trend="too little history", rs=None, rs_low=None, recent_volume=None, volume=None))   # a new listing: only the pattern is rated
+    assert new["score"] == 0.0 and [p["score"] for p in new["parts"]] == [0.0, None, None, None]
+    assert RT.chart({"price_history": False}) is None
+    emudhra = RT.chart(crec([cpat(8, 6, 0, now=-0.136)], trend="sideways", below=0.284, rs=-0.031, rs_low=0.305, reading="rising on lighter volume", ud=0.81, up=1, down=1))
+    assert emudhra["grade"] == "D" and emudhra["score"] == pytest.approx(0.35 * 100 * (8 / 14) ** 2 * 0.4 + 0.20 * 40 + 0.25 * 0.6 * 43.8 + 0.20 * 40.3)
+
+
+def test_the_overall_rating_and_its_words():
+    e, c = {"score": 75.2, "grade": "A"}, {"score": 27.4, "grade": "D"}
+    assert RT.overall(e, c) == {"score": pytest.approx(51.3), "grade": "C"}
+    assert RT.overall(e, None) == {"score": None, "grade": "—"} and RT.overall(None, c)["score"] is None
+    rec = {"rating": {"overall": RT.overall(e, c), "earnings": e, "chart": c}}
+    assert RT.cell(rec) == "**C 51** · E A 75 · C D 27" and RT.cell({}) == "**—** · E — · C —"
+    assert RT.line(rec).startswith("**Rating: C 51** — earnings A 75, chart D 27 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below)")
+    full = RT.rate(crec([cpat(stage="forming")]), erec(), [True] * 3, 3)
+    assert full["overall"]["score"] == pytest.approx((full["earnings"]["score"] + 100.0) / 2) and full["overall"]["grade"] == "A+"
+    tb = RT.table(full["earnings"])
+    assert tb[2].startswith("| **Latest quarter's growth** (30%) — **64** | EPS on the same quarter a year earlier | EPS_LATEST | 60 |")
+    assert tb[3].startswith("|  | … with exceptional items taken out |") and len(tb) == 2 + 3 + 4 + 2 + 4 + 1 + 1 and RT.table(None) == ["Not rated."]
+
+
+def test_the_run_rates_every_company_and_the_evaluation_adds_the_ratings_up(run):
+    import copy
+    import verify as V
+    for s, r in run.recs.items():
+        x = r["rating"]
+        assert 0 <= x["overall"]["score"] <= 100 and x["overall"]["grade"] == RT.grade(x["overall"]["score"]), s
+        assert x["overall"]["score"] == pytest.approx((x["earnings"]["score"] + x["chart"]["score"]) / 2)
+        assert V.rating_faults(r) == [], s
+        assert r["recent_volume"] is not None and len(r["recent_volume"]["weeks"]) == 3 and r["rs_below_high"] is not None
+    assert run.recs["APOLLOHOSP"]["rating"]["earnings"]["score"] > 70                                    # its earnings qualify
+    page = (run.out / "companies" / "APOLLOHOSP.md").read_text()
+    assert "**Rating: " in page and "## The rating, part by part" in page and "### Earnings — " in page and "### Chart — " in page
+    recs = sorted(run.recs.values(), key=lambda r: r["symbol"])
+    md = run.A.render({"meta": {"as_of": run.as_of, "since": run.since, "latest_quarter": "Sep 2026", "window_from": "2024-09-27",
+                                "dated": ST.dated(recs)}, "companies": recs})
+    assert "### 1.1 Ratings" in md and "### 1.2 The highest rated — the first 3 of 3" in md and "Rating (overall · earnings · chart)" in md
+    assert V.t11_ratings(run.recs, md)["bad"] == [] and V.t11_ratings(run.recs, md)["rated"] == 3
+    for tamper in (lambda r: r["rating"]["overall"].update(score=r["rating"]["overall"]["score"] + 1),
+                   lambda r: r["rating"]["earnings"].update(score=r["rating"]["earnings"]["score"] + 1),
+                   lambda r: r["rating"]["chart"]["parts"][0].update(score=r["rating"]["chart"]["parts"][0]["score"] / 2 + 1),
+                   lambda r: r["rating"]["earnings"].update(grade="E"),
+                   lambda r: r["rating"]["earnings"]["parts"][0]["items"][2].update(score=10.0),          # the sales score
+                   lambda r: r["rating"]["earnings"]["parts"][4]["items"][0].update(score=10.0),          # return on equity
+                   lambda r: r["rating"]["chart"]["parts"][2]["items"][0].update(score=99.0),             # relative strength
+                   lambda r: r["rating"]["chart"]["parts"][3]["items"][0].update(score=33.0)):            # the last 3 weeks' volume
+        bad = copy.deepcopy(run.recs)
+        tamper(bad["APOLLOHOSP"])
+        assert V.rating_faults(bad["APOLLOHOSP"]), tamper
+    wrong = md.replace("### 1.1 Ratings", "### 1.1 Ratings\n\n| A+ | 99 | 0 | 0 | 0 | 0 |", 1)
+    assert any("count of grade A+" in x for x in V.t11_ratings(run.recs, wrong)["bad"])

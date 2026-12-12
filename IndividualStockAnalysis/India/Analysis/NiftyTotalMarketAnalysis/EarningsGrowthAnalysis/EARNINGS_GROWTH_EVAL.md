@@ -1,4 +1,4 @@
-# Earnings growth — evaluation (2026-12-11)
+# Earnings growth — evaluation (2026-12-12)
 
 Checks of the financials the skill reads, and of the scan's qualifiers, made apart from the rules themselves. A hard check fails the run (exit code 1) unless a person has read the exception and recorded why it is right (`evals/reviewed_exceptions.csv`).
 
@@ -178,7 +178,7 @@ consolidated: 1,053, standalone: 201.
 
 ## E9 — the qualifiers, re-worked
 
-Scan of 2026-12-11: APOLLOHOSP, BSE, EMMVEE, GVT&D, HEROMOTOCO, HUDCO, KALYANKJIL, LLOYDSME, LUMAXTECH, NETWEB, PNGJL, QPOWER, RRKABEL, RUBICON, SIGNATURE, SKYGOLD, SOLARINDS, TDPOWERSYS, TVSMOTOR, VIJAYA, ADVAIT, EBGNG, MACPOWER, SHRINGARMS, SPECTRUM, SSRETAIL, TVSHLTD.
+Scan of 2026-12-12: APOLLOHOSP, BSE, EMMVEE, GVT&D, HEROMOTOCO, HUDCO, KALYANKJIL, LLOYDSME, LUMAXTECH, NETWEB, PNGJL, QPOWER, RRKABEL, RUBICON, SIGNATURE, SKYGOLD, SOLARINDS, TDPOWERSYS, TVSMOTOR, VIJAYA, ADVAIT, EBGNG, MACPOWER, SHRINGARMS, SPECTRUM, SSRETAIL, TVSHLTD.
 
 - every qualifier re-works to a pass
 

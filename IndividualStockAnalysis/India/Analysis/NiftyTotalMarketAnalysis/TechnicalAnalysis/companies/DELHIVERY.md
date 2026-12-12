@@ -8,7 +8,47 @@
 
 **Together:** a qualifying flat base (breakout 2026-04-08); the latest quarter is not strong. Neither rising.
 
+**Rating: B 65** — earnings B 56, chart B+ 74 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/DELHIVERY.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — B 56
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **76** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹0.54 against ₹-0.67 in Sep 2025 — a loss a year ago, a profit now | 80 |
+|  | … with exceptional items taken out | profit without exceptional items ₹41 cr against ₹-50 cr, per share a loss a year ago, a profit now (no exceptional items in either quarter) | 80 |
+|  | Sales | Sep 2026: sales ₹3,066 cr against ₹2,559 cr — +19.8% | 69 |
+| **Quality of the earnings** (15%) — **96** | Operating profit | Sep 2026: operating profit ₹204 cr against ₹68 cr — +200.0%; other income ₹67 cr of a profit before tax of ₹39 cr | 100 |
+|  | Operating margin | Sep 2026: operating margin 7% against 3% a year earlier | 100 |
+|  | Profit against sales | Sep 2026: sales +19.8%; PAT a loss a year ago, a profit now | 85 |
+|  | Dilution | shares (profit ÷ EPS) 75.9 crore against 74.6 crore a year earlier: +1.7%; EPS a loss a year ago, a profit now | 100 |
+| **Trend of quarterly growth** (15%) — **54** | The last three quarters at 25%+ | 1 of 3 | 33 |
+|  | Acceleration and deceleration | neither accelerating nor decelerating | 65 |
+| **Annual record** (25%) — **19** | EPS higher in each of the last 3 years | 2 of 3 years | 55 |
+|  | EPS growth a year over 3 years | a loss in Mar 2023: no growth rate | 0 |
+|  | Growth against its earlier rate | a loss in Mar 2023: no earlier growth rate to drop from | — |
+|  | Stability | a loss in one of the 4 years | 0 |
+| **Return on equity** (10%) — **6** | Return on equity | 1.6% (Mar 2026: profit ₹153 cr on average equity ₹9,560 cr) | 6 |
+| **Industry group** (5%) — **100** | Other strong companies in the industry | industry Logistics Solution Provider: 5 other companies strong now — MAHLOG (turnaround), SHADOWFAX (+346.2%), TVSSCS (+128.6%), SKYWAYS (+126.0%), VRLLOG (+106.7%) | 100 |
+
+### Chart — B+ 74
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **100** | The pattern's core rules, and whether its breakout holds | Flat base, breakout 2026-04-08: passes every core rule; the last close +1.4% from the pivot | 100 |
+| **Price trend** (20%) — **57** | Against the 30-week average, and the 52-week high | sideways; 11.2% below the 52-week high | 57 |
+| **Relative strength** (25%) — **47** | The RS line against the Nifty 500 over 26 weeks | -1.7% | 47 |
+|  | The RS line against its 52-week high | 14.1% below it | 48 |
+| **Volume** (20%) — **79** | The last 3 weeks against the 10 before | 0.82x, the price +1.4%: volume about the same as before | 50 |
+|  | Volume on up days against down days, 50 sessions | 1.91x | 96 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 2 up, 0 down | 100 |
 
 ## The connections
 
@@ -79,7 +119,7 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---:|---:|---:|---:|---:|---:|
 | ₹465.15 | ₹524.00 | ₹364.65 | 11.2% | ₹427.27 | ₹448.34 |
 
-**Volume.** Normal volume (the average of the last 50 sessions) is 3,513,765 shares a day. The last 10 sessions averaged 0.83x the 50 before them — about the same. Over those 50 sessions the up days traded 1.91x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-11-08, 2026-11-20) against 0 such down weeks — accumulation. Inside the flat base (broke out 2026-07-01) — dry-up near the low: the quietest week near the low (2026-06-05) traded 67.8% of the base's average weekly volume; accumulation: 2 up week(s) on volume ≥ 1.5x the 10-week average (2026-06-25, 2026-07-03); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 1 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 0.82x the average day of the 10 weeks before them — about the same — week by week 1.14x → 0.61x → 0.68x (mixed), while the price went +1.4%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 3,513,765 shares a day. The last 10 sessions averaged 0.83x the 50 before them — about the same. Over those 50 sessions the up days traded 1.91x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-11-08, 2026-11-20) against 0 such down weeks — accumulation. Inside the flat base (broke out 2026-07-01) — dry-up near the low: the quietest week near the low (2026-06-05) traded 67.8% of the base's average weekly volume; accumulation: 2 up week(s) on volume ≥ 1.5x the 10-week average (2026-06-25, 2026-07-03); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 1 up week(s) on such volume.
 
 **What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹524.00 is 12.7% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 4,919,272 shares — 40% above today's normal volume of 3,513,765 (a major breakout: 200%+ above, 10,541,295+). The Nifty 500 is in an uptrend today.
 
@@ -123,7 +163,7 @@ Industry: Logistics Solution Provider (Transport Services).
 
 **Annual growth against its earlier rate:** a loss in Mar 2023: no earlier growth rate to drop from.
 
-**P/E 166.1** — the close of 2026-12-08 (₹465.15) ÷ the EPS of the four quarters to Sep 2026 (₹2.80 with exceptional items taken out; ₹2.47 as reported); above the 60–115 the winners' P/Es expanded to; a year ago 220.8. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 166.1** — the close of 2026-12-08 (₹465.15) ÷ the EPS of the four quarters to Sep 2026 (₹2.80 with exceptional items taken out; ₹2.47 as reported); above the 60–115 the winners' P/Es expanded to; a year ago 214.0. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 
@@ -154,7 +194,7 @@ Industry: Logistics Solution Provider (Transport Services).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹0.54 against ₹-0.67 in Sep 2025 — a loss a year ago, a profit now | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: a loss a year ago, a profit now | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +0.0%; Jun 2026 -64.8%; Sep 2026 a loss a year ago, a profit now | ❌ **fail** |

@@ -8,7 +8,47 @@
 
 **Together:** a pattern, but none that passes its core rules; the latest quarter is not strong. Price ahead of the earnings.
 
+**Rating: B 65** — earnings B 60, chart B+ 69 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/TANLA.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — B 60
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **54** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹11.04 against ₹9.43 in Sep 2025 — +17.1% | 41 |
+|  | … with exceptional items taken out | profit without exceptional items ₹146 cr against ₹125 cr, per share +17.1% (no exceptional items in either quarter) | 41 |
+|  | Sales | Sep 2026: sales ₹1,352 cr against ₹1,078 cr — +25.4% | 78 |
+| **Quality of the earnings** (15%) — **75** | Operating profit | Sep 2026: operating profit ₹214 cr against ₹177 cr — +20.9%; other income ₹12 cr of a profit before tax of ₹187 cr | 93 |
+|  | Operating margin | Sep 2026: operating margin 16% against 16% a year earlier | 75 |
+|  | Profit against sales | Sep 2026: PAT +16.8% against sales +25.4% (PAT margin 10.8% against 11.6%) | 40 |
+|  | Dilution | shares (profit ÷ EPS) 13.2 crore against 13.3 crore a year earlier: -0.2%; EPS +17.1% | 100 |
+| **Trend of quarterly growth** (15%) — **55** | The last three quarters at 25%+ | 0 of 3 | 0 |
+|  | Acceleration and deceleration | accelerating | 85 |
+| **Annual record** (25%) — **52** | EPS higher in each of the last 3 years | 2 of 3 years | 55 |
+|  | EPS growth a year over 3 years | EPS compounded +4.8% a year over 3 years (Mar 2023 ₹33.31 → Mar 2026 ₹38.39) | 13 |
+|  | Growth against its earlier rate | EPS +6.4% a year from Mar 2023 to Mar 2025, then +1.9% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from | 100 |
+|  | Stability | log EPS deviates 0.051 on average from its trend (trend +3.5% a year) | 100 |
+| **Return on equity** (10%) — **76** | Return on equity | 21.4% (Mar 2026: profit ₹509 cr on average equity ₹2,378 cr) | 76 |
+| **Industry group** (5%) — **75** | Other strong companies in the industry | industry Software Products: 1 other company strong now — CAPILLARY (+6775.0%) | 75 |
+
+### Chart — B+ 69
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **44** | The pattern's core rules, and whether its breakout holds | Flat base, forming: passes 8 of 12 core rules | 44 |
+| **Price trend** (20%) — **88** | Against the 30-week average, and the 52-week high | uptrend; 9.9% below the 52-week high | 88 |
+| **Relative strength** (25%) — **79** | The RS line against the Nifty 500 over 26 weeks | +20.6% | 91 |
+|  | The RS line against its 52-week high | 11.2% below it | 60 |
+| **Volume** (20%) — **82** | The last 3 weeks against the 10 before | 0.67x, the price +0.8%: quiet — lighter volume with the price flat | 55 |
+|  | Volume on up days against down days, 50 sessions | 3.13x | 100 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 4 up, 1 down | 100 |
 
 ## The connections
 
@@ -70,7 +110,7 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---:|---:|---:|---:|---:|---:|
 | ₹666.00 | ₹738.95 | ₹365.90 | 9.9% | ₹621.03 | ₹566.42 |
 
-**Volume.** Normal volume (the average of the last 50 sessions) is 1,051,397 shares a day. The last 10 sessions averaged 0.70x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 3.13x the volume of the down days (more on the way up). In the last 13 weeks: 4 up weeks on 1.5x+ the 10-week average volume (2026-10-16, 2026-10-30, 2026-11-08, 2026-11-13) against 1 such down week (2026-10-23) — accumulation. Inside the flat base (forming) — dry-up near the low: the quietest week near the low (2026-11-27) traded 66.0% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 0.67x the average day of the 10 weeks before them — lighter — week by week 0.66x → 0.66x → 0.73x (rising), while the price went +0.8%: **quiet — lighter volume with the price flat**. Normal volume (the average of the last 50 sessions) is 1,051,397 shares a day. The last 10 sessions averaged 0.70x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 3.13x the volume of the down days (more on the way up). In the last 13 weeks: 4 up weeks on 1.5x+ the 10-week average volume (2026-10-16, 2026-10-30, 2026-11-08, 2026-11-13) against 1 such down week (2026-10-23) — accumulation. Inside the flat base (forming) — dry-up near the low: the quietest week near the low (2026-11-27) traded 66.0% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
 **What a breakout will take.** A close above the pivot ₹738.95 — 10.9% above the last close ₹666.00 — on at least 1,471,957 shares — 40% above today's normal volume of 1,051,397 (a major breakout: 200%+ above, 3,154,191+). Even then the flat base would not qualify as it stands: it fails flat length, flat depth, sideways, consolidation. The Nifty 500 is in an uptrend today.
 
@@ -111,7 +151,7 @@ Industry: Software Products (IT - Software).
 
 **Annual growth against its earlier rate:** EPS +6.4% a year from Mar 2023 to Mar 2025, then +1.9% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 15.9** — the close of 2026-12-08 (₹666.00) ÷ the EPS of the four quarters to Sep 2026 (₹41.80); under the 25–50 at which most of the biggest winners began; a year ago 15.5. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 15.9** — the close of 2026-12-08 (₹666.00) ÷ the EPS of the four quarters to Sep 2026 (₹41.80); under the 25–50 at which most of the biggest winners began; a year ago 14.9. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 
@@ -142,7 +182,7 @@ Industry: Software Products (IT - Software).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹11.04 against ₹9.43 in Sep 2025 — +17.1% | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +17.1% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +16.2%; Jun 2026 +21.8%; Sep 2026 +17.1% | ❌ **fail** |

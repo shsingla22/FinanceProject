@@ -25,6 +25,11 @@ TIGHT_MIN_WEEKS = 2          # SKILL: at least two such weeks in the last six we
 TIGHT_LAST_WEEKS = 6
 DRYUP_RATIO = 0.75           # SKILL: "volume dry-ups near the lows" — volume at most 75% of normal
 ACCUM_VOL = 1.50             # SKILL: "big volume increases" — a week's volume at least 1.5x its 10-week average
+RECENT_VOL_WEEKS = 3         # the volume of the last 3 weeks (the one in progress included), each week and together …
+RECENT_VOL_BASE_WEEKS = 10   # SKILL: … against the 10 weeks before them (the span of the skill's weekly-volume average),
+                             #        as average volume a day, so that a short or unfinished week compares fairly
+RECENT_VOL_HEAVY = 1.25      # SKILL: heavier — 25%+ above the earlier weeks' (lighter: at or under DRYUP_RATIO, 75%)
+RECENT_PRICE_FLAT = 0.02     # SKILL: a price change within 2% over the three weeks is flat
 
 # --------------------------------------------------------------- cup with handle
 CUP_DEPTH_MIN = 0.12         # "The usual correction from the top to bottom varies from 12-15% range …"

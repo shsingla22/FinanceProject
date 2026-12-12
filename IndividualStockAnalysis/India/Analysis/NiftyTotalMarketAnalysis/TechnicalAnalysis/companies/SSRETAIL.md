@@ -8,7 +8,47 @@
 
 **Together:** a pattern, but none that passes its core rules; the earnings qualify. Too little history to compare.
 
+**Rating: B+ 69** — earnings A+ 98, chart D 39 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/SSRETAIL.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — A+ 98
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **100** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹3.73 against ₹1.57 in Sep 2025 — +137.6% | 100 |
+|  | … with exceptional items taken out | profit without exceptional items ₹28 cr against ₹12 cr, per share +137.6% (no exceptional items in either quarter) | 100 |
+|  | Sales | Sep 2026: sales ₹940 cr against ₹503 cr — +86.9% | 100 |
+| **Quality of the earnings** (15%) — **94** | Operating profit | Sep 2026: operating profit ₹52 cr against ₹26 cr — +100.0%; other income ₹1 cr of a profit before tax of ₹36 cr | 100 |
+|  | Operating margin | Sep 2026: operating margin 6% against 5% a year earlier | 83 |
+|  | Profit against sales | Sep 2026: PAT +154.5% against sales +86.9% (PAT margin 3.0% against 2.2%) | 100 |
+|  | Dilution | the share count cannot be read closely enough (a quarterly profit under ₹20 crore, or a loss) | — |
+| **Trend of quarterly growth** (15%) — **100** | The last three quarters at 25%+ | 2 of 2 | 100 |
+|  | Acceleration and deceleration | too few quarters | — |
+| **Annual record** (25%) — **100** | EPS higher in each of the last 3 years | 3 of 3 years | 100 |
+|  | EPS growth a year over 3 years | EPS compounded +75.0% a year over 3 years (Mar 2023 ₹1.55 → Mar 2026 ₹8.31) | 100 |
+|  | Growth against its earlier rate | EPS +86.0% a year from Mar 2023 to Mar 2025, then +55.0% in Mar 2026 | 100 |
+|  | Stability | log EPS deviates 0.100 on average from its trend (trend +72.3% a year) | 100 |
+| **Return on equity** (10%) — **90** | Return on equity | 33.0% (Mar 2026: profit ₹62 cr on average equity ₹188 cr) | 90 |
+| **Industry group** (5%) — **100** | Other strong companies in the industry | industry Speciality Retail: 3 other companies strong now — LENSKART (+114.8%), BUILDPRO (+57.0%), AVL (+40.4%) | 100 |
+
+### Chart — D 39
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **36** | The pattern's core rules, and whether its breakout holds | Double bottom, forming: passes 6 of 10 core rules | 36 |
+| **Price trend** (20%) — not rated | Against the 30-week average, and the 52-week high | too little history; 26.8% below the 52-week high | — |
+| **Relative strength** (25%) — not rated | The RS line against the Nifty 500 over 26 weeks | — | — |
+|  | The RS line against its 52-week high | — | — |
+| **Volume** (20%) — **44** | The last 3 weeks against the 10 before | — | — |
+|  | Volume on up days against down days, 50 sessions | 0.89x | 39 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 0 down | 50 |
 
 ## The connections
 
@@ -131,7 +171,7 @@ Industry: Speciality Retail (Retailing).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹3.73 against ₹1.57 in Sep 2025 — +137.6% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +137.6% — over 70%, like three of four of the best performers | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. | only 2 quarter(s) with a year-earlier quarter | — n/a |

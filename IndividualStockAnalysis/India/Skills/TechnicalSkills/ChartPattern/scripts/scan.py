@@ -237,6 +237,17 @@ def company_page(b: D.Bars, m: dict, pats: list, main, snap: dict, today: list, 
     A += [market_line(mkt, m["symbol"], b), ""]
     if newer_line(lst, bnc):
         A += [newer_line(lst, bnc), ""]
+    rv = R.recent_volume(b)
+    A += ["## Volume — the last 3 weeks against the weeks before", "", R.recent_volume_words(rv), ""]
+    if rv:
+        A += [f"Each week's average volume a day (NSE + BSE) against the average day of the {K.RECENT_VOL_BASE_WEEKS} weeks before the three "
+              f"({rv['before_daily']:,.0f} shares):", "",
+              "| Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |", "|---|---:|---:|---:|---:|"]
+        A += [f"| {w['week']}{' (in progress)' if w is rv['weeks'][-1] and w['sessions'] < 5 else ''} | {w['sessions']} | {w['daily']:,.0f} | "
+              f"{w['vs_before']:.2f}x | {R.pct(w['price'], True)} |" for w in rv["weeks"]]
+        A += [f"| **The {len(rv['weeks'])} weeks** | {sum(w['sessions'] for w in rv['weeks'])} | "
+              f"{sum(w['daily'] * w['sessions'] for w in rv['weeks']) / sum(w['sessions'] for w in rv['weeks']):,.0f} | **{rv['vs_before']:.2f}x** | "
+              f"**{R.pct(rv['price'], True)}** |", ""]
     A += ["## Where the stock stands", "",
           "| Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |",
           "|---:|---:|---:|---:|---:|---:|---:|",
@@ -298,6 +309,7 @@ def run_one(args: tuple) -> dict | None:
     (Path(out_dir) / "companies" / f"{fname(m['symbol'])}.md").write_text(company_page(b, m, pats, main, snap, today, charts, _MKT, lst, bnc))
     return {"symbol": m["symbol"], "company": m["company"], "segment": MK.segment(_RANK.get(m["symbol"])), "rank": _RANK.get(m["symbol"]),
             "group": _GROUP.get(m["symbol"], D.INDEX_GROUP), "snapshot": snap, "listing": lst, "bounce": bnc,
+            "recent_volume": R.recent_volume(b),
             "patterns": [as_dict(b, p) for p in judged], "main": None if main is None else judged.index(main),
             "today": [{"key": c.key, "result": c.mark(), "measured": c.measured} for c in today],
             "all_found": dict(Counter(f"{p.key}:{p.stage}" for p in pats))}
@@ -370,15 +382,17 @@ def render(record: dict) -> str:
     # ---- 1–3
     A += ["## 1. Breakouts in the last month — every core rule passes", "",
           "The stock closed above the pattern's pivot on volume at least 40% above its 50-day average.", ""]
-    A += (["| Company | Group | Pattern | Breakout | Pivot | Volume vs normal | Last close vs pivot | Depth | Strengtheners passed | §11 |",
-           "|---|---|---|---|---:|---:|---:|---:|---:|---|"]
+    A += (["| Company | Group | Pattern | Breakout | Pivot | Volume vs normal | Last close vs pivot | Depth | Strengtheners passed | "
+           "Volume, last 3 weeks vs the 10 before (week by week) | §11 |", "|---|---|---|---|---:|---:|---:|---:|---:|---|---|"]
           + [f"| {link(c['symbol'])} — {c['company']} | {_gs(c)} | {p['pattern']} | {p['breakout_date']} | ₹{p['pivot']:,.2f} | {_val(p, 'breakout_volume', True)} | "
-             f"{R.pct(p['outcome']['now_vs_pivot'], True)} | {R.pct(p['depth'])} | {_soft(p)} | {_sell(p)} |" for c, p in recent]) if recent else ["None in the last month."]
+             f"{R.pct(p['outcome']['now_vs_pivot'], True)} | {R.pct(p['depth'])} | {_soft(p)} | {R.recent_volume_cell(c.get('recent_volume'))} | {_sell(p)} |"
+             for c, p in recent]) if recent else ["None in the last month."]
     A += ["", "## 2. Patterns forming now — every core rule passes so far", "",
           "No breakout yet: the pivot is the price to watch, with volume at least 40–50% above normal on the day it is crossed.", ""]
-    A += (["| Company | Group | Pattern | Pivot | Pivot above last close | Started | Depth | Strengtheners passed |", "|---|---|---|---:|---:|---|---:|---:|"]
+    A += (["| Company | Group | Pattern | Pivot | Pivot above last close | Started | Depth | Strengtheners passed | "
+           "Volume, last 3 weeks vs the 10 before (week by week) |", "|---|---|---|---:|---:|---|---:|---:|---|"]
           + [f"| {link(c['symbol'])} — {c['company']} | {_gs(c)} | {p['pattern']} | ₹{p['pivot']:,.2f} | {R.pct(p.get('to_pivot'))} | {p['start_date']} | "
-             f"{R.pct(p['depth'])} | {_soft(p)} |" for c, p in forming]) if forming else ["None at present."]
+             f"{R.pct(p['depth'])} | {_soft(p)} | {R.recent_volume_cell(c.get('recent_volume'))} |" for c, p in forming]) if forming else ["None at present."]
     A += ["", "## 3. Earlier qualifying breakouts in the year — and what followed", "",
           "Every pattern of the year that passed every core rule and broke out more than a month ago, with the closes since.", ""]
     A += (["| Company | Group | Pattern | Breakout | Pivot | Volume vs normal | Best close since | Worst close since | Last close vs pivot | §11 |",
@@ -466,8 +480,9 @@ def render(record: dict) -> str:
              f"{c['bounce']['low_date']} | {R.pct(c['bounce']['up'], True)} | "
              f"{'—' if c.get('main') is None else c['patterns'][c['main']]['pattern'] + (' · **qualifies**' if c['patterns'][c['main']]['qualifies'] else '')} |"
              for c in bounce]) if bounce else ["None at present."]
-    # ---- 8 method
-    A += ["", "## 8. How the document's rules are read", "",
+    A += [""] + volume_section(cos)
+    # ---- 9 method
+    A += ["## 9. How the document's rules are read", "",
           "Every rule, with exactly how it is measured and which numbers are the skill's own, is in "
           "`Skills/TechnicalSkills/ChartPattern/HOW_THE_SKILL_WORKS.md`. In short:", "",
           "**General rules (every pattern).** A clear and definite uptrend into the base (its start within 10% of the year's high, the 30-week average "
@@ -475,16 +490,65 @@ def render(record: dict) -> str:
     for key, mod in P.items():
         A += [f"**{mod.NAME}**", "", "| Document | Measured as |", "|---|---|"] + [f"| {a} | {b} |" for a, b in getattr(mod, "METHOD", [])] + [""]
     A += ["**Sections 9–12, over every pattern**", "", "| Document | Measured as |", "|---|---|"] + [f"| {a} | {b} |" for a, b in OM] + [""]
-    # ---- 9 every company
-    A += ["## 9. Every company", "", "| Company | Group | Segment | Listed | Pattern | Status |", "|---|---|---|---|---|---|"]
+    # ---- 10 every company
+    A += ["## 10. Every company", "", "| Company | Group | Segment | Listed | Pattern | Status | Volume, last 3 weeks vs the 10 before |",
+          "|---|---|---|---|---|---|---|"]
     for c in sorted(cos, key=lambda c: c["symbol"]):
         p = c["patterns"][c["main"]] if c.get("main") is not None else None
         ls = c.get("listing") or {}
         A.append(f"| {link(c['symbol'])} — {c['company']} | {_gs(c)} | {c.get('segment', '')} | "
                  f"{ls.get('listed', '—')[:4]}{' · newer' if ls.get('new_issue') else ''} | "
                  f"{'—' if p is None else p['pattern'] + (' · **qualifies**' if p['qualifies'] else '')} | "
-                 f"{'No pattern in the year' if p is None else p['status'][:140]} |")
+                 f"{'No pattern in the year' if p is None else p['status'][:140]} | {R.recent_volume_cell(c.get('recent_volume'))} |")
     return "\n".join(A) + "\n"
+
+
+def volume_section(cos: list[dict]) -> list[str]:
+    """Section 8: the last three weeks' volume against the ten weeks before — across the companies, beside the
+    patterns forming and the breakouts of the last month, and where the buying and the selling are heaviest."""
+    n, base = K.RECENT_VOL_WEEKS, K.RECENT_VOL_BASE_WEEKS
+    have = [c for c in cos if c.get("recent_volume")]
+    A = [f"## 8. Volume in the last {n} weeks", "",
+         f"Each company's volume over the last {n} weeks (the week in progress included) against the {base} weeks before them, as average volume a "
+         f"day, with the price's move over the same {n} weeks. *Heavier*: {K.RECENT_VOL_HEAVY:.2f}x or more; *lighter*: {K.DRYUP_RATIO:.2f}x or less. "
+         "\"Big volume increases are valuable: on the buy side they signal accumulation — high volume with price advancing\"; \"look for volume "
+         "dry-ups near the lows of a price pattern\"; \"heavy selling volume in base is a red flag\".", "",
+         f"| Volume, last {n} weeks | Price up over 2% | Price within 2% | Price down over 2% | All |", "|---|---:|---:|---:|---:|"]
+    for level, label in (("heavier", "Heavier"), ("about the same", "About the same"), ("lighter", "Lighter")):
+        xs = [c for c in have if c["recent_volume"]["level"] == level]
+        A.append(f"| {label} | " + " | ".join(str(sum(1 for c in xs if c["recent_volume"]["move"] == m)) for m in ("up", "flat", "down")) + f" | {len(xs)} |")
+    A.append("| **All** | " + " | ".join(str(sum(1 for c in have if c["recent_volume"]["move"] == m)) for m in ("up", "flat", "down")) + f" | {len(have)} |")
+
+    def row(c: dict, p: dict | None) -> str:
+        v = c["recent_volume"]
+        where = ("—" if p is None else f"{p['pattern']}, breakout {p['breakout_date']}" if p["stage"] == "breakout" else
+                 f"{p['pattern']}, forming, pivot {R.pct(p.get('to_pivot'))} above")
+        return (f"| {link(c['symbol'])} — {c['company']} | {_gs(c)} | {where} | {'—' if p is None else 'yes' if p['qualifies'] else len(p['failed_core'])} | "
+                f"{v['vs_before']:.2f}x | {' → '.join(format(w['vs_before'], '.2f') for w in v['weeks'])} | {v['path']} | {R.pct(v['price'], True)} | {v['reading']} |")
+    head = [f"| Company | Group | Pattern | Qualifies (or core rules failed) | Volume, {n} weeks vs the {base} before | Week by week | Moving | "
+            f"Price over the {n} weeks | Reading |", "|---|---|---|---|---:|---|---|---:|---|"]
+    lead = lambda c: c["patterns"][c["main"]] if c.get("main") is not None else None                       # noqa: E731
+    near = [(c, p) for c in have for p in [lead(c)] if p is not None and len(p["failed_core"]) <= 1]
+    form = sorted([x for x in near if x[1]["stage"] == "forming"], key=lambda x: x[1].get("to_pivot", 9))
+    A += ["", f"**Patterns forming now that pass every core rule or all but one** ({len(form)}) — the nearest to their pivot first. Volume drying up "
+          "in a base is what the document looks for; heavier volume with the price falling is selling.", ""]
+    A += head + [row(c, p) for c, p in form[:40]] if form else ["None."]
+    if len(form) > 40:
+        A.append(f"| … and {len(form) - 40} more | | | | | | | | |")
+    brk = sorted([x for x in near if x[1]["stage"] == "breakout" and x[1]["outcome"]["sessions_since"] <= K.RECENT_BREAKOUT_SESSIONS],
+                 key=lambda x: x[1]["breakout_date"], reverse=True)
+    A += ["", f"**Breakouts of the last month that pass every core rule or all but one** ({len(brk)}) — the newest first. A breakout should hold "
+          "its volume: heavier volume with the price rising.", ""]
+    A += head + [row(c, p) for c, p in brk[:40]] if brk else ["None."]
+    if len(brk) > 40:
+        A.append(f"| … and {len(brk) - 40} more | | | | | | | | |")
+    buy = sorted([c for c in have if c["recent_volume"]["level"] == "heavier" and c["recent_volume"]["move"] == "up"], key=lambda c: -c["recent_volume"]["vs_before"])
+    sell = sorted([c for c in have if c["recent_volume"]["level"] == "heavier" and c["recent_volume"]["move"] == "down"], key=lambda c: -c["recent_volume"]["vs_before"])
+    A += ["", f"**The heaviest buying** — the largest rises in volume with the price up, of {len(buy)} companies:", ""]
+    A += head + [row(c, lead(c)) for c in buy[:30]] if buy else ["None."]
+    A += ["", f"**The heaviest selling** — the largest rises in volume with the price down, of {len(sell)} companies:", ""]
+    A += head + [row(c, lead(c)) for c in sell[:30]] if sell else ["None."]
+    return A + [""]
 
 
 def _g(c: dict) -> str:

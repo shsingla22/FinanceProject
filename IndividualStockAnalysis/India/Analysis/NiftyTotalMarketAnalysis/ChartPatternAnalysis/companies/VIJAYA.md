@@ -12,6 +12,19 @@ It passes the pattern's own rules and the general rules, and fails only the rule
 
 **Listed on NSE** on 2021-09-14 (5.2 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹848.00 on 2026-03-30, with the Nifty 500 in a correction, and is +93.3% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
+## Volume — the last 3 weeks against the weeks before
+
+The last 3 weeks traded 1.44x the average day of the 10 weeks before them — heavier — week by week 2.94x → 0.59x → 0.56x (falling), while the price went +4.3%: **buying — heavier volume as the price rises**.
+
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (172,089 shares):
+
+| Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
+|---|---:|---:|---:|---:|
+| 2026-11-27 | 4 | 505,340 | 2.94x | -1.3% |
+| 2026-12-04 | 5 | 102,167 | 0.59x | +5.2% |
+| 2026-12-08 (in progress) | 2 | 96,186 | 0.56x | +0.4% |
+| **The 3 weeks** | 11 | 247,688 | **1.44x** | **+4.3%** |
+
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |

@@ -8,7 +8,47 @@
 
 **Together:** a flat base (breakout 2025-12-12) one core rule short — it fails rs outperform; the latest quarter is strong, but the earnings fail more than one core rule. Earnings ahead of the price.
 
+**Rating: B+ 66** — earnings A+ 87, chart C 45 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/HINDZINC.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — A+ 87
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **100** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹15.18 against ₹6.27 in Sep 2025 — +142.1% | 100 |
+|  | … with exceptional items taken out | profit without exceptional items ₹6,412 cr against ₹2,649 cr, per share +142.1% (no exceptional items in either quarter) | 100 |
+|  | Sales | Sep 2026: sales ₹15,093 cr against ₹8,549 cr — +76.5% | 100 |
+| **Quality of the earnings** (15%) — **100** | Operating profit | Sep 2026: operating profit ₹9,248 cr against ₹4,445 cr — +108.1%; other income ₹374 cr of a profit before tax of ₹8,572 cr | 100 |
+|  | Operating margin | Sep 2026: operating margin 61% against 52% a year earlier | 100 |
+|  | Profit against sales | Sep 2026: PAT +142.1% against sales +76.5% (PAT margin 42.5% against 31.0%) | 100 |
+|  | Dilution | shares (profit ÷ EPS) 422.4 crore against 422.5 crore a year earlier: -0.0%; EPS +142.1% | 100 |
+| **Trend of quarterly growth** (15%) — **90** | The last three quarters at 25%+ | 3 of 3 | 100 |
+|  | Acceleration and deceleration | accelerating | 85 |
+| **Annual record** (25%) — **54** | EPS higher in each of the last 3 years | 2 of 3 years | 55 |
+|  | EPS growth a year over 3 years | EPS compounded +9.6% a year over 3 years (Mar 2023 ₹24.88 → Mar 2026 ₹32.74) | 25 |
+|  | Growth against its earlier rate | EPS -0.8% a year from Mar 2023 to Mar 2025, then +33.6% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from | 100 |
+|  | Stability | log EPS deviates 0.148 on average from its trend (trend +11.8% a year) | 84 |
+| **Return on equity** (10%) — **100** | Return on equity | 76.9% (Mar 2026: profit ₹13,832 cr on average equity ₹17,978 cr) | 100 |
+| **Industry group** (5%) — **100** | Other strong companies in the industry | broad industry Non - Ferrous Metals: 4 other companies strong now — HINDCOPPER (+182.1%), VAML (+117.8%), HINDALCO (+58.9%), NATIONALUM (+28.2%) | 100 |
+
+### Chart — C 45
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **85** | The pattern's core rules, and whether its breakout holds | Flat base, breakout 2025-12-12: passes 12 of 13 core rules; the last close +3.1% from the pivot | 85 |
+| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 25.2% below the 52-week high | 10 |
+| **Relative strength** (25%) — **19** | The RS line against the Nifty 500 over 26 weeks | -8.9% | 32 |
+|  | The RS line against its 52-week high | 26.6% below it | 0 |
+| **Volume** (20%) — **39** | The last 3 weeks against the 10 before | 1.08x, the price +5.1%: volume about the same as before | 50 |
+|  | Volume on up days against down days, 50 sessions | 0.89x | 39 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 1 down | 25 |
 
 ## The connections
 
@@ -74,7 +114,7 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---:|---:|---:|---:|---:|---:|
 | ₹548.30 | ₹733.00 | ₹482.00 | 25.2% | ₹536.12 | ₹559.90 |
 
-**Volume.** Normal volume (the average of the last 50 sessions) is 3,958,009 shares a day. The last 10 sessions averaged 1.03x the 50 before them — about the same. Over those 50 sessions the up days traded 0.89x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 1 such down week (2026-11-20) — distribution. Inside the double bottom (forming) — dry-up near the low: the quietest week near the low (2026-10-09) traded 50.4% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 1 such down week(s) (2026-11-20); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 1 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 1.08x the average day of the 10 weeks before them — about the same — week by week 1.54x → 0.89x → 0.66x (falling), while the price went +5.1%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 3,958,009 shares a day. The last 10 sessions averaged 1.03x the 50 before them — about the same. Over those 50 sessions the up days traded 0.89x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 1 such down week (2026-11-20) — distribution. Inside the double bottom (forming) — dry-up near the low: the quietest week near the low (2026-10-09) traded 50.4% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 1 such down week(s) (2026-11-20); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 1 up week(s) on such volume.
 
 **What a breakout will take.** A close above the pivot ₹632.00 — 15.3% above the last close ₹548.30 — on at least 5,541,213 shares — 40% above today's normal volume of 3,958,009 (a major breakout: 200%+ above, 11,874,027+). Even then the double bottom would not qualify as it stands: it fails vs market, base length, second bottom, rs recovery, rs outperform. The Nifty 500 is in an uptrend today.
 
@@ -116,7 +156,7 @@ Industry: Zinc (Non - Ferrous Metals).
 
 **Annual growth against its earlier rate:** EPS -0.8% a year from Mar 2023 to Mar 2025, then +33.6% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 11.1** — the close of 2026-12-08 (₹548.30) ÷ the EPS of the four quarters to Sep 2026 (₹49.26 with exceptional items taken out; ₹49.30 as reported); under the 25–50 at which most of the biggest winners began; a year ago 20.9. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 11.1** — the close of 2026-12-08 (₹548.30) ÷ the EPS of the four quarters to Sep 2026 (₹49.26 with exceptional items taken out; ₹49.30 as reported); under the 25–50 at which most of the biggest winners began; a year ago 19.6. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 
@@ -147,7 +187,7 @@ Industry: Zinc (Non - Ferrous Metals).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹15.18 against ₹6.27 in Sep 2025 — +142.1% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +142.1% — over 70%, like three of four of the best performers | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +67.5%; Jun 2026 +144.6%; Sep 2026 +142.1% | ✅ pass |

@@ -14,6 +14,7 @@ from __future__ import annotations
 from collections import Counter
 
 import connect as CN
+import rating as RT
 import settings as T
 import studies as ST
 from rows import co, eg, kind_txt, notes, pe_pair, pe_txt, sg
@@ -251,7 +252,7 @@ def breakout_block(r: dict, p: dict) -> list[str]:
     """One breaking-out stock written out: the breakout, the earnings rule by rule, the two together."""
     o = p["outcome"]
     ago = "today" if o["sessions_since"] == 0 else plural(o["sessions_since"], "session") + " ago"
-    return [f"**{co(r)}** · {r['group']} · {r['industry']}", "",
+    return [f"**{co(r)}** · {r['group']} · {r['industry']}", "", "- " + RT.line(r),
             f"- **{'Breaking out now' if is_now(p) else 'Broke out'} — {ago}:** {p['pattern']} — {p['status']}. It {chart_verdict(p)}."] + earnings_lines(r) + [
             at_breakout(r, p), reading(r, p), ""]
 
@@ -265,7 +266,7 @@ def breakout_row(r: dict, p: dict) -> str:
     margin = f"{e['opm']:.0f}% · {e['opm_year_ago']:.0f}%" if e["opm"] is not None and e["opm_year_ago"] is not None else "—"
     due = r.get("next_results")
     n = len(p["failed_core"])
-    return (f"| {co(r)} | {r['group']} | {kind_txt(r)} | {p['pattern']} | {p['breakout_date']}{' · **now**' if is_now(p) else ''} | {vol} | {CN.pc(o['now_vs_pivot'])} | "
+    return (f"| {co(r)} | {r['group']} | {RT.cell(r)} | {kind_txt(r)} | {p['pattern']} | {p['breakout_date']}{' · **now**' if is_now(p) else ''} | {vol} | {CN.pc(o['now_vs_pivot'])} | "
             + ("**passes**" if p["qualifies"] else f"{n}: {keys(p['failed_core'])}" if n <= 2 else f"{n}") + " | "
             + ("**qualify**" if e["qualifies"] else "—" if not e["latest"] else ", ".join(e_rule(k) for k in e["failed_core"]) or "not judged") + " | "
             f"{eg(r)} | {sg(r)} | {trend} | {margin} | {CN.pc(e['eps_cagr'])} | {CN.pc(e['roe'], False)} | {pe_txt(L.get('pe'))} · {pe_txt(e['pe'])} | "
@@ -326,12 +327,12 @@ def breakouts_section(recs: list[dict]) -> list[str]:
           "of the table in 3.1. *EPS, last 3 quarters*: growth on the same quarter a year earlier, oldest first. *Margin*: the operating margin, "
           "latest quarter · a year earlier. *Kind*: growth, cyclical, turnaround or other. *P/E*: on the day of the breakout · today — shown, "
           "not judged. Each company's page has both skills' rules one by one.", "",
-          "| Company | Group | Kind | Pattern | Breakout | Volume that day vs normal | Last close vs pivot | Chart rules failed | Earnings rules failed | "
-          "EPS, latest quarter | Sales | EPS, last 3 quarters | Margin | EPS a year, 3 years | ROE | P/E then · now | On the results | Next results |",
-          "|---|---|---|---|---|---:|---:|---|---|---:|---:|---|---|---:|---:|---|---|---|"]
+          "| Company | Group | Rating (overall · earnings · chart) | Kind | Pattern | Breakout | Volume that day vs normal | Last close vs pivot | Chart rules failed | "
+          "Earnings rules failed | EPS, latest quarter | Sales | EPS, last 3 quarters | Margin | EPS a year, 3 years | ROE | P/E then · now | On the results | Next results |",
+          "|---|---|---|---|---|---|---:|---:|---|---|---:|---:|---|---|---:|---:|---|---|---|"]
     A += [breakout_row(r, p) for r, p in bo]
     if not bo:
-        A.append("| None | | | | | | | | | | | | | | | | | |")
+        A.append("| None | | | | | | | | | | | | | | | | | | |")
     return A + [""]
 
 
@@ -403,7 +404,8 @@ def volume_line(r: dict) -> str:
     if not v:
         return "- **Volume.** Too little history to measure."
     rv, ud = v["recent_vs_before"], v["up_vs_down"]
-    s = f"- **Volume.** Normal volume (the average of the last {CP.K.NORMAL_VOL_SESSIONS} sessions) is {shares(v['normal'])} shares a day. "
+    w = r.get("recent_volume")
+    s = "- **Volume.** " + (CP.R.recent_volume_words(w) + " " if w else "") + f"Normal volume (the average of the last {CP.K.NORMAL_VOL_SESSIONS} sessions) is {shares(v['normal'])} shares a day. "
     if rv is not None:
         s += (f"The last {T.VOLUME_RECENT} sessions averaged {rv:.2f}x the {T.VOLUME_BEFORE} before them — "
               + ("volume is rising" if rv >= T.VOLUME_RISING else "volume is drying up" if rv <= CP.K.DRYUP_RATIO else "about the same") + ". ")
@@ -456,13 +458,14 @@ def chart_block(r: dict, phase: str | None) -> list[str]:
             f"{years_words(r)}; ROE {CN.pc(e['roe'], False)}; P/E {pe_pair(r)}; {e['strengtheners']} of {e['strengtheners_judged']} strengthening rules pass"
             + (f" · next results {due['quarter']}, about {due['expected']}" if due else "") + "*", ""]
     if not r["price_history"]:
-        return head + ["Too little price history for a chart.", ""]
-    return head + [price_line(r), base_line(r), breakouts_line(r), volume_line(r), needs_line(r, phase), ""]
+        return head + ["- " + RT.line(r), "", "Too little price history for a chart.", ""]
+    return head + ["- " + RT.line(r), price_line(r), base_line(r), breakouts_line(r), volume_line(r), needs_line(r, phase), ""]
 
 
 def chart_row(r: dict, rule: bool = False) -> str:
     """One company's chart in a row; with `rule`, the earnings rule it fails comes first."""
-    return f"| {co(r)} | {r['group']} | {r['industry']} | {kind_txt(r)} | " + (f"{e_failed(r)} | " if rule else "") + f"{pe_pair(r)} | " + _chart_cells(r)
+    return (f"| {co(r)} | {r['group']} | {r['industry']} | {RT.cell(r)} | {kind_txt(r)} | " + (f"{e_failed(r)} | " if rule else "") + f"{pe_pair(r)} | "
+            + _chart_cells(r))
 
 
 def _chart_cells(r: dict) -> str:
@@ -491,13 +494,14 @@ def _counts(qs: list[dict]) -> list[str]:
 
 
 def _glance(qs: list[dict], rule: bool) -> list[str]:
-    A = ["| Company | Group | Industry | Kind | " + ("The earnings rule it fails | " if rule else "") + "P/E (a year ago) | EPS, latest quarter | Sales | Price trend | "
+    A = ["| Company | Group | Industry | Rating (overall · earnings · chart) | Kind | " + ("The earnings rule it fails | " if rule else "")
+         + "P/E (a year ago) | EPS, latest quarter | Sales | Price trend | "
          "Below 52-week high | Base forming | Pivot | Pivot above last close | Core chart rules the base fails | Latest breakout | Volume, last 2 weeks | "
          "A breakout needs (shares a day) |",
-         "|---|---|---|---|" + ("---|" if rule else "") + "---:|---:|---:|---|---:|---|---:|---:|---|---|---:|---:|"]
+         "|---|---|---|---|---|" + ("---|" if rule else "") + "---:|---:|---:|---|---:|---|---:|---:|---|---|---:|---:|"]
     A += [chart_row(r, rule) for r in qs]
     if not qs:
-        A.append("| None |" + " |" * (16 if rule else 15))
+        A.append("| None |" + " |" * (17 if rule else 16))
     return A + [""]
 
 

@@ -12,6 +12,19 @@
 
 **Listed on NSE** on 2003-06-17 (23.5 years ago).
 
+## Volume — the last 3 weeks against the weeks before
+
+The last 3 weeks traded 0.50x the average day of the 10 weeks before them — lighter — week by week 0.57x → 0.45x → 0.48x (mixed), while the price went -9.5%: **selling drying up — lighter volume as the price falls**.
+
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (2,778,529 shares):
+
+| Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
+|---|---:|---:|---:|---:|
+| 2026-11-27 | 4 | 1,574,708 | 0.57x | -2.3% |
+| 2026-12-04 | 5 | 1,241,149 | 0.45x | -5.9% |
+| 2026-12-08 (in progress) | 2 | 1,321,153 | 0.48x | -1.6% |
+| **The 3 weeks** | 11 | 1,376,990 | **0.50x** | **-9.5%** |
+
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |

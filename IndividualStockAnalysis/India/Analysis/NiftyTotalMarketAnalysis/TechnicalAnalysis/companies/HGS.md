@@ -8,7 +8,47 @@
 
 **Together:** a pattern, but none that passes its core rules; the latest quarter is not strong. Neither rising.
 
+**Rating: E 20** — earnings E 21, chart E 19 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/HGS.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — E 21
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **0** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹-0.63 against ₹-4.20 in Sep 2025 — a loss now | 0 |
+|  | … with exceptional items taken out | profit without exceptional items ₹-3 cr against ₹-20 cr, per share a loss now (no exceptional items in either quarter) | 0 |
+|  | Sales | Sep 2026: sales ₹1,076 cr against ₹1,091 cr — -1.4% | 0 |
+| **Quality of the earnings** (15%) — **24** | Operating profit | Sep 2026: operating profit ₹20 cr against ₹26 cr — -23.1%; other income ₹138 cr of a profit before tax of ₹-10 cr | 0 |
+|  | Operating margin | Sep 2026: operating margin 2% against 2% a year earlier | 68 |
+|  | Profit against sales | Sep 2026: sales -1.4%; PAT a loss now | 0 |
+|  | Dilution | the share count cannot be read closely enough (a quarterly profit under ₹20 crore, or a loss) | — |
+| **Trend of quarterly growth** (15%) — **42** | The last three quarters at 25%+ | 0 of 3 | 0 |
+|  | Acceleration and deceleration | neither accelerating nor decelerating | 65 |
+| **Annual record** (25%) — **24** | EPS higher in each of the last 3 years | 0 of 3 years | 0 |
+|  | EPS growth a year over 3 years | EPS compounded -52.2% a year over 3 years (Mar 2023 ₹63.22 → Mar 2026 ₹6.92) | 0 |
+|  | Growth against its earlier rate | EPS -35.7% a year from Mar 2023 to Mar 2025, then -73.5% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from | 100 |
+|  | Stability | log EPS deviates 0.212 on average from its trend (trend -49.0% a year) | 63 |
+| **Return on equity** (10%) — **2** | Return on equity | 0.4% (Mar 2026: profit ₹32 cr on average equity ₹8,013 cr) | 2 |
+| **Industry group** (5%) — **100** | Other strong companies in the industry | industry Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO): 3 other companies strong now — RPSGVENT (turnaround), ONEPOINT (+89.2%), FSL (+29.5%) | 100 |
+
+### Chart — E 19
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **25** | The pattern's core rules, and whether its breakout holds | Double bottom, forming: passes 7 of 14 core rules | 25 |
+| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 32.4% below the 52-week high | 10 |
+| **Relative strength** (25%) — **0** | The RS line against the Nifty 500 over 26 weeks | -28.6% | 0 |
+|  | The RS line against its 52-week high | 30.0% below it | 0 |
+| **Volume** (20%) — **41** | The last 3 weeks against the 10 before | 0.74x, the price -2.0%: quiet — lighter volume with the price flat | 55 |
+|  | Volume on up days against down days, 50 sessions | 0.64x | 14 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 0 down | 50 |
 
 ## The connections
 
@@ -76,7 +116,7 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---:|---:|---:|---:|---:|---:|
 | ₹328.00 | ₹485.05 | ₹325.20 | 32.4% | ₹340.12 | ₹385.00 |
 
-**Volume.** Normal volume (the average of the last 50 sessions) is 13,478 shares a day. The last 10 sessions averaged 0.66x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 0.64x the volume of the down days (more on the way down). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out. Inside the double bottom (forming) — dry-up near the low: the quietest week near the low (2026-12-08) traded 8.6% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 1 down week(s) on 2x+ the 10-week average volume (2026-03-06); 3 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 0.74x the average day of the 10 weeks before them — lighter — week by week 0.91x → 0.67x → 0.59x (falling), while the price went -2.0%: **quiet — lighter volume with the price flat**. Normal volume (the average of the last 50 sessions) is 13,478 shares a day. The last 10 sessions averaged 0.66x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 0.64x the volume of the down days (more on the way down). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out. Inside the double bottom (forming) — dry-up near the low: the quietest week near the low (2026-12-08) traded 8.6% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 1 down week(s) on 2x+ the 10-week average volume (2026-03-06); 3 up week(s) on such volume.
 
 **What a breakout will take.** A close above the pivot ₹477.60 — 45.6% above the last close ₹328.00 — on at least 18,870 shares — 40% above today's normal volume of 13,478 (a major breakout: 200%+ above, 40,434+). Even then the double bottom would not qualify as it stands: it fails clear uptrend, prior uptrend, vs market, base length, rs in base, rs recovery, rs outperform. The Nifty 500 is in an uptrend today.
 
@@ -149,7 +189,7 @@ Industry: Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹-0.63 against ₹-4.20 in Sep 2025 — a loss now | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: a loss now | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -317.1%; Jun 2026 -433.6%; Sep 2026 a loss now | ❌ **fail** |

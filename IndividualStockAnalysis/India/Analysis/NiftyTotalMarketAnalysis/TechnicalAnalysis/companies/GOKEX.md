@@ -8,7 +8,47 @@
 
 **Together:** a pattern, but none that passes its core rules; the latest quarter is not strong. Price ahead of the earnings.
 
+**Rating: B+ 68** — earnings B+ 65, chart B+ 72 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/GOKEX.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — B+ 65
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **81** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹5.63 against ₹1.10 in Sep 2025 — +411.8% | 100 |
+|  | … with exceptional items taken out | profit without exceptional items ₹41 cr against ₹8 cr, per share +411.8% (no exceptional items in either quarter) | 100 |
+|  | Sales | Sep 2026: sales ₹1,113 cr against ₹984 cr — +13.1% | 46 |
+| **Quality of the earnings** (15%) — **97** | Operating profit | Sep 2026: operating profit ₹105 cr against ₹65 cr — +61.5%; other income ₹22 cr of a profit before tax of ₹50 cr | 100 |
+|  | Operating margin | Sep 2026: operating margin 9% against 7% a year earlier | 92 |
+|  | Profit against sales | Sep 2026: PAT +412.5% against sales +13.1% (PAT margin 3.7% against 0.8%) | 100 |
+|  | Dilution | the share count cannot be read closely enough (a quarterly profit under ₹20 crore, or a loss) | — |
+| **Trend of quarterly growth** (15%) — **67** | The last three quarters at 25%+ | 1 of 3 | 33 |
+|  | Acceleration and deceleration | accelerating | 85 |
+| **Annual record** (25%) — **38** | EPS higher in each of the last 3 years | 1 of 3 years | 25 |
+|  | EPS growth a year over 3 years | EPS compounded -21.8% a year over 3 years (Mar 2023 ₹28.55 → Mar 2026 ₹13.67) | 0 |
+|  | Growth against its earlier rate | EPS -11.9% a year from Mar 2023 to Mar 2025, then -38.4% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from | 100 |
+|  | Stability | log EPS deviates 0.095 on average from its trend (trend -19.3% a year) | 100 |
+| **Return on equity** (10%) — **18** | Return on equity | 4.7% (Mar 2026: profit ₹100 cr on average equity ₹2,121 cr) | 18 |
+| **Industry group** (5%) — **100** | Other strong companies in the industry | industry Garments & Apparels: 4 other companies strong now — KITEX (turnaround), PGIL (+70.9%), SBC (+41.2%), ARVIND (+38.1%) | 100 |
+
+### Chart — B+ 72
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **48** | The pattern's core rules, and whether its breakout holds | Flat base, breakout 2026-11-20: passes 9 of 13 core rules; the last close +7.7% from the pivot | 48 |
+| **Price trend** (20%) — **88** | Against the 30-week average, and the 52-week high | uptrend; 9.6% below the 52-week high | 88 |
+| **Relative strength** (25%) — **72** | The RS line against the Nifty 500 over 26 weeks | +12.2% | 74 |
+|  | The RS line against its 52-week high | 9.4% below it | 68 |
+| **Volume** (20%) — **97** | The last 3 weeks against the 10 before | 2.33x, the price +7.4%: buying — heavier volume as the price rises | 100 |
+|  | Volume on up days against down days, 50 sessions | 1.79x | 90 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 3 up, 1 down | 100 |
 
 ## The connections
 
@@ -75,7 +115,7 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---:|---:|---:|---:|---:|---:|
 | ₹813.60 | ₹900.05 | ₹531.00 | 9.6% | ₹720.58 | ₹754.56 |
 
-**Volume.** Normal volume (the average of the last 50 sessions) is 578,180 shares a day. The last 10 sessions averaged 2.50x the 50 before them — volume is rising. Over those 50 sessions the up days traded 1.79x the volume of the down days (more on the way up). In the last 13 weeks: 3 up weeks on 1.5x+ the 10-week average volume (2026-11-08, 2026-11-20, 2026-11-27) against 1 such down week (2026-12-04) — accumulation. Inside the flat base (broke out 2026-11-20) — dry-up near the low: the quietest week near the low (2026-10-30) traded 70.5% of the base's average weekly volume; accumulation: 2 up week(s) on volume ≥ 1.5x the 10-week average (2026-11-08, 2026-11-20); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 1 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 2.33x the average day of the 10 weeks before them — heavier — week by week 2.83x → 2.04x → 2.05x (mixed), while the price went +7.4%: **buying — heavier volume as the price rises**. Normal volume (the average of the last 50 sessions) is 578,180 shares a day. The last 10 sessions averaged 2.50x the 50 before them — volume is rising. Over those 50 sessions the up days traded 1.79x the volume of the down days (more on the way up). In the last 13 weeks: 3 up weeks on 1.5x+ the 10-week average volume (2026-11-08, 2026-11-20, 2026-11-27) against 1 such down week (2026-12-04) — accumulation. Inside the flat base (broke out 2026-11-20) — dry-up near the low: the quietest week near the low (2026-10-30) traded 70.5% of the base's average weekly volume; accumulation: 2 up week(s) on volume ≥ 1.5x the 10-week average (2026-11-08, 2026-11-20); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 1 up week(s) on such volume.
 
 **What a breakout will take.** It has already broken out (2026-11-20); the last close is +7.7% from the pivot ₹755.60. No new base is forming; the next breakout needs one. The Nifty 500 is in an uptrend today.
 
@@ -119,7 +159,7 @@ Industry: Garments & Apparels (Textiles & Apparels).
 
 **Annual growth against its earlier rate:** EPS -11.9% a year from Mar 2023 to Mar 2025, then -38.4% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 43.8** — the close of 2026-12-08 (₹813.60) ÷ the EPS of the four quarters to Sep 2026 (₹18.58); in the range at which most of the biggest winners began; a year ago 40.0. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 43.8** — the close of 2026-12-08 (₹813.60) ÷ the EPS of the four quarters to Sep 2026 (₹18.58); in the range at which most of the biggest winners began; a year ago 39.4. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 
@@ -150,7 +190,7 @@ Industry: Garments & Apparels (Textiles & Apparels).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹5.63 against ₹1.10 in Sep 2025 — +411.8% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +411.8% — over 70%, like three of four of the best performers | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -33.6%; Jun 2026 +6.7%; Sep 2026 +411.8% | ❌ **fail** |

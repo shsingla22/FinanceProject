@@ -1,6 +1,6 @@
 # RUSTOMJEE — KEYSTONE REALTORS LIMITED
 
-*Earnings-growth skill · results to Sep 2026 (consolidated figures) · as of 2026-12-11*
+*Earnings-growth skill · results to Sep 2026 (consolidated figures) · as of 2026-12-12*
 
 **Sep 2026: EPS +1064.7%, sales -0.4% on the same quarter a year earlier; EPS -4.6% a year over 3 years; return on equity 2.8%.** Does not qualify — fails sales growth, eps each year, annual growth, roe, growth slowing.
 
@@ -18,7 +18,7 @@
 
 **Annual growth slowing — a red flag:** EPS +37.6% a year from Mar 2023 to Mar 2025, then -54.2% in Mar 2026 — half the earlier rate or less, and under 25%.
 
-**P/E 23.2** — the close of 2026-12-08 (₹384.65) ÷ the EPS of the four quarters to Sep 2026 (₹16.55); under the 25–50 at which most of the biggest winners began; a year ago 65.9. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **A lower P/E that the earnings explain:** the earnings are decelerating, as at the document's Gillette and Coca-Cola — "so low P/E was justified".
+**P/E 23.2** — the close of 2026-12-08 (₹384.65) ÷ the EPS of the four quarters to Sep 2026 (₹16.55); under the 25–50 at which most of the biggest winners began; a year ago 65.6. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **A lower P/E that the earnings explain:** the earnings are decelerating, as at the document's Gillette and Coca-Cola — "so low P/E was justified".
 
 ## Quarterly results
 
@@ -51,7 +51,7 @@ Core rules must all pass for the company to qualify; the others strengthen it. W
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹7.92 against ₹0.68 in Sep 2025 — +1064.7% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +1064.7% — over 70%, like three of four of the best performers | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -19.3%; Jun 2026 +266.1%; Sep 2026 +1064.7% | ❌ **fail** |

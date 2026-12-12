@@ -8,7 +8,47 @@
 
 **Together:** a flat base (breakout 2026-07-16) one core rule short — it fails rs in base; the latest quarter is not strong. Price ahead of the earnings.
 
+**Rating: B 55** — earnings D 36, chart A 75 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/ABB.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — D 36
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **38** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹20.88 against ₹19.30 in Sep 2025 — +8.2% | 20 |
+|  | … with exceptional items taken out | profit without exceptional items ₹440 cr against ₹398 cr, per share +10.4% (exceptional items after tax ₹3 cr in Sep 2026, ₹11 cr in Sep 2025) | 25 |
+|  | Sales | Sep 2026: sales ₹3,738 cr against ₹3,130 cr — +19.4% | 68 |
+| **Quality of the earnings** (15%) — **65** | Operating profit | Sep 2026: operating profit ₹552 cr against ₹486 cr — +13.6%; other income ₹81 cr of a profit before tax of ₹583 cr | 82 |
+|  | Operating margin | Sep 2026: operating margin 15% against 16% a year earlier | 60 |
+|  | Profit against sales | Sep 2026: PAT +8.3% against sales +19.4% (PAT margin 11.9% against 13.1%) | 31 |
+|  | Dilution | shares (profit ÷ EPS) 21.2 crore against 21.2 crore a year earlier: +0.1%; EPS +8.2% | 100 |
+| **Trend of quarterly growth** (15%) — **12** | The last three quarters at 25%+ | 1 of 3 | 33 |
+|  | Acceleration and deceleration | two quarters of major deceleration | 0 |
+| **Annual record** (25%) — **0** | EPS higher in each of the last 3 years | under four years of EPS on file | 0 |
+|  | EPS growth a year over 3 years | under 4 years of EPS | 0 |
+|  | Growth against its earlier rate | only 2 consecutive year(s) of EPS on file | — |
+|  | Stability | only 2 year(s) of EPS | — |
+| **Return on equity** (10%) — **78** | Return on equity | 22.4% (Dec 2025: profit ₹1,668 cr on average equity ₹7,456 cr) | 78 |
+| **Industry group** (5%) — **100** | Other strong companies in the industry | industry Heavy Electrical Equipment: 12 other companies strong now — KANOHAR (+162.5%), TARIL (+135.4%), BHEL (+118.5%), TDPOWERSYS (+104.1%), ENRIN (+81.4%) | 100 |
+
+### Chart — A 75
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **85** | The pattern's core rules, and whether its breakout holds | Flat base, breakout 2026-07-16: passes 12 of 13 core rules; the last close +2.3% from the pivot | 85 |
+| **Price trend** (20%) — **94** | Against the 30-week average, and the 52-week high | uptrend; 5.2% below the 52-week high | 94 |
+| **Relative strength** (25%) — **69** | The RS line against the Nifty 500 over 26 weeks | +3.2% | 56 |
+|  | The RS line against its 52-week high | 4.8% below it | 88 |
+| **Volume** (20%) — **47** | The last 3 weeks against the 10 before | 0.88x, the price +8.3%: volume about the same as before | 50 |
+|  | Volume on up days against down days, 50 sessions | 1.29x | 65 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 1 up, 2 down | 25 |
 
 ## The connections
 
@@ -79,7 +119,7 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---:|---:|---:|---:|---:|---:|
 | ₹7,509.50 | ₹7,924.50 | ₹4,637.50 | 5.2% | ₹6,899.50 | ₹7,105.27 |
 
-**Volume.** Normal volume (the average of the last 50 sessions) is 305,282 shares a day. The last 10 sessions averaged 0.95x the 50 before them — about the same. Over those 50 sessions the up days traded 1.29x the volume of the down days (more on the way up). In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-11-08) against 2 such down weeks (2026-10-23, 2026-11-20) — distribution. Inside the flat base (broke out 2026-07-16) — dry-up near the low: the quietest week near the low (2026-07-10) traded 54.6% of the base's average weekly volume; accumulation: 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-07-17); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 0.88x the average day of the 10 weeks before them — about the same — week by week 0.70x → 1.18x → 0.51x (mixed), while the price went +8.3%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 305,282 shares a day. The last 10 sessions averaged 0.95x the 50 before them — about the same. Over those 50 sessions the up days traded 1.29x the volume of the down days (more on the way up). In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-11-08) against 2 such down weeks (2026-10-23, 2026-11-20) — distribution. Inside the flat base (broke out 2026-07-16) — dry-up near the low: the quietest week near the low (2026-07-10) traded 54.6% of the base's average weekly volume; accumulation: 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-07-17); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
 **What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹7,924.50 is 5.5% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 427,396 shares — 40% above today's normal volume of 305,282 (a major breakout: 200%+ above, 915,846+). The Nifty 500 is in an uptrend today.
 
@@ -131,7 +171,7 @@ Industry: Heavy Electrical Equipment (Electrical Equipment).
 
 **Annual growth against its earlier rate:** only 2 consecutive year(s) of EPS on file.
 
-**P/E 101.2** — the close of 2026-12-08 (₹7,509.50) ÷ the EPS of the four quarters to Sep 2026 (₹74.22 with exceptional items taken out; ₹142.58 as reported); in the range the winners' P/Es expanded to; a year ago 64.2. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 101.2** — the close of 2026-12-08 (₹7,509.50) ÷ the EPS of the four quarters to Sep 2026 (₹74.22 with exceptional items taken out; ₹142.58 as reported); in the range the winners' P/Es expanded to; a year ago 61.9. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 
@@ -160,7 +200,7 @@ Industry: Heavy Electrical Equipment (Electrical Equipment).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹20.88 against ₹19.30 in Sep 2025 — +8.2% | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +8.2% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +275.8%; Jun 2026 +3.0%; Sep 2026 +8.2% | ❌ **fail** |

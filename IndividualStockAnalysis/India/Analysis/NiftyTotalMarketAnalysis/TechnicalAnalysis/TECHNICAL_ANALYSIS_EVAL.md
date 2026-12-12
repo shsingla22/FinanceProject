@@ -1,6 +1,6 @@
-# Technical analysis — evaluation (2026-12-11)
+# Technical analysis — evaluation (2026-12-12)
 
-Checks of the run of 2026-12-11 (prices to 2026-12-08) against things its own code did not decide: the two skills' own scans, the filings, and the arithmetic worked a second time by separate code. A hard check that fails ends with exit code 1.
+Checks of the run of 2026-12-12 (prices to 2026-12-08) against things its own code did not decide: the two skills' own scans, the filings, and the arithmetic worked a second time by separate code. A hard check that fails ends with exit code 1.
 
 | Check | What | Result |
 |---|---|---|
@@ -14,6 +14,7 @@ Checks of the run of 2026-12-11 (prices to 2026-12-08) against things its own co
 | T8 the report | the report's counts and `_technical.csv` = a recount of the records | ✅ pass — 2 qualify on both |
 | T9 the two closer looks | sections 3 and 4 list the right companies; the volume a breakout needs, worked again | ✅ pass — 324 breaking out, 27 whose earnings qualify, 77 one rule short; 1,254 volumes re-worked |
 | T10 the P/E and the market's low | the P/E on each pattern's day and each stock's change since the market's low, worked again | ✅ pass — 7,094 patterns and 1,109 stocks re-worked |
+| T11 ratings | each rating added up again from its parts, its measures scored again, the grades recounted | ✅ pass — 1,254 companies rated: A+ 24, A 104, B+ 139, B 217, C 399, D 303, E 68 |
 
 ## T1 — gaps
 
@@ -64,5 +65,9 @@ Not compared — a quarter is on file whose announcement is dated after the last
 - none
 
 ## T10 — the P/E on a pattern's day and the change since the market's low, worked again
+
+- none
+
+## T11 — ratings that do not add up
 
 - none

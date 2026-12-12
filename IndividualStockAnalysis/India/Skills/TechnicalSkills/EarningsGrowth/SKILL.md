@@ -117,7 +117,7 @@ Output, in `Analysis/NiftyTotalMarketAnalysis/EarningsGrowthAnalysis/`:
   late split, and at each edge of the document's ranges — and checks the fetcher's reading
   of a page laid out like the source's, its choice of the newest view, a renamed company and the industry on a stub
   page, and the evaluation's own checks.
-- `evals/mutate.py` changes each threshold and each rule's logic in turn (93 changes) in a copy of the scripts; a test
+- `evals/mutate.py` changes each threshold and each rule's logic in turn (94 changes) in a copy of the scripts; a test
   fails on every one.
 - `scripts/evaluate.py` checks the data and the scan apart from the rules: coverage, freshness, OPM against Operating
   Profit ÷ Sales, the source's own YoY profit growth against the figures (each figure under the right quarter), four

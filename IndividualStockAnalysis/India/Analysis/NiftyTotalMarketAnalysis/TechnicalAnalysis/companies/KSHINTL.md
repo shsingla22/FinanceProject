@@ -8,7 +8,47 @@
 
 **Together:** a flat base (breakout 2026-12-04) one core rule short — it fails flat length; the earnings are one core rule short of qualifying. Price and earnings both rising.
 
+**Rating: A+ 88** — earnings A+ 86, chart A+ 89 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/KSHINTL.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — A+ 86
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **83** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹7.08 against ₹5.21 in Sep 2025 — +35.9% | 75 |
+|  | … with exceptional items taken out | profit without exceptional items ₹48 cr against ₹30 cr, per share +35.9% (no exceptional items in either quarter) | 75 |
+|  | Sales | Sep 2026: sales ₹1,320 cr against ₹712 cr — +85.4% | 100 |
+| **Quality of the earnings** (15%) — **70** | Operating profit | Sep 2026: operating profit ₹90 cr against ₹46 cr — +95.7%; other income ₹6 cr of a profit before tax of ₹64 cr | 100 |
+|  | Operating margin | Sep 2026: operating margin 7% against 6% a year earlier | 83 |
+|  | Profit against sales | Sep 2026: PAT +60.0% against sales +85.4% (PAT margin 3.6% against 4.2%) | 0 |
+|  | Dilution | shares (profit ÷ EPS) 6.8 crore against 5.8 crore a year earlier: +17.7%; EPS +35.9% | 100 |
+| **Trend of quarterly growth** (15%) — **90** | The last three quarters at 25%+ | 3 of 3 | 100 |
+|  | Acceleration and deceleration | accelerating | 85 |
+| **Annual record** (25%) — **100** | EPS higher in each of the last 3 years | 3 of 3 years | 100 |
+|  | EPS growth a year over 3 years | EPS compounded +51.4% a year over 3 years (Mar 2023 ₹4.68 → Mar 2026 ₹16.25) | 100 |
+|  | Growth against its earlier rate | EPS +59.9% a year from Mar 2023 to Mar 2025, then +35.8% in Mar 2026 | 100 |
+|  | Stability | log EPS deviates 0.055 on average from its trend (trend +54.3% a year) | 100 |
+| **Return on equity** (10%) — **72** | Return on equity | 19.9% (Mar 2026: profit ₹110 cr on average equity ₹553 cr) | 72 |
+| **Industry group** (5%) — **100** | Other strong companies in the industry | industry Cables - Electricals: 6 other companies strong now — PARACABLES (+72.1%), FINCABLES (+67.8%), RRKABEL (+55.4%), POLYCAB (+42.4%), UNIVCABLES (+33.9%) | 100 |
+
+### Chart — A+ 89
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **85** | The pattern's core rules, and whether its breakout holds | Flat base, breakout 2026-12-04: passes 12 of 13 core rules; the last close +1.1% from the pivot | 85 |
+| **Price trend** (20%) — **91** | Against the 30-week average, and the 52-week high | uptrend; 7.4% below the 52-week high | 91 |
+| **Relative strength** (25%) — **85** | The RS line against the Nifty 500 over 26 weeks | +25.9% | 100 |
+|  | The RS line against its 52-week high | 10.8% below it | 62 |
+| **Volume** (20%) — **100** | The last 3 weeks against the 10 before | 4.05x, the price +9.9%: buying — heavier volume as the price rises | 100 |
+|  | Volume on up days against down days, 50 sessions | 2.88x | 100 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 2 up, 0 down | 100 |
 
 ## The connections
 
@@ -73,7 +113,7 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---:|---:|---:|---:|---:|---:|
 | ₹1,109.20 | ₹1,198.00 | ₹330.00 | 7.4% | ₹1,003.83 | ₹949.15 |
 
-**Volume.** Normal volume (the average of the last 50 sessions) is 505,619 shares a day. The last 10 sessions averaged 4.50x the 50 before them — volume is rising. Over those 50 sessions the up days traded 2.88x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-11-08, 2026-12-04) against 0 such down weeks — accumulation. Inside the flat base (broke out 2026-12-04) — dry-up near the low: the quietest week near the low (2026-11-27) traded 18.3% of the base's average weekly volume; accumulation: 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-12-04); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 4.05x the average day of the 10 weeks before them — heavier — week by week 0.51x → 7.24x → 3.17x (mixed), while the price went +9.9%: **buying — heavier volume as the price rises**. Normal volume (the average of the last 50 sessions) is 505,619 shares a day. The last 10 sessions averaged 4.50x the 50 before them — volume is rising. Over those 50 sessions the up days traded 2.88x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-11-08, 2026-12-04) against 0 such down weeks — accumulation. Inside the flat base (broke out 2026-12-04) — dry-up near the low: the quietest week near the low (2026-11-27) traded 18.3% of the base's average weekly volume; accumulation: 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-12-04); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
 **What a breakout will take.** It has already broken out (2026-12-04); the last close is +1.1% from the pivot ₹1,097.00. No new base is forming; the next breakout needs one. The Nifty 500 is in an uptrend today.
 
@@ -158,7 +198,7 @@ Industry: Cables - Electricals (Industrial Products).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹7.08 against ₹5.21 in Sep 2025 — +35.9% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +35.9% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +56.9%; Jun 2026 +56.1%; Sep 2026 +35.9% | ✅ pass |

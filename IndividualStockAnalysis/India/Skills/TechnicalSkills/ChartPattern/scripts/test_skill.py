@@ -530,3 +530,65 @@ def test_newcomers_bouncing_back_from_a_bear_market_low():
     k = 228
     fresh = D.Bars("NEW", b.dates[k:], b.o[k:], b.h[k:], b.l[k:], b.c[k:], b.v[k:])
     assert OV.bounce(fresh, mkt) is None
+
+
+# ---------------------------------------------------------------- the last three weeks' volume against the ten before
+
+def weekly(vols: list[float], closes: list[float], last_sessions: int = 5) -> D.Bars:
+    """Bars of whole weeks (Monday 1 January 2024 on): each week's volume a day and its close; the last week may be cut short."""
+    n = 5 * (len(vols) - 1) + last_sessions
+    v = np.array([vols[i // 5] for i in range(n)], dtype=float)
+    c = np.array([closes[i // 5] for i in range(n)], dtype=float)
+    return D.Bars("TEST", days(n), c, c, c, c, v)
+
+
+def test_the_last_three_weeks_volume_against_the_ten_before():
+    base = [5000.0] * 3 + [1000.0] * 10                     # weeks 0–2 are before the ten that count
+    b = weekly(base + [1500.0, 2000.0, 3000.0], [100.0] * 13 + [102.0, 105.0, 110.0], last_sessions=2)
+    v = R.recent_volume(b)
+    assert [w["sessions"] for w in v["weeks"]] == [5, 5, 2] and v["before_daily"] == 1000.0
+    assert [round(w["vs_before"], 6) for w in v["weeks"]] == [1.5, 2.0, 3.0]            # a day of the short week against a day before
+    assert v["vs_before"] == pytest.approx((7500 + 10000 + 6000) / 12 / 1000) and v["price"] == pytest.approx(0.10)
+    assert [round(w["price"], 6) for w in v["weeks"]] == [0.02, round(105 / 102 - 1, 6), round(110 / 105 - 1, 6)]
+    assert (v["path"], v["level"], v["move"], v["reading"]) == ("rising", "heavier", "up", "buying — heavier volume as the price rises")
+    assert v["weeks"][-1]["week"] == b.dates[-1]
+    words = R.recent_volume_words(v)
+    assert "traded 1.96x the average day of the 10 weeks before them — heavier — week by week 1.50x → 2.00x → 3.00x (rising)" in words
+    assert "while the price went +10.0%: **buying" in words and R.recent_volume_cell(v) == "1.96x (1.50 → 2.00 → 3.00)"
+    sell = R.recent_volume(weekly(base + [3000.0, 2000.0, 1500.0], [100.0] * 13 + [98.0, 95.0, 90.0]))
+    assert (sell["path"], sell["level"], sell["move"]) == ("falling", "heavier", "down") and sell["reading"].startswith("selling —")
+    dry = R.recent_volume(weekly(base + [700.0, 800.0, 750.0], [100.0] * 13 + [99.0, 98.0, 97.0]))
+    assert (dry["path"], dry["level"], dry["move"]) == ("mixed", "lighter", "down") and dry["reading"].startswith("selling drying up")
+    assert dry["vs_before"] == pytest.approx(0.75)                                     # 75% is lighter (the dry-up ratio)
+    thin = R.recent_volume(weekly(base + [700.0, 700.0, 700.0], [100.0] * 13 + [101.0, 103.0, 104.0]))
+    assert thin["reading"] == "rising on lighter volume" and thin["path"] == "mixed"
+    same = R.recent_volume(weekly(base + [1240.0, 1240.0, 1240.0], [100.0] * 13 + [101.0, 102.0, 109.0]))
+    assert same["level"] == "about the same" and same["reading"] == "volume about the same as before"
+    edge = R.recent_volume(weekly(base + [1250.0, 1250.0, 1250.0], [100.0] * 13 + [100.0, 100.0, 101.9]))
+    assert edge["level"] == "heavier" and edge["move"] == "flat" and edge["reading"] == "heavier volume with the price flat"   # within 2% is flat
+    assert R.recent_volume(weekly(base + [1250.0] * 3, [100.0] * 13 + [100.0, 100.0, 102.1]))["move"] == "up"
+    assert R.recent_volume(weekly(base + [700.0] * 3, [100.0] * 13 + [100.0, 100.0, 99.0]))["reading"] == "quiet — lighter volume with the price flat"
+    assert R.recent_volume(weekly([1000.0] * 12, [100.0] * 12)) is None and R.recent_volume(weekly([1000.0] * 13, [100.0] * 13)) is not None
+    assert R.recent_volume_cell(None) == "—" and "Too little history" in R.recent_volume_words(None)
+    assert (K.RECENT_VOL_WEEKS, K.RECENT_VOL_BASE_WEEKS) == (3, 10)
+
+
+def test_the_page_and_the_report_show_the_three_weeks(tmp_path):
+    import scan as S
+    b = weekly([1000.0] * 13 + [1500.0, 2000.0, 3000.0], [100.0] * 13 + [102.0, 105.0, 110.0], last_sessions=2)
+    v = R.recent_volume(b)
+    mk = lambda sym, pat, vol: {"symbol": sym, "company": sym + " Ltd.", "group": D.INDEX_GROUP, "recent_volume": vol, "patterns": [pat] if pat else [],   # noqa: E731
+                                "main": 0 if pat else None}
+    forming = {"pattern": "Flat base", "stage": "forming", "qualifies": True, "failed_core": [], "to_pivot": 0.03, "breakout_date": ""}
+    broke = {"pattern": "Cup with handle", "stage": "breakout", "qualifies": False, "failed_core": ["depth"], "breakout_date": "2024-04-10",
+             "outcome": {"sessions_since": 3}}
+    loose = {**forming, "failed_core": ["a", "b"], "qualifies": False}
+    sold = {**v, "level": "heavier", "move": "down", "reading": "selling — heavier volume as the price falls", "vs_before": 2.5}
+    A = S.volume_section([mk("FORM", forming, v), mk("BROKE", broke, v), mk("LOOSE", loose, v), mk("SOLD", None, sold), mk("NEW", None, None)])
+    md = "\n".join(A)
+    assert A[0] == "## 8. Volume in the last 3 weeks" and "| Heavier | 3 | 0 | 1 | 4 |" in md and "| **All** | 3 | 0 | 1 | 4 |" in md
+    part = lambda a, z: [x.split("](")[0].split("[")[1] for x in md.split(a, 1)[1].split(z, 1)[0].splitlines() if x.startswith("| [")]   # noqa: E731
+    assert part("**Patterns forming now", "**Breakouts of the last month") == ["FORM"]                 # LOOSE fails two core rules
+    assert part("**Breakouts of the last month", "**The heaviest buying") == ["BROKE"]
+    assert part("**The heaviest buying", "**The heaviest selling") == ["FORM", "BROKE", "LOOSE"] and part("**The heaviest selling", "\n\n\n") == ["SOLD"]
+    assert "| Flat base, forming, pivot 3.0% above | yes | 1.96x | 1.50 → 2.00 → 3.00 | rising | +10.0% | buying — heavier volume as the price rises |" in md

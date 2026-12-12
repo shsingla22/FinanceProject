@@ -8,7 +8,47 @@
 
 **Together:** a pattern, but none that passes its core rules; the latest quarter is not strong. Neither rising.
 
+**Rating: C 50** — earnings B+ 68, chart D 31 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/VEEDOL.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — B+ 68
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **59** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹28.17 against ₹23.50 in Sep 2025 — +19.9% | 48 |
+|  | … with exceptional items taken out | profit without exceptional items ₹49 cr against ₹41 cr, per share +19.9% (no exceptional items in either quarter) | 48 |
+|  | Sales | Sep 2026: sales ₹649 cr against ₹509 cr — +27.5% | 81 |
+| **Quality of the earnings** (15%) — **68** | Operating profit | Sep 2026: operating profit ₹60 cr against ₹53 cr — +13.2%; other income ₹12 cr of a profit before tax of ₹63 cr | 81 |
+|  | Operating margin | Sep 2026: operating margin 9% against 10% a year earlier | 60 |
+|  | Profit against sales | Sep 2026: PAT +19.5% against sales +27.5% (PAT margin 7.6% against 8.1%) | 42 |
+|  | Dilution | shares (profit ÷ EPS) 1.7 crore against 1.7 crore a year earlier: +0.0%; EPS +19.9% | 100 |
+| **Trend of quarterly growth** (15%) — **54** | The last three quarters at 25%+ | 1 of 3 | 33 |
+|  | Acceleration and deceleration | neither accelerating nor decelerating | 65 |
+| **Annual record** (25%) — **79** | EPS higher in each of the last 3 years | 3 of 3 years | 100 |
+|  | EPS growth a year over 3 years | EPS compounded +18.7% a year over 3 years (Mar 2023 ₹65.76 → Mar 2026 ₹109.97) | 49 |
+|  | Growth against its earlier rate | EPS +21.4% a year from Mar 2023 to Mar 2025, then +13.5% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from | 100 |
+|  | Stability | log EPS deviates 0.024 on average from its trend (trend +18.6% a year) | 100 |
+| **Return on equity** (10%) — **72** | Return on equity | 19.7% (Mar 2026: profit ₹192 cr on average equity ₹974 cr) | 72 |
+| **Industry group** (5%) — **100** | Other strong companies in the industry | industry Lubricants: 4 other companies strong now — SOTL (+422.0%), GANDHAR (+385.6%), PANAMAPET (+359.2%), GULFOILLUB (+34.2%) | 100 |
+
+### Chart — D 31
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **34** | The pattern's core rules, and whether its breakout holds | Cup with handle, forming: passes 11 of 19 core rules | 34 |
+| **Price trend** (20%) — **13** | Against the 30-week average, and the 52-week high | downtrend; 22.8% below the 52-week high | 13 |
+| **Relative strength** (25%) — **20** | The RS line against the Nifty 500 over 26 weeks | -12.9% | 24 |
+|  | The RS line against its 52-week high | 22.0% below it | 13 |
+| **Volume** (20%) — **60** | The last 3 weeks against the 10 before | 0.59x, the price -0.6%: quiet — lighter volume with the price flat | 55 |
+|  | Volume on up days against down days, 50 sessions | 1.00x | 50 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 1 up, 0 down | 75 |
 
 ## The connections
 
@@ -72,7 +112,7 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---:|---:|---:|---:|---:|---:|
 | ₹1,328.70 | ₹1,721.90 | ₹1,238.20 | 22.8% | ₹1,344.93 | ₹1,410.58 |
 
-**Volume.** Normal volume (the average of the last 50 sessions) is 8,424 shares a day. The last 10 sessions averaged 0.61x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.00x the volume of the down days. In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-11-08) against 0 such down weeks — accumulation. Inside the double bottom (forming) — dry-up near the low: the quietest week near the low (2026-04-17) traded 79.4% of the base's average weekly volume; accumulation: 3 up week(s) on volume ≥ 1.5x the 10-week average (2026-08-07, 2026-08-14, 2026-11-08); 0 such down week(s); heavy selling: 2 down week(s) on 2x+ the 10-week average volume (2026-01-23, 2026-03-06); 3 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 0.59x the average day of the 10 weeks before them — lighter — week by week 0.57x → 0.51x → 0.83x (mixed), while the price went -0.6%: **quiet — lighter volume with the price flat**. Normal volume (the average of the last 50 sessions) is 8,424 shares a day. The last 10 sessions averaged 0.61x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.00x the volume of the down days. In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-11-08) against 0 such down weeks — accumulation. Inside the double bottom (forming) — dry-up near the low: the quietest week near the low (2026-04-17) traded 79.4% of the base's average weekly volume; accumulation: 3 up week(s) on volume ≥ 1.5x the 10-week average (2026-08-07, 2026-08-14, 2026-11-08); 0 such down week(s); heavy selling: 2 down week(s) on 2x+ the 10-week average volume (2026-01-23, 2026-03-06); 3 up week(s) on such volume.
 
 **What a breakout will take.** A close above the pivot ₹1,565.00 — 17.8% above the last close ₹1,328.70 — on at least 11,794 shares — 40% above today's normal volume of 8,424 (a major breakout: 200%+ above, 25,272+). Even then the double bottom would not qualify as it stands: it fails clear uptrend, base length, second bottom, rs in base, rs recovery, rs outperform. The Nifty 500 is in an uptrend today.
 
@@ -121,7 +161,7 @@ Industry: Lubricants (Petroleum Products).
 
 **Annual growth against its earlier rate:** EPS +21.4% a year from Mar 2023 to Mar 2025, then +13.5% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 10.2** — the close of 2026-12-08 (₹1,328.70) ÷ the EPS of the four quarters to Sep 2026 (₹130.86); under the 25–50 at which most of the biggest winners began; a year ago 14.5. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 10.2** — the close of 2026-12-08 (₹1,328.70) ÷ the EPS of the four quarters to Sep 2026 (₹130.86); under the 25–50 at which most of the biggest winners began; a year ago 14.1. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 
@@ -152,7 +192,7 @@ Industry: Lubricants (Petroleum Products).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹28.17 against ₹23.50 in Sep 2025 — +19.9% | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +19.9% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -3.7%; Jun 2026 +56.9%; Sep 2026 +19.9% | ❌ **fail** |

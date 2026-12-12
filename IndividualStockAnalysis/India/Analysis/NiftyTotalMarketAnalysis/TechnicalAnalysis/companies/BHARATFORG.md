@@ -8,7 +8,47 @@
 
 **Together:** a base on top of base (breakout 2026-06-22) one core rule short — it fails market new lows; the latest quarter is not strong. Neither rising.
 
+**Rating: C 52** — earnings C 46, chart B 57 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/BHARATFORG.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — C 46
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **25** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹5.65 against ₹6.26 in Sep 2025 — -9.7% | 0 |
+|  | … with exceptional items taken out | profit without exceptional items ₹291 cr against ₹299 cr, per share -4.8% (exceptional items after tax ₹-15 cr in Sep 2026, ₹0 cr in Sep 2025) | 0 |
+|  | Sales | Sep 2026: sales ₹4,870 cr against ₹4,032 cr — +20.8% | 71 |
+| **Quality of the earnings** (15%) — **49** | Operating profit | Sep 2026: operating profit ₹762 cr against ₹724 cr — +5.2%; other income ₹23 cr of a profit before tax of ₹418 cr | 68 |
+|  | Operating margin | Sep 2026: operating margin 16% against 18% a year earlier — deteriorating | 45 |
+|  | Profit against sales | Sep 2026: PAT -6.7% against sales +20.8% (PAT margin 5.7% against 7.4%) | 0 |
+|  | Dilution | shares (profit ÷ EPS) 48.8 crore against 47.8 crore a year earlier: +2.3%; EPS -9.7% | 100 |
+| **Trend of quarterly growth** (15%) — **42** | The last three quarters at 25%+ | 0 of 3 | 0 |
+|  | Acceleration and deceleration | neither accelerating nor decelerating | 65 |
+| **Annual record** (25%) — **63** | EPS higher in each of the last 3 years | 2 of 3 years | 55 |
+|  | EPS growth a year over 3 years | EPS compounded +25.8% a year over 3 years (Mar 2023 ₹11.35 → Mar 2026 ₹22.58) | 66 |
+|  | Growth against its earlier rate | EPS +31.7% a year from Mar 2023 to Mar 2025, then +14.7% in Mar 2026 — half the earlier rate or less, and under 25% | 35 |
+|  | Stability | log EPS deviates 0.116 on average from its trend (trend +22.5% a year) | 95 |
+| **Return on equity** (10%) — **44** | Return on equity | 11.5% (Mar 2026: profit ₹1,080 cr on average equity ₹9,417 cr) | 44 |
+| **Industry group** (5%) — **100** | Other strong companies in the industry | industry Auto Components & Equipments: 33 other companies strong now — RKFORGE (turnaround), RML (+1421.2%), SSWL (+229.2%), ASAHIINDIA (+195.5%), DIVGIITTS (+146.0%) | 100 |
+
+### Chart — B 57
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **57** | The pattern's core rules, and whether its breakout holds | Base on top of base, breakout 2026-06-22: passes 13 of 14 core rules; the last close -4.5% from the pivot — back under it | 57 |
+| **Price trend** (20%) — **53** | Against the 30-week average, and the 52-week high | sideways; 14.3% below the 52-week high | 53 |
+| **Relative strength** (25%) — **40** | The RS line against the Nifty 500 over 26 weeks | -5.9% | 38 |
+|  | The RS line against its 52-week high | 15.2% below it | 43 |
+| **Volume** (20%) — **82** | The last 3 weeks against the 10 before | 1.99x, the price +12.4%: buying — heavier volume as the price rises | 100 |
+|  | Volume on up days against down days, 50 sessions | 1.30x | 65 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 2 up, 1 down | 75 |
 
 ## The connections
 
@@ -77,7 +117,7 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---:|---:|---:|---:|---:|---:|
 | ₹1,967.20 | ₹2,295.00 | ₹1,323.80 | 14.3% | ₹1,786.46 | ₹1,958.45 |
 
-**Volume.** Normal volume (the average of the last 50 sessions) is 1,490,617 shares a day. The last 10 sessions averaged 2.20x the 50 before them — volume is rising. Over those 50 sessions the up days traded 1.30x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-11-08, 2026-12-08) against 1 such down week (2026-11-20) — accumulation. Inside the flat base (broke out 2026-12-08) — dry-up near the low: the quietest week near the low (2026-11-27) traded 51.7% of the base's average weekly volume; accumulation: 2 up week(s) on volume ≥ 1.5x the 10-week average (2026-11-08, 2026-12-08); 1 such down week(s) (2026-11-20); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 1.99x the average day of the 10 weeks before them — heavier — week by week 0.93x → 1.32x → 5.79x (rising), while the price went +12.4%: **buying — heavier volume as the price rises**. Normal volume (the average of the last 50 sessions) is 1,490,617 shares a day. The last 10 sessions averaged 2.20x the 50 before them — volume is rising. Over those 50 sessions the up days traded 1.30x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-11-08, 2026-12-08) against 1 such down week (2026-11-20) — accumulation. Inside the flat base (broke out 2026-12-08) — dry-up near the low: the quietest week near the low (2026-11-27) traded 51.7% of the base's average weekly volume; accumulation: 2 up week(s) on volume ≥ 1.5x the 10-week average (2026-11-08, 2026-12-08); 1 such down week(s) (2026-11-20); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
 **What a breakout will take.** It has already broken out (2026-12-08); the last close is +4.4% from the pivot ₹1,884.70. No new base is forming; the next breakout needs one. The Nifty 500 is in an uptrend today.
 
@@ -121,7 +161,7 @@ Industry: Auto Components & Equipments (Auto Components).
 
 **Annual growth slowing — a red flag:** EPS +31.7% a year from Mar 2023 to Mar 2025, then +14.7% in Mar 2026 — half the earlier rate or less, and under 25%.
 
-**P/E 94.4** — the close of 2026-12-08 (₹1,967.20) ÷ the EPS of the four quarters to Sep 2026 (₹20.84 with exceptional items taken out; ₹14.16 as reported); in the range the winners' P/Es expanded to; a year ago 62.3. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 94.4** — the close of 2026-12-08 (₹1,967.20) ÷ the EPS of the four quarters to Sep 2026 (₹20.84 with exceptional items taken out; ₹14.16 as reported); in the range the winners' P/Es expanded to; a year ago 60.8. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 
@@ -152,7 +192,7 @@ Industry: Auto Components & Equipments (Auto Components).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹5.65 against ₹6.26 in Sep 2025 — -9.7% | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: -9.7% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -17.6%; Jun 2026 -131.7%; Sep 2026 -9.7% | ❌ **fail** |

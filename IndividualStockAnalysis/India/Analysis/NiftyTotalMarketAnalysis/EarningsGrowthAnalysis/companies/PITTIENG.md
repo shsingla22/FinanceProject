@@ -1,6 +1,6 @@
 # PITTIENG — PITTI ENGINEERING LIMITED
 
-*Earnings-growth skill · results to Jun 2026 (consolidated figures) · as of 2026-12-11*
+*Earnings-growth skill · results to Jun 2026 (consolidated figures) · as of 2026-12-12*
 
 **Jun 2026: EPS +28.8%, sales +15.8% on the same quarter a year earlier; EPS +19.4% a year over 3 years; return on equity 12.5%.** Does not qualify — fails sales growth, eps each year, annual growth, roe, growth slowing.
 
@@ -16,7 +16,7 @@
 
 **Annual growth slowing — a red flag:** EPS +33.0% a year from Mar 2023 to Mar 2025, then -3.7% in Mar 2026 — half the earlier rate or less, and under 25%.
 
-**P/E 27.3** — the close of 2026-12-08 (₹903.45) ÷ the EPS of the four quarters to Jun 2026 (₹33.04); in the range at which most of the biggest winners began; a year ago 24.0. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 27.3** — the close of 2026-12-08 (₹903.45) ÷ the EPS of the four quarters to Jun 2026 (₹33.04); in the range at which most of the biggest winners began; a year ago 23.0. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ## Quarterly results
 
@@ -49,7 +49,7 @@ Core rules must all pass for the company to qualify; the others strengthen it. W
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Jun 2026, ended 164 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Jun 2026, ended 165 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Jun 2026: EPS ₹7.83 against ₹6.08 in Jun 2025 — +28.8% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Jun 2026: +28.8% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Dec 2025 -2.0%; Mar 2026 -26.4%; Jun 2026 +28.8% | ❌ **fail** |

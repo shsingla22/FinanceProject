@@ -8,7 +8,47 @@
 
 **Together:** a pattern, but none that passes its core rules; the latest quarter is not strong. Price ahead of the earnings. **Hold on:** the chart is extended with high relative strength (§11's time to sell), but sales and earnings growth have both accelerated for 3 quarters — "you should not get impatient and sell".
 
+**Rating: B+ 74** — earnings B+ 75, chart B+ 74 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/KPRMILL.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — B+ 75
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **83** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹10.09 against ₹6.38 in Sep 2025 — +58.2% | 92 |
+|  | … with exceptional items taken out | profit without exceptional items ₹345 cr against ₹218 cr, per share +58.2% (no exceptional items in either quarter) | 92 |
+|  | Sales | Sep 2026: sales ₹1,940 cr against ₹1,632 cr — +18.9% | 66 |
+| **Quality of the earnings** (15%) — **100** | Operating profit | Sep 2026: operating profit ₹498 cr against ₹314 cr — +58.6%; other income ₹49 cr of a profit before tax of ₹479 cr | 100 |
+|  | Operating margin | Sep 2026: operating margin 26% against 19% a year earlier | 100 |
+|  | Profit against sales | Sep 2026: PAT +58.3% against sales +18.9% (PAT margin 17.8% against 13.4%) | 100 |
+|  | Dilution | shares (profit ÷ EPS) 34.2 crore against 34.2 crore a year earlier: +0.1%; EPS +58.2% | 100 |
+| **Trend of quarterly growth** (15%) — **77** | The last three quarters at 25%+ | 1 of 3 | 33 |
+|  | Acceleration and deceleration | sales and earnings both accelerating for 3 quarters | 100 |
+| **Annual record** (25%) — **49** | EPS higher in each of the last 3 years | 2 of 3 years | 55 |
+|  | EPS growth a year over 3 years | EPS compounded +2.1% a year over 3 years (Mar 2023 ₹23.82 → Mar 2026 ₹25.35) | 5 |
+|  | Growth against its earlier rate | EPS +0.1% a year from Mar 2023 to Mar 2025, then +6.3% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from | 100 |
+|  | Stability | log EPS deviates 0.018 on average from its trend (trend +2.0% a year) | 100 |
+| **Return on equity** (10%) — **62** | Return on equity | 16.2% (Mar 2026: profit ₹866 cr on average equity ₹5,350 cr) | 62 |
+| **Industry group** (5%) — **100** | Other strong companies in the industry | industry Other Textile Products: 10 other companies strong now — AYMSYNTEX (turnaround), GANECOS (turnaround), BOMDYEING (+600.0%), KUSUMGAR (+272.1%), SPORTKING (+241.4%) | 100 |
+
+### Chart — B+ 74
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **48** | The pattern's core rules, and whether its breakout holds | Base on top of base, forming: passes 9 of 13 core rules | 48 |
+| **Price trend** (20%) — **91** | Against the 30-week average, and the 52-week high | uptrend; 7.4% below the 52-week high | 91 |
+| **Relative strength** (25%) — **79** | The RS line against the Nifty 500 over 26 weeks | +7.8% | 66 |
+|  | The RS line against its 52-week high | 1.3% below it | 100 |
+| **Volume** (20%) — **94** | The last 3 weeks against the 10 before | 1.69x, the price +3.7%: buying — heavier volume as the price rises | 100 |
+|  | Volume on up days against down days, 50 sessions | 1.63x | 82 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 3 up, 0 down | 100 |
 
 ## The connections
 
@@ -80,7 +120,7 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---:|---:|---:|---:|---:|---:|
 | ₹1,235.00 | ₹1,334.00 | ₹796.10 | 7.4% | ₹1,148.01 | ₹1,117.35 |
 
-**Volume.** Normal volume (the average of the last 50 sessions) is 348,681 shares a day. The last 10 sessions averaged 1.66x the 50 before them — volume is rising. Over those 50 sessions the up days traded 1.63x the volume of the down days (more on the way up). In the last 13 weeks: 3 up weeks on 1.5x+ the 10-week average volume (2026-10-30, 2026-11-20, 2026-11-27) against 0 such down weeks — accumulation. Inside the base on top of base (forming) — dry-up near the low: the quietest week near the low (2026-12-04) traded 69.7% of the base's average weekly volume; accumulation: 2 up week(s) on volume ≥ 1.5x the 10-week average (2026-11-20, 2026-11-27); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 1 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 1.69x the average day of the 10 weeks before them — heavier — week by week 2.55x → 0.97x → 1.75x (mixed), while the price went +3.7%: **buying — heavier volume as the price rises**. Normal volume (the average of the last 50 sessions) is 348,681 shares a day. The last 10 sessions averaged 1.66x the 50 before them — volume is rising. Over those 50 sessions the up days traded 1.63x the volume of the down days (more on the way up). In the last 13 weeks: 3 up weeks on 1.5x+ the 10-week average volume (2026-10-30, 2026-11-20, 2026-11-27) against 0 such down weeks — accumulation. Inside the base on top of base (forming) — dry-up near the low: the quietest week near the low (2026-12-04) traded 69.7% of the base's average weekly volume; accumulation: 2 up week(s) on volume ≥ 1.5x the 10-week average (2026-11-20, 2026-11-27); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 1 up week(s) on such volume.
 
 **What a breakout will take.** A close above the pivot ₹1,252.30 — 1.4% above the last close ₹1,235.00 (within 5% of the pivot) — on at least 488,154 shares — 40% above today's normal volume of 348,681 (a major breakout: 200%+ above, 1,046,043+). Even then the base on top of base would not qualify as it stands: it fails clear uptrend, second length, market new lows, consolidation. The Nifty 500 is in an uptrend today.
 
@@ -121,7 +161,7 @@ Industry: Other Textile Products (Textiles & Apparels).
 
 **Annual growth against its earlier rate:** EPS +0.1% a year from Mar 2023 to Mar 2025, then +6.3% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 40.6** — the close of 2026-12-08 (₹1,235.00) ÷ the EPS of the four quarters to Sep 2026 (₹30.40); in the range at which most of the biggest winners began; a year ago 39.6. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 40.6** — the close of 2026-12-08 (₹1,235.00) ÷ the EPS of the four quarters to Sep 2026 (₹30.40); in the range at which most of the biggest winners began; a year ago 39.7. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 
@@ -152,7 +192,7 @@ Industry: Other Textile Products (Textiles & Apparels).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹10.09 against ₹6.38 in Sep 2025 — +58.2% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +58.2% | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +11.2%; Jun 2026 +21.5%; Sep 2026 +58.2% | ❌ **fail** |

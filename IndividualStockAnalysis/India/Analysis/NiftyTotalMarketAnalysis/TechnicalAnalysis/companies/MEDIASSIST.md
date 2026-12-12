@@ -8,7 +8,47 @@
 
 **Together:** a pattern, but none that passes its core rules; the latest quarter is not strong. Neither rising.
 
+**Rating: D 39** — earnings B+ 66, chart E 12 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/MEDIASSIST.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — B+ 66
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **70** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹2.88 against ₹1.13 in Sep 2025 — +154.9% | 100 |
+|  | … with exceptional items taken out | profit without exceptional items ₹22 cr against ₹8 cr, per share +154.9% (no exceptional items in either quarter) | 100 |
+|  | Sales | Sep 2026: sales ₹242 cr against ₹233 cr — +3.9% | 14 |
+| **Quality of the earnings** (15%) — **99** | Operating profit | Sep 2026: operating profit ₹49 cr against ₹40 cr — +22.5%; other income ₹4 cr of a profit before tax of ₹30 cr | 96 |
+|  | Operating margin | Sep 2026: operating margin 20% against 17% a year earlier | 100 |
+|  | Profit against sales | Sep 2026: PAT +175.0% against sales +3.9% (PAT margin 9.1% against 3.4%) | 100 |
+|  | Dilution | the share count cannot be read closely enough (a quarterly profit under ₹20 crore, or a loss) | — |
+| **Trend of quarterly growth** (15%) — **79** | The last three quarters at 25%+ | 2 of 3 | 67 |
+|  | Acceleration and deceleration | accelerating | 85 |
+| **Annual record** (25%) — **41** | EPS higher in each of the last 3 years | 1 of 3 years | 25 |
+|  | EPS growth a year over 3 years | EPS compounded +3.1% a year over 3 years (Mar 2023 ₹10.76 → Mar 2026 ₹11.78) | 8 |
+|  | Growth against its earlier rate | EPS +9.5% a year from Mar 2023 to Mar 2025, then -8.6% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from | 100 |
+|  | Stability | log EPS deviates 0.082 on average from its trend (trend +5.9% a year) | 100 |
+| **Return on equity** (10%) — **49** | Return on equity | 12.8% (Mar 2026: profit ₹88 cr on average equity ₹690 cr) | 49 |
+| **Industry group** (5%) — **75** | Other strong companies in the industry | broad industry Insurance: 1 other company strong now — NIVABUPA (+121.2%) | 75 |
+
+### Chart — E 12
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **17** | The pattern's core rules, and whether its breakout holds | Flat base, forming: passes 5 of 12 core rules | 17 |
+| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 45.8% below the 52-week high | 10 |
+| **Relative strength** (25%) — **0** | The RS line against the Nifty 500 over 26 weeks | -33.5% | 0 |
+|  | The RS line against its 52-week high | 43.4% below it | 0 |
+| **Volume** (20%) — **22** | The last 3 weeks against the 10 before | 0.63x, the price -0.8%: quiet — lighter volume with the price flat | 55 |
+|  | Volume on up days against down days, 50 sessions | 0.42x | 0 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 4 down | 0 |
 
 ## The connections
 
@@ -73,7 +113,7 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---:|---:|---:|---:|---:|---:|
 | ₹266.65 | ₹491.50 | ₹262.00 | 45.8% | ₹283.93 | ₹327.75 |
 
-**Volume.** Normal volume (the average of the last 50 sessions) is 435,956 shares a day. The last 10 sessions averaged 0.50x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 0.42x the volume of the down days (more on the way down). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 4 such down weeks (2026-09-25, 2026-11-08, 2026-11-13, 2026-11-20) — distribution. Inside the flat base (forming) — dry-up near the low: the quietest week near the low (2026-12-08) traded 8.9% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 1 such down week(s) (2026-11-20); heavy selling: 2 down week(s) on 2x+ the 10-week average volume (2026-11-13, 2026-11-20); 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 0.63x the average day of the 10 weeks before them — lighter — week by week 1.04x → 0.43x → 0.27x (falling), while the price went -0.8%: **quiet — lighter volume with the price flat**. Normal volume (the average of the last 50 sessions) is 435,956 shares a day. The last 10 sessions averaged 0.50x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 0.42x the volume of the down days (more on the way down). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 4 such down weeks (2026-09-25, 2026-11-08, 2026-11-13, 2026-11-20) — distribution. Inside the flat base (forming) — dry-up near the low: the quietest week near the low (2026-12-08) traded 8.9% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 1 such down week(s) (2026-11-20); heavy selling: 2 down week(s) on 2x+ the 10-week average volume (2026-11-13, 2026-11-20); 0 up week(s) on such volume.
 
 **What a breakout will take.** A close above the pivot ₹319.00 — 19.6% above the last close ₹266.65 — on at least 610,339 shares — 40% above today's normal volume of 435,956 (a major breakout: 200%+ above, 1,307,868+). Even then the flat base would not qualify as it stands: it fails clear uptrend, prior uptrend, flat depth, heavy selling, rs in base, rs recovery, rs outperform. The Nifty 500 is in an uptrend today.
 
@@ -114,7 +154,7 @@ Industry: Insurance Distributors (Insurance).
 
 **Annual growth against its earlier rate:** EPS +9.5% a year from Mar 2023 to Mar 2025, then -8.6% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 18.6** — the close of 2026-12-08 (₹266.65) ÷ the EPS of the four quarters to Sep 2026 (₹14.31); under the 25–50 at which most of the biggest winners began; a year ago 41.6. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 18.6** — the close of 2026-12-08 (₹266.65) ÷ the EPS of the four quarters to Sep 2026 (₹14.31); under the 25–50 at which most of the biggest winners began; a year ago 40.7. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 
@@ -145,7 +185,7 @@ Industry: Insurance Distributors (Insurance).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹2.88 against ₹1.13 in Sep 2025 — +154.9% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +154.9% — over 70%, like three of four of the best performers | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +134.8%; Jun 2026 +16.7%; Sep 2026 +154.9% | ❌ **fail** |

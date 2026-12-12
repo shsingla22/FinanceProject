@@ -1,6 +1,6 @@
 # GILLETTE — Gillette India Ltd.
 
-*Earnings-growth skill · results to Sep 2026 (standalone figures) · as of 2026-12-11*
+*Earnings-growth skill · results to Sep 2026 (standalone figures) · as of 2026-12-12*
 
 **Sep 2026: EPS +10.8%, sales +4.3% on the same quarter a year earlier; EPS — a year over 3 years; return on equity 66.4%.** Does not qualify — fails eps latest, excl one offs, sales growth.
 
@@ -14,7 +14,7 @@
 
 **Annual growth against its earlier rate:** only 2 consecutive year(s) of EPS on file.
 
-**P/E 35.8** — the close of 2026-12-08 (₹7,518.00) ÷ the EPS of the four quarters to Sep 2026 (₹209.77); in the range at which most of the biggest winners began; a year ago 47.0. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 35.8** — the close of 2026-12-08 (₹7,518.00) ÷ the EPS of the four quarters to Sep 2026 (₹209.77); in the range at which most of the biggest winners began; a year ago 46.4. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ## Quarterly results
 
@@ -47,7 +47,7 @@ Core rules must all pass for the company to qualify; the others strengthen it. W
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹48.83 against ₹44.08 in Sep 2025 — +10.8% | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +10.8% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +21.3%; Jun 2026 +9.4%; Sep 2026 +10.8% | ❌ **fail** |

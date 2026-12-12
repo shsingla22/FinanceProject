@@ -204,7 +204,8 @@ stocks at 25-50 times earnings, you automatically eliminated biggest winners."
 **The P/E** is the last close on or before the run ÷ the EPS of the last four quarters, each quarter's exceptional
 items (after tax) taken out — "eliminate any one offs from the earnings". The closes are the price store's, adjusted
 for splits and bonuses as that store adjusts them, so a close of a year ago is on today's share count, the count the
-(restated) EPS is on. **A year ago**: the close of a year earlier ÷ the four quarters ending a year before the latest.
+(restated) EPS is on. **A year ago**: the close a year before that last close ÷ the four quarters ending a year before the latest (a year
+before the last price on file, not before the day of the run, so the figure does not move with the calendar).
 There is no P/E on a loss over the four quarters, with under four consecutive quarters on file, or where a split or
 bonus fell after the latest quarter (its EPS may not yet be on today's shares) — the page says which.
 
@@ -271,7 +272,7 @@ of the document's ranges; a company at thousands of times earnings still qualify
 three and of two — and the evaluation's own checks.
 
 **Mutations** (`evals/mutate.py`). Each threshold and each rule's logic is changed in turn in a copy of the scripts —
-93 changes: the 25%, 20%, 17%, 1-point and 1.8x numbers; the one-off, operating profit, PAT-vs-sales, group, freshness,
+94 changes: the 25%, 20%, 17%, 1-point and 1.8x numbers; the one-off, operating profit, PAT-vs-sales, group, freshness,
 each-year, consecutive-year, annual turnaround, negative equity, deceleration, acceleration, hold-on, stability and
 dilution logic; the qualifying gate; the split and listing restatements; the lender lines; the quarters read; the
 fetcher's column offset, choice of view, renamed pages and industry; the half and the 25% of the growth-slowing rule

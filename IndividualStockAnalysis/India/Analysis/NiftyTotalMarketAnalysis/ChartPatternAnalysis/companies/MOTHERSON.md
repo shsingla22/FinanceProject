@@ -12,6 +12,19 @@ It passes the pattern's own rules and the general rules, and fails only the rule
 
 **Listed on NSE** on 1996-08-14 (30.3 years ago).
 
+## Volume — the last 3 weeks against the weeks before
+
+The last 3 weeks traded 1.30x the average day of the 10 weeks before them — heavier — week by week 1.20x → 1.53x → 0.93x (mixed), while the price went -0.9%: **heavier volume with the price flat**.
+
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (15,277,683 shares):
+
+| Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
+|---|---:|---:|---:|---:|
+| 2026-11-27 | 4 | 18,347,880 | 1.20x | -3.0% |
+| 2026-12-04 | 5 | 23,362,017 | 1.53x | +1.1% |
+| 2026-12-08 (in progress) | 2 | 14,137,401 | 0.93x | +1.0% |
+| **The 3 weeks** | 11 | 19,861,492 | **1.30x** | **-0.9%** |
+
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |

@@ -8,7 +8,47 @@
 
 **Together:** a pattern, but none that passes its core rules; the earnings qualify. Earnings ahead of the price.
 
+**Rating: B 63** — earnings A+ 88, chart D 37 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/PNGJL.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — A+ 88
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **78** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹8.23 against ₹5.84 in Sep 2025 — +40.9% | 81 |
+|  | … with exceptional items taken out | profit without exceptional items ₹121 cr against ₹79 cr, per share +40.9% (no exceptional items in either quarter) | 81 |
+|  | Sales | Sep 2026: sales ₹2,666 cr against ₹2,178 cr — +22.4% | 74 |
+| **Quality of the earnings** (15%) — **100** | Operating profit | Sep 2026: operating profit ₹207 cr against ₹107 cr — +93.5%; other income ₹17 cr of a profit before tax of ₹163 cr | 100 |
+|  | Operating margin | Sep 2026: operating margin 8% against 5% a year earlier | 100 |
+|  | Profit against sales | Sep 2026: PAT +53.2% against sales +22.4% (PAT margin 4.5% against 3.6%) | 100 |
+|  | Dilution | shares (profit ÷ EPS) 14.7 crore against 13.5 crore a year earlier: +8.7%; EPS +40.9% | 100 |
+| **Trend of quarterly growth** (15%) — **77** | The last three quarters at 25%+ | 3 of 3 | 100 |
+|  | Acceleration and deceleration | neither accelerating nor decelerating | 65 |
+| **Annual record** (25%) — **100** | EPS higher in each of the last 3 years | 3 of 3 years | 100 |
+|  | EPS growth a year over 3 years | EPS compounded +68.6% a year over 3 years (Mar 2023 ₹6.30 → Mar 2026 ₹30.20) | 100 |
+|  | Growth against its earlier rate | EPS +59.8% a year from Mar 2023 to Mar 2025, then +87.8% in Mar 2026 | 100 |
+|  | Stability | log EPS deviates 0.096 on average from its trend (trend +63.3% a year) | 100 |
+| **Return on equity** (10%) — **81** | Return on equity | 23.3% (Mar 2026: profit ₹410 cr on average equity ₹1,758 cr) | 81 |
+| **Industry group** (5%) — **100** | Other strong companies in the industry | industry Gems, Jewellery And Watches: 7 other companies strong now — SKYGOLD (+90.8%), SENCO (+77.5%), KDDL (+75.1%), SHRINGARMS (+72.6%), KALYANKJIL (+64.3%) | 100 |
+
+### Chart — D 37
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **47** | The pattern's core rules, and whether its breakout holds | Cup with handle, forming: passes 13 of 19 core rules | 47 |
+| **Price trend** (20%) — **16** | Against the 30-week average, and the 52-week high | downtrend; 20.3% below the 52-week high | 16 |
+| **Relative strength** (25%) — **33** | The RS line against the Nifty 500 over 26 weeks | -0.2% | 50 |
+|  | The RS line against its 52-week high | 23.2% below it | 8 |
+| **Volume** (20%) — **48** | The last 3 weeks against the 10 before | 0.45x, the price +2.9%: rising on lighter volume | 40 |
+|  | Volume on up days against down days, 50 sessions | 1.15x | 57 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 0 down | 50 |
 
 ## The connections
 
@@ -77,7 +117,7 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---:|---:|---:|---:|---:|---:|
 | ₹587.10 | ₹736.40 | ₹503.00 | 20.3% | ₹586.08 | ₹589.11 |
 
-**Volume.** Normal volume (the average of the last 50 sessions) is 512,535 shares a day. The last 10 sessions averaged 0.45x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.15x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out. Inside the base on top of base (forming) — dry-up near the low: the quietest week near the low (2026-12-08) traded 18.3% of the base's average weekly volume; accumulation: 2 up week(s) on volume ≥ 1.5x the 10-week average (2026-07-24, 2026-07-31); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 0.45x the average day of the 10 weeks before them — lighter — week by week 0.49x → 0.41x → 0.45x (mixed), while the price went +2.9%: **rising on lighter volume**. Normal volume (the average of the last 50 sessions) is 512,535 shares a day. The last 10 sessions averaged 0.45x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.15x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out. Inside the base on top of base (forming) — dry-up near the low: the quietest week near the low (2026-12-08) traded 18.3% of the base's average weekly volume; accumulation: 2 up week(s) on volume ≥ 1.5x the 10-week average (2026-07-24, 2026-07-31); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
 **What a breakout will take.** A close above the pivot ₹717.00 — 22.1% above the last close ₹587.10 — on at least 717,550 shares — 40% above today's normal volume of 512,535 (a major breakout: 200%+ above, 1,537,605+). Even then the base on top of base would not qualify as it stands: it fails clear uptrend, prior uptrend, on top, rs outperform. The Nifty 500 is in an uptrend today.
 
@@ -128,7 +168,7 @@ Industry: Gems, Jewellery And Watches (Consumer Durables).
 
 **Annual growth against its earlier rate:** EPS +59.8% a year from Mar 2023 to Mar 2025, then +87.8% in Mar 2026.
 
-**P/E 16.6** — the close of 2026-12-08 (₹587.10) ÷ the EPS of the four quarters to Sep 2026 (₹35.38 with exceptional items taken out; ₹35.23 as reported); under the 25–50 at which most of the biggest winners began; a year ago 27.7. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 16.6** — the close of 2026-12-08 (₹587.10) ÷ the EPS of the four quarters to Sep 2026 (₹35.38 with exceptional items taken out; ₹35.23 as reported); under the 25–50 at which most of the biggest winners began; a year ago 27.4. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 
@@ -159,7 +199,7 @@ Industry: Gems, Jewellery And Watches (Consumer Durables).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹8.23 against ₹5.84 in Sep 2025 — +40.9% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +40.9% | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +45.5%; Jun 2026 +51.9%; Sep 2026 +40.9% | ✅ pass |

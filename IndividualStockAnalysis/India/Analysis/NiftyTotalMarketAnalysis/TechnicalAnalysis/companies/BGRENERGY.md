@@ -8,7 +8,47 @@
 
 **Together:** a pattern, but none that passes its core rules; the latest quarter is not strong. Price ahead of the earnings.
 
+**Rating: D 32** — earnings E 14, chart C 50 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/BGRENERGY.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — E 14
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **0** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹-100.52 against ₹-8.63 in Sep 2025 — a loss now | 0 |
+|  | … with exceptional items taken out | profit without exceptional items ₹-1,057 cr against ₹-62 cr, per share a loss now (exceptional items after tax ₹332 cr in Sep 2026, ₹0 cr in Sep 2025) | 0 |
+|  | Sales | Sep 2026: sales ₹16 cr against ₹83 cr — -80.7% | 0 |
+| **Quality of the earnings** (15%) — **15** | Operating profit | Sep 2026: operating profit ₹-1,007 cr against ₹-56 cr — a loss now; other income ₹342 cr of a profit before tax of ₹-727 cr | 0 |
+|  | Operating margin | Sep 2026: operating margin -6189% against -68% a year earlier — deteriorating | 0 |
+|  | Profit against sales | Sep 2026: sales -80.7%; PAT a loss now | 0 |
+|  | Dilution | shares (profit ÷ EPS) 7.2 crore against 7.2 crore a year earlier: +0.4%; EPS a loss now | 100 |
+| **Trend of quarterly growth** (15%) — **42** | The last three quarters at 25%+ | 0 of 3 | 0 |
+|  | Acceleration and deceleration | neither accelerating nor decelerating | 65 |
+| **Annual record** (25%) — **0** | EPS higher in each of the last 3 years | 0 of 3 years | 0 |
+|  | EPS growth a year over 3 years | a loss in Mar 2023: no growth rate | 0 |
+|  | Growth against its earlier rate | a loss in Mar 2023: no earlier growth rate to drop from | — |
+|  | Stability | a loss in one of the 4 years | 0 |
+| **Return on equity** (10%) — **0** | Return on equity | Mar 2026: equity negative (₹-2,210 cr on average) — no return on equity to speak of | 0 |
+| **Industry group** (5%) — **100** | Other strong companies in the industry | industry Civil Construction: 6 other companies strong now — WELENT (+221.9%), SIMPLEXINF (+169.4%), PSPPROJECT (+87.0%), CEIGALL (+56.8%), TECHNOE (+52.3%) | 100 |
+
+### Chart — C 50
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **13** | The pattern's core rules, and whether its breakout holds | Double bottom, forming: passes 5 of 14 core rules | 13 |
+| **Price trend** (20%) — **76** | Against the 30-week average, and the 52-week high | uptrend; 19.9% below the 52-week high | 76 |
+| **Relative strength** (25%) — **58** | The RS line against the Nifty 500 over 26 weeks | -1.3% | 47 |
+|  | The RS line against its 52-week high | 7.9% below it | 74 |
+| **Volume** (20%) — **80** | The last 3 weeks against the 10 before | 0.85x, the price +16.4%: volume about the same as before | 50 |
+|  | Volume on up days against down days, 50 sessions | 2.30x | 100 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 2 up, 0 down | 100 |
 
 ## The connections
 
@@ -75,7 +115,7 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---:|---:|---:|---:|---:|---:|
 | ₹344.25 | ₹430.00 | ₹218.00 | 19.9% | ₹300.53 | ₹289.45 |
 
-**Volume.** Normal volume (the average of the last 50 sessions) is 82,766 shares a day. The last 10 sessions averaged 0.89x the 50 before them — about the same. Over those 50 sessions the up days traded 2.30x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-10-09, 2026-10-16) against 0 such down weeks — accumulation. Inside the double bottom (forming) — dry-up near the low: the quietest week near the low (2026-04-02) traded 32.3% of the base's average weekly volume; accumulation: 2 up week(s) on volume ≥ 1.5x the 10-week average (2026-10-09, 2026-10-16); 1 such down week(s) (2026-04-30); heavy selling: 1 down week(s) on 2x+ the 10-week average volume (2026-04-30); 2 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 0.85x the average day of the 10 weeks before them — about the same — week by week 0.38x → 0.74x → 2.08x (rising), while the price went +16.4%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 82,766 shares a day. The last 10 sessions averaged 0.89x the 50 before them — about the same. Over those 50 sessions the up days traded 2.30x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-10-09, 2026-10-16) against 0 such down weeks — accumulation. Inside the double bottom (forming) — dry-up near the low: the quietest week near the low (2026-04-02) traded 32.3% of the base's average weekly volume; accumulation: 2 up week(s) on volume ≥ 1.5x the 10-week average (2026-10-09, 2026-10-16); 1 such down week(s) (2026-04-30); heavy selling: 1 down week(s) on 2x+ the 10-week average volume (2026-04-30); 2 up week(s) on such volume.
 
 **What a breakout will take.** A close above the pivot ₹366.00 — 6.3% above the last close ₹344.25 — on at least 115,873 shares — 40% above today's normal volume of 82,766 (a major breakout: 200%+ above, 248,298+). Even then the double bottom would not qualify as it stands: it fails depth, vs market, base length, second bottom, middle, wide loose, rs in base, rs recovery, rs outperform. The Nifty 500 is in an uptrend today.
 
@@ -148,7 +188,7 @@ Industry: Civil Construction (Construction).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹-100.52 against ₹-8.63 in Sep 2025 — a loss now | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: a loss now | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 a loss now; Jun 2026 a loss now; Sep 2026 a loss now | ❌ **fail** |

@@ -263,6 +263,70 @@ before the latest, then half that rate or less — is carried in every table of 
 the other warnings under a qualifying pattern. It is judged on the annual figures as they stand today, not as of each
 day.
 
+## Ratings
+
+The two skills say pass or fail. That hides how near a company is: eMudhra's sales rose 19.7% against the 20% the
+EarningsGrowth skill asks, and failed the rule as fully as a company whose sales fell. `scripts/rating.py` therefore
+gives every company a **rating** beside the verdicts — a score from 0 to 100 and a grade — for its earnings, its chart
+and overall. The verdicts themselves are not changed, and nothing is measured again: a rating is made only from what
+the two skills measured.
+
+**A measure becomes a score** by reading it off a line through a few points, flat beyond the ends (`rating.scale`).
+Where the documents give figures, those are the points; elsewhere the points are this skill's. All are in
+`settings.py`.
+
+| Measure | Points (value → score) | Whose |
+|---|---|---|
+| A quarter's EPS on a year earlier (also without one-offs) | 0% → 0, 25% → 60, 40% → 80, 70% → 100; a loss turned to profit: 80; a loss: 0 | Document: the minimum, where the biggest moves begin, three of four winners |
+| Sales | 0% → 0, 20% → 70, 40% → 100 | Skill (20% is the EarningsGrowth skill's reading) |
+| Operating profit | −20% → 0, 0% → 60, 25% → 100 | Skill |
+| Operating margin, change | −5 points → 0, −1 → 60, 0 → 75, +3 → 100 | Skill |
+| Profit growth less sales growth | −20 points → 0, 0 → 70, +20 → 100 | Skill |
+| Dilution | passes → 100; else shares up 5% → 60, 25% → 0 | Skill |
+| The last three quarters at 25%+ | the share of them | Document |
+| Acceleration and deceleration | two quarters of major deceleration 0 · one 35 · neither 65 · accelerating 85 · sales and earnings both accelerating 100 | Skill |
+| EPS higher in each of the last 3 years | 0, 1, 2, 3 years → 0, 25, 55, 100 | Skill |
+| EPS a year over 3 years | 0% → 0, 25% → 65, 36% → 85, 50% → 100; a loss turned into a rising profit: 75 | Document: the minimum, the winners' median, the top of "25-50%" |
+| Growth against its earlier rate | passes → 100; where it fails, the latest year's growth 0% → 0, 25% → 60 | Skill |
+| Stability | deviation 0.10 → 100, 0.40 → 0 | Skill |
+| Return on equity | 0% → 0, 17% → 65, 25% → 85, 50% → 100 | Document |
+| Other strong companies in the industry | 0 → 0, 1 → 75, 3 → 100 | Document: "at least one other" |
+
+**The earnings rating** is six parts — the latest quarter's growth (30%: EPS 40, EPS without one-offs 25, sales 35),
+the quality of the earnings (15%: operating profit 30, margin 30, profit against sales 25, dilution 15), the trend of
+quarterly growth (15%: three quarters 35, acceleration 65), the annual record (25%: each year 30, the 3-year rate 40,
+growth against its earlier rate 15, stability 15), return on equity (10%) and the industry group (5%). A measure that
+cannot be judged (a bank has no operating margin) is left out of its part and the rest re-weighted; the rules a company
+cannot qualify without (three years of EPS, the 3-year rate, return on equity, the industry group) score 0 when they
+cannot be judged. Results out of date halve the rating. A company standing exactly on every minimum scores 73 (B+);
+one that misses the sales rule at 19.7% scores a tenth of a point less; sales flat costs seven points.
+
+**The chart rating** keeps the pattern pass or fail and reads four parts:
+
+- **Pattern (35%)** — the pattern the company is listed under: the share of its core rules that pass, squared (every
+  rule: 100; 13 of 14: 86; 7 of 14: 25), less for a breakout that has fallen back under its pivot (at the pivot all of
+  it is kept; 8% or more below, 40%). No pattern in the year: 0.
+- **Price trend (20%)** — above a rising 30-week average 70, sideways 40, below a falling one 10; plus up to 30 for
+  nearness to the 52-week high (at the high 30; 25% below, none).
+- **Relative strength (25%)** — the relative-strength line against the Nifty 500 (the ChartPattern skill's): its change
+  over 26 weeks (−25% → 0, 0 → 50, +25% → 100; weight 60) and how far it stands below its own 52-week high (within 2%
+  → 100, 25% below → 0; weight 40).
+- **Volume (20%)** — the last 3 weeks against the 10 before, as the ChartPattern skill reads them with the price
+  (buying 100 · heavier with the price flat 65 · selling drying up 65 · quiet 55 · about the same 50 · rising on
+  lighter volume 40 · selling 0; weight 40); volume on up days ÷ down days over 50 sessions (0.5 → 0, 1 → 50, 2 → 100;
+  weight 30); up weeks less down weeks on 1.5x+ volume over 13 weeks (−2 → 0, 0 → 50, +2 → 100; weight 30).
+
+A part that cannot be read (a stock too newly listed for a 30-week average or a relative-strength line) is left out and
+the rest re-weighted.
+
+**Overall** is the average of the two; a company with no price history has an earnings rating only. **Grades**: A+
+85 and over, A 75, B+ 65, B 55, C 40, D 25, E below.
+
+Each company's page gives its rating part by part, every measure with what was measured and its score. The report's
+first section adds the count of each grade (overall, earnings, chart — and how the earnings qualifiers and the
+qualifying patterns are graded), the highest rated companies, and the companies rated A or better on earnings that do
+not pass every rule, with each rule they fail and what was measured; every table of companies carries the rating.
+
 ## The two closer looks
 
 Sections 3 and 4 of the report take what one skill finds and read it with the other (`scripts/focus.py`, from the
@@ -294,7 +358,8 @@ rest by distance from the 52-week high. Each is written out in five lines, all f
 - *breakouts* — the year's, each base once, the newest with its volume against normal (enough, or short of the 40% a
   breakout needs), the best and the last close against the pivot, and §11's extension; whether one is happening now;
 - *volume* — `connect.volume_trend`, the ChartPattern skill's measures taken on the last day: normal volume (the
-  average of the last 50 sessions); the last 10 sessions against the 50 before them (*rising* at 1.25x — Skill —
+  average of the last 50 sessions); the last 3 weeks against the 10 before them, week by week with the price's move
+  (that skill's own sentence); the last 10 sessions against the 50 before them (*rising* at 1.25x — Skill —
   *drying up* at that skill's 0.75x); the volume of up days against down days over the 50 sessions; the up weeks and
   the down weeks on 1.5x+ the 10-week average over the last 13 weeks; and, inside the base, that skill's dry-up,
   accumulation and heavy-selling rules as measured;
@@ -337,7 +402,7 @@ beyond is written at the edge. The two growth colours were checked as a pair for
 
 Three layers, as in the other two skills.
 
-**Tests** — `scripts/test_skill.py`, 83 offline tests:
+**Tests** — `scripts/test_skill.py`, 89 offline tests:
 
 - *the loader*: each skill keeps its own `config`, `data`, `rules`; nesting and leaving restore what was there;
 - *first tradable session*: 13:26 → that day; 15:29:59 → that day; 15:30:00 and 17:11 → the next; a Saturday → Monday;
@@ -367,14 +432,21 @@ Three layers, as in the other two skills.
   breakouts by kind with an estimated date left out; the breakouts that rose 20%+ by kind; breakouts by the P/E they
   began from, and a company's earliest breakout taken for the expansion; a cyclical in an uptrend, above a pivot, and
   below one; the order of the compressed-P/E list;
+- *ratings*: a score at each point of a line, between points and beyond the ends; each grade at its edge; a company
+  exactly on every minimum (73.3, B+), the same with sales at 19.7% (a tenth of a point less) and with sales flat
+  (seven less), and one at the top of every measure (100); a turnaround, a loss, a lender without a margin, each state
+  of the trend, each count of rising years, a stale result; a qualifying pattern (100), 12 of 14 core rules, a
+  breakout 4% and 20% under its pivot; each part of the trend, relative strength and volume; a new listing with only
+  the pattern to rate;
 - *end to end*: three real companies run through `analyse.py`; the patterns equal the ChartPattern skill's own, the
   earnings the EarningsGrowth skill's; no pattern is read against a later result; the page and chart are written; and
   the evaluation's checks fail on a record tampered with in each way they guard against.
 
-**Mutation check** — `evals/mutate.py` changes each number and each rule in turn (172 changes: every setting, the close
+**Mutation check** — `evals/mutate.py` changes each number and each rule in turn (239 changes: every setting, the close
 of the market, the truncation to known quarters, each state's threshold, the de-duplication, the dating routes, which
 stocks are breaking out, each volume measure, each edge of what a breakout will take, the P/E as it stood on a day,
-the change since the market's low, each count by kind and by P/E, what a rally is, the evaluation's own comparisons) in a copy of the scripts and runs the tests. A test fails on every change.
+the change since the market's low, each count by kind and by P/E, what a rally is, every point and weight of the
+ratings and each of their special cases, the evaluation's own comparisons) in a copy of the scripts and runs the tests. A test fails on every change.
 
 **Evaluation** — `scripts/verify.py` on the real run, writing `TECHNICAL_ANALYSIS_EVAL.md`:
 
@@ -390,6 +462,7 @@ the change since the market's low, each count by kind and by P/E, what a rally i
 | T8 | the report's counts and `_technical.csv` equal a recount of the records | agree |
 | T9 | sections 3 and 4 list exactly the companies with a breakout in the last 21 sessions, and those whose earnings qualify or miss by one rule (recounted without the report's code); normal volume and the volume a breakout needs re-worked from the price files | 324 breaking out, 27 qualify, 77 one rule short; 1,254 volumes, none differ |
 | T10 | the P/E on every pattern's day re-worked by separate code (that day's close ÷ the four quarters whose results could be traded on by then, exceptional items out), and each stock's change since the market's low re-worked from the bars | 7,094 patterns and 1,109 stocks, none differ |
+| T11 | every rating added up again from its parts and its parts from their measures; each grade against its score; the EPS, sales, 3-year rate, return on equity, pattern, relative strength and 3-week volume scores worked again from the record by separate code; the report's count of each grade | 1,254 companies rated, none differ |
 
 ## Worked example
 

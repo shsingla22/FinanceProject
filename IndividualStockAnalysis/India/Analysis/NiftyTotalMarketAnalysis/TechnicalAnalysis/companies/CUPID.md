@@ -8,7 +8,47 @@
 
 **Together:** a high tight flag (breakout 2026-09-30) one core rule short — it fails pole weeks; the earnings are one core rule short of qualifying. Price and earnings both rising. **§11 — the time to sell:** extended from its base with high relative strength, with no acceleration in sales and earnings to argue for holding.
 
+**Rating: A 75** — earnings B 65, chart A+ 86 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/CUPID.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — B 65
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **100** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹0.42 against ₹0.18 in Sep 2025 — +133.3% | 100 |
+|  | … with exceptional items taken out | profit without exceptional items ₹56 cr against ₹24 cr, per share +133.3% (no exceptional items in either quarter) | 100 |
+|  | Sales | Sep 2026: sales ₹188 cr against ₹84 cr — +123.8% | 100 |
+| **Quality of the earnings** (15%) — **66** | Operating profit | Sep 2026: operating profit ₹55 cr against ₹28 cr — +96.4%; other income ₹21 cr of a profit before tax of ₹73 cr | 100 |
+|  | Operating margin | Sep 2026: operating margin 29% against 34% a year earlier — deteriorating | 0 |
+|  | Profit against sales | Sep 2026: PAT +133.3% against sales +123.8% (PAT margin 29.8% against 28.6%) | 84 |
+|  | Dilution | shares (profit ÷ EPS) 133.3 crore against 133.3 crore a year earlier: +0.0%; EPS +133.3% | 100 |
+| **Trend of quarterly growth** (15%) — **77** | The last three quarters at 25%+ | 3 of 3 | 100 |
+|  | Acceleration and deceleration | neither accelerating nor decelerating | 65 |
+| **Annual record** (25%) — **0** | EPS higher in each of the last 3 years | under four years of EPS on file | 0 |
+|  | EPS growth a year over 3 years | under 4 years of EPS | 0 |
+|  | Growth against its earlier rate | only 3 consecutive year(s) of EPS on file | — |
+|  | Stability | only 3 year(s) of EPS | — |
+| **Return on equity** (10%) — **86** | Return on equity | 27.3% (Mar 2026: profit ₹108 cr on average equity ₹396 cr) | 86 |
+| **Industry group** (5%) — **88** | Other strong companies in the industry | industry Personal Care: 2 other companies strong now — HONASA (+85.1%), BAJAJCON (+65.7%) | 88 |
+
+### Chart — A+ 86
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **85** | The pattern's core rules, and whether its breakout holds | High tight flag, breakout 2026-09-30: passes 12 of 13 core rules; the last close +48.3% from the pivot | 85 |
+| **Price trend** (20%) — **96** | Against the 30-week average, and the 52-week high | uptrend; 3.4% below the 52-week high | 96 |
+| **Relative strength** (25%) — **100** | The RS line against the Nifty 500 over 26 weeks | +158.0% | 100 |
+|  | The RS line against its 52-week high | 0.1% below it | 100 |
+| **Volume** (20%) — **61** | The last 3 weeks against the 10 before | 0.74x, the price +21.3%: rising on lighter volume | 40 |
+|  | Volume on up days against down days, 50 sessions | 2.14x | 100 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 0 down | 50 |
 
 ## The connections
 
@@ -75,7 +115,7 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---:|---:|---:|---:|---:|---:|
 | ₹443.50 | ₹459.25 | ₹67.42 | 3.4% | ₹370.99 | ₹273.98 |
 
-**Volume.** Normal volume (the average of the last 50 sessions) is 19,332,239 shares a day. The last 10 sessions averaged 0.80x the 50 before them — about the same. Over those 50 sessions the up days traded 2.14x the volume of the down days (more on the way up). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out. Inside the base on top of base (broke out 2026-11-30) — dry-up near the low: the quietest week near the low (2026-11-27) traded 68.6% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 0.74x the average day of the 10 weeks before them — lighter — week by week 0.52x → 0.88x → 0.80x (mixed), while the price went +21.3%: **rising on lighter volume**. Normal volume (the average of the last 50 sessions) is 19,332,239 shares a day. The last 10 sessions averaged 0.80x the 50 before them — about the same. Over those 50 sessions the up days traded 2.14x the volume of the down days (more on the way up). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out. Inside the base on top of base (broke out 2026-11-30) — dry-up near the low: the quietest week near the low (2026-11-27) traded 68.6% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
 **What a breakout will take.** It has already broken out (2026-11-30); the last close is +12.8% from the pivot ₹393.00. No new base is forming; the next breakout needs one. The Nifty 500 is in an uptrend today.
 
@@ -120,7 +160,7 @@ Industry: Personal Care (Personal Products).
 
 **Annual growth against its earlier rate:** only 3 consecutive year(s) of EPS on file.
 
-**P/E 352.0** — the close of 2026-12-08 (₹443.50) ÷ the EPS of the four quarters to Sep 2026 (₹1.26); above the 60–115 the winners' P/Es expanded to; a year ago 171.5. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 352.0** — the close of 2026-12-08 (₹443.50) ÷ the EPS of the four quarters to Sep 2026 (₹1.26); above the 60–115 the winners' P/Es expanded to; a year ago 165.2. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 
@@ -149,7 +189,7 @@ Industry: Personal Care (Personal Products).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹0.42 against ₹0.18 in Sep 2025 — +133.3% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +133.3% — over 70%, like three of four of the best performers | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +200.0%; Jun 2026 +200.0%; Sep 2026 +133.3% | ✅ pass |

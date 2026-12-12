@@ -651,7 +651,8 @@ def eps_4q(c: Company, end: str) -> tuple[float | None, float | None]:
 
 def pe(c: Company, as_of: dt.date) -> dict:
     """The P/E — the last close ÷ the EPS of the last four quarters, one-offs taken out — today and a year ago (the
-    close of a year ago ÷ the four quarters ending a year before the latest), with why where there is none."""
+    close a year before the last close ÷ the four quarters ending a year before the latest), with why where there is
+    none."""
     out = {"pe": None, "pe_year_ago": None, "eps_4q": None, "eps_4q_reported": None, "price": None, "price_day": None, "why": ""}
     p = latest(c)
     now = close_on(c, as_of)
@@ -669,7 +670,8 @@ def pe(c: Company, as_of: dt.date) -> dict:
         out["why"] = f"a loss over the four quarters to {p} (EPS {money(e)})"
     else:
         out["pe"] = now[1] / e
-    then, e_then = close_on(c, as_of - dt.timedelta(days=365)), eps_4q(c, year_before(p))[0]
+    # a year before the day of the last close, not before the run: the figure does not move with the day it is run on
+    then, e_then = close_on(c, dt.date.fromisoformat(now[0]) - dt.timedelta(days=365)), eps_4q(c, year_before(p))[0]
     if not c.late_action and then is not None and e_then is not None and e_then > 0:
         out["pe_year_ago"] = then[1] / e_then
     return out

@@ -1,6 +1,6 @@
 # IFCI — IFCI Ltd.
 
-*Earnings-growth skill · results to Sep 2026 (consolidated figures) · as of 2026-12-11*
+*Earnings-growth skill · results to Sep 2026 (consolidated figures) · as of 2026-12-12*
 
 **Sep 2026: EPS +3.8%, revenue -0.3% on the same quarter a year earlier; EPS — a year over 3 years; return on equity 2.1%.** Does not qualify — fails eps latest, excl one offs, sales growth, decelerating, roe.
 
@@ -16,7 +16,7 @@ A bank or finance company: its *revenue*, *financing profit* and *financing marg
 
 **Annual growth against its earlier rate:** a loss in Mar 2023: no earlier growth rate to drop from.
 
-**P/E 84.7** — the close of 2026-12-08 (₹56.32) ÷ the EPS of the four quarters to Sep 2026 (₹0.67 with exceptional items taken out; ₹0.66 as reported); in the range the winners' P/Es expanded to; a year ago 34.2. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 84.7** — the close of 2026-12-08 (₹56.32) ÷ the EPS of the four quarters to Sep 2026 (₹0.67 with exceptional items taken out; ₹0.66 as reported); in the range the winners' P/Es expanded to; a year ago 33.7. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ## Quarterly results
 
@@ -49,7 +49,7 @@ Core rules must all pass for the company to qualify; the others strengthen it. W
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹0.55 against ₹0.53 in Sep 2025 — +3.8% | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +3.8% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -94.0%; Jun 2026 -20.0%; Sep 2026 +3.8% | ❌ **fail** |

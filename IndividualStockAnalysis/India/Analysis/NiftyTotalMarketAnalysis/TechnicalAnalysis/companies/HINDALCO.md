@@ -8,7 +8,47 @@
 
 **Together:** a flat base (breakout 2025-12-22) one core rule short — it fails breakout volume; the latest quarter is strong, but the earnings fail more than one core rule. Earnings ahead of the price.
 
+**Rating: B 59** — earnings B+ 72, chart C 45 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+
 ![price, patterns and earnings on one time axis](../charts/HINDALCO.png)
+
+## The rating, part by part
+
+Pass and fail above are the two skills' verdicts. The rating says how far the company is from each rule: every measure is scored from 0 to 100 against the documents' own figures (a rule narrowly missed scores nearly as much as one narrowly passed), the parts are weighted, and the overall rating is the average of the earnings rating and the chart rating.
+
+### Earnings — B+ 72
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Latest quarter's growth** (30%) — **93** | EPS on the same quarter a year earlier | Sep 2026: EPS ₹33.52 against ₹21.10 in Sep 2025 — +58.9% | 93 |
+|  | … with exceptional items taken out | profit without exceptional items ₹7,330 cr against ₹4,873 cr, per share +50.4% (exceptional items after tax ₹202 cr in Sep 2026, ₹-132 cr in Sep 2025) | 87 |
+|  | Sales | Sep 2026: sales ₹91,708 cr against ₹66,058 cr — +38.8% | 98 |
+| **Quality of the earnings** (15%) — **92** | Operating profit | Sep 2026: operating profit ₹12,814 cr against ₹8,966 cr — +42.9%; other income ₹1,237 cr of a profit before tax of ₹10,594 cr | 100 |
+|  | Operating margin | Sep 2026: operating margin 14% against 14% a year earlier | 75 |
+|  | Profit against sales | Sep 2026: PAT +58.9% against sales +38.8% (PAT margin 8.2% against 7.2%) | 100 |
+|  | Dilution | shares (profit ÷ EPS) 224.7 crore against 224.7 crore a year earlier: +0.0%; EPS +58.9% | 100 |
+| **Trend of quarterly growth** (15%) — **79** | The last three quarters at 25%+ | 2 of 3 | 67 |
+|  | Acceleration and deceleration | accelerating | 85 |
+| **Annual record** (25%) — **41** | EPS higher in each of the last 3 years | 2 of 3 years | 55 |
+|  | EPS growth a year over 3 years | EPS compounded +9.9% a year over 3 years (Mar 2023 ₹44.93 → Mar 2026 ₹59.59) | 26 |
+|  | Growth against its earlier rate | EPS +25.9% a year from Mar 2023 to Mar 2025, then -16.3% in Mar 2026 — half the earlier rate or less, and under 25% | 0 |
+|  | Stability | log EPS deviates 0.108 on average from its trend (trend +13.9% a year) | 97 |
+| **Return on equity** (10%) — **39** | Return on equity | 10.3% (Mar 2026: profit ₹13,391 cr on average equity ₹130,146 cr) | 39 |
+| **Industry group** (5%) — **88** | Other strong companies in the industry | industry Aluminium: 2 other companies strong now — VAML (+117.8%), NATIONALUM (+28.2%) | 88 |
+
+### Chart — C 45
+
+The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
+
+| Part (weight) | Measure | What was measured | Score |
+|---|---|---|---:|
+| **Pattern** (35%) — **85** | The pattern's core rules, and whether its breakout holds | Flat base, breakout 2025-12-22: passes 12 of 13 core rules; the last close +7.0% from the pivot | 85 |
+| **Price trend** (20%) — **14** | Against the 30-week average, and the 52-week high | downtrend; 21.4% below the 52-week high | 14 |
+| **Relative strength** (25%) — **14** | The RS line against the Nifty 500 over 26 weeks | -15.8% | 18 |
+|  | The RS line against its 52-week high | 23.4% below it | 7 |
+| **Volume** (20%) — **45** | The last 3 weeks against the 10 before | 1.53x, the price -0.5%: heavier volume with the price flat | 65 |
+|  | Volume on up days against down days, 50 sessions | 1.24x | 62 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 1 up, 3 down | 0 |
 
 ## The connections
 
@@ -80,7 +120,7 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---:|---:|---:|---:|---:|---:|
 | ₹924.70 | ₹1,176.00 | ₹800.95 | 21.4% | ₹914.42 | ₹976.60 |
 
-**Volume.** Normal volume (the average of the last 50 sessions) is 6,168,000 shares a day. The last 10 sessions averaged 1.44x the 50 before them — volume is rising. Over those 50 sessions the up days traded 1.24x the volume of the down days. In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-11-08) against 3 such down weeks (2026-11-13, 2026-11-20, 2026-11-27) — distribution. Inside the base on top of base (forming) — dry-up near the low: the quietest week near the low (2026-12-08) traded 45.2% of the base's average weekly volume; accumulation: 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-11-08); 3 such down week(s) (2026-11-13, 2026-11-20, 2026-11-27); heavy selling: 1 down week(s) on 2x+ the 10-week average volume (2026-11-13); 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 1.53x the average day of the 10 weeks before them — heavier — week by week 2.01x → 1.36x → 1.02x (falling), while the price went -0.5%: **heavier volume with the price flat**. Normal volume (the average of the last 50 sessions) is 6,168,000 shares a day. The last 10 sessions averaged 1.44x the 50 before them — volume is rising. Over those 50 sessions the up days traded 1.24x the volume of the down days. In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-11-08) against 3 such down weeks (2026-11-13, 2026-11-20, 2026-11-27) — distribution. Inside the base on top of base (forming) — dry-up near the low: the quietest week near the low (2026-12-08) traded 45.2% of the base's average weekly volume; accumulation: 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-11-08); 3 such down week(s) (2026-11-13, 2026-11-20, 2026-11-27); heavy selling: 1 down week(s) on 2x+ the 10-week average volume (2026-11-13); 0 up week(s) on such volume.
 
 **What a breakout will take.** A close above the pivot ₹1,087.95 — 17.6% above the last close ₹924.70 — on at least 8,635,201 shares — 40% above today's normal volume of 6,168,000 (a major breakout: 200%+ above, 18,504,000+). Even then the base on top of base would not qualify as it stands: it fails clear uptrend, on top, rs in base, rs recovery, rs outperform. The Nifty 500 is in an uptrend today.
 
@@ -160,7 +200,7 @@ Industry: Aluminium (Non - Ferrous Metals).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹33.52 against ₹21.10 in Sep 2025 — +58.9% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +58.9% | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -50.8%; Jun 2026 +75.1%; Sep 2026 +58.9% | ❌ **fail** |
