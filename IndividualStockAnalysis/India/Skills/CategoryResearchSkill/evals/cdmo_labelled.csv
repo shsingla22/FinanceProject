@@ -1,0 +1,34 @@
+symbol,label,route,note
+COHANCE,member,documents,CDMO for innovator molecules is the business
+ONESOURCE,member,documents,specialty pharma CDMO
+ANTHEM,member,documents,CRDMO for pharma and biotech innovators
+NEULANDLAB,member,documents,custom manufacturing of drug substances
+SAILIFE,member,documents,CRDMO
+SYNGENE,member,documents,contract research development and manufacturing
+DIVISLAB,member,documents,custom synthesis for big pharma
+LAURUSLABS,member,documents,CDMO division for innovators
+PPLPHARMA,member,documents,Piramal Pharma Solutions
+AARTIPHARM,member,documents,CDMO and CMO of intermediates and APIs
+AKUMS,member,documents,contract manufacturing of finished dosages for other brands
+PIIND,member,documents,custom synthesis for crop-science innovators and a pharma CDMO
+ANURAS,member,documents,custom synthesis and manufacturing
+NAVINFLUOR,member,documents,CDMO segment
+BLUEJET,member,documents,contract development and manufacturing of intermediates
+JUBLPHARMA,member,documents,sterile injectables CDMO
+GLAND,member,documents,contract development and manufacturing of injectables
+AETHER,member,documents,CRAMS
+SHILPAMED,member,documents,CDMO for pharma and biotech
+ACUTAAS,member,documents,CDMO of advanced intermediates
+HIKAL,member,documents,custom synthesis for pharma and crop innovators; onboarded
+DCAL,member,documents,Dishman Carbogen Amcis; onboarded
+SUPRIYA,member,documents,CDMO alongside its own APIs
+CONCORDBIO,member,documents,fermentation CDMO
+DIXON,not_member,read_and_rejected,contract manufacturing of electronics — another business
+ITI,not_member,read_and_rejected,electronic manufacturing services
+GLAXO,not_member,read_and_rejected,a buyer of contract manufacturing
+SANOFI,not_member,read_and_rejected,a buyer of contract manufacturing
+SUNPHARMA,not_member,read_and_rejected,a buyer and observer of CDMO services
+NATCOPHARM,not_member,read_and_rejected,management says explicitly it does not do CDMO
+AJANTPHARM,not_member,read_and_rejected,own products only
+INDGN,not_member,read_and_rejected,distinguishes itself from CDMOs
+SHAILY,not_member,read_and_rejected,its customers' fill-finish partners are the CDMOs

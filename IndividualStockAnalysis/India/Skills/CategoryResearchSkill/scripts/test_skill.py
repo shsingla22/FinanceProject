@@ -771,6 +771,200 @@ def test_stored_sibling_reports_are_written_only_where_missing(tmp_path, monkeyp
     assert (tmp_path / "TAC_analysis.md").read_text() == "already there"
     assert set(B.stored_reports("TAC")) == {"analysis", "stock_to_index"}
 
+# ------------------------------------------------- highlights inside a category
+
+CDMO = CAT.Category("CDMO", {
+    "strong": ["CDMO", "custom synthesis"], "supporting": ["drug substance"],
+    "in_scope": "Sells contract development and manufacturing.", "out_of_scope": "Makes only its own products.",
+    "highlights": {"peptides": {"title": "Peptides", "terms": ["peptide", "GLP-1", "semaglutide"],
+                                "about": "peptides made for customers"}}}, "curated")
+PEP = ("Our CDMO business commissioned a dedicated peptide block with 2,000 litres of solid phase capacity and is "
+       "supplying GLP-1 intermediates to two innovator customers. Revenue from peptides was Rs 120 crore.")
+
+
+def test_a_category_can_single_out_sub_themes():
+    assert list(CDMO.highlights) == ["peptides"] and CDMO.highlights["peptides"]["title"] == "Peptides"
+    assert CDMO.highlights["peptides"]["rx"].findall("Peptides, GLP 1 and Semaglutide; glp1; polypeptide") == \
+        ["Peptides", "GLP 1", "Semaglutide", "glp1"], "whole words, the same spellings rule as the category's own terms"
+    plain = CAT.Category("CDMO", {"strong": ["CDMO", "custom synthesis"], "supporting": ["drug substance"],
+                                  "in_scope": "Sells contract development and manufacturing.",
+                                  "out_of_scope": "Makes only its own products."}, "curated")
+    assert plain.stamp() == CDMO.stamp(), "a highlight does not change what the category IS — placements stay cached"
+    assert plain.highlight_stamp() == "" and CDMO.highlight_stamp() and CYBER.highlights == {}
+    again = CAT.Category(CDMO.name, CDMO.as_dict(), "curated", key=CDMO.slug)
+    assert again.highlights["peptides"]["terms"] == ["peptide", "GLP-1", "semaglutide"]
+    assert again.highlight_stamp() == CDMO.highlight_stamp(), "survives the trip to a worker process"
+    real = CAT.load("CDMO")
+    assert real.source == "curated" and "peptides" in real.highlights and CAT.load("crams").slug == "cdmo"
+
+
+def test_the_sweep_gathers_each_highlight_separately(monkeypatch):
+    _fake_docs(monkeypatch,
+               [{"store": "calls", "label": "Call, May 2026", "ref": "c.pdf", "text": PEP},
+                {"store": "calls", "label": "Call, Feb 2026", "ref": "c.pdf", "text": "Our CDMO pipeline grew."},
+                {"store": "annual_reports", "label": "Annual Report 2026", "ref": "a.txt",
+                 "text": "Peptide therapies are a growing global market. " + "Filler. " * 80}])
+    ev = C.sweep_company("ACME", {"company": "Acme Ltd.", "industry": "Healthcare"}, CDMO)
+    h = ev["highlights"]["peptides"]
+    assert h["hits"] == {"calls": 3, "annual_reports": 1}
+    assert [p["store"] for p in h["passages"]] == ["calls", "annual_reports"], "the stores that describe the business first"
+    assert "dedicated peptide block" in h["passages"][0]["text"]
+    assert ev["strong"]["calls"] == 2, "the category's own counts are untouched by the highlight"
+    assert "highlights" not in C.sweep_company("ACME", {"company": "Acme Ltd.", "industry": ""}, CYBER)
+
+
+def _hev(passages=None, hits=None):
+    ev = _ev("ACME", "Acme Ltd.")
+    ev["highlights"] = {"peptides": {"hits": hits if hits is not None else {"calls": 3},
+                                     "passages": passages if passages is not None else [_p("calls", PEP, label="Call, May 2026")]}}
+    return ev
+
+
+def _focus(focus="significant", quote="commissioned a dedicated peptide block with 2,000 litres of solid phase capacity", **kw):
+    return json.dumps({"focus": focus, "what": "Peptide intermediates for innovators.", "made_for": "customers",
+                       "scale": "2,000 litres; Rs 120 crore", "evidence": [{"passage": 1, "quote": quote}] if quote else [],
+                       **kw})
+
+
+def test_a_highlight_focus_stands_on_a_quote():
+    seen = []
+    r = I.judge_highlight(CDMO, "peptides", _hev(), runner=lambda p: seen.append(p) or _focus())
+    assert r["focus"] == "significant" and r["basis"] == "judge" and r["hits"] == 3 and r["made_for"] == "customers"
+    assert r["scale"] == "2,000 litres; Rs 120 crore" and r["evidence"][0]["label"] == "Call, May 2026"
+    assert "peptides made for customers" in seen[0] and "Acme Ltd. (ACME)" in seen[0] and "[1] (Call, May 2026)" in seen[0]
+    r = I.judge_highlight(CDMO, "peptides", _hev(), runner=lambda p: _focus("core", quote="Peptides are 90% of our revenue"))
+    assert r["focus"] == "unverified" and r["evidence"] == [], "a focus claimed on an invented quote is not shown as a focus"
+    r = I.judge_highlight(CDMO, "peptides", _hev(), runner=lambda p: _focus("none", quote=""))
+    assert r["focus"] == "none" and r["hits"] == 3
+
+
+def test_a_highlight_nobody_mentions_is_never_asked_about():
+    r = I.judge_highlight(CDMO, "peptides", _hev(passages=[], hits={}), runner=lambda p: pytest.fail("nothing to read"))
+    assert r["focus"] == "none" and r["basis"] == "no mention" and r["hits"] == 0
+    r = I.judge_highlight(CDMO, "peptides", _ev(), runner=lambda p: pytest.fail("no highlight evidence at all"))
+    assert r["focus"] == "none"
+
+
+def test_without_the_model_a_highlight_is_only_marked_as_mentioned():
+    r = I.judge_highlight(CDMO, "peptides", _hev(), allow_ai=False)
+    assert r == {"focus": "mentioned", "hits": 3, "basis": "mechanical", "what": "", "scale": "not stated",
+                 "evidence": [], "made_for": ""}
+    assert I.judge_highlight(CDMO, "peptides", _hev(), runner=lambda p: "no json")["basis"].startswith("judge failed")
+    assert I.judge_highlight(CDMO, "peptides", _hev(), runner=lambda p: _focus("huge"))["focus"] == "mentioned"
+
+
+def test_only_members_are_read_for_a_highlight(monkeypatch):
+    cdmo_passages = [_p("calls", "Our CDMO business won three innovator customer programmes; custom synthesis revenue grew.",
+                        label="Call, May 2026")]
+    member = _ev("MAKER", "Maker Ltd.", overview=1, roles={"calls": {"sells": 5}}, passages=cdmo_passages)
+    member["highlights"] = _hev()["highlights"]
+    buyer = _ev("BUYER", "Buyer Ltd.", roles={"calls": {"sells": 5}}, passages=cdmo_passages)
+    buyer["highlights"] = _hev()["highlights"]
+    evidence = {"MAKER": member, "BUYER": buyer}
+    monkeypatch.setattr(C, "universe", lambda: {s: {"company": e["company"], "industry": ""} for s, e in evidence.items()})
+    asked = []
+
+    def model(prompt):
+        if "THE LIST" in prompt:
+            return '{"members": []}'
+        if "SUB-THEME" in prompt:
+            asked.append(re.search(r"COMPANY: .*\((\w+)\)", prompt).group(1))
+            return _focus("core")
+        sym = re.search(r"COMPANY: .*\((\w+)\)", prompt).group(1)
+        return json.dumps({"membership": "pure play" if sym == "MAKER" else "not a member", "what_it_sells": "CDMO.",
+                           "share_of_business": "not stated", "why": "x", "confidence": "high",
+                           "evidence": [{"passage": 1, "quote": "Our CDMO business won three innovator customer programmes"}]
+                           if sym == "MAKER" else []})
+    res = I.identify(CDMO, evidence, runner=model)
+    assert asked == ["MAKER"], "a company that is not in the category is not read for a theme inside it"
+    assert res["rows"]["MAKER"]["highlights"]["peptides"]["focus"] == "core"
+    assert "highlights" not in res["rows"]["BUYER"]
+    plain = I.identify(CYBER, {"SELLR": _ev("SELLR", overview=1, roles={"calls": {"sells": 5}}, passages=PASSAGES)},
+                       runner=_universe_runner())
+    assert "highlights" not in plain["rows"]["SELLR"]
+
+
+def _highlight_run():
+    def mark(focus, **kw):
+        return {"peptides": {"focus": focus, "hits": 4, "basis": "judge", "made_for": "customers",
+                             "what": "Peptide APIs for innovators.", "scale": "2,000 litres of capacity",
+                             "evidence": [{"quote": "a dedicated peptide block", "store": "calls", "label": "Call, May 2026",
+                                           "ref": "ConferenceCalls/NiftyTotalMarket/X.pdf", "page": None}], **kw}}
+    rows = {"AAA": _row("AAA", "pure play", highlights=mark("significant")),
+            "BBB": _row("BBB", highlights=mark("core")),
+            "CCC": _row("CCC", "offering", highlights=mark("emerging", made_for="its own products")),
+            "DDD": _row("DDD", "offering", highlights=mark("none", what="", evidence=[])),
+            "EEE": _row("EEE", "offering", highlights={"peptides": {"focus": "none", "hits": 0, "evidence": []}}),
+            "FFF": _row("FFF", "offering", highlights=mark("unverified", evidence=[]))}
+    run = _run(rows=rows, records={"AAA": _record(71, 60), "BBB": _record(52, 58), "CCC": _record(40, 41),
+                                   "DDD": _record(60, 60), "EEE": _record(30, 30), "FFF": _record(35, 35)})
+    run["category"] = CDMO.as_dict()
+    return run
+
+
+def test_the_report_singles_out_the_members_focused_on_a_highlight(tmp_path):
+    run = _highlight_run()
+    md = R.render_report(run, tmp_path)
+    sec = md[md.index("### In focus — Peptides"):md.index("**Every member, every skill, one line each.**")]
+    assert "**3 of the 6 members are focused on peptides:** **1** core" in sec and "**1** significant" in sec and "**1** emerging" in sec
+    order = re.findall(r"^\| \*\*(\w+)\*\* ", sec, re.M)
+    assert order == ["BBB", "AAA", "CCC"], "core first, then significant, then emerging"
+    assert "For 1 of them it is for their own products rather than for customers (CCC)" in sec
+    assert "| core | customers | 52 | Peptide APIs for innovators. | 2,000 litres of capacity | \"a dedicated peptide block\"" in sec
+    assert "its own products" in sec
+    assert "*Mention it only in passing (1): DDD.*" in sec and "*Never mention it in any stored document (1): EEE.*" in sec
+    assert "*Not settled (1): FFF (the model's quotes could not be found).*" in sec
+    glance = md[md.index("**Every member, every skill, one line each.**"):md.index("### The read across")]
+    assert "| Company | Place in the category | Peptides | Rating /100 |" in glance
+    assert "| **BBB** Bbb Ltd. | core segment | core |" in glance and "| **EEE** Eee Ltd. | offering | — |" in glance
+    assert "**Peptides: core focus.** Peptide APIs for innovators." in md[md.index("## 4."):md.index("## 5.")]
+    assert not JARGON.search(md), JARGON.search(md)
+    page = R.render_company(run["facts"][0], run, tmp_path)
+    assert "**Peptides: significant focus.**" in page and "\"a dedicated peptide block\"" in page
+
+
+def test_a_category_without_highlights_has_no_highlight_column(tmp_path):
+    md = R.render_report(_run(), tmp_path)
+    assert "In focus —" not in md
+    assert "| Company | Place in the category | Rating /100 |" in md
+
+
+def test_a_highlight_no_member_focuses_on_says_so(tmp_path):
+    run = _highlight_run()
+    for f in run["facts"]:
+        f["highlights"]["peptides"]["focus"] = "none"
+    md = R.render_report(run, tmp_path)
+    assert "No member's documents show peptides as more than an incidental mention." in md
+
+
+def test_the_members_file_carries_the_focus(tmp_path):
+    run = _highlight_run()
+    R.write_all(run, {}, tmp_path)
+    rows = {r["symbol"]: r for r in csv.DictReader(open(tmp_path / "_members.csv"))}
+    assert rows["BBB"]["focus_peptides"] == "core" and rows["BBB"]["focus_peptides_scale"] == "2,000 litres of capacity"
+    assert rows["EEE"]["focus_peptides"] == "none"
+    latest = json.loads((tmp_path / "category_latest.json").read_text())
+    assert latest["category"]["highlights"]["peptides"]["title"] == "Peptides"
+    assert [f["highlights"]["peptides"]["focus"] for f in latest["facts"]][:2] == ["significant", "core"]
+    assert '"in_focus": {"peptides": {"focus": "core"' in R.synth_rows(run["facts"])
+
+
+def test_the_saved_sweep_knows_which_highlights_it_was_made_for(tmp_path, monkeypatch):
+    monkeypatch.setattr(C, "universe", lambda: {"AAA": {"company": "A", "industry": ""}})
+    monkeypatch.setattr(C, "fingerprints", lambda syms: {s: "x" for s in syms})
+    n = []
+    monkeypatch.setattr(C, "sweep", lambda cat, symbols=None, workers=4, progress=None: n.append(1) or
+                        {s: {"symbol": s} for s in symbols})
+    A.load_sweep(CDMO, tmp_path, None, False)
+    A.load_sweep(CDMO, tmp_path, None, False)
+    assert len(n) == 1
+    other = CAT.Category("CDMO", {"strong": ["CDMO", "custom synthesis"], "supporting": ["drug substance"],
+                                  "in_scope": "Sells contract development and manufacturing.",
+                                  "out_of_scope": "Makes only its own products.",
+                                  "highlights": {"biologics": {"terms": ["biologic"]}}}, "curated")
+    A.load_sweep(other, tmp_path, None, False)
+    assert len(n) == 2, "a new highlight needs the documents read again for it"
+
 # --------------------------------------------------------------- the report
 
 def _analyst(score=63, grade="Decent"):
@@ -1229,13 +1423,23 @@ def test_a_company_with_no_statements_is_unrated_not_broken():
     assert f["score"] is None and f["darvas"]["status"] == "not read"
 
 
-def test_the_document_route_alone_shortlists_the_labelled_members():
+LABELLED = sorted(p.name[:-len("_labelled.csv")] for p in (HERE.parent / "evals").glob("*_labelled.csv"))
+
+
+def _labels(slug: str) -> list[dict]:
+    return list(csv.DictReader(open(HERE.parent / "evals" / f"{slug}_labelled.csv")))
+
+
+@pytest.mark.parametrize("slug", LABELLED)
+def test_the_document_route_alone_shortlists_the_labelled_members(slug):
     """Recall of the mechanical shortlist, with no model: every labelled
     member that has documents on file must reach the reading model."""
-    labels = list(csv.DictReader(open(HERE.parent / "evals" / "cyber_security_labelled.csv")))
+    labels = _labels(slug)
+    cat = CAT.load(slug.replace("_", " "))
+    assert cat.slug == slug and cat.source == "curated"
     want = [r["symbol"] for r in labels if r["label"] == "member" and r["route"] == "documents"]
     assert len(want) >= 10
-    ev = C.sweep(CYBER, symbols=want, workers=2)
+    ev = C.sweep(cat, symbols=want, workers=2)
     missed = [s for s in want if not I.shortlisted(ev[s], I.mechanical(ev[s]))]
     assert not missed, f"labelled members the sweep would never show the model: {missed}"
 
@@ -1250,16 +1454,17 @@ def test_the_sweep_does_not_shortlist_the_labelled_bystanders():
     assert not wrong, f"annual-report boilerplate shortlisted: {wrong}"
 
 
-def test_the_committed_run_agrees_with_the_labels():
-    """The evaluation: the stored Cyber security run against hand labels."""
-    latest = R.OUT_ROOT / "cyber_security" / "category_latest.json"
+@pytest.mark.parametrize("slug", LABELLED)
+def test_the_committed_run_agrees_with_the_labels(slug):
+    """The evaluation: each stored category run against its hand labels."""
+    latest = R.OUT_ROOT / slug / "category_latest.json"
     if not latest.exists():
-        pytest.skip("no stored Cyber security run")
+        pytest.skip(f"no stored {slug} run")
     run = json.loads(latest.read_text())
     if run["identification"]["judge"].startswith("not run"):
         pytest.skip("the stored run is mechanical only")
     placed = {s: p["tier"] for s, p in run["placements"].items()}
-    labels = list(csv.DictReader(open(HERE.parent / "evals" / "cyber_security_labelled.csv")))
+    labels = _labels(slug)
     missed = [r["symbol"] for r in labels if r["label"] == "member" and placed.get(r["symbol"]) not in I.MEMBER_TIERS]
     wrongly = [r["symbol"] for r in labels if r["label"] == "not_member"
                and placed.get(r["symbol"], "not a member") in I.MEMBER_TIERS]
@@ -1268,10 +1473,14 @@ def test_the_committed_run_agrees_with_the_labels():
     assert set(run["members"]) >= {r["symbol"] for r in labels if r["label"] == "member"}
 
 
-def test_the_committed_run_is_internally_consistent():
-    out = R.OUT_ROOT / "cyber_security"
+STORED_RUNS = sorted(p.parent.name for p in R.OUT_ROOT.glob("*/category_latest.json")) or ["cyber_security"]
+
+
+@pytest.mark.parametrize("slug", STORED_RUNS)
+def test_the_committed_run_is_internally_consistent(slug):
+    out = R.OUT_ROOT / slug
     if not (out / "category_latest.json").exists():
-        pytest.skip("no stored Cyber security run")
+        pytest.skip(f"no stored {slug} run")
     run = json.loads((out / "category_latest.json").read_text())
     md = (out / "CATEGORY_REPORT.md").read_text()
     assert not JARGON.search(md), JARGON.search(md)
@@ -1292,6 +1501,18 @@ def test_the_committed_run_is_internally_consistent():
         for e in f["evidence"]:
             runs = [I._norm(x) for x in re.split(r"\.{3,}|…", e["quote"])]
             assert all(x in evidence[f["symbol"]] for x in runs if len(x) >= 12), (f["symbol"], e["quote"])
+    # a member's focus on a highlight stands on a quote that is in the stored highlight passages
+    saved = json.load(gzip.open(out / "category_run.json.gz", "rt"))["evidence"]
+    for f in run["facts"]:
+        for key, x in (f.get("highlights") or {}).items():
+            if x.get("focus") not in ("core", "significant", "emerging"):
+                continue
+            assert x.get("evidence"), f"{f['symbol']}: a {key} focus with no quote"
+            pool = " ".join(I._norm(p["text"]) for p in ((saved.get(f["symbol"]) or {}).get("highlights") or {})
+                            .get(key, {}).get("passages", []))
+            for e in x["evidence"]:
+                runs = [I._norm(q) for q in re.split(r"\.{3,}|…", e["quote"])]
+                assert all(q in pool for q in runs if len(q) >= 12), (f["symbol"], key, e["quote"])
     # links in the report point at files that exist
     for target in re.findall(r"\]\((?!http)([^)]+)\)", md):
         assert (out / target.replace("%20", " ")).exists(), target

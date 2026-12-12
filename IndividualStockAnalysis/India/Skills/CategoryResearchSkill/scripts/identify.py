@@ -308,6 +308,88 @@ def judge_company(cat, ev: dict, allow_ai: bool = True, runner=None, fallback=No
     return out
 
 
+# ------------------------------------------------------------ the highlights
+
+FOCUS = ("core", "significant", "emerging", "none")
+FOCUS_WORDS = {"core": "the centre of its business in this category",
+               "significant": "an established line — commercial revenue, dedicated capacity or named customers",
+               "emerging": "being built — capacity under way, early projects, stated plans",
+               "none": "incidental mentions only", "mentioned": "mentioned; not read by the model",
+               "unverified": "the model's quotes could not be found"}
+HIGHLIGHT_PROMPT = """You are reading one listed Indian company, a member of the investment category "{category}", for one sub-theme inside that category.
+
+SUB-THEME: {about}
+
+COMPANY: {company} ({symbol})
+
+Below are numbered passages from the company's stored documents — the text around every mention of the sub-theme. Decide how much of a focus it is FOR THIS COMPANY, from the passages only:
+- "core": the sub-theme is the centre of the company's business in this category.
+- "significant": an established line — commercial revenue, dedicated capacity, or named customer programmes.
+- "emerging": being built — capacity under construction, pilot or early-phase projects, stated plans, first orders.
+- "none": the mentions are incidental — about the industry, competitors, or a passing remark.
+
+Reply with ONE JSON object and nothing else:
+{{
+ "focus": "core" | "significant" | "emerging" | "none",
+ "what": "what the company does in the sub-theme, in one or two plain sentences; empty when none",
+ "made_for": "customers" | "its own products" | "both" | "not clear",
+ "scale": "the size as the passages state it — capacity, revenue, share, number of projects or molecules — with the figure; 'not stated' when they do not",
+ "evidence": [{{"passage": <number>, "quote": "a VERBATIM run of at most 35 words copied from that passage"}}]
+}}
+One to three evidence items unless the focus is "none".
+
+PASSAGES
+{passages}"""
+
+
+def judge_highlight(cat, key: str, ev: dict, allow_ai: bool = True, runner=None) -> dict:
+    """How much of a focus one highlight is for one member, grounded."""
+    h = cat.highlights[key]
+    found = (ev.get("highlights") or {}).get(key) or {}
+    hits = sum((found.get("hits") or {}).values())
+    if not hits:
+        return {"focus": "none", "hits": 0, "basis": "no mention", "what": "", "scale": "not stated", "evidence": [],
+                "made_for": ""}
+    passages = pick_passages({"passages": found.get("passages") or []}, budget=12000)
+    text = _fmt(passages)
+    prompt = HIGHLIGHT_PROMPT.format(category=cat.name, about=h["about"], company=ev["company"], symbol=ev["symbol"],
+                                     passages=text)
+    res = J.ask(f"{cat.slug}::highlight::{key}::{ev['symbol']}",
+                J.stamp_of("h1", cat.highlight_stamp(), key, text), prompt, allow_ai=allow_ai, runner=runner,
+                require=("focus",))
+    if not J.ok(res):
+        return {"focus": "mentioned", "hits": hits, "basis": "mechanical" if res["status"] == "not assessed"
+                else res["status"], "what": "", "scale": "not stated", "evidence": [], "made_for": ""}
+    focus = str(res.get("focus", "")).strip().lower()
+    if focus not in FOCUS:
+        return {"focus": "mentioned", "hits": hits, "basis": f"judge failed: unknown focus '{focus[:30]}'", "what": "",
+                "scale": "not stated", "evidence": [], "made_for": ""}
+    kept = ground(res, passages)
+    out = {"focus": focus, "hits": hits, "basis": "judge", "what": str(res.get("what", "")).strip(),
+           "made_for": str(res.get("made_for", "")).strip().lower(),
+           "scale": str(res.get("scale", "not stated")).strip() or "not stated", "evidence": kept}
+    if focus != "none" and not kept:
+        out["focus"] = "unverified"
+    return out
+
+
+def highlight_members(cat, evidence: dict, rows: dict, symbols: list[str], allow_ai: bool = True, workers: int = 6,
+                      runner=None, progress=None) -> None:
+    """Every highlight of the category, for every member: rows[s]['highlights'][key]."""
+    jobs = [(s, k) for s in symbols for k in cat.highlights]
+    if not jobs:
+        return
+
+    def one(job):
+        s, k = job
+        return s, k, judge_highlight(cat, k, evidence[s], allow_ai=allow_ai, runner=runner)
+    with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
+        for i, (s, k, res) in enumerate(pool.map(one, jobs), 1):
+            rows[s].setdefault("highlights", {})[k] = res
+            if progress and (i % 20 == 0 or i == len(jobs)):
+                progress(i, len(jobs))
+
+
 # ------------------------------------------------------------- the decision
 
 def decide(ev: dict, mech: dict, verdict: dict | None, known: dict | None, has_business_docs: bool) -> dict:
@@ -400,9 +482,13 @@ def identify(cat, evidence: dict[str, dict], allow_ai: bool = True, workers: int
         counts[r["tier"]] = counts.get(r["tier"], 0) + 1
     failed = sorted(s for s, v in verdicts.items() if str(v.get("status", "")).startswith("judge failed"))
     judged = sum(1 for v in verdicts.values() if v.get("status") in ("judged", "cached"))
-    return {"rows": rows, "knowledge": know, "counts": counts, "queue": len(queue), "judged": judged,
-            "judge_failed": failed,
-            "judge": (J.MODEL if judged else "not run — mechanical placement only")}
+    result = {"rows": rows, "knowledge": know, "counts": counts, "queue": len(queue), "judged": judged,
+              "judge_failed": failed,
+              "judge": (J.MODEL if judged else "not run — mechanical placement only")}
+    if cat.highlights:
+        highlight_members(cat, evidence, rows, members(result, include_peripheral=True), allow_ai=allow_ai,
+                          workers=workers, runner=runner, progress=progress)
+    return result
 
 
 def members(result: dict, include_peripheral: bool = False, include_unconfirmed: bool = True) -> list[str]:

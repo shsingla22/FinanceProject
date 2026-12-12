@@ -1,0 +1,862 @@
+
+=== page 1 ===
+ 
+ 
+ 
+Date:  November 2 , 2026  
+ 
+To, 
+National Stock Exchange of India Ltd.,                                BSE Limited  
+Exchange Plaza, C -1, Block G,                                             Phiroze Jeejeebhoy Towers  
+Bandra Kurla Complex,                                                         Dalal Street  
+Bandra (E), Mumbai – 400 051                                             Mumbai - 400001  
+NSE Scrip Symbol: PRASOLCHEM                                    BSE Scrip Code: 544912  
+ 
+Dear Sir/Madam,  
+ 
+Sub: Submission of Presentation of Quarterly Earnings Conference Call pursuant to 
+Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and 
+Disclosure Requirements) Regulations, 2015 (“Listing Regulations”)  
+ 
+Dear Sir/Madam,  
+ 
+Pursuant to Regu lation 30 of the Listing Regulations, please find enclosed herewith the Q2 
+FY27 Results Presentation of the Company for your records .  
+ 
+Further, this information is also uploaded on the Company’s website  at 
+https://prasolchem.com/investor -relations/  
+  
+Note: No Unpublished Price Sensitive Information will be shared during the call and Date and 
+participants of the aforesaid meet is subject to change due to exigencies on the part of 
+Organisers/ Investors/ Analysts/ Company/ Participants.  
+ 
+We request you to please take the same on record.  
+ 
+ 
+ 
+Thanking you , 
+Yours Sincerely,  
+FOR PRASOL CHEMICALS LIMITED  
+ 
+__________________________  
+KIRAN RAJENDRA AGRAWAL  
+Company Secretary & Compliance Officer  
+Membership No. : A1318 8 
+ 
+=== page 2 ===
+Prasol Chemicals Limited
+Investor Presentation | Q2 FY27 | November 2026
+=== page 3 ===
+2This presentation  and the accompanying  slides  (the “Presentation”),  which  have  been  prepared  by Prasol  Chemicals  Limited  (the “Company”),  have  
+been  prepared  solely  for information  purposes  and do not constitute  any offer,  recommendation  or invitation  to purchase  or subscribe  for any 
+securities,  and shall  not form  the basis  or be relied  on in connection  with  any contract  or binding  commitment  what  so ever. No offering  of securities  of 
+the Company  will be made  except  by means  of a statutory  offering  document  containing  detailed  information  about  the Company . 
+This Presentation  has been  prepared  by the Company  based  on information  and data  which  the Company  considers  reliable,  but the Company  makes  
+no representation  or warranty,  express  or implied,  whatsoever,  and no reliance  shall  be placed  on, the truth,  accuracy,  completeness,  fairness  and 
+reasonableness  of the contents  of this Presentation . This Presentation  may  not be all inclusive  and may  not contain  all of the information  that you may  
+consider  material . Any liability  in respect  of the contents  of, or any omission  from,  this Presentation  is expressly  excluded . 
+Certain  matters  discussed  in this Presentation  may  contain  statements  regarding  the Company’s  market  opportunity  and business  prospects  that are 
+individually  and collectively  forward -looking  statements . Such  forward -looking  statements  are not guarantees  of future  performance  and are subject  to 
+known  and unknown  risks,  uncertainties  and assumptions  that are difficult  to predict . These  risks  and uncertainties  include,  but are not limited  to, the 
+performance  of the Indian  economy  and of the economies  of various  international  markets,  the performance  of the industry  in India  and world -wide,  
+competition,  the company’s  ability  to successfully  implement  its strategy,  the Company’s  future  levels  of growth  and expansion,  technological  
+implementation,  changes  and advancements,  changes  in revenue,  income  or cash  flows,  the Company’s  market  preferences  and its exposure  to market  
+risks,  as well as other  risks . The Company’s  actual  results,  levels  of activity,  performance  or achievements  could  differ  materially  and adversely  from  
+results  expressed  in or implied  by this Presentation . The Company  assumes  no obligation  to update  any forward -looking  information  contained  in this 
+Presentation . Any forward -looking  statements  and projections  made  by third  parties  included  in this Presentation  are not adopted  by the Company  and 
+the Company  is not responsible  for such  third  party  statements  and projections .Safe Harbour
+=== page 4 ===
+Q2 & H1 FY27 
+Performance Highlights
+=== page 5 ===
+Chairman’s Message
+Mr. Nishith Shah,
+Chairman & Whole Time Director
+“We  delivered  a strong  performance  for the second  consecutive  quarter,  clocking  our highest  ever  Q2 
+revenue  of Rs. 413 crores,  taking  our H1 FY27 revenue  to Rs. 846 crores . This represents  a YoY growth  of 
+39% for the quarter  and 37% for the first half. The growth  was led by better  realisations  and an improving  
+product  mix. Raw  material  prices  continued  to rise in Q2 and in response,  we have  been  progressively  
+increasing  product  prices  and engaging  with  customers  on a regular  basis .
+Demand  across  our Acetone -based  and Phosphorus -based  products  remained  healthy  despite  external  
+challenges . Higher  freight  costs  and limited  vessel  availability  amid  the Middle  East  crisis  led to delays  in 
+some  export  shipments . We saw healthy  contributions  from  a wide  range  of products,  reflecting  the 
+strength  of the diversified  business  we have  built  over  the decades . During  the quarter,  we also further  
+diversified  our raw material  sourcing  base  to strengthen  supply  chain  resilience .
+Our business  is built  on deep  chemistry,  supported  by extensive  forward  and backward  integration  and a 
+diversified  presence  across  multiple  applications . Innovation  and strong  R&D  capabilities  remain  at the 
+core  of our business . Our capex  programme  is progressing  as planned,  and our new  product  pipeline  
+remains  robust . We remain  on track  to deliver  our FY27 guidance  of revenue  of Rs.1,550–1,650 crores  and 
+EBITDA  of Rs. 240–250 crores,  excluding  the impact  of price  fluctuations  arising  from  geopolitical -led 
+supply  chain  disruptions  and foreign  exchange  gains  or losses,  if any.”
+4
+=== page 6 ===
+Highest Ever Q2 & Half -Yearly Performance
+Financial performance 
+• Total revenue for H1FY27 was Rs 846.2 crores, a growth of 37.1% YoY basis. 
+• EBITDA was Rs 148.0 crore, up 106.6% YoY , with a margin of 17.5%. 
+• The margins were positively impacted due to average selling price increase on account of geopolitical -led supply chain issues to  the tune of Rs 25 
+crores and Rs. 0.92 crores on account of foreign currency fluctuations during Q1FY27.
+• Profit after tax was Rs 99.0 crores for H1FY27, a growth of 138.9% on YoY basis.
+Business performance
+• Continued sales growth YoY despite geopolitical related headwinds
+• Highest Q2 Sales
+• Diversified Raw Material supplier base
+• Increased customer footprint in various geographies
+Operations and Expansion
+• Continue to focus on efficiency, cost reduction and better yields for selected products.
+• Capacity expansion at both locations is on schedule.
+5
+=== page 7 ===
+Q2 & H1 FY27 Performance Highlights
+6
+Total Revenue
+ EBITDA
+ EBITDA Margin
+ Profit After Tax
+Q2FY27
+H1FY27Rs. 412.6 crores
+(+38.6% YoY)
+Rs. 846.2 crores
+(+37.1% YoY)Rs. 57.7 crores
+(+86.1% YoY)
+Rs. 148.0 crores
+(+106.6% YoY)14.0%
+(+460 bps YoY)
+17.5%
+(+590 bps YoY)Rs. 37.9 crores
+(+122.2% YoY)
+Rs. 99.0 crores
+(+138.9% YoY)
+*Due to geopolitical -led supply chain issues, there was a sharp increase in Average Selling Price to the tune of Rs. 25 crores i n Gross Profit and a Rs. 0.92 crore positive impact due to Foreign Currency fluctuations during Q1FY27 and 
+have normalized in Q2FY27
+=== page 8 ===
+Structured Uptick in Margins Over the Years
+60.587.8139.3 148.0
+FY24 FY25 FY26 H1 FY27EBITDA(INR in crores)
+6.9% 8.7% 11.3% 17.5%228.7288.1378.7
+288.8
+FY24 FY25 FY26 H1 FY27Gross Margins26.1% 28.5% 30.7% 34.1% Margin
+MarginFY11 - FY15 FY16 - FY19 FY20  - FY26
+Avg Gross Margin 23%
+Avg Gross Margin 26%
+Avg Gross Margin 30%
+COGEN Added in 2019
+Covid 19Russia – 
+Ukraine WarMahad 
+Shutdown in 
+FY24Supply Chain 
+ChallengesTariff WarWest Asia 
+ConflictGlobal 
+Inventory 
+DestockingGlobal 
+SlowdownKey 
+Challenges 7Increased capacity 
+under Secondary & 
+Tertiary Derivatives
+Added new Products like ZDDP, IPH, PPS
+=== page 9 ===
+Profit & Loss Statement
+Profit and Loss (INR in crores) Q2FY27 Q2FY26 YoY H1FY27 H1FY26 YoY
+Revenue from Operations 412.6 297.6 38.6% 846.2 617.2 37.1%
+Cost of Goods Sold 288.3 214.7 557.4 438.4
+Gross Margins 124.3 82.9 49.8% 288.8 178.8 61.5%
+Gross Margin % 30.1% 27.9% 34.1% 29.0%
+Employee Benefit Expenses 14.5 10.7 27.7 21.3
+Other Expenses 52.1 41.2 113.0 85.8
+EBITDA 57.7 31.0 86.1% 148.0 71.6 106.6%
+EBITDA Margin % 14.0% 10.4% 17.5% 11.6%
+Other Income 0.8 0.5 2.6 1.4
+Depreciation 7.0 6.2 13.6 12.2
+EBIT 51.6 25.4 137.0 60.8
+Finance Cost 1.7 2.1 3.5 4.8
+Exceptional Item (Gain)/ Loss 0.0 0.0 0.0 0.0
+Profit before Tax 49.9 23.2 133.5 56.0
+Tax 11.9 6.1 34.5 14.6
+Profit After Tax 37.9 17.1 122.2% 99.0 41.4 138.9%
+Profit After Tax Margin % 9.2% 5.7% 11.7% 6.7%
+EPS (in INR) 6.53 2.95 17.04 7.15
+8
+=== page 10 ===
+Balance Sheet
+Assets (INR in crores) Sep-26 Mar -26
+Non - Current Assets 391.8 365.1
+Property, plant and equipment 314.3 311.0
+Capital work -in-progress 70.2 47.1
+Other Intangible Assets 3.2 3.1
+Financial Assets
+Investments 0.0 0.0
+Other Financial Assets 2.7 2.5
+Other non -current assets 1.3 1.4
+Other Tax assets (Net) 0.0 0.0
+Current Assets 679.0 474.2
+Inventories 301.1 153.2
+Financial Assets
+Trade receivables 352.0 278.7
+Cash and cash equivalents 4.9 24.1
+Bank balances other than cash 0.1 0.1
+Other Financial Assets 3.1 0.7
+Other Current Assets 17.8 17.4
+Total Assets 1,070.8 839.3Equity & Liabilities (INR in crores) Sep-26 Mar -26
+Total Equity 617.4 448.5
+Equity share capital 11.8 11.6
+Other equity 605.6 436.9
+Non -Current Liabilities 37.4 83.0
+Financial Liabilities
+Borrowings 0.0 47.0
+Lease Liabilities 0.4 0.4
+Deferred -tax liabilities (net) 26.4 26.0
+Provisions 10.6 9.6
+Current Liabilities 415.9 307.7
+Financial Liabilities
+Borrowings 68.8 63.1
+Lease Liabilities 0.0 0.0
+Trade Payables 304.5 208.2
+Other Financial Liabilities 6.7 3.6
+Other Current Liabilities 19.5 30.6
+Provisions 2.3 1.9
+Current tax liabilities (net) 14.0 0.3
+Total Equity & Liabilities 1,070.8 839.3
+9
+=== page 11 ===
+Cash Flow Statement
+10Particulars Sep-26 Sep-25
+Net Profit Before Tax 133.5 56.0
+Adjustments for Non -Cash Items / Other Investment or Financial Items 16.4 17.6
+Operating profit before working capital changes 149.9 73.7
+Changes in working capital -141.3 -54.0
+Cash generated from operations 8.6 19.6
+Direct taxes paid (net of refund) -20.3 -12.4
+Net cash from operating activities -11.7 7.2
+Net cash from investing activities -36.1 -16.1
+Net cash from financing activities 28.6 6.8
+Net decrease in cash and cash equivalents -19.2 -2.1
+Add: Cash & Cash Equivalents at the beginning of the year 24.1 16.7
+Add: Exchange rate difference 0.0 -
+Cash & Cash Equivalents at the end of the period 4.9 14.5
+=== page 12 ===
+Company Overview
+=== page 13 ===
+Prominent Manufacturer of Acetone and Phosphorous Specialty Derivatives
+1,600+
+Customers
+2
+Manufacturing Units
+(Khopoli  & Mahad)
+150+
+Specialty Chemical 
+Products
+98,644  MTPA  
+Installed Capacity
+(As at FY26)
+65+
+Export Countries
+Diversified  specialty chemical player
+Long -term  relationships with customers
+30+ Years of legacy and experience
+Complex chemistries with forward integration
+Focus on quality, innovation & reliability
+Global Certifications 
+Responsible Care, TFS, Ecovadis , REACH, & others
+Revenue EBITDA & Margins Profit after Tax Adjusted ROCE (%) Net Debt to Equity
+Financial 
+Highlights
+(FY26)1,232.6  
+crores139.3  
+crores83.1  
+crores22.4% 0.19x 11.3%
+12Largest forward -integrated manufacturer of acetone -based specialty chemicals in India
+=== page 14 ===
+Focus on Expansion of existing 
+products
+Venturing into New 
+Chemistries 
+Operational efficiencies30+ Years of Legacy
+Next Phase of Growth
+(2026 -2030)
+Initial Growth Phase (1992 -2007)
+Incorporation 
+of company
+Diversified into 
+phosphorous -based 
+products for agro  and 
+performance chemicals
+Foundation of 
+Organic based 
+technology platform 
+& launched acetone 
+derivatives
+1992
+1996
+2003
+2007
+Entered pharmaceutical 
+segment with 
+phosphorous -based 
+products
+International & New Product Expansion (2007 -2020) Focus on Mahad (2020 -2025)2010
+Entered into antioxidants 
+and anti -wear industry for 
+lubricants
+₹100 crores
+2019
+Entered cogeneration 
+power plant in Khopoli , 
+Maharashtra
+2020
+Commissioned new site at 
+Mahad for agrochemicals 
+intermediates
+₹200 crores 2014₹600 crores 2021
+2022
+Launched 
+Construction 
+Chemicals portfolio
+2024 ₹877 crores
+2025
+Launched Mining 
+Portfolio
+₹1,013 
+crores
+2026 ₹1,233 crores
+13
+=== page 15 ===
+Niche Offerings Across Value Chain
+Deeper Chemistry  |  Forward & Backward Integration  |  Stronger Moat |  Diversified Applications
+AcetoneAcetone
+DerivativesIPH
+ DAAHG, MO, TMC NoI
+TMC None
+MXMPD, MPOL
+Phosphorous Phosphorous 
+DerivativesP2S5
+P2O5Thio Acid ,
+DETC, PPA,
+Phosphates,
+PhosphitesZDDP
+Mining ChemicalsPrimary 
+Derivatives
+Key Raw MaterialSecondary 
+DerivativesTertiary 
+Derivatives
+•Pharmaceutical
+•Agrochemicals
+•Lubricant Additives
+•Paint & Coating
+•Inks
+•Resins
+•Pigments
+•Home & Personal care
+•Polymers
+•Mining
+•Bitumen Road 
+construction
+•Concrete admixture•Metal Alloys
+•Automotive
+•Electroplating
+•Surfactants
+•Textile & Leather 
+Auxiliaries
+•Paper Auxiliaries
+•Flame Retardants
+•Defense
+•Oilfield & Refinery
+•Electronic
+•AdhesiveMulti -chemistry portfolio with 150+ products
+Key 
+Platform
+Serving 20+ End User Industries
+14
+=== page 16 ===
+Diverse End -Use Applications
+15Phosphorous -Based Chemistry
+Phosphorus Based
+Specialty ChemicalsAcetone Based
+Specialty ChemicalsC3H6O
+Other Specialty
+Chemicals
+Lubricants Mining Chemicals
+Construction Coatings Pigments
+Crop Protection Adjuvants
+Disinfectant Fragrance Sun Screen Shampoo
+Anti Depressants Acid Reflux
+Performance 
+Chemicals
+PICA
+Pharmaceuticals
+Agrochemicals
+Home & Personal 
+Care
+End Use Application Industries
+20-25%
+20-25%
+20-25%15-20%
+10-15%Revenue Contribution*
+(As of FY26)
+*Based on management estimates for top 200 customers
+Chemistries
+=== page 17 ===
+FY2643%
+38%
+Acetone Phosphorous Others19%Global Presence diversified by Design across Geographies & End User Industries
+73% 27%
+Domestic Exports
+Exports —Region -wise
+12%
+Europe7%
+APAC5%
+Americas3%
+OthersRevenue Mix by Geography (FY26)
+Revenue Mix by Product (FY26)Revenue Mix by Customer (FY26)
+16Diversified Customer Base Diversified Product Portfolio Strong Global Presence292
+190
+143Top 10
+Top 5
+Top 3
+=== page 18 ===
+Strong Manufacturing Capabilities
+1995
+Established
+Existing Land
+29.8 acres
+78,784 MTPA
+Capacity
+Khopoli  Plant
+Debottleneck and expand production capacities
+2020
+Established
+Existing Land
+29.5 acres
+19,860 MTPA
+Capacity
+Mahad Plant
+Expand product portfolio and capacities
+17
+Various chemical reactions/processes
+Aldol condensation
+Hydrogenation
+Thio Acid synthesis
+Chlorination
+Esterification
+Oxidation
+Chelation
+Vapour Phase alkyl 
+rearrangements
+Spare Land available for expansion
+11.98 acres
+Spare Land available for expansion
+18.4 acres
+=== page 19 ===
+R&D Capabilities
+*As on FY26Ideas
+Product Masterlist
+Technology Masterlist
+Market Survey
+R&D Feasibility 
+Financial Feasibility
+Process Design
+Project SourcingINNOVATION 
+SOURCING
+PRIORITIZATION
+PLANNING
+HYPOTHESIS 
+TESTING
+OPTIMIZATION & 
+EXPANSIONKilo Lab Development
+Pilot Plant Testing 
+Commercialization
+STREAM 1No. of Products
+40
+9
+13
+Increased focus on R&D to support complex chemistries, product innovation, import substitution and forward 
+and backward integration of existing products
+Our Laboratories
+DSIR
+Products in R&D Pipeline
+New Products Commercialized in 3 Years
+R&D Member Team (incl. 4 PhDs and 25 Chemists)
+R&D at a Glance*
+40
+13
+37
+31
+18
+Product Development
+Process Development
+In the process of developing a separate 
+application testing laboratory
+Collaboration with industry leading 
+Academic Institutions
+=== page 20 ===
+Long standing relationships with a diversified customer base & strong global presence
+Deep Engagement resulting in improving wallet share
+No. of Products 
+Increased from 1 to:Duration of Relationship with 
+Existing Customers Industry
+Performance
+Chemicals
+PICA
+Pharmaceuticals
+Pharmaceuticals
+Agrochemicals
+Agrochemicals
+Home & 
+Personal Care15 Years
+10 Years
+16 Years
+10 Years
+14 Years
+11 Years
+10 Years
+15 YearsHome & 
+Personal CareCustomer
+Customer 1
+Customer 2
+Customer 3
+Customer 4
+Customer 5
+Customer 6
+Customer 7
+Customer 8
+1,600+
+Customers
+65+
+Export Countries
+1-4 Years
+Long Approval Cycle
+<25%
+Top 10 Customers 
+Concentration
+60-70%
+Market Share in targeted 
+Acetone Derivatives In India*
+Strategically
+Located near JNPT
+Multi -year Quality Approval Cycle
+ Co-create / Customer -suggested R&D
+ Customized Solutions with High Purity
+19(As at FY26)
+Serving Global MNC giants
+*Management estimatesLong approval cycles (1 -4 years) creating significant stickiness and creating barrier for new entrants
+=== page 21 ===
+Mr. Nishith Shah 
+Honoured for Industry Excellence 
+Recognition
+Prasol Chemicals' commitment to 
+industry excellence and leadership 
+in the chemical sector Rasayan  Udyog Chemicals 
+Hero Award for Industry ExcellenceResponsible Care
+Safe & Inclusive Workplace
+Recognition
+Promoting ethical practices, employee 
+well-being, trust and accountabilityMake in India Partnering Award 
+Samagam  Awards
+Received the award from 
+Rallis India Limited
+Recognition
+For developing an 
+“Agro -Intermediate” molecule
+Certification
+Recognised for Industry & Customer Excellence
+20Awards
+=== page 22 ===
+Zero Discharge
+ETP & water recycling supporting 
+Zero Discharge Facility
+Resource Efficiency
+Process optimisation, energy 
+efficiency & co -generation. 
+Plan to enter into a renewable 
+power purchase agreement to 
+reduce costResponsible Business
+Aligns with UN Global Compact 
+principles, TfS standards and ethical 
+governance practices. .
+People & Community
+Employee well -being, education, 
+healthcare & rural developmentCircular  Economy
+Waste streams converted into 
+value -added products .Sustainability
+Driving Sustainable & Responsible Growth
+21
+=== page 23 ===
+Nishith Rajnikant Shah | Chairman and Whole -time Director
+Overall strategy and vision
+•36 Years of Experience in the chemical industry
+•BSc from California State University, Northridge and master’s degree in 
+engineering from the California Polytechnic State University, USA
+•Ex. - Heatreaters and Engineers, Heat Fabs and Pratech Brands Private Limited
+Gaurang Natwarlal Parikh | Managing Director
+Business development and R&D
+•25 years of Experience in the chemical industry
+•BE from University of Pune and MSc in chemical engineering from the University 
+of Toledo, USA
+•Ex. - Owens Brockway, Rostone  Corp and The Budd Company, USA
+Dhaval Nalin Parikh | Joint Managing Director
+International sales and manufacturing operations
+•19 Years of Experience in the chemical industry
+•BTech from University of Mumbai, India, and MSc in engineering from University 
+of Massachusetts, Lowell, USA
+•Ex. - GE Plastics , USA
+Pankil Nishith Dharia | Whole -time Director - Strategy and Business 
+Development
+•15 Years of Experience in the chemical industry
+•Bachelor’s degree in Electrical Engineering and BSc Liberal Arts and Sciences 
+from University of Illinois at Urbana Champagne (UIUC)
+•Ex. - Medtronic Inc, USA.
+Rakesh Shivaji Jadhav | Whole -time Director
+EHS, Governance & Business Process 
+•23 Years of Experience in information and technology industry
+•BCA from Madurai Kamraj University & Executive Certificate Programme  in 
+General Management from the IIM, Indore
+•Ex. - Nitya Computers, LP Logiscience  LLP and Elde Info Solutions Private LimitedG Ramakrishnan | Non -Executive Independent Director
+Brings experience in building a large specialty chemical company
+•M.com from University of Bombay and also a CA, CWA and CS
+•Director with Galaxy Surfactants Limited since 2009 and with Galaxy Emulsifiers 
+Private Limited since 1986
+Lakshmi Kantam Mannepalli | Non -Executive Independent Director
+Guidance in R&D
+•Director with Godavari Biorefineries Ltd., Vinati Organics Ltd., NACL Industries Ltd.
+•Dr. B.P. Godrej Distinguished Prof of Green Chemistry and Sustainability Engineering 
+at Institute of Chemical Technology, Hon Professor at the University of Newcastle, 
+Australia
+Srinivasan Subramanian | Non -Executive Independent Director
+Guidance in finance and banking
+•BSc (Majors in Chemistry) from University of Madras, CA & CS
+•Ex. - Indian Bank, Indian Bank Mutual Fund, Western Coalfields Limited, Indian 
+Aluminium Company Limited, Indian Overseas Bank and Lloyd Finance.
+Ajay Motilal Jain | Non -Executive Independent Director
+Guidance in business operations
+•Bachelor’s degree in chemical engineering from IIT, Bombay
+•Ex. - Goldratt Consulting India Private Limited, Fonds Nikkel International LLC, 
+Shanvik Publications Private Limited, Waaree Instruments Limited, Hindustan 
+Shipyard Limited, Diffusion Engineers Limited and Neuland Laboratories Limited
+Narayanan Pulukhool Nair | Non -Executive Independent Director
+Guidance in procurement and international sales
+•Master’s degree in commerce from Osmania University
+•Ex. - ADAMA India Private Limited, Gharda Chemicals Limited, S. D. Fine Chem 
+Private Limited and Ranbaxy Laboratories Limited
+Guided by a Board of Technocrats
+22
+=== page 24 ===
+Next Lever of Growth – Embarking on New Phase of Growth*
+Phase I Expansion
+98,8441,58,844
+60,000
+Existing Capacity Phase I Expansion Total Capacity by FY29+61%
+ Phase I Expansion in Existing Products ~Rs. 250 -300 Crores
+•Debottlenecking and Process Augmentation at existing Khopoli  & 
+Mahad Units along with Rs. 50 -60 crores in land & infrastructure 
+development
+•Capex to be completed in multiple sub -phases over next 2 years
+•Revenue at peak utilization is expected to be Rs. 500 -550 crores
+Phase  II Expansion  for New  R&D  Products  ~ Rs. 250-300 Crores
+•Targeting  new  product  lines  with  higher  margins  
+•Investment  of Rs. 50-60 crores  in infrastructure  development
+•Products  identified,  site preparation  and regulatory  approvals  in 
+progress
+•Expect  capex  spending  to begin  in H2FY28
+FY26 Utilisation: 
+70-72%
+23 *Management estimates subject to necessary approvals
+Aspire to achieve Rs. 2,800 - 3,000 crores revenue over next 5 yearsCapex  to be funded  through  internal  accruals  and debt
+=== page 25 ===
+Note: All data is sourced from CARE Report  | *CAGR (CY26 -29P) | #CAGR (FY26 -29P)…backed by Industry Growth
+Market Size
+Expected Market CAGR %
+Indian Acetone 
+Derivative Market8% 
+(FY26 -29P)
+Indian Phosphorous 
+Derivative Market10% 
+(FY26 -29P)China + One
+•Large Low -cost Talent pool of Engineers
+•Reduction in export subsidies
+European Structural Crisis
+•EU Energy costs up 300%
+•India Chemical Offshoring
+Rising Domestic Consumption
+•Increasing Disposable Income and Consumer Spending
+•Rapid Urbanization and infrastructure development
+Industry Tailwinds
+Acetone Derivative Market
+$ 25 Bn
+4% CAGR*
+CY 2025
+₹ 84 Bn
+8% CAGR#
+FY26
+₹ 5,269 Mn
+FY26
+Global 
+MarketIndian 
+MarketPrasol
+Revenue
+Phosphorous Derivatives
+₹ 1,221 Bn
+10% CAGR#
+FY26$ 144 Bn
+7% CAGR*
+CY 2026
+₹ 4,720 Mn
+FY26
+Global 
+MarketIndian 
+MarketPrasol
+Revenue33 years of experience
+Long standing relationships 
+with existing customers
+Extensive Distribution 
+networkForward Integrated
+PRASOL – Competitive Edge
+Growing Export 
+Opportunities
+Capture a greater 
+share of our existing 
+customers
+Product Innovation 
+and Import 
+Substitution
+Growth Drivers
+ Key Entry Barriers
+Long customer approval cycles
+Complex Chemistry with substantial 
+investment in R&D
+Specialized equipment and 
+technologies
+Stringent international and domestic 
+regulations
+Industry Growth & Tailwinds
+24
+=== page 26 ===
+Historical Financial Highlights
+=== page 27 ===
+Historical Financial Highlights
+6.9% 8.7% 11.3%
+876.61,012.51,232.6
+FY24 FY25 FY2660.587.7139.3
+FY24 FY25 FY2618.143.683.1
+FY24 FY25 FY26
+12.6%15.0%22.4%
+FY24 FY25 FY260.220.23
+0.19
+FY24 FY25 FY262.1% 4.3% 6.7%
+41.037.050.0
+FY24 FY25 FY26ROCE (%) Net Debt to Equity Net Working Capital Days228.7288.1378.7
+FY24 FY25 FY26Revenue (INR in crores) EBITDA (INR in crores) PAT (INR in crores) Gross Margin (INR Crores)
+26.1% 28.5% 30.7%
+5.7%12.6%20.4%
+FY24 FY25 FY26ROAE (%)
+26
+=== page 28 ===
+Historical Profit and Loss Statement
+Particulars (INR in crores) FY26 FY25 FY24
+Revenue from Operations 1,232.6 1,012.5 876.6
+Cost of Goods Sold 853.9 724.4 647.8
+Gross Margins 378.7 288.1 228.7
+Gross Margin % 30.7% 28.5% 26.1%
+Employee Benefit Expenses 50.4 41.7 32.8
+Other Expenses 189.0 158.7 135.4
+EBITDA 139.3 87.7 60.5
+EBITDA Margin % 11.3% 8.7% 6.9%
+Other Income 5.3 3.1 11.0
+Depreciation 24.7 23.3 21.4
+EBIT 119.9 67.5 50.2
+Finance Cost 8.0 8.2 10.9
+Exceptional Item (Gain)/ Loss 0.0 0.0 5.8
+Profit before Tax 111.9 59.3 33.5
+Tax 28.8 15.7 15.4
+Profit After Tax 83.1 43.6 18.1
+Profit After Tax Margin % 6.7% 4.3% 2.1%
+EPS 14.33 7.51 3.13
+EBITDA (excluding Mahad losses) 143.3 94.9 75.5
+EBITDA (excluding Mahad losses) % 11.6% 9.4% 8.6%
+27Losses on account of Mahad has 
+reduced from Rs. 14.9 crores in 
+FY24 to Rs. 3.9 crores in FY26
+=== page 29 ===
+Historical Balance Sheet
+Assets (INR in crores) Mar -26 Mar -25 Mar -24
+Non - Current Assets 365.1 350.1 350.8
+Property, plant and equipment 311.0 324.4 324.5
+Capital work -in-progress 47.1 21.2 21.7
+Other Intangible Assets 3.1 1.6 1.8
+Financial Assets
+Investments 0.0 0.0 0.1
+Other Financial Assets 2.5 2.4 1.6
+Other non -current assets 1.4 0.2 1.0
+Other Tax assets (Net) 0.0 0.1 0.2
+Current Assets 474.2 373.0 275.5
+Inventories 153.2 151.7 99.8
+Financial Assets
+Trade receivables 278.7 197.3 160.3
+Cash and cash equivalents 24.1 16.7 10.0
+Bank balances other than cash 0.1 0.1 0.1
+Other Financial Assets 0.7 1.1 1.0
+Other Current Assets 17.4 6.2 4.3
+Total Assets 839.3 723.1 626.4Equity & Liabilities (INR in crores) Mar -26 Mar -25 Mar -24
+Total Equity 448.5 367.5 325.8
+Equity share capital 11.6 11.6 11.6
+Other equity 436.9 355.9 314.2
+Non -Current Liabilities 83.1 77.1 69.7
+Financial Liabilities
+Borrowings 47.0 43.6 42.8
+Lease Liabilities 0.4 0.5 0.5
+Deferred -tax liabilities (net) 26.0 25.4 25.8
+Provisions 9.6 7.6 0.6
+Current Liabilities 307.7 278.6 230.8
+Financial Liabilities
+Borrowings 63.1 57.5 39.2
+Lease Liabilities 0.0 0.0 0.0
+Trade Payables 208.2 196.9 171.3
+Other Financial Liabilities 3.6 3.3 3.4
+Other Current Liabilities 30.6 17.2 14.4
+Provisions 1.9 1.2 0.9
+Current tax liabilities (net) 0.3 2.6 1.5
+Total Equity & Liabilities 839.3 723.1 626.4
+28
+=== page 30 ===
+Historical Cash Flow Statement
+29Particulars Mar -26 Mar -25 Mar -24
+Net Profit Before Tax 111.9 59.3 33.5
+Adjustments for Non -Cash Items / Other Investment or Financial Items 36.4 42.0 26.2
+Operating profit before working capital changes 148.3 101.3 59.7
+Changes in working capital -68.8 -63.8 60.6
+Cash generated from operations 79.5 37.6 120.3
+Direct taxes paid (net of refund) -30.1 -15.3 -4.7
+Net cash from operating activities 49.5 22.3 115.6
+Net cash from investing activities -38.4 -22.5 -17.9
+Net cash from financing activities 0.1 10.2 -115.1
+Net decrease in cash and cash equivalents 11.2 10.0 -17.4
+Add: Cash & Cash Equivalents at the beginning of the year 16.7 10.0 21.0
+Add: Exchange rate difference -3.8 -3.3 6.3
+Cash & Cash Equivalents at the end of the period 24.1 16.7 10.0
+=== page 31 ===
+Way Ahead
+30
+Way 
+Forward
+Capacity Expansion in two Phases 
+Debottlenecking existing capacities
+Improving  Operational efficiencies
+To enhance presence in export market 
+Continuous focus on R&D to develop new product lines
+Ramp up production at Mahad Unit
+=== page 32 ===
+Thank You
+Innovating Chemistry,
+Empowering Industries
+Company
+Prasol Chemicals Limited
+CIN - L99999MH1992PLC065026
+Ms. Kiran Agrawal, Company Secretary
+investorservices@prasolchem.com
+www.prasolchem.com
+Investor Relations Advisor
+Strategic Growth Advisors Pvt. Ltd.
+CIN - U74140MH2010PTC204285
+Mr. Shrikant Sangani / Ms. Vaamaa Choksi
+shrikant.sangani@sgapl.net  / vaamaa.choksi@sgapl.net
++91 9619595686 / +91 9022208577
+www.sgapl.net
+31

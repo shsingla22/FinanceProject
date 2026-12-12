@@ -78,3 +78,94 @@ cyber security:
     - cyber security framework
     - risk management committee
     - awareness training
+
+# CDMO — contract development and manufacturing. In India the word is
+# used by drug-substance and drug-product makers, by biologics makers and
+# by the custom-synthesis arms of chemical companies alike; all three are
+# in scope, and the report says which kind each member is. Contract
+# manufacturing of electronics or consumer goods is another business.
+cdmo:
+  aliases: [CDMO, CRDMO, CRAMS, contract development and manufacturing, pharma CDMO, CDMOs]
+  strong:
+    - CDMO
+    - CRDMO
+    - CRAMS
+    - CMO business
+    - contract development and manufacturing
+    - contract research and manufacturing
+    - contract development manufacturing
+    - contract manufacturing organisation
+    - contract manufacturing organization
+    - custom synthesis
+    - custom manufacturing
+    - custom development and manufacturing
+    - contract manufacturing services
+    - innovator customer
+    - innovator client
+    - big pharma customer
+  supporting:
+    - contract manufacturing
+    - contract research
+    - loan licence
+    - loan license
+    - third party manufacturing
+    - late phase molecule
+    - commercial molecule
+    - phase III molecule
+    - RFP
+    - RFQ
+    - NCE
+    - process development
+    - tech transfer
+    - GMP intermediate
+    - integrated drug discovery
+    - fill finish
+    - drug substance
+    - drug product
+  in_scope: >
+    The company SELLS contract development and/or manufacturing to other
+    companies' products: making drug substances, intermediates, drug
+    products, biologics, peptides or injectables to order for innovator
+    or generic pharmaceutical companies (CDMO, CRDMO, CRAMS, CMO, loan
+    licence manufacturing for other brands), or custom synthesis and
+    custom manufacturing of molecules for crop-science and
+    specialty-chemical innovators.
+  out_of_scope: >
+    A company that only makes and sells its OWN products — generics,
+    branded formulations, catalogue APIs sold on the open market — or
+    that BUYS contract manufacturing from others, is not a member; nor
+    is a pure contract research organisation doing clinical trials or
+    testing with no manufacturing. Contract manufacturing of
+    electronics, appliances, garments, food or consumer goods (EMS, OEM,
+    ODM) is a different business and not this category.
+  own_use:
+    - outsourced to contract manufacturers
+    - through contract manufacturers
+    - our contract manufacturer
+    - third party manufacturers for our
+    - we outsource manufacturing
+    - manufactured by third parties
+    - procured from contract manufacturing
+  highlights:
+    peptides:
+      title: Peptides
+      terms:
+        - peptide
+        - GLP-1
+        - GLP 1
+        - semaglutide
+        - liraglutide
+        - tirzepatide
+        - solid phase peptide synthesis
+        - SPPS
+        - peptide building block
+        - protected amino acid
+        - oligonucleotide and peptide
+        - peptide API
+        - peptide synthesizer
+      about: >
+        peptides inside the CDMO business — peptide APIs, GLP-1 drugs
+        such as semaglutide, liraglutide and tirzepatide, peptide
+        building blocks and protected amino acids, solid- and
+        liquid-phase peptide synthesis capacity, peptide fill-finish —
+        made or developed for customers

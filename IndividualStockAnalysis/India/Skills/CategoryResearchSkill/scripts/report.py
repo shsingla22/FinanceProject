@@ -176,6 +176,7 @@ def facts(sym: str, row: dict, rec: dict, uni: dict) -> dict:
         "tier": row.get("tier", ""), "basis": row.get("basis", ""), "what": row.get("what_it_sells", ""),
         "share": row.get("share_of_business", "not stated"), "why": row.get("why", ""),
         "evidence": row.get("evidence") or [], "confidence": row.get("confidence", ""),
+        "highlights": row.get("highlights") or {},
         "mcap_cr": (rec.get("market") or {}).get("mcap_cr"), "pe": (rec.get("market") or {}).get("pe"),
         "analyst_status": a.get("status", "not run"), "evidence_mode": (a.get("statuses") or {}).get("business", ""),
         "score": rt.get("score"), "grade": rt.get("grade", ""), "stars": rt.get("stars"),
@@ -291,6 +292,9 @@ def synth_rows(fs: list[dict]) -> str:
             "vs_index": f["index_verdict"],
             "darvas": d.get("signal", d.get("status")), "price_1y_pct": d.get("year_change_pct"),
             "management_change": f["mgmt"]["summary"], "restructuring": f["spin"]["summary"],
+            **({"in_focus": {k: {"focus": h.get("focus"), "scale": short(h.get("scale", ""), 120)}
+                             for k, h in f["highlights"].items() if h.get("focus") in ("core", "significant", "emerging")}}
+               if any(h.get("focus") in ("core", "significant", "emerging") for h in f["highlights"].values()) else {}),
         }, ensure_ascii=False))
     return "\n".join(out)
 
@@ -338,6 +342,58 @@ def _member_groups(run: dict) -> list[tuple[str, list[dict]]]:
     order = list(I.MEMBER_TIERS) + ["likely member (mechanical)", "known, unconfirmed"]
     fs = run["facts"]
     return [(t, [f for f in fs if f["tier"] == t]) for t in order if any(f["tier"] == t for f in fs)]
+
+
+FOCUS_ORDER = ("core", "significant", "emerging")
+
+
+def highlight_section(cat: dict, key: str, fs: list[dict], out_dir: Path) -> list[str]:
+    """One highlight across the members: who is focused on it, how much, on what evidence."""
+    h = (cat.get("highlights") or {}).get(key) or {}
+    title = h.get("title", key.capitalize())
+    L: list[str] = [f"### In focus — {title}", ""]
+    rows = [(f, f["highlights"].get(key) or {}) for f in fs]
+    made = {"customers": 0, "both": 1}                 # what is made FOR CUSTOMERS first: that is the category
+    by = {lvl: sorted([(f, x) for f, x in rows if x.get("focus") == lvl],
+                      key=lambda p: (made.get(p[1].get("made_for"), 2),
+                                     -(p[0]["score"] if p[0]["score"] is not None else -1), p[0]["symbol"]))
+          for lvl in FOCUS_ORDER}
+    n = sum(len(v) for v in by.values())
+    L.append(f"*Within the category: {h.get('about', title)}. Every member's documents were swept for it "
+             f"({', '.join(h.get('terms') or [])}) and each member that mentions it was read for how much of a focus it "
+             f"is. Each placement stands on a quote found in the company's own documents.*")
+    L.append("")
+    if not n:
+        L += [f"No member's documents show {title.lower()} as more than an incidental mention.", ""]
+    else:
+        own = sorted(f["symbol"] for lvl in FOCUS_ORDER for f, x in by[lvl] if x.get("made_for") == "its own products")
+        L.append(f"**{n} of the {len(fs)} members are focused on {title.lower()}:** "
+                 + "; ".join(f"**{len(by[lvl])}** {lvl} ({I.FOCUS_WORDS[lvl]})" for lvl in FOCUS_ORDER if by[lvl]) + "."
+                 + (f" For {len(own)} of them it is for their own products rather than for customers "
+                    f"({', '.join(own)}) — see the 'Made for' column." if own else ""))
+        L.append("")
+        body = []
+        for lvl in FOCUS_ORDER:
+            for f, x in by[lvl]:
+                ev = (x.get("evidence") or [{}])[0]
+                src = ev.get("label", "") + (f", page {ev['page']}" if ev.get("page") else "")
+                body.append([f"**{f['symbol']}** {f['company']}", f["tier"], lvl, x.get("made_for") or "—",
+                             num(f["score"]), short(x.get("what", ""), 300), short(x.get("scale", ""), 220),
+                             (f"\"{short(ev.get('quote', ''), 240)}\" — "
+                              + (link(src, ev.get("ref", ""), out_dir) if ev.get("ref") else src)) if ev else "—"])
+        L += table(["Company", "Place in the category", f"{title} focus", "Made for", "Rating /100", "What it does",
+                    "Scale, as stated", "In its own words"], body)
+    quiet = sorted(f["symbol"] for f, x in rows if x.get("focus") == "none" and x.get("hits"))
+    never = sorted(f["symbol"] for f, x in rows if not x.get("hits"))
+    other = sorted(f"{f['symbol']} ({I.FOCUS_WORDS.get(x.get('focus'), x.get('focus'))})" for f, x in rows
+                   if x.get("focus") in ("mentioned", "unverified"))
+    if quiet:
+        L += [f"*Mention it only in passing ({len(quiet)}): {', '.join(quiet)}.*", ""]
+    if other:
+        L += [f"*Not settled ({len(other)}): {', '.join(other)}.*", ""]
+    if never:
+        L += [f"*Never mention it in any stored document ({len(never)}): {', '.join(never)}.*", ""]
+    return L
 
 
 def _rating(f: dict) -> str:
@@ -429,15 +485,22 @@ def render_report(run: dict, out_dir: Path) -> str:
           "read and set aside, and why.")
         A("")
     else:
+        marks = cat.get("highlights") or {}
+        for key in marks:
+            L += highlight_section(cat, key, fs, out_dir)
         A("**Every member, every skill, one line each.**")
         A("")
-        L += table(["Company", "Place in the category", "Rating /100", "Last year /100", "Direction", "Darvas",
-                    "Management / ownership", "Restructuring"],
-                   [[f"**{f['symbol']}** {f['company']}", f["tier"], _rating(f),
-                     _rating({"score": f["recent_score"], "grade": f["recent_grade"]}),
-                     (f"{f['direction']} ({signed(f['delta'])})" if f["delta"] is not None else "—"),
-                     f["darvas"].get("signal", f["darvas"].get("status", "")), short(f["mgmt"]["summary"], 90),
-                     short(f["spin"]["summary"], 80)] for f in fs])
+
+        def focus_cell(f, key):
+            x = (f["highlights"].get(key) or {}).get("focus", "")
+            return x if x in FOCUS_ORDER else "—"
+        L += table(["Company", "Place in the category"] + [m.get("title", k) for k, m in marks.items()]
+                   + ["Rating /100", "Last year /100", "Direction", "Darvas", "Management / ownership", "Restructuring"],
+                   [[f"**{f['symbol']}** {f['company']}", f["tier"]] + [focus_cell(f, k) for k in marks]
+                    + [_rating(f), _rating({"score": f["recent_score"], "grade": f["recent_grade"]}),
+                       (f"{f['direction']} ({signed(f['delta'])})" if f["delta"] is not None else "—"),
+                       f["darvas"].get("signal", f["darvas"].get("status", "")), short(f["mgmt"]["summary"], 90),
+                       short(f["spin"]["summary"], 80)] for f in fs])
         syn = run.get("synthesis") or {}
         A("### The read across the category")
         A("")
@@ -886,6 +949,19 @@ def company_block(f: dict, out_dir: Path, brief: bool) -> list[str]:
             src = e["label"] + (f", page {e['page']}" if e.get("page") else "")
             A(f"- **In its own words:** \"{esc(e['quote'])}\" — {link(src, e.get('ref', ''), here) if e.get('ref') else src}")
         A("")
+    for key, x in f["highlights"].items():
+        if x.get("focus") in FOCUS_ORDER or (not brief and x.get("hits")):
+            A(f"**{key.capitalize()}: {x.get('focus')} focus.** {x.get('what') or I.FOCUS_WORDS.get(x.get('focus'), '')}"
+              + (f" *Made for:* {x['made_for']}." if x.get("made_for") else "")
+              + (f" *Scale:* {x['scale']}" if x.get("scale") and x["scale"] != "not stated" else ""))
+            A("")
+            if not brief:
+                for e in x.get("evidence") or []:
+                    src = e["label"] + (f", page {e['page']}" if e.get("page") else "")
+                    A(f"- **In its own words:** \"{esc(e['quote'])}\" — "
+                      + (link(src, e.get("ref", ""), here) if e.get("ref") else src))
+                if x.get("evidence"):
+                    A("")
     # rating
     if f["score"] is None:
         A(f"**The rating.** Not rated — {f['analyst_status']}.")
@@ -1097,7 +1173,8 @@ def write_all(run: dict, evidence: dict, out_dir: Path) -> dict:
                     "rating", "grade", "business_quality", "multibagger_fit", "risk_safety", "relative_to_index",
                     "last_year_rating", "change", "direction", "strong_patterns", "likely_patterns", "high_risks",
                     "elevated_risks", "financial_resilience", "vs_index", "darvas_signal", "last_close", "price_as_of",
-                    "management_change", "restructuring", "market_cap_cr", "pe"])
+                    "management_change", "restructuring", "market_cap_cr", "pe"]
+                   + [c for k in (run["category"].get("highlights") or {}) for c in (f"focus_{k}", f"focus_{k}_scale")])
         for f in fs:
             d = f["darvas"]
             w.writerow([f["symbol"], f["company"], f["exchange"], f["industry"], f["tier"], f["basis"], f["confidence"],
@@ -1106,7 +1183,10 @@ def write_all(run: dict, evidence: dict, out_dir: Path) -> dict:
                         f["recent_score"], f["delta"], f["direction"], "; ".join(f["strong"]), "; ".join(f["likely"]),
                         "; ".join(f["high"]), "; ".join(f["elevated"]), f["fragility"], f["index_verdict"],
                         d.get("signal", d.get("status", "")), d.get("last_close", ""), d.get("as_of", ""),
-                        f["mgmt"]["summary"], f["spin"]["summary"], f["mcap_cr"], f["pe"]])
+                        f["mgmt"]["summary"], f["spin"]["summary"], f["mcap_cr"], f["pe"]]
+                       + [v for k in (run["category"].get("highlights") or {})
+                          for v in ((f["highlights"].get(k) or {}).get("focus", ""),
+                                    (f["highlights"].get(k) or {}).get("scale", ""))])
     with open(out_dir / "_screen.csv", "w", newline="") as fh:
         w = csv.writer(fh)
         w.writerow(["symbol", "company", "industry", "tier", "basis", "read_by_model", "named_by_model", "score",

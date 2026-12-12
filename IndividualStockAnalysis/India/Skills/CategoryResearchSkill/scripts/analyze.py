@@ -57,7 +57,7 @@ def load_sweep(cat, out_dir: Path, symbols: list[str] | None, resweep: bool, wor
     sweep is reused company by company: only a company whose documents
     changed since — or that is new to the stores — is read again."""
     path = out_dir / "_sweep.json.gz"
-    base = f"{cat.stamp()}|{C.SWEEP_VERSION}"
+    base = f"{cat.stamp()}|{C.SWEEP_VERSION}" + (f"|{cat.highlight_stamp()}" if cat.highlights else "")
     uni = C.universe()
     want = [s for s in (symbols or list(uni)) if s in uni]
     prints = C.fingerprints(want)

@@ -51,6 +51,7 @@ STORE_WORDS = {"name": "company name", "overview": "business description", "call
 WINDOW = 320                 # characters kept either side of a term
 PER_DOC = 6                  # passages kept per document …
 PER_STORE = 14               # … and per store, best first
+HIGHLIGHT_PER_STORE = 5      # passages kept per store for a highlight
 SWEEP_VERSION = "s2"
 
 # The company speaking as a SELLER of the thing.
@@ -303,9 +304,23 @@ def sweep_company(sym: str, meta: dict, cat, filing_rows: list[dict] | None = No
                                "terms": [], "page": None, "role": "sells"})
     docs = documents(sym) + filing_documents(sym, filing_rows or [])
     by_store: dict[str, list[dict]] = {}
+    marks = {k: {"hits": {}, "found": []} for k in getattr(cat, "highlights", {})}
     for d in docs:
         s = d["store"]
         ev["documents"][s] += 1
+        for k, h in getattr(cat, "highlights", {}).items():
+            if not d["text"] or not h["rx"].search(d["text"]):
+                continue
+
+            class _Mark:                           # the same cutter, cut around the highlight's terms
+                strong_rx, supporting_rx, own_use_rx = h["rx"], None, cat.own_use_rx
+            n, _supp, ps = passages_in(d["text"], _Mark, per_doc=3)
+            marks[k]["hits"][s] = marks[k]["hits"].get(s, 0) + n
+            for p in ps:
+                p.update(store=s, label=d["label"], ref=d["ref"])
+                if d.get("date"):
+                    p["date"] = d["date"]
+                marks[k]["found"].append(p)
         if not d["text"] or not cat.any_rx.search(d["text"]):
             continue
         n_strong, n_supp, ps = passages_in(d["text"], cat)
@@ -323,6 +338,15 @@ def sweep_company(sym: str, meta: dict, cat, filing_rows: list[dict] | None = No
         # newest first inside a role: the latest call says what the business is now
         ps.sort(key=lambda p: (order[p["role"]], _recency(p)))
         ev["passages"] += ps[:PER_STORE]
+    if marks:
+        rank = {"overview": 0, "calls": 1, "presentations": 2, "filings": 3, "annual_reports": 4}
+        ev["highlights"] = {}
+        for k, m in marks.items():
+            kept: list[dict] = []
+            for s in sorted({p["store"] for p in m["found"]}, key=lambda x: rank.get(x, 9)):
+                ps = sorted((p for p in m["found"] if p["store"] == s), key=lambda p: (order[p["role"]], _recency(p)))
+                kept += ps[:HIGHLIGHT_PER_STORE]
+            ev["highlights"][k] = {"hits": m["hits"], "passages": kept}
     return ev
 
 

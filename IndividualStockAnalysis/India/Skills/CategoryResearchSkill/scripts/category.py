@@ -77,6 +77,14 @@ class Category:
         self.supporting_rx = compile_terms(self.supporting)
         self.any_rx = compile_terms(self.strong + self.supporting)
         self.own_use_rx = compile_terms(self.own_use)
+        # highlights: sub-themes to single out INSIDE the category ("peptides" within CDMO)
+        self.highlights: dict[str, dict] = {}
+        for key, h in (d.get("highlights") or {}).items():
+            terms = [t for t in dict.fromkeys((h or {}).get("terms") or []) if t]
+            if terms:
+                self.highlights[str(key)] = {"title": (h.get("title") or str(key).capitalize()).strip(), "terms": terms,
+                                            "about": " ".join((h.get("about") or str(key)).split()),
+                                            "rx": compile_terms(terms)}
 
     def stamp(self) -> str:
         canon = self.slug.replace("_", " ")
@@ -84,10 +92,19 @@ class Category:
                            self.in_scope, self.out_of_scope], sort_keys=True)
         return hashlib.md5(blob.encode()).hexdigest()[:12]
 
+    def highlight_stamp(self) -> str:
+        """'' with no highlight, so a category without one keeps its saved sweep."""
+        if not self.highlights:
+            return ""
+        blob = json.dumps({k: [h["terms"], h["about"]] for k, h in sorted(self.highlights.items())}, sort_keys=True)
+        return hashlib.md5(blob.encode()).hexdigest()[:10]
+
     def as_dict(self) -> dict:
         return {"name": self.name, "slug": self.slug, "source": self.source, "aliases": self.aliases,
                 "strong": self.strong, "supporting": self.supporting, "own_use": self.own_use,
-                "in_scope": self.in_scope, "out_of_scope": self.out_of_scope, "stamp": self.stamp()}
+                "in_scope": self.in_scope, "out_of_scope": self.out_of_scope, "stamp": self.stamp(),
+                "highlights": {k: {"title": h["title"], "terms": h["terms"], "about": h["about"]}
+                               for k, h in self.highlights.items()}}
 
 
 def _curated() -> dict:

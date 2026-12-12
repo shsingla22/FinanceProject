@@ -1,0 +1,458 @@
+
+=== page 1 ===
+ 
+ 
+ZIM LABORATORIES LIMITED  
+__________________________________________________________________________________________ 
+www.zimlab.in   I info@zimlab.in   I  CIN : L99999MH1984PLC032172 
+ 
+Works : B-21/22, MIDC Area, Kalmeshwar – 441 501 Dist. Nagpur    Regd. Office : Sadoday Gyan (Ground Floor), O pp. NADT, Nelson Square, 
+Maharashtra, India.  Ph. + 91.718.271370  I Fax : +091. 7118.271470                          Nagpur – 440013. Maharash tra, India. Ph. +091.712.2981960 
+Ref No.: ZLL/CS/BM/BSE-NSE                           Date : 20.05.2025 
+ 
+ 
+BSE Limited, 
+Market Operations Dept. 
+P. J. Towers, Dalal Street, 
+Mumbai- 400 001 
+Company Code - 541400  National Stock Exchange of India Limited 
+Listing Compliance Department 
+Exchange Plaza, Bandra-Kurla Complex, 
+Bandra (E), Mumbai – 400 051 
+(Symbol - ZIMLAB)  
+ 
+Dear Sir, 
+ 
+Sub : Q4 & FY25 Earnings Presentation 
+Pursuant to Regulation 30 of the Securities and Excha nge Board of India (Listing 
+Obligations and Disclosure Requirements) Regulations, 2015,  kindly find enclosed Q4 
+& FY25 - Earnings Presentation. 
+ 
+Kindly take the intimation on record. 
+ 
+Thanking you, 
+ 
+Yours faithfully, 
+ 
+For ZIM LABORATORIES LIMITED 
+ 
+ 
+ 
+ 
+ 
+(Piyush Nikhade) 
+Company Secretary and Compliance Officer 
+Membership No. A38972 
+ 
+ 
+Encl : As above.  
+ 
+ 
+ PIYUSH 
+SIDDHESHWAR 
+NIKHADEDigitally signed by PIYUSH SIDDHESHWAR NIKHADE 
+DN: c=IN, postalCode=440012, st=MAHARASHTRA, street=325 
+MAHALAXMI APPT NAGPURDHANTOLIWEST CENTREL ROAD 
+440012, l=NAGPUR, o=Personal, title=3526, 
+serialNumber=3cced6ca26d23668ee558b723602e5236d527adc99
+269a3746951cdb919fca04, 
+pseudonym=352620221206180703459, 
+2.5.4.20=42e9b6a98356f9095ec25716fc30d8cb8463fc1dc23adada
+5293c43849baaf78, email=CSPIYUSHNIKHADE@GMAIL.COM, 
+cn=PIYUSH SIDDHESHWAR NIKHADE 
+Date: 2025.05.20 18:07:49 +05'30' 
+Adobe Acrobat version: 11.0.17
+=== page 2 ===
+Q4 & FY25 – EARNINGS PRESENTATIONZIM LABORATORIES LIMITED
+=== page 3 ===
+SAFE HARBOUR
+The presentation has been prepared by ZIM Laboratories Limit ed (“ZIM” or the “Company”) solely for information purposes and d oes not constitute an offer to sell
+or recommendation or solicitation of an offer to subscribe fo r or purchase any securities and nothing contained herein sh all form the basis of any contract or
+commitment whatsoever. By accessing this presentation, yo u are agreeing to be bound by the trading restrictions.
+The information contained in this presentation should be co nsidered in the context of the circumstances prevailing at th e time and has not been, and will not be,
+updated to reflect material developments which may occur afte r the date of the presentation. The information set out herei n may be subject to updating,
+completion, revision, verification and amendment and such i nformation may change materially. This presentation is base d on the economic, regulatory, market
+and other conditions as in effect on the date hereof. It should be understood that subsequent developments may affect the in formation contained in this
+presentation, which neither the Company nor its affiliates, advisors or representatives are under an obligation to updat e, revise or affirm.
+Certain statements contained in this presentation may be st atements of the Company’s beliefs, plans and expectations a bout the future and other forward-looking
+statements. The forward-looking statements are based on mana gement’s current expectations or beliefs as well as a number of assumptions about the
+Company’s operations and facto beyond the Company’s contro l or third-party sources and involve known and unknown risks a nd uncertainties that could cause
+actual results to differ materially from those contemplated by the relevant forward-looking statements. Forward looking st atements contained in this presentation
+regarding past trends or activities should not be taken as a re presentation that such trends or activities will continue i n the future. There is no obligation to update
+or revise any forward-looking statements, whether as a result of new information, future events or otherwise. You should no t place undue reliance on forward
+looking statements, which speak only as of the date of this pres entation.
+The Company, as such, makes no representation or warranty, e xpress or implied, as to, and does not accept any responsibili ty or liability with respect to, the
+fairness, accuracy, completeness or correctness of any inf ormation or opinions contained herein. You acknowledge and agree that the Company and/or its
+affiliated companies and/or their respective employees and /or agents have no responsibility or liability (express or imp lied) whatsoever and howsoever arising
+(including, without limitation for any claim, proceedings, action, suits, losses, expenses, damages or costs) which may be brought against or suffered by any
+person as a result of acting in reliance upon the whole or any part of the contents of this presentation and neither the Company , its affiliated companies nor their
+respective employees or agents accepts any liability for any e rror, omission or misstatement, negligent or otherwise, in this presentation and any liability in respect
+of the presentation or any inaccuracy therein or omission th erefrom which might otherwise arise is hereby expressly disc laimed.
+2
+=== page 4 ===
+CONTENT
+3
+01 EXECUTIVE SUMMARY – FY25
+02 FINANCIAL HIGHLIGHTS
+03 BUSINESS MIX
+04 R&D & INNOVATION
+05 SHAREHOLDING
+=== page 5 ===
+Business PerformanceoTotal Operating Income grew to ₹3,790 Mn (↑3.2% YoY), driven by sustained export momentum 
+and high-value innovative product contributions
+oExport revenue stood at ₹3,125 Mn (↑8.9% YoY), contri buting 82% to the TOI
+oEBITDA increased to ₹495 Mn, with margin improving to  13.1% (vs. 12.7% in FY24)
+oPAT declined to ₹122 Mn due to increased finance and depreciation costs
+Growth in NIP + OTFoRevenue from our New Innovative Products (NIP) rose b y 81.8% YoY to ₹437 Mn
+oRevenue from Oral Thin Films grew 41.8% YoY to ₹186 Mn
+oCombined revenue from NIP , OTF, and licensing grew to  ₹722 Mn from ₹438 Mn (19% up) 
+Momentum in Business 
+Development EXECUTIVE SUMMARY – FY25
+Progress in Regulatory 
+Filings and Approvalso12 NIP products in pipeline; 7 filed in the EU, others  across Pharmerging and RoW
+o5 NIP + 6 OTF dossiers filed in EU during the year
+oSecured 2 EU Marketing Authorizations for Dimethyl Fu marate (NIP) and Azithromycin Oral 
+Suspension; MA in Buprenorphine OTF obtained by par tner for EU
+oExpanded presence through ZIMTAS (Australia) and new Scientific Office in UAE to support 
+regional filings and commercialization
+oLandmark agreement with UAE partner for technology o ut licensing in OTF for local market
+oExperienced professionals being onboarded to support  BD in specific regions 
+Investment in 
+Infrastructure and R&Do₹365 Mn invested in Capex – including Urology Suite an d Specialized Nutra Suite
+oR&D investment of ₹103 Mn focused on BE studies, re gulatory filings, and innovation scale-up.
+oEU GMP and NSF ANSI 455 -2 re- audit successfully complet ed
+oMaintained gearing at 44% despite higher borrowings to support expansions
+4
+=== page 6 ===
+5
+EBITDA at ₹163 Mn, up 22% from Q3;  
+EBITDA margins improved to 15% , up 
+from 13.8% in Q3FY25 Q4 FY25
+₹65 Mn was added to Gross Block with 
+investments in business expansion and 
+registrationsTotal Operating Income at ₹3,790 
+Mn, reflecting an 3.2% YoY growth 
+from ₹3,674 Mn in FY24
+EBITDA is at ₹495 Mn, up 6.4% YoY 
+from ₹465 Mn in FY24; margins 
+improved to 13.1% from 12.7%
+₹365 Mn invested in Capex including  
+₹103 Mn towards BE studies and 
+regulatory filings
+Total R&D spend was at ₹333 Mn, 
+accounting for 8.8% of the Total 
+Operating IncomeTotal Operating Income at ₹1,087 
+Mn, reflecting a 12.9% QoQ 
+growth 
+R&D spend at ₹76 Mn (7% of TOI), 
+driven by BE studies and registrationsFINANCIAL HIGHLIGHTS
+3,790 Mn
+13.1%
+365 Mn
+8.8%1,087 Mn
+15%
+65 Mn
+7%
+=== page 7 ===
+STRATEGIC & EXECUTION UPDATES
+6Innovative Products (NIP + OTF)
+oWe successfully completed two key 
+CapEx projects in FY25—the Urology NIP 
+Suite and the Liquid in Pellet technology 
+Suite—strengthening our manufacturing 
+capabilities for high-value innovative 
+products
+oWe invested ₹365 Mn in FY25 to complete 
+ongoing Capex projects and optimize 
+plant operations including ₹103Mn 
+towards BE studies and filingsoNIP and OTF operating income 
+reached ₹624 Mn in FY25, marking a 
+68% YoY growth
+oThis growth was accompanied by key 
+agreements, resulting in dossier 
+licensing and milestone fees totaling 
+₹98 Mn during the year
+oNIP + OTF contribution to total 
+operating income was 19% in FY25Product Filings & Development
+oIn FY25, we completed 23 NIP (6 
+molecules), 17 OTF (5 molecules), and 10 
+FF (5 molecules) filings, including 5 NIP (4 
+molecules) and 6 OTF (2 molecules) filings 
+in the EU, and 1 NIP and 1 OTF filing in 
+Australia via our Australian subsidiary.
+oWe received 3 EU MAs in FY25 - 2 for NIP 
+(Azithromycin & Dimethyl Fumarate) and 1 
+for OTF (Buprenorphine) via our partner, 
+Neuraxpharm across EU
+Capex & Project Progress Business Development & Marketing
+oCollaborated with Globalpharma Co. L.L.P . 
+to commercialize Oral Thin Film products 
+in the GCC region and strengthen Middle 
+East presence
+oScientific Office (Middle East) and 
+Australian subsidiary (ZIMTAS Pty. Ltd.) 
+established; regulatory filings for 
+innovative products underway
+oRegional teams and experienced BD leads 
+appointed to accelerate growth across 
+MENA, Australia, and other key marketsNIP + OTF 
+mix: 19% 
+of TOI23 NIP 
+FILINGS
+₹365 Mn 
+CAPEXSPECIFIC 
+REGION 
+WISE BD 
+STRATEGY
+=== page 8 ===
+FINANCIAL PERFORMANCE – FY25
+7
+3,6743,790
+FY24 FY25
+Total Operating Income (₹ Mn)Total Operating Income
+465495
+FY24 FY25
+EBITDA (₹ Mn)EBITDA & EBITDA margin
+12.7%12.7% 13.1%13.1%
+4.7%4.7% 3.2%3.2%Profit After Tax (PAT) & PAT marginoTotal Operating Income grew 3.2% YoY, driven 
+by contributions from our Innovative Product 
+basket  (NIP + OTF) ; we faced headwinds 
+such as political instability and currency 
+issues resurging in some of our core markets 
+resulting in under performance compared to 
+our guidance
+oEBITDA grew 6.4% YoY on account of 
+improved product mix 
+oPAT reduction was due to higher interest 
+costs (₹ 114 Mn vs. ₹ 69 Mn in FY24) and 
+depreciation costs (₹ 201 Mn vs. ₹ 160 Mn in 
+FY24)
+172
+122
+FY24 FY25
+PAT (₹ Mn)
+229315
+FY24 FY25
+Interest + Depreciation CostsInterest + Depreciation
+=== page 9 ===
+FINANCIAL PERFORMANCE – Q4FY25
+8
+1,179
+9631,087
+Q4FY24 Q3FY25 Q4FY25
+Total Operating Income (₹ Mn)Total Operating Income
+172
+133163
+Q4FY24 Q3FY25 Q4FY25
+EBITDA (₹ Mn)EBITDA & EBITDA margin
+14.6 %14.6 % 13.8 %13.8 % 6.9 %6.9 % 4.2 %4.2 %Profit After Tax (PAT) & PAT margin
+oTotal Operating Income stood at ₹ 1,087, reflecting a 12.9% QoQ growth
+oEBITDA was at ₹163 Mn and margin was at 15% and grew 22.6% QoQ from ₹133 Mn
+oPAT was at ₹49 Mn with margin at 4.5% and grew 22.1 % QoQ from ₹40 Mn
+81
+4049
+Q4FY24 Q3FY25 Q4FY25
+PAT (₹ Mn)15%15% 4.5%4.5%
+=== page 10 ===
+BUSINESS MIX
+9oFY25: The Pharma business contributed 75% of revenu e, totalling ₹2,836 Mn, while the Nutra business accoun ted for 25% at ₹954 Mn
+oQ4 FY25: The Pharma business contributed 82% of rev enue while the Nutra business accounted for 18% of r evenue. The mix of business tends 
+to change based on the impact from specific marketsPharma Revenue ( ₹Mn) & Contribution to Total 
+Operating Income (%)Nutra Revenue ( ₹Mn) & Contribution to Total 
+Operating Income (%)
+255
+201266 268
+22419626%
+17%33%
+29%
+23%
+18%
+Q3FY24 Q4FY24 Q1FY25 Q2FY25 Q3FY25 Q4FY25
+708978
+55265473989174%83%
+67%71%77%82%
+Q3FY24 Q4FY24 Q1FY25 Q2FY25 Q3FY25 Q4FY25
+=== page 11 ===
+REVENUE MIX
+102,870, 
+78%646, 18%158, 4%FY24
+3,125, 
+83%536, 14%130, 3%FY25
+969, 82%185, 16%25, 2%Q4FY24
+878, 81%178, 16%32, 3%Q4FY25
+Export         India       Deemed Export
+oFY25: Revenue from exports increased 8.9% YoY to ₹3 ,125 Mn, compared to ₹2,870 Mn in FY24 
+oGrowth in Exports was supported by new marketing pa rtnerships and increased sales of innovative product s, while the shift away from lower-
+margin deemed exports aligns with the focus on highe r-value products
+oQ4 FY25: Revenue from export business reduced YoY i n absolute terms but contributed similarly towards the  business mixNumbers in ₹Mn
+=== page 12 ===
+INNOVATIVE PRODUCT CONTRIBUTION
+11
+70109
+82112178
+164
+13514710.3%12.7%
+8.5%9.5%21.8%
+17.8%
+14.0%13.5%
+Q1FY24 Q2FY24 Q3FY24 Q4FY24 Q1FY25 Q2FY25 Q3FY25 Q4FY25(NIP + OTF) Revenue ( ₹Mn) & Contribution to Total Operating Income (%)
+oFY25 :  NIP + OTF operating income contribution grew 68% YoY to ₹624 Mn for FY25, up from ₹372 Mn in FY24; NIP was ₹437 Mn & OTF was.
+₹186 Mn for FY25; contribution to total operating in come was 19% including licensing fees
+oAgreements for Innovative Products across regions re sulted in ₹98 Mn from dossier licensing milestone paym ents vs ₹66 Mn in FY24
+oQ4FY25 : NIP + OTF operating income contribution grew 31.5%  YoY to ₹147 Mn, up from ₹112 Mn in Q4FY24₹ 624 Mn in FY25;  Up 68% YoY ₹ 372 Mn, in FY24
+=== page 13 ===
+Commercial 
+SuppliesRegulatory 
+ApprovalsRegulatory 
+FilingBE Studies ValidationFormulation
+DevelopmentMarket Review Therapy Area Product
+Urology Product 1
+Gastrointestinal Product 2
+Anti – Coagulant Product 3
+CNS Di-Methyl Fumarate
+Urology Product 5
+Rheumatoid Arthritis Product 6
+Anti - InfectiveAzithromycin
+Suspension
+Analgesic Product 8
+Gastrointestinal Product 9
+Gastrointestinal Product 10
+Skin Disorders (Anti psoriatic) Product 11
+Urology Product 12
+12ADVANCING INNOVATION : NIP PRODUCT PIPELINE (EU/UK)
+
+=== page 14 ===
+Commercial 
+SuppliesRegulatory 
+ApprovalsRegulatory 
+FilingBE Studies ValidationFormulation
+DevelopmentMarket Review Therapy Area Product
+CNS Rizatriptan
+Erectile Dysfunction Sildenafil
+CNS Product 3
+Erectile Dysfunction Product 4
+Opioid De Addiction Buprenorphine
+13ADVANCING INNOVATION : OTF PRODUCT PIPELINE (EU/UK)
+
+=== page 15 ===
+R&D DRIVING PRODUCT INNOVATION
+1455%65%16%4%29% 31%
+FY24 FY25Capital Expenses on BE study,
+registrations etc
+Capital Expenses on
+Infrastructure & Equipment
+R&D Expenses in P&L
+(Employee; Material,BE-Study
+etc.)8.8%9.7%9090 22 7676
+R&D Team
+SizeR&D Team
+SizePhDsPhDsPost-
+GraduatesPost-
+GraduatesR&D Expense Mix %  of  Total R&D Investment and Tot al R&D Investment as % of Total Operating Income 
+77 44 ₹333 Mn₹333 Mn
+NIP Filed in 
+the EU to 
+dateNIP Filed in 
+the EU to 
+dateVersatile 
+Technology 
+PlatformsVersatile 
+Technology 
+PlatformsAllocated in 
+FY25 on 
+Opex, 
+Facility, BE 
+Studies, 
+Registrations, 
+etc.Allocated in 
+FY25 on 
+Opex, 
+Facility, BE 
+Studies, 
+Registrations, 
+etc.
+oFY25 : ₹103 Mn allocated for BE studies and registrations, advancin g the Innovative Products (NIP + OTF) pipeline
+oProgress in NIP development and filings, with 7 products develop ed and filed in EU while the remaining 5 planned for filing in FY26
+oQ4FY25 : Total R&D allocation of ₹76Mn focused on product development, d ossier upgrades, registrations and infrastructure
+=== page 16 ===
+INCOME STATEMENT
+15
+YoY% FY24 FY25 QoQ%  Q3FY25  YoY% Q4FY24 Q4FY25 Particulars (₹ Mn)
+3.2% 3,674 3,790 12.9% 963 (7.7%) 1,179 1,087 Total Operating Income
+13% 52 58 (5.6%) 18 10.7% 15 17 Other Income
+3.3% 3,725 3,848 12.6% 981 (7.5%) 1.194 1,104 Total Income
+6.4% 465 495 22.5% 133 (5.2%) 172 163 EBITDA
+40bps 12.7% 13.1% 120bps 13.8% 40bps 14.6% 15% EBITDA %
+(65.2%) 69 114 (7.4%) 27 (26.1%) 23 29 Finance Cost
+- 160 201 (8.2%) 48 - 39 53 Depreciation
+(23.8%) 236 180 42.1% 57 (26.3%) 110 81 Profit Before Tax ( PBT)
+(170bps) 6.4% 4.7% 150bps 5.9% (190bps) 9.3% 7.4% PBT %
+(29.3%) 172 122 22.1% 40 (39.7%) 81 49 Profit After Tax (PAT )
+(150bps) 4.7% 3.2% 30bps 4.2% (240bps) 6.9% 4.5% PAT %
+(29.4%) 3.54 2.5 23.2% 0.82 (39.2%) 1.66 EPS (₹  / Share) *(not annualised) 1.01       
+=== page 17 ===
+BALANCE SHEET
+16
+FY22 FY23 FY24 FY25 Particulars (₹ Mn)
+1,920 2,257 3,089 3,453Gross Block – Tangible & Intangible Assets 
+including WIP
+1,174 1,357 2,031 2,347Net Block – Tangible & Intangible Assets 
+including WIP
+121 150 161 60 Other Non- Current Assets
+2,121 1,909 2,276 2,313 Current Assets
+3,416 3,416 4,468 4,720 Total Assets 
+1,757 2,003 2,387 2,522 Net Worth
+513 596 1,064 1,122 Borrowings
+11 58 130 131 Other Non- Current Liabilities
+1,135 759 887 945 Current Liabilities
+3,416 3,416 4,468 4,720 Total Equities & Liabilities
+=== page 18 ===
+Gross Current Assets (₹ Mn) & % of Total Assets
+Net Worth (₹ Mn)
+ Total Borrowing  (₹ Mn) & Gearing %
+Gross & Net Fixed Assets (₹ Mn)
+5135961,064 1,12229% 30%45% 44%
+FY22 FY23 FY24 FY25
+Total Borrowings Gearing
+17
+1,7572,0032,3872,522
+FY22 FY23 FY24 FY25
+Net Worth1,9202,2573,0893,453
+1,1741,3572,0312,347
+FY22 FY23 FY24 FY25
+Gross Fixed Assets Net Fixed AssetsKEY FINANCIALS 
+62%
+56%51%49%
+FY22 FY23 FY24 FY25
+=== page 19 ===
+SHAREHOLDING
+18Ownership % (March 2025)
+•Number of Shareholders in Q4FY25 accounted to 17.4K
+•Promoter shareholding is free of any encumbranceTraded Volume (In K) BSE+NSE
+Percentage figures rounded off to show whole numbers33%
+12%
+8%42%5%
+Promoter HNI
+Body Corporates Other Public Shareholding
+NRI & Foreign Individuals
+13,08914,09326,593
+18,435
+11,31314,104
+05,00010,00015,00020,00025,00030,000
+Q3FY24 Q4FY24 Q1FY25 Q2FY25 Q3FY25 Q4FY25
+=== page 20 ===
+THANK YOU
+I N V E S T O R  R E L A T I O N S
+ZIM’s Investor Relations
+Mr. Zain Daud
+zain.daud@zimlab.in
+M: +91 9022434631
+GoIndia Advisors – IR Firm
+Ms. Priya Sen Ms. Deepika Sharma Ms. Sheetal Khanduja 
+priya@goindiaadvisors.com deepika@goindiaadvisors.com sheetal@goindiaadvisors.com
+M : +91 8334841047 M:+91 8451029510 M:+91 9769364166 
+ZIM LABORATORIES LIMITED
+Address:
+Sadoday Gyan (Ground Floor), Opposite NADT, 
+Nelson Square, Nagpur, Maharashtra 440013www.zimlab.in
++91 712 2981960

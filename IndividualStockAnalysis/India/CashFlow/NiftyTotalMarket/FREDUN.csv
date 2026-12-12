@@ -1,0 +1,38 @@
+,parent_line_item,Mar 2025,Mar 2026
+Cash from Operating Activity,,-17.0,12.0
+Cash from Investing Activity,,-6.0,-74.0
+Cash from Financing Activity,,27.0,121.0
+Net Cash Flow,,4.0,60.0
+Free Cash Flow,,-23.0,-62.0
+"CFO/EBITDA
+                
+                
+                  
+                    
+                      
+                      Share of operating profit converting into cash: CFO (before tax) / Operating Profit",,-32.0,13.0
+Profit before tax,Cash from Operating Activity,20.0,33.0
+Depreciation,Cash from Operating Activity,5.0,8.0
+Interest,Cash from Operating Activity,22.0,38.0
+Provisions,Cash from Operating Activity,7.0,0.0
+Other adjustments,Cash from Operating Activity,0.0,2.0
+Profit from operations,Cash from Operating Activity,55.0,81.0
+Receivables,Cash from Operating Activity,-112.0,84.0
+Inventory,Cash from Operating Activity,-65.0,-30.0
+Payables,Cash from Operating Activity,82.0,-57.0
+Loans Advances,Cash from Operating Activity,-0.0,-0.0
+Operating investments,Cash from Operating Activity,-1.0,0.0
+Operating borrowings,Cash from Operating Activity,0.0,0.0
+Other WC items,Cash from Operating Activity,25.0,-65.0
+Working capital changes,Cash from Operating Activity,-72.0,-68.0
+Other operating items,Cash from Operating Activity,0.0,-1.0
+Exceptional CF items,Cash from Operating Activity,0.0,0.0
+Fixed assets purchased,Cash from Investing Activity,-6.0,-74.0
+Fixed assets sold,Cash from Investing Activity,0.0,0.0
+Capital WIP,Cash from Investing Activity,0.0,0.0
+Investment in group cos,Cash from Investing Activity,-0.0,0.0
+Proceeds from shares,Cash from Financing Activity,0.0,1.0
+Proceeds from borrowings,Cash from Financing Activity,64.0,55.0
+Repayment of borrowings,Cash from Financing Activity,-2.0,-0.0
+Interest paid fin,Cash from Financing Activity,-22.0,-38.0
+Other financing items,Cash from Financing Activity,-13.0,103.0

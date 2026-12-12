@@ -1,0 +1,42 @@
+,parent_line_item,Mar 2015,Mar 2016,Mar 2017,Mar 2018,Mar 2019,Mar 2020,Mar 2021,Mar 2022,Mar 2023,Mar 2024,Mar 2025,Mar 2026
+Cash from Operating Activity,,0.0,-0.0,7.0,-1.0,10.0,3.0,8.0,23.0,-10.0,7.0,3.0,6.0
+Cash from Investing Activity,,-1.0,1.0,-9.0,-3.0,-6.0,-5.0,-6.0,-9.0,-2.0,-7.0,-2.0,-1.0
+Cash from Financing Activity,,-0.0,-0.0,0.0,6.0,-2.0,4.0,-4.0,-13.0,9.0,1.0,-0.0,-7.0
+Net Cash Flow,,-1.0,1.0,-2.0,1.0,2.0,2.0,-2.0,0.0,-3.0,2.0,1.0,-3.0
+Free Cash Flow,,-1.0,1.0,-2.0,-4.0,3.0,-2.0,2.0,18.0,-16.0,1.0,1.0,4.0
+"CFO/EBITDA
+                
+                
+                  
+                    
+                      
+                      Share of operating profit converting into cash: CFO (before tax) / Operating Profit",,36.0,-13.0,64.0,16.0,215.0,35.0,165.0,144.0,-310.0,-110.0,-40.0,-52.0
+Profit before tax,Cash from Operating Activity,3.27,4.17,11.66,7.91,11.04,9.24,3.19,14.52,-2.8,-13.33,-9.59,-15.77
+Depreciation,Cash from Operating Activity,0.61,0.52,0.6,0.98,1.73,2.66,2.2,2.74,3.61,4.27,4.09,3.41
+Interest,Cash from Operating Activity,-0.01,-0.01,-0.02,0.3,0.56,1.95,4.33,1.44,2.36,2.62,3.07,1.79
+Provisions,Cash from Operating Activity,2.04,0.55,0.0,-0.41,1.88,0.2,0.29,-0.07,0.05,-0.09,-0.01,-0.19
+Other adjustments,Cash from Operating Activity,-0.27,-0.95,-0.13,0.07,-0.03,0.04,-0.02,0.04,-0.05,-0.06,0.01,-0.16
+Profit from operations,Cash from Operating Activity,5.64,4.28,12.11,8.85,15.18,14.09,9.99,18.67,3.17,-6.59,-2.43,-10.92
+Receivables,Cash from Operating Activity,0.67,6.55,7.86,0.5,0.18,-13.53,3.57,-15.26,16.25,-21.81,-3.88,23.32
+Inventory,Cash from Operating Activity,5.56,-9.44,-0.41,-7.55,-19.73,-11.35,-3.04,-16.59,0.18,25.34,-20.55,18.77
+Payables,Cash from Operating Activity,-15.54,-0.26,-6.56,-0.63,17.16,15.13,5.44,36.81,-34.35,7.37,31.22,-27.24
+Loans Advances,Cash from Operating Activity,2.78,0.0,0.0,0.0,0.38,0.1,0.11,-0.2,0.1,0.07,0.06,0.01
+Other WC items,Cash from Operating Activity,2.37,-1.67,-6.3,-0.5,1.16,-0.93,-4.92,2.34,6.28,3.07,-3.41,1.84
+Working capital changes,Cash from Operating Activity,-4.16,-4.82,-5.41,-8.18,-0.84,-10.57,1.15,7.1,-11.54,14.03,3.44,16.7
+Direct taxes,Cash from Operating Activity,-1.28,0.27,0.08,-1.52,-4.36,-0.3,-3.31,-3.17,-1.71,0.0,1.68,-0.07
+Other operating items,Cash from Operating Activity,0.0,0.0,0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Fixed assets purchased,Cash from Investing Activity,-0.89,-1.05,-8.91,-8.22,-6.55,-5.15,-6.11,-7.81,-6.68,-6.41,-1.71,-1.94
+Fixed assets sold,Cash from Investing Activity,0.0,2.2,0.0,0.0,0.02,0.03,0.02,2.88,0.51,0.0,0.0,0.66
+Capital WIP,Cash from Investing Activity,0.0,0.0,0.0,5.04,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Investments purchased,Cash from Investing Activity,0.0,0.0,0.0,0.0,0.0,-3.83,-2.87,-6.03,-7.5,0.0,0.0,0.0
+Investments sold,Cash from Investing Activity,0.0,0.0,0.0,0.0,0.0,3.83,2.86,2.03,11.6,0.0,0.02,0.0
+Interest received,Cash from Investing Activity,0.02,0.01,0.0,0.01,0.07,0.05,0.06,0.03,0.03,0.02,0.02,0.0
+Dividends received,Cash from Investing Activity,0.0,0.0,0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Acquisition of companies,Cash from Investing Activity,0.0,0.0,0.0,-0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Other investing items,Cash from Investing Activity,0.17,-0.01,0.0,0.01,0.0,0.0,0.0,-0.01,-0.1,-0.35,-0.04,0.03
+Proceeds from shares,Cash from Financing Activity,0.0,0.0,0.0,5.81,0.0,0.0,0.0,0.0,0.0,0.0,2.02,0.0
+Proceeds from borrowings,Cash from Financing Activity,0.0,0.0,0.0,0.0,0.0,10.0,1.9,0.0,12.6,5.79,2.93,0.0
+Repayment of borrowings,Cash from Financing Activity,-0.05,-0.02,0.0,0.0,0.0,-0.62,-0.93,-10.36,0.0,0.0,-1.63,-5.11
+Interest paid fin,Cash from Financing Activity,-0.01,0.0,0.0,-0.31,-0.63,-1.49,-4.04,-1.52,-0.92,-2.64,-3.09,-1.86
+Dividends paid,Cash from Financing Activity,0.0,0.0,0.0,0.0,-1.16,-3.47,0.0,-0.96,-2.2,-1.11,0.0,0.0
+Financial liabilities,Cash from Financing Activity,0.0,0.0,0.0,0.0,0.0,-0.45,-0.58,-0.64,-0.16,-0.69,-0.25,-0.26

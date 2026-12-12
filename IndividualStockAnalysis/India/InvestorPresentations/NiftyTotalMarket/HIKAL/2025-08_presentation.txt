@@ -1,0 +1,616 @@
+
+=== page 1 ===
+  
+Hikal Ltd.  
+ 
+Admin . Office : Great Eastern Chambers, 6th Floor, Sector 11,  CBD Belapur , Navi Mumbai - 400 614,  India. Tel. + 91–22–6277 0299,  + 91–22–6866 0300  
+ 
+Regd. Office : 717, Maker Chambers  - 5, Nariman Point, Mumbai -  400 021,  India. Tel. +91 -22 6277 0477.  Fax: + 91-22 6277 0500  
+ 
+www.hikal.com        info@hikal.com        CIN: L24200MH1988PTC048028  
+ 
+ 
+August  7, 2025 
+ 
+BSE  Ltd., 
+P J Towers,   
+Dalal  Street,  
+Mumbai  - 400 001.  
+Scrip  Code : 524735 National Stock Exchange of India Ltd ., 
+Exchange Plaza,  
+Bandra -Kurla Complex, Bandra ,  
+Mumbai -  400 051. 
+Symbol : HIKAL  
+ 
+ 
+Dear  Sir/Madam,  
+ 
+Subject: Results Presentation of the Company for the quarter ended June  30, 2025 
+ 
+With reference to the subject, w e are enclosing a copy of the  Results presentation on the 
+Unaudited Standalone and Consolidated Financial Results of the Company for the quarter  
+ended June  30, 2025.  
+ This is for your information and records.  
+ Thank you,  
+ Yours sincerely , 
+for HIKAL L IMITED , 
+  
+  
+Rajasekhar Reddy  
+Company Secretary  & Compliance Officer  
+  
+ 
+Encl: As above  
+ 
+=== page 2 ===
+Investor Presentation
+Q1 FY26
+August, 2025
+
+=== page 3 ===
+Safe Harbor
+This presentation  and the accompanying  slides  (the “Presentation”),  which  have  been  prepared  by Hikal  Limited  (the “Company”),  have  
+been  prepared  solely  for information  purposes  and do not constitute  any offer,  recommendation  or invitation  to purchase  or subscribe  for 
+any securities,  and shall  not form  the basis  or be relied  on in connection  with  any contract  or binding  commitment  whatsoever . No offering  
+of securities  of the Company  will be made  except  by means  of a statutory  offering  document  containing  detailed  information  about  the 
+Company .
+This Presentation  has been  prepared  by the Company  based  on information  and data  which  the Company  considers  reliable,  but the 
+Company  makes  no representation  or warranty,  express  or implied,  whatsoever,  and no reliance  shall  be placed  on, the truth,  accuracy,  
+completeness,  fairness  and reasonableness  of the contents  of this Presentation . This Presentation  may  not be all inclusive  and may  not 
+contain  all of the information  that you may  consider  material . Any liability  in respect  of the contents  of, or any omission  from,  this 
+Presentation  is expressly  excluded .
+Certain  matters  discussed  in this Presentation  may  contain  statements  regarding  the Company’s  market  opportunity  and business  prospects  
+that are individually  and collectively  forward -looking  statements . Such  forward -looking  statements  are not guarantees  of future  
+performance  and are subject  to known  and unknown  risks,  uncertainties  and assumptions  that are difficult  to predict . These  risks  and 
+uncertainties  include,  but are not limited  to, the performance  of the Indian  economy  and of the economies  of various  international  markets,  
+the performance  of the industry  in India  and world -wide,  competition,  the company’s  ability  to successfully  implement  its strategy,  the 
+Company’s  future  levels  of growth  and expansion,  technological  implementation,  changes  and advancements,  changes  in revenue,  income  
+or cash  flows,  the Company’s  market  preferences  and its exposure  to market  risks,  as well as other  risks . The Company’s  actual  results,  levels  
+of activity,  performance  or achievements  could  differ  materially  and adversely  from  results  expressed  in or implied  by this Presentation . The 
+Company  assumes  no obligation  to update  any forward -looking  information  contained  in this Presentation . Any forward -looking  statements  
+and projections  made  by third  parties  included  in this Presentation  are not adopted  by the Company  and the Company  is not responsible  for 
+such  third -party  statements  and projections .
+2
+=== page 4 ===
+“The  global  chemical  and life sciences  industry  continues  to face  mitigated  headwinds,  marked  by a gradual  pickup  in demand  and capacity  
+utilization,  though  pricing  remains  under  pressure  in some  segments . Escalating  tariff  uncertainties  and ongoing  trade  realignments  have  added  a 
+layer  of volatility  to global  supply  chains  and procurement  cycles . For Q1 FY26, our consolidated  revenue  stood  at Rs.380 Cr, with  EBITDA  at 
+Rs.25 Cr, reflecting  a lower -than -forecasted  start  to the financial  year . 
+Our pharmaceutical  segment  delivered  revenue  of Rs.203 Cr, with  an EBIT  margin  of -12.9%. After  the US FDA audit  conducted  in February  2025 , 
+we received  an Official  Action  Indicated  (OAI)  communication  on 22nd May . This led to temporary  deferment  of offtake  in our pharmaceutical  
+division  across  both  the generic  and more  profitable  CDMO  business  during  the quarter,  as customers  conducted  their  own  risk assessment  audits  
+as part of their  own  internal  protocol  before  resuming  supplies  typically . This resulted  in a short -term  quarterly  impact  on revenue  and 
+profitability . We expect  these  supplies  to resume  partly  in Q2 and through  the rest of the year  and confirm  our overall  guidance  for full financial  
+year  for the pharmaceutical  division .  
+As part of our risk mitigation  strategy  on the FDA observations,  we have  taken  several  proactive  measures,  including  onboarding  a seasoned  
+remediation  partner  to address  regulatory  observations  and the engagement  with  the regulatory  authorities  to resolve  the matter  expeditiously . 
+We have  submitted  timely  comprehensive  responses,  outlining  our CAPA  plan  along  with  our implementation  progress,  and remain  actively  
+engaged  with  the agency  to ensure  full alignment  with  regulatory  expectations . I would  like to reaffirm  our unwavering  and continued  
+commitment  to compliance  and quality  excellence .
+We did have  some  positive  news  during  the quarter . GMP  audits  at our Bangalore  API facility  by two global  regulatory  agencies  - ANVISA,  Brazil  
+and PMDA  Japan  were  successfully  concluded . This reinforces  our regulatory  credentials  and positions  us well for future  growth  in Japan  and key 
+LATAM  markets . 
+Our crop  protection  business  reported  revenue  of Rs.178 Cr with  an EBIT  margin  of 9.7%. The business  remained  largely  flat on a YoY basis,  
+reflecting  persistent  global  overcapacity,  and continued  pricing  pressure,  particularly  from  lower  priced  Chinese  competition . Despite  these  
+headwinds,  our focus  on product  mix and cost discipline  helped  maintain  operational  efficiency . We expect  gradual  volume  recovery  and a more  
+stable  pricing  environment  in the second  half of the year,  aligned  with  the seasonal  demand  uptick . 
+In our animal  health  business,  we continue  to make  steady  progress  as several  molecules  have  completed  development  and validation,  and 
+additional  ones  are moving  through  the pipeline . These  initiatives  position  us well for global  regulatory  submissions  and eventual  
+commercialization  in FY27 and beyond .
+Despite  the challenging  start  to the year  in Q1 we remain  confident  of delivering  on our guidance  for FY26. We expect  a more  meaningful  
+recovery  in Q3 and Q4 FY26, supported  by increased  demand  visibility,  improved  capacity  utilization,  and new  product  commercialization .”
+Leading with 
+Vision
+Mr. Jai Hiremath, 
+Executive Chairman
+3
+=== page 5 ===
+Q1FY26: Performance at a Glance  
+
+=== page 6 ===
+Q1FY26: Consolidated Performance Summary
+Rs. In Crs Q4FY25 Q1FY25 Q1FY26
+Revenue 552 407 380
+EBITDA 124 58 25
+EBITDA% 22.4% 14.3% 6.5%
+PAT 50 5 (23)
+EPS 4.08 0.42 (1.84)COMMENTARY
+Revenue  recorded  at Rs 380 Crore ; impacted  by deferred  
+offtake  post  USFDA  OAI in May  2025
+Regulatory  audits  of Bangalore  facilities  by ANVISA,  Brazil  
+and PMDA,  Japan  concluded  successfully
+In the Pharmaceutical  business,  offtake  is expected  to 
+recover  in the second  half of the financial  year
+In the crop  protection  business,  we are focusing  on capacity  
+utilization  and operational  efficiency  whilst  aggressively  
+building  the future  pipeline
+We are making  progress  in the Personal  Care  and Specialty  
+Chemicals  space,  in line with  our broader  diversification  
+strategy
+Focus  remains  on cost optimization,  operational  efficiency,  
+and compliance  culture
+We continue  to strengthen  the balance  sheet  with  
+improvement  in operating  cashflow  and reduction  in debt  Rs. In Crs Q4FY25 Q1FY25 Q1FY26
+Pharmaceuticals 64% 56% 53%
+Crop -Protection 36% 44% 47%CONSOLIDATED: FINANCIAL SUMMARY
+CONSOLIDATED: REVENUE SPLIT%
+5
+=== page 7 ===
+Q1FY26: Pharmaceuticals Performance Summary
+Rs. In Crs Q4FY25 Q1FY25 Q1FY26
+Revenue 351 229 203
+EBIT 55 9 (26)COMMENTARY
+Revenue  declined  due to short -term  pause  in customer  
+offtake  post -OAI status
+Regulatory  audits  of Bangalore  facilities  by ANVISA,  Brazil  
+and PMDA,  Japan  concluded  successfully
+Several  customer  audits  are completed ; expected  to recover  
+offtake  in second  half of the year
+Volumes  in key products  and markets  impacted  during  the 
+quarter ; margin  mix remained  unfavorable
+Expanding  capabilities  to support  high -potency  and complex  
+chemistry  projects
+CDMO  business  has a robust  pipeline  of various  projects  
+from  both  existing  and potential  clients ; traction  in complex  
+chemistry  molecules  is seen
+Developing  differentiated  products  for enhancing  our own  
+product  portfolio . Registrations  continues  to come  through  
+in regulated  markets  such  as EU, Japan  and AustraliaRs. In Crs Q4FY25 Q1FY25 Q1FY26
+CDMO 49% 37% 49%
+Own Products 51% 63% 51%PHARMACEUTICALS: FINANCIAL SUMMARY
+PHARMACEUTICALS: REVENUE SPLIT%
+6
+=== page 8 ===
+Q1FY26: Crop Protection Performance Summary
+Rs. In Crs Q4FY25 Q1FY25 Q1FY26
+Revenue 201 177 178
+EBIT 36 21 17COMMENTARY
+Revenue  for the quarter  remains  flat as anticipated
+We witnessed  volume  growth  however  margins  remain  
+under  pressure
+The Crop  Protection  industry  is undergoing  strategic  
+realignments  leading  to near  term  challenges  as well as long  
+term  opportunities
+CDMO  business  has a robust  pipeline  of 8 projects  from  
+both  existing  and potential  clients
+Several  customer  audits  and visits  completed  successfully  
+during  the quarter
+We are making  progress  in the Personal  Care  and Specialty  
+Chemicals  space,  in line with  our broader  diversification  
+strategyRs. In Crs Q4FY25 Q1FY25 Q1FY26
+CDMO 62% 70% 67%
+Own Products 38% 30% 33%CROP PROTECTION: FINANCIAL SUMMARY
+CROP PROTECTION: REVENUE SPLIT%
+7
+=== page 9 ===
+Q1FY26: Consolidated P&L
+Particulars  (Rs. In crores) Q1FY26 Q1FY25 YoY Q4FY25 QoQ
+Revenue 380 407 (6.5)% 552 (31.1)%
+Expenditure 356 349 429
+EBITDA 25 58 (57.4)% 124 (80.0)%
+EBITDA Margin 6.5% 14.3% (778)bps 22.4% (1585)bps
+Other Income 1 1 1
+Depreciation 39 32 38
+Interest 17 20 18
+PBT (31) 7 (539.1)% 68 (144.9)%
+Tax (8) 2 18
+Net Profit (23) 5 (537.4)% 50 (145.2)%
+8
+=== page 10 ===
+Historical Performance Highlights
+
+=== page 11 ===
+Historical: Consolidated P&L Highlights
+REVENUE EBITDA PATRs. In crores
+1,7201,9432,023
+1,7851,860
+FY21 FY22 FY23 FY24 FY25323341
+257267328
+FY21 FY22 FY23 FY24 FY25133161
+787091
+FY21 FY22 FY23 FY24 FY25
+10
+=== page 12 ===
+Historical: Segmental Highlights
+Rs. In crores
+REVENUE EBIT REVENUE SPLIT %
+EBIT REVENUE SPLIT % REVENUEPHARMA
+CROP 
+PROTECTION661813908
+684 692
+FY21 FY22 FY23 FY24 FY25103115
+103
+7479
+FY21 FY22 FY23 FY24 FY2531%24% 26% 23%34%69%76% 74% 77%66%
+FY21 FY22 FY23 FY24 FY2559% 56% 59% 65%58%41% 44% 41% 35%42%
+FY21 FY22 FY23 FY24 FY25170
+151
+6593137
+FY21 FY22 FY23 FY24 FY251,0601,1301,1151,1001,168
+FY21 FY22 FY23 FY24 FY25
+11
+=== page 13 ===
+Consolidated Balance Sheet
+Assets (Rs. In Crore) Mar -25 Mar -24
+Total Non Current Assets 1,533 1,52 0
+Property, Plant and Equipment 1293 996
+Capital work inProgress 121 414
+Right toUse Assets 63 65
+Other Intangible Assets 8 10
+Intangible Assets Under Development - -
+Financial Assets
+Investments 10 5
+Loans 0 -
+Other 21 16
+Income TaxAssets (Net) 3 2
+Other Non Current Assets 14 12
+Total Current Assets 996 967
+Inventories 334 304
+Financial Assets
+Current Investment - -
+Trade Receivables 522 550
+Cash &Cash Equivalents 13 13
+Bank Balances 5 8
+Loans - -
+Other 65 14
+Other Current Assets 56 78
+TOTAL ASSETS 2,529 2,487Equities &Liabilities (Rs. Crore) Mar -25 Mar -24
+Shareholders Fund 1,263 1,188
+Share Capital 25 25
+Other Equity 1,238 1,163
+Total Non Current Liabilities 476 543
+Financial Liabilities
+Borrowings 367 423
+Lease Liability 2 3
+Provisions 15 28
+Deferred TaxLiabilities (net) 33 30
+Other non current liabilities 59 59
+Total Current Liabilities 790 756
+Financial Liabilities
+Borrowings 395 392
+Lease Liability 0 -
+Trade Payables 304 279
+Other Financial Liabilities 45 41
+Other Current Liabilities 16 28
+Provisions 17 4
+Current TaxLiabilities (Net) 13 12
+TOTAL EQUITY &LIABILITIES 2,529 2,487
+12
+=== page 14 ===
+Consolidated Cash Flow Statement
+Particulars (Rs. In Crore) Full Year ended 31-Mar -25 Full Year ended 31-Mar -24
+Profit before tax 124 95
+Adjustments 215 175
+Operating Profit Before Working Capital Changes 339 270
+Change inoperating assets and liabilities (29) (53)
+Cash generated from operations 310 217
+Income taxes paid (30) (30)
+Net cash inflow from operating activities (A) 280 187
+Net cash inflow/(outflow) from investing activities (B) (137) (174)
+Net cash outflow from financing activities (C) (144) (27)
+Net increase/(decrease) incash and cash equivalents (A+B+C) 0 (14)
+Cash and cash equivalents atthebeginning oftheyear 13 27
+Cash and cash equivalents attheend oftheyear 13 13
+13
+=== page 15 ===
+Historical: Ratios
+ROE%
+NET DEBT / EQUITY (X)ROCE%
+NET DEBT / EBITDA (X)15.30%21.60%
+7.10%6.10%7.30%
+FY21 FY22 FY23 FY24 FY25
+2.10
+1.80 1.802.60
+2.30
+FY21 FY22 FY23 FY24 FY250.60 0.60 0.600.70
+0.60
+FY21 FY22 FY23 FY24 FY2516.10%15.00%
+8.50% 8.20%9.90%
+FY21 FY22 FY23 FY24 FY25
+14
+=== page 16 ===
+Corporate Snapshot
+
+=== page 17 ===
+Our Vision & Mission
+To be the leading global fine chemical company to the 
+Pharmaceutical, Crop Protection, and Specialty Chemical Industries
+01
+To create value through superior, chemical products and operate 
+as a responsible company. Building trust and respect of our 
+customers, shareholders and employees using science, technology 
+and sustainable processes in harmony with the environment.02
+M I S S I O NV I S I O N
+16
+=== page 18 ===
+Key  MilestonesKey EventListed on 
+Bombay Stock 
+Exchange & 
+National Stock 
+Exchange
+First Plant 
+site set up in 
+Mahad, 
+MaharashtraFounded 
+by Jai 
+Hiremath 
+as a 
+chemical 
+businessTaloja plant 
+commissioned 
+for CDMO 
+Project with 
+US InnovatorNew R&T 
+Centre 
+established & 
+Tokyo office to 
+expand in 
+Japan
+Two 
+Multipurpose 
+facilities 
+commissionedSigned 10 -
+year multi 
+product 
+contract with 
+leading AH 
+global 
+innovatorCo-generation 
+plant and 
+Biomass 
+boilers 
+commissioned 
+at all sites 
+(sustainability 
+initiative)Acquired 
+R&D & 
+Manufacturing 
+site in 
+Bangalore 
+from Wintac  
+LtdAcquired the 
+manufacturing 
+site from 
+Novartis in 
+Panoli , 
+Gujarat1995 1991 1988 1997 2009 2024 2021 2014 2001 2000
+Years
+17
+=== page 19 ===
+Domestic & Global Presence
+We Service Clients Globally Through our Global Footprint
+We have offices across USA, Europe, 
+India and JapanWe serve markets across Americas, Europe, ME & 
+Africa, Asia (incl. Japan), and Australia
+USA
+IndiaEurope
+Japan
+And manufacturing facilities across IndiaCorporate HQ
+R&T center, Integrated Mini Plant 
+Manufacturing SiteNavi 
+MumbaiTaloja
+Pune
+MahadBengaluruPanoli
+18
+=== page 20 ===
+Manufacturing  Capabilities
+Pharmaceuticals Crop Protection
+Jigani  Unit  1, Karnataka
+•USFDA Approved APIand Advanced Intermediates 
+Manufacturing Site
+•cGMP Multipurpose APIFacilities.
+Jigani  Unit  2, Karnataka
+•Scale -up and Launch  Plant
+•Multipurpose and Multi -product cGMP Facility–
+APIs andIntermediates.
+Panoli , Gujarat
+•Acquired  Manufacturing  site from  Novartis  in 2000 
+•USFDA Approved Site forKSMs and APIs
+•Four Multipurpose facilities
+737 m3TOTAL REACTOR VOLUME615m3TOTAL REACTOR VOLUME
+93 m3TOTAL REACTOR VOLUME
+74,800 m2   site area
+8,000 m2   site area
+84,6000 m2   site area
+27,000 m2   site area
+60,000 m2   site area
+36,700 m2   site areaMahad,  Maharashtra
+•First Manufacturing Facility ofHikal
+•Specialty Chemicals, Fungicides, Herbicides, and
+Intermediate Manufacturing Site
+Taloja, Maharashtra
+•Commissioned in1997 inTechnical Collaboration
+with Innovator company
+•Fungicides, Insecticides, andIntermediates  
+Manufacturing Site
+Panoli ,Gujarat
+•Acquired Manufacturing site from Novartis in2000
+•Specialty Chemicals, Insecticides, Fungicides and
+Intermediates Manufacturing Site549m3TOTAL REACTOR VOLUME
+593 m3TOTAL REACTOR VOLUME
+720 m3TOTAL REACTOR VOLUME
+19
+=== page 21 ===
+Our state -of-the-art R&T facility
+15
+Synthetic
+Laboratories4
+Instrumen tation
+Labs
+1
+Process
+Safety
+Lab1
+Effluent
+Treatability
+Lab
+1
+KiloLab
+(Scale up& Pilot)1
+Solid State
+Chemistry  Lab1
+Innovation
+Lab1
+Simulation
+Lab
+1
+High
+Pressure Lab6
+Process 
+Development 
+Lab
+>250
+Post 
+Graduates26
+PhD
+20
+=== page 22 ===
+Key Operational Metrics
+5
+Manufacturing facilities
+$60Mn
+Capex  invested in new Assets
+3000+
+Employees
+24
+Production Blocks
+1,600 m3*
+Capacity
+440MT
+Advanced  Intermediates
+Sold  inFY25
+74
+Active DMFs
+31
+Commercialized
+APIs
+2,850MT
+Active Pharma 
+Ingredients Sold  in
+FY25Pharmaceuticals
+760MT
+Advanced Intermediates
+Sold inFY25
+2,500m3*
+Capacity1Kilo lab
+(Scale up&Pilot)
+4,350MT
+Active Ingredients
+Sold inFY2531
+Commercialized
+ProductsCrop Protection
+21
+=== page 23 ===
+Our Commitment to Society
+ 22
+=== page 24 ===
+ESG Strategy
+Decarbonization
+Material circularity
+Water managementEnvironment
+Fair sourcingGovernance
+Health and safety
+Community relations
+Diversity & inclusionSocial
+Governance & 
+corruption
+Transparency & risk 
+management
+Employee
+Customers
+23
+=== page 25 ===
+ESG – Key Initiatives
+•Baselining  for GHG1&2
+•Material  Topics  Identification
+•GHG  Reduction  Targets  (SBTIs)
+•Deployment  of ESG  Platform
+•Evaluation  of ESG  readiness  and 
+performance  vs peersPHASE 1
+Initiation Program (Completed)
+•Baselining  for GHG  Scope  3
+•Signatory  to SBTi
+•Setting  Scope  1 and  Scope  2 
+emissions target  based  on phase  
+1 findings
+•Design  of Decarbonization  Pathway
+•Energy  Efficiency  Audit
+•Renewable  Energy  Integration
+•Accounting  of scope  3 emissionsPHASE 2 
+Program Governance (Completed)
+•Submission  SBTi  Targets
+•Deployment  of Energy  saving  Project
+•Public  Goals  (Carbon  neutrality,  SBTi, RE100,  
+other)
+•Verified  Emissions  Reductions
+•Renewable  Energy  & Cleantech(PPA  /
+•VPPA)PHASE 3 
+Actions & Impact (Ongoing)
+COMMITTED
+In 2025O u r  e f f o r t s  h a v e  b e e n  r e c o g n i z e d  b y  l e a d e r s  i n  s u s t a i n a b i l i t y  a s s e s s m e n t
+We have been  awarded with 
+the bronze rating by EcoVadis
+24
+=== page 26 ===
+Regulatory Approvals
+Integrated Management 
+Systems across all sites
+25Key Regulatory Approvals
+=== page 27 ===
+Recognitions & Achievements
+
+=== page 28 ===
+Awards & Accolades
+Employer of the Year Award
+Received at the India HR Summit & 
+Awards (December 2024) for 
+demonstrating excellence in creating a 
+supportive and inclusive work 
+environment that empowers 
+employees to thrive.
+The Great Managers Award 2024
+Ranked among the Top 50 Companies 
+with Great Managers by People Business 
+(December 2024). This honour highlights 
+our focus on nurturing effective 
+leadership and managerial excellence.
+TISS Leapvault  CLO Awards 2024 
+(November 2024)
+• Gold Award: Skill Development Initiative
+• Silver Award: Employee Engagement 
+Initiative
+Recognizing our innovative programs to 
+enhance workforce skills and strengthen 
+employee engagement, which are key drivers 
+of our success.
+27
+=== page 29 ===
+Awards & Accolades
+WOW Workplace Award 2025
+Hikal has been recognized as one of the WOW 
+Workplaces of 2025 in the Manufacturing & Allied 
+category. The Jombay  WOW Workplace Awards 
+highlight organizations with excellent employee 
+reviews. The evaluation uses Jombay’s  AI engine to 
+analyse  employee testimonials against the WOW 
+Engagement framework for organizational rating. 
+ET NOW Best Organizations for Women
+The 5th Edition of ET NOW Best Organizations for 
+Women celebrates organizations in India that excel in 
+empowering women and advocating for their rights. 
+Hikal Limited has been shortlisted based on criteria such 
+as female workforce representation, policies preventing 
+harassment, benefits for women employees, CSR 
+initiatives, gender diversity targets, and leadership 
+programs for women 
+28
+=== page 30 ===
+Company: Investor Relations Advisors :
+Hikal Limited Strategic Growth Advisors Pvt. Ltd
+CIN: L24200MH1988PTC048028 CIN: U74140MH2010PTC204285
+Mr .Kuldeep Jain Mr .Jigar Kavaiya /Ms. Ami Parekh
+Kuldeep_jain@hikal.com +91-9920602034 /+91-8082466052
+jigar.kavaiya@sgapl.net/ ami.parekh@sgapl.net
+www.hikal.com www.sgapl.net
+Thank You
+29
