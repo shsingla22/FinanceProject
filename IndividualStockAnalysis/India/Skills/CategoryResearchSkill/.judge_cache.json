@@ -512,6 +512,17 @@
   },
   "stamp": "1e4c911188888433c367eb8e7ee44acf"
  },
+ "cdmo::highlight::peptides::EXCELINDUS": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "evidence": [],
+   "focus": "none",
+   "made_for": "not clear",
+   "scale": "not stated",
+   "what": ""
+  },
+  "stamp": "03d87e1da39b1bf262ffc037bdfd10ea"
+ },
  "cdmo::highlight::peptides::GLAND": {
   "answer": {
    "_model": "claude-opus-5",
@@ -1389,46 +1400,41 @@
     {
      "confidence": "medium",
      "symbol": "524202",
-     "what": "Lactose (India) makes lactose/pharma excipients and runs a formulations plant that does contract and loan-licence manufacturing of tablets, capsules and liquids for other pharma brands."
-    },
-    {
-     "confidence": "medium",
-     "symbol": "524828",
-     "what": "BDH Industries manufactures finished dosage formulations (tablets, capsules, injectables, liquids) largely as contract/loan-licence manufacturing for other Indian and multinational pharma companies."
-    },
-    {
-     "confidence": "medium",
-     "symbol": "524506",
-     "what": "Coral Laboratories manufactures pharmaceutical formulations at its Vapi facility, including contract manufacturing for other branded pharma companies."
+     "what": "Besides pharma-grade lactose/excipients, runs a formulations unit doing contract and loan-licence manufacturing of tablets, capsules and liquids for other pharma brands."
     },
     {
      "confidence": "medium",
      "symbol": "524790",
-     "what": "Everest Organics makes APIs and intermediates and offers custom synthesis/contract manufacturing of molecules for pharma customers."
+     "what": "API manufacturer at Aurangabad (Telangana) that also undertakes custom synthesis and contract manufacturing of APIs/intermediates for other pharma companies."
     },
     {
      "confidence": "medium",
-     "symbol": "530697",
-     "what": "Zenlabs Ethica manufactures formulations at its Himachal units, substantially as third-party/contract manufacturing for other pharma marketers."
+     "symbol": "530313",
+     "what": "Makes APIs and intermediates, including contract/custom manufacturing of molecules for other pharmaceutical companies."
     },
     {
      "confidence": "medium",
-     "symbol": "530665",
-     "what": "Zenith Health Care manufactures oral and external dosage formulations largely on a third-party/contract manufacturing basis for other pharma brands."
+     "symbol": "524828",
+     "what": "Manufactures finished dosage forms (tablets, capsules, injectables) largely on contract/loan-licence basis for other pharma brands and export customers."
     },
     {
      "confidence": "medium",
-     "symbol": "524400",
-     "what": "Ishita Drugs & Industries manufactures pharmaceutical formulations on a contract/loan-licence basis for other pharma companies alongside its own products."
+     "symbol": "523620",
+     "what": "Hyderabad formulations plant making injectables, ointments and liquids on contract manufacturing basis for other pharma brands alongside its own products."
     },
     {
      "confidence": "medium",
      "symbol": "524288",
-     "what": "Aimco Pesticides manufactures pesticide technicals and formulations, including toll/contract manufacturing and job work for other agrochemical companies."
+     "what": "Agrochemical formulator and technical manufacturer that also does toll/contract manufacturing of pesticide actives and formulations for other crop-science companies."
+    },
+    {
+     "confidence": "medium",
+     "symbol": "524506",
+     "what": "Manufactures pharmaceutical formulations on contract basis for group/third-party brands (notably Themis Medicare) in addition to its own products."
     }
    ]
   },
-  "stamp": "4902dbf2a08d475da4c1c4d6bd17d3b8"
+  "stamp": "68ad94ac0dbb52ded918dce05332a97e"
  },
  "cdmo::knowledge-listed::10": {
   "answer": {
@@ -1510,66 +1516,56 @@
     {
      "confidence": "high",
      "symbol": "SYNGENE",
-     "what": "Full-service CRDMO selling contract research, development and manufacturing of small molecules, biologics and sterile fill-finish to global innovators."
+     "what": "Full-service CRDMO providing contract research, development and manufacturing of small molecules, biologics and sterile injectables for global innovators."
     },
     {
      "confidence": "high",
      "symbol": "WINDLAS",
-     "what": "Contract development and manufacturing of oral solid and liquid formulations for Indian and multinational pharma brands."
+     "what": "CDMO making oral solid and other formulations on contract/loan-licence basis for leading Indian pharma brands."
     },
     {
      "confidence": "medium",
      "symbol": "SYMBIOTEC",
-     "what": "Steroid API maker that also does custom synthesis and contract manufacturing of corticosteroid APIs/intermediates for pharma customers."
+     "what": "Steroid API maker that also offers custom synthesis and contract manufacturing of corticosteroid APIs/intermediates for pharma customers."
     },
     {
      "confidence": "medium",
      "symbol": "VIYASH",
-     "what": "API and intermediate maker with a CDMO arm supplying custom-developed drug substances to innovator and generic clients."
-    },
-    {
-     "confidence": "medium",
-     "symbol": "UNICHEMLAB",
-     "what": "Alongside its own generics, offers CDMO services for APIs and finished formulations from its Indian plants."
+     "what": "API and intermediate maker with a CDMO business supplying custom-developed drug substances to innovator and generic clients."
     },
     {
      "confidence": "medium",
      "symbol": "SUPRIYA",
-     "what": "API manufacturer that has added a CDMO/custom-synthesis line making molecules to order for pharma customers."
+     "what": "Niche API manufacturer that has added a CDMO/CRAMS vertical with dedicated capacity for customer-specific molecules."
+    },
+    {
+     "confidence": "medium",
+     "symbol": "UNICHEMLAB",
+     "what": "Post-divestment of its India brands, uses its plants for contract manufacturing/CDMO of APIs and formulations for other companies."
     },
     {
      "confidence": "medium",
      "symbol": "TATVA",
-     "what": "Custom synthesis and contract manufacturing of pharma and agrochemical intermediates and specialty catalysts for innovator customers."
+     "what": "Specialty chemicals maker with a custom synthesis/CRAMS line producing pharma and agrochemical intermediates to customer specification."
     },
     {
      "confidence": "medium",
      "symbol": "TRANSPEK",
-     "what": "Custom/contract manufacturing of specialty chemical intermediates (thionyl chloride derivatives, etc.) for global pharma and chemical innovators."
-    },
-    {
-     "confidence": "medium",
-     "symbol": "VENUSREM",
-     "what": "Injectables and fixed-dose combination maker that also contract-manufactures and out-licenses its products for other pharma companies."
-    },
-    {
-     "confidence": "medium",
-     "symbol": "WANBURY",
-     "what": "API producer with a contract manufacturing/custom synthesis (CRAMS) line supplying APIs and intermediates to other pharma firms."
+     "what": "Specialty chemicals company doing custom manufacturing of acid chlorides and intermediates under long-term contracts with global pharma/agrochem innovators."
     },
     {
      "confidence": "medium",
      "symbol": "SYNCOMF",
-     "what": "Formulation plant in Indore that does third-party/contract manufacturing of tablets, capsules and liquids for other pharma brands."
+     "what": "Formulation plants used for third-party/loan-licence contract manufacturing of tablets, capsules and liquids for other pharma brands besides its own."
     },
     {
      "confidence": "medium",
-     "symbol": "UPL",
-     "what": "Besides its own crop-protection generics, does custom synthesis and contract manufacturing of intermediates/actives for agrochemical and specialty-chemical innovators."
+     "symbol": "TATACHEM",
+     "what": "Through subsidiary Rallis India, does contract manufacturing/custom synthesis of crop-protection molecules for global agrochemical innovators."
     }
    ]
   },
-  "stamp": "d983f0e8c32e15a176f1b92286e338b8"
+  "stamp": "956bf22eba365dee22b79b1fba7a1947"
  },
  "cdmo::knowledge-listed::12": {
   "answer": {
@@ -1606,46 +1602,31 @@
     {
      "confidence": "high",
      "symbol": "533315",
-     "what": "Custom synthesis and contract development/manufacturing of pharma intermediates, nucleosides and specialty organic molecules for innovator clients (CRAMS)."
-    },
-    {
-     "confidence": "medium",
-     "symbol": "531569",
-     "what": "Manufactures injectables/parenterals largely on contract and loan-licence basis for other pharmaceutical brands."
+     "what": "Custom synthesis and contract development/manufacturing of pharmaceutical intermediates, nucleosides and fine chemicals for innovator clients at its Khopoli facility."
     },
     {
      "confidence": "medium",
      "symbol": "537536",
-     "what": "Contract/loan-licence manufacturing of IV fluids, injectables and ophthalmic solutions for other pharma marketers alongside its own brands."
+     "what": "Manufactures injectables/IV fluids and ampoules, including contract and loan-licence manufacturing for other pharma brands alongside its own products."
     },
     {
      "confidence": "medium",
-     "symbol": "532039",
-     "what": "Contract manufacturing of biologics and oncology injectables, mainly for its parent Sun Pharma."
+     "symbol": "531569",
+     "what": "Sterile injectables and dry-powder injection manufacturer that produces on contract/loan-licence basis for other pharmaceutical companies."
     },
     {
      "confidence": "medium",
      "symbol": "531726",
-     "what": "Makes APIs and intermediates, including custom/contract manufacturing of intermediates for other pharma companies."
+     "what": "API and intermediate maker that also offers custom/contract manufacturing of APIs and intermediates for other pharma companies."
     },
     {
      "confidence": "medium",
-     "symbol": "531739",
-     "what": "API and intermediate manufacturer that also undertakes contract manufacturing/custom synthesis for pharma customers."
-    },
-    {
-     "confidence": "medium",
-     "symbol": "538964",
-     "what": "Formulation maker that also does contract/loan-licence manufacturing of dosage forms for other pharma brands."
-    },
-    {
-     "confidence": "medium",
-     "symbol": "531173",
-     "what": "Manufactures drug intermediates and APIs, including job-work/contract manufacturing for pharma clients."
+     "symbol": "532039",
+     "what": "Biotech/oncology injectable facility that undertakes contract manufacturing of formulations for group and third-party pharma companies."
     }
    ]
   },
-  "stamp": "ae21c09b616314acb4d5d6c06a5526b9"
+  "stamp": "90fda9ebcafb7ee3d1dfb728403de088"
  },
  "cdmo::knowledge-listed::3": {
   "answer": {
@@ -2098,6 +2079,18 @@
   },
   "stamp": "b1d9835af9cb7cfbc065d31e0ab16be6"
  },
+ "cdmo::member::523620": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [],
+   "membership": "not a member",
+   "share_of_business": "not stated",
+   "what_it_sells": "",
+   "why": "All three passages are identical boilerplate describing the Indian pharmaceutical sector's segments, listing 'contract research & manufacturing' as one industry segment alongside generics, vaccines and biosimilars. Nothing attributes contract development or manufacturing services to Phaarmasia itself or to any customer it serves."
+  },
+  "stamp": "b66a05d6c6d322042484b137bf72b2f0"
+ },
  "cdmo::member::524202": {
   "answer": {
    "_model": "claude-opus-5",
@@ -2170,6 +2163,18 @@
    "why": "Both passages appear in an opportunities/strengths listing and describe only \"CDMO potential\" — an aspiration to offer contract manufacturing and regulatory services to global pharma partners on the back of its EU-GMP/WHO-GMP/CEP credentials. Nothing in the passages shows the company currently selling contract development or manufacturing to customers, naming such a line, or reporting revenue from it."
   },
   "stamp": "9edfb6e8db56c8a2ec7e4d535945bf34"
+ },
+ "cdmo::member::530313": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [],
+   "membership": "not a member",
+   "share_of_business": "not stated",
+   "what_it_sells": "",
+   "why": "The only mentions of contract research & manufacturing appear in generic industry-overview text listing segments of the Indian pharmaceutical sector, not as something Kimia Biosciences offers. No passage shows the company developing or manufacturing drug substances, intermediates or formulations to order for other companies' products."
+  },
+  "stamp": "a4474c2b1365fdb1d7592ac78b7919d0"
  },
  "cdmo::member::530697": {
   "answer": {
@@ -3202,6 +3207,23 @@
   },
   "stamp": "b37d8d2fb9b2c8f172a8d4d9d9e80720"
  },
+ "cdmo::member::DAICHI": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "low",
+   "evidence": [
+    {
+     "passage": 1,
+     "quote": "In Agrochemicals, we launched new SC formulations and began third-party manufacturing of dispersants for WP and WDGs, expanding our downstream engagement."
+    }
+   ],
+   "membership": "peripheral",
+   "share_of_business": "not stated",
+   "what_it_sells": "A single ambiguous mention of beginning \"third-party manufacturing\" of dispersants used in agrochemical WP and WDG formulations, alongside its own SC formulation launches.",
+   "why": "The only passage mentions third-party manufacturing of dispersants in the agrochemicals business, which at most is a toehold in contract manufacturing and is not described as a named segment, with no customers, revenue or custom-synthesis work for innovators disclosed. The wording is also ambiguous as to whether the company is manufacturing for others or using a third party, so nothing beyond edge involvement can be supported."
+  },
+  "stamp": "c69e0ac8ff12dd9e25f1619aeaa597da"
+ },
  "cdmo::member::DCAL": {
   "answer": {
    "_model": "claude-opus-5",
@@ -3314,6 +3336,23 @@
   },
   "stamp": "7c7d83ad055ae2a8536fda86bbdf4def"
  },
+ "cdmo::member::DSFCL": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "passage": 1,
+     "quote": "the Company faced demand shrinkage in PG & derivatives and contract manufacturing products, primarily due to lower demand for the final APls and the impact of cheaper Chinese"
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "not stated",
+   "what_it_sells": "Contract manufacturing of chemical products/intermediates for other pharmaceutical companies, supplied into customers' final API production.",
+   "why": "The annual report's business performance discussion names 'contract manufacturing products' as one of the company's two reported product groups alongside PG & derivatives, and ties its demand to customers' final APIs, showing the company sells this manufacturing to others. It is described as a distinct product line rather than an incidental activity, but no revenue figure or share is given in the passages."
+  },
+  "stamp": "8d5dc73a8f7d3f41858e13cd26bdc8b7"
+ },
  "cdmo::member::EMCURE": {
   "answer": {
    "_model": "claude-opus-5",
@@ -3363,6 +3402,31 @@
    "why": "Eris explicitly describes a separately reported 'B2B CDMO' / 'Specialty CDMO' business model housed in Swiss Parenterals, with its own order book, guidance, capex (Unit-3) and commentary in calls, presentations and the annual report, so it is a named business line rather than an incidental activity. It is not the main business because roughly 90% of revenue is domestic branded formulations and EU-CDMO revenue has not yet commenced."
   },
   "stamp": "6224f68beec3b07ba6f0ad824a86dc13"
+ },
+ "cdmo::member::EXCELINDUS": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "passage": 3,
+     "quote": "Products We offer contract manufacturing services by producing custom made products against long term supply / contract manufacturing arrangements."
+    },
+    {
+     "passage": 4,
+     "quote": "That strength has secured custom manufacturing contracts with multinational pharmaceutical clients."
+    },
+    {
+     "passage": 3,
+     "quote": "Growth Drivers Febuxostat Teneligliptin API Butaphosph an"
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "not stated",
+   "what_it_sells": "Excel Industries offers contract/custom manufacturing services, making custom-made products to order under long-term supply and contract manufacturing arrangements, including pharmaceutical molecules such as Febuxostat, Teneligliptin API and Butaphosphan for multinational pharmaceutical clients.",
+   "why": "The annual report describes contract manufacturing as a distinct product offering with its own named growth-driver molecules, and states the company has secured custom manufacturing contracts with multinational pharmaceutical clients, so it is genuinely selling into this category as a separately described line. It is not presented as the majority of revenue (the company is a broader chemicals maker), so it sits as a core segment rather than pure play."
+  },
+  "stamp": "2c61234ce7d3fc33b07c58d87e2944ce"
  },
  "cdmo::member::FDC": {
   "answer": {
@@ -3793,6 +3857,31 @@
    "why": "The passages repeatedly identify CRAMS/CMO as a distinct, separately described business of the company, carried in named subsidiaries (Onyx Scientific in the UK, Pisgah for the US) and discussed alongside other segments in quarterly reviews, with a biologics CDMO platform in Puerto Rico. It is clearly a named line that management reports on separately rather than the bulk of revenue, which the passages never quantify."
   },
   "stamp": "f921814c4f9f9764753c3d9248517da1"
+ },
+ "cdmo::member::IPL": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 4,
+     "quote": "The Company also offers Custom Synthesis and Contract Manufacturing services for various active ingredients and intermediates."
+    },
+    {
+     "passage": 6,
+     "quote": "We continue to invest in our Contract Research, Development, and Manufacturing Organisation (CRDMO) initiative. Through this model, IPL is partnering with international firms to help scale their research compounds to commercial levels."
+    },
+    {
+     "passage": 1,
+     "quote": "On the CDMO front, we have projects underway with customers from Japan, U.S.A."
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "not stated — only that CDMO projects are underway with customers in Japan and the U.S.A. and that CDMO scale-up is one internal milestone toward the promoters' INR 3,000 crore 5-year vision",
+   "what_it_sells": "Alongside its own agrochemical technicals and formulations, IPL sells custom synthesis and contract manufacturing of active ingredients and intermediates, and runs a named CRDMO/CDMO initiative that takes international innovators' research compounds to commercial scale.",
+   "why": "The passages show IPL genuinely selling contract development and manufacturing to crop-science and specialty-chemical innovators, and the activity is named and described separately as its 'CRDMO initiative' with its own annual-report section and strategic milestones. It is not the majority of revenue — the core remains its own product portfolio — so it is a named line rather than a pure play."
+  },
+  "stamp": "3039e93c618427151d9269062b091653"
  },
  "cdmo::member::ITI": {
   "answer": {
@@ -5009,6 +5098,18 @@
   },
   "stamp": "8c87a447b885ad4142478c50481cd59c"
  },
+ "cdmo::member::TATACHEM": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [],
+   "membership": "not a member",
+   "share_of_business": "not stated",
+   "what_it_sells": "",
+   "why": "The two passages contain no mention of contract development or manufacturing for other companies — one discusses Chinese demand affecting synthetic (soda ash) and the other is a shareholder request about disclosing plant shutdowns. Nothing shows Tata Chemicals selling CDMO/CRAMS or custom synthesis services to third parties."
+  },
+  "stamp": "ea143e9061a8a637b350e895bc26d335"
+ },
  "cdmo::member::TATVA": {
   "answer": {
    "_model": "claude-opus-5",
@@ -5344,6 +5445,27 @@
    "why": "The passages show Zydus selling contract development and manufacturing of biologics to other companies, with a signed three-year supply contract for Agenus' BOT/BAL plus plans to add third-party biologics work. It is described as a separately named and separately operated business line — 'Zydus' CDMO business will operate as an independent entity', branded Zylidac Bio — rather than a stray order, even though revenue is not yet material."
   },
   "stamp": "014997243162eabf7b6e319b38172603"
+ },
+ "cdmo::synthesis": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "events": "Leadership turnover is widespread: **COHANCE** moved its Executive Chairman from Vivek Sharma to Umang Vohra (effective) with a CFO change, **CIPLA** moved MD & CEO from Umang Vohra to Achin Gupta (effective), and **NEULANDLAB** handed MD & CEO from Sucheth Rao Davuluri to Saharsh Rao Davuluri (effective). On ownership, **ANTHEM** and **SHILPAMED** each record a promoter exit (completed) and **GRANULES** a hand-over inside the promoter family (completed); on structure, **BIOCON** carries a subsidiary listing — indicated, rumoured, plus 3 other scheme or capital filings, with scheme and capital filings common across the category.",
+   "exposure": "True pure plays are a minority and even there the share varies: CDMO is 83% of FY26 revenue at **ANTHEM** and 83% at **DCAL**, about three-fourths at **AKUMS**, but only 39% of FY26 sales at **COHANCE**. For the core-segment names it is usually a slice: about one-third of revenue at **SYNGENE**, roughly half at **DIVISLAB**, and as little as 3% of Q2FY27 revenue at **GRANULES**. At the far end sit members where it is barely a line at all — **ERIS** describes EU-CDMO revenue as not yet material against a INR 1,000 crore-plus order book, and several offerings disclose no figure whatsoever.",
+   "headline": "On the evidence this is a wide, two-tier category: a long tail of sub-scale contract manufacturers rated Weak or Mixed on thin returns and strained balance sheets, sitting under a handful of diversified pharma majors and a few disciplined pure plays that the records rate Strong — and for most members CDMO is a growing line item rather than the business.",
+   "momentum": "Over the last year the clearest improvers are **LAURUSLABS** at 73/100 (Strong); improved, **IPCALAB** at 80/100 (Outstanding); improved and **GUFICBIO** at 70/100 (Strong); improved, while **ONESOURCE** declined to 51/100 (Decent) and **BETA** declined to 54/100 (Decent) despite its 72/100 headline. The Darvas reading offers almost nothing: every member reads 'no signal' or 'too few daily bars to read' except **CHEMPLASTS**, which reads 'BUY — all three gates passed' on a 27/100 (Weak) rating.",
+   "shared_patterns": "Innovation Dominance and Market Share Gainers recur more than any others, as strong or likely patterns across most of the better-rated members, with Corporate Culture clustering in the Strong cohort and Friendly Middleman and Brand Strength recurring among the diversified pharma houses. Forward Integrators, Pricing Power, Cost to Replicate and Toll Roads appear in smaller pockets, and a large share of the Weak and Mixed members carry no patterns at all.",
+   "shared_risks": "Stakeholder Concentration and Cyclicality are the dominant channels, appearing as high or elevated risks across pure plays and core-segment members alike, with Good Enough Goods close behind wherever the work is commoditised contract manufacture. Government Dependency and New Entrants form the second ring, and Technological Innovation shows up at the few members doing the most novel chemistry.",
+   "strongest": "The highest numbers belong mostly to big diversified houses where CDMO is a core segment: **ZYDUSLIFE** at 78/100 (Strong) on multibagger fit of 95 with Innovation Dominance and Corporate Culture, **IPCALAB** at 76/100 (Strong) with the category's best one-year reading at 80/100 (Outstanding) on Friendly Middleman, Pricing Power and Corporate Culture, and **TORNTPHARM** at 75/100 (Strong) with multibagger fit of 100 and no high risks on record. Among members closer to the work itself, **BETA** rates 72/100 (Strong) on Friendly Middleman, Innovation Dominance and Market Share Gainers with risk safety of 84, and pure play **WINDLAS** rates 72/100 (Strong) on risk safety of 88 with Market Share Gainers and Corporate Culture. **533315** carries the top headline rating at 83/100 (Outstanding) but on an unusually thin record — business quality and multibagger fit not scored, risk safety 100, return on capital -9%.",
+   "watch": [
+    "**ONESOURCE** earns 54/100 (Decent) on business quality of 63 and Market Share Gainers, yet return on capital is 1% on sales down 2% — does the pure-play specialty book start converting, or does the 51/100 (Decent); declined reading continue?",
+    "**COHANCE** rates 34/100 (Weak) with STRAINED resilience, risk safety of 24 and Cyclicality as a high risk, even after sales rose 89% — can a 39%-of-sales pharma CDMO line carry that balance sheet?",
+    "Stakeholder Concentration is the category's most repeated high or elevated risk — watch whether the members whose CDMO revenue is described as one or two commercial projects (**CONCORDBIO** states 'we have only one project') broaden the customer base.",
+    "**GRANULES** rates 69/100 (Strong) on Forward Integrators and Market Share Gainers, but peptide CDMO was only 3% of Q2FY27 revenue against a USD 50 million run-rate target — watch the gap between stated target and disclosed share.",
+    "**CHEMPLASTS** is the single 'BUY — all three gates passed' Darvas reading in the category while rating 27/100 (Weak) with STRAINED resilience and high Cyclicality and Government Dependency — watch whether the signal and the fundamentals ever meet."
+   ],
+   "weakest": "The floor is **SOLARA** at 24/100 (Weak) with risk safety of 0, STRAINED resilience and four high risks — Cyclicality, Technological Innovation, New Entrants and Good Enough Goods — while **CHEMPLASTS** at 27/100 (Weak) and **KOPRAN** at 28/100 (Weak) pair multibagger fit of 10 and 0 with STRAINED resilience, Cyclicality and Good Enough Goods. **ASTEC** at 30/100 (Weak) and **VIVIMEDLAB** at 30/100 (Weak) are loss-making at the operating line (-1% and -218% margins), and **532039** at 32/100 (Weak) scores business quality of 23 on a -143% operating margin despite risk safety of 96. What costs this group is the same combination: no strong or likely patterns on file, negative or near-zero returns on capital, and resilience graded STRAINED or STRESSED."
+  },
+  "stamp": "f943699b18eccf8a501328b9fb855cc2"
  },
  "cyber_security::knowledge-listed::0": {
   "answer": {

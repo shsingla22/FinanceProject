@@ -873,3 +873,16 @@ TRANSPEK,ok:consolidated:rows=6:cols=12:wc_present=6/6
 VENUSREM,ok:consolidated:rows=6:cols=12:wc_present=6/6
 WANBURY,ok:consolidated:rows=6:cols=12:wc_present=6/6
 ZENITHDRUG,ok:consolidated:rows=6:cols=3:wc_present=6/6
+524400,no_ratios_section
+524506,ok:standalone:rows=6:cols=12:wc_present=6/6
+530665,ok:standalone:rows=6:cols=12:wc_present=6/6
+531173,no_ratios_section
+531739,ok:consolidated:rows=6:cols=10:wc_present=6/6
+538964,no_ratios_section
+DAICHI,ok:consolidated:rows=6:cols=12:wc_present=6/6
+DSFCL,ok:consolidated:rows=6:cols=2:wc_present=6/6
+EXCELINDUS,ok:standalone:rows=6:cols=12:wc_present=6/6
+IPL,ok:consolidated:rows=6:cols=6:wc_present=6/6
+SYNCOMF,no_ratios_section
+523620,ok:standalone:rows=6:cols=12:wc_present=6/6
+530313,ok:standalone:rows=6:cols=12:wc_present=6/6

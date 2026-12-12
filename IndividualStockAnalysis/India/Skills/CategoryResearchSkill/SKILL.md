@@ -121,6 +121,21 @@ Three readings, each kept beside the others so the list can be checked.
    company has no business document on file at all, it is listed apart
    as *known, unconfirmed*.
 
+## Highlights — a theme inside the category
+
+A definition may name sub-themes to single out among the members
+(`highlights:` in `reference/categories.yaml` — CDMO carries
+`peptides`). For each one the sweep gathers its own passages; every
+member that mentions it is read for how much of a focus it is — **core**,
+**significant** (commercial revenue, dedicated capacity, named
+customers), **emerging** (being built) or none — and whether it is made
+for customers or for the company's own products, again only on a quote
+found in its documents. The report gets an "In focus" section with the
+focused members first, a column in the one-line table, a line on each
+company's page, and `focus_<name>` columns in `_members.csv`. Adding a
+highlight does not change who is in the category, so placements stay
+cached; only the sweep is repeated.
+
 ## How every other skill is used
 
 `scripts/bridge.py` DISCOVERS the skills folder — every folder with a

@@ -1069,7 +1069,10 @@ def _run(rows=None, records=None, synthesis=None):
                                              "window_from": "2024-06-13", "window_to": "2026-11-15"}}}}
 
 
-JARGON = re.compile(r"\bNone\b|\bnan\b|\bNaN\b|Traceback|\{'|\['|<function|dict_keys|\bTrue\b|\bFalse\b")
+# code leaking into prose: a bare None/True/False where a value should be (after ':', '=', '|', '(' or ','),
+# not the English words ("True pure plays are a minority")
+JARGON = re.compile(r"\bnan\b|\bNaN\b|Traceback|\{'|\['|<function|dict_keys|"
+                    r"(?:^|[:=|(\[,—–-])\s*(?:None|True|False)\b(?!\s+[a-z])", re.M)
 
 
 def test_facts_flatten_every_skill():
