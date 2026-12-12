@@ -16,7 +16,7 @@
 
 **Annual growth slowing — a red flag:** EPS +50.5% a year from Dec 2022 to Dec 2024, then -0.2% in Dec 2025 — half the earlier rate or less, and under 25%.
 
-**P/E 29.0** — the close of 2026-12-08 (₹359.90) ÷ the EPS of the four quarters to Sep 2026 (₹12.39); in the range at which most of the biggest winners began; a year ago 39.8. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **A lower P/E that the earnings explain:** the earnings are decelerating, as at the document's Gillette and Coca-Cola — "so low P/E was justified".
+**P/E 29.4** — the close of 2026-12-11 (₹364.30) ÷ the EPS of the four quarters to Sep 2026 (₹12.39); in the range at which most of the biggest winners began; a year ago 39.8. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **A lower P/E that the earnings explain:** the earnings are decelerating, as at the document's Gillette and Coca-Cola — "so low P/E was justified".
 
 ## Quarterly results
 

@@ -62,6 +62,8 @@ compared with the Nifty Microcap 250, the nearest index.
 
 ## Run
 
+**Refresh first:** `python3 ../run_all.py` (in `Skills/TechnicalSkills/`) brings the data up to today and then runs the three skills; the commands below are the single steps.
+
 ```bash
 cd IndividualStockAnalysis/India/Skills/TechnicalSkills/ChartPattern/scripts
 python3 scan.py                          # every company, as of the last day on file

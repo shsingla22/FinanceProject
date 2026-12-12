@@ -1,14 +1,14 @@
 # TCIEXP — TCI EXPRESS LIMITED
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
 
-**Chart:** Double bottom: Breakout on 2026-06-24 over the pivot ₹546.00 on volume +14572.6% vs normal; last close ₹390.50, -28.5% from the pivot. Does not qualify — fails clear uptrend, vs market, base length, second bottom, consolidation, rs recovery, rs outperform.
+**Chart:** Double bottom: Breakout on 2026-06-24 over the pivot ₹546.00 on volume +14572.6% vs normal; last close ₹390.60, -28.5% from the pivot. Does not qualify — fails clear uptrend, vs market, base length, second bottom, consolidation, rs recovery, rs outperform.
 
 **Earnings:** Sep 2026: EPS -1.9%, sales +9.4% on the same quarter a year earlier; EPS -16.5% a year over 3 years; return on equity 10.2%. Does not qualify — fails eps latest, excl one offs, pat vs sales, sales growth, eps each year, annual growth, roe.
 
 **Together:** a pattern, but none that passes its core rules; the latest quarter is not strong. Neither rising.
 
-**Rating: D 25** — earnings D 36, chart E 15 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+**Rating: E 24** — earnings D 36, chart E 13 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
 
 ![price, patterns and earnings on one time axis](../charts/TCIEXP.png)
 
@@ -36,7 +36,7 @@ Pass and fail above are the two skills' verdicts. The rating says how far the co
 | **Return on equity** (10%) — **39** | Return on equity | 10.2% (Mar 2026: profit ₹81 cr on average equity ₹792 cr) | 39 |
 | **Industry group** (5%) — **100** | Other strong companies in the industry | industry Logistics Solution Provider: 5 other companies strong now — MAHLOG (turnaround), SHADOWFAX (+346.2%), TVSSCS (+128.6%), SKYWAYS (+126.0%), VRLLOG (+106.7%) | 100 |
 
-### Chart — E 15
+### Chart — E 13
 
 The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
 
@@ -44,10 +44,10 @@ The pattern stays pass or fail; its part of the rating is the share of its core 
 |---|---|---|---:|
 | **Pattern** (35%) — **11** | The pattern's core rules, and whether its breakout holds | Double bottom, breakout 2026-06-24: passes 8 of 15 core rules; the last close -28.5% from the pivot — back under it | 11 |
 | **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 37.5% below the 52-week high | 10 |
-| **Relative strength** (25%) — **0** | The RS line against the Nifty 500 over 26 weeks | -29.2% | 0 |
-|  | The RS line against its 52-week high | 35.4% below it | 0 |
-| **Volume** (20%) — **44** | The last 3 weeks against the 10 before | 1.30x, the price -17.7%: selling — heavier volume as the price falls | 0 |
-|  | Volume on up days against down days, 50 sessions | 1.91x | 95 |
+| **Relative strength** (25%) — **0** | The RS line against the Nifty 500 over 26 weeks | -29.0% | 0 |
+|  | The RS line against its 52-week high | 35.2% below it | 0 |
+| **Volume** (20%) — **35** | The last 3 weeks against the 10 before | 1.14x, the price -17.6%: volume about the same as before | 50 |
+|  | Volume on up days against down days, 50 sessions | 0.37x | 0 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 1 up, 1 down | 50 |
 
 ## The connections
@@ -87,7 +87,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is in a downtrend (below its falling 30-week average), 37.5% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -29.2%.
+**The price** is in a downtrend (below its falling 30-week average), 37.5% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -29.0%.
 
 **The earnings**: the latest quarter is not strong (EPS -1.9% on sales +9.4%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: -17.3% → +5.1% → -1.9%.
 
@@ -101,21 +101,21 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---|---|---|---|---|---|---:|---|---|
 | Double bottom | 2026-05-08 → 2026-06-23 | 2026-06-24 | no | Mar 2026: -17.3% · +6.8% | Mar 2026 | 18 | no | +12.8% · -28.5% |
 | Base on top of base | 2026-05-07 → 2026-06-23 | 2026-06-24 | no | Mar 2026: -17.3% · +6.8% | Mar 2026 | 18 | no | +3.7% · -34.2% |
-| Double bottom | 2026-01-05 → 2026-05-06 | 2026-05-07 | no | Dec 2025: +14.6% · +6.1% | Dec 2025 | 61 | no | +7.6% · -31.8% |
+| Double bottom | 2026-01-05 → 2026-05-06 | 2026-05-07 | no | Dec 2025: +14.6% · +6.1% | Dec 2025 | 61 | no | +7.6% · -31.7% |
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,194). It ranks 1,194 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -32.9%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,194). It ranks 1,194 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -32.3%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2016-12-15 (10.0 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings).
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹390.50 | ₹625.00 | ₹372.15 | 37.5% | ₹450.41 | ₹504.76 |
+| ₹390.60 | ₹625.00 | ₹372.15 | 37.5% | ₹450.42 | ₹504.77 |
 
-**Volume.** The last 3 weeks traded 1.30x the average day of the 10 weeks before them — heavier — week by week 2.53x → 0.74x → 0.26x (falling), while the price went -17.7%: **selling — heavier volume as the price falls**. Normal volume (the average of the last 50 sessions) is 215,537 shares a day. The last 10 sessions averaged 1.47x the 50 before them — volume is rising. Over those 50 sessions the up days traded 1.91x the volume of the down days (more on the way up). In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-10-01) against 1 such down week (2026-11-27) — neither buying nor selling stands out. Inside the double bottom (broke out 2026-06-24) — dry-up near the low: the quietest week near the low (2026-05-29) traded 43.8% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 1 such down week(s) (2026-06-25); heavy selling: 1 down week(s) on 2x+ the 10-week average volume (2026-05-22); 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 1.14x the average day of the 10 weeks before them — about the same — week by week 2.53x → 0.74x → 0.44x (falling), while the price went -17.6%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 102,476 shares a day. The last 10 sessions averaged 0.52x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 0.37x the volume of the down days (more on the way down). In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-10-01) against 1 such down week (2026-11-27) — neither buying nor selling stands out. Inside the double bottom (broke out 2026-06-24) — dry-up near the low: the quietest week near the low (2026-05-29) traded 43.8% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 1 such down week(s) (2026-06-25); heavy selling: 1 down week(s) on 2x+ the 10-week average volume (2026-05-22); 0 up week(s) on such volume.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹625.00 is 60.1% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 301,753 shares — 40% above today's normal volume of 215,537 (a major breakout: 200%+ above, 646,611+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹625.00 is 60.0% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 143,466 shares — 40% above today's normal volume of 102,476 (a major breakout: 200%+ above, 307,428+). The Nifty 500 is in an uptrend today.
 
 **§11:** -28.5% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
@@ -158,7 +158,7 @@ Industry: Logistics Solution Provider (Transport Services).
 
 **Annual growth against its earlier rate:** EPS -21.6% a year from Mar 2023 to Mar 2025, then -5.2% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 18.0** — the close of 2026-12-08 (₹390.50) ÷ the EPS of the four quarters to Sep 2026 (₹21.72 with exceptional items taken out; ₹21.33 as reported); under the 25–50 at which most of the biggest winners began; a year ago 26.7. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 18.0** — the close of 2026-12-11 (₹390.60) ÷ the EPS of the four quarters to Sep 2026 (₹21.72 with exceptional items taken out; ₹21.33 as reported); under the 25–50 at which most of the biggest winners began; a year ago 26.3. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 

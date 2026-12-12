@@ -1,20 +1,20 @@
 # MPSLTD — MPS LIMITED
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Saucer with handle: Breakout on 2026-08-05 over the pivot ₹2,800.00 on volume -4.9% vs normal; last close ₹2,152.30, -23.1% from the pivot — since fallen below the base's last low.** Does not qualify — fails saucer shallow, vs market, shakeout, no wedge, breakout volume, wide loose, heavy selling.
+**Saucer with handle: Breakout on 2026-08-05 over the pivot ₹2,800.00 on volume -4.9% vs normal; last close ₹2,074.30, -25.9% from the pivot — since fallen below the base's last low.** Does not qualify — fails saucer shallow, vs market, shakeout, no wedge, breakout volume, wide loose, heavy selling.
 
-**§11:** -23.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -25.9% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/MPSLTD.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 877). It ranks 877 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +1.5%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 877). It ranks 877 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -0.1%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2002-01-21 (24.9 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.77x the average day of the 10 weeks before them — heavier — week by week 0.84x → 1.31x → 4.80x (rising), while the price went +0.4%: **heavier volume with the price flat**.
+The last 3 weeks traded 1.60x the average day of the 10 weeks before them — heavier — week by week 0.84x → 1.31x → 2.51x (rising), while the price went -3.3%: **selling — heavier volume as the price falls**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (16,576 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 13,881 | 0.84x | -2.2% |
 | 2026-12-04 | 5 | 21,638 | 1.31x | -5.7% |
-| 2026-12-08 (in progress) | 2 | 79,562 | 4.80x | +8.9% |
-| **The 3 weeks** | 11 | 29,349 | **1.77x** | **+0.4%** |
+| 2026-12-11 | 5 | 41,635 | 2.51x | +4.9% |
+| **The 3 weeks** | 14 | 26,563 | **1.60x** | **-3.3%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹2,152.30 | ₹2,979.00 | ₹1,336.10 | 27.8% | ₹2,255.63 | ₹2,314.33 | 20,153 |
+| ₹2,074.30 | ₹2,979.00 | ₹1,336.10 | 30.4% | ₹2,247.83 | ₹2,311.73 | 20,567 |
 
 ## The pattern: Saucer with handle
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | saucer low −55% ₹1,336.10 | 2026-03-09 | ₹1,336.10 |
 | Pivot | 2026-07-24 | ₹2,800.00 |
 | Breakout | 2026-08-05 | ₹2,873.70 |
-| Last close | 2026-12-08 | ₹2,152.30 |
+| Last close | 2026-12-11 | ₹2,074.30 |
 
 ## The rules, one by one
 
@@ -80,7 +80,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Cup with handle | 2026-04-16 | Breakout on 2026-07-06 over the pivot ₹1,979.90 on volume +837.7% vs normal; last close ₹2,152.30, +8.7% from the pivot | no | clear uptrend, vs market, rounded, base length, above 10wk, no wedge, handle drop, rs recovery, rs outperform |
-| Flat base | 2026-04-16 | Breakout on 2026-07-06 over the pivot ₹1,979.90 on volume +837.7% vs normal; last close ₹2,152.30, +8.7% from the pivot | no | clear uptrend, flat depth, sideways, rs recovery, rs outperform |
+| Cup with handle | 2026-04-16 | Breakout on 2026-07-06 over the pivot ₹1,979.90 on volume +837.7% vs normal; last close ₹2,074.30, +4.8% from the pivot | no | clear uptrend, vs market, rounded, base length, above 10wk, no wedge, handle drop, rs recovery, rs outperform |
+| Flat base | 2026-04-16 | Breakout on 2026-07-06 over the pivot ₹1,979.90 on volume +837.7% vs normal; last close ₹2,074.30, +4.8% from the pivot | no | clear uptrend, flat depth, sideways, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

@@ -1,20 +1,20 @@
 # SIS — SIS LIMITED
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-02-05 over the pivot ₹350.00 on volume +95.6% vs normal; last close ₹374.05, +6.9% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend, flat length, rs recovery, rs outperform.
+**Flat base: Breakout on 2026-02-05 over the pivot ₹350.00 on volume +95.6% vs normal; last close ₹362.10, +3.5% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend, flat length, rs recovery, rs outperform.
 
-**§11:** +6.9% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +3.5% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/SIS.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 770). It ranks 770 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +15.0%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 770). It ranks 770 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +10.0%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2017-08-10 (9.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.40x the average day of the 10 weeks before them — lighter — week by week 0.34x → 0.52x → 0.23x (mixed), while the price went +4.0%: **rising on lighter volume**.
+The last 3 weeks traded 0.40x the average day of the 10 weeks before them — lighter — week by week 0.34x → 0.52x → 0.33x (mixed), while the price went +0.7%: **quiet — lighter volume with the price flat**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (197,217 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 66,592 | 0.34x | +0.3% |
 | 2026-12-04 | 5 | 102,387 | 0.52x | +3.0% |
-| 2026-12-08 (in progress) | 2 | 44,457 | 0.23x | +0.7% |
-| **The 3 weeks** | 11 | 78,838 | **0.40x** | **+4.0%** |
+| 2026-12-11 | 5 | 65,748 | 0.33x | -2.6% |
+| **The 3 weeks** | 14 | 79,075 | **0.40x** | **+0.7%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹374.05 | ₹480.95 | ₹257.05 | 22.2% | ₹380.41 | ₹409.36 | 152,999 |
+| ₹362.10 | ₹480.95 | ₹257.05 | 24.7% | ₹379.21 | ₹408.96 | 86,832 |
 
 ## The pattern: Flat base
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | base high ₹350.00 | 2026-02-04 | ₹350.00 |
 | Pivot | 2026-02-04 | ₹350.00 |
 | Breakout | 2026-02-05 | ₹350.70 |
-| Last close | 2026-12-08 | ₹374.05 |
+| Last close | 2026-12-11 | ₹362.10 |
 
 ## The rules, one by one
 

@@ -1,18 +1,18 @@
 # AYE — AYE FINANCE LIMITED
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Double bottom: Right side of the W forming for 69 sessions; pivot ₹160.17 is 24.6% above the last close ₹128.59.** Does not qualify — fails vs market, middle, rs in base, rs recovery, rs outperform.
+**Double bottom: Right side of the W forming for 72 sessions; pivot ₹160.17 is 21.6% above the last close ₹131.74.** Does not qualify — fails vs market, middle, rs in base, rs recovery, rs outperform.
 
 ![weekly chart with the general market](../charts/AYE.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 911). It ranks 911 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -0.2%, Nifty 500 +3.5%, Nifty Microcap 250 +16.2%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 911). It ranks 911 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +2.2%, Nifty 500 +3.2%, Nifty Microcap 250 +15.5%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2026-02-16 (0.8 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.45x the average day of the 10 weeks before them — lighter — week by week 0.41x → 0.55x → 0.25x (mixed), while the price went -7.7%: **selling drying up — lighter volume as the price falls**.
+The last 3 weeks traded 0.47x the average day of the 10 weeks before them — lighter — week by week 0.41x → 0.55x → 0.43x (mixed), while the price went -5.4%: **selling drying up — lighter volume as the price falls**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,005,218 shares):
 
@@ -20,14 +20,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 415,437 | 0.41x | -5.2% |
 | 2026-12-04 | 5 | 556,016 | 0.55x | -0.6% |
-| 2026-12-08 (in progress) | 2 | 253,634 | 0.25x | -2.0% |
-| **The 3 weeks** | 11 | 449,918 | **0.45x** | **-7.7%** |
+| 2026-12-11 | 5 | 429,504 | 0.43x | +0.4% |
+| **The 3 weeks** | 14 | 470,668 | **0.47x** | **-5.4%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹128.59 | ₹197.29 | ₹88.22 | 34.8% | ₹141.31 | ₹158.57 | 882,274 |
+| ₹131.74 | ₹197.29 | ₹88.22 | 33.2% | ₹141.63 | ₹158.68 | 856,029 |
 
 ## The pattern: Double bottom
 
@@ -36,9 +36,9 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | peak ₹195.00 | 2026-08-28 | ₹195.00 |
 | 1st bottom | 2026-10-23 | ₹125.16 |
 | middle of the W | 2026-11-16 | ₹160.17 |
-| 2nd bottom +0.7% | 2026-12-04 | ₹126.01 |
+| 2nd bottom +0.7% | 2026-12-10 | ₹126.00 |
 | Pivot | 2026-11-16 | ₹160.17 |
-| Last close | 2026-12-08 | ₹128.59 |
+| Last close | 2026-12-11 | ₹131.74 |
 
 ## The rules, one by one
 
@@ -48,24 +48,24 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 |---|---|---|---|
 | General · core | There should be a clear and definite price uptrend before the base begins. | the left peak is 1.2% under the year's high ₹197.29 (2026-07-21) | ✅ pass |
 | General · core | Look for at least a 30% increase in the prior uptrend. | up 121.0% from ₹88.22 (2026-04-02) to ₹195.00 (2026-08-28) | ✅ pass |
-| General | Constructive patterns have tight price areas — small variation from high to low of a week. | 2 tight week(s) of the last 2 (range ≤ 9.0%; the stock's usual weekly range 15.1%); ranges 6.2%, 3.0% | ✅ pass |
+| General | Constructive patterns have tight price areas — small variation from high to low of a week. | 1 tight week(s) of the last 1 (range ≤ 9.0%; the stock's usual weekly range 15.1%); ranges 6.5% | ❌ **fail** |
 | General | Look for volume dry-ups near the lows of a price pattern. | the quietest week near the low (2026-11-20) traded 30.1% of the base's average weekly volume | ✅ pass |
 | General | Big volume increases are valuable: on the buy side they signal accumulation — high volume with price advancing (weekly volume). | 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s) | ❌ **fail** |
 | W · core | The depth of a double bottom is similar to a cup's: 12–15% to upwards of 33%; 50% cuts don't work. | 35.8% from the peak ₹195.00 (2026-08-28) to the low ₹125.16 | ✅ pass |
 | Base · core | A downturn more than 2.5 times the market's decline is too wide and loose. | 35.8% against the Nifty 500's 8.9% over the same weeks: 4.0x | ❌ **fail** |
-| W · core | Its horizontal length is similar to a cup's: 3–6 months. | 3.4 months, 2026-08-28 to 2026-12-08 | ✅ pass |
-| W · core | The second bottom matches the first or slightly undercuts it; one that does not may be a faulty pattern. | second bottom ₹126.01 (2026-12-04) is +0.7% against the first ₹125.16 (2026-10-23) | ✅ pass |
+| W · core | Its horizontal length is similar to a cup's: 3–6 months. | 3.4 months, 2026-08-28 to 2026-12-11 | ✅ pass |
+| W · core | The second bottom matches the first or slightly undercuts it; one that does not may be a faulty pattern. | second bottom ₹126.00 (2026-12-10) is +0.7% against the first ₹125.16 (2026-10-23) | ✅ pass |
 | W · core | The middle of the W should stop a little below the pattern's peak price. | middle ₹160.17 (2026-11-16) is 17.9% below the peak ₹195.00 | ❌ **fail** |
 | Pivot and breakout | The pivot equals the middle of the W; with a handle, the handle's peak sets it. | no handle: the pivot is the middle of the W, ₹160.17 | ✅ pass |
 | Pivot and breakout · core | Volume should be at least 40–50% above normal on the breakout (the cup's rule; the same rules apply to a W's handle). | no breakout yet | — n/a |
-| Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 35.8% down from the top, 3.2 months from the start (2026-08-28) to the second bottom (2026-12-04) | ✅ pass |
-| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 13.8 weeks, 2026-08-28 to 2026-12-08 | ✅ pass |
+| Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 35.8% down from the top, 3.4 months from the start (2026-08-28) to the second bottom (2026-12-10) | ✅ pass |
+| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 14.4 weeks, 2026-08-28 to 2026-12-11 | ✅ pass |
 | Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume | ✅ pass |
 | Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 1 bottom(s) in the lowest quarter of the base (weeks to 2026-10-23), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
 | Faulty structure (§10) | A head and shoulders is a weaker pattern. | no head-and-shoulders bottom in the base | ✅ pass |
-| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 84 then 74 (first third = 100); -32.3% from the base's start to its end — falling throughout | ❌ **fail** |
-| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | the RS line fell 34.9% over 12 weeks (2026-09-18 → 2026-12-08) and has improved for 0 weeks since; still 34.9% under its high | ❌ **fail** |
-| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | six months to 2026-12-08: the stock -8.1%, the Nifty 500 +9.5% | ❌ **fail** |
-| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line -10.1% over the base's last 6 weeks | ❌ **fail** |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 84 then 74 (first third = 100); -30.4% from the base's start to its end — falling throughout | ❌ **fail** |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | the RS line fell 33.1% over 12 weeks (2026-09-18 → 2026-12-11) and has improved for 0 weeks since; still 33.1% under its high | ❌ **fail** |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | six months to 2026-12-11: the stock -6.1%, the Nifty 500 +9.6% | ❌ **fail** |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line -7.7% over the base's last 6 weeks | ❌ **fail** |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

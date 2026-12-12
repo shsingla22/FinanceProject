@@ -1,20 +1,20 @@
 # ONESOURCE — Onesource Specialty Pharma Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Double bottom: Breakout on 2026-07-29 over the pivot ₹1,740.00 on volume -27.4% vs normal; last close ₹1,448.50, -16.8% from the pivot.** Does not qualify — fails clear uptrend, vs market, base length, breakout volume, rs recovery.
+**Double bottom: Breakout on 2026-07-29 over the pivot ₹1,740.00 on volume -27.4% vs normal; last close ₹1,411.70, -18.9% from the pivot.** Does not qualify — fails clear uptrend, vs market, base length, breakout volume, rs recovery.
 
-**§11:** -16.8% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -18.9% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/ONESOURCE.png)
 
-**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock -11.0%, Nifty 500 +2.0%, Nifty Smallcap 250 +8.8%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock -16.3%, Nifty 500 +1.6%, Nifty Smallcap 250 +9.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2025-01-24 (1.9 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.60x the average day of the 10 weeks before them — lighter — week by week 0.38x → 0.52x → 1.22x (rising), while the price went -10.0%: **selling drying up — lighter volume as the price falls**.
+The last 3 weeks traded 0.63x the average day of the 10 weeks before them — lighter — week by week 0.38x → 0.52x → 0.94x (rising), while the price went -12.3%: **selling drying up — lighter volume as the price falls**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (554,580 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 213,274 | 0.38x | -4.4% |
 | 2026-12-04 | 5 | 288,266 | 0.52x | -5.9% |
-| 2026-12-08 (in progress) | 2 | 678,098 | 1.22x | +0.0% |
-| **The 3 weeks** | 11 | 331,875 | **0.60x** | **-10.0%** |
+| 2026-12-11 | 5 | 522,398 | 0.94x | -2.5% |
+| **The 3 weeks** | 14 | 350,458 | **0.63x** | **-12.3%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹1,448.50 | ₹1,917.80 | ₹1,057.00 | 24.5% | ₹1,505.26 | ₹1,584.64 | 551,449 |
+| ₹1,411.70 | ₹1,917.80 | ₹1,057.00 | 26.4% | ₹1,501.58 | ₹1,583.41 | 556,970 |
 
 ## The pattern: Double bottom
 
@@ -41,7 +41,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd bottom -1.7% | 2026-07-10 | ₹1,506.10 |
 | Pivot | 2026-07-03 | ₹1,740.00 |
 | Breakout | 2026-07-29 | ₹1,749.70 |
-| Last close | 2026-12-08 | ₹1,448.50 |
+| Last close | 2026-12-11 | ₹1,411.70 |
 
 ## The rules, one by one
 

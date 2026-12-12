@@ -12,7 +12,7 @@ Checks of the financials the skill reads, and of the scan's qualifiers, made apa
 | E6 share count | no jump in profit ÷ EPS across a split, bonus or listing left unrestated | ✅ pass — 0 open, 0 reviewed; 22 companies issued shares (info) |
 | E7 restatements | EPS restated for a split/bonus | 27 restatements (info) |
 | E9 qualifiers | the scan's qualifiers re-worked from the raw files | ✅ pass — 27 checked, 0 disagree |
-| E10 P/E and kind | each P/E re-worked from the price file and the quarters (±0.5%); cyclicals against the source's industries | ✅ pass — 1,127 P/Es and 1,254 kinds checked, 0 disagree |
+| E10 P/E and kind | each P/E re-worked from the price file and the quarters (±0.5%); cyclicals against the source's industries | ✅ pass — 1,126 P/Es and 1,254 kinds checked, 0 disagree |
 
 ## E1 — tables the source does not have
 

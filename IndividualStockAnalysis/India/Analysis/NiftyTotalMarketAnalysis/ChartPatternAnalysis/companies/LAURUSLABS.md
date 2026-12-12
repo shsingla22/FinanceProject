@@ -1,20 +1,20 @@
 # LAURUSLABS — Laurus Labs Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-06-23 over the pivot ₹1,457.00 on volume +94.9% vs normal; last close ₹2,750.00, +88.7% from the pivot.** Does not qualify — fails short advance, second length, market new lows, consolidation.
+**Base on top of base: Breakout on 2026-06-23 over the pivot ₹1,457.00 on volume +94.9% vs normal; last close ₹2,724.00, +87.0% from the pivot.** Does not qualify — fails short advance, second length, market new lows, consolidation.
 
-**§11 — the time to sell:** +88.7% above the pivot, its RS line at a 52-week high: "the time to sell is when the stock has advanced rapidly, is extended materially from its base and is showing high relative price strength".
+**§11 — the time to sell:** +87.0% above the pivot, its RS line at a 52-week high: "the time to sell is when the stock has advanced rapidly, is extended materially from its base and is showing high relative price strength".
 
 ![weekly chart with the general market](../charts/LAURUSLABS.png)
 
-**The market around it.** Its size segment is the Nifty 100. Over the last year: the stock +169.6%, Nifty 500 +2.0%, Nifty 100 +0.8%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty 100. Over the last year: the stock +165.5%, Nifty 500 +1.6%, Nifty 100 +0.4%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2016-12-19 (10.0 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.11x the average day of the 10 weeks before them — about the same — week by week 1.16x → 0.94x → 1.43x (mixed), while the price went +19.8%: **volume about the same as before**.
+The last 3 weeks traded 1.08x the average day of the 10 weeks before them — about the same — week by week 1.16x → 0.94x → 1.15x (mixed), while the price went +18.7%: **volume about the same as before**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (2,301,224 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 2,672,811 | 1.16x | +9.1% |
 | 2026-12-04 | 5 | 2,167,966 | 0.94x | +3.5% |
-| 2026-12-08 (in progress) | 2 | 3,294,014 | 1.43x | +6.1% |
-| **The 3 weeks** | 11 | 2,556,282 | **1.11x** | **+19.8%** |
+| 2026-12-11 | 5 | 2,654,587 | 1.15x | +5.1% |
+| **The 3 weeks** | 14 | 2,486,001 | **1.08x** | **+18.7%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹2,750.00 | ₹2,776.60 | ₹917.95 | 1.0% | ₹2,340.72 | ₹1,899.00 | 2,405,890 |
+| ₹2,724.00 | ₹2,776.60 | ₹917.95 | 1.9% | ₹2,338.12 | ₹1,898.14 | 2,439,503 |
 
 ## The pattern: Base on top of base
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd base low | 2026-06-16 | ₹1,342.90 |
 | Pivot | 2026-06-08 | ₹1,457.00 |
 | Breakout | 2026-06-23 | ₹1,481.00 |
-| Last close | 2026-12-08 | ₹2,750.00 |
+| Last close | 2026-12-11 | ₹2,724.00 |
 
 ## The rules, one by one
 
@@ -75,8 +75,8 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Base on top of base | 2026-04-16 | Breakout on 2026-05-04 over the pivot ₹1,144.85 on volume +180.2% vs normal; last close ₹2,750.00, +140.2% from the pivot (the same base also meets the flat base rules) | no | second length, market new lows, consolidation, rs in base |
-| Double bottom | 2026-01-07 | Breakout on 2026-04-15 over the pivot ₹1,103.55 on volume +1.3% vs normal; last close ₹2,750.00, +149.2% from the pivot | no | vs market, second bottom, breakout volume |
-| Base on top of base | 2025-11-17 | Breakout on 2025-12-19 over the pivot ₹1,040.20 on volume +41.6% vs normal; last close ₹2,750.00, +164.4% from the pivot | no | market new lows |
+| Base on top of base | 2026-04-16 | Breakout on 2026-05-04 over the pivot ₹1,144.85 on volume +180.2% vs normal; last close ₹2,724.00, +137.9% from the pivot (the same base also meets the flat base rules) | no | second length, market new lows, consolidation, rs in base |
+| Double bottom | 2026-01-07 | Breakout on 2026-04-15 over the pivot ₹1,103.55 on volume +1.3% vs normal; last close ₹2,724.00, +146.8% from the pivot | no | vs market, second bottom, breakout volume |
+| Base on top of base | 2025-11-17 | Breakout on 2025-12-19 over the pivot ₹1,040.20 on volume +41.6% vs normal; last close ₹2,724.00, +161.9% from the pivot | no | market new lows |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

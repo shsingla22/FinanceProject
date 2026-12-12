@@ -1,6 +1,6 @@
 # DCAL — DISHMAN CARBO AMCIS LTD
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
 
 **Chart:** no chart pattern formed or broke out in the last year.
 
@@ -8,7 +8,7 @@
 
 **Together:** no pattern in the last year; the latest quarter is not strong. Neither rising.
 
-**Rating: E 12** — earnings E 13, chart E 12 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+**Rating: E 13** — earnings E 13, chart E 13 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
 
 ![price, patterns and earnings on one time axis](../charts/DCAL.png)
 
@@ -36,19 +36,19 @@ Pass and fail above are the two skills' verdicts. The rating says how far the co
 | **Return on equity** (10%) — **6** | Return on equity | 1.6% (Mar 2026: profit ₹97 cr on average equity ₹6,254 cr) | 6 |
 | **Industry group** (5%) — **100** | Other strong companies in the industry | industry Pharmaceuticals: 36 other companies strong now — PPLPHARMA (turnaround), PANACEABIO (turnaround), SOLARA (turnaround), SHUKRAMED (+620.0%), ONESOURCE (+444.6%) | 100 |
 
-### Chart — E 12
+### Chart — E 13
 
 The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
 | **Pattern** (35%) — **0** | No pattern in the year | none formed or broke out | 0 |
-| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 57.2% below the 52-week high | 10 |
-| **Relative strength** (25%) — **0** | The RS line against the Nifty 500 over 26 weeks | -40.8% | 0 |
-|  | The RS line against its 52-week high | 56.0% below it | 0 |
-| **Volume** (20%) — **48** | The last 3 weeks against the 10 before | 2.32x, the price +1.7%: heavier volume with the price flat | 65 |
+| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 58.0% below the 52-week high | 10 |
+| **Relative strength** (25%) — **0** | The RS line against the Nifty 500 over 26 weeks | -41.8% | 0 |
+|  | The RS line against its 52-week high | 56.7% below it | 0 |
+| **Volume** (20%) — **56** | The last 3 weeks against the 10 before | 2.05x, the price -0.3%: heavier volume with the price flat | 65 |
 |  | Volume on up days against down days, 50 sessions | 0.47x | 0 |
-|  | Up weeks against down weeks on big volume, 13 weeks | 2 up, 1 down | 75 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 3 up, 1 down | 100 |
 
 ## The connections
 
@@ -73,7 +73,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is in a downtrend (below its falling 30-week average), 57.2% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -40.8%.
+**The price** is in a downtrend (below its falling 30-week average), 58.0% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -41.8%.
 
 **The earnings**: the latest quarter is not strong (EPS -202.4% on sales -22.4%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: -49.5% → -347.7% → -202.4% (two quarters of major deceleration).
 
@@ -81,17 +81,17 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,073). It ranks 1,073 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -50.3%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,073). It ranks 1,073 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -48.3%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2017-09-21 (9.2 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings).
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹117.49 | ₹274.30 | ₹102.30 | 57.2% | ₹137.59 | ₹166.61 |
+| ₹115.24 | ₹274.30 | ₹102.30 | 58.0% | ₹137.36 | ₹166.53 |
 
-**Volume.** The last 3 weeks traded 2.32x the average day of the 10 weeks before them — heavier — week by week 1.14x → 3.02x → 2.92x (mixed), while the price went +1.7%: **heavier volume with the price flat**. Normal volume (the average of the last 50 sessions) is 502,567 shares a day. The last 10 sessions averaged 2.42x the 50 before them — volume is rising. Over those 50 sessions the up days traded 0.47x the volume of the down days (more on the way down). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-11-13, 2026-12-04) against 1 such down week (2026-11-20) — accumulation.
+**Volume.** The last 3 weeks traded 2.05x the average day of the 10 weeks before them — heavier — week by week 1.14x → 3.02x → 1.81x (mixed), while the price went -0.3%: **heavier volume with the price flat**. Normal volume (the average of the last 50 sessions) is 518,287 shares a day. The last 10 sessions averaged 2.46x the 50 before them — volume is rising. Over those 50 sessions the up days traded 0.47x the volume of the down days (more on the way down). In the last 13 weeks: 3 up weeks on 1.5x+ the 10-week average volume (2026-11-13, 2026-12-04, 2026-12-11) against 1 such down week (2026-11-20) — accumulation.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹274.30 is 133.5% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 703,595 shares — 40% above today's normal volume of 502,567 (a major breakout: 200%+ above, 1,507,701+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹274.30 is 138.0% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 725,602 shares — 40% above today's normal volume of 518,287 (a major breakout: 200%+ above, 1,554,861+). The Nifty 500 is in an uptrend today.
 
 *The full pattern page: [ChartPatternAnalysis/companies/DCAL.md](../../ChartPatternAnalysis/companies/DCAL.md).*
 

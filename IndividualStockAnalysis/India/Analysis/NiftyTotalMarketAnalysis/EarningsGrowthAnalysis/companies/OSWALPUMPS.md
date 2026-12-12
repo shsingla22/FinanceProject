@@ -18,7 +18,7 @@
 
 **Annual growth slowing — a red flag:** EPS +186.4% a year from Mar 2023 to Mar 2025, then +17.0% in Mar 2026 — half the earlier rate or less, and under 25%.
 
-**P/E 9.3** — the close of 2026-12-08 (₹227.64) ÷ the EPS of the four quarters to Sep 2026 (₹24.35); under the 25–50 at which most of the biggest winners began; a year ago 15.9. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **A lower P/E that the earnings explain:** the earnings are decelerating, as at the document's Gillette and Coca-Cola — "so low P/E was justified". **The lowest P/E of its industry** (11 companies with one; their median 37.2): buying the lowest P/E of a group is "another wrong use of P/E … the difference is because of a reason".
+**P/E 9.2** — the close of 2026-12-11 (₹223.42) ÷ the EPS of the four quarters to Sep 2026 (₹24.35); under the 25–50 at which most of the biggest winners began; a year ago 16.9. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **A lower P/E that the earnings explain:** the earnings are decelerating, as at the document's Gillette and Coca-Cola — "so low P/E was justified". **The lowest P/E of its industry** (11 companies with one; their median 37.7): buying the lowest P/E of a group is "another wrong use of P/E … the difference is because of a reason".
 
 ## Quarterly results
 

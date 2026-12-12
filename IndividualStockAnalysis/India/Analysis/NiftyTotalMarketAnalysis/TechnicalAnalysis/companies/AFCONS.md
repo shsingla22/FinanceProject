@@ -1,6 +1,6 @@
 # AFCONS — Afcons Infrastructure Ltd.
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2024-11-08 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-11-08 → 2026-12-11*
 
 **Chart:** no chart pattern formed or broke out in the last year.
 
@@ -8,7 +8,7 @@
 
 **Together:** no pattern in the last year; the latest quarter is not strong. Neither rising.
 
-**Rating: E 24** — earnings D 26, chart E 22 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+**Rating: E 22** — earnings D 26, chart E 18 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
 
 ![price, patterns and earnings on one time axis](../charts/AFCONS.png)
 
@@ -36,19 +36,19 @@ Pass and fail above are the two skills' verdicts. The rating says how far the co
 | **Return on equity** (10%) — **18** | Return on equity | 4.7% (Mar 2026: profit ₹252 cr on average equity ₹5,356 cr) | 18 |
 | **Industry group** (5%) — **100** | Other strong companies in the industry | industry Civil Construction: 6 other companies strong now — WELENT (+221.9%), SIMPLEXINF (+169.4%), PSPPROJECT (+87.0%), CEIGALL (+56.8%), TECHNOE (+52.3%) | 100 |
 
-### Chart — E 22
+### Chart — E 18
 
 The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
 | **Pattern** (35%) — **0** | No pattern in the year | none formed or broke out | 0 |
-| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 44.9% below the 52-week high | 10 |
-| **Relative strength** (25%) — **0** | The RS line against the Nifty 500 over 26 weeks | -34.7% | 0 |
-|  | The RS line against its 52-week high | 42.6% below it | 0 |
-| **Volume** (20%) — **100** | The last 3 weeks against the 10 before | 6.47x, the price +4.5%: buying — heavier volume as the price rises | 100 |
-|  | Volume on up days against down days, 50 sessions | 2.69x | 100 |
-|  | Up weeks against down weeks on big volume, 13 weeks | 2 up, 0 down | 100 |
+| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 47.1% below the 52-week high | 10 |
+| **Relative strength** (25%) — **0** | The RS line against the Nifty 500 over 26 weeks | -38.1% | 0 |
+|  | The RS line against its 52-week high | 45.6% below it | 0 |
+| **Volume** (20%) — **78** | The last 3 weeks against the 10 before | 5.32x, the price -1.2%: heavier volume with the price flat | 65 |
+|  | Volume on up days against down days, 50 sessions | 2.48x | 100 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 2 up, 1 down | 75 |
 
 ## The connections
 
@@ -72,7 +72,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is in a downtrend (below its falling 30-week average), 44.9% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -34.7%.
+**The price** is in a downtrend (below its falling 30-week average), 47.1% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -38.1%.
 
 **The earnings**: the latest quarter is not strong (EPS -61.0% on sales -11.8%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: -179.5% → -77.8% → -61.0%.
 
@@ -80,17 +80,17 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -44.8%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -45.8%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2024-11-04 (2.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹228.71 | ₹415.40 | ₹203.60 | 44.9% | ₹223.96 | ₹268.02 |
+| ₹216.16 | ₹408.75 | ₹203.60 | 47.1% | ₹222.71 | ₹267.61 |
 
-**Volume.** The last 3 weeks traded 6.47x the average day of the 10 weeks before them — heavier — week by week 0.26x → 12.30x → 4.34x (mixed), while the price went +4.5%: **buying — heavier volume as the price rises**. Normal volume (the average of the last 50 sessions) is 2,893,036 shares a day. The last 10 sessions averaged 6.98x the 50 before them — volume is rising. Over those 50 sessions the up days traded 2.69x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-09-18, 2026-12-04) against 0 such down weeks — accumulation.
+**Volume.** The last 3 weeks traded 5.32x the average day of the 10 weeks before them — heavier — week by week 0.26x → 12.30x → 2.38x (mixed), while the price went -1.2%: **heavier volume with the price flat**. Normal volume (the average of the last 50 sessions) is 2,960,406 shares a day. The last 10 sessions averaged 11.86x the 50 before them — volume is rising. Over those 50 sessions the up days traded 2.48x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-09-18, 2026-12-04) against 1 such down week (2026-12-11) — accumulation.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹415.40 is 81.6% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 4,050,252 shares — 40% above today's normal volume of 2,893,036 (a major breakout: 200%+ above, 8,679,108+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹408.75 is 89.1% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 4,144,569 shares — 40% above today's normal volume of 2,960,406 (a major breakout: 200%+ above, 8,881,218+). The Nifty 500 is in an uptrend today.
 
 *The full pattern page: [ChartPatternAnalysis/companies/AFCONS.md](../../ChartPatternAnalysis/companies/AFCONS.md).*
 
@@ -104,7 +104,7 @@ Industry: Civil Construction (Construction).
 
 **Annual growth against its earlier rate:** EPS +4.8% a year from Mar 2023 to Mar 2025, then -48.3% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 59.8** — the close of 2026-12-08 (₹228.71) ÷ the EPS of the four quarters to Sep 2026 (₹3.82 with exceptional items taken out; ₹2.19 as reported); above the 25–50 at which most of the biggest winners began; a year ago 28.4. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 56.5** — the close of 2026-12-11 (₹216.16) ÷ the EPS of the four quarters to Sep 2026 (₹3.82 with exceptional items taken out; ₹2.19 as reported); above the 25–50 at which most of the biggest winners began; a year ago 29.3. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 

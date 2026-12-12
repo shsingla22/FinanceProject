@@ -1,6 +1,6 @@
 # SAATVIKGL — Saatvik Green Energy Ltd.
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2025-09-26 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2025-09-26 → 2026-12-11*
 
 **Chart:** no chart pattern formed or broke out in the last year.
 
@@ -43,11 +43,11 @@ The pattern stays pass or fail; its part of the rating is the share of its core 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
 | **Pattern** (35%) — **0** | No pattern in the year | none formed or broke out | 0 |
-| **Price trend** (20%) — **55** | Against the 30-week average, and the 52-week high | sideways; 12.3% below the 52-week high | 55 |
-| **Relative strength** (25%) — **33** | The RS line against the Nifty 500 over 26 weeks | -13.9% | 22 |
-|  | The RS line against its 52-week high | 13.9% below it | 48 |
-| **Volume** (20%) — **96** | The last 3 weeks against the 10 before | 1.76x, the price +26.2%: buying — heavier volume as the price rises | 100 |
-|  | Volume on up days against down days, 50 sessions | 1.74x | 87 |
+| **Price trend** (20%) — **53** | Against the 30-week average, and the 52-week high | sideways; 13.9% below the 52-week high | 53 |
+| **Relative strength** (25%) — **29** | The RS line against the Nifty 500 over 26 weeks | -15.3% | 19 |
+|  | The RS line against its 52-week high | 15.3% below it | 42 |
+| **Volume** (20%) — **100** | The last 3 weeks against the 10 before | 1.55x, the price +23.9%: buying — heavier volume as the price rises | 100 |
+|  | Volume on up days against down days, 50 sessions | 2.09x | 100 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 2 up, 0 down | 100 |
 
 ## The connections
@@ -69,7 +69,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is moving sideways (neither above a rising 30-week average nor below a falling one), 12.3% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -13.9%.
+**The price** is moving sideways (neither above a rising 30-week average nor below a falling one), 13.9% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -15.3%.
 
 **The earnings**: the latest quarter is not strong (EPS -74.5% on sales +17.6%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: -43.6% → -95.9% → -74.5% (two quarters of major deceleration).
 
@@ -77,17 +77,17 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** It ranks 800 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +9.8%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** It ranks 800 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +13.9%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2025-09-26 (1.2 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹328.00 on 2026-03-09, with the Nifty 500 in a correction, and is +34.4% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2025-09-26 (1.2 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹328.00 on 2026-03-09, with the Nifty 500 in a correction, and is +31.9% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹440.80 | ₹502.80 | ₹328.00 | 12.3% | ₹380.53 | ₹418.62 |
+| ₹432.70 | ₹502.80 | ₹328.00 | 13.9% | ₹379.72 | ₹418.35 |
 
-**Volume.** The last 3 weeks traded 1.76x the average day of the 10 weeks before them — heavier — week by week 1.26x → 0.85x → 5.04x (mixed), while the price went +26.2%: **buying — heavier volume as the price rises**. Normal volume (the average of the last 50 sessions) is 82,094 shares a day. The last 10 sessions averaged 1.89x the 50 before them — volume is rising. Over those 50 sessions the up days traded 1.74x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-09-18, 2026-12-08) against 0 such down weeks — accumulation.
+**Volume.** The last 3 weeks traded 1.55x the average day of the 10 weeks before them — heavier — week by week 1.26x → 0.85x → 2.49x (mixed), while the price went +23.9%: **buying — heavier volume as the price rises**. Normal volume (the average of the last 50 sessions) is 79,201 shares a day. The last 10 sessions averaged 1.64x the 50 before them — volume is rising. Over those 50 sessions the up days traded 2.09x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-09-18, 2026-12-11) against 0 such down weeks — accumulation.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹502.80 is 14.1% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 114,932 shares — 40% above today's normal volume of 82,094 (a major breakout: 200%+ above, 246,282+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹502.80 is 16.2% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 110,882 shares — 40% above today's normal volume of 79,201 (a major breakout: 200%+ above, 237,603+). The Nifty 500 is in an uptrend today.
 
 *The full pattern page: [ChartPatternAnalysis/companies/SAATVIKGL.md](../../ChartPatternAnalysis/companies/SAATVIKGL.md).*
 
@@ -103,7 +103,7 @@ Industry: Other Electrical Equipment (Electrical Equipment).
 
 **Annual growth against its earlier rate:** EPS +579.3% a year from Mar 2023 to Mar 2025, then +45.0% in Mar 2026.
 
-**P/E 29.8** — the close of 2026-12-08 (₹440.80) ÷ the EPS of the four quarters to Sep 2026 (₹14.82 with exceptional items taken out; ₹14.50 as reported); in the range at which most of the biggest winners began; a year ago 12.4. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 29.2** — the close of 2026-12-11 (₹432.70) ÷ the EPS of the four quarters to Sep 2026 (₹14.82 with exceptional items taken out; ₹14.50 as reported); in the range at which most of the biggest winners began; a year ago 12.8. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 

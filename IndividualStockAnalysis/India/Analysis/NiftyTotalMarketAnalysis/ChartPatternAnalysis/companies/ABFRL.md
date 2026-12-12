@@ -1,20 +1,20 @@
 # ABFRL — Aditya Birla Fashion and Retail Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Cup with handle: Breakout on 2026-05-07 over the pivot ₹66.60 on volume +107.3% vs normal; last close ₹38.12, -42.8% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, base length, upper half, above 10wk, rs recovery, rs outperform.
+**Cup with handle: Breakout on 2026-05-07 over the pivot ₹66.60 on volume +107.3% vs normal; last close ₹36.33, -45.5% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, base length, upper half, above 10wk, rs recovery, rs outperform.
 
-**§11:** -42.8% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -45.5% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/ABFRL.png)
 
-**The market around it.** It ranks 764 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -50.5%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** It ranks 764 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -53.1%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2013-07-17 (13.4 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.96x the average day of the 10 weeks before them — heavier — week by week 3.21x → 1.54x → 0.50x (falling), while the price went +1.0%: **heavier volume with the price flat**.
+The last 3 weeks traded 1.69x the average day of the 10 weeks before them — heavier — week by week 3.21x → 1.54x → 0.64x (falling), while the price went -3.8%: **selling — heavier volume as the price falls**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (4,970,050 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 15,945,373 | 3.21x | +1.6% |
 | 2026-12-04 | 5 | 7,645,452 | 1.54x | +0.0% |
-| 2026-12-08 (in progress) | 2 | 2,466,226 | 0.50x | -0.7% |
-| **The 3 weeks** | 11 | 9,721,928 | **1.96x** | **+1.0%** |
+| 2026-12-11 | 5 | 3,170,194 | 0.64x | -5.3% |
+| **The 3 weeks** | 14 | 8,418,552 | **1.69x** | **-3.8%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹38.12 | ₹79.46 | ₹35.80 | 52.0% | ₹39.88 | ₹51.39 | 6,064,234 |
+| ₹36.33 | ₹79.46 | ₹35.80 | 54.3% | ₹39.70 | ₹51.33 | 5,840,851 |
 
 ## The pattern: Cup with handle
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | cup low −29% ₹53.51 | 2026-03-30 | ₹53.51 |
 | Pivot | 2026-04-20 | ₹66.60 |
 | Breakout | 2026-05-07 | ₹67.79 |
-| Last close | 2026-12-08 | ₹38.12 |
+| Last close | 2026-12-11 | ₹36.33 |
 
 ## The rules, one by one
 

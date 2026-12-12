@@ -1,20 +1,20 @@
 # MAXHEALTH — Max Healthcare Institute Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Double bottom: Breakout on 2026-06-25 over the pivot ₹1,111.00 on volume +116.9% vs normal; last close ₹1,072.20, -3.5% from the pivot (another base of the same kind, from 2025-11-24, broke out the same day).** Does not qualify — fails clear uptrend, prior uptrend, second bottom, rs recovery.
+**Double bottom: Breakout on 2026-06-25 over the pivot ₹1,111.00 on volume +116.9% vs normal; last close ₹1,081.90, -2.6% from the pivot (another base of the same kind, from 2025-11-24, broke out the same day).** Does not qualify — fails clear uptrend, prior uptrend, second bottom, rs recovery.
 
-**§11:** -3.5% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -2.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/MAXHEALTH.png)
 
-**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -4.1%, Nifty 500 +2.0%, Nifty Midcap 150 +2.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -1.4%, Nifty 500 +1.6%, Nifty Midcap 150 +2.7%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2020-08-21 (6.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹797.00 on 2026-10-22, with the Nifty 500 in a correction, and is +34.5% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2020-08-21 (6.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹797.00 on 2026-10-22, with the Nifty 500 in a correction, and is +35.8% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.78x the average day of the 10 weeks before them — about the same — week by week 0.97x → 0.78x → 0.38x (falling), while the price went -0.8%: **volume about the same as before**.
+The last 3 weeks traded 0.68x the average day of the 10 weeks before them — lighter — week by week 0.97x → 0.78x → 0.35x (falling), while the price went +0.1%: **quiet — lighter volume with the price flat**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (4,136,854 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 4,005,747 | 0.97x | -0.9% |
 | 2026-12-04 | 5 | 3,230,489 | 0.78x | +1.5% |
-| 2026-12-08 (in progress) | 2 | 1,576,072 | 0.38x | -1.4% |
-| **The 3 weeks** | 11 | 3,211,598 | **0.78x** | **-0.8%** |
+| 2026-12-11 | 5 | 1,467,534 | 0.35x | -0.5% |
+| **The 3 weeks** | 14 | 2,822,364 | **0.68x** | **+0.1%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹1,072.20 | ₹1,167.90 | ₹797.00 | 8.2% | ₹959.02 | ₹1,014.54 | 4,313,053 |
+| ₹1,081.90 | ₹1,167.90 | ₹797.00 | 7.4% | ₹959.99 | ₹1,014.86 | 4,247,717 |
 
 ## The pattern: Double bottom
 
@@ -41,7 +41,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd bottom +1.9% | 2026-06-02 | ₹919.80 |
 | Pivot | 2026-05-21 | ₹1,111.00 |
 | Breakout | 2026-06-25 | ₹1,123.35 |
-| Last close | 2026-12-08 | ₹1,072.20 |
+| Last close | 2026-12-11 | ₹1,081.90 |
 
 ## The rules, one by one
 
@@ -76,8 +76,8 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Flat base | 2026-02-26 | Breakout on 2026-06-25 over the pivot ₹1,112.55 on volume +116.9% vs normal; last close ₹1,072.20, -3.6% from the pivot | no | clear uptrend, prior uptrend, flat depth, rs recovery |
-| Base on top of base | 2026-05-21 | Breakout on 2026-06-25 over the pivot ₹1,111.00 on volume +116.9% vs normal; last close ₹1,072.20, -3.5% from the pivot | no | clear uptrend, prior uptrend, on top, market new lows, consolidation, rs recovery |
-| Cup with handle | 2026-02-26 | Breakout on 2026-05-11 over the pivot ₹1,029.10 on volume -0.4% vs normal; last close ₹1,072.20, +4.2% from the pivot | no | clear uptrend, prior uptrend, rounded, base length, shakeout, upper half, above 10wk, no wedge, breakout volume, rs in base, rs recovery, rs outperform |
+| Flat base | 2026-02-26 | Breakout on 2026-06-25 over the pivot ₹1,112.55 on volume +116.9% vs normal; last close ₹1,081.90, -2.8% from the pivot | no | clear uptrend, prior uptrend, flat depth, rs recovery |
+| Base on top of base | 2026-05-21 | Breakout on 2026-06-25 over the pivot ₹1,111.00 on volume +116.9% vs normal; last close ₹1,081.90, -2.6% from the pivot | no | clear uptrend, prior uptrend, on top, market new lows, consolidation, rs recovery |
+| Cup with handle | 2026-02-26 | Breakout on 2026-05-11 over the pivot ₹1,029.10 on volume -0.4% vs normal; last close ₹1,081.90, +5.1% from the pivot | no | clear uptrend, prior uptrend, rounded, base length, shakeout, upper half, above 10wk, no wedge, breakout volume, rs in base, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

@@ -16,7 +16,7 @@
 
 **Annual growth against its earlier rate:** EPS -7.0% a year from Mar 2023 to Mar 2025, then -74.4% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 263.9** — the close of 2026-12-08 (₹1,407.00) ÷ the EPS of the four quarters to Sep 2026 (₹5.33 with exceptional items taken out; ₹5.39 as reported); above the 60–115 the winners' P/Es expanded to; a year ago 356.3. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 258.1** — the close of 2026-12-11 (₹1,376.20) ÷ the EPS of the four quarters to Sep 2026 (₹5.33 with exceptional items taken out; ₹5.39 as reported); above the 60–115 the winners' P/Es expanded to; a year ago 358.1. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ## Quarterly results
 

@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-08",
- "run_at": "2026-12-12T05:49:33",
- "checked_at": "2026-12-12T05:49:41",
+ "as_of": "2026-12-11",
+ "run_at": "2026-12-12T06:33:52",
+ "checked_at": "2026-12-12T06:34:01",
  "t1": {
   "companies": 1254,
   "records": 1254,
@@ -10,7 +10,7 @@
   "not_in_universe": []
  },
  "t2": {
-  "patterns": 7094,
+  "patterns": 7202,
   "companies": 1254,
   "diffs": []
  },
@@ -52,7 +52,7 @@
   "routes_agree": 9142
  },
  "t5": {
-  "patterns": 7094,
+  "patterns": 7202,
   "bad": []
  },
  "t6": {
@@ -69,27 +69,27 @@
   "bad": []
  },
  "t9": {
-  "breaking_out": 324,
+  "breaking_out": 334,
   "qualify": 27,
   "one_short": 77,
   "volumes": 1254,
   "bad": []
  },
  "t10": {
-  "patterns": 7094,
+  "patterns": 7202,
   "since_low": 1109,
   "bad": []
  },
  "t11": {
   "rated": 1254,
   "grades": {
-   "A+": 24,
-   "A": 104,
-   "B+": 139,
-   "B": 217,
-   "C": 399,
+   "A+": 23,
+   "A": 97,
+   "B+": 144,
+   "B": 210,
+   "C": 413,
    "D": 303,
-   "E": 68
+   "E": 64
   },
   "bad": []
  }

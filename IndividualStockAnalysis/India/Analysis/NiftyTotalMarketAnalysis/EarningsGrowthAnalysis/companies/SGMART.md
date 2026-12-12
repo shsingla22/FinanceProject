@@ -18,7 +18,7 @@ EPS restated by the skill: annual EPS before the listing on 2025-09-12 put on th
 
 **Annual growth against its earlier rate:** only 3 consecutive year(s) of EPS on file.
 
-**P/E 66.5** — the close of 2026-12-08 (₹800.65) ÷ the EPS of the four quarters to Sep 2026 (₹12.04); in the range the winners' P/Es expanded to; a year ago 33.4. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 66.5** — the close of 2026-12-11 (₹801.15) ÷ the EPS of the four quarters to Sep 2026 (₹12.04); in the range the winners' P/Es expanded to; a year ago 32.8. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ## Quarterly results
 

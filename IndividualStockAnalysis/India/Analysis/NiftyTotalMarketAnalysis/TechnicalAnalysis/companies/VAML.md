@@ -1,6 +1,6 @@
 # VAML — VEDANTA ALUMINIUM METAL L
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2026-06-19 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2026-06-19 → 2026-12-11*
 
 **Chart:** no chart pattern formed or broke out in the last year.
 
@@ -8,7 +8,7 @@
 
 **Together:** no pattern in the last year; the earnings are one core rule short of qualifying. Too little history to compare.
 
-**Rating: C 40** — earnings B 64, chart E 16 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+**Rating: D 39** — earnings B 64, chart E 13 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
 
 ![price, patterns and earnings on one time axis](../charts/VAML.png)
 
@@ -36,18 +36,18 @@ Pass and fail above are the two skills' verdicts. The rating says how far the co
 | **Return on equity** (10%) — **0** | Return on equity | Mar 2026: equity negative (₹-0 cr on average) — no return on equity to speak of | 0 |
 | **Industry group** (5%) — **88** | Other strong companies in the industry | industry Aluminium: 2 other companies strong now — HINDALCO (+58.9%), NATIONALUM (+28.2%) | 88 |
 
-### Chart — E 16
+### Chart — E 13
 
 The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
 | **Pattern** (35%) — **0** | No pattern in the year | none formed or broke out | 0 |
-| **Price trend** (20%) — not rated | Against the 30-week average, and the 52-week high | too little history; 25.1% below the 52-week high | — |
+| **Price trend** (20%) — not rated | Against the 30-week average, and the 52-week high | too little history; 30.7% below the 52-week high | — |
 | **Relative strength** (25%) — not rated | The RS line against the Nifty 500 over 26 weeks | — | — |
 |  | The RS line against its 52-week high | — | — |
-| **Volume** (20%) — **44** | The last 3 weeks against the 10 before | 1.03x, the price +10.1%: volume about the same as before | 50 |
-|  | Volume on up days against down days, 50 sessions | 1.12x | 56 |
+| **Volume** (20%) — **35** | The last 3 weeks against the 10 before | 1.01x, the price +1.8%: volume about the same as before | 50 |
+|  | Volume on up days against down days, 50 sessions | 0.76x | 26 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 1 down | 25 |
 
 ## The connections
@@ -65,7 +65,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is too newly listed for a 30-week average, 25.1% below its 52-week high.
+**The price** is too newly listed for a 30-week average, 30.7% below its 52-week high.
 
 **The earnings**: the latest quarter is strong (EPS +117.8% on sales +40.0%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: +216.1% → +117.8%.
 
@@ -73,17 +73,17 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 54). Its size segment is the Nifty 100. Over the last year: the stock -18.9%, Nifty 500 +6.1%, Nifty 100 +7.7%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 54). Its size segment is the Nifty 100. Over the last year: the stock -25.0%, Nifty 500 +5.8%, Nifty 100 +7.6%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2026-06-15 (0.5 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹402.35 | ₹537.00 | ₹334.00 | 25.1% | ₹374.90 | — |
+| ₹371.95 | ₹537.00 | ₹334.00 | 30.7% | ₹371.86 | — |
 
-**Volume.** The last 3 weeks traded 1.03x the average day of the 10 weeks before them — about the same — week by week 0.94x → 1.23x → 0.70x (mixed), while the price went +10.1%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 8,046,231 shares a day. The last 10 sessions averaged 1.05x the 50 before them — about the same. Over those 50 sessions the up days traded 1.12x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 1 such down week (2026-10-01) — distribution.
+**Volume.** The last 3 weeks traded 1.01x the average day of the 10 weeks before them — about the same — week by week 0.94x → 1.23x → 0.84x (mixed), while the price went +1.8%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 7,162,789 shares a day. The last 10 sessions averaged 1.04x the 50 before them — about the same. Over those 50 sessions the up days traded 0.76x the volume of the down days (more on the way down). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 1 such down week (2026-10-01) — distribution.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹537.00 is 33.5% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 11,264,724 shares — 40% above today's normal volume of 8,046,231 (a major breakout: 200%+ above, 24,138,693+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹537.00 is 44.4% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 10,027,905 shares — 40% above today's normal volume of 7,162,789 (a major breakout: 200%+ above, 21,488,367+). The Nifty 500 is in an uptrend today.
 
 *The full pattern page: [ChartPatternAnalysis/companies/VAML.md](../../ChartPatternAnalysis/companies/VAML.md).*
 

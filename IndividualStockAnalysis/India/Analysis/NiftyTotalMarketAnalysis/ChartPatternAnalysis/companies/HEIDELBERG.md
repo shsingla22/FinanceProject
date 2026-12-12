@@ -1,20 +1,20 @@
 # HEIDELBERG — HEIDELBERGCEMENT (I) LTD
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Cup with handle: Breakout on 2026-07-03 over the pivot ₹156.00 on volume +1.9% vs normal; last close ₹116.89, -25.1% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, vs market, rounded, base length, shakeout, upper half, above 10wk, no wedge, breakout volume, rs recovery, rs outperform.
+**Cup with handle: Breakout on 2026-07-03 over the pivot ₹156.00 on volume +1.9% vs normal; last close ₹116.02, -25.6% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, vs market, rounded, base length, shakeout, upper half, above 10wk, no wedge, breakout volume, rs recovery, rs outperform.
 
-**§11:** -25.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -25.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/HEIDELBERG.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,012). It ranks 1,012 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -35.5%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,012). It ranks 1,012 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -34.2%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 1995-03-15 (31.7 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.72x the average day of the 10 weeks before them — heavier — week by week 1.69x → 2.21x → 0.54x (mixed), while the price went -1.5%: **heavier volume with the price flat**.
+The last 3 weeks traded 1.47x the average day of the 10 weeks before them — heavier — week by week 1.69x → 2.21x → 0.56x (mixed), while the price went -2.2%: **selling — heavier volume as the price falls**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (182,784 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 308,709 | 1.69x | +0.3% |
 | 2026-12-04 | 5 | 404,087 | 2.21x | -1.2% |
-| 2026-12-08 (in progress) | 2 | 99,460 | 0.54x | -0.6% |
-| **The 3 weeks** | 11 | 314,018 | **1.72x** | **-1.5%** |
+| 2026-12-11 | 5 | 102,776 | 0.56x | -1.3% |
+| **The 3 weeks** | 14 | 269,225 | **1.47x** | **-2.2%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹116.89 | ₹183.45 | ₹114.03 | 36.3% | ₹120.42 | ₹142.17 | 212,891 |
+| ₹116.02 | ₹180.98 | ₹114.03 | 35.9% | ₹120.34 | ₹142.14 | 201,631 |
 
 ## The pattern: Cup with handle
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | cup low −13% ₹145.10 | 2026-06-11 | ₹145.10 |
 | Pivot | 2026-06-25 | ₹156.00 |
 | Breakout | 2026-07-03 | ₹156.32 |
-| Last close | 2026-12-08 | ₹116.89 |
+| Last close | 2026-12-11 | ₹116.02 |
 
 ## The rules, one by one
 
@@ -81,6 +81,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Cup with handle | 2026-02-06 | Breakout on 2026-05-05 over the pivot ₹161.50 on volume +33.2% vs normal; last close ₹116.89, -27.6% from the pivot — since fallen below the base's last low | no | clear uptrend, prior uptrend, rounded, shakeout, upper half, breakout volume, rs recovery, rs outperform |
+| Cup with handle | 2026-02-06 | Breakout on 2026-05-05 over the pivot ₹161.50 on volume +33.2% vs normal; last close ₹116.02, -28.2% from the pivot — since fallen below the base's last low | no | clear uptrend, prior uptrend, rounded, shakeout, upper half, breakout volume, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

@@ -1,6 +1,6 @@
 # UTLSOLAR — Fujiyama Power Systems Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
 **Base on top of base: Breakout on 2026-08-17 over the pivot ₹432.05 on volume +200.9% vs normal; last close ₹303.25, -29.8% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules).** Does not qualify — fails short advance, market new lows.
 
@@ -8,13 +8,13 @@
 
 ![weekly chart with the general market](../charts/UTLSOLAR.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock +49.8%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock +48.4%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2025-11-20 (1.0 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
+**Listed on NSE** on 2025-11-20 (1.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 2.69x the average day of the 10 weeks before them — heavier — week by week 2.93x → 2.97x → 1.51x (mixed), while the price went +1.6%: **heavier volume with the price flat**.
+The last 3 weeks traded 2.26x the average day of the 10 weeks before them — heavier — week by week 2.93x → 2.97x → 1.01x (mixed), while the price went +1.6%: **heavier volume with the price flat**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (289,585 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 847,134 | 2.93x | -5.3% |
 | 2026-12-04 | 5 | 860,837 | 2.97x | +15.4% |
-| 2026-12-08 (in progress) | 2 | 435,876 | 1.51x | -7.1% |
-| **The 3 weeks** | 11 | 778,588 | **2.69x** | **+1.6%** |
+| 2026-12-11 | 5 | 292,866 | 1.01x | -7.1% |
+| **The 3 weeks** | 14 | 654,075 | **2.26x** | **+1.6%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹303.25 | ₹494.25 | ₹172.00 | 38.6% | ₹344.82 | ₹367.10 | 401,766 |
+| ₹303.25 | ₹494.25 | ₹172.00 | 38.6% | ₹344.82 | ₹367.10 | 393,962 |
 
 ## The pattern: Base on top of base
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd base low | 2026-07-17 | ₹353.50 |
 | Pivot | 2026-08-14 | ₹432.05 |
 | Breakout | 2026-08-17 | ₹464.40 |
-| Last close | 2026-12-08 | ₹303.25 |
+| Last close | 2026-12-11 | ₹303.25 |
 
 ## The rules, one by one
 

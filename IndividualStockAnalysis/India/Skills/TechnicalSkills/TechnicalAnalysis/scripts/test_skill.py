@@ -1160,7 +1160,8 @@ def test_the_earnings_rating_on_a_turnaround_a_loss_and_rules_not_judged():
     assert it(bank["quality"], 1) is None and bank["quality"]["score"] == pytest.approx((0.30 * 60 + 0.25 * 70) / 0.55)
     assert it(s(erec(no_dilution=("FAIL", 0.15)))["quality"], 3) == pytest.approx(30.0)
     assert it(s(erec(margin_steady=("FAIL", -0.03)))["quality"], 1) == pytest.approx(30.0)
-    for flags, want in (({}, 65), ({"accelerating": True}, 85), ({"hold": True, "accelerating": True}, 100), ({"one_quarter_decel": True, "accelerating": True}, 35)):
+    for flags, want in (({}, 65), ({"accelerating": True}, 85), ({"hold": True, "accelerating": True}, 100), ({"one_quarter_decel": True, "accelerating": True}, 35),
+                        ({"one_quarter_decel": True, "hold": True}, 35)):
         assert it(s(erec(**flags))["trend"], 1) == want
     assert it(s(erec(decelerating=("FAIL", None), hold=True))["trend"], 1) == 0 and it(s(erec(decelerating=("n/a", None)))["trend"], 1) is None
     assert it(s(erec(), (True, False, True))["trend"], 0) == pytest.approx(200 / 3) and it(s(erec(), ())["trend"], 0) is None
@@ -1243,6 +1244,8 @@ def test_the_run_rates_every_company_and_the_evaluation_adds_the_ratings_up(run)
         assert V.rating_faults(r) == [], s
         assert r["recent_volume"] is not None and len(r["recent_volume"]["weeks"]) == 3 and r["rs_below_high"] is not None
     assert run.recs["APOLLOHOSP"]["rating"]["earnings"]["score"] > 70                                    # its earnings qualify
+    years = next(i for p in run.recs["APOLLOHOSP"]["rating"]["earnings"]["parts"] for i in p["items"] if i["name"].startswith("EPS higher in each"))
+    assert years["score"] == 100 and years["measured"] == "3 of 3 years"                                # EPS up in each of its last 3 years
     page = (run.out / "companies" / "APOLLOHOSP.md").read_text()
     assert "**Rating: " in page and "## The rating, part by part" in page and "### Earnings — " in page and "### Chart — " in page
     recs = sorted(run.recs.values(), key=lambda r: r["symbol"])
@@ -1250,16 +1253,44 @@ def test_the_run_rates_every_company_and_the_evaluation_adds_the_ratings_up(run)
                                 "dated": ST.dated(recs)}, "companies": recs})
     assert "### 1.1 Ratings" in md and "### 1.2 The highest rated — the first 3 of 3" in md and "Rating (overall · earnings · chart)" in md
     assert V.t11_ratings(run.recs, md)["bad"] == [] and V.t11_ratings(run.recs, md)["rated"] == 3
-    for tamper in (lambda r: r["rating"]["overall"].update(score=r["rating"]["overall"]["score"] + 1),
-                   lambda r: r["rating"]["earnings"].update(score=r["rating"]["earnings"]["score"] + 1),
-                   lambda r: r["rating"]["chart"]["parts"][0].update(score=r["rating"]["chart"]["parts"][0]["score"] / 2 + 1),
-                   lambda r: r["rating"]["earnings"].update(grade="E"),
-                   lambda r: r["rating"]["earnings"]["parts"][0]["items"][2].update(score=10.0),          # the sales score
-                   lambda r: r["rating"]["earnings"]["parts"][4]["items"][0].update(score=10.0),          # return on equity
-                   lambda r: r["rating"]["chart"]["parts"][2]["items"][0].update(score=99.0),             # relative strength
-                   lambda r: r["rating"]["chart"]["parts"][3]["items"][0].update(score=33.0)):            # the last 3 weeks' volume
-        bad = copy.deepcopy(run.recs)
-        tamper(bad["APOLLOHOSP"])
-        assert V.rating_faults(bad["APOLLOHOSP"]), tamper
+    def resum(x, level):
+        """After a change, add the rating up again from the level changed, so that only the check on that level can speak."""
+        mean = lambda xs: sum(w * v for w, v in xs) / sum(w for w, _ in xs)                               # noqa: E731
+        for k in ("earnings", "chart"):
+            if level == "items":
+                for p in x[k]["parts"]:
+                    p["score"] = mean([(i["weight"], i["score"]) for i in p["items"] if i["score"] is not None])
+            if level in ("items", "parts"):
+                x[k]["score"] = mean([(p["weight"], p["score"]) for p in x[k]["parts"] if p["score"] is not None])
+            x[k]["grade"] = RT.grade(x[k]["score"])
+        x["overall"] = RT.overall(x["earnings"], x["chart"])
+
+    def faults(change, level):
+        bad = copy.deepcopy(run.recs["APOLLOHOSP"])
+        change(bad["rating"])
+        if level:
+            resum(bad["rating"], level)
+        return " | ".join(V.rating_faults(bad))
+    E, C = (lambda x, p, i: x["earnings"]["parts"][p]["items"][i]), (lambda x, p, i: x["chart"]["parts"][p]["items"][i])   # noqa: E731
+    assert "EPS growth" in faults(lambda x: E(x, 0, 0).update(score=10.0), "items")
+    assert "sales growth" in faults(lambda x: E(x, 0, 2).update(score=10.0), "items")
+    assert "3-year EPS growth" in faults(lambda x: E(x, 3, 1).update(score=10.0), "items")
+    assert "return on equity" in faults(lambda x: E(x, 4, 0).update(score=10.0), "items")
+    assert "the pattern scored" in faults(lambda x: C(x, 0, 0).update(score=1.0), "items")
+    assert "relative strength" in faults(lambda x: C(x, 2, 0).update(score=99.9), "items")
+    assert "the last 3 weeks' volume" in faults(lambda x: C(x, 3, 0).update(score=33.0), "items")
+    assert "from its measures" in faults(lambda x: x["earnings"]["parts"][1].update(score=x["earnings"]["parts"][1]["score"] - 5), "parts")
+    assert "from its parts" in faults(lambda x: x["chart"].update(score=x["chart"]["score"] - 5), "totals")
+    assert "is not the average" in faults(lambda x: x["overall"].update(score=x["overall"]["score"] + 1), None)
+    assert "grade E" in faults(lambda x: x["earnings"].update(grade="E"), None)
+    assert "outside 0–100" in faults(lambda x: E(x, 0, 0).update(score=130.0), "items")
     wrong = md.replace("### 1.1 Ratings", "### 1.1 Ratings\n\n| A+ | 99 | 0 | 0 | 0 | 0 |", 1)
     assert any("count of grade A+" in x for x in V.t11_ratings(run.recs, wrong)["bad"])
+
+
+def test_the_rs_line_against_its_own_52_week_high():
+    old_high = np.array([3.0] + [1.0] * 60 + [2.0] + [1.5] * 20)            # a higher high more than 52 weeks back does not count
+    assert CN.rs_below_high(old_high) == pytest.approx(1 - 1.5 / 2.0)
+    assert CN.rs_below_high(np.array([1.0] * 30 + [2.0] + [1.0] * 30 + [1.5])) == pytest.approx(0.25)   # a high 31 weeks back does
+    assert CN.rs_below_high(np.array([1.0, 2.0, 3.0])) == 0.0
+    assert CN.rs_below_high(None) is None and CN.rs_below_high(np.array([1.0, float("nan")])) is None

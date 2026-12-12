@@ -1,20 +1,20 @@
 # MACPOWER — MACPOWER CNC MACHINES LTD
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-09-18 over the pivot ₹2,050.00 on volume +379.2% vs normal; last close ₹2,597.60, +26.7% from the pivot.** Does not qualify — fails flat length, flat depth, consolidation.
+**Flat base: Breakout on 2026-09-18 over the pivot ₹2,050.00 on volume +379.2% vs normal; last close ₹2,504.30, +22.2% from the pivot.** Does not qualify — fails flat length, flat depth, consolidation.
 
-**§11 — the time to sell:** +26.7% above the pivot, its RS line at a 52-week high: "the time to sell is when the stock has advanced rapidly, is extended materially from its base and is showing high relative price strength".
+**§11 — the time to sell:** +22.2% above the pivot, its RS line at a 52-week high: "the time to sell is when the stock has advanced rapidly, is extended materially from its base and is showing high relative price strength".
 
 ![weekly chart with the general market](../charts/MACPOWER.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,166). It ranks 1,166 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +158.4%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,166). It ranks 1,166 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +164.9%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2020-08-19 (6.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹790.00 on 2026-03-30, with the Nifty 500 in a correction, and is +228.8% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2020-08-19 (6.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹790.00 on 2026-03-30, with the Nifty 500 in a correction, and is +217.0% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.24x the average day of the 10 weeks before them — about the same — week by week 0.59x → 1.63x → 1.58x (mixed), while the price went +24.9%: **volume about the same as before**.
+The last 3 weeks traded 1.12x the average day of the 10 weeks before them — about the same — week by week 0.59x → 1.63x → 1.04x (mixed), while the price went +20.4%: **volume about the same as before**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (64,505 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 38,142 | 0.59x | +0.1% |
 | 2026-12-04 | 5 | 105,406 | 1.63x | +20.1% |
-| 2026-12-08 (in progress) | 2 | 101,816 | 1.58x | +3.8% |
-| **The 3 weeks** | 11 | 80,294 | **1.24x** | **+24.9%** |
+| 2026-12-11 | 5 | 66,946 | 1.04x | +0.1% |
+| **The 3 weeks** | 14 | 72,452 | **1.12x** | **+20.4%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹2,597.60 | ₹2,766.40 | ₹790.00 | 6.1% | ₹2,144.15 | ₹1,738.96 | 61,454 |
+| ₹2,504.30 | ₹2,766.40 | ₹790.00 | 9.5% | ₹2,134.82 | ₹1,735.86 | 59,545 |
 
 ## The pattern: Flat base
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | low −16% | 2026-09-16 | ₹1,732.20 |
 | Pivot | 2026-08-25 | ₹2,050.00 |
 | Breakout | 2026-09-18 | ₹2,104.50 |
-| Last close | 2026-12-08 | ₹2,597.60 |
+| Last close | 2026-12-11 | ₹2,504.30 |
 
 ## The rules, one by one
 
@@ -73,7 +73,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Flat base | 2026-07-06 | Breakout on 2026-07-30 over the pivot ₹1,470.00 on volume +311.8% vs normal; last close ₹2,597.60, +76.7% from the pivot | no | flat length, consolidation |
-| Double bottom | 2025-12-30 | Breakout on 2026-02-27 over the pivot ₹951.00 on volume -6.2% vs normal; last close ₹2,597.60, +173.1% from the pivot | no | clear uptrend, vs market, base length, breakout volume |
+| Flat base | 2026-07-06 | Breakout on 2026-07-30 over the pivot ₹1,470.00 on volume +311.8% vs normal; last close ₹2,504.30, +70.4% from the pivot | no | flat length, consolidation |
+| Double bottom | 2025-12-30 | Breakout on 2026-02-27 over the pivot ₹951.00 on volume -6.2% vs normal; last close ₹2,504.30, +163.3% from the pivot | no | clear uptrend, vs market, base length, breakout volume |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

@@ -1,20 +1,20 @@
 # GLAND — Gland Pharma Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-10-07 over the pivot ₹3,042.00 on volume +59.9% vs normal; last close ₹3,423.90, +12.6% from the pivot (the same base also meets the ascending base and flat base rules).** Qualifies — every core rule passes.
+**Base on top of base: Breakout on 2026-10-07 over the pivot ₹3,042.00 on volume +59.9% vs normal; last close ₹3,320.50, +9.2% from the pivot (the same base also meets the ascending base and flat base rules).** Qualifies — every core rule passes.
 
-**§11:** +12.6% from the pivot, its RS line at a 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +9.2% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/GLAND.png)
 
-**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock +93.9%, Nifty 500 +2.0%, Nifty Midcap 150 +2.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock +89.6%, Nifty 500 +1.6%, Nifty Midcap 150 +2.7%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2020-11-20 (6.0 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹1,573.60 on 2026-03-16, with the Nifty 500 in a correction, and is +117.6% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2020-11-20 (6.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹1,573.60 on 2026-03-16, with the Nifty 500 in a correction, and is +111.0% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.55x the average day of the 10 weeks before them — lighter — week by week 0.53x → 0.66x → 0.32x (mixed), while the price went +2.8%: **rising on lighter volume**.
+The last 3 weeks traded 0.55x the average day of the 10 weeks before them — lighter — week by week 0.53x → 0.66x → 0.46x (mixed), while the price went -0.3%: **quiet — lighter volume with the price flat**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (501,257 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 265,251 | 0.53x | +0.9% |
 | 2026-12-04 | 5 | 329,397 | 0.66x | +2.3% |
-| 2026-12-08 (in progress) | 2 | 159,282 | 0.32x | -0.4% |
-| **The 3 weeks** | 11 | 275,141 | **0.55x** | **+2.8%** |
+| 2026-12-11 | 5 | 228,806 | 0.46x | -3.4% |
+| **The 3 weeks** | 14 | 275,144 | **0.55x** | **-0.3%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹3,423.90 | ₹3,533.90 | ₹1,573.60 | 3.1% | ₹3,205.10 | ₹2,794.80 | 443,178 |
+| ₹3,320.50 | ₹3,533.90 | ₹1,573.60 | 6.0% | ₹3,194.76 | ₹2,791.36 | 431,915 |
 
 ## The pattern: Base on top of base
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd base low | 2026-08-25 | ₹2,776.10 |
 | Pivot | 2026-09-07 | ₹3,042.00 |
 | Breakout | 2026-10-07 | ₹3,150.60 |
-| Last close | 2026-12-08 | ₹3,423.90 |
+| Last close | 2026-12-11 | ₹3,320.50 |
 
 ## The rules, one by one
 
@@ -75,9 +75,9 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Base on top of base | 2026-10-07 | Breakout on 2026-11-09 over the pivot ₹3,208.60 on volume +230.6% vs normal; last close ₹3,423.90, +6.7% from the pivot (the same base also meets the flat base rules) | no | rs in base |
-| Base on top of base | 2026-07-07 | Breakout on 2026-08-10 over the pivot ₹2,634.30 on volume +11.3% vs normal; last close ₹3,423.90, +30.0% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, market new lows, breakout volume |
-| Base on top of base | 2026-05-21 | Breakout on 2026-06-30 over the pivot ₹2,396.00 on volume +273.4% vs normal; last close ₹3,423.90, +42.9% from the pivot (the same base also meets the ascending base and flat base rules) | no | market new lows |
-| Double bottom | 2025-09-29 | Breakout on 2026-05-18 over the pivot ₹1,984.90 on volume +5538.0% vs normal; last close ₹3,423.90, +72.5% from the pivot | no | base length, rs recovery |
+| Base on top of base | 2026-10-07 | Breakout on 2026-11-09 over the pivot ₹3,208.60 on volume +230.6% vs normal; last close ₹3,320.50, +3.5% from the pivot (the same base also meets the flat base rules) | no | rs in base |
+| Base on top of base | 2026-07-07 | Breakout on 2026-08-10 over the pivot ₹2,634.30 on volume +11.3% vs normal; last close ₹3,320.50, +26.0% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, market new lows, breakout volume |
+| Base on top of base | 2026-05-21 | Breakout on 2026-06-30 over the pivot ₹2,396.00 on volume +273.4% vs normal; last close ₹3,320.50, +38.6% from the pivot (the same base also meets the ascending base and flat base rules) | no | market new lows |
+| Double bottom | 2025-09-29 | Breakout on 2026-05-18 over the pivot ₹1,984.90 on volume +5538.0% vs normal; last close ₹3,320.50, +67.3% from the pivot | no | base length, rs recovery |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

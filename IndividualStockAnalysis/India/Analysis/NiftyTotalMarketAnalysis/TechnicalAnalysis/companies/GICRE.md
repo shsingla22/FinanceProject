@@ -1,14 +1,14 @@
 # GICRE — General Insurance Corporation of India
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
 
-**Chart:** Cup with handle: Breakout on 2026-04-01 over the pivot ₹376.40 on volume +58.2% vs normal; last close ₹333.85, -11.3% from the pivot — since fallen below the base's last low. Does not qualify — fails clear uptrend, prior uptrend, rounded, base length, upper half, above 10wk, rs recovery.
+**Chart:** Cup with handle: Breakout on 2026-04-01 over the pivot ₹376.40 on volume +58.2% vs normal; last close ₹336.45, -10.6% from the pivot — since fallen below the base's last low. Does not qualify — fails clear uptrend, prior uptrend, rounded, base length, upper half, above 10wk, rs recovery.
 
 **Earnings:** Sep 2026: EPS +3.2%, sales +17.5% on the same quarter a year earlier; EPS +11.8% a year over 3 years; return on equity 14.6%. Does not qualify — fails eps latest, excl one offs, pat vs sales, sales growth, decelerating, eps each year, annual growth, roe.
 
 **Together:** a pattern, but none that passes its core rules; the latest quarter is not strong. Neither rising.
 
-**Rating: D 32** — earnings C 43, chart E 20 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+**Rating: D 32** — earnings C 43, chart E 22 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
 
 ![price, patterns and earnings on one time axis](../charts/GICRE.png)
 
@@ -36,18 +36,18 @@ Pass and fail above are the two skills' verdicts. The rating says how far the co
 | **Return on equity** (10%) — **56** | Return on equity | 14.6% (Mar 2026: profit ₹9,662 cr on average equity ₹65,990 cr) | 56 |
 | **Industry group** (5%) — **75** | Other strong companies in the industry | industry General Insurance: 1 other company strong now — NIVABUPA (+121.2%) | 75 |
 
-### Chart — E 20
+### Chart — E 22
 
 The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
-| **Pattern** (35%) — **17** | The pattern's core rules, and whether its breakout holds | Cup with handle, breakout 2026-04-01: passes 13 of 20 core rules; the last close -11.3% from the pivot — back under it | 17 |
-| **Price trend** (20%) — **16** | Against the 30-week average, and the 52-week high | downtrend; 20.1% below the 52-week high | 16 |
-| **Relative strength** (25%) — **10** | The RS line against the Nifty 500 over 26 weeks | -18.1% | 14 |
-|  | The RS line against its 52-week high | 24.0% below it | 4 |
-| **Volume** (20%) — **44** | The last 3 weeks against the 10 before | 0.68x, the price +0.5%: quiet — lighter volume with the price flat | 55 |
-|  | Volume on up days against down days, 50 sessions | 0.98x | 48 |
+| **Pattern** (35%) — **17** | The pattern's core rules, and whether its breakout holds | Cup with handle, breakout 2026-04-01: passes 13 of 20 core rules; the last close -10.6% from the pivot — back under it | 17 |
+| **Price trend** (20%) — **17** | Against the 30-week average, and the 52-week high | downtrend; 19.5% below the 52-week high | 17 |
+| **Relative strength** (25%) — **12** | The RS line against the Nifty 500 over 26 weeks | -17.2% | 16 |
+|  | The RS line against its 52-week high | 23.2% below it | 8 |
+| **Volume** (20%) — **46** | The last 3 weeks against the 10 before | 0.63x, the price +1.2%: quiet — lighter volume with the price flat | 55 |
+|  | Volume on up days against down days, 50 sessions | 1.09x | 54 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 1 down | 25 |
 
 ## The connections
@@ -89,7 +89,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is in a downtrend (below its falling 30-week average), 20.1% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -18.1%.
+**The price** is in a downtrend (below its falling 30-week average), 19.5% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -17.2%.
 
 **The earnings**: the latest quarter is not strong (EPS +3.2% on sales +17.5%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: +1.4% → -31.1% → +3.2% (accelerating; two quarters of major deceleration).
 
@@ -101,25 +101,25 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 
 | Pattern | Base | Breakout | Qualifies | Earnings known then (EPS · sales) | Results in the base | Sessions from results to breakout | §9 drastic earnings | What followed (best · last close vs pivot) |
 |---|---|---|---|---|---|---:|---|---|
-| Cup with handle | 2026-02-10 → 2026-03-30 | 2026-04-01 | no | Dec 2025: +2.9% · +13.0% | — | 34 | no | +8.8% · -11.3% |
-| Double bottom | 2026-02-10 → 2026-03-30 | 2026-04-01 | no | Dec 2025: +2.9% · +13.0% | — | 34 | no | +8.8% · -11.3% |
-| Double bottom | 2025-11-14 → 2026-02-09 | 2026-02-10 | no | Dec 2025: +2.9% · +13.0% | Dec 2025 | 1 · **on the results** | no | +3.9% · -15.3% |
+| Cup with handle | 2026-02-10 → 2026-03-30 | 2026-04-01 | no | Dec 2025: +2.9% · +13.0% | — | 34 | no | +8.8% · -10.6% |
+| Double bottom | 2026-02-10 → 2026-03-30 | 2026-04-01 | no | Dec 2025: +2.9% · +13.0% | — | 34 | no | +8.8% · -10.6% |
+| Double bottom | 2025-11-14 → 2026-02-09 | 2026-02-10 | no | Dec 2025: +2.9% · +13.0% | Dec 2025 | 1 · **on the results** | no | +3.9% · -14.6% |
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -13.9%, Nifty 500 +2.0%, Nifty Midcap 150 +2.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -11.9%, Nifty 500 +1.6%, Nifty Midcap 150 +2.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2017-10-25 (9.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings).
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹333.85 | ₹417.95 | ₹308.00 | 20.1% | ₹328.87 | ₹349.80 |
+| ₹336.45 | ₹417.95 | ₹308.00 | 19.5% | ₹329.12 | ₹349.88 |
 
-**Volume.** The last 3 weeks traded 0.68x the average day of the 10 weeks before them — lighter — week by week 0.50x → 0.89x → 0.55x (mixed), while the price went +0.5%: **quiet — lighter volume with the price flat**. Normal volume (the average of the last 50 sessions) is 730,531 shares a day. The last 10 sessions averaged 0.72x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 0.98x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 1 such down week (2026-11-20) — distribution. Inside the double bottom (broke out 2026-04-01) — dry-up near the low: the quietest week near the low (2026-03-06) traded 57.4% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 0.63x the average day of the 10 weeks before them — lighter — week by week 0.50x → 0.89x → 0.48x (mixed), while the price went +1.2%: **quiet — lighter volume with the price flat**. Normal volume (the average of the last 50 sessions) is 720,606 shares a day. The last 10 sessions averaged 0.71x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.09x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 1 such down week (2026-11-20) — distribution. Inside the double bottom (broke out 2026-04-01) — dry-up near the low: the quietest week near the low (2026-03-06) traded 57.4% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹417.95 is 25.2% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 1,022,744 shares — 40% above today's normal volume of 730,531 (a major breakout: 200%+ above, 2,191,593+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹417.95 is 24.2% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 1,008,849 shares — 40% above today's normal volume of 720,606 (a major breakout: 200%+ above, 2,161,818+). The Nifty 500 is in an uptrend today.
 
-**§11:** -11.3% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -10.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 **Cup with handle** — the rules, one by one (core rules must all pass for the pattern to qualify):
 
@@ -167,7 +167,7 @@ Industry: General Insurance (Insurance).
 
 **Annual growth against its earlier rate:** EPS +3.7% a year from Mar 2023 to Mar 2025, then +30.0% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 6.5** — the close of 2026-12-08 (₹333.85) ÷ the EPS of the four quarters to Sep 2026 (₹51.12); under the 25–50 at which most of the biggest winners began; a year ago 6.9. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **A lower P/E that the earnings explain:** the earnings are decelerating, as at the document's Gillette and Coca-Cola — "so low P/E was justified". **The lowest P/E of its industry** (5 companies with one; their median 33.4): buying the lowest P/E of a group is "another wrong use of P/E … the difference is because of a reason".
+**P/E 6.6** — the close of 2026-12-11 (₹336.45) ÷ the EPS of the four quarters to Sep 2026 (₹51.12); under the 25–50 at which most of the biggest winners began; a year ago 6.9. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **A lower P/E that the earnings explain:** the earnings are decelerating, as at the document's Gillette and Coca-Cola — "so low P/E was justified". **The lowest P/E of its industry** (5 companies with one; their median 32.8): buying the lowest P/E of a group is "another wrong use of P/E … the difference is because of a reason".
 
 ### Quarterly results
 

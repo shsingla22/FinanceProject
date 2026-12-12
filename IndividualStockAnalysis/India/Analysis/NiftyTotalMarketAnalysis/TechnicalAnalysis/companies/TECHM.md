@@ -1,8 +1,8 @@
 # TECHM — Tech Mahindra Ltd.
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
 
-**Chart:** Base on top of base: Breakout on 2026-11-30 over the pivot ₹934.70 on volume -13.7% vs normal; last close ₹958.45, +2.5% from the pivot (the same base also meets the flat base rules). Does not qualify — fails clear uptrend, prior uptrend, market new lows, breakout volume, rs in base.
+**Chart:** Base on top of base: Breakout on 2026-11-30 over the pivot ₹934.70 on volume -13.7% vs normal; last close ₹955.50, +2.2% from the pivot (the same base also meets the flat base rules). Does not qualify — fails clear uptrend, prior uptrend, market new lows, breakout volume, rs in base.
 
 **Earnings:** Sep 2026: EPS +32.6%, sales +15.6% on the same quarter a year earlier; EPS -0.3% a year over 3 years; return on equity 16.9%. Does not qualify — fails sales growth, eps each year, annual growth, roe.
 
@@ -42,12 +42,12 @@ The pattern stays pass or fail; its part of the rating is the share of its core 
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
-| **Pattern** (35%) — **41** | The pattern's core rules, and whether its breakout holds | Base on top of base, breakout 2026-11-30: passes 9 of 14 core rules; the last close +2.5% from the pivot | 41 |
-| **Price trend** (20%) — **99** | Against the 30-week average, and the 52-week high | uptrend; 0.6% below the 52-week high | 99 |
-| **Relative strength** (25%) — **94** | The RS line against the Nifty 500 over 26 weeks | +24.8% | 100 |
-|  | The RS line against its 52-week high | 5.5% below it | 85 |
-| **Volume** (20%) — **66** | The last 3 weeks against the 10 before | 0.99x, the price +9.8%: volume about the same as before | 50 |
-|  | Volume on up days against down days, 50 sessions | 1.55x | 77 |
+| **Pattern** (35%) — **41** | The pattern's core rules, and whether its breakout holds | Base on top of base, breakout 2026-11-30: passes 9 of 14 core rules; the last close +2.2% from the pivot | 41 |
+| **Price trend** (20%) — **98** | Against the 30-week average, and the 52-week high | uptrend; 1.8% below the 52-week high | 98 |
+| **Relative strength** (25%) — **93** | The RS line against the Nifty 500 over 26 weeks | +24.7% | 99 |
+|  | The RS line against its 52-week high | 5.6% below it | 84 |
+| **Volume** (20%) — **68** | The last 3 weeks against the 10 before | 1.01x, the price +9.4%: volume about the same as before | 50 |
+|  | Volume on up days against down days, 50 sessions | 1.68x | 84 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 1 up, 0 down | 75 |
 
 ## The connections
@@ -87,7 +87,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is in an uptrend (above its rising 30-week average), 0.6% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is +24.8%.
+**The price** is in an uptrend (above its rising 30-week average), 1.8% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is +24.7%.
 
 **The earnings**: the latest quarter is not strong (EPS +32.6% on sales +15.6%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: +15.9% → +28.4% → +32.6% (accelerating).
 
@@ -99,34 +99,34 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 
 | Pattern | Base | Breakout | Qualifies | Earnings known then (EPS · sales) | Results in the base | Sessions from results to breakout | §9 drastic earnings | What followed (best · last close vs pivot) |
 |---|---|---|---|---|---|---:|---|---|
-| Base on top of base | 2026-10-21 → 2026-11-27 | 2026-11-30 | no | Sep 2026: +32.6% · +15.6% | — | 29 | no | +3.0% · +2.5% |
-| Saucer with handle | 2026-02-03 → 2026-10-15 | 2026-10-16 | no | Sep 2026: +32.6% · +15.6% | Mar 2026, Jun 2026 | 0 · **on the results** | no | +14.2% · +13.7% |
-| Base on top of base | 2026-07-29 → 2026-10-15 | 2026-10-16 | no | Sep 2026: +32.6% · +15.6% | — | 0 · **on the results** | no | +14.2% · +13.7% |
-| Double bottom | 2026-07-30 → 2026-10-14 | 2026-10-15 | no | Jun 2026: +28.4% · +17.7% | — | 62 | no | +17.9% · +17.4% |
-| Cup with handle | 2026-06-02 → 2026-07-27 | 2026-07-28 | no | Jun 2026: +28.4% · +17.7% | Jun 2026 | 7 | no | +19.3% · +18.7% |
-| Base on top of base | 2026-06-02 → 2026-07-27 | 2026-07-28 | no | Jun 2026: +28.4% · +17.7% | Jun 2026 | 7 | no | +19.3% · +18.7% |
-| Ascending base | 2026-04-20 → 2026-07-27 | 2026-07-28 | no | Jun 2026: +28.4% · +17.7% | Mar 2026, Jun 2026 | 7 | no | +21.2% · +20.6% |
-| Double bottom | 2026-06-02 → 2026-07-10 | 2026-07-13 | no | Mar 2026: +15.9% · +12.6% | — | 55 | no | +30.4% · +29.8% |
-| Double bottom | 2026-04-20 → 2026-05-29 | 2026-06-01 | no | Mar 2026: +15.9% · +12.6% | Mar 2026 | 26 | no | +27.8% · +27.2% |
-| Flat base | 2026-04-20 → 2026-05-29 | 2026-06-01 | no | Mar 2026: +15.9% · +12.6% | Mar 2026 | 26 | no | +25.8% · +25.2% |
-| Base on top of base | 2025-12-22 → 2026-01-14 | 2026-01-16 | no | Sep 2025: -4.5% · +5.1% | — | 63 | no | +16.8% · +16.2% |
-| Cup with handle | 2025-06-18 → 2025-12-17 | 2025-12-18 | no | Sep 2025: -4.5% · +5.1% | Jun 2025, Sep 2025 | 44 | no | +20.7% · +20.1% |
+| Base on top of base | 2026-10-21 → 2026-11-27 | 2026-11-30 | no | Sep 2026: +32.6% · +15.6% | — | 29 | no | +3.0% · +2.2% |
+| Saucer with handle | 2026-02-03 → 2026-10-15 | 2026-10-16 | no | Sep 2026: +32.6% · +15.6% | Mar 2026, Jun 2026 | 0 · **on the results** | no | +14.2% · +13.3% |
+| Base on top of base | 2026-07-29 → 2026-10-15 | 2026-10-16 | no | Sep 2026: +32.6% · +15.6% | — | 0 · **on the results** | no | +14.2% · +13.3% |
+| Double bottom | 2026-07-30 → 2026-10-14 | 2026-10-15 | no | Jun 2026: +28.4% · +17.7% | — | 62 | no | +17.9% · +17.0% |
+| Cup with handle | 2026-06-02 → 2026-07-27 | 2026-07-28 | no | Jun 2026: +28.4% · +17.7% | Jun 2026 | 7 | no | +19.3% · +18.4% |
+| Base on top of base | 2026-06-02 → 2026-07-27 | 2026-07-28 | no | Jun 2026: +28.4% · +17.7% | Jun 2026 | 7 | no | +19.3% · +18.4% |
+| Ascending base | 2026-04-20 → 2026-07-27 | 2026-07-28 | no | Jun 2026: +28.4% · +17.7% | Mar 2026, Jun 2026 | 7 | no | +21.2% · +20.3% |
+| Double bottom | 2026-06-02 → 2026-07-10 | 2026-07-13 | no | Mar 2026: +15.9% · +12.6% | — | 55 | no | +30.4% · +29.4% |
+| Double bottom | 2026-04-20 → 2026-05-29 | 2026-06-01 | no | Mar 2026: +15.9% · +12.6% | Mar 2026 | 26 | no | +27.8% · +26.8% |
+| Flat base | 2026-04-20 → 2026-05-29 | 2026-06-01 | no | Mar 2026: +15.9% · +12.6% | Mar 2026 | 26 | no | +25.8% · +24.8% |
+| Base on top of base | 2025-12-22 → 2026-01-14 | 2026-01-16 | no | Sep 2025: -4.5% · +5.1% | — | 63 | no | +16.8% · +15.8% |
+| Cup with handle | 2025-06-18 → 2025-12-17 | 2025-12-18 | no | Sep 2025: -4.5% · +5.1% | Jun 2025, Sep 2025 | 44 | no | +20.7% · +19.8% |
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Its size segment is the Nifty 100. Over the last year: the stock +24.7%, Nifty 500 +2.0%, Nifty 100 +0.8%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty 100. Over the last year: the stock +21.7%, Nifty 500 +1.6%, Nifty 100 +0.4%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2006-08-28 (20.3 years ago).
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹958.45 | ₹964.00 | ₹652.05 | 0.6% | ₹889.18 | ₹805.77 |
+| ₹955.50 | ₹972.80 | ₹652.05 | 1.8% | ₹888.88 | ₹805.67 |
 
-**Volume.** The last 3 weeks traded 0.99x the average day of the 10 weeks before them — about the same — week by week 0.75x → 0.81x → 1.92x (rising), while the price went +9.8%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 6,494,816 shares a day. The last 10 sessions averaged 1.00x the 50 before them — about the same. Over those 50 sessions the up days traded 1.55x the volume of the down days (more on the way up). In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-10-16) against 0 such down weeks — accumulation. Inside the base on top of base (broke out 2026-11-30) — dry-up near the low: the quietest week near the low (2026-11-20) traded 80.0% of the base's average weekly volume; accumulation: 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-10-16); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 1.01x the average day of the 10 weeks before them — about the same — week by week 0.75x → 0.81x → 1.42x (rising), while the price went +9.4%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 6,673,551 shares a day. The last 10 sessions averaged 1.14x the 50 before them — about the same. Over those 50 sessions the up days traded 1.68x the volume of the down days (more on the way up). In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-10-16) against 0 such down weeks — accumulation. Inside the base on top of base (broke out 2026-11-30) — dry-up near the low: the quietest week near the low (2026-11-20) traded 80.0% of the base's average weekly volume; accumulation: 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-10-16); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
-**What a breakout will take.** It has already broken out (2026-11-30); the last close is +2.5% from the pivot ₹934.70. No new base is forming; the next breakout needs one. The Nifty 500 is in an uptrend today.
+**What a breakout will take.** It has already broken out (2026-11-30); the last close is +2.2% from the pivot ₹934.70. No new base is forming; the next breakout needs one. The Nifty 500 is in an uptrend today.
 
-**§11:** +2.5% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +2.2% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 **Base on top of base** — the rules, one by one (core rules must all pass for the pattern to qualify):
 

@@ -1,20 +1,20 @@
 # EXIDEIND — Exide Industries Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-07-17 over the pivot ₹431.00 on volume +197.6% vs normal; last close ₹369.75, -14.2% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, second length, market new lows, consolidation.
+**Base on top of base: Breakout on 2026-07-17 over the pivot ₹431.00 on volume +197.6% vs normal; last close ₹388.35, -9.9% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, second length, market new lows, consolidation.
 
-**§11:** -14.2% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -9.9% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/EXIDEIND.png)
 
-**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock -2.3%, Nifty 500 +2.0%, Nifty Smallcap 250 +8.8%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock +2.2%, Nifty 500 +1.6%, Nifty Smallcap 250 +9.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2003-06-17 (23.5 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.50x the average day of the 10 weeks before them — lighter — week by week 0.57x → 0.45x → 0.48x (mixed), while the price went -9.5%: **selling drying up — lighter volume as the price falls**.
+The last 3 weeks traded 0.60x the average day of the 10 weeks before them — lighter — week by week 0.57x → 0.45x → 0.79x (mixed), while the price went -4.9%: **selling drying up — lighter volume as the price falls**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (2,778,529 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 1,574,708 | 0.57x | -2.3% |
 | 2026-12-04 | 5 | 1,241,149 | 0.45x | -5.9% |
-| 2026-12-08 (in progress) | 2 | 1,321,153 | 0.48x | -1.6% |
-| **The 3 weeks** | 11 | 1,376,990 | **0.50x** | **-9.5%** |
+| 2026-12-11 | 5 | 2,183,116 | 0.79x | +3.4% |
+| **The 3 weeks** | 14 | 1,672,869 | **0.60x** | **-4.9%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹369.75 | ₹496.40 | ₹287.00 | 25.5% | ₹372.51 | ₹405.29 | 2,524,661 |
+| ₹388.35 | ₹496.40 | ₹287.00 | 21.8% | ₹374.38 | ₹405.91 | 2,588,140 |
 
 ## The pattern: Base on top of base
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd base low | 2026-07-07 | ₹403.85 |
 | Pivot | 2026-07-10 | ₹431.00 |
 | Breakout | 2026-07-17 | ₹435.20 |
-| Last close | 2026-12-08 | ₹369.75 |
+| Last close | 2026-12-11 | ₹388.35 |
 
 ## The rules, one by one
 
@@ -75,8 +75,8 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Base on top of base | 2026-06-02 | Breakout on 2026-07-02 over the pivot ₹410.50 on volume +426.0% vs normal; last close ₹369.75, -9.9% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules) | no | clear uptrend, market new lows, rs recovery |
-| Base on top of base | 2026-04-29 | Breakout on 2026-05-27 over the pivot ₹379.90 on volume +696.6% vs normal; last close ₹369.75, -2.7% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, second length, market new lows, consolidation, rs recovery |
-| Flat base | 2026-02-04 | Breakout on 2026-04-22 over the pivot ₹345.90 on volume +777.8% vs normal; last close ₹369.75, +6.9% from the pivot | no | clear uptrend, prior uptrend, flat depth, rs recovery, rs outperform |
+| Base on top of base | 2026-06-02 | Breakout on 2026-07-02 over the pivot ₹410.50 on volume +426.0% vs normal; last close ₹388.35, -5.4% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, market new lows, rs recovery |
+| Base on top of base | 2026-04-29 | Breakout on 2026-05-27 over the pivot ₹379.90 on volume +696.6% vs normal; last close ₹388.35, +2.2% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, second length, market new lows, consolidation, rs recovery |
+| Flat base | 2026-02-04 | Breakout on 2026-04-22 over the pivot ₹345.90 on volume +777.8% vs normal; last close ₹388.35, +12.3% from the pivot | no | clear uptrend, prior uptrend, flat depth, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

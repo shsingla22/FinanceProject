@@ -16,7 +16,7 @@ A bank or finance company: its *revenue*, *financing profit* and *financing marg
 
 **Annual growth against its earlier rate:** EPS +36.5% a year from Mar 2023 to Mar 2025, then +26.5% in Mar 2026.
 
-**P/E 9.6** — the close of 2026-12-08 (₹100.12) ÷ the EPS of the four quarters to Sep 2026 (₹10.41); under the 25–50 at which most of the biggest winners began; a year ago 7.1. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 10.3** — the close of 2026-12-11 (₹107.16) ÷ the EPS of the four quarters to Sep 2026 (₹10.41); under the 25–50 at which most of the biggest winners began; a year ago 7.3. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ## Quarterly results
 

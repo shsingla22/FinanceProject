@@ -1,6 +1,6 @@
 # LUMINO — LUMINO INDUSTRIES LIMITED
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2026-09-04 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2026-09-04 → 2026-12-11*
 
 **Chart:** no chart pattern formed or broke out in the last year.
 
@@ -8,7 +8,7 @@
 
 **Together:** no pattern in the last year; the latest quarter is not strong. Too little history to compare.
 
-**Rating: D 35** — earnings C 51, chart E 18 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+**Rating: D 36** — earnings C 51, chart E 20 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
 
 ![price, patterns and earnings on one time axis](../charts/LUMINO.png)
 
@@ -36,18 +36,18 @@ Pass and fail above are the two skills' verdicts. The rating says how far the co
 | **Return on equity** (10%) — **84** | Return on equity | 24.6% (Mar 2026: profit ₹160 cr on average equity ₹650 cr) | 84 |
 | **Industry group** (5%) — **100** | Other strong companies in the industry | industry Cables - Electricals: 7 other companies strong now — PARACABLES (+72.1%), FINCABLES (+67.8%), RRKABEL (+55.4%), POLYCAB (+42.4%), KSHINTL (+35.9%) | 100 |
 
-### Chart — E 18
+### Chart — E 20
 
 The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
 | **Pattern** (35%) — **0** | No pattern in the year | none formed or broke out | 0 |
-| **Price trend** (20%) — not rated | Against the 30-week average, and the 52-week high | too little history; 25.8% below the 52-week high | — |
+| **Price trend** (20%) — not rated | Against the 30-week average, and the 52-week high | too little history; 28.0% below the 52-week high | — |
 | **Relative strength** (25%) — not rated | The RS line against the Nifty 500 over 26 weeks | — | — |
 |  | The RS line against its 52-week high | — | — |
-| **Volume** (20%) — **50** | The last 3 weeks against the 10 before | 0.58x, the price -1.5%: quiet — lighter volume with the price flat | 55 |
-|  | Volume on up days against down days, 50 sessions | 0.92x | 42 |
+| **Volume** (20%) — **56** | The last 3 weeks against the 10 before | 0.50x, the price -4.4%: selling drying up — lighter volume as the price falls | 65 |
+|  | Volume on up days against down days, 50 sessions | 1.01x | 50 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 0 down | 50 |
 
 ## The connections
@@ -65,7 +65,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is too newly listed for a 30-week average, 25.8% below its 52-week high.
+**The price** is too newly listed for a 30-week average, 28.0% below its 52-week high.
 
 **The earnings**: the latest quarter is not strong (EPS +20.0% on sales +29.9%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: +32.0% → +20.0%.
 
@@ -73,17 +73,17 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 992). It ranks 992 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -17.9%, Nifty 500 +4.4%, Nifty Microcap 250 -3.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 992). It ranks 992 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -20.4%, Nifty 500 +4.2%, Nifty Microcap 250 -4.4%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2026-09-03 (0.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹90.58 | ₹122.00 | ₹83.65 | 25.8% | ₹93.72 | — |
+| ₹87.86 | ₹122.00 | ₹83.65 | 28.0% | ₹93.45 | — |
 
-**Volume.** The last 3 weeks traded 0.58x the average day of the 10 weeks before them — lighter — week by week 0.37x → 0.82x → 0.39x (mixed), while the price went -1.5%: **quiet — lighter volume with the price flat**. Normal volume (the average of the last 50 sessions) is 4,090,083 shares a day. The last 10 sessions averaged 0.54x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 0.92x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out.
+**Volume.** The last 3 weeks traded 0.50x the average day of the 10 weeks before them — lighter — week by week 0.37x → 0.82x → 0.29x (mixed), while the price went -4.4%: **selling drying up — lighter volume as the price falls**. Normal volume (the average of the last 50 sessions) is 3,911,192 shares a day. The last 10 sessions averaged 0.59x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.01x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹122.00 is 34.7% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 5,726,117 shares — 40% above today's normal volume of 4,090,083 (a major breakout: 200%+ above, 12,270,249+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹122.00 is 38.9% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 5,475,670 shares — 40% above today's normal volume of 3,911,192 (a major breakout: 200%+ above, 11,733,576+). The Nifty 500 is in an uptrend today.
 
 *The full pattern page: [ChartPatternAnalysis/companies/LUMINO.md](../../ChartPatternAnalysis/companies/LUMINO.md).*
 

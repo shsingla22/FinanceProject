@@ -1,20 +1,20 @@
 # MIDWESTLTD — MIDWEST LIMITED
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-04-17 over the pivot ₹1,369.90 on volume +42.1% vs normal; last close ₹999.40, -27.0% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, flat length, flat depth, consolidation, rs recovery.
+**Flat base: Breakout on 2026-04-17 over the pivot ₹1,369.90 on volume +42.1% vs normal; last close ₹995.20, -27.4% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, flat length, flat depth, consolidation, rs recovery.
 
-**§11:** -27.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -27.4% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/MIDWESTLTD.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 978). It ranks 978 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -23.5%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 978). It ranks 978 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -30.5%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2025-10-24 (1.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.14x the average day of the 10 weeks before them — lighter — week by week 0.12x → 0.14x → 0.19x (rising), while the price went -0.2%: **quiet — lighter volume with the price flat**.
+The last 3 weeks traded 0.17x the average day of the 10 weeks before them — lighter — week by week 0.12x → 0.14x → 0.23x (rising), while the price went -0.6%: **quiet — lighter volume with the price flat**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (40,715 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 5,046 | 0.12x | -3.4% |
 | 2026-12-04 | 5 | 5,682 | 0.14x | +5.6% |
-| 2026-12-08 (in progress) | 2 | 7,832 | 0.19x | -2.2% |
-| **The 3 weeks** | 11 | 5,842 | **0.14x** | **-0.2%** |
+| 2026-12-11 | 5 | 9,457 | 0.23x | -2.6% |
+| **The 3 weeks** | 14 | 6,849 | **0.17x** | **-0.6%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹999.40 | ₹1,859.90 | ₹860.00 | 46.3% | ₹1,015.87 | ₹1,118.03 | 34,353 |
+| ₹995.20 | ₹1,859.90 | ₹860.00 | 46.5% | ₹1,015.45 | ₹1,117.88 | 31,746 |
 
 ## The pattern: Flat base
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | base high ₹1,369.90 | 2026-04-16 | ₹1,369.90 |
 | Pivot | 2026-04-16 | ₹1,369.90 |
 | Breakout | 2026-04-17 | ₹1,377.90 |
-| Last close | 2026-12-08 | ₹999.40 |
+| Last close | 2026-12-11 | ₹995.20 |
 
 ## The rules, one by one
 

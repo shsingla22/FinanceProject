@@ -1,14 +1,14 @@
 # SFL — Sheela Foam Ltd.
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
 
-**Chart:** Saucer with handle: Breakout on 2026-06-08 over the pivot ₹659.00 on volume +297.0% vs normal; last close ₹556.45, -15.6% from the pivot — since fallen below the base's last low. Does not qualify — fails clear uptrend, prior uptrend, saucer shallow, vs market, upper half, rs recovery.
+**Chart:** Saucer with handle: Breakout on 2026-06-08 over the pivot ₹659.00 on volume +297.0% vs normal; last close ₹528.35, -19.8% from the pivot — since fallen below the base's last low. Does not qualify — fails clear uptrend, prior uptrend, saucer shallow, vs market, upper half, rs recovery.
 
 **Earnings:** Sep 2026: EPS +376.4%, sales +19.4% on the same quarter a year earlier; EPS -10.5% a year over 3 years; return on equity 5.1%. Does not qualify — fails operations, margin steady, sales growth, group, eps each year, annual growth, roe.
 
 **Together:** a pattern, but none that passes its core rules; the latest quarter is not strong. Neither rising.
 
-**Rating: C 41** — earnings B 57, chart D 26 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+**Rating: C 41** — earnings B 57, chart D 25 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
 
 ![price, patterns and earnings on one time axis](../charts/SFL.png)
 
@@ -36,18 +36,18 @@ Pass and fail above are the two skills' verdicts. The rating says how far the co
 | **Return on equity** (10%) — **20** | Return on equity | 5.1% (Mar 2026: profit ₹160 cr on average equity ₹3,134 cr) | 20 |
 | **Industry group** (5%) — **0** | Other strong companies in the industry | industry Furniture, Home Furnishing: 0 other companies strong now | 0 |
 
-### Chart — D 26
+### Chart — D 25
 
 The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
-| **Pattern** (35%) — **20** | The pattern's core rules, and whether its breakout holds | Saucer with handle, breakout 2026-06-08: passes 14 of 20 core rules; the last close -15.6% from the pivot — back under it | 20 |
-| **Price trend** (20%) — **40** | Against the 30-week average, and the 52-week high | sideways; 33.2% below the 52-week high | 40 |
-| **Relative strength** (25%) — **0** | The RS line against the Nifty 500 over 26 weeks | -26.4% | 0 |
-|  | The RS line against its 52-week high | 31.4% below it | 0 |
-| **Volume** (20%) — **53** | The last 3 weeks against the 10 before | 0.35x, the price -7.2%: selling drying up — lighter volume as the price falls | 65 |
-|  | Volume on up days against down days, 50 sessions | 1.32x | 66 |
+| **Pattern** (35%) — **20** | The pattern's core rules, and whether its breakout holds | Saucer with handle, breakout 2026-06-08: passes 14 of 20 core rules; the last close -19.8% from the pivot — back under it | 20 |
+| **Price trend** (20%) — **40** | Against the 30-week average, and the 52-week high | sideways; 36.5% below the 52-week high | 40 |
+| **Relative strength** (25%) — **0** | The RS line against the Nifty 500 over 26 weeks | -29.9% | 0 |
+|  | The RS line against its 52-week high | 34.7% below it | 0 |
+| **Volume** (20%) — **53** | The last 3 weeks against the 10 before | 0.36x, the price -11.9%: selling drying up — lighter volume as the price falls | 65 |
+|  | Volume on up days against down days, 50 sessions | 1.28x | 64 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 1 down | 25 |
 
 ## The connections
@@ -87,7 +87,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is moving sideways (neither above a rising 30-week average nor below a falling one), 33.2% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -26.4%.
+**The price** is moving sideways (neither above a rising 30-week average nor below a falling one), 36.5% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -29.9%.
 
 **The earnings**: the latest quarter is not strong (EPS +376.4% on sales +19.4%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: +596.7% → +838.3% → +376.4%.
 
@@ -99,26 +99,26 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 
 | Pattern | Base | Breakout | Qualifies | Earnings known then (EPS · sales) | Results in the base | Sessions from results to breakout | §9 drastic earnings | What followed (best · last close vs pivot) |
 |---|---|---|---|---|---|---:|---|---|
-| Saucer with handle | 2025-11-04 → 2026-06-05 | 2026-06-08 | no | Mar 2026: +596.7% · +23.5% | Sep 2025, Dec 2025, Mar 2026 | 15 | yes | +22.8% · -15.6% |
-| Base on top of base | 2026-05-15 → 2026-06-05 | 2026-06-08 | no | Mar 2026: +596.7% · +23.5% | — | 15 | yes | +22.8% · -15.6% |
-| Ascending base | 2026-03-25 → 2026-05-14 | 2026-05-15 | no | Mar 2026: +596.7% · +23.5% | — | 0 · **on the results** | yes | +36.2% · -6.3% |
-| Cup with handle | 2026-02-05 → 2026-05-06 | 2026-05-07 | no | Dec 2025: +211.7% · +11.1% | — | 60 | yes | +42.0% · -2.3% |
+| Saucer with handle | 2025-11-04 → 2026-06-05 | 2026-06-08 | no | Mar 2026: +596.7% · +23.5% | Sep 2025, Dec 2025, Mar 2026 | 15 | yes | +22.8% · -19.8% |
+| Base on top of base | 2026-05-15 → 2026-06-05 | 2026-06-08 | no | Mar 2026: +596.7% · +23.5% | — | 15 | yes | +22.8% · -19.8% |
+| Ascending base | 2026-03-25 → 2026-05-14 | 2026-05-15 | no | Mar 2026: +596.7% · +23.5% | — | 0 · **on the results** | yes | +36.2% · -11.1% |
+| Cup with handle | 2026-02-05 → 2026-05-06 | 2026-05-07 | no | Dec 2025: +211.7% · +11.1% | — | 60 | yes | +42.0% · -7.2% |
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -8.9%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -11.4%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2016-12-09 (10.0 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings).
+**Listed on NSE** on 2016-12-09 (10.0 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹556.45 | ₹832.45 | ₹456.80 | 33.2% | ₹574.94 | ₹651.01 |
+| ₹528.35 | ₹832.45 | ₹456.80 | 36.5% | ₹572.13 | ₹650.07 |
 
-**Volume.** The last 3 weeks traded 0.35x the average day of the 10 weeks before them — lighter — week by week 0.43x → 0.30x → 0.31x (mixed), while the price went -7.2%: **selling drying up — lighter volume as the price falls**. Normal volume (the average of the last 50 sessions) is 184,984 shares a day. The last 10 sessions averaged 0.30x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.32x the volume of the down days (more on the way up). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 1 such down week (2026-11-08) — distribution. Inside the saucer with handle (broke out 2026-06-08) — dry-up near the low: the quietest week near the low (2026-01-23) traded 29.6% of the base's average weekly volume; accumulation: 2 up week(s) on volume ≥ 1.5x the 10-week average (2026-05-15, 2026-05-22); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 3 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 0.36x the average day of the 10 weeks before them — lighter — week by week 0.43x → 0.30x → 0.37x (mixed), while the price went -11.9%: **selling drying up — lighter volume as the price falls**. Normal volume (the average of the last 50 sessions) is 182,201 shares a day. The last 10 sessions averaged 0.35x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.28x the volume of the down days (more on the way up). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 1 such down week (2026-11-08) — distribution. Inside the saucer with handle (broke out 2026-06-08) — dry-up near the low: the quietest week near the low (2026-01-23) traded 29.6% of the base's average weekly volume; accumulation: 2 up week(s) on volume ≥ 1.5x the 10-week average (2026-05-15, 2026-05-22); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 3 up week(s) on such volume.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹832.45 is 49.6% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 258,978 shares — 40% above today's normal volume of 184,984 (a major breakout: 200%+ above, 554,952+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹832.45 is 57.6% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 255,082 shares — 40% above today's normal volume of 182,201 (a major breakout: 200%+ above, 546,603+). The Nifty 500 is in an uptrend today.
 
-**§11:** -15.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -19.8% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 **Saucer with handle** — the rules, one by one (core rules must all pass for the pattern to qualify):
 
@@ -165,7 +165,7 @@ Industry: Furniture, Home Furnishing (Consumer Durables).
 
 **Annual growth against its earlier rate:** EPS -36.5% a year from Mar 2023 to Mar 2025, then +77.9% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 25.8** — the close of 2026-12-08 (₹556.45) ÷ the EPS of the four quarters to Sep 2026 (₹21.56 with exceptional items taken out; ₹23.03 as reported); in the range at which most of the biggest winners began; a year ago 125.9. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 24.5** — the close of 2026-12-11 (₹528.35) ÷ the EPS of the four quarters to Sep 2026 (₹21.56 with exceptional items taken out; ₹23.03 as reported); under the 25–50 at which most of the biggest winners began; a year ago 125.8. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 

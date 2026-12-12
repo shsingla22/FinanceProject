@@ -1,14 +1,14 @@
 # POLYPLEX — POLYPLEX CORPORATION LTD
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
 
-**Chart:** Base on top of base: Breakout on 2026-08-10 over the pivot ₹1,174.00 on volume +118.1% vs normal; last close ₹1,041.40, -11.3% from the pivot — since fallen below the base's last low. Does not qualify — fails clear uptrend, second length, market new lows, consolidation, rs in base.
+**Chart:** Base on top of base: Breakout on 2026-08-10 over the pivot ₹1,174.00 on volume +118.1% vs normal; last close ₹984.90, -16.1% from the pivot — since fallen below the base's last low. Does not qualify — fails clear uptrend, second length, market new lows, consolidation, rs in base.
 
 **Earnings:** Sep 2026: EPS +305.7%, sales +29.5% on the same quarter a year earlier; EPS -49.5% a year over 3 years; return on equity 1.1%. Does not qualify — fails eps each year, annual growth, roe.
 
-**Together:** a pattern, but none that passes its core rules; the latest quarter is strong, but the earnings fail more than one core rule. Price and earnings both rising.
+**Together:** a pattern, but none that passes its core rules; the latest quarter is strong, but the earnings fail more than one core rule. Earnings ahead of the price.
 
-**Rating: B 57** — earnings B+ 66, chart C 48 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+**Rating: C 52** — earnings B+ 66, chart D 37 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
 
 ![price, patterns and earnings on one time axis](../charts/POLYPLEX.png)
 
@@ -36,18 +36,18 @@ Pass and fail above are the two skills' verdicts. The rating says how far the co
 | **Return on equity** (10%) — **4** | Return on equity | 1.1% (Mar 2026: profit ₹45 cr on average equity ₹4,002 cr) | 4 |
 | **Industry group** (5%) — **100** | Other strong companies in the industry | industry Packaging: 5 other companies strong now — UFLEX (+682.0%), COSMOFIRST (+111.1%), TCPLPACK (+57.7%), XPROINDIA (+51.9%), MOLDTKPAC (+36.1%) | 100 |
 
-### Chart — C 48
+### Chart — D 37
 
 The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
-| **Pattern** (35%) — **17** | The pattern's core rules, and whether its breakout holds | Base on top of base, breakout 2026-08-10: passes 9 of 14 core rules; the last close -11.3% from the pivot — back under it | 17 |
-| **Price trend** (20%) — **79** | Against the 30-week average, and the 52-week high | uptrend; 17.6% below the 52-week high | 79 |
-| **Relative strength** (25%) — **55** | The RS line against the Nifty 500 over 26 weeks | +7.9% | 66 |
-|  | The RS line against its 52-week high | 16.3% below it | 38 |
-| **Volume** (20%) — **64** | The last 3 weeks against the 10 before | 1.01x, the price +5.7%: volume about the same as before | 50 |
-|  | Volume on up days against down days, 50 sessions | 1.46x | 73 |
+| **Pattern** (35%) — **17** | The pattern's core rules, and whether its breakout holds | Base on top of base, breakout 2026-08-10: passes 9 of 14 core rules; the last close -16.1% from the pivot — back under it | 17 |
+| **Price trend** (20%) — **44** | Against the 30-week average, and the 52-week high | sideways; 22.1% below the 52-week high | 44 |
+| **Relative strength** (25%) — **40** | The RS line against the Nifty 500 over 26 weeks | +2.3% | 55 |
+|  | The RS line against its 52-week high | 20.6% below it | 19 |
+| **Volume** (20%) — **63** | The last 3 weeks against the 10 before | 0.98x, the price -0.1%: volume about the same as before | 50 |
+|  | Volume on up days against down days, 50 sessions | 1.38x | 69 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 2 up, 1 down | 75 |
 
 ## The connections
@@ -89,11 +89,11 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is in an uptrend (above its rising 30-week average), 17.6% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is +7.9%.
+**The price** is moving sideways (neither above a rising 30-week average nor below a falling one), 22.1% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is +2.3%.
 
 **The earnings**: the latest quarter is strong (EPS +305.7% on sales +29.5%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: +145.3% → a loss a year ago, a profit now → +305.7%.
 
-**Together: price and earnings are both rising** — the price confirms the earnings.
+**Together: the earnings are ahead of the price** — a strong quarter the price trend does not yet show; the place to watch for a base forming.
 
 ### Every pattern of the year and the earnings at the time
 
@@ -101,30 +101,30 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 
 | Pattern | Base | Breakout | Qualifies | Earnings known then (EPS · sales) | Results in the base | Sessions from results to breakout | §9 drastic earnings | What followed (best · last close vs pivot) |
 |---|---|---|---|---|---|---:|---|---|
-| Base on top of base | 2026-07-23 → 2026-08-07 | 2026-08-10 | no | Mar 2026: +145.3% · +7.5% | — | 53 | yes | +4.7% · -11.3% |
-| Base on top of base | 2026-05-21 → 2026-07-09 | 2026-07-10 | no | Mar 2026: +145.3% · +7.5% | Mar 2026 | 32 | yes | +16.6% · -1.3% |
-| Ascending base | 2026-03-18 → 2026-06-23 | 2026-06-24 | no | Mar 2026: +145.3% · +7.5% | Mar 2026 | 21 | yes | +21.5% · +2.9% |
-| Double bottom | 2026-05-21 → 2026-06-22 | 2026-06-23 | no | Mar 2026: +145.3% · +7.5% | Mar 2026 | 20 | yes | +27.8% · +8.3% |
-| Saucer with handle | 2025-09-24 → 2026-05-20 | 2026-05-21 | no | Dec 2025: -74.5% · -2.3% | Sep 2025, Dec 2025 | 62 | no | +25.7% · +6.5% |
-| Base on top of base | 2026-04-29 → 2026-05-20 | 2026-05-21 | no | Dec 2025: -74.5% · -2.3% | — | 62 | no | +25.7% · +6.5% |
-| Flat base | 2026-01-16 → 2026-04-27 | 2026-04-28 | no | Dec 2025: -74.5% · -2.3% | Dec 2025 | 46 | no | +32.4% · +12.1% |
-| Double bottom | 2026-02-27 → 2026-04-24 | 2026-04-27 | no | Dec 2025: -74.5% · -2.3% | — | 45 | no | +36.6% · +15.7% |
+| Base on top of base | 2026-07-23 → 2026-08-07 | 2026-08-10 | no | Mar 2026: +145.3% · +7.5% | — | 53 | yes | +4.7% · -16.1% |
+| Base on top of base | 2026-05-21 → 2026-07-09 | 2026-07-10 | no | Mar 2026: +145.3% · +7.5% | Mar 2026 | 32 | yes | +16.6% · -6.6% |
+| Ascending base | 2026-03-18 → 2026-06-23 | 2026-06-24 | no | Mar 2026: +145.3% · +7.5% | Mar 2026 | 21 | yes | +21.5% · -2.7% |
+| Double bottom | 2026-05-21 → 2026-06-22 | 2026-06-23 | no | Mar 2026: +145.3% · +7.5% | Mar 2026 | 20 | yes | +27.8% · +2.4% |
+| Saucer with handle | 2025-09-24 → 2026-05-20 | 2026-05-21 | no | Dec 2025: -74.5% · -2.3% | Sep 2025, Dec 2025 | 62 | no | +25.7% · +0.7% |
+| Base on top of base | 2026-04-29 → 2026-05-20 | 2026-05-21 | no | Dec 2025: -74.5% · -2.3% | — | 62 | no | +25.7% · +0.7% |
+| Flat base | 2026-01-16 → 2026-04-27 | 2026-04-28 | no | Dec 2025: -74.5% · -2.3% | Dec 2025 | 46 | no | +32.4% · +6.0% |
+| Double bottom | 2026-02-27 → 2026-04-24 | 2026-04-27 | no | Dec 2025: -74.5% · -2.3% | — | 45 | no | +36.6% · +9.4% |
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 973). It ranks 973 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +25.4%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 973). It ranks 973 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +19.5%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2003-04-11 (23.7 years ago).
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹1,041.40 | ₹1,264.00 | ₹740.00 | 17.6% | ₹978.02 | ₹1,032.96 |
+| ₹984.90 | ₹1,264.00 | ₹740.00 | 22.1% | ₹972.37 | ₹1,031.08 |
 
-**Volume.** The last 3 weeks traded 1.01x the average day of the 10 weeks before them — about the same — week by week 1.59x → 0.71x → 0.59x (falling), while the price went +5.7%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 91,652 shares a day. The last 10 sessions averaged 1.03x the 50 before them — about the same. Over those 50 sessions the up days traded 1.46x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-11-08, 2026-11-20) against 1 such down week (2026-10-09) — accumulation. Inside the base on top of base (broke out 2026-08-10) — dry-up near the low: the quietest week near the low (2026-08-07) traded 51.7% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 0.98x the average day of the 10 weeks before them — about the same — week by week 1.59x → 0.71x → 0.75x (mixed), while the price went -0.1%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 93,823 shares a day. The last 10 sessions averaged 0.70x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.38x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-11-08, 2026-11-20) against 1 such down week (2026-10-09) — accumulation. Inside the base on top of base (broke out 2026-08-10) — dry-up near the low: the quietest week near the low (2026-08-07) traded 51.7% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹1,264.00 is 21.4% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 128,313 shares — 40% above today's normal volume of 91,652 (a major breakout: 200%+ above, 274,956+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹1,264.00 is 28.3% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 131,353 shares — 40% above today's normal volume of 93,823 (a major breakout: 200%+ above, 281,469+). The Nifty 500 is in an uptrend today.
 
-**§11:** -11.3% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -16.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 **Base on top of base** — the rules, one by one (core rules must all pass for the pattern to qualify):
 
@@ -165,7 +165,7 @@ Industry: Packaging (Industrial Products).
 
 **Annual growth against its earlier rate:** EPS -22.5% a year from Mar 2023 to Mar 2025, then -78.5% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 14.2** — the close of 2026-12-08 (₹1,041.40) ÷ the EPS of the four quarters to Sep 2026 (₹73.53); under the 25–50 at which most of the biggest winners began; a year ago 34.4. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 13.4** — the close of 2026-12-11 (₹984.90) ÷ the EPS of the four quarters to Sep 2026 (₹73.53); under the 25–50 at which most of the biggest winners began; a year ago 35.3. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 

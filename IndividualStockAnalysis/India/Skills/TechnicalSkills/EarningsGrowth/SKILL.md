@@ -82,6 +82,8 @@ demerged business's shell, the capital before a pre-IPO bonus) is put on the lis
 
 ## Running it
 
+**Refresh first:** `python3 ../run_all.py` (in `Skills/TechnicalSkills/`) brings the data up to today and then runs the three skills; the commands below are the single steps.
+
 ```bash
 cd IndividualStockAnalysis/India/QuarterlyResults
 python3 fetch_financials.py                 # refresh all 1,254 companies (about 2 hours; resumes; --only SYM,SYM)

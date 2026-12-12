@@ -1,20 +1,20 @@
 # UFBL — UNITED FOODBRANDS LIMITED
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**High tight flag: Breakout on 2026-08-05 over the pivot ₹763.35 on volume -19.5% vs normal; last close ₹504.70, -33.9% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules).** Does not qualify — fails breakout volume.
+**High tight flag: Breakout on 2026-08-05 over the pivot ₹763.35 on volume -19.5% vs normal; last close ₹530.30, -30.5% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules).** Does not qualify — fails breakout volume.
 
-**§11:** -33.9% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -30.5% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/UFBL.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,059). It ranks 1,059 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +173.8%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,059). It ranks 1,059 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +193.7%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2021-04-07 (5.7 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.69x the average day of the 10 weeks before them — lighter — week by week 0.56x → 0.73x → 0.85x (rising), while the price went -8.3%: **selling drying up — lighter volume as the price falls**.
+The last 3 weeks traded 0.77x the average day of the 10 weeks before them — about the same — week by week 0.56x → 0.73x → 0.97x (rising), while the price went -3.7%: **volume about the same as before**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (37,164 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 20,879 | 0.56x | -7.2% |
 | 2026-12-04 | 5 | 27,160 | 0.73x | -2.1% |
-| 2026-12-08 (in progress) | 2 | 31,421 | 0.85x | +0.9% |
-| **The 3 weeks** | 11 | 25,651 | **0.69x** | **-8.3%** |
+| 2026-12-11 | 5 | 36,062 | 0.97x | +6.0% |
+| **The 3 weeks** | 14 | 28,544 | **0.77x** | **-3.7%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹504.70 | ₹850.00 | ₹172.34 | 40.6% | ₹575.35 | ₹644.29 | 35,449 |
+| ₹530.30 | ₹850.00 | ₹172.34 | 37.6% | ₹577.90 | ₹645.14 | 34,443 |
 
 ## The pattern: High tight flag
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | flag low −18% | 2026-07-22 | ₹623.10 |
 | Pivot | 2026-07-10 | ₹763.35 |
 | Breakout | 2026-08-05 | ₹771.85 |
-| Last close | 2026-12-08 | ₹504.70 |
+| Last close | 2026-12-11 | ₹530.30 |
 
 ## The rules, one by one
 
@@ -75,7 +75,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Saucer with handle | 2025-08-29 | Breakout on 2026-04-10 over the pivot ₹275.69 on volume +2.7% vs normal; last close ₹504.70, +83.1% from the pivot | no | clear uptrend, prior uptrend, saucer shallow, vs market, handle length, upper half, above 10wk, handle drop, breakout volume, rs recovery |
-| Double bottom | 2026-02-09 | Breakout on 2026-04-08 over the pivot ₹242.00 on volume +92.0% vs normal; last close ₹504.70, +108.6% from the pivot | no | clear uptrend, base length, second bottom, rs in base, rs recovery |
+| Saucer with handle | 2025-08-29 | Breakout on 2026-04-10 over the pivot ₹275.69 on volume +2.7% vs normal; last close ₹530.30, +92.4% from the pivot | no | clear uptrend, prior uptrend, saucer shallow, vs market, handle length, upper half, above 10wk, handle drop, breakout volume, rs recovery |
+| Double bottom | 2026-02-09 | Breakout on 2026-04-08 over the pivot ₹242.00 on volume +92.0% vs normal; last close ₹530.30, +119.1% from the pivot | no | clear uptrend, base length, second bottom, rs in base, rs recovery |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

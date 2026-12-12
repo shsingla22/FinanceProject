@@ -1,14 +1,14 @@
 # EMBDL — Embassy Developments Ltd.
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
 
-**Chart:** Cup with handle: Breakout on 2026-02-06 over the pivot ₹67.88 on volume -58.0% vs normal; last close ₹49.20, -27.5% from the pivot — since fallen below the base's last low. Does not qualify — fails clear uptrend, vs market, rounded, base length, shakeout, upper half, above 10wk, no wedge, breakout volume, consolidation, rs recovery, rs outperform.
+**Chart:** Cup with handle: Breakout on 2026-02-06 over the pivot ₹67.88 on volume -58.0% vs normal; last close ₹49.79, -26.6% from the pivot — since fallen below the base's last low. Does not qualify — fails clear uptrend, vs market, rounded, base length, shakeout, upper half, above 10wk, no wedge, breakout volume, consolidation, rs recovery, rs outperform.
 
 **Earnings:** Sep 2026: EPS a loss now, sales -40.9% on the same quarter a year earlier; EPS — a year over 3 years; return on equity -9.1%. Does not qualify — fails eps latest, excl one offs, operations, margin steady, pat vs sales, sales growth, eps each year, annual growth, roe.
 
 **Together:** a pattern, but none that passes its core rules; the latest quarter is not strong. Neither rising.
 
-**Rating: E 18** — earnings E 16, chart E 21 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+**Rating: E 19** — earnings E 16, chart E 21 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
 
 ![price, patterns and earnings on one time axis](../charts/EMBDL.png)
 
@@ -42,12 +42,12 @@ The pattern stays pass or fail; its part of the rating is the share of its core 
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
-| **Pattern** (35%) — **6** | The pattern's core rules, and whether its breakout holds | Cup with handle, breakout 2026-02-06: passes 8 of 20 core rules; the last close -27.5% from the pivot — back under it | 6 |
-| **Price trend** (20%) — **40** | Against the 30-week average, and the 52-week high | sideways; 43.1% below the 52-week high | 40 |
-| **Relative strength** (25%) — **3** | The RS line against the Nifty 500 over 26 weeks | -22.5% | 5 |
-|  | The RS line against its 52-week high | 35.0% below it | 0 |
-| **Volume** (20%) — **50** | The last 3 weeks against the 10 before | 1.08x, the price -1.6%: volume about the same as before | 50 |
-|  | Volume on up days against down days, 50 sessions | 0.75x | 25 |
+| **Pattern** (35%) — **6** | The pattern's core rules, and whether its breakout holds | Cup with handle, breakout 2026-02-06: passes 8 of 20 core rules; the last close -26.7% from the pivot — back under it | 6 |
+| **Price trend** (20%) — **40** | Against the 30-week average, and the 52-week high | sideways; 41.4% below the 52-week high | 40 |
+| **Relative strength** (25%) — **4** | The RS line against the Nifty 500 over 26 weeks | -21.4% | 7 |
+|  | The RS line against its 52-week high | 34.1% below it | 0 |
+| **Volume** (20%) — **50** | The last 3 weeks against the 10 before | 1.15x, the price -0.5%: volume about the same as before | 50 |
+|  | Volume on up days against down days, 50 sessions | 0.76x | 26 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 1 up, 0 down | 75 |
 
 ## The connections
@@ -87,7 +87,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is moving sideways (neither above a rising 30-week average nor below a falling one), 43.1% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -22.5%.
+**The price** is moving sideways (neither above a rising 30-week average nor below a falling one), 41.4% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -21.4%.
 
 **The earnings**: the latest quarter is not strong (EPS a loss now on sales -40.9%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: -319.8% → a loss now → a loss now.
 
@@ -95,19 +95,19 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -41.6%, Nifty 500 +1.9%, Nifty Microcap 250 +7.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -39.9%, Nifty 500 +1.3%, Nifty Microcap 250 +7.0%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2007-03-23 (19.7 years ago).
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹49.20 | ₹86.49 | ₹39.46 | 43.1% | ₹51.35 | ₹57.56 |
+| ₹49.79 | ₹84.97 | ₹39.46 | 41.4% | ₹51.41 | ₹57.58 |
 
-**Volume.** The last 3 weeks traded 1.08x the average day of the 10 weeks before them — about the same — week by week 0.85x → 1.38x → 0.78x (mixed), while the price went -1.6%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 2,515,553 shares a day. The last 10 sessions averaged 1.11x the 50 before them — about the same. Over those 50 sessions the up days traded 0.75x the volume of the down days (more on the way down). In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-09-25) against 0 such down weeks — accumulation. Inside the cup with handle (broke out 2026-02-06) — dry-up near the low: the quietest week near the low (2026-02-01) traded 66.5% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 1.15x the average day of the 10 weeks before them — about the same — week by week 0.85x → 1.38x → 1.16x (mixed), while the price went -0.5%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 2,620,921 shares a day. The last 10 sessions averaged 1.29x the 50 before them — volume is rising. Over those 50 sessions the up days traded 0.76x the volume of the down days (more on the way down). In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-09-25) against 0 such down weeks — accumulation. Inside the cup with handle (broke out 2026-02-06) — dry-up near the low: the quietest week near the low (2026-02-01) traded 66.5% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹86.49 is 75.8% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 3,521,775 shares — 40% above today's normal volume of 2,515,553 (a major breakout: 200%+ above, 7,546,659+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹84.97 is 70.7% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 3,669,290 shares — 40% above today's normal volume of 2,620,921 (a major breakout: 200%+ above, 7,862,763+). The Nifty 500 is in an uptrend today.
 
-**§11:** -27.5% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -26.7% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 **Cup with handle** — the rules, one by one (core rules must all pass for the pattern to qualify):
 

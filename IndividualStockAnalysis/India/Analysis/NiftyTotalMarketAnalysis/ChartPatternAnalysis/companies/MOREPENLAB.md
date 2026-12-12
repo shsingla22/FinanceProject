@@ -1,20 +1,20 @@
 # MOREPENLAB — MOREPEN LAB. LTD
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Saucer with handle: Breakout on 2026-08-04 over the pivot ₹64.58 on volume +462.4% vs normal; last close ₹84.02, +30.1% from the pivot.** Does not qualify — fails clear uptrend, saucer shallow, vs market, above 10wk, handle drop, wide loose.
+**Saucer with handle: Breakout on 2026-08-04 over the pivot ₹64.58 on volume +462.4% vs normal; last close ₹82.91, +28.4% from the pivot.** Does not qualify — fails clear uptrend, saucer shallow, vs market, above 10wk, handle drop, wide loose.
 
-**§11:** +30.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +28.4% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/MOREPENLAB.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 733). Its size segment is the Nifty Microcap 250. Over the last year: the stock +94.9%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 733). Its size segment is the Nifty Microcap 250. Over the last year: the stock +95.2%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 1999-11-24 (27.0 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.34x the average day of the 10 weeks before them — lighter — week by week 0.37x → 0.34x → 0.26x (falling), while the price went -6.8%: **selling drying up — lighter volume as the price falls**.
+The last 3 weeks traded 0.30x the average day of the 10 weeks before them — lighter — week by week 0.37x → 0.34x → 0.21x (falling), while the price went -8.0%: **selling drying up — lighter volume as the price falls**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (11,430,248 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 4,268,756 | 0.37x | -8.2% |
 | 2026-12-04 | 5 | 3,837,088 | 0.34x | +7.8% |
-| 2026-12-08 (in progress) | 2 | 2,964,617 | 0.26x | -5.7% |
-| **The 3 weeks** | 11 | 3,835,427 | **0.34x** | **-6.8%** |
+| 2026-12-11 | 5 | 2,353,913 | 0.21x | -7.0% |
+| **The 3 weeks** | 14 | 3,430,716 | **0.30x** | **-8.0%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹84.02 | ₹150.70 | ₹33.05 | 44.2% | ₹103.04 | ₹85.81 | 8,360,016 |
+| ₹82.91 | ₹150.70 | ₹33.05 | 45.0% | ₹102.93 | ₹85.77 | 7,601,556 |
 
 ## The pattern: Saucer with handle
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | saucer low −50% ₹33.05 | 2026-03-30 | ₹33.05 |
 | Pivot | 2026-07-15 | ₹64.58 |
 | Breakout | 2026-08-04 | ₹69.18 |
-| Last close | 2026-12-08 | ₹84.02 |
+| Last close | 2026-12-11 | ₹82.91 |
 
 ## The rules, one by one
 
@@ -80,8 +80,8 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Base on top of base | 2026-07-01 | Breakout on 2026-08-04 over the pivot ₹64.58 on volume +462.4% vs normal; last close ₹84.02, +30.1% from the pivot | no | clear uptrend, short advance, market new lows, consolidation, rs in base |
-| Flat base | 2026-05-11 | Breakout on 2026-06-15 over the pivot ₹51.80 on volume +256.6% vs normal; last close ₹84.02, +62.2% from the pivot | no | clear uptrend, flat length, flat depth, sideways, consolidation, rs recovery |
-| Double bottom | 2025-09-18 | Breakout on 2026-06-10 over the pivot ₹48.84 on volume +806.5% vs normal; last close ₹84.02, +72.0% from the pivot | no | clear uptrend, vs market, base length, wide loose, rs recovery |
+| Base on top of base | 2026-07-01 | Breakout on 2026-08-04 over the pivot ₹64.58 on volume +462.4% vs normal; last close ₹82.91, +28.4% from the pivot | no | clear uptrend, short advance, market new lows, consolidation, rs in base |
+| Flat base | 2026-05-11 | Breakout on 2026-06-15 over the pivot ₹51.80 on volume +256.6% vs normal; last close ₹82.91, +60.1% from the pivot | no | clear uptrend, flat length, flat depth, sideways, consolidation, rs recovery |
+| Double bottom | 2025-09-18 | Breakout on 2026-06-10 over the pivot ₹48.84 on volume +806.5% vs normal; last close ₹82.91, +69.8% from the pivot | no | clear uptrend, vs market, base length, wide loose, rs recovery |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

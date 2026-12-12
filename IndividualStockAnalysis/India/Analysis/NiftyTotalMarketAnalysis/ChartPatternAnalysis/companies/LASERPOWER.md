@@ -1,20 +1,20 @@
 # LASERPOWER — LASER POWER & INFRA LTD
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-08-17 over the pivot ₹317.00; last close ₹207.19, -34.6% from the pivot — since fallen below the base's last low.** Does not qualify — fails flat length, consolidation.
+**Flat base: Breakout on 2026-08-17 over the pivot ₹317.00; last close ₹200.99, -36.6% from the pivot — since fallen below the base's last low.** Does not qualify — fails flat length, consolidation.
 
-**§11:** -34.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -36.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/LASERPOWER.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 932). It ranks 932 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -21.0%, Nifty 500 +4.5%, Nifty Microcap 250 -0.3%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 932). It ranks 932 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -23.4%, Nifty 500 +4.3%, Nifty Microcap 250 -0.8%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2026-07-16 (0.4 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.77x the average day of the 10 weeks before them — about the same — week by week 0.68x → 0.73x → 1.06x (rising), while the price went +9.1%: **volume about the same as before**.
+The last 3 weeks traded 0.71x the average day of the 10 weeks before them — lighter — week by week 0.68x → 0.73x → 0.71x (mixed), while the price went +5.8%: **rising on lighter volume**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (689,562 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 470,583 | 0.68x | +0.0% |
 | 2026-12-04 | 5 | 501,392 | 0.73x | +2.5% |
-| 2026-12-08 (in progress) | 2 | 732,426 | 1.06x | +6.4% |
-| **The 3 weeks** | 11 | 532,195 | **0.77x** | **+9.1%** |
+| 2026-12-11 | 5 | 490,691 | 0.71x | +3.2% |
+| **The 3 weeks** | 14 | 488,768 | **0.71x** | **+5.8%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹207.19 | ₹343.50 | ₹175.15 | 39.7% | ₹211.44 | — | 631,776 |
+| ₹200.99 | ₹343.50 | ₹175.15 | 41.5% | ₹210.82 | — | 617,240 |
 
 ## The pattern: Flat base
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | low −15% | 2026-08-13 | ₹270.05 |
 | Pivot | 2026-07-27 | ₹317.00 |
 | Breakout | 2026-08-17 | ₹324.35 |
-| Last close | 2026-12-08 | ₹207.19 |
+| Last close | 2026-12-11 | ₹200.99 |
 
 ## The rules, one by one
 

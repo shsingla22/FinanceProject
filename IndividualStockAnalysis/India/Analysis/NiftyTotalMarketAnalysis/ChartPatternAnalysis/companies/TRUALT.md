@@ -1,20 +1,20 @@
 # TRUALT — TRUALT BIOENERGY LIMITED
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-06-09 over the pivot ₹526.70 on volume +111.4% vs normal; last close ₹297.00, -43.6% from the pivot — since fallen below the base's last low.** Does not qualify — fails flat depth.
+**Flat base: Breakout on 2026-06-09 over the pivot ₹526.70 on volume +111.4% vs normal; last close ₹281.50, -46.6% from the pivot — since fallen below the base's last low.** Does not qualify — fails flat depth.
 
-**§11:** -43.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -46.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/TRUALT.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 935). It ranks 935 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -31.1%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 935). It ranks 935 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -33.0%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2025-10-03 (1.2 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.10x the average day of the 10 weeks before them — about the same — week by week 0.32x → 0.83x → 3.31x (rising), while the price went -9.0%: **volume about the same as before**.
+The last 3 weeks traded 1.28x the average day of the 10 weeks before them — heavier — week by week 0.32x → 0.83x → 2.49x (rising), while the price went -13.7%: **selling — heavier volume as the price falls**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (278,987 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 88,288 | 0.32x | -2.0% |
 | 2026-12-04 | 5 | 232,150 | 0.83x | -4.0% |
-| 2026-12-08 (in progress) | 2 | 923,606 | 3.31x | -3.2% |
-| **The 3 weeks** | 11 | 305,556 | **1.10x** | **-9.0%** |
+| 2026-12-11 | 5 | 695,232 | 2.49x | -8.3% |
+| **The 3 weeks** | 14 | 356,433 | **1.28x** | **-13.7%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹297.00 | ₹542.00 | ₹295.55 | 45.2% | ₹360.67 | ₹424.13 | 263,809 |
+| ₹281.50 | ₹542.00 | ₹274.15 | 48.1% | ₹359.12 | ₹423.61 | 267,815 |
 
 ## The pattern: Flat base
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | base high ₹526.70 | 2026-06-08 | ₹526.70 |
 | Pivot | 2026-06-08 | ₹526.70 |
 | Breakout | 2026-06-09 | ₹531.95 |
-| Last close | 2026-12-08 | ₹297.00 |
+| Last close | 2026-12-11 | ₹281.50 |
 
 ## The rules, one by one
 
@@ -73,6 +73,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Ascending base | 2026-03-12 | Breakout on 2026-04-06 over the pivot ₹418.00 on volume -53.8% vs normal; last close ₹297.00, -28.9% from the pivot — since fallen below the base's last low | no | clear uptrend, three pullbacks, market pullbacks, breakout volume, consolidation, rs recovery |
+| Ascending base | 2026-03-12 | Breakout on 2026-04-06 over the pivot ₹418.00 on volume -53.8% vs normal; last close ₹281.50, -32.7% from the pivot — since fallen below the base's last low | no | clear uptrend, three pullbacks, market pullbacks, breakout volume, consolidation, rs recovery |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

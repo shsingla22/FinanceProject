@@ -1,20 +1,20 @@
 # SYNCOMF — SYNCOM FORMU (I) LTD
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Ascending base: Breakout on 2026-09-22 over the pivot ₹20.38 on volume +14.0% vs normal; last close ₹29.16, +43.1% from the pivot.** Does not qualify — fails clear uptrend, market pullbacks, breakout volume.
+**Ascending base: Breakout on 2026-09-22 over the pivot ₹20.38 on volume +14.0% vs normal; last close ₹27.50, +34.9% from the pivot.** Does not qualify — fails clear uptrend, market pullbacks, breakout volume.
 
-**§11:** +43.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +34.9% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/SYNCOMF.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,199). It ranks 1,199 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +88.6%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,199). It ranks 1,199 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +81.6%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2022-11-18 (4.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹10.21 on 2026-03-30, with the Nifty 500 in a correction, and is +185.6% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2022-11-18 (4.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹10.21 on 2026-03-30, with the Nifty 500 in a correction, and is +169.3% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 2.87x the average day of the 10 weeks before them — heavier — week by week 1.16x → 4.24x → 2.91x (mixed), while the price went +33.2%: **buying — heavier volume as the price rises**.
+The last 3 weeks traded 2.46x the average day of the 10 weeks before them — heavier — week by week 1.16x → 4.24x → 1.73x (mixed), while the price went +25.6%: **buying — heavier volume as the price rises**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (23,180,244 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 26,852,642 | 1.16x | +9.6% |
 | 2026-12-04 | 5 | 98,177,407 | 4.24x | +24.8% |
-| 2026-12-08 (in progress) | 2 | 67,345,959 | 2.91x | -2.6% |
-| **The 3 weeks** | 11 | 66,635,411 | **2.87x** | **+33.2%** |
+| 2026-12-11 | 5 | 40,100,494 | 1.73x | -8.2% |
+| **The 3 weeks** | 14 | 57,057,148 | **2.46x** | **+25.6%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹29.16 | ₹30.98 | ₹10.21 | 5.9% | ₹23.20 | ₹18.47 | 35,048,165 |
+| ₹27.50 | ₹30.98 | ₹10.21 | 11.2% | ₹23.03 | ₹18.42 | 29,571,937 |
 
 ## The pattern: Ascending base
 
@@ -43,7 +43,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | −18% | 2026-09-16 | ₹16.61 |
 | Pivot | 2026-08-28 | ₹20.38 |
 | Breakout | 2026-09-22 | ₹20.40 |
-| Last close | 2026-12-08 | ₹29.16 |
+| Last close | 2026-12-11 | ₹27.50 |
 
 ## The rules, one by one
 
@@ -77,6 +77,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Cup with handle | 2026-02-10 | Breakout on 2026-05-25 over the pivot ₹15.14 on volume +1128.7% vs normal; last close ₹29.16, +92.6% from the pivot | no | clear uptrend, prior uptrend, rounded, shakeout, no wedge, handle drop, rs recovery, rs outperform |
+| Cup with handle | 2026-02-10 | Breakout on 2026-05-25 over the pivot ₹15.14 on volume +1128.7% vs normal; last close ₹27.50, +81.6% from the pivot | no | clear uptrend, prior uptrend, rounded, shakeout, no wedge, handle drop, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

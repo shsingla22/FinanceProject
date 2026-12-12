@@ -14,7 +14,7 @@
 
 **Annual growth against its earlier rate:** EPS -18.4% a year from Dec 2022 to Dec 2024, then -21.0% in Dec 2025 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 20.9** — the close of 2026-12-08 (₹3,308.40) ÷ the EPS of the four quarters to Sep 2026 (₹158.48); under the 25–50 at which most of the biggest winners began; a year ago 26.6. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 20.9** — the close of 2026-12-11 (₹3,305.30) ÷ the EPS of the four quarters to Sep 2026 (₹158.48); under the 25–50 at which most of the biggest winners began; a year ago 26.4. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ## Quarterly results
 

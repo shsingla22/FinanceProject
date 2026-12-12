@@ -1,20 +1,20 @@
 # DEEPAKFERT — Deepak Fertilisers & Petrochemicals Corp. Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Cup with handle: Breakout on 2026-07-28 over the pivot ₹1,642.00 on volume -31.0% vs normal; last close ₹1,509.60, -8.1% from the pivot — since fallen below the base's last low.** Does not qualify — fails vs market, rounded, base length, shakeout, upper half, breakout volume, consolidation.
+**Cup with handle: Breakout on 2026-07-28 over the pivot ₹1,642.00 on volume -31.0% vs normal; last close ₹1,459.80, -11.1% from the pivot — since fallen below the base's last low.** Does not qualify — fails vs market, rounded, base length, shakeout, upper half, breakout volume, consolidation.
 
-**§11:** -8.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -11.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/DEEPAKFERT.png)
 
-**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock +14.3%, Nifty 500 +2.0%, Nifty Smallcap 250 +8.8%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock +12.9%, Nifty 500 +1.6%, Nifty Smallcap 250 +9.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2003-01-17 (23.9 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.89x the average day of the 10 weeks before them — about the same — week by week 0.88x → 1.00x → 0.65x (mixed), while the price went +5.0%: **volume about the same as before**.
+The last 3 weeks traded 0.81x the average day of the 10 weeks before them — about the same — week by week 0.88x → 1.00x → 0.56x (mixed), while the price went +1.6%: **volume about the same as before**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (433,951 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 381,276 | 0.88x | +0.7% |
 | 2026-12-04 | 5 | 434,675 | 1.00x | +5.2% |
-| 2026-12-08 (in progress) | 2 | 280,778 | 0.65x | -0.8% |
-| **The 3 weeks** | 11 | 387,276 | **0.89x** | **+5.0%** |
+| 2026-12-11 | 5 | 242,228 | 0.56x | -4.1% |
+| **The 3 weeks** | 14 | 350,687 | **0.81x** | **+1.6%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹1,509.60 | ₹1,681.00 | ₹866.40 | 10.2% | ₹1,330.54 | ₹1,426.84 | 458,757 |
+| ₹1,459.80 | ₹1,681.00 | ₹866.40 | 13.2% | ₹1,325.56 | ₹1,425.18 | 457,588 |
 
 ## The pattern: Cup with handle
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | cup low −12% ₹1,475.70 | 2026-07-13 | ₹1,475.70 |
 | Pivot | 2026-07-16 | ₹1,642.00 |
 | Breakout | 2026-07-28 | ₹1,647.40 |
-| Last close | 2026-12-08 | ₹1,509.60 |
+| Last close | 2026-12-11 | ₹1,459.80 |
 
 ## The rules, one by one
 

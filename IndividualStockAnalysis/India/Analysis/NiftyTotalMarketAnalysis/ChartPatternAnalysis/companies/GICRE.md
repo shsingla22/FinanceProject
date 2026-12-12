@@ -1,20 +1,20 @@
 # GICRE — General Insurance Corporation of India
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Cup with handle: Breakout on 2026-04-01 over the pivot ₹376.40 on volume +58.2% vs normal; last close ₹333.85, -11.3% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, rounded, base length, upper half, above 10wk, rs recovery.
+**Cup with handle: Breakout on 2026-04-01 over the pivot ₹376.40 on volume +58.2% vs normal; last close ₹336.45, -10.6% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, rounded, base length, upper half, above 10wk, rs recovery.
 
-**§11:** -11.3% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -10.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/GICRE.png)
 
-**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -13.9%, Nifty 500 +2.0%, Nifty Midcap 150 +2.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -11.9%, Nifty 500 +1.6%, Nifty Midcap 150 +2.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2017-10-25 (9.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.68x the average day of the 10 weeks before them — lighter — week by week 0.50x → 0.89x → 0.55x (mixed), while the price went +0.5%: **quiet — lighter volume with the price flat**.
+The last 3 weeks traded 0.63x the average day of the 10 weeks before them — lighter — week by week 0.50x → 0.89x → 0.48x (mixed), while the price went +1.2%: **quiet — lighter volume with the price flat**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (743,057 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 371,264 | 0.50x | +1.0% |
 | 2026-12-04 | 5 | 659,103 | 0.89x | -0.2% |
-| 2026-12-08 (in progress) | 2 | 405,218 | 0.55x | -0.3% |
-| **The 3 weeks** | 11 | 508,273 | **0.68x** | **+0.5%** |
+| 2026-12-11 | 5 | 357,637 | 0.48x | +0.5% |
+| **The 3 weeks** | 14 | 469,197 | **0.63x** | **+1.2%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹333.85 | ₹417.95 | ₹308.00 | 20.1% | ₹328.87 | ₹349.80 | 730,531 |
+| ₹336.45 | ₹417.95 | ₹308.00 | 19.5% | ₹329.12 | ₹349.88 | 720,606 |
 
 ## The pattern: Cup with handle
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | cup low −13% ₹350.25 | 2026-03-09 | ₹350.25 |
 | Pivot | 2026-03-18 | ₹376.40 |
 | Breakout | 2026-04-01 | ₹380.10 |
-| Last close | 2026-12-08 | ₹333.85 |
+| Last close | 2026-12-11 | ₹336.45 |
 
 ## The rules, one by one
 
@@ -81,7 +81,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2026-02-10 | Breakout on 2026-04-01 over the pivot ₹376.40 on volume +58.2% vs normal; last close ₹333.85, -11.3% from the pivot | no | clear uptrend, prior uptrend, base length, rs recovery |
-| Double bottom | 2025-11-14 | Breakout on 2026-02-10 over the pivot ₹394.00 on volume +219.4% vs normal; last close ₹333.85, -15.3% from the pivot — since fallen below the base's last low (another base of the same kind, from 2025-08-18, broke out the same day) | no | clear uptrend, prior uptrend, depth, vs market, upper half, above 10wk, rs recovery, rs outperform |
+| Double bottom | 2026-02-10 | Breakout on 2026-04-01 over the pivot ₹376.40 on volume +58.2% vs normal; last close ₹336.45, -10.6% from the pivot | no | clear uptrend, prior uptrend, base length, rs recovery |
+| Double bottom | 2025-11-14 | Breakout on 2026-02-10 over the pivot ₹394.00 on volume +219.4% vs normal; last close ₹336.45, -14.6% from the pivot — since fallen below the base's last low (another base of the same kind, from 2025-08-18, broke out the same day) | no | clear uptrend, prior uptrend, depth, vs market, upper half, above 10wk, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

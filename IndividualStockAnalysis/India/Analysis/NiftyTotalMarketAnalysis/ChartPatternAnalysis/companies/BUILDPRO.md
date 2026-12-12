@@ -1,20 +1,20 @@
 # BUILDPRO — SHANKARA BUILDPRO LIMITED
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Ascending base: Breakout on 2026-11-04 over the pivot ₹180.20 on volume +43.4% vs normal; last close ₹149.18, -17.2% from the pivot — since fallen below the base's last low.** Does not qualify — fails three pullbacks, market pullbacks, rs recovery, rs outperform.
+**Ascending base: Breakout on 2026-11-04 over the pivot ₹180.20 on volume +43.4% vs normal; last close ₹167.30, -7.2% from the pivot.** Does not qualify — fails three pullbacks, market pullbacks, rs recovery, rs outperform.
 
-**§11:** -17.2% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -7.2% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/BUILDPRO.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,009). It ranks 1,009 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -8.2%, Nifty 500 +3.5%, Nifty Microcap 250 +15.4%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,009). It ranks 1,009 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +2.9%, Nifty 500 +3.2%, Nifty Microcap 250 +14.8%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2026-01-09 (0.9 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.75x the average day of the 10 weeks before them — lighter — week by week 1.52x → 0.23x → 0.50x (mixed), while the price went -19.5%: **selling drying up — lighter volume as the price falls**.
+The last 3 weeks traded 2.08x the average day of the 10 weeks before them — heavier — week by week 1.52x → 0.23x → 4.38x (mixed), while the price went -9.8%: **selling — heavier volume as the price falls**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (619,271 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 939,069 | 1.52x | -8.7% |
 | 2026-12-04 | 5 | 144,553 | 0.23x | -4.3% |
-| 2026-12-08 (in progress) | 2 | 311,270 | 0.50x | -7.9% |
-| **The 3 weeks** | 11 | 463,780 | **0.75x** | **-19.5%** |
+| 2026-12-11 | 5 | 2,715,146 | 4.38x | +3.3% |
+| **The 3 weeks** | 14 | 1,289,626 | **2.08x** | **-9.8%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹149.18 | ₹276.00 | ₹127.20 | 46.0% | ₹191.32 | ₹222.64 | 600,153 |
+| ₹167.30 | ₹276.00 | ₹127.20 | 39.4% | ₹193.14 | ₹223.24 | 841,593 |
 
 ## The pattern: Ascending base
 
@@ -43,7 +43,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | −15% | 2026-11-02 | ₹152.36 |
 | Pivot | 2026-02-11 | ₹180.20 |
 | Breakout | 2026-11-04 | ₹182.03 |
-| Last close | 2026-12-08 | ₹149.18 |
+| Last close | 2026-12-11 | ₹167.30 |
 
 ## The rules, one by one
 
@@ -77,9 +77,9 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Base on top of base | 2026-04-20 | Breakout on 2026-07-10 over the pivot ₹248.80 on volume +417.1% vs normal; last close ₹149.18, -40.0% from the pivot — since fallen below the base's last low | no | market new lows |
-| Double bottom | 2026-05-19 | Breakout on 2026-07-09 over the pivot ₹239.80 on volume +817.7% vs normal; last close ₹149.18, -37.8% from the pivot (another base of the same kind, from 2026-04-20, broke out the same day) | no | vs market, base length, rs in base, rs recovery |
-| Cup with handle | 2026-02-26 | Breakout on 2026-04-06 over the pivot ₹209.00 on volume +52.3% vs normal; last close ₹149.18, -28.6% from the pivot — since fallen below the base's last low | no | vs market, rounded, base length, shakeout, upper half, no wedge, handle drop, consolidation |
-| Flat base | 2026-02-26 | Breakout on 2026-04-06 over the pivot ₹210.04 on volume +52.3% vs normal; last close ₹149.18, -29.0% from the pivot — since fallen below the base's last low | no | flat length, flat depth, consolidation |
+| Base on top of base | 2026-04-20 | Breakout on 2026-07-10 over the pivot ₹248.80 on volume +417.1% vs normal; last close ₹167.30, -32.8% from the pivot — since fallen below the base's last low | no | market new lows |
+| Double bottom | 2026-05-19 | Breakout on 2026-07-09 over the pivot ₹239.80 on volume +817.7% vs normal; last close ₹167.30, -30.2% from the pivot (another base of the same kind, from 2026-04-20, broke out the same day) | no | vs market, base length, rs in base, rs recovery |
+| Cup with handle | 2026-02-26 | Breakout on 2026-04-06 over the pivot ₹209.00 on volume +52.3% vs normal; last close ₹167.30, -20.0% from the pivot — since fallen below the base's last low | no | vs market, rounded, base length, shakeout, upper half, no wedge, handle drop, consolidation |
+| Flat base | 2026-02-26 | Breakout on 2026-04-06 over the pivot ₹210.04 on volume +52.3% vs normal; last close ₹167.30, -20.3% from the pivot — since fallen below the base's last low | no | flat length, flat depth, consolidation |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

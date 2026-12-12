@@ -1,20 +1,20 @@
 # SUPRIYA — Supriya Lifescience Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Cup with handle: Breakout on 2026-09-21 over the pivot ₹933.15 on volume +82.5% vs normal; last close ₹691.30, -25.9% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, vs market, base length, upper half, above 10wk, no wedge, consolidation, rs recovery.
+**Cup with handle: Breakout on 2026-09-21 over the pivot ₹933.15 on volume +82.5% vs normal; last close ₹711.55, -23.7% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, vs market, base length, upper half, above 10wk, no wedge, consolidation, rs recovery.
 
-**§11:** -25.9% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -23.8% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/SUPRIYA.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -7.3%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -4.5%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2021-12-28 (4.9 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
+**Listed on NSE** on 2021-12-28 (5.0 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.77x the average day of the 10 weeks before them — heavier — week by week 2.35x → 1.43x → 1.45x (mixed), while the price went +11.5%: **buying — heavier volume as the price rises**.
+The last 3 weeks traded 1.68x the average day of the 10 weeks before them — heavier — week by week 2.35x → 1.43x → 1.41x (falling), while the price went +14.7%: **buying — heavier volume as the price rises**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (372,728 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 876,382 | 2.35x | +5.0% |
 | 2026-12-04 | 5 | 531,737 | 1.43x | +2.1% |
-| 2026-12-08 (in progress) | 2 | 539,196 | 1.45x | +4.0% |
-| **The 3 weeks** | 11 | 658,419 | **1.77x** | **+11.5%** |
+| 2026-12-11 | 5 | 525,625 | 1.41x | +7.0% |
+| **The 3 weeks** | 14 | 628,024 | **1.68x** | **+14.7%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹691.30 | ₹1,085.00 | ₹545.50 | 36.3% | ₹731.02 | ₹837.00 | 437,366 |
+| ₹711.55 | ₹1,085.00 | ₹545.50 | 34.4% | ₹733.04 | ₹837.67 | 440,377 |
 
 ## The pattern: Cup with handle
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | cup low −22% ₹740.45 | 2026-08-14 | ₹740.45 |
 | Pivot | 2026-09-10 | ₹933.15 |
 | Breakout | 2026-09-21 | ₹957.70 |
-| Last close | 2026-12-08 | ₹691.30 |
+| Last close | 2026-12-11 | ₹711.55 |
 
 ## The rules, one by one
 
@@ -81,6 +81,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Cup with handle | 2026-06-01 | Breakout on 2026-06-30 over the pivot ₹1,010.00 on volume +90.7% vs normal; last close ₹691.30, -31.6% from the pivot — since fallen below the base's last low | no | vs market, rounded, base length, shakeout, upper half, consolidation |
+| Cup with handle | 2026-06-01 | Breakout on 2026-06-30 over the pivot ₹1,010.00 on volume +90.7% vs normal; last close ₹711.55, -29.5% from the pivot — since fallen below the base's last low | no | vs market, rounded, base length, shakeout, upper half, consolidation |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

@@ -1,20 +1,20 @@
 # DPABHUSHAN — D. P. ABHUSHAN LIMITED
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-09-29 over the pivot ₹1,568.30 on volume +1290.3% vs normal; last close ₹1,985.20, +26.6% from the pivot.** Does not qualify — fails clear uptrend, flat depth, rs recovery.
+**Flat base: Breakout on 2026-09-29 over the pivot ₹1,568.30 on volume +1290.3% vs normal; last close ₹2,050.40, +30.7% from the pivot.** Does not qualify — fails clear uptrend, flat depth, rs recovery.
 
-**§11:** +26.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +30.7% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/DPABHUSHAN.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 990). It ranks 990 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +28.8%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 990). It ranks 990 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +33.8%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2020-11-03 (6.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings).
+**Listed on NSE** on 2020-11-03 (6.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹866.10 on 2026-05-20, with the Nifty 500 in a correction, and is +136.7% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.08x the average day of the 10 weeks before them — lighter — week by week 0.07x → 0.07x → 0.12x (mixed), while the price went +7.0%: **rising on lighter volume**.
+The last 3 weeks traded 0.09x the average day of the 10 weeks before them — lighter — week by week 0.07x → 0.07x → 0.13x (mixed), while the price went +10.5%: **rising on lighter volume**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (143,986 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 10,564 | 0.07x | -2.7% |
 | 2026-12-04 | 5 | 9,592 | 0.07x | +4.4% |
-| 2026-12-08 (in progress) | 2 | 16,674 | 0.12x | +5.2% |
-| **The 3 weeks** | 11 | 11,233 | **0.08x** | **+7.0%** |
+| 2026-12-11 | 5 | 18,426 | 0.13x | +8.7% |
+| **The 3 weeks** | 14 | 13,025 | **0.09x** | **+10.5%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹1,985.20 | ₹2,495.00 | ₹866.10 | 20.4% | ₹2,020.44 | ₹1,509.21 | 133,945 |
+| ₹2,050.40 | ₹2,495.00 | ₹866.10 | 17.8% | ₹2,026.96 | ₹1,511.38 | 114,285 |
 
 ## The pattern: Flat base
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | base high ₹1,568.30 | 2026-08-24 | ₹1,568.30 |
 | Pivot | 2026-08-24 | ₹1,568.30 |
 | Breakout | 2026-09-29 | ₹1,665.80 |
-| Last close | 2026-12-08 | ₹1,985.20 |
+| Last close | 2026-12-11 | ₹2,050.40 |
 
 ## The rules, one by one
 
@@ -73,6 +73,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2026-07-20 | Breakout on 2026-08-24 over the pivot ₹1,526.90 on volume -21.5% vs normal; last close ₹1,985.20, +30.0% from the pivot | no | clear uptrend, vs market, base length, second bottom, breakout volume, consolidation, rs recovery |
+| Double bottom | 2026-07-20 | Breakout on 2026-08-24 over the pivot ₹1,526.90 on volume -21.5% vs normal; last close ₹2,050.40, +34.3% from the pivot | no | clear uptrend, vs market, base length, second bottom, breakout volume, consolidation, rs recovery |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

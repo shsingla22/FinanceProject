@@ -1,6 +1,6 @@
 # ATLANTAELE — Atlanta Electricals Ltd.
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2025-10-03 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2025-10-03 → 2026-12-11*
 
 **Chart:** no chart pattern formed or broke out in the last year.
 
@@ -8,7 +8,7 @@
 
 **Together:** no pattern in the last year; the latest quarter is strong, but the earnings fail more than one core rule. Earnings ahead of the price.
 
-**Rating: C 46** — earnings B+ 74, chart E 17 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+**Rating: C 42** — earnings B+ 74, chart E 11 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
 
 ![price, patterns and earnings on one time axis](../charts/ATLANTAELE.png)
 
@@ -36,18 +36,18 @@ Pass and fail above are the two skills' verdicts. The rating says how far the co
 | **Return on equity** (10%) — **89** | Return on equity | 31.6% (Mar 2026: profit ₹202 cr on average equity ₹640 cr) | 89 |
 | **Industry group** (5%) — **100** | Other strong companies in the industry | industry Heavy Electrical Equipment: 11 other companies strong now — KANOHAR (+162.5%), TARIL (+135.4%), BHEL (+118.5%), TDPOWERSYS (+104.1%), ENRIN (+81.4%) | 100 |
 
-### Chart — E 17
+### Chart — E 11
 
 The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
 | **Pattern** (35%) — **0** | No pattern in the year | none formed or broke out | 0 |
-| **Price trend** (20%) — **40** | Against the 30-week average, and the 52-week high | sideways; 34.0% below the 52-week high | 40 |
-| **Relative strength** (25%) — **0** | The RS line against the Nifty 500 over 26 weeks | -28.3% | 0 |
-|  | The RS line against its 52-week high | 35.7% below it | 0 |
-| **Volume** (20%) — **46** | The last 3 weeks against the 10 before | 0.45x, the price -2.1%: selling drying up — lighter volume as the price falls | 65 |
-|  | Volume on up days against down days, 50 sessions | 0.68x | 18 |
+| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 39.2% below the 52-week high | 10 |
+| **Relative strength** (25%) — **0** | The RS line against the Nifty 500 over 26 weeks | -33.8% | 0 |
+|  | The RS line against its 52-week high | 40.6% below it | 0 |
+| **Volume** (20%) — **43** | The last 3 weeks against the 10 before | 0.53x, the price -9.8%: selling drying up — lighter volume as the price falls | 65 |
+|  | Volume on up days against down days, 50 sessions | 0.57x | 7 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 1 up, 1 down | 50 |
 
 ## The connections
@@ -69,7 +69,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is moving sideways (neither above a rising 30-week average nor below a falling one), 34.0% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -28.3%.
+**The price** is in a downtrend (below its falling 30-week average), 39.2% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -33.8%.
 
 **The earnings**: the latest quarter is strong (EPS +28.2% on sales +23.0%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: +113.0% → +40.0% → +28.2%.
 
@@ -77,17 +77,17 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock +55.6%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock +50.2%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2025-09-29 (1.2 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹1,420.50 | ₹2,152.60 | ₹707.60 | 34.0% | ₹1,538.52 | ₹1,680.01 |
+| ₹1,308.60 | ₹2,152.60 | ₹707.60 | 39.2% | ₹1,527.33 | ₹1,676.28 |
 
-**Volume.** The last 3 weeks traded 0.45x the average day of the 10 weeks before them — lighter — week by week 0.57x → 0.42x → 0.31x (falling), while the price went -2.1%: **selling drying up — lighter volume as the price falls**. Normal volume (the average of the last 50 sessions) is 151,356 shares a day. The last 10 sessions averaged 0.49x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 0.68x the volume of the down days (more on the way down). In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-10-09) against 1 such down week (2026-11-08) — neither buying nor selling stands out.
+**Volume.** The last 3 weeks traded 0.53x the average day of the 10 weeks before them — lighter — week by week 0.57x → 0.42x → 0.61x (mixed), while the price went -9.8%: **selling drying up — lighter volume as the price falls**. Normal volume (the average of the last 50 sessions) is 150,123 shares a day. The last 10 sessions averaged 0.53x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 0.57x the volume of the down days (more on the way down). In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-10-09) against 1 such down week (2026-11-08) — neither buying nor selling stands out.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹2,152.60 is 51.5% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 211,898 shares — 40% above today's normal volume of 151,356 (a major breakout: 200%+ above, 454,068+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹2,152.60 is 64.5% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 210,173 shares — 40% above today's normal volume of 150,123 (a major breakout: 200%+ above, 450,369+). The Nifty 500 is in an uptrend today.
 
 *The full pattern page: [ChartPatternAnalysis/companies/ATLANTAELE.md](../../ChartPatternAnalysis/companies/ATLANTAELE.md).*
 
@@ -103,7 +103,7 @@ Industry: Heavy Electrical Equipment (Electrical Equipment).
 
 **Annual growth against its earlier rate:** EPS +16.4% a year from Mar 2023 to Mar 2025, then +58.4% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 48.5** — the close of 2026-12-08 (₹1,420.50) ÷ the EPS of the four quarters to Sep 2026 (₹29.31 with exceptional items taken out; ₹29.20 as reported); in the range at which most of the biggest winners began; a year ago 48.8. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 44.7** — the close of 2026-12-11 (₹1,308.60) ÷ the EPS of the four quarters to Sep 2026 (₹29.31 with exceptional items taken out; ₹29.20 as reported); in the range at which most of the biggest winners began; a year ago 51.5. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 

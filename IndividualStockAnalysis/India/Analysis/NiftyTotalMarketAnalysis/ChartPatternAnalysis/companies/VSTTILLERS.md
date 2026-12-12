@@ -1,20 +1,20 @@
 # VSTTILLERS — VST TILLERS TRACTORS LTD
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Cup with handle: Breakout on 2026-02-17 over the pivot ₹6,174.50 on volume +316.4% vs normal; last close ₹3,361.90, -45.6% from the pivot — since fallen below the base's last low.** Does not qualify — fails vs market, base length, upper half, above 10wk, consolidation.
+**Cup with handle: Breakout on 2026-02-17 over the pivot ₹6,174.50 on volume +316.4% vs normal; last close ₹3,309.40, -46.4% from the pivot — since fallen below the base's last low.** Does not qualify — fails vs market, base length, upper half, above 10wk, consolidation.
 
-**§11:** -45.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -46.4% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/VSTTILLERS.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 926). It ranks 926 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -41.0%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 926). It ranks 926 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -40.6%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2011-06-20 (15.5 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.91x the average day of the 10 weeks before them — heavier — week by week 1.83x → 2.32x → 1.04x (mixed), while the price went -5.3%: **selling — heavier volume as the price falls**.
+The last 3 weeks traded 1.66x the average day of the 10 weeks before them — heavier — week by week 1.83x → 2.32x → 0.88x (mixed), while the price went -6.7%: **selling — heavier volume as the price falls**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (9,898 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 18,114 | 1.83x | -3.4% |
 | 2026-12-04 | 5 | 22,963 | 2.32x | -1.5% |
-| 2026-12-08 (in progress) | 2 | 10,292 | 1.04x | -0.5% |
-| **The 3 weeks** | 11 | 18,896 | **1.91x** | **-5.3%** |
+| 2026-12-11 | 5 | 8,676 | 0.88x | -2.0% |
+| **The 3 weeks** | 14 | 16,475 | **1.66x** | **-6.7%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹3,361.90 | ₹6,374.00 | ₹3,290.60 | 47.3% | ₹3,780.47 | ₹4,232.37 | 11,443 |
+| ₹3,309.40 | ₹6,374.00 | ₹3,262.30 | 48.1% | ₹3,775.22 | ₹4,230.62 | 11,087 |
 
 ## The pattern: Cup with handle
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | cup low −17% ₹5,310.00 | 2026-01-21 | ₹5,310.00 |
 | Pivot | 2026-02-05 | ₹6,174.50 |
 | Breakout | 2026-02-17 | ₹6,202.00 |
-| Last close | 2026-12-08 | ₹3,361.90 |
+| Last close | 2026-12-11 | ₹3,309.40 |
 
 ## The rules, one by one
 
@@ -81,6 +81,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Flat base | 2025-11-03 | Breakout on 2025-12-31 over the pivot ₹6,225.50 on volume +11.1% vs normal; last close ₹3,361.90, -46.0% from the pivot — since fallen below the base's last low | no | flat depth, breakout volume |
+| Flat base | 2025-11-03 | Breakout on 2025-12-31 over the pivot ₹6,225.50 on volume +11.1% vs normal; last close ₹3,309.40, -46.8% from the pivot — since fallen below the base's last low | no | flat depth, breakout volume |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

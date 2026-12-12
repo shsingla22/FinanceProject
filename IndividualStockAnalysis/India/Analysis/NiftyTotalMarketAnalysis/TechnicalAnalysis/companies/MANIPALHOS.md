@@ -1,8 +1,8 @@
 # MANIPALHOS — MANIPAL HEALTH ENTERPRI L
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2026-08-07 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2026-08-07 → 2026-12-11*
 
-**Chart:** Double bottom: Breakout on 2026-12-04 over the pivot ₹769.75 on volume +19.6% vs normal; last close ₹785.90, +2.1% from the pivot. Does not qualify — fails vs market, second bottom, breakout volume, rs in base.
+**Chart:** Double bottom: Breakout on 2026-12-04 over the pivot ₹769.75 on volume +19.6% vs normal; last close ₹793.55, +3.1% from the pivot. Does not qualify — fails vs market, second bottom, breakout volume, rs in base.
 
 **Earnings:** Sep 2026: EPS -22.3%, sales +37.3% on the same quarter a year earlier; EPS +27.6% a year over 3 years; return on equity 12.5%. Does not qualify — fails eps latest, excl one offs, pat vs sales, eps each year, roe, growth slowing.
 
@@ -42,12 +42,12 @@ The pattern stays pass or fail; its part of the rating is the share of its core 
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
-| **Pattern** (35%) — **40** | The pattern's core rules, and whether its breakout holds | Double bottom, breakout 2026-12-04: passes 7 of 11 core rules; the last close +2.1% from the pivot | 40 |
-| **Price trend** (20%) — not rated | Against the 30-week average, and the 52-week high | too little history; 3.6% below the 52-week high | — |
+| **Pattern** (35%) — **40** | The pattern's core rules, and whether its breakout holds | Double bottom, breakout 2026-12-04: passes 7 of 11 core rules; the last close +3.1% from the pivot | 40 |
+| **Price trend** (20%) — not rated | Against the 30-week average, and the 52-week high | too little history; 5.6% below the 52-week high | — |
 | **Relative strength** (25%) — not rated | The RS line against the Nifty 500 over 26 weeks | — | — |
 |  | The RS line against its 52-week high | — | — |
-| **Volume** (20%) — **69** | The last 3 weeks against the 10 before | 0.78x, the price +11.9%: volume about the same as before | 50 |
-|  | Volume on up days against down days, 50 sessions | 1.79x | 89 |
+| **Volume** (20%) — **71** | The last 3 weeks against the 10 before | 0.91x, the price +13.0%: volume about the same as before | 50 |
+|  | Volume on up days against down days, 50 sessions | 1.88x | 94 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 1 up, 0 down | 75 |
 
 ## The connections
@@ -77,7 +77,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is too newly listed for a 30-week average, 3.6% below its 52-week high.
+**The price** is too newly listed for a 30-week average, 5.6% below its 52-week high.
 
 **The earnings**: the latest quarter is not strong (EPS -22.3% on sales +37.3%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: -7.5% → -22.3%.
 
@@ -85,19 +85,19 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 122). Its size segment is the Nifty Midcap 150. Over the last year: the stock +17.8%, Nifty 500 +2.3%, Nifty Midcap 150 -1.8%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 122). Its size segment is the Nifty Midcap 150. Over the last year: the stock +19.0%, Nifty 500 +2.1%, Nifty Midcap 150 -2.5%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2026-08-05 (0.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹597.00 on 2026-10-23, with the Nifty 500 in a correction, and is +31.6% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2026-08-05 (0.4 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹597.00 on 2026-10-23, with the Nifty 500 in a correction, and is +32.9% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹785.90 | ₹815.00 | ₹597.00 | 3.6% | ₹692.19 | — |
+| ₹793.55 | ₹840.90 | ₹597.00 | 5.6% | ₹692.96 | — |
 
-**Volume.** The last 3 weeks traded 0.78x the average day of the 10 weeks before them — about the same — week by week 0.53x → 1.00x → 0.72x (mixed), while the price went +11.9%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 1,135,266 shares a day. The last 10 sessions averaged 0.81x the 50 before them — about the same. Over those 50 sessions the up days traded 1.79x the volume of the down days (more on the way up). In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-11-20) against 0 such down weeks — accumulation. Inside the double bottom (broke out 2026-12-04) — dry-up near the low: the quietest week near the low (2026-10-23) traded 31.7% of the base's average weekly volume; accumulation: 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-11-20); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 0.91x the average day of the 10 weeks before them — about the same — week by week 0.53x → 1.00x → 1.13x (rising), while the price went +13.0%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 1,172,836 shares a day. The last 10 sessions averaged 1.10x the 50 before them — about the same. Over those 50 sessions the up days traded 1.88x the volume of the down days (more on the way up). In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-11-20) against 0 such down weeks — accumulation. Inside the double bottom (broke out 2026-12-04) — dry-up near the low: the quietest week near the low (2026-10-23) traded 31.7% of the base's average weekly volume; accumulation: 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-11-20); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
-**What a breakout will take.** It has already broken out (2026-12-04); the last close is +2.1% from the pivot ₹769.75. No new base is forming; the next breakout needs one. The Nifty 500 is in an uptrend today.
+**What a breakout will take.** It has already broken out (2026-12-04); the last close is +3.1% from the pivot ₹769.75. No new base is forming; the next breakout needs one. The Nifty 500 is in an uptrend today.
 
-**§11:** +2.1% from the pivot, its RS line at a 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +3.1% from the pivot, its RS line at a 52-week high — not extended with high RS, so no sell signal by §11.
 
 **Double bottom** — the rules, one by one (core rules must all pass for the pattern to qualify):
 

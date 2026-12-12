@@ -1,14 +1,14 @@
 # STYLEBAAZA — BAAZAR STYLE RETAIL LTD
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
 
-**Chart:** Base on top of base: Breakout on 2026-11-09 over the pivot ₹416.70 on volume +179.6% vs normal; last close ₹583.20, +40.0% from the pivot (the same base also meets the flat base rules). Does not qualify — fails on top, rs outperform.
+**Chart:** Base on top of base: Breakout on 2026-11-09 over the pivot ₹416.70 on volume +179.6% vs normal; last close ₹619.05, +48.6% from the pivot (the same base also meets the flat base rules). Does not qualify — fails on top, rs outperform.
 
 **Earnings:** Sep 2026: EPS -160.4%, sales -10.2% on the same quarter a year earlier; EPS +105.8% a year over 3 years; return on equity 11.0%. Does not qualify — fails eps latest, excl one offs, operations, margin steady, pat vs sales, sales growth, eps each year, roe.
 
 **Together:** a pattern, but none that passes its core rules; the latest quarter is not strong. Price ahead of the earnings. **§11 — the time to sell:** extended from its base with high relative strength, with no acceleration in sales and earnings to argue for holding.
 
-**Rating: B 60** — earnings D 36, chart A 85 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+**Rating: B 61** — earnings D 36, chart A+ 85 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
 
 ![price, patterns and earnings on one time axis](../charts/STYLEBAAZA.png)
 
@@ -36,18 +36,18 @@ Pass and fail above are the two skills' verdicts. The rating says how far the co
 | **Return on equity** (10%) — **42** | Return on equity | 11.0% (Mar 2026: profit ₹47 cr on average equity ₹426 cr) | 42 |
 | **Industry group** (5%) — **100** | Other strong companies in the industry | industry Speciality Retail: 4 other companies strong now — SSRETAIL (+137.6%), LENSKART (+114.8%), BUILDPRO (+57.0%), AVL (+40.4%) | 100 |
 
-### Chart — A 85
+### Chart — A+ 85
 
 The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
-| **Pattern** (35%) — **73** | The pattern's core rules, and whether its breakout holds | Base on top of base, breakout 2026-11-09: passes 12 of 14 core rules; the last close +40.0% from the pivot | 73 |
-| **Price trend** (20%) — **97** | Against the 30-week average, and the 52-week high | uptrend; 2.3% below the 52-week high | 97 |
-| **Relative strength** (25%) — **100** | The RS line against the Nifty 500 over 26 weeks | +62.6% | 100 |
+| **Pattern** (35%) — **73** | The pattern's core rules, and whether its breakout holds | Base on top of base, breakout 2026-11-09: passes 12 of 14 core rules; the last close +48.6% from the pivot | 73 |
+| **Price trend** (20%) — **99** | Against the 30-week average, and the 52-week high | uptrend; 0.6% below the 52-week high | 99 |
+| **Relative strength** (25%) — **100** | The RS line against the Nifty 500 over 26 weeks | +73.0% | 100 |
 |  | The RS line against its 52-week high | 0.0% below it | 100 |
-| **Volume** (20%) — **72** | The last 3 weeks against the 10 before | 1.13x, the price +16.6%: volume about the same as before | 50 |
-|  | Volume on up days against down days, 50 sessions | 2.87x | 100 |
+| **Volume** (20%) — **72** | The last 3 weeks against the 10 before | 1.16x, the price +23.8%: volume about the same as before | 50 |
+|  | Volume on up days against down days, 50 sessions | 2.63x | 100 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 2 up, 1 down | 75 |
 
 ## The connections
@@ -87,7 +87,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is in an uptrend (above its rising 30-week average), 2.3% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is +62.6%.
+**The price** is in an uptrend (above its rising 30-week average), 0.6% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is +73.0%.
 
 **The earnings**: the latest quarter is not strong (EPS -160.4% on sales -10.2%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: a loss now → +3.6% → -160.4%.
 
@@ -99,26 +99,26 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 
 | Pattern | Base | Breakout | Qualifies | Earnings known then (EPS · sales) | Results in the base | Sessions from results to breakout | §9 drastic earnings | What followed (best · last close vs pivot) |
 |---|---|---|---|---|---|---:|---|---|
-| Base on top of base | 2026-09-29 → 2026-11-08 | 2026-11-09 | no | Jun 2026: +3.6% · +28.6% | — | 59 | no | +41.5% · +40.0% |
-| Double bottom | 2026-08-21 → 2026-09-28 | 2026-09-29 | no | Jun 2026: +3.6% · +28.6% | — | 31 | no | +46.3% · +44.7% |
-| Cup with handle | 2026-06-18 → 2026-08-10 | 2026-08-11 | no | Mar 2026: a loss now · +35.1% | — | 58 | no | +74.3% · +72.4% |
-| Double bottom | 2025-10-03 → 2026-04-21 | 2026-04-22 | no | Dec 2025: -37.7% · +13.1% | Sep 2025, Dec 2025 | 47 | no | +62.6% · +60.9% |
+| Base on top of base | 2026-09-29 → 2026-11-08 | 2026-11-09 | no | Jun 2026: +3.6% · +28.6% | — | 59 | no | +48.6% · +48.6% |
+| Double bottom | 2026-08-21 → 2026-09-28 | 2026-09-29 | no | Jun 2026: +3.6% · +28.6% | — | 31 | no | +53.6% · +53.6% |
+| Cup with handle | 2026-06-18 → 2026-08-10 | 2026-08-11 | no | Mar 2026: a loss now · +35.1% | — | 58 | no | +83.0% · +83.0% |
+| Double bottom | 2025-10-03 → 2026-04-21 | 2026-04-22 | no | Dec 2025: -37.7% · +13.1% | Sep 2025, Dec 2025 | 47 | no | +70.8% · +70.8% |
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,046). It ranks 1,046 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +103.2%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,046). It ranks 1,046 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +124.7%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2024-09-06 (2.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹229.95 on 2026-03-23, with the Nifty 500 in a correction, and is +153.6% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2024-09-06 (2.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹229.95 on 2026-03-23, with the Nifty 500 in a correction, and is +169.2% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹583.20 | ₹597.00 | ₹229.95 | 2.3% | ₹451.48 | ₹379.95 |
+| ₹619.05 | ₹623.00 | ₹229.95 | 0.6% | ₹455.06 | ₹381.15 |
 
-**Volume.** The last 3 weeks traded 1.13x the average day of the 10 weeks before them — about the same — week by week 1.03x → 1.33x → 0.85x (mixed), while the price went +16.6%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 1,832,124 shares a day. The last 10 sessions averaged 1.04x the 50 before them — about the same. Over those 50 sessions the up days traded 2.87x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-11-13, 2026-11-20) against 1 such down week (2026-10-01) — accumulation. Inside the base on top of base (broke out 2026-11-09) — dry-up near the low: the quietest week near the low (2026-10-23) traded 45.3% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 1 such down week(s) (2026-10-01); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 1.16x the average day of the 10 weeks before them — about the same — week by week 1.03x → 1.33x → 1.10x (mixed), while the price went +23.8%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 1,805,865 shares a day. The last 10 sessions averaged 1.20x the 50 before them — about the same. Over those 50 sessions the up days traded 2.63x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-11-13, 2026-11-20) against 1 such down week (2026-10-01) — accumulation. Inside the base on top of base (broke out 2026-11-09) — dry-up near the low: the quietest week near the low (2026-10-23) traded 45.3% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 1 such down week(s) (2026-10-01); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
-**What a breakout will take.** It has already broken out (2026-11-09); the last close is +40.0% from the pivot ₹416.70. No new base is forming; the next breakout needs one. The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹623.00 is 0.6% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 2,528,212 shares — 40% above today's normal volume of 1,805,865 (a major breakout: 200%+ above, 5,417,595+). The Nifty 500 is in an uptrend today.
 
-**§11 — the time to sell:** +40.0% above the pivot, its RS line at a 52-week high: "the time to sell is when the stock has advanced rapidly, is extended materially from its base and is showing high relative price strength".
+**§11 — the time to sell:** +48.6% above the pivot, its RS line at a 52-week high: "the time to sell is when the stock has advanced rapidly, is extended materially from its base and is showing high relative price strength".
 
 **Base on top of base** — the rules, one by one (core rules must all pass for the pattern to qualify):
 

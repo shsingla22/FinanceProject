@@ -1,8 +1,8 @@
 # COFORGE — Coforge Ltd.
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
 
-**Chart:** Base on top of base: Breakout on 2026-12-07 over the pivot ₹2,185.60 on volume +37.4% vs normal; last close ₹2,268.50, +3.8% from the pivot. Does not qualify — fails clear uptrend, market new lows, breakout volume.
+**Chart:** Base on top of base: Breakout on 2026-12-07 over the pivot ₹2,185.60 on volume +37.4% vs normal; last close ₹2,269.00, +3.8% from the pivot. Does not qualify — fails clear uptrend, market new lows, breakout volume.
 
 **Earnings:** Sep 2026: EPS +18.2%, sales +53.7% on the same quarter a year earlier; EPS +26.8% a year over 3 years; return on equity 19.6%. Does not qualify — fails eps latest, pat vs sales, decelerating, eps each year.
 
@@ -43,11 +43,11 @@ The pattern stays pass or fail; its part of the rating is the share of its core 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
 | **Pattern** (35%) — **62** | The pattern's core rules, and whether its breakout holds | Base on top of base, breakout 2026-12-07: passes 11 of 14 core rules; the last close +3.8% from the pivot | 62 |
-| **Price trend** (20%) — **99** | Against the 30-week average, and the 52-week high | uptrend; 0.5% below the 52-week high | 99 |
-| **Relative strength** (25%) — **100** | The RS line against the Nifty 500 over 26 weeks | +54.4% | 100 |
+| **Price trend** (20%) — **99** | Against the 30-week average, and the 52-week high | uptrend; 0.6% below the 52-week high | 99 |
+| **Relative strength** (25%) — **100** | The RS line against the Nifty 500 over 26 weeks | +54.8% | 100 |
 |  | The RS line against its 52-week high | 0.0% below it | 100 |
-| **Volume** (20%) — **100** | The last 3 weeks against the 10 before | 2.54x, the price +8.7%: buying — heavier volume as the price rises | 100 |
-|  | Volume on up days against down days, 50 sessions | 2.12x | 100 |
+| **Volume** (20%) — **100** | The last 3 weeks against the 10 before | 2.16x, the price +8.7%: buying — heavier volume as the price rises | 100 |
+|  | Volume on up days against down days, 50 sessions | 2.23x | 100 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 3 up, 1 down | 100 |
 
 ## The connections
@@ -87,7 +87,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is in an uptrend (above its rising 30-week average), 0.5% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is +54.4%.
+**The price** is in an uptrend (above its rising 30-week average), 0.6% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is +54.8%.
 
 **The earnings**: the latest quarter is not strong (EPS +18.2% on sales +53.7%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: +133.4% → +23.4% → +18.2% (two quarters of major deceleration).
 
@@ -99,27 +99,27 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 
 | Pattern | Base | Breakout | Qualifies | Earnings known then (EPS · sales) | Results in the base | Sessions from results to breakout | §9 drastic earnings | What followed (best · last close vs pivot) |
 |---|---|---|---|---|---|---:|---|---|
-| Base on top of base | 2026-11-02 → 2026-12-04 | 2026-12-07 | no | Sep 2026: +18.2% · +53.7% | — | 29 | no | +3.8% · +3.8% |
-| Saucer with handle | 2025-12-08 → 2026-10-29 | 2026-10-30 | no | Sep 2026: +18.2% · +53.7% | Dec 2025, Mar 2026, Jun 2026, Sep 2026 | 4 · **on the results** | no | +12.2% · +12.2% |
-| Flat base | 2026-08-31 → 2026-10-29 | 2026-10-30 | no | Sep 2026: +18.2% · +53.7% | Sep 2026 | 4 · **on the results** | no | +12.2% · +12.2% |
-| Cup with handle | 2026-08-31 → 2026-10-12 | 2026-10-13 | no | Jun 2026: +23.4% · +49.2% | — | 53 | no | +20.2% · +20.2% |
-| Base on top of base | 2026-08-05 → 2026-08-19 | 2026-08-20 | no | Jun 2026: +23.4% · +49.2% | — | 17 | no | +23.5% · +23.5% |
-| Cup with handle | 2026-02-03 → 2026-07-27 | 2026-07-28 | no | Jun 2026: +23.4% · +49.2% | Mar 2026 | 0 · **on the results** | no | +44.6% · +44.6% |
-| Base on top of base | 2026-06-02 → 2026-07-27 | 2026-07-28 | no | Jun 2026: +23.4% · +49.2% | — | 0 · **on the results** | no | +44.6% · +44.6% |
-| Double bottom | 2026-06-02 → 2026-07-10 | 2026-07-13 | no | Mar 2026: +133.4% · +30.0% | — | 46 | yes | +48.9% · +48.9% |
-| Flat base | 2026-04-16 → 2026-05-07 | 2026-05-08 | no | Mar 2026: +133.4% · +30.0% | Mar 2026 | 2 · **on the results** | yes | +69.9% · +69.9% |
+| Base on top of base | 2026-11-02 → 2026-12-04 | 2026-12-07 | no | Sep 2026: +18.2% · +53.7% | — | 29 | no | +4.2% · +3.8% |
+| Saucer with handle | 2025-12-08 → 2026-10-29 | 2026-10-30 | no | Sep 2026: +18.2% · +53.7% | Dec 2025, Mar 2026, Jun 2026, Sep 2026 | 4 · **on the results** | no | +12.7% · +12.3% |
+| Flat base | 2026-08-31 → 2026-10-29 | 2026-10-30 | no | Sep 2026: +18.2% · +53.7% | Sep 2026 | 4 · **on the results** | no | +12.7% · +12.3% |
+| Cup with handle | 2026-08-31 → 2026-10-12 | 2026-10-13 | no | Jun 2026: +23.4% · +49.2% | — | 53 | no | +20.7% · +20.2% |
+| Base on top of base | 2026-08-05 → 2026-08-19 | 2026-08-20 | no | Jun 2026: +23.4% · +49.2% | — | 17 | no | +24.1% · +23.6% |
+| Cup with handle | 2026-02-03 → 2026-07-27 | 2026-07-28 | no | Jun 2026: +23.4% · +49.2% | Mar 2026 | 0 · **on the results** | no | +45.2% · +44.6% |
+| Base on top of base | 2026-06-02 → 2026-07-27 | 2026-07-28 | no | Jun 2026: +23.4% · +49.2% | — | 0 · **on the results** | no | +45.2% · +44.6% |
+| Double bottom | 2026-06-02 → 2026-07-10 | 2026-07-13 | no | Mar 2026: +133.4% · +30.0% | — | 46 | yes | +49.5% · +48.9% |
+| Flat base | 2026-04-16 → 2026-05-07 | 2026-05-08 | no | Mar 2026: +133.4% · +30.0% | Mar 2026 | 2 · **on the results** | yes | +70.7% · +70.0% |
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock +18.5%, Nifty 500 +2.0%, Nifty Midcap 150 +2.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock +14.7%, Nifty 500 +1.6%, Nifty Midcap 150 +2.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2004-08-30 (22.3 years ago).
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹2,268.50 | ₹2,279.70 | ₹1,008.10 | 0.5% | ₹2,041.35 | ₹1,780.93 |
+| ₹2,269.00 | ₹2,282.00 | ₹1,008.10 | 0.6% | ₹2,041.40 | ₹1,780.94 |
 
-**Volume.** The last 3 weeks traded 2.54x the average day of the 10 weeks before them — heavier — week by week 2.06x → 3.39x → 1.36x (mixed), while the price went +8.7%: **buying — heavier volume as the price rises**. Normal volume (the average of the last 50 sessions) is 3,613,434 shares a day. The last 10 sessions averaged 2.58x the 50 before them — volume is rising. Over those 50 sessions the up days traded 2.12x the volume of the down days (more on the way up). In the last 13 weeks: 3 up weeks on 1.5x+ the 10-week average volume (2026-10-30, 2026-11-20, 2026-12-04) against 1 such down week (2026-11-27) — accumulation. Inside the base on top of base (broke out 2026-12-07) — dry-up near the low: the quietest week near the low (2026-11-13) traded 31.5% of the base's average weekly volume; accumulation: 3 up week(s) on volume ≥ 1.5x the 10-week average (2026-10-30, 2026-11-20, 2026-12-04); 1 such down week(s) (2026-11-27); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 1 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 2.16x the average day of the 10 weeks before them — heavier — week by week 2.06x → 3.39x → 1.02x (mixed), while the price went +8.7%: **buying — heavier volume as the price rises**. Normal volume (the average of the last 50 sessions) is 3,658,870 shares a day. The last 10 sessions averaged 2.06x the 50 before them — volume is rising. Over those 50 sessions the up days traded 2.23x the volume of the down days (more on the way up). In the last 13 weeks: 3 up weeks on 1.5x+ the 10-week average volume (2026-10-30, 2026-11-20, 2026-12-04) against 1 such down week (2026-11-27) — accumulation. Inside the base on top of base (broke out 2026-12-07) — dry-up near the low: the quietest week near the low (2026-11-13) traded 31.5% of the base's average weekly volume; accumulation: 3 up week(s) on volume ≥ 1.5x the 10-week average (2026-10-30, 2026-11-20, 2026-12-04); 1 such down week(s) (2026-11-27); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 1 up week(s) on such volume.
 
 **What a breakout will take.** It has already broken out (2026-12-07); the last close is +3.8% from the pivot ₹2,185.60. No new base is forming; the next breakout needs one. The Nifty 500 is in an uptrend today.
 
@@ -164,7 +164,7 @@ Industry: Computers - Software & Consulting (IT - Software).
 
 **Annual growth against its earlier rate:** EPS +3.4% a year from Mar 2023 to Mar 2025, then +90.7% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 40.0** — the close of 2026-12-08 (₹2,268.50) ÷ the EPS of the four quarters to Sep 2026 (₹56.74 with exceptional items taken out; ₹50.68 as reported); in the range at which most of the biggest winners began; a year ago 57.9. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **A lower P/E that the earnings explain:** the earnings are decelerating, as at the document's Gillette and Coca-Cola — "so low P/E was justified".
+**P/E 40.0** — the close of 2026-12-11 (₹2,269.00) ÷ the EPS of the four quarters to Sep 2026 (₹56.74 with exceptional items taken out; ₹50.68 as reported); in the range at which most of the biggest winners began; a year ago 54.6. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **A lower P/E that the earnings explain:** the earnings are decelerating, as at the document's Gillette and Coca-Cola — "so low P/E was justified".
 
 ### Quarterly results
 

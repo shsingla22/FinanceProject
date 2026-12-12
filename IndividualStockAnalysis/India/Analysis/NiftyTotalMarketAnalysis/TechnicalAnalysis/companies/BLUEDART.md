@@ -1,6 +1,6 @@
 # BLUEDART — Blue Dart Express Ltd.
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
 
 **Chart:** no chart pattern formed or broke out in the last year.
 
@@ -8,7 +8,7 @@
 
 **Together:** no pattern in the last year; the latest quarter is not strong. Neither rising.
 
-**Rating: D 38** — earnings B 60, chart E 15 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+**Rating: D 38** — earnings B 60, chart E 16 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
 
 ![price, patterns and earnings on one time axis](../charts/BLUEDART.png)
 
@@ -36,18 +36,18 @@ Pass and fail above are the two skills' verdicts. The rating says how far the co
 | **Return on equity** (10%) — **57** | Return on equity | 14.8% (Mar 2026: profit ₹247 cr on average equity ₹1,668 cr) | 57 |
 | **Industry group** (5%) — **100** | Other strong companies in the industry | industry Logistics Solution Provider: 5 other companies strong now — MAHLOG (turnaround), SHADOWFAX (+346.2%), TVSSCS (+128.6%), SKYWAYS (+126.0%), VRLLOG (+106.7%) | 100 |
 
-### Chart — E 15
+### Chart — E 16
 
 The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
 | **Pattern** (35%) — **0** | No pattern in the year | none formed or broke out | 0 |
-| **Price trend** (20%) — **12** | Against the 30-week average, and the 52-week high | downtrend; 23.2% below the 52-week high | 12 |
-| **Relative strength** (25%) — **22** | The RS line against the Nifty 500 over 26 weeks | -9.2% | 32 |
-|  | The RS line against its 52-week high | 23.4% below it | 7 |
-| **Volume** (20%) — **37** | The last 3 weeks against the 10 before | 0.63x, the price +3.0%: rising on lighter volume | 40 |
-|  | Volume on up days against down days, 50 sessions | 0.71x | 21 |
+| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 25.1% below the 52-week high | 10 |
+| **Relative strength** (25%) — **16** | The RS line against the Nifty 500 over 26 weeks | -11.4% | 27 |
+|  | The RS line against its 52-week high | 25.2% below it | 0 |
+| **Volume** (20%) — **49** | The last 3 weeks against the 10 before | 0.54x, the price +0.4%: quiet — lighter volume with the price flat | 55 |
+|  | Volume on up days against down days, 50 sessions | 0.91x | 41 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 0 down | 50 |
 
 ## The connections
@@ -73,7 +73,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is in a downtrend (below its falling 30-week average), 23.2% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -9.2%.
+**The price** is in a downtrend (below its falling 30-week average), 25.1% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -11.4%.
 
 **The earnings**: the latest quarter is not strong (EPS +27.6% on sales +14.5%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: -11.4% → +81.2% → +27.6% (accelerating).
 
@@ -81,17 +81,17 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -17.9%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -18.7%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2002-12-12 (24.0 years ago).
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹4,641.40 | ₹6,039.50 | ₹4,141.00 | 23.2% | ₹4,467.63 | ₹4,754.58 |
+| ₹4,522.00 | ₹6,039.50 | ₹4,141.00 | 25.1% | ₹4,455.69 | ₹4,750.60 |
 
-**Volume.** The last 3 weeks traded 0.63x the average day of the 10 weeks before them — lighter — week by week 0.48x → 0.84x → 0.40x (mixed), while the price went +3.0%: **rising on lighter volume**. Normal volume (the average of the last 50 sessions) is 13,831 shares a day. The last 10 sessions averaged 0.69x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 0.71x the volume of the down days (more on the way down). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out.
+**Volume.** The last 3 weeks traded 0.54x the average day of the 10 weeks before them — lighter — week by week 0.48x → 0.84x → 0.29x (mixed), while the price went +0.4%: **quiet — lighter volume with the price flat**. Normal volume (the average of the last 50 sessions) is 11,874 shares a day. The last 10 sessions averaged 0.58x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 0.91x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹6,039.50 is 30.1% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 19,364 shares — 40% above today's normal volume of 13,831 (a major breakout: 200%+ above, 41,493+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹6,039.50 is 33.6% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 16,625 shares — 40% above today's normal volume of 11,874 (a major breakout: 200%+ above, 35,622+). The Nifty 500 is in an uptrend today.
 
 *The full pattern page: [ChartPatternAnalysis/companies/BLUEDART.md](../../ChartPatternAnalysis/companies/BLUEDART.md).*
 
@@ -105,7 +105,7 @@ Industry: Logistics Solution Provider (Transport Services).
 
 **Annual growth against its earlier rate:** EPS -17.5% a year from Mar 2023 to Mar 2025, then -2.0% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 31.8** — the close of 2026-12-08 (₹4,641.40) ÷ the EPS of the four quarters to Sep 2026 (₹146.13 with exceptional items taken out; ₹130.46 as reported); in the range at which most of the biggest winners began; a year ago 48.7. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 30.9** — the close of 2026-12-11 (₹4,522.00) ÷ the EPS of the four quarters to Sep 2026 (₹146.13 with exceptional items taken out; ₹130.46 as reported); in the range at which most of the biggest winners began; a year ago 48.0. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 

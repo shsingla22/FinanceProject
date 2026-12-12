@@ -1,8 +1,8 @@
 # SBIFUNDS — SBI FUNDS MANAGEMENT LTD
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2026-07-24 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2026-07-24 → 2026-12-11*
 
-**Chart:** Cup with handle: Handle forming for 9 sessions; pivot ₹538.50 is 5.0% above the last close ₹513.00. Does not qualify — fails vs market, rounded, upper half, above 10wk, rs in base.
+**Chart:** Cup with handle: Handle forming for 12 sessions; pivot ₹538.50 is 4.4% above the last close ₹516.05. Does not qualify — fails vs market, rounded, upper half, above 10wk, rs in base.
 
 **Earnings:** Sep 2026: EPS -6.0%, sales +8.9% on the same quarter a year earlier; EPS +31.8% a year over 3 years; return on equity 43.0%. Does not qualify — fails eps latest, excl one offs, margin steady, pat vs sales, sales growth, group.
 
@@ -43,11 +43,11 @@ The pattern stays pass or fail; its part of the rating is the share of its core 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
 | **Pattern** (35%) — **44** | The pattern's core rules, and whether its breakout holds | Cup with handle, forming: passes 10 of 15 core rules | 44 |
-| **Price trend** (20%) — not rated | Against the 30-week average, and the 52-week high | too little history; 17.9% below the 52-week high | — |
+| **Price trend** (20%) — not rated | Against the 30-week average, and the 52-week high | too little history; 17.4% below the 52-week high | — |
 | **Relative strength** (25%) — not rated | The RS line against the Nifty 500 over 26 weeks | — | — |
 |  | The RS line against its 52-week high | — | — |
-| **Volume** (20%) — **45** | The last 3 weeks against the 10 before | 0.65x, the price -3.9%: selling drying up — lighter volume as the price falls | 65 |
-|  | Volume on up days against down days, 50 sessions | 0.64x | 14 |
+| **Volume** (20%) — **46** | The last 3 weeks against the 10 before | 0.64x, the price -3.3%: selling drying up — lighter volume as the price falls | 65 |
+|  | Volume on up days against down days, 50 sessions | 0.68x | 18 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 0 down | 50 |
 
 ## The connections
@@ -58,7 +58,7 @@ When the base began (2026-08-31) the latest results known were Jun 2026 — EPS 
 
 While it formed, 1 result came out: Sep 2026 (EPS -6.0%, sales +8.9%; announced 2026-10-23 17:37; the price -3.3% against the market that session).
 
-Still forming; the earnings known today: Sep 2026 — EPS -6.0%, sales +8.9% on a year earlier (30 sessions since they were announced).
+Still forming; the earnings known today: Sep 2026 — EPS -6.0%, sales +8.9% on a year earlier (33 sessions since they were announced).
 
 EPS growth by quarter: +3.6% → -6.0%.
 
@@ -77,7 +77,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is too newly listed for a 30-week average, 17.9% below its 52-week high.
+**The price** is too newly listed for a 30-week average, 17.4% below its 52-week high.
 
 **The earnings**: the latest quarter is not strong (EPS -6.0% on sales +8.9%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: +3.6% → -6.0%.
 
@@ -85,17 +85,17 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 101). Its size segment is the Nifty Midcap 150. Over the last year: the stock -15.9%, Nifty 500 +4.0%, Nifty Midcap 150 -0.8%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 101). Its size segment is the Nifty Midcap 150. Over the last year: the stock -15.4%, Nifty 500 +3.7%, Nifty Midcap 150 -1.5%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2026-07-21 (0.4 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹513.00 | ₹624.95 | ₹433.65 | 17.9% | ₹504.78 | — |
+| ₹516.05 | ₹624.95 | ₹433.65 | 17.4% | ₹505.09 | — |
 
-**Volume.** The last 3 weeks traded 0.65x the average day of the 10 weeks before them — lighter — week by week 0.67x → 0.58x → 0.78x (mixed), while the price went -3.9%: **selling drying up — lighter volume as the price falls**. Normal volume (the average of the last 50 sessions) is 1,532,512 shares a day. The last 10 sessions averaged 0.62x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 0.64x the volume of the down days (more on the way down). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out. Inside the cup with handle (forming) — dry-up near the low: the quietest week near the low (2026-10-23) traded 121.3% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 0.64x the average day of the 10 weeks before them — lighter — week by week 0.67x → 0.58x → 0.66x (mixed), while the price went -3.3%: **selling drying up — lighter volume as the price falls**. Normal volume (the average of the last 50 sessions) is 1,533,135 shares a day. The last 10 sessions averaged 0.64x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 0.68x the volume of the down days (more on the way down). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out. Inside the cup with handle (forming) — dry-up near the low: the quietest week near the low (2026-10-23) traded 121.3% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
-**What a breakout will take.** A close above the pivot ₹538.50 — 5.0% above the last close ₹513.00 (within 5% of the pivot) — on at least 2,145,517 shares — 40% above today's normal volume of 1,532,512 (a major breakout: 200%+ above, 4,597,536+). Even then the cup with handle would not qualify as it stands: it fails vs market, rounded, upper half, above 10wk, rs in base. The Nifty 500 is in an uptrend today.
+**What a breakout will take.** A close above the pivot ₹538.50 — 4.3% above the last close ₹516.05 (within 5% of the pivot) — on at least 2,146,390 shares — 40% above today's normal volume of 1,533,135 (a major breakout: 200%+ above, 4,599,405+). Even then the cup with handle would not qualify as it stands: it fails vs market, rounded, upper half, above 10wk, rs in base. The Nifty 500 is in an uptrend today.
 
 **Cup with handle** — the rules, one by one (core rules must all pass for the pattern to qualify):
 
@@ -110,8 +110,8 @@ Each quarter's results on the first session that could trade on them (published 
 | Cup | The usual range tops out a little above 33%. | 25.1% deep | ✅ pass |
 | Base · core | A downturn more than 2.5 times the market's decline is too wide and loose. | 25.1% against the Nifty 500's 8.6% over the same weeks: 2.9x | ❌ **fail** |
 | Cup · core | The bottom of the cup should be a rounded U rather than a narrow V. | 2 of the cup's 10 weekly closes (20.0%) in its lower third (≤ ₹482.10) | ❌ **fail** |
-| Cup · core | The base can be 3–6 months long. | 3.3 months, 2026-08-31 to 2026-12-08 | ✅ pass |
-| Handle · core | A handle generally takes more than 1 or 2 weeks to form, and can take up to 6 weeks. | 9 sessions (1.8 weeks) from 2026-11-26 | ✅ pass |
+| Cup · core | The base can be 3–6 months long. | 3.4 months, 2026-08-31 to 2026-12-11 | ✅ pass |
+| Handle · core | A handle generally takes more than 1 or 2 weeks to form, and can take up to 6 weeks. | 12 sessions (2.4 weeks) from 2026-11-26 | ✅ pass |
 | Handle · core | The handle has a downward shakeout. | low ₹497.30 on 2026-12-02, 2.7% under its first days' low | ✅ pass |
 | Handle | Volume may dry up near the lows of the handle. | the quietest five sessions traded 41.5% of the 50-day average before the handle | ✅ pass |
 | Handle · core | The handle forms in the upper half of the base (handles in the bottom half are weak). | handle low ₹497.30 against the base's midpoint ₹506.32 | ❌ **fail** |
@@ -121,14 +121,14 @@ Each quarter's results on the first session that could trade on them (published 
 | Pivot and breakout | Pivot points usually happen 5–10% below the stock's previous peak. | pivot ₹538.50 is 7.0% below the left peak ₹579.00 | ✅ pass |
 | Pivot and breakout · core | On the breakout, volume should be at least 40–50% above normal; major breakouts +200% and more. | no breakout yet | — n/a |
 | Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 25.1% down from the top, 1.8 months from the start (2026-08-31) to the low (2026-10-26) | ✅ pass |
-| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 13.6 weeks, 2026-08-31 to 2026-12-08 | ✅ pass |
+| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 14.2 weeks, 2026-08-31 to 2026-12-11 | ✅ pass |
 | Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume | ✅ pass |
 | Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 1 bottom(s) in the lowest quarter of the base (weeks to 2026-10-23), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
 | Faulty structure (§10) | A head and shoulders is a weaker pattern. | a head-and-shoulders bottom: shoulders 2026-10-05 ₹494.00 and 2026-11-19 ₹504.25, head 2026-10-26 ₹433.65 | ❌ **fail** |
-| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 93 then 91 (first third = 100); -12.6% from the base's start to its end — falling throughout | ❌ **fail** |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 93 then 91 (first third = 100); -11.9% from the base's start to its end — falling throughout | ❌ **fail** |
 | Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | under six months of RS history | — n/a |
 | Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | under six months of history | — n/a |
-| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line -1.2% over the base's last 6 weeks | ❌ **fail** |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line -0.4% over the base's last 6 weeks | ❌ **fail** |
 
 *The full pattern page: [ChartPatternAnalysis/companies/SBIFUNDS.md](../../ChartPatternAnalysis/companies/SBIFUNDS.md).*
 

@@ -16,7 +16,7 @@ A bank or finance company: its *revenue*, *financing profit* and *financing marg
 
 **Annual growth against its earlier rate:** a loss in Mar 2023: no earlier growth rate to drop from.
 
-**P/E 84.7** — the close of 2026-12-08 (₹56.32) ÷ the EPS of the four quarters to Sep 2026 (₹0.67 with exceptional items taken out; ₹0.66 as reported); in the range the winners' P/Es expanded to; a year ago 33.7. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 82.3** — the close of 2026-12-11 (₹54.73) ÷ the EPS of the four quarters to Sep 2026 (₹0.67 with exceptional items taken out; ₹0.66 as reported); in the range the winners' P/Es expanded to; a year ago 34.2. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ## Quarterly results
 

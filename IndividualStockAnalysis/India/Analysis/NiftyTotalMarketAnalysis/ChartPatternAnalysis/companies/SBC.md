@@ -1,20 +1,20 @@
 # SBC — SBC EXPORTS LIMITED
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-06-19 over the pivot ₹40.70 on volume +342.2% vs normal; last close ₹73.56, +80.7% from the pivot.** Does not qualify — fails flat length, consolidation.
+**Flat base: Breakout on 2026-06-19 over the pivot ₹40.70 on volume +342.2% vs normal; last close ₹75.45, +85.4% from the pivot.** Does not qualify — fails flat length, consolidation.
 
-**§11 — the time to sell:** +80.7% above the pivot, its RS line at a 52-week high: "the time to sell is when the stock has advanced rapidly, is extended materially from its base and is showing high relative price strength".
+**§11 — the time to sell:** +85.4% above the pivot, its RS line at a 52-week high: "the time to sell is when the stock has advanced rapidly, is extended materially from its base and is showing high relative price strength".
 
 ![weekly chart with the general market](../charts/SBC.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,089). It ranks 1,089 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +174.9%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,089). It ranks 1,089 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +174.4%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2021-11-23 (5.0 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.80x the average day of the 10 weeks before them — about the same — week by week 0.67x → 0.88x → 0.86x (mixed), while the price went +7.2%: **volume about the same as before**.
+The last 3 weeks traded 0.79x the average day of the 10 weeks before them — about the same — week by week 0.67x → 0.88x → 0.80x (mixed), while the price went +10.0%: **volume about the same as before**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (16,400,129 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 10,934,558 | 0.67x | -0.7% |
 | 2026-12-04 | 5 | 14,355,087 | 0.88x | +4.3% |
-| 2026-12-08 (in progress) | 2 | 14,164,507 | 0.86x | +3.5% |
-| **The 3 weeks** | 11 | 13,076,607 | **0.80x** | **+7.2%** |
+| 2026-12-11 | 5 | 13,078,354 | 0.80x | +6.2% |
+| **The 3 weeks** | 14 | 12,921,817 | **0.79x** | **+10.0%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹73.56 | ₹74.78 | ₹24.27 | 1.6% | ₹67.40 | ₹51.30 | 16,593,607 |
+| ₹75.45 | ₹75.74 | ₹24.27 | 0.4% | ₹67.59 | ₹51.36 | 16,038,414 |
 
 ## The pattern: Flat base
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | base high ₹40.70 | 2026-06-18 | ₹40.70 |
 | Pivot | 2026-06-18 | ₹40.70 |
 | Breakout | 2026-06-19 | ₹43.59 |
-| Last close | 2026-12-08 | ₹73.56 |
+| Last close | 2026-12-11 | ₹75.45 |
 
 ## The rules, one by one
 
@@ -73,8 +73,8 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Base on top of base | 2026-04-21 | Breakout on 2026-05-08 over the pivot ₹34.21 on volume +55.4% vs normal; last close ₹73.56, +115.0% from the pivot | no | second length, market new lows, consolidation |
-| Cup with handle | 2026-03-05 | Breakout on 2026-04-20 over the pivot ₹33.62 on volume +16.5% vs normal; last close ₹73.56, +118.8% from the pivot | no | depth, rounded, base length, shakeout, breakout volume |
-| Flat base | 2026-03-05 | Breakout on 2026-04-10 over the pivot ₹32.85 on volume +22.8% vs normal; last close ₹73.56, +123.9% from the pivot | no | flat length, breakout volume |
+| Base on top of base | 2026-04-21 | Breakout on 2026-05-08 over the pivot ₹34.21 on volume +55.4% vs normal; last close ₹75.45, +120.5% from the pivot | no | second length, market new lows, consolidation |
+| Cup with handle | 2026-03-05 | Breakout on 2026-04-20 over the pivot ₹33.62 on volume +16.5% vs normal; last close ₹75.45, +124.4% from the pivot | no | depth, rounded, base length, shakeout, breakout volume |
+| Flat base | 2026-03-05 | Breakout on 2026-04-10 over the pivot ₹32.85 on volume +22.8% vs normal; last close ₹75.45, +129.7% from the pivot | no | flat length, breakout volume |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

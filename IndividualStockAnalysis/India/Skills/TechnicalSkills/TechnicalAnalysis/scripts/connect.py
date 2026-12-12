@@ -119,6 +119,14 @@ def since_low(b, fall: dict | None) -> float | None:
     return float(b.c[-1] / b.c[i] - 1) if b.c[i] else None
 
 
+def rs_below_high(rs) -> float | None:
+    """How far the relative-strength line (weekly, the ChartPattern skill's) stands below its own high of the last 52
+    weeks; None without a line or a last value."""
+    if rs is None or len(rs) == 0 or rs[-1] != rs[-1]:
+        return None
+    return float(1 - rs[-1] / np.nanmax(rs[max(0, len(rs) - 52):]))
+
+
 # ---------------------------------------------------------------- volume now
 
 def volume_trend(b) -> dict | None:

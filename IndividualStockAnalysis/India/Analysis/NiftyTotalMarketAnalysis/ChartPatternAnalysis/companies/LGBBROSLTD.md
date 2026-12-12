@@ -1,20 +1,20 @@
 # LGBBROSLTD — LG BALAKRISHNAN & BROS
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-02-11 over the pivot ₹1,975.00 on volume +510.3% vs normal; last close ₹1,546.90, -21.7% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules).** Qualifies — every core rule passes.
+**Base on top of base: Breakout on 2026-02-11 over the pivot ₹1,975.00 on volume +510.3% vs normal; last close ₹1,529.60, -22.6% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules).** Qualifies — every core rule passes.
 
-**§11:** -21.7% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -22.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/LGBBROSLTD.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 794). It ranks 794 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -19.1%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 794). It ranks 794 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -18.6%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2010-03-30 (16.7 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.19x the average day of the 10 weeks before them — about the same — week by week 0.99x → 1.56x → 0.69x (mixed), while the price went -4.6%: **volume about the same as before**.
+The last 3 weeks traded 1.04x the average day of the 10 weeks before them — about the same — week by week 0.99x → 1.56x → 0.58x (mixed), while the price went -5.7%: **volume about the same as before**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (22,465 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 22,155 | 0.99x | +1.4% |
 | 2026-12-04 | 5 | 34,938 | 1.56x | -5.2% |
-| 2026-12-08 (in progress) | 2 | 15,468 | 0.69x | -0.7% |
-| **The 3 weeks** | 11 | 26,750 | **1.19x** | **-4.6%** |
+| 2026-12-11 | 5 | 12,936 | 0.58x | -1.8% |
+| **The 3 weeks** | 14 | 23,428 | **1.04x** | **-5.7%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹1,546.90 | ₹2,048.00 | ₹1,445.00 | 24.5% | ₹1,643.84 | ₹1,620.47 | 22,714 |
+| ₹1,529.60 | ₹2,048.00 | ₹1,445.00 | 25.3% | ₹1,642.11 | ₹1,619.90 | 21,812 |
 
 ## The pattern: Base on top of base
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd base low | 2026-01-21 | ₹1,620.00 |
 | Pivot | 2025-11-25 | ₹1,975.00 |
 | Breakout | 2026-02-11 | ₹2,004.90 |
-| Last close | 2026-12-08 | ₹1,546.90 |
+| Last close | 2026-12-11 | ₹1,529.60 |
 
 ## The rules, one by one
 
@@ -75,8 +75,9 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Base on top of base | 2026-08-26 | Second base forming for 71 sessions; pivot ₹1,800.00 is 16.4% above the last close ₹1,546.90 (the same base also meets the flat base rules) | no | clear uptrend, rs recovery, rs outperform |
-| Flat base | 2026-07-03 | Breakout on 2026-08-26 over the pivot ₹1,629.20 on volume +275.0% vs normal; last close ₹1,546.90, -5.1% from the pivot | no | clear uptrend, rs recovery, rs outperform |
-| Double bottom | 2025-11-25 | Breakout on 2026-02-11 over the pivot ₹1,953.00 on volume +510.3% vs normal; last close ₹1,546.90, -20.8% from the pivot — since fallen below the base's last low | no | depth, vs market, base length, upper half, above 10wk |
+| Double bottom | 2026-10-27 | Right side of the W forming for 33 sessions; pivot ₹1,665.00 is 8.9% above the last close ₹1,529.60 | no | clear uptrend, vs market, base length, consolidation, rs in base, rs recovery, rs outperform |
+| Base on top of base | 2026-08-26 | Second base forming for 74 sessions; pivot ₹1,800.00 is 17.7% above the last close ₹1,529.60 (the same base also meets the flat base rules) | no | clear uptrend, rs recovery, rs outperform |
+| Flat base | 2026-07-03 | Breakout on 2026-08-26 over the pivot ₹1,629.20 on volume +275.0% vs normal; last close ₹1,529.60, -6.1% from the pivot | no | clear uptrend, rs recovery, rs outperform |
+| Double bottom | 2025-11-25 | Breakout on 2026-02-11 over the pivot ₹1,953.00 on volume +510.3% vs normal; last close ₹1,529.60, -21.7% from the pivot — since fallen below the base's last low | no | depth, vs market, base length, upper half, above 10wk |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

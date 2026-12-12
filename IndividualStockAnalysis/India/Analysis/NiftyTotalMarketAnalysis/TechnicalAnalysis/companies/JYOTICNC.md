@@ -1,6 +1,6 @@
 # JYOTICNC — Jyoti CNC Automation Ltd.
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
 
 **Chart:** no chart pattern formed or broke out in the last year.
 
@@ -8,7 +8,7 @@
 
 **Together:** no pattern in the last year; the latest quarter is not strong. Price ahead of the earnings.
 
-**Rating: C 50** — earnings C 43, chart B 58 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+**Rating: C 51** — earnings C 43, chart B 59 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
 
 ![price, patterns and earnings on one time axis](../charts/JYOTICNC.png)
 
@@ -36,18 +36,18 @@ Pass and fail above are the two skills' verdicts. The rating says how far the co
 | **Return on equity** (10%) — **68** | Return on equity | 18.2% (Mar 2026: profit ₹336 cr on average equity ₹1,844 cr) | 68 |
 | **Industry group** (5%) — **100** | Other strong companies in the industry | industry Industrial Products: 12 other companies strong now — KABRAEXTRU (+1166.7%), CPPLUS (+153.4%), SPECTRUM (+114.4%), RAYMOND (+96.5%), MARINE (+89.2%) | 100 |
 
-### Chart — B 58
+### Chart — B 59
 
 The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
 | **Pattern** (35%) — **0** | No pattern in the year | none formed or broke out | 0 |
-| **Price trend** (20%) — **96** | Against the 30-week average, and the 52-week high | uptrend; 3.2% below the 52-week high | 96 |
-| **Relative strength** (25%) — **100** | The RS line against the Nifty 500 over 26 weeks | +61.5% | 100 |
+| **Price trend** (20%) — **97** | Against the 30-week average, and the 52-week high | uptrend; 2.4% below the 52-week high | 97 |
+| **Relative strength** (25%) — **100** | The RS line against the Nifty 500 over 26 weeks | +63.4% | 100 |
 |  | The RS line against its 52-week high | 0.0% below it | 100 |
-| **Volume** (20%) — **68** | The last 3 weeks against the 10 before | 0.75x, the price +12.5%: rising on lighter volume | 40 |
-|  | Volume on up days against down days, 50 sessions | 1.50x | 75 |
+| **Volume** (20%) — **72** | The last 3 weeks against the 10 before | 0.70x, the price +13.4%: rising on lighter volume | 40 |
+|  | Volume on up days against down days, 50 sessions | 1.72x | 86 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 2 up, 0 down | 100 |
 
 ## The connections
@@ -73,7 +73,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is in an uptrend (above its rising 30-week average), 3.2% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is +61.5%.
+**The price** is in an uptrend (above its rising 30-week average), 2.4% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is +63.4%.
 
 **The earnings**: the latest quarter is not strong (EPS -15.2% on sales +18.5%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: -16.9% → -20.1% → -15.2% (two quarters of major deceleration).
 
@@ -81,17 +81,17 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock +19.6%, Nifty 500 +2.0%, Nifty Smallcap 250 +8.8%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock +25.6%, Nifty 500 +1.6%, Nifty Smallcap 250 +9.7%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2024-01-16 (2.9 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹580.10 on 2026-06-02, with the Nifty 500 in a correction, and is +104.0% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2024-01-16 (2.9 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹580.10 on 2026-06-02, with the Nifty 500 in a correction, and is +105.8% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹1,183.50 | ₹1,222.90 | ₹580.10 | 3.2% | ₹1,032.08 | ₹904.25 |
+| ₹1,193.80 | ₹1,222.90 | ₹580.10 | 2.4% | ₹1,033.11 | ₹904.59 |
 
-**Volume.** The last 3 weeks traded 0.75x the average day of the 10 weeks before them — lighter — week by week 0.43x → 0.73x → 1.41x (rising), while the price went +12.5%: **rising on lighter volume**. Normal volume (the average of the last 50 sessions) is 815,452 shares a day. The last 10 sessions averaged 0.80x the 50 before them — about the same. Over those 50 sessions the up days traded 1.50x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-09-25, 2026-11-08) against 0 such down weeks — accumulation.
+**Volume.** The last 3 weeks traded 0.70x the average day of the 10 weeks before them — lighter — week by week 0.43x → 0.73x → 0.88x (rising), while the price went +13.4%: **rising on lighter volume**. Normal volume (the average of the last 50 sessions) is 790,249 shares a day. The last 10 sessions averaged 0.84x the 50 before them — about the same. Over those 50 sessions the up days traded 1.72x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-09-25, 2026-11-08) against 0 such down weeks — accumulation.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹1,222.90 is 3.3% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 1,141,633 shares — 40% above today's normal volume of 815,452 (a major breakout: 200%+ above, 2,446,356+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹1,222.90 is 2.4% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 1,106,349 shares — 40% above today's normal volume of 790,249 (a major breakout: 200%+ above, 2,370,747+). The Nifty 500 is in an uptrend today.
 
 *The full pattern page: [ChartPatternAnalysis/companies/JYOTICNC.md](../../ChartPatternAnalysis/companies/JYOTICNC.md).*
 
@@ -105,7 +105,7 @@ Industry: Industrial Products (Industrial Manufacturing).
 
 **Annual growth against its earlier rate:** a loss in Mar 2023: no earlier growth rate to drop from.
 
-**P/E 87.2** — the close of 2026-12-08 (₹1,183.50) ÷ the EPS of the four quarters to Sep 2026 (₹13.57); in the range the winners' P/Es expanded to; a year ago 59.9. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 88.0** — the close of 2026-12-11 (₹1,193.80) ÷ the EPS of the four quarters to Sep 2026 (₹13.57); in the range the winners' P/Es expanded to; a year ago 63.1. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 

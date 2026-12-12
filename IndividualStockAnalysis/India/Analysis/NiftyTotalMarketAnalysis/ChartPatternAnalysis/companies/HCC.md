@@ -1,20 +1,20 @@
 # HCC — Hindustan Construction Co. Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-06-16 over the pivot ₹25.00 on volume +159.5% vs normal; last close ₹15.63, -37.5% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, flat depth, rs recovery.
+**Flat base: Breakout on 2026-06-16 over the pivot ₹25.00 on volume +159.5% vs normal; last close ₹15.02, -39.9% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, flat depth, rs recovery.
 
-**§11:** -37.5% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -39.9% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/HCC.png)
 
-**The market around it.** It ranks 791 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -41.2%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** It ranks 791 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -24.5%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2003-04-01 (23.7 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.68x the average day of the 10 weeks before them — heavier — week by week 1.22x → 2.34x → 0.93x (mixed), while the price went -5.0%: **selling — heavier volume as the price falls**.
+The last 3 weeks traded 1.49x the average day of the 10 weeks before them — heavier — week by week 1.22x → 2.34x → 0.86x (mixed), while the price went -8.7%: **selling — heavier volume as the price falls**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (15,935,985 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 19,459,704 | 1.22x | -2.7% |
 | 2026-12-04 | 5 | 37,271,213 | 2.34x | -1.7% |
-| 2026-12-08 (in progress) | 2 | 14,742,237 | 0.93x | -0.7% |
-| **The 3 weeks** | 11 | 26,698,123 | **1.68x** | **-5.0%** |
+| 2026-12-11 | 5 | 13,703,350 | 0.86x | -4.6% |
+| **The 3 weeks** | 14 | 23,765,117 | **1.49x** | **-8.7%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹15.63 | ₹28.50 | ₹13.65 | 45.2% | ₹17.34 | ₹20.91 | 18,000,762 |
+| ₹15.02 | ₹28.50 | ₹13.65 | 47.3% | ₹17.28 | ₹20.89 | 18,065,122 |
 
 ## The pattern: Flat base
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | base high ₹25.00 | 2026-06-15 | ₹25.00 |
 | Pivot | 2026-06-15 | ₹25.00 |
 | Breakout | 2026-06-16 | ₹25.49 |
-| Last close | 2026-12-08 | ₹15.63 |
+| Last close | 2026-12-11 | ₹15.02 |
 
 ## The rules, one by one
 

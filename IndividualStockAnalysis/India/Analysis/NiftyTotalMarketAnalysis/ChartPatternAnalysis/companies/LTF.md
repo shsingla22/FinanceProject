@@ -1,20 +1,20 @@
 # LTF — L&T Finance Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-06-30 over the pivot ₹307.80 on volume +97.9% vs normal; last close ₹268.60, -12.7% from the pivot.** Does not qualify — fails flat depth.
+**Flat base: Breakout on 2026-06-30 over the pivot ₹307.80 on volume +97.9% vs normal; last close ₹268.20, -12.9% from the pivot.** Does not qualify — fails flat depth.
 
-**§11:** -12.7% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -12.9% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/LTF.png)
 
-**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -12.2%, Nifty 500 +2.0%, Nifty Midcap 150 +2.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -13.4%, Nifty 500 +1.6%, Nifty Midcap 150 +2.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2011-08-12 (15.3 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.85x the average day of the 10 weeks before them — about the same — week by week 1.24x → 0.61x → 0.66x (mixed), while the price went -1.3%: **volume about the same as before**.
+The last 3 weeks traded 0.76x the average day of the 10 weeks before them — about the same — week by week 1.24x → 0.61x → 0.53x (falling), while the price went -1.4%: **volume about the same as before**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (6,044,954 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 7,505,742 | 1.24x | +1.6% |
 | 2026-12-04 | 5 | 3,686,228 | 0.61x | -4.7% |
-| 2026-12-08 (in progress) | 2 | 4,014,674 | 0.66x | +2.0% |
-| **The 3 weeks** | 11 | 5,134,860 | **0.85x** | **-1.3%** |
+| 2026-12-11 | 5 | 3,209,171 | 0.53x | +1.9% |
+| **The 3 weeks** | 14 | 4,607,140 | **0.76x** | **-1.4%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹268.60 | ₹338.60 | ₹229.20 | 20.7% | ₹262.71 | ₹287.19 | 5,538,167 |
+| ₹268.20 | ₹338.60 | ₹229.20 | 20.8% | ₹262.67 | ₹287.18 | 5,158,844 |
 
 ## The pattern: Flat base
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | base high ₹307.80 | 2026-06-25 | ₹307.80 |
 | Pivot | 2026-06-25 | ₹307.80 |
 | Breakout | 2026-06-30 | ₹310.75 |
-| Last close | 2026-12-08 | ₹268.60 |
+| Last close | 2026-12-11 | ₹268.20 |
 
 ## The rules, one by one
 
@@ -73,7 +73,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2026-05-07 | Breakout on 2026-06-15 over the pivot ₹289.40 on volume +152.2% vs normal; last close ₹268.60, -7.2% from the pivot | no | vs market, base length, consolidation, rs in base, rs outperform |
-| Flat base | 2025-11-28 | Breakout on 2025-12-31 over the pivot ₹315.35 on volume +25.5% vs normal; last close ₹268.60, -14.8% from the pivot — since fallen below the base's last low | no | flat length, breakout volume, rs in base |
+| Double bottom | 2026-05-07 | Breakout on 2026-06-15 over the pivot ₹289.40 on volume +152.2% vs normal; last close ₹268.20, -7.3% from the pivot | no | vs market, base length, consolidation, rs in base, rs outperform |
+| Flat base | 2025-11-28 | Breakout on 2025-12-31 over the pivot ₹315.35 on volume +25.5% vs normal; last close ₹268.20, -15.0% from the pivot — since fallen below the base's last low | no | flat length, breakout volume, rs in base |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

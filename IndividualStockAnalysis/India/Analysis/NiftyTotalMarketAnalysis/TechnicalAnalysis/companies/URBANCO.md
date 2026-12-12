@@ -1,14 +1,14 @@
 # URBANCO — Urban Company Ltd.
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2025-09-19 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2025-09-19 → 2026-12-11*
 
-**Chart:** Saucer with handle: Breakout on 2026-11-30 over the pivot ₹183.97 on volume +440.0% vs normal; last close ₹188.67, +2.6% from the pivot. Does not qualify — fails saucer shallow, vs market, handle length, upper half, above 10wk, handle drop, rs recovery.
+**Chart:** Saucer with handle: Breakout on 2026-11-30 over the pivot ₹183.97 on volume +440.0% vs normal; last close ₹189.83, +3.2% from the pivot. Does not qualify — fails saucer shallow, vs market, handle length, upper half, above 10wk, handle drop, rs recovery.
 
 **Earnings:** Sep 2026: EPS a loss now, sales +41.3% on the same quarter a year earlier; EPS — a year over 3 years; return on equity -11.9%. Does not qualify — fails eps latest, excl one offs, operations, margin steady, pat vs sales, eps each year, annual growth, roe.
 
 **Together:** a pattern, but none that passes its core rules; the latest quarter is not strong. Price ahead of the earnings.
 
-**Rating: C 51** — earnings D 28, chart B+ 75 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+**Rating: C 52** — earnings D 28, chart A 76 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
 
 ![price, patterns and earnings on one time axis](../charts/URBANCO.png)
 
@@ -36,18 +36,18 @@ Pass and fail above are the two skills' verdicts. The rating says how far the co
 | **Return on equity** (10%) — **0** | Return on equity | -11.9% (Mar 2026: profit ₹-235 cr on average equity ₹1,969 cr) | 0 |
 | **Industry group** (5%) — **100** | Other strong companies in the industry | industry E-Retail/ E-Commerce: 3 other companies strong now — SHIPROCKET (turnaround), NYKAA (+191.7%), ETERNAL (+85.7%) | 100 |
 
-### Chart — B+ 75
+### Chart — A 76
 
 The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
-| **Pattern** (35%) — **37** | The pattern's core rules, and whether its breakout holds | Saucer with handle, breakout 2026-11-30: passes 11 of 18 core rules; the last close +2.5% from the pivot | 37 |
-| **Price trend** (20%) — **93** | Against the 30-week average, and the 52-week high | uptrend; 6.2% below the 52-week high | 93 |
-| **Relative strength** (25%) — **94** | The RS line against the Nifty 500 over 26 weeks | +38.8% | 100 |
-|  | The RS line against its 52-week high | 5.3% below it | 86 |
-| **Volume** (20%) — **99** | The last 3 weeks against the 10 before | 2.23x, the price +11.7%: buying — heavier volume as the price rises | 100 |
-|  | Volume on up days against down days, 50 sessions | 1.92x | 96 |
+| **Pattern** (35%) — **37** | The pattern's core rules, and whether its breakout holds | Saucer with handle, breakout 2026-11-30: passes 11 of 18 core rules; the last close +3.2% from the pivot | 37 |
+| **Price trend** (20%) — **93** | Against the 30-week average, and the 52-week high | uptrend; 5.6% below the 52-week high | 93 |
+| **Relative strength** (25%) — **96** | The RS line against the Nifty 500 over 26 weeks | +40.0% | 100 |
+|  | The RS line against its 52-week high | 4.5% below it | 89 |
+| **Volume** (20%) — **100** | The last 3 weeks against the 10 before | 1.92x, the price +12.4%: buying — heavier volume as the price rises | 100 |
+|  | Volume on up days against down days, 50 sessions | 1.97x | 99 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 2 up, 0 down | 100 |
 
 ## The connections
@@ -80,7 +80,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is in an uptrend (above its rising 30-week average), 6.2% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is +38.8%.
+**The price** is in an uptrend (above its rising 30-week average), 5.6% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is +40.0%.
 
 **The earnings**: the latest quarter is not strong (EPS a loss now on sales +41.3%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: a loss now → -1300.0% → a loss now.
 
@@ -92,27 +92,27 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 
 | Pattern | Base | Breakout | Qualifies | Earnings known then (EPS · sales) | Results in the base | Sessions from results to breakout | §9 drastic earnings | What followed (best · last close vs pivot) |
 |---|---|---|---|---|---|---:|---|---|
-| Saucer with handle | 2025-09-22 → 2026-11-27 | 2026-11-30 | no | Sep 2026: a loss now · +41.3% | Sep 2025, Dec 2025, Mar 2026, Jun 2026, Sep 2026 | 28 | no | +7.3% · +2.5% |
-| Base on top of base | 2026-08-03 → 2026-08-20 | 2026-08-21 | no | Jun 2026: -1300.0% · +43.9% | — | 14 | no | +29.7% · +23.9% |
-| Cup with handle | 2026-05-05 → 2026-07-31 | 2026-08-03 | no | Jun 2026: -1300.0% · +43.9% | Mar 2026 | 0 · **on the results** | no | +40.8% · +34.5% |
-| Flat base | 2026-06-22 → 2026-07-31 | 2026-08-03 | no | Jun 2026: -1300.0% · +43.9% | — | 0 · **on the results** | no | +40.8% · +34.5% |
-| Cup with handle | 2026-01-05 → 2026-04-09 | 2026-04-10 | no | Dec 2025: -109.0% · +33.0% | Dec 2025 | 51 | no | +50.2% · +43.5% |
+| Saucer with handle | 2025-09-22 → 2026-11-27 | 2026-11-30 | no | Sep 2026: a loss now · +41.3% | Sep 2025, Dec 2025, Mar 2026, Jun 2026, Sep 2026 | 28 | no | +7.3% · +3.2% |
+| Base on top of base | 2026-08-03 → 2026-08-20 | 2026-08-21 | no | Jun 2026: -1300.0% · +43.9% | — | 14 | no | +29.7% · +24.7% |
+| Cup with handle | 2026-05-05 → 2026-07-31 | 2026-08-03 | no | Jun 2026: -1300.0% · +43.9% | Mar 2026 | 0 · **on the results** | no | +40.8% · +35.4% |
+| Flat base | 2026-06-22 → 2026-07-31 | 2026-08-03 | no | Jun 2026: -1300.0% · +43.9% | — | 0 · **on the results** | no | +40.8% · +35.4% |
+| Cup with handle | 2026-01-05 → 2026-04-09 | 2026-04-10 | no | Dec 2025: -109.0% · +33.0% | Dec 2025 | 51 | no | +50.2% · +44.4% |
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock +39.6%, Nifty 500 +2.0%, Nifty Smallcap 250 +8.8%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock +46.0%, Nifty 500 +1.6%, Nifty Smallcap 250 +9.7%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2025-09-17 (1.2 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹100.70 on 2026-03-04, with the Nifty 500 in a correction, and is +87.4% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2025-09-17 (1.2 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹100.70 on 2026-03-04, with the Nifty 500 in a correction, and is +88.5% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹188.67 | ₹201.09 | ₹100.70 | 6.2% | ₹166.34 | ₹150.90 |
+| ₹189.83 | ₹201.09 | ₹100.70 | 5.6% | ₹166.45 | ₹150.94 |
 
-**Volume.** The last 3 weeks traded 2.23x the average day of the 10 weeks before them — heavier — week by week 1.46x → 3.48x → 0.65x (mixed), while the price went +11.7%: **buying — heavier volume as the price rises**. Normal volume (the average of the last 50 sessions) is 10,858,655 shares a day. The last 10 sessions averaged 2.35x the 50 before them — volume is rising. Over those 50 sessions the up days traded 1.92x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-11-20, 2026-12-04) against 0 such down weeks — accumulation. Inside the saucer with handle (broke out 2026-11-30) — dry-up near the low: the quietest week near the low (2026-02-20) traded 22.5% of the base's average weekly volume; accumulation: 6 up week(s) on volume ≥ 1.5x the 10-week average (2026-08-14, 2026-08-21, 2026-08-28, 2026-11-20); 0 such down week(s); heavy selling: 1 down week(s) on 2x+ the 10-week average volume (2025-12-19); 6 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 1.92x the average day of the 10 weeks before them — heavier — week by week 1.46x → 3.48x → 0.74x (mixed), while the price went +12.4%: **buying — heavier volume as the price rises**. Normal volume (the average of the last 50 sessions) is 11,022,189 shares a day. The last 10 sessions averaged 2.02x the 50 before them — volume is rising. Over those 50 sessions the up days traded 1.97x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-11-20, 2026-12-04) against 0 such down weeks — accumulation. Inside the saucer with handle (broke out 2026-11-30) — dry-up near the low: the quietest week near the low (2026-02-20) traded 22.5% of the base's average weekly volume; accumulation: 6 up week(s) on volume ≥ 1.5x the 10-week average (2026-08-14, 2026-08-21, 2026-08-28, 2026-11-20); 0 such down week(s); heavy selling: 1 down week(s) on 2x+ the 10-week average volume (2025-12-19); 6 up week(s) on such volume.
 
-**What a breakout will take.** It has already broken out (2026-11-30); the last close is +2.5% from the pivot ₹183.97. No new base is forming; the next breakout needs one. The Nifty 500 is in an uptrend today.
+**What a breakout will take.** It has already broken out (2026-11-30); the last close is +3.2% from the pivot ₹183.97. No new base is forming; the next breakout needs one. The Nifty 500 is in an uptrend today.
 
-**§11:** +2.5% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +3.2% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 **Saucer with handle** — the rules, one by one (core rules must all pass for the pattern to qualify):
 

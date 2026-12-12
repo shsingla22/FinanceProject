@@ -1,6 +1,6 @@
 # ESDS — ESDS SOFTWARE SOLUTION L
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2026-09-04 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2026-09-04 → 2026-12-11*
 
 **Chart:** no chart pattern formed or broke out in the last year.
 
@@ -43,10 +43,10 @@ The pattern stays pass or fail; its part of the rating is the share of its core 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
 | **Pattern** (35%) — **0** | No pattern in the year | none formed or broke out | 0 |
-| **Price trend** (20%) — not rated | Against the 30-week average, and the 52-week high | too little history; 42.0% below the 52-week high | — |
+| **Price trend** (20%) — not rated | Against the 30-week average, and the 52-week high | too little history; 46.2% below the 52-week high | — |
 | **Relative strength** (25%) — not rated | The RS line against the Nifty 500 over 26 weeks | — | — |
 |  | The RS line against its 52-week high | — | — |
-| **Volume** (20%) — **57** | The last 3 weeks against the 10 before | 0.50x, the price -4.5%: selling drying up — lighter volume as the price falls | 65 |
+| **Volume** (20%) — **57** | The last 3 weeks against the 10 before | 0.50x, the price -11.5%: selling drying up — lighter volume as the price falls | 65 |
 |  | Volume on up days against down days, 50 sessions | 1.05x | 53 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 0 down | 50 |
 
@@ -65,7 +65,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is too newly listed for a 30-week average, 42.0% below its 52-week high.
+**The price** is too newly listed for a 30-week average, 46.2% below its 52-week high.
 
 **The earnings**: the latest quarter is not strong (EPS +22.1% on sales +46.8%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: +14.1% → +22.1%.
 
@@ -73,17 +73,17 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 365). Its size segment is the Nifty Smallcap 250. Over the last year: the stock +18.8%, Nifty 500 +4.4%, Nifty Smallcap 250 -1.7%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 365). Its size segment is the Nifty Smallcap 250. Over the last year: the stock +10.1%, Nifty 500 +4.2%, Nifty Smallcap 250 -2.1%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2026-09-04 (0.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹1,079.00 | ₹1,859.20 | ₹756.00 | 42.0% | ₹1,229.00 | — |
+| ₹1,000.10 | ₹1,859.20 | ₹756.00 | 46.2% | ₹1,221.11 | — |
 
-**Volume.** The last 3 weeks traded 0.50x the average day of the 10 weeks before them — lighter — week by week 0.54x → 0.58x → 0.20x (mixed), while the price went -4.5%: **selling drying up — lighter volume as the price falls**. Normal volume (the average of the last 50 sessions) is 940,662 shares a day. The last 10 sessions averaged 0.36x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.05x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out.
+**Volume.** The last 3 weeks traded 0.50x the average day of the 10 weeks before them — lighter — week by week 0.54x → 0.58x → 0.39x (mixed), while the price went -11.5%: **selling drying up — lighter volume as the price falls**. Normal volume (the average of the last 50 sessions) is 975,708 shares a day. The last 10 sessions averaged 0.56x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.05x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹1,859.20 is 72.3% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 1,316,927 shares — 40% above today's normal volume of 940,662 (a major breakout: 200%+ above, 2,821,986+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹1,859.20 is 85.9% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 1,365,993 shares — 40% above today's normal volume of 975,708 (a major breakout: 200%+ above, 2,927,124+). The Nifty 500 is in an uptrend today.
 
 *The full pattern page: [ChartPatternAnalysis/companies/ESDS.md](../../ChartPatternAnalysis/companies/ESDS.md).*
 

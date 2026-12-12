@@ -1,20 +1,20 @@
 # CHEMPLASTS — CHEMPLAST SANMAR LIMITED
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-11-09 over the pivot ₹235.90 on volume +1545.9% vs normal; last close ₹316.55, +34.2% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend, consolidation, rs recovery, rs outperform.
+**Base on top of base: Breakout on 2026-11-09 over the pivot ₹235.90 on volume +1545.9% vs normal; last close ₹329.70, +39.8% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend, consolidation, rs recovery, rs outperform.
 
-**§11:** +34.2% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11 — the time to sell:** +39.8% above the pivot, its RS line at a 52-week high: "the time to sell is when the stock has advanced rapidly, is extended materially from its base and is showing high relative price strength".
 
 ![weekly chart with the general market](../charts/CHEMPLASTS.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,005). It ranks 1,005 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +11.8%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,005). It ranks 1,005 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +25.8%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2021-08-24 (5.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹161.00 on 2026-09-16, with the Nifty 500 in a correction, and is +96.6% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2021-08-24 (5.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹161.00 on 2026-09-16, with the Nifty 500 in a correction, and is +104.8% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 2.14x the average day of the 10 weeks before them — heavier — week by week 0.30x → 0.35x → 10.31x (rising), while the price went +26.6%: **buying — heavier volume as the price rises**.
+The last 3 weeks traded 2.34x the average day of the 10 weeks before them — heavier — week by week 0.30x → 0.35x → 5.96x (rising), while the price went +31.8%: **buying — heavier volume as the price rises**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,048,893 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 317,045 | 0.30x | +1.4% |
 | 2026-12-04 | 5 | 366,605 | 0.35x | +7.6% |
-| 2026-12-08 (in progress) | 2 | 10,810,340 | 10.31x | +16.0% |
-| **The 3 weeks** | 11 | 2,247,444 | **2.14x** | **+26.6%** |
+| 2026-12-11 | 5 | 6,247,332 | 5.96x | +20.9% |
+| **The 3 weeks** | 14 | 2,452,705 | **2.34x** | **+31.8%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹316.55 | ₹344.00 | ₹161.00 | 8.0% | ₹234.33 | ₹208.51 | 1,254,363 |
+| ₹329.70 | ₹356.15 | ₹161.00 | 7.4% | ₹235.64 | ₹208.94 | 1,422,712 |
 
 ## The pattern: Base on top of base
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd base low | 2026-10-26 | ₹179.69 |
 | Pivot | 2026-10-07 | ₹235.90 |
 | Breakout | 2026-11-09 | ₹237.83 |
-| Last close | 2026-12-08 | ₹316.55 |
+| Last close | 2026-12-11 | ₹329.70 |
 
 ## The rules, one by one
 
@@ -75,7 +75,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2026-07-23 | Breakout on 2026-09-22 over the pivot ₹196.95 on volume +806.4% vs normal; last close ₹316.55, +60.7% from the pivot | no | clear uptrend, prior uptrend, vs market, base length, rs recovery, rs outperform |
-| Flat base | 2025-12-22 | Breakout on 2026-02-10 over the pivot ₹287.25 on volume +614.9% vs normal; last close ₹316.55, +10.2% from the pivot | no | clear uptrend, prior uptrend, flat depth, rs recovery, rs outperform |
+| Double bottom | 2026-07-23 | Breakout on 2026-09-22 over the pivot ₹196.95 on volume +806.4% vs normal; last close ₹329.70, +67.4% from the pivot | no | clear uptrend, prior uptrend, vs market, base length, rs recovery, rs outperform |
+| Flat base | 2025-12-22 | Breakout on 2026-02-10 over the pivot ₹287.25 on volume +614.9% vs normal; last close ₹329.70, +14.8% from the pivot | no | clear uptrend, prior uptrend, flat depth, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

@@ -1,14 +1,14 @@
 # HAPPSTMNDS — Happiest Minds Technologies Ltd.
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
 
-**Chart:** Base on top of base: Breakout on 2026-08-14 over the pivot ₹419.90 on volume +413.7% vs normal; last close ₹302.65, -27.9% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules). Does not qualify — fails clear uptrend, on top, market new lows, consolidation, rs recovery.
+**Chart:** Base on top of base: Breakout on 2026-08-14 over the pivot ₹419.90 on volume +413.7% vs normal; last close ₹298.70, -28.9% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules). Does not qualify — fails clear uptrend, on top, market new lows, consolidation, rs recovery.
 
 **Earnings:** Sep 2026: EPS +14.9%, sales +12.4% on the same quarter a year earlier; EPS -3.9% a year over 3 years; return on equity 13.1%. Does not qualify — fails eps latest, excl one offs, sales growth, decelerating, eps each year, annual growth, roe.
 
 **Together:** a pattern, but none that passes its core rules; the latest quarter is not strong. Neither rising.
 
-**Rating: D 37** — earnings C 48, chart D 26 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+**Rating: D 36** — earnings C 48, chart E 23 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
 
 ![price, patterns and earnings on one time axis](../charts/HAPPSTMNDS.png)
 
@@ -36,18 +36,18 @@ Pass and fail above are the two skills' verdicts. The rating says how far the co
 | **Return on equity** (10%) — **50** | Return on equity | 13.1% (Mar 2026: profit ₹213 cr on average equity ₹1,632 cr) | 50 |
 | **Industry group** (5%) — **75** | Other strong companies in the industry | industry Computers - Software & Consulting: 1 other company strong now — RATEGAIN (+45.8%) | 75 |
 
-### Chart — D 26
+### Chart — E 23
 
 The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
-| **Pattern** (35%) — **17** | The pattern's core rules, and whether its breakout holds | Base on top of base, breakout 2026-08-14: passes 9 of 14 core rules; the last close -27.9% from the pivot — back under it | 17 |
-| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 41.8% below the 52-week high | 10 |
-| **Relative strength** (25%) — **7** | The RS line against the Nifty 500 over 26 weeks | -19.5% | 11 |
-|  | The RS line against its 52-week high | 39.0% below it | 0 |
-| **Volume** (20%) — **85** | The last 3 weeks against the 10 before | 9.88x, the price +2.0%: buying — heavier volume as the price rises | 100 |
-|  | Volume on up days against down days, 50 sessions | 3.13x | 100 |
+| **Pattern** (35%) — **17** | The pattern's core rules, and whether its breakout holds | Base on top of base, breakout 2026-08-14: passes 9 of 14 core rules; the last close -28.9% from the pivot — back under it | 17 |
+| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 42.0% below the 52-week high | 10 |
+| **Relative strength** (25%) — **6** | The RS line against the Nifty 500 over 26 weeks | -20.4% | 9 |
+|  | The RS line against its 52-week high | 39.6% below it | 0 |
+| **Volume** (20%) — **71** | The last 3 weeks against the 10 before | 8.02x, the price +0.7%: heavier volume with the price flat | 65 |
+|  | Volume on up days against down days, 50 sessions | 3.09x | 100 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 1 up, 1 down | 50 |
 
 ## The connections
@@ -87,7 +87,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is in a downtrend (below its falling 30-week average), 41.8% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -19.5%.
+**The price** is in a downtrend (below its falling 30-week average), 42.0% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -20.4%.
 
 **The earnings**: the latest quarter is not strong (EPS +14.9% on sales +12.4%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: +80.3% → +18.4% → +14.9% (two quarters of major deceleration).
 
@@ -99,27 +99,27 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 
 | Pattern | Base | Breakout | Qualifies | Earnings known then (EPS · sales) | Results in the base | Sessions from results to breakout | §9 drastic earnings | What followed (best · last close vs pivot) |
 |---|---|---|---|---|---|---:|---|---|
-| Base on top of base | 2026-07-13 → 2026-08-13 | 2026-08-14 | no | Jun 2026: +18.4% · +14.4% | Jun 2026 | 13 | no | +6.7% · -27.9% |
-| Cup with handle | 2026-07-13 → 2026-08-04 | 2026-08-05 | no | Jun 2026: +18.4% · +14.4% | Jun 2026 | 6 | no | +12.2% · -24.1% |
-| Double bottom | 2026-07-13 → 2026-08-04 | 2026-08-05 | no | Jun 2026: +18.4% · +14.4% | Jun 2026 | 6 | no | +12.2% · -24.1% |
-| Double bottom | 2026-05-06 → 2026-07-10 | 2026-07-13 | no | Mar 2026: +80.3% · +10.8% | Mar 2026 | 30 | yes | +13.6% · -23.3% |
-| Flat base | 2026-05-06 → 2026-07-10 | 2026-07-13 | no | Mar 2026: +80.3% · +10.8% | Mar 2026 | 30 | yes | +10.8% · -25.1% |
+| Base on top of base | 2026-07-13 → 2026-08-13 | 2026-08-14 | no | Jun 2026: +18.4% · +14.4% | Jun 2026 | 13 | no | +6.7% · -28.9% |
+| Cup with handle | 2026-07-13 → 2026-08-04 | 2026-08-05 | no | Jun 2026: +18.4% · +14.4% | Jun 2026 | 6 | no | +12.2% · -25.1% |
+| Double bottom | 2026-07-13 → 2026-08-04 | 2026-08-05 | no | Jun 2026: +18.4% · +14.4% | Jun 2026 | 6 | no | +12.2% · -25.1% |
+| Double bottom | 2026-05-06 → 2026-07-10 | 2026-07-13 | no | Mar 2026: +80.3% · +10.8% | Mar 2026 | 30 | yes | +13.6% · -24.3% |
+| Flat base | 2026-05-06 → 2026-07-10 | 2026-07-13 | no | Mar 2026: +80.3% · +10.8% | Mar 2026 | 30 | yes | +10.8% · -26.1% |
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** It ranks 861 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -38.7%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** It ranks 861 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -40.8%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2020-09-17 (6.2 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings).
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹302.65 | ₹519.90 | ₹271.55 | 41.8% | ₹306.09 | ₹345.80 |
+| ₹298.70 | ₹515.20 | ₹271.55 | 42.0% | ₹305.69 | ₹345.67 |
 
-**Volume.** The last 3 weeks traded 9.88x the average day of the 10 weeks before them — heavier — week by week 1.96x → 19.37x → 1.99x (mixed), while the price went +2.0%: **buying — heavier volume as the price rises**. Normal volume (the average of the last 50 sessions) is 1,770,628 shares a day. The last 10 sessions averaged 10.55x the 50 before them — volume is rising. Over those 50 sessions the up days traded 3.13x the volume of the down days (more on the way up). In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-12-04) against 1 such down week (2026-11-27) — neither buying nor selling stands out. Inside the base on top of base (broke out 2026-08-14) — dry-up near the low: the quietest week near the low (2026-07-24) traded 30.5% of the base's average weekly volume; accumulation: 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-08-07); 1 such down week(s) (2026-07-17); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 8.02x the average day of the 10 weeks before them — heavier — week by week 1.96x → 19.37x → 1.53x (mixed), while the price went +0.7%: **heavier volume with the price flat**. Normal volume (the average of the last 50 sessions) is 1,785,451 shares a day. The last 10 sessions averaged 9.90x the 50 before them — volume is rising. Over those 50 sessions the up days traded 3.09x the volume of the down days (more on the way up). In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-12-04) against 1 such down week (2026-11-27) — neither buying nor selling stands out. Inside the base on top of base (broke out 2026-08-14) — dry-up near the low: the quietest week near the low (2026-07-24) traded 30.5% of the base's average weekly volume; accumulation: 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-08-07); 1 such down week(s) (2026-07-17); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹519.90 is 71.8% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 2,478,880 shares — 40% above today's normal volume of 1,770,628 (a major breakout: 200%+ above, 5,311,884+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹515.20 is 72.5% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 2,499,633 shares — 40% above today's normal volume of 1,785,451 (a major breakout: 200%+ above, 5,356,353+). The Nifty 500 is in an uptrend today.
 
-**§11:** -27.9% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -28.9% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 **Base on top of base** — the rules, one by one (core rules must all pass for the pattern to qualify):
 
@@ -160,7 +160,7 @@ Industry: Computers - Software & Consulting (IT - Software).
 
 **Annual growth against its earlier rate:** EPS -12.2% a year from Mar 2023 to Mar 2025, then +15.1% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 18.8** — the close of 2026-12-08 (₹302.65) ÷ the EPS of the four quarters to Sep 2026 (₹16.12 with exceptional items taken out; ₹15.19 as reported); under the 25–50 at which most of the biggest winners began; a year ago 37.0. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **A lower P/E that the earnings explain:** the earnings are decelerating, as at the document's Gillette and Coca-Cola — "so low P/E was justified".
+**P/E 18.5** — the close of 2026-12-11 (₹298.70) ÷ the EPS of the four quarters to Sep 2026 (₹16.12 with exceptional items taken out; ₹15.19 as reported); under the 25–50 at which most of the biggest winners began; a year ago 36.9. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **A lower P/E that the earnings explain:** the earnings are decelerating, as at the document's Gillette and Coca-Cola — "so low P/E was justified".
 
 ### Quarterly results
 

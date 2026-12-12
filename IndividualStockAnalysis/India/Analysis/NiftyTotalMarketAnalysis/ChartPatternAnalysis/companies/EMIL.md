@@ -1,20 +1,20 @@
 # EMIL — Electronics Mart India Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**High tight flag: Breakout on 2026-09-30 over the pivot ₹204.50 on volume +87.0% vs normal; last close ₹139.10, -32.0% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules).** Does not qualify — fails pole gain, pole weeks.
+**High tight flag: Breakout on 2026-09-30 over the pivot ₹204.50 on volume +87.0% vs normal; last close ₹133.46, -34.7% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules).** Does not qualify — fails pole gain, pole weeks.
 
-**§11:** -32.0% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -34.7% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/EMIL.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock +17.5%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock +15.2%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2022-10-17 (4.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
+**Listed on NSE** on 2022-10-17 (4.2 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.40x the average day of the 10 weeks before them — lighter — week by week 0.26x → 0.55x → 0.29x (mixed), while the price went +1.0%: **quiet — lighter volume with the price flat**.
+The last 3 weeks traded 0.36x the average day of the 10 weeks before them — lighter — week by week 0.26x → 0.55x → 0.25x (mixed), while the price went -3.1%: **selling drying up — lighter volume as the price falls**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (3,448,060 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 883,551 | 0.26x | -4.7% |
 | 2026-12-04 | 5 | 1,894,516 | 0.55x | +4.1% |
-| 2026-12-08 (in progress) | 2 | 995,050 | 0.29x | +1.7% |
-| **The 3 weeks** | 11 | 1,363,353 | **0.40x** | **+1.0%** |
+| 2026-12-11 | 5 | 846,629 | 0.25x | -2.4% |
+| **The 3 weeks** | 14 | 1,231,424 | **0.36x** | **-3.1%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹139.10 | ₹212.64 | ₹84.90 | 34.6% | ₹151.15 | ₹151.62 | 2,839,813 |
+| ₹133.46 | ₹212.64 | ₹84.90 | 37.2% | ₹150.59 | ₹151.44 | 2,595,750 |
 
 ## The pattern: High tight flag
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | flag low −15% | 2026-09-04 | ₹167.54 |
 | Pivot | 2026-09-28 | ₹204.50 |
 | Breakout | 2026-09-30 | ₹205.36 |
-| Last close | 2026-12-08 | ₹139.10 |
+| Last close | 2026-12-11 | ₹133.46 |
 
 ## The rules, one by one
 
@@ -75,9 +75,9 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2026-08-13 | Breakout on 2026-09-25 over the pivot ₹196.40 on volume -8.6% vs normal; last close ₹139.10, -29.2% from the pivot | no | vs market, base length, breakout volume |
-| Saucer with handle | 2025-10-23 | Breakout on 2026-08-05 over the pivot ₹143.65 on volume +892.1% vs normal; last close ₹139.10, -3.2% from the pivot | no | clear uptrend, saucer shallow, vs market |
-| Double bottom | 2026-07-03 | Breakout on 2026-08-05 over the pivot ₹136.00 on volume +892.1% vs normal; last close ₹139.10, +2.3% from the pivot | no | clear uptrend, vs market, base length, rs in base |
-| Flat base | 2026-07-03 | Breakout on 2026-08-05 over the pivot ₹143.65 on volume +892.1% vs normal; last close ₹139.10, -3.2% from the pivot | no | clear uptrend, flat length, rs in base |
+| Double bottom | 2026-08-13 | Breakout on 2026-09-25 over the pivot ₹196.40 on volume -8.6% vs normal; last close ₹133.46, -32.0% from the pivot | no | vs market, base length, breakout volume |
+| Saucer with handle | 2025-10-23 | Breakout on 2026-08-05 over the pivot ₹143.65 on volume +892.1% vs normal; last close ₹133.46, -7.1% from the pivot | no | clear uptrend, saucer shallow, vs market |
+| Double bottom | 2026-07-03 | Breakout on 2026-08-05 over the pivot ₹136.00 on volume +892.1% vs normal; last close ₹133.46, -1.9% from the pivot | no | clear uptrend, vs market, base length, rs in base |
+| Flat base | 2026-07-03 | Breakout on 2026-08-05 over the pivot ₹143.65 on volume +892.1% vs normal; last close ₹133.46, -7.1% from the pivot | no | clear uptrend, flat length, rs in base |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

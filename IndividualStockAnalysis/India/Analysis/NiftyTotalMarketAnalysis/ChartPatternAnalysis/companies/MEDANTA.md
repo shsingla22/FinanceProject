@@ -1,20 +1,20 @@
 # MEDANTA — Global Health Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-07-23 over the pivot ₹1,377.00 on volume +190.7% vs normal; last close ₹1,500.60, +9.0% from the pivot.** Does not qualify — fails clear uptrend, second length, market new lows, consolidation.
+**Base on top of base: Breakout on 2026-07-23 over the pivot ₹1,377.00 on volume +190.7% vs normal; last close ₹1,481.60, +7.6% from the pivot.** Does not qualify — fails clear uptrend, second length, market new lows, consolidation.
 
-**§11:** +9.0% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +7.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/MEDANTA.png)
 
-**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock +22.5%, Nifty 500 +2.0%, Nifty Midcap 150 +2.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock +27.3%, Nifty 500 +1.6%, Nifty Midcap 150 +2.7%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2022-11-16 (4.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹956.00 on 2026-03-30, with the Nifty 500 in a correction, and is +57.0% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2022-11-16 (4.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹956.00 on 2026-03-30, with the Nifty 500 in a correction, and is +55.0% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 2.16x the average day of the 10 weeks before them — heavier — week by week 0.77x → 3.86x → 0.67x (mixed), while the price went +1.4%: **heavier volume with the price flat**.
+The last 3 weeks traded 1.80x the average day of the 10 weeks before them — heavier — week by week 0.77x → 3.86x → 0.57x (mixed), while the price went +0.1%: **heavier volume with the price flat**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (305,389 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 235,913 | 0.77x | -0.4% |
 | 2026-12-04 | 5 | 1,178,515 | 3.86x | -0.7% |
-| 2026-12-08 (in progress) | 2 | 203,592 | 0.67x | +2.5% |
-| **The 3 weeks** | 11 | 658,492 | **2.16x** | **+1.4%** |
+| 2026-12-11 | 5 | 175,435 | 0.57x | +1.2% |
+| **The 3 weeks** | 14 | 550,957 | **1.80x** | **+0.1%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹1,500.60 | ₹1,544.00 | ₹956.00 | 2.8% | ₹1,377.81 | ₹1,368.96 | 393,001 |
+| ₹1,481.60 | ₹1,544.00 | ₹956.00 | 4.0% | ₹1,375.91 | ₹1,368.33 | 391,931 |
 
 ## The pattern: Base on top of base
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd base low | 2026-07-08 | ₹1,295.90 |
 | Pivot | 2026-07-22 | ₹1,377.00 |
 | Breakout | 2026-07-23 | ₹1,378.20 |
-| Last close | 2026-12-08 | ₹1,500.60 |
+| Last close | 2026-12-11 | ₹1,481.60 |
 
 ## The rules, one by one
 
@@ -75,8 +75,8 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Base on top of base | 2026-05-11 | Breakout on 2026-06-22 over the pivot ₹1,284.00 on volume +54.6% vs normal; last close ₹1,500.60, +16.9% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, market new lows, rs recovery |
-| Double bottom | 2026-01-06 | Breakout on 2026-05-07 over the pivot ₹1,189.70 on volume +7.9% vs normal; last close ₹1,500.60, +26.1% from the pivot | no | clear uptrend, prior uptrend, second bottom, breakout volume, rs recovery, rs outperform |
-| Flat base | 2026-02-18 | Breakout on 2026-05-07 over the pivot ₹1,191.20 on volume +7.9% vs normal; last close ₹1,500.60, +26.0% from the pivot | no | clear uptrend, prior uptrend, flat depth, breakout volume, rs recovery, rs outperform |
+| Base on top of base | 2026-05-11 | Breakout on 2026-06-22 over the pivot ₹1,284.00 on volume +54.6% vs normal; last close ₹1,481.60, +15.4% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, market new lows, rs recovery |
+| Double bottom | 2026-01-06 | Breakout on 2026-05-07 over the pivot ₹1,189.70 on volume +7.9% vs normal; last close ₹1,481.60, +24.5% from the pivot | no | clear uptrend, prior uptrend, second bottom, breakout volume, rs recovery, rs outperform |
+| Flat base | 2026-02-18 | Breakout on 2026-05-07 over the pivot ₹1,191.20 on volume +7.9% vs normal; last close ₹1,481.60, +24.4% from the pivot | no | clear uptrend, prior uptrend, flat depth, breakout volume, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

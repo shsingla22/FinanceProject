@@ -1,8 +1,8 @@
 # RAINBOW — Rainbow Childrens Medicare Ltd.
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
 
-**Chart:** Saucer with handle: Breakout on 2026-07-30 over the pivot ₹1,511.70 on volume +22.5% vs normal; last close ₹1,337.20, -11.5% from the pivot — since fallen below the base's last low. Does not qualify — fails clear uptrend, saucer shallow, rounded, shakeout, breakout volume.
+**Chart:** Saucer with handle: Breakout on 2026-07-30 over the pivot ₹1,511.70 on volume +22.5% vs normal; last close ₹1,310.30, -13.3% from the pivot — since fallen below the base's last low. Does not qualify — fails clear uptrend, saucer shallow, rounded, shakeout, breakout volume.
 
 **Earnings:** Sep 2026: EPS +9.0%, sales +23.1% on the same quarter a year earlier; EPS +9.7% a year over 3 years; return on equity 17.8%. Does not qualify — fails eps latest, excl one offs, margin steady, pat vs sales, annual growth.
 
@@ -42,12 +42,12 @@ The pattern stays pass or fail; its part of the rating is the share of its core 
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
-| **Pattern** (35%) — **22** | The pattern's core rules, and whether its breakout holds | Saucer with handle, breakout 2026-07-30: passes 15 of 20 core rules; the last close -11.5% from the pivot — back under it | 22 |
-| **Price trend** (20%) — **50** | Against the 30-week average, and the 52-week high | sideways; 16.9% below the 52-week high | 50 |
-| **Relative strength** (25%) — **35** | The RS line against the Nifty 500 over 26 weeks | -8.8% | 32 |
-|  | The RS line against its 52-week high | 16.1% below it | 39 |
-| **Volume** (20%) — **30** | The last 3 weeks against the 10 before | 0.94x, the price +6.2%: volume about the same as before | 50 |
-|  | Volume on up days against down days, 50 sessions | 0.83x | 33 |
+| **Pattern** (35%) — **22** | The pattern's core rules, and whether its breakout holds | Saucer with handle, breakout 2026-07-30: passes 15 of 20 core rules; the last close -13.3% from the pivot — back under it | 22 |
+| **Price trend** (20%) — **48** | Against the 30-week average, and the 52-week high | sideways; 18.6% below the 52-week high | 48 |
+| **Relative strength** (25%) — **30** | The RS line against the Nifty 500 over 26 weeks | -10.5% | 29 |
+|  | The RS line against its 52-week high | 17.6% below it | 32 |
+| **Volume** (20%) — **35** | The last 3 weeks against the 10 before | 1.09x, the price +4.0%: volume about the same as before | 50 |
+|  | Volume on up days against down days, 50 sessions | 0.99x | 49 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 3 down | 0 |
 
 ## The connections
@@ -87,7 +87,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is moving sideways (neither above a rising 30-week average nor below a falling one), 16.9% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -8.8%.
+**The price** is moving sideways (neither above a rising 30-week average nor below a falling one), 18.6% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -10.5%.
 
 **The earnings**: the latest quarter is not strong (EPS +9.0% on sales +23.1%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: +36.8% → +13.1% → +9.0%.
 
@@ -99,27 +99,27 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 
 | Pattern | Base | Breakout | Qualifies | Earnings known then (EPS · sales) | Results in the base | Sessions from results to breakout | §9 drastic earnings | What followed (best · last close vs pivot) |
 |---|---|---|---|---|---|---:|---|---|
-| Saucer with handle | 2025-08-22 → 2026-07-29 | 2026-07-30 | no | Mar 2026: +36.8% · +24.3% | Sep 2025, Dec 2025, Mar 2026 | 46 | no | +5.8% · -11.5% |
-| Flat base | 2026-06-19 → 2026-07-29 | 2026-07-30 | no | Mar 2026: +36.8% · +24.3% | — | 46 | no | +5.8% · -11.5% |
-| Base on top of base | 2026-05-18 → 2026-06-12 | 2026-06-15 | no | Mar 2026: +36.8% · +24.3% | Mar 2026 | 14 | no | +14.6% · -4.1% |
-| Base on top of base | 2026-04-22 → 2026-05-14 | 2026-05-15 | no | Dec 2025: +5.6% · +11.8% | — | 71 | no | +19.8% · +0.2% |
-| Double bottom | 2025-11-06 → 2026-04-07 | 2026-04-08 | no | Dec 2025: +5.6% · +11.8% | Sep 2025, Dec 2025 | 46 | no | +27.9% · +7.0% |
+| Saucer with handle | 2025-08-22 → 2026-07-29 | 2026-07-30 | no | Mar 2026: +36.8% · +24.3% | Sep 2025, Dec 2025, Mar 2026 | 46 | no | +5.8% · -13.3% |
+| Flat base | 2026-06-19 → 2026-07-29 | 2026-07-30 | no | Mar 2026: +36.8% · +24.3% | — | 46 | no | +5.8% · -13.3% |
+| Base on top of base | 2026-05-18 → 2026-06-12 | 2026-06-15 | no | Mar 2026: +36.8% · +24.3% | Mar 2026 | 14 | no | +14.6% · -6.1% |
+| Base on top of base | 2026-04-22 → 2026-05-14 | 2026-05-15 | no | Dec 2025: +5.6% · +11.8% | — | 71 | no | +19.8% · -1.8% |
+| Double bottom | 2025-11-06 → 2026-04-07 | 2026-04-08 | no | Dec 2025: +5.6% · +11.8% | Sep 2025, Dec 2025 | 46 | no | +27.9% · +4.8% |
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock +0.1%, Nifty 500 +2.0%, Nifty Smallcap 250 +8.8%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock -3.0%, Nifty 500 +1.6%, Nifty Smallcap 250 +9.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2022-05-10 (4.6 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹1,337.20 | ₹1,610.00 | ₹1,084.00 | 16.9% | ₹1,263.70 | ₹1,375.61 |
+| ₹1,310.30 | ₹1,610.00 | ₹1,084.00 | 18.6% | ₹1,261.01 | ₹1,374.71 |
 
-**Volume.** The last 3 weeks traded 0.94x the average day of the 10 weeks before them — about the same — week by week 1.13x → 0.89x → 0.70x (falling), while the price went +6.2%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 198,774 shares a day. The last 10 sessions averaged 0.92x the 50 before them — about the same. Over those 50 sessions the up days traded 0.83x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 3 such down weeks (2026-09-25, 2026-10-01, 2026-11-20) — distribution. Inside the flat base (broke out 2026-07-30) — dry-up near the low: the quietest week near the low (2026-07-03) traded 107.4% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 1.09x the average day of the 10 weeks before them — about the same — week by week 1.13x → 0.89x → 1.25x (mixed), while the price went +4.0%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 190,058 shares a day. The last 10 sessions averaged 1.05x the 50 before them — about the same. Over those 50 sessions the up days traded 0.99x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 3 such down weeks (2026-09-25, 2026-10-01, 2026-11-20) — distribution. Inside the flat base (broke out 2026-07-30) — dry-up near the low: the quietest week near the low (2026-07-03) traded 107.4% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹1,610.00 is 20.4% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 278,284 shares — 40% above today's normal volume of 198,774 (a major breakout: 200%+ above, 596,322+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹1,610.00 is 22.9% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 266,082 shares — 40% above today's normal volume of 190,058 (a major breakout: 200%+ above, 570,174+). The Nifty 500 is in an uptrend today.
 
-**§11:** -11.5% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -13.3% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 **Saucer with handle** — the rules, one by one (core rules must all pass for the pattern to qualify):
 
@@ -166,7 +166,7 @@ Industry: Hospital (Healthcare Services).
 
 **Annual growth against its earlier rate:** EPS +7.4% a year from Mar 2023 to Mar 2025, then +14.3% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 46.3** — the close of 2026-12-08 (₹1,337.20) ÷ the EPS of the four quarters to Sep 2026 (₹28.87 with exceptional items taken out; ₹28.77 as reported); in the range at which most of the biggest winners began; a year ago 53.8. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 45.4** — the close of 2026-12-11 (₹1,310.30) ÷ the EPS of the four quarters to Sep 2026 (₹28.87 with exceptional items taken out; ₹28.77 as reported); in the range at which most of the biggest winners began; a year ago 55.2. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 

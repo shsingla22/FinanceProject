@@ -1,39 +1,39 @@
 {
  "E1": {
   "companies": 1254,
-  "trading_days": 601,
+  "trading_days": 604,
   "first": "2024-07-08",
-  "last": "2026-12-08",
+  "last": "2026-12-11",
   "listed_later": 208,
   "gaps": [
    {
     "symbol": "EMBDL",
-    "why": "12 trading days missing between 2024-07-08 and 2026-12-08",
+    "why": "12 trading days missing between 2024-07-08 and 2026-12-11",
     "reviewed": "Read 2026-12-07: from 10 April to 5 May 2026 the stock traded once a week (Mondays 13, 20, 27 April and 4 May) \u2014 the exchange's weekly call-auction surveillance; the other days had no trades, not lost data."
    },
    {
     "symbol": "BCG",
-    "why": "227 trading days missing between 2024-07-08 and 2026-12-08",
+    "why": "227 trading days missing between 2024-07-08 and 2026-12-11",
     "reviewed": "Read 2026-12-08: the missing days fall in weeks it traded exactly once (98 of 227) or not at all (27 weeks) \u2014 NSE's weekly call-auction surveillance and a no-trade stretch, not lost data."
    },
    {
     "symbol": "IBULLSLTD",
-    "why": "57 trading days missing between 2024-07-08 and 2026-12-08",
+    "why": "57 trading days missing between 2024-07-08 and 2026-12-11",
     "reviewed": "Read 2026-12-08: 53 of the 57 missing days fall in weeks it traded exactly once (Dec 2024 \u2192 Dec 2025) \u2014 NSE's weekly call-auction surveillance, not lost data."
    },
    {
     "symbol": "RELINFRA",
-    "why": "79 trading days missing between 2024-07-08 and 2026-12-08",
+    "why": "79 trading days missing between 2024-07-08 and 2026-12-11",
     "reviewed": "Read 2026-12-08: 71 of the 79 missing days fall in weeks it traded exactly once (Jan \u2192 Jul 2026) \u2014 NSE's weekly call-auction surveillance, not lost data."
    },
    {
     "symbol": "SWANDEF",
-    "why": "188 trading days missing between 2025-01-21 and 2026-12-08",
+    "why": "188 trading days missing between 2025-01-21 and 2026-12-11",
     "reviewed": "Read 2026-12-08: relisted 21 Jan 2025 in the BE series; 168 of the 188 missing days fall in weeks it traded exactly once (Feb 2025 \u2192 Feb 2026) \u2014 weekly call-auction surveillance, not lost data."
    },
    {
     "symbol": "UEL",
-    "why": "259 trading days missing between 2024-07-08 and 2026-12-08",
+    "why": "259 trading days missing between 2024-07-08 and 2026-12-11",
     "reviewed": "Read 2026-12-08: 231 of the 259 missing days fall in weeks it traded exactly once (Jul 2024 \u2192 Jan 2026) \u2014 NSE's weekly call-auction surveillance, not lost data."
    }
   ],
@@ -69,8 +69,8 @@
   ]
  },
  "E2": {
-  "pairs": 683015,
-  "within_1pct": 677959,
+  "pairs": 686742,
+  "within_1pct": 681660,
   "share": 0.9926,
   "beyond_5pct": [
    {
@@ -227,9 +227,9 @@
   "beyond_5pct_count": 146
  },
  "E3": {
-  "actions": 189,
-  "applied": 185,
-  "borne_out": 183,
+  "actions": 190,
+  "applied": 186,
+  "borne_out": 184,
   "approximate": [
    "RAYMOND 2024-07-11 DEMERGER",
    "AJMERA 2024-08-02 DEMERGER",
@@ -258,7 +258,7 @@
    "VSTIND 2024-08-30 BONUS 10:1 \u2014 NOT APPLIED: the price did not move \u2014 a superseded ex-date",
    "POWERMECH 2024-09-27 BONUS 1:1 \u2014 NOT APPLIED: the price did not move \u2014 a superseded ex-date",
    "AJMERA 2026-01-16 FVSPLT FRM RS 10 TO RS 2 (stated ex-date 2026-01-15; first trade after it) \u2014 NOT APPLIED: the price did not move \u2014 a superseded ex-date",
-   "SPAL 2026-12-10 FVSPLT FRM RS 10 TO RS 2 \u2014 ex-date after the last day on file"
+   "BOSCHLTD 2026-12-23 FVSPLT FRM RS 10 TO RS 2 \u2014 ex-date after the last day on file"
   ],
   "inferred": [
    "AVL 2024-08-27 x0.1",
@@ -287,30 +287,30 @@
   "differ_count": 1
  },
  "E5": {
-  "breakouts": 5539,
-  "found_the_day_before": 5539,
+  "breakouts": 5580,
+  "found_the_day_before": 5580,
   "not_found": [],
   "not_found_count": 0,
   "by_pattern": {
    "double_bottom": {
-    "breakouts": 1598,
-    "found": 1598
+    "breakouts": 1605,
+    "found": 1605
    },
    "flat_base": {
-    "breakouts": 1033,
-    "found": 1033
+    "breakouts": 1049,
+    "found": 1049
    },
    "base_on_base": {
-    "breakouts": 1492,
-    "found": 1492
+    "breakouts": 1499,
+    "found": 1499
    },
    "ascending_base": {
     "breakouts": 225,
     "found": 225
    },
    "cup_with_handle": {
-    "breakouts": 1021,
-    "found": 1021
+    "breakouts": 1032,
+    "found": 1032
    },
    "saucer_with_handle": {
     "breakouts": 109,
@@ -325,128 +325,128 @@
  "E6": {
   "Ascending base \u00b7 fails one core rule": {
    "breakouts": 4,
-   "median_now_vs_pivot": 0.1377,
-   "share_above_pivot": 0.5,
+   "median_now_vs_pivot": 0.1638,
+   "share_above_pivot": 0.75,
    "share_up_20pct": 0.5,
    "share_down_8pct": 0.5
   },
   "Ascending base \u00b7 fails two or more": {
-   "breakouts": 209,
-   "median_now_vs_pivot": 0.0292,
-   "share_above_pivot": 0.56,
+   "breakouts": 211,
+   "median_now_vs_pivot": 0.0096,
+   "share_above_pivot": 0.526,
    "share_up_20pct": 0.526,
-   "share_down_8pct": 0.636
+   "share_down_8pct": 0.63
   },
   "Base on top of base \u00b7 fails one core rule": {
-   "breakouts": 154,
-   "median_now_vs_pivot": 0.0588,
-   "share_above_pivot": 0.597,
-   "share_up_20pct": 0.5,
-   "share_down_8pct": 0.565
+   "breakouts": 159,
+   "median_now_vs_pivot": 0.0581,
+   "share_above_pivot": 0.61,
+   "share_up_20pct": 0.491,
+   "share_down_8pct": 0.56
   },
   "Base on top of base \u00b7 fails two or more": {
-   "breakouts": 1161,
-   "median_now_vs_pivot": 0.0038,
-   "share_above_pivot": 0.508,
-   "share_up_20pct": 0.448,
-   "share_down_8pct": 0.653
+   "breakouts": 1169,
+   "median_now_vs_pivot": -0.002,
+   "share_above_pivot": 0.496,
+   "share_up_20pct": 0.449,
+   "share_down_8pct": 0.65
   },
   "Base on top of base \u00b7 qualifies": {
-   "breakouts": 51,
-   "median_now_vs_pivot": 0.1183,
-   "share_above_pivot": 0.725,
-   "share_up_20pct": 0.431,
-   "share_down_8pct": 0.51
+   "breakouts": 52,
+   "median_now_vs_pivot": 0.1125,
+   "share_above_pivot": 0.731,
+   "share_up_20pct": 0.442,
+   "share_down_8pct": 0.519
   },
   "Cup with handle \u00b7 fails one core rule": {
    "breakouts": 5,
-   "median_now_vs_pivot": 0.0275,
+   "median_now_vs_pivot": 0.0475,
    "share_above_pivot": 0.6,
    "share_up_20pct": 0.6,
    "share_down_8pct": 0.6
   },
   "Cup with handle \u00b7 fails two or more": {
-   "breakouts": 908,
-   "median_now_vs_pivot": 0.013,
-   "share_above_pivot": 0.53,
-   "share_up_20pct": 0.477,
-   "share_down_8pct": 0.655
+   "breakouts": 913,
+   "median_now_vs_pivot": 0.0131,
+   "share_above_pivot": 0.528,
+   "share_up_20pct": 0.48,
+   "share_down_8pct": 0.651
   },
   "Cup with handle \u00b7 qualifies": {
    "breakouts": 2,
-   "median_now_vs_pivot": -0.0053,
+   "median_now_vs_pivot": -0.0245,
    "share_above_pivot": 0.5,
    "share_up_20pct": 0.5,
    "share_down_8pct": 0.5
   },
   "Double bottom \u00b7 fails one core rule": {
-   "breakouts": 18,
-   "median_now_vs_pivot": -0.0036,
-   "share_above_pivot": 0.5,
-   "share_up_20pct": 0.556,
-   "share_down_8pct": 0.444
+   "breakouts": 19,
+   "median_now_vs_pivot": 0.0138,
+   "share_above_pivot": 0.526,
+   "share_up_20pct": 0.579,
+   "share_down_8pct": 0.421
   },
   "Double bottom \u00b7 fails two or more": {
-   "breakouts": 1468,
-   "median_now_vs_pivot": 0.0113,
-   "share_above_pivot": 0.52,
-   "share_up_20pct": 0.482,
-   "share_down_8pct": 0.627
+   "breakouts": 1478,
+   "median_now_vs_pivot": 0.0044,
+   "share_above_pivot": 0.509,
+   "share_up_20pct": 0.483,
+   "share_down_8pct": 0.626
   },
   "Flat base \u00b7 fails one core rule": {
    "breakouts": 115,
-   "median_now_vs_pivot": 0.0506,
-   "share_above_pivot": 0.6,
-   "share_up_20pct": 0.513,
+   "median_now_vs_pivot": 0.0343,
+   "share_above_pivot": 0.583,
+   "share_up_20pct": 0.504,
    "share_down_8pct": 0.6
   },
   "Flat base \u00b7 fails two or more": {
-   "breakouts": 792,
-   "median_now_vs_pivot": 0.0089,
-   "share_above_pivot": 0.519,
-   "share_up_20pct": 0.521,
-   "share_down_8pct": 0.628
+   "breakouts": 801,
+   "median_now_vs_pivot": 0.006,
+   "share_above_pivot": 0.514,
+   "share_up_20pct": 0.517,
+   "share_down_8pct": 0.627
   },
   "Flat base \u00b7 qualifies": {
    "breakouts": 33,
-   "median_now_vs_pivot": 0.0317,
-   "share_above_pivot": 0.697,
-   "share_up_20pct": 0.515,
+   "median_now_vs_pivot": 0.0697,
+   "share_above_pivot": 0.636,
+   "share_up_20pct": 0.545,
    "share_down_8pct": 0.485
   },
   "High tight flag \u00b7 fails one core rule": {
    "breakouts": 22,
-   "median_now_vs_pivot": 0.0491,
+   "median_now_vs_pivot": 0.0595,
    "share_above_pivot": 0.591,
    "share_up_20pct": 0.636,
    "share_down_8pct": 0.591
   },
   "High tight flag \u00b7 fails two or more": {
    "breakouts": 34,
-   "median_now_vs_pivot": -0.0135,
-   "share_above_pivot": 0.471,
+   "median_now_vs_pivot": -0.0436,
+   "share_above_pivot": 0.412,
    "share_up_20pct": 0.471,
    "share_down_8pct": 0.647
   },
   "High tight flag \u00b7 qualifies": {
    "breakouts": 3,
-   "median_now_vs_pivot": 0.0673,
+   "median_now_vs_pivot": 0.0233,
    "share_above_pivot": 0.667,
    "share_up_20pct": 1.0,
    "share_down_8pct": 0.667
   },
   "Saucer with handle \u00b7 fails one core rule": {
    "breakouts": 1,
-   "median_now_vs_pivot": 0.0032,
-   "share_above_pivot": 1.0,
+   "median_now_vs_pivot": -0.0338,
+   "share_above_pivot": 0.0,
    "share_up_20pct": 0.0,
    "share_down_8pct": 1.0
   },
   "Saucer with handle \u00b7 fails two or more": {
    "breakouts": 102,
-   "median_now_vs_pivot": -0.0295,
-   "share_above_pivot": 0.451,
-   "share_up_20pct": 0.461,
+   "median_now_vs_pivot": -0.026,
+   "share_above_pivot": 0.48,
+   "share_up_20pct": 0.471,
    "share_down_8pct": 0.598
   }
  },

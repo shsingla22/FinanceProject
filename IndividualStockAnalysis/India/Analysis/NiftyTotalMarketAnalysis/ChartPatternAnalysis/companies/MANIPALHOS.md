@@ -1,20 +1,20 @@
 # MANIPALHOS — MANIPAL HEALTH ENTERPRI L
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Double bottom: Breakout on 2026-12-04 over the pivot ₹769.75 on volume +19.6% vs normal; last close ₹785.90, +2.1% from the pivot.** Does not qualify — fails vs market, second bottom, breakout volume, rs in base.
+**Double bottom: Breakout on 2026-12-04 over the pivot ₹769.75 on volume +19.6% vs normal; last close ₹793.55, +3.1% from the pivot.** Does not qualify — fails vs market, second bottom, breakout volume, rs in base.
 
-**§11:** +2.1% from the pivot, its RS line at a 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +3.1% from the pivot, its RS line at a 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/MANIPALHOS.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 122). Its size segment is the Nifty Midcap 150. Over the last year: the stock +17.8%, Nifty 500 +2.3%, Nifty Midcap 150 -1.8%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 122). Its size segment is the Nifty Midcap 150. Over the last year: the stock +19.0%, Nifty 500 +2.1%, Nifty Midcap 150 -2.5%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2026-08-05 (0.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹597.00 on 2026-10-23, with the Nifty 500 in a correction, and is +31.6% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2026-08-05 (0.4 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹597.00 on 2026-10-23, with the Nifty 500 in a correction, and is +32.9% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.78x the average day of the 10 weeks before them — about the same — week by week 0.53x → 1.00x → 0.72x (mixed), while the price went +11.9%: **volume about the same as before**.
+The last 3 weeks traded 0.91x the average day of the 10 weeks before them — about the same — week by week 0.53x → 1.00x → 1.13x (rising), while the price went +13.0%: **volume about the same as before**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,173,239 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 623,551 | 0.53x | +0.2% |
 | 2026-12-04 | 5 | 1,170,192 | 1.00x | +9.4% |
-| 2026-12-08 (in progress) | 2 | 840,403 | 0.72x | +2.1% |
-| **The 3 weeks** | 11 | 911,452 | **0.78x** | **+11.9%** |
+| 2026-12-11 | 5 | 1,327,754 | 1.13x | +3.0% |
+| **The 3 weeks** | 14 | 1,070,281 | **0.91x** | **+13.0%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹785.90 | ₹815.00 | ₹597.00 | 3.6% | ₹692.19 | — | 1,135,266 |
+| ₹793.55 | ₹840.90 | ₹597.00 | 5.6% | ₹692.96 | — | 1,172,836 |
 
 ## The pattern: Double bottom
 
@@ -41,7 +41,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd bottom -4.1% | 2026-10-05 | ₹662.35 |
 | Pivot | 2026-09-22 | ₹769.75 |
 | Breakout | 2026-12-04 | ₹770.10 |
-| Last close | 2026-12-08 | ₹785.90 |
+| Last close | 2026-12-11 | ₹793.55 |
 
 ## The rules, one by one
 

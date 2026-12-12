@@ -1,20 +1,20 @@
 # TEJASNET — Tejas Networks Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-06-19 over the pivot ₹629.45 on volume +100.0% vs normal; last close ₹409.70, -34.9% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, second length, market new lows, consolidation, rs recovery.
+**Base on top of base: Breakout on 2026-06-19 over the pivot ₹629.45 on volume +100.0% vs normal; last close ₹407.65, -35.2% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, second length, market new lows, consolidation, rs recovery.
 
-**§11:** -34.9% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -35.2% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/TEJASNET.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -21.5%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -17.5%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2017-06-27 (9.4 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings).
+**Listed on NSE** on 2017-06-27 (9.5 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 3.41x the average day of the 10 weeks before them — heavier — week by week 0.72x → 6.52x → 0.99x (mixed), while the price went +2.4%: **buying — heavier volume as the price rises**.
+The last 3 weeks traded 2.81x the average day of the 10 weeks before them — heavier — week by week 0.72x → 6.52x → 0.78x (mixed), while the price went +1.8%: **heavier volume with the price flat**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,218,138 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 879,901 | 0.72x | +0.6% |
 | 2026-12-04 | 5 | 7,944,698 | 6.52x | +6.3% |
-| 2026-12-08 (in progress) | 2 | 1,205,036 | 0.99x | -4.2% |
-| **The 3 weeks** | 11 | 4,150,288 | **3.41x** | **+2.4%** |
+| 2026-12-11 | 5 | 946,328 | 0.78x | -4.7% |
+| **The 3 weeks** | 14 | 3,426,767 | **2.81x** | **+1.8%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹409.70 | ₹644.75 | ₹294.00 | 36.5% | ₹421.54 | ₹503.53 | 1,787,114 |
+| ₹407.65 | ₹644.75 | ₹294.00 | 36.8% | ₹421.34 | ₹503.47 | 1,765,554 |
 
 ## The pattern: Base on top of base
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd base low | 2026-06-10 | ₹525.60 |
 | Pivot | 2026-06-04 | ₹629.45 |
 | Breakout | 2026-06-19 | ₹632.35 |
-| Last close | 2026-12-08 | ₹409.70 |
+| Last close | 2026-12-11 | ₹407.65 |
 
 ## The rules, one by one
 
@@ -75,8 +75,8 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Saucer with handle | 2025-09-16 | Breakout on 2026-06-03 over the pivot ₹554.95 on volume +413.4% vs normal; last close ₹409.70, -26.2% from the pivot — since fallen below the base's last low | no | clear uptrend, prior uptrend, saucer shallow, rounded, vs market, upper half, above 10wk, no wedge, handle drop, rs recovery |
-| Base on top of base | 2026-05-07 | Breakout on 2026-06-03 over the pivot ₹554.95 on volume +413.4% vs normal; last close ₹409.70, -26.2% from the pivot — since fallen below the base's last low | no | clear uptrend, short advance, second length, market new lows, consolidation, rs recovery |
-| Flat base | 2026-04-10 | Breakout on 2026-05-06 over the pivot ₹461.50 on volume +99.1% vs normal; last close ₹409.70, -11.2% from the pivot | no | clear uptrend, flat length, consolidation, rs recovery, rs outperform |
+| Saucer with handle | 2025-09-16 | Breakout on 2026-06-03 over the pivot ₹554.95 on volume +413.4% vs normal; last close ₹407.65, -26.5% from the pivot — since fallen below the base's last low | no | clear uptrend, prior uptrend, saucer shallow, rounded, vs market, upper half, above 10wk, no wedge, handle drop, rs recovery |
+| Base on top of base | 2026-05-07 | Breakout on 2026-06-03 over the pivot ₹554.95 on volume +413.4% vs normal; last close ₹407.65, -26.5% from the pivot — since fallen below the base's last low | no | clear uptrend, short advance, second length, market new lows, consolidation, rs recovery |
+| Flat base | 2026-04-10 | Breakout on 2026-05-06 over the pivot ₹461.50 on volume +99.1% vs normal; last close ₹407.65, -11.7% from the pivot | no | clear uptrend, flat length, consolidation, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

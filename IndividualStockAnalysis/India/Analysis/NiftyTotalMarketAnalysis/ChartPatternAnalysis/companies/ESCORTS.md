@@ -1,20 +1,20 @@
 # ESCORTS — Escorts Kubota Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-07-31 over the pivot ₹3,039.90 on volume +127.3% vs normal; last close ₹2,567.30, -15.5% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, rs recovery, rs outperform.
+**Flat base: Breakout on 2026-07-31 over the pivot ₹3,039.90 on volume +127.3% vs normal; last close ₹2,574.00, -15.3% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, rs recovery, rs outperform.
 
-**§11:** -15.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -15.3% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/ESCORTS.png)
 
-**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock -31.7%, Nifty 500 +2.0%, Nifty Smallcap 250 +8.8%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock -30.6%, Nifty 500 +1.6%, Nifty Smallcap 250 +9.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 1995-03-01 (31.8 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.37x the average day of the 10 weeks before them — heavier — week by week 1.46x → 1.63x → 0.53x (mixed), while the price went +3.9%: **buying — heavier volume as the price rises**.
+The last 3 weeks traded 1.13x the average day of the 10 weeks before them — about the same — week by week 1.46x → 1.63x → 0.35x (mixed), while the price went +4.2%: **volume about the same as before**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (148,397 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 217,238 | 1.46x | +4.2% |
 | 2026-12-04 | 5 | 241,856 | 1.63x | +0.0% |
-| 2026-12-08 (in progress) | 2 | 78,676 | 0.53x | -0.4% |
-| **The 3 weeks** | 11 | 203,235 | **1.37x** | **+3.9%** |
+| 2026-12-11 | 5 | 52,615 | 0.35x | -0.1% |
+| **The 3 weeks** | 14 | 167,236 | **1.13x** | **+4.2%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹2,567.30 | ₹3,987.80 | ₹2,361.00 | 35.6% | ₹2,577.05 | ₹2,806.53 | 135,366 |
+| ₹2,574.00 | ₹3,987.80 | ₹2,361.00 | 35.4% | ₹2,577.72 | ₹2,806.75 | 133,538 |
 
 ## The pattern: Flat base
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | base high ₹3,039.90 | 2026-07-29 | ₹3,039.90 |
 | Pivot | 2026-07-29 | ₹3,039.90 |
 | Breakout | 2026-07-31 | ₹3,086.00 |
-| Last close | 2026-12-08 | ₹2,567.30 |
+| Last close | 2026-12-11 | ₹2,574.00 |
 
 ## The rules, one by one
 
@@ -73,6 +73,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Cup with handle | 2025-09-04 | Breakout on 2026-01-05 over the pivot ₹3,907.10 on volume +78.7% vs normal; last close ₹2,567.30, -34.3% from the pivot — since fallen below the base's last low | no | vs market, upper half, above 10wk, no wedge |
+| Cup with handle | 2025-09-04 | Breakout on 2026-01-05 over the pivot ₹3,907.10 on volume +78.7% vs normal; last close ₹2,574.00, -34.1% from the pivot — since fallen below the base's last low | no | vs market, upper half, above 10wk, no wedge |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

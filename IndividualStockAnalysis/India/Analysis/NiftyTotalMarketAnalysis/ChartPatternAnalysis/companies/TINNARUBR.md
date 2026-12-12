@@ -1,20 +1,20 @@
 # TINNARUBR — TINNA RUBBER AND INFR LTD
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Saucer with handle: Breakout on 2026-07-20 over the pivot ₹1,028.15 on volume +1451.6% vs normal; last close ₹931.25, -9.4% from the pivot — since fallen below the base's last low.** Does not qualify — fails saucer shallow, rounded, vs market, shakeout.
+**Saucer with handle: Breakout on 2026-07-20 over the pivot ₹1,028.15 on volume +1451.6% vs normal; last close ₹936.35, -8.9% from the pivot — since fallen below the base's last low.** Does not qualify — fails saucer shallow, rounded, vs market, shakeout.
 
-**§11:** -9.4% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -8.9% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/TINNARUBR.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,229). It ranks 1,229 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +11.7%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,229). It ranks 1,229 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +16.0%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2025-04-17 (1.6 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹527.45 on 2026-03-30, with the Nifty 500 in a correction, and is +76.6% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2025-04-17 (1.7 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.70x the average day of the 10 weeks before them — lighter — week by week 0.27x → 1.17x → 0.36x (mixed), while the price went -1.3%: **quiet — lighter volume with the price flat**.
+The last 3 weeks traded 0.58x the average day of the 10 weeks before them — lighter — week by week 0.27x → 1.17x → 0.25x (mixed), while the price went -0.8%: **quiet — lighter volume with the price flat**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (200,224 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 53,542 | 0.27x | -5.0% |
 | 2026-12-04 | 5 | 234,841 | 1.17x | +1.8% |
-| 2026-12-08 (in progress) | 2 | 72,339 | 0.36x | +2.0% |
-| **The 3 weeks** | 11 | 139,368 | **0.70x** | **-1.3%** |
+| 2026-12-11 | 5 | 50,023 | 0.25x | +2.5% |
+| **The 3 weeks** | 14 | 117,035 | **0.58x** | **-0.8%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹931.25 | ₹1,322.00 | ₹527.45 | 29.6% | ₹875.18 | ₹938.75 | 211,606 |
+| ₹936.35 | ₹1,322.00 | ₹527.45 | 29.2% | ₹875.69 | ₹938.92 | 211,549 |
 
 ## The pattern: Saucer with handle
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | saucer low −51% ₹527.45 | 2026-03-30 | ₹527.45 |
 | Pivot | 2026-07-13 | ₹1,028.15 |
 | Breakout | 2026-07-20 | ₹1,189.90 |
-| Last close | 2026-12-08 | ₹931.25 |
+| Last close | 2026-12-11 | ₹936.35 |
 
 ## The rules, one by one
 
@@ -80,8 +80,8 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Base on top of base | 2026-06-04 | Breakout on 2026-06-23 over the pivot ₹929.95 on volume +376.5% vs normal; last close ₹931.25, +0.1% from the pivot | no | clear uptrend, second length, market new lows, consolidation |
-| Cup with handle | 2026-05-08 | Breakout on 2026-06-04 over the pivot ₹874.70 on volume +380.2% vs normal; last close ₹931.25, +6.5% from the pivot | no | clear uptrend, vs market, rounded, base length, shakeout, upper half, no wedge, consolidation |
-| Ascending base | 2026-02-04 | Breakout on 2026-06-04 over the pivot ₹874.70 on volume +380.2% vs normal; last close ₹931.25, +6.5% from the pivot | no | clear uptrend, prior uptrend, market pullbacks |
+| Base on top of base | 2026-06-04 | Breakout on 2026-06-23 over the pivot ₹929.95 on volume +376.5% vs normal; last close ₹936.35, +0.7% from the pivot | no | clear uptrend, second length, market new lows, consolidation |
+| Cup with handle | 2026-05-08 | Breakout on 2026-06-04 over the pivot ₹874.70 on volume +380.2% vs normal; last close ₹936.35, +7.0% from the pivot | no | clear uptrend, vs market, rounded, base length, shakeout, upper half, no wedge, consolidation |
+| Ascending base | 2026-02-04 | Breakout on 2026-06-04 over the pivot ₹874.70 on volume +380.2% vs normal; last close ₹936.35, +7.0% from the pivot | no | clear uptrend, prior uptrend, market pullbacks |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

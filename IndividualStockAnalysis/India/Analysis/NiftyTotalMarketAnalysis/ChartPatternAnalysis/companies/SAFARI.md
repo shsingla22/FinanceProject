@@ -1,20 +1,20 @@
 # SAFARI — Safari Industries (India) Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Cup with handle: Breakout on 2026-06-01 over the pivot ₹1,574.40 on volume +1082.3% vs normal; last close ₹1,591.50, +1.1% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend, vs market, rounded, base length, shakeout, upper half, above 10wk, consolidation, rs recovery, rs outperform.
+**Cup with handle: Breakout on 2026-06-01 over the pivot ₹1,574.40 on volume +1082.3% vs normal; last close ₹1,588.30, +0.9% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend, vs market, rounded, base length, shakeout, upper half, above 10wk, consolidation, rs recovery, rs outperform.
 
-**§11:** +1.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +0.9% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/SAFARI.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -32.3%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -33.2%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2019-09-12 (7.2 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.29x the average day of the 10 weeks before them — heavier — week by week 1.41x → 1.08x → 1.55x (mixed), while the price went +10.8%: **buying — heavier volume as the price rises**.
+The last 3 weeks traded 1.21x the average day of the 10 weeks before them — about the same — week by week 1.41x → 1.08x → 1.17x (mixed), while the price went +10.6%: **volume about the same as before**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (89,018 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 125,712 | 1.41x | +8.4% |
 | 2026-12-04 | 5 | 96,437 | 1.08x | -1.9% |
-| 2026-12-08 (in progress) | 2 | 137,700 | 1.55x | +4.2% |
-| **The 3 weeks** | 11 | 114,585 | **1.29x** | **+10.8%** |
+| 2026-12-11 | 5 | 103,779 | 1.17x | +4.0% |
+| **The 3 weeks** | 14 | 107,424 | **1.21x** | **+10.6%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹1,591.50 | ₹2,454.90 | ₹1,155.20 | 35.2% | ₹1,374.35 | ₹1,487.23 | 99,735 |
+| ₹1,588.30 | ₹2,407.00 | ₹1,155.20 | 34.0% | ₹1,374.03 | ₹1,487.12 | 102,537 |
 
 ## The pattern: Cup with handle
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | cup low −18% ₹1,363.10 | 2026-05-06 | ₹1,363.10 |
 | Pivot | 2026-05-21 | ₹1,574.40 |
 | Breakout | 2026-06-01 | ₹1,607.00 |
-| Last close | 2026-12-08 | ₹1,591.50 |
+| Last close | 2026-12-11 | ₹1,588.30 |
 
 ## The rules, one by one
 
@@ -81,6 +81,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2026-04-17 | Breakout on 2026-06-01 over the pivot ₹1,574.40 on volume +1082.3% vs normal; last close ₹1,591.50, +1.1% from the pivot | no | clear uptrend, prior uptrend, vs market, base length, shakeout, upper half, above 10wk, consolidation, rs recovery, rs outperform |
+| Double bottom | 2026-04-17 | Breakout on 2026-06-01 over the pivot ₹1,574.40 on volume +1082.3% vs normal; last close ₹1,588.30, +0.9% from the pivot | no | clear uptrend, prior uptrend, vs market, base length, shakeout, upper half, above 10wk, consolidation, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

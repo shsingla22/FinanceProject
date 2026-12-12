@@ -1,20 +1,20 @@
 # HDBFS — HDB Financial Services Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-06-29 over the pivot ₹749.85 on volume -35.3% vs normal; last close ₹501.80, -33.1% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, flat depth, breakout volume, rs recovery.
+**Flat base: Breakout on 2026-06-29 over the pivot ₹749.85 on volume -35.3% vs normal; last close ₹516.45, -31.1% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, flat depth, breakout volume, rs recovery.
 
-**§11:** -33.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -31.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/HDBFS.png)
 
-**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -32.6%, Nifty 500 +2.0%, Nifty Midcap 150 +2.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -31.0%, Nifty 500 +1.6%, Nifty Midcap 150 +2.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2025-07-02 (1.4 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.55x the average day of the 10 weeks before them — lighter — week by week 0.43x → 0.53x → 0.86x (rising), while the price went -11.6%: **selling drying up — lighter volume as the price falls**.
+The last 3 weeks traded 0.55x the average day of the 10 weeks before them — lighter — week by week 0.43x → 0.53x → 0.66x (rising), while the price went -9.0%: **selling drying up — lighter volume as the price falls**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,058,979 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 456,239 | 0.43x | -3.0% |
 | 2026-12-04 | 5 | 557,023 | 0.53x | -7.1% |
-| 2026-12-08 (in progress) | 2 | 914,926 | 0.86x | -1.9% |
-| **The 3 weeks** | 11 | 585,448 | **0.55x** | **-11.6%** |
+| 2026-12-11 | 5 | 702,312 | 0.66x | +1.0% |
+| **The 3 weeks** | 14 | 580,117 | **0.55x** | **-9.0%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹501.80 | ₹796.70 | ₹494.15 | 37.0% | ₹534.36 | ₹635.50 | 1,053,925 |
+| ₹516.45 | ₹796.70 | ₹494.15 | 35.2% | ₹535.82 | ₹635.99 | 1,071,046 |
 
 ## The pattern: Flat base
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | base high ₹749.85 | 2026-06-25 | ₹749.85 |
 | Pivot | 2026-06-25 | ₹749.85 |
 | Breakout | 2026-06-29 | ₹752.25 |
-| Last close | 2026-12-08 | ₹501.80 |
+| Last close | 2026-12-11 | ₹516.45 |
 
 ## The rules, one by one
 
@@ -73,6 +73,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2026-04-16 | Breakout on 2026-06-15 over the pivot ₹694.10 on volume +614.9% vs normal; last close ₹501.80, -27.7% from the pivot — since fallen below the base's last low | no | clear uptrend, depth, vs market, base length, upper half, above 10wk, rs recovery, rs outperform |
+| Double bottom | 2026-04-16 | Breakout on 2026-06-15 over the pivot ₹694.10 on volume +614.9% vs normal; last close ₹516.45, -25.6% from the pivot — since fallen below the base's last low | no | clear uptrend, depth, vs market, base length, upper half, above 10wk, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

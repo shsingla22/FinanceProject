@@ -1,14 +1,14 @@
 # UFBL — UNITED FOODBRANDS LIMITED
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
 
-**Chart:** High tight flag: Breakout on 2026-08-05 over the pivot ₹763.35 on volume -19.5% vs normal; last close ₹504.70, -33.9% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules). Does not qualify — fails breakout volume.
+**Chart:** High tight flag: Breakout on 2026-08-05 over the pivot ₹763.35 on volume -19.5% vs normal; last close ₹530.30, -30.5% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules). Does not qualify — fails breakout volume.
 
 **Earnings:** Sep 2026: EPS a loss now, sales +40.9% on the same quarter a year earlier; EPS — a year over 3 years; return on equity -17.5%. Does not qualify — fails eps latest, excl one offs, pat vs sales, group, eps each year, annual growth, roe.
 
 **Together:** a high tight flag (breakout 2026-08-05) one core rule short — it fails breakout volume; the latest quarter is not strong. Neither rising.
 
-**Rating: D 29** — earnings D 29, chart D 29 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+**Rating: D 29** — earnings D 29, chart D 30 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
 
 ![price, patterns and earnings on one time axis](../charts/UFBL.png)
 
@@ -36,18 +36,18 @@ Pass and fail above are the two skills' verdicts. The rating says how far the co
 | **Return on equity** (10%) — **0** | Return on equity | -17.5% (Mar 2026: profit ₹-59 cr on average equity ₹337 cr) | 0 |
 | **Industry group** (5%) — **0** | Other strong companies in the industry | industry Restaurants: 0 other companies strong now | 0 |
 
-### Chart — D 29
+### Chart — D 30
 
 The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
-| **Pattern** (35%) — **34** | The pattern's core rules, and whether its breakout holds | High tight flag, breakout 2026-08-05: passes 12 of 13 core rules; the last close -33.9% from the pivot — back under it | 34 |
-| **Price trend** (20%) — **40** | Against the 30-week average, and the 52-week high | sideways; 40.6% below the 52-week high | 40 |
-| **Relative strength** (25%) — **5** | The RS line against the Nifty 500 over 26 weeks | -20.9% | 8 |
-|  | The RS line against its 52-week high | 40.6% below it | 0 |
-| **Volume** (20%) — **37** | The last 3 weeks against the 10 before | 0.69x, the price -8.3%: selling drying up — lighter volume as the price falls | 65 |
-|  | Volume on up days against down days, 50 sessions | 0.62x | 12 |
+| **Pattern** (35%) — **34** | The pattern's core rules, and whether its breakout holds | High tight flag, breakout 2026-08-05: passes 12 of 13 core rules; the last close -30.5% from the pivot — back under it | 34 |
+| **Price trend** (20%) — **40** | Against the 30-week average, and the 52-week high | sideways; 37.6% below the 52-week high | 40 |
+| **Relative strength** (25%) — **10** | The RS line against the Nifty 500 over 26 weeks | -16.7% | 17 |
+|  | The RS line against its 52-week high | 37.4% below it | 0 |
+| **Volume** (20%) — **37** | The last 3 weeks against the 10 before | 0.77x, the price -3.7%: volume about the same as before | 50 |
+|  | Volume on up days against down days, 50 sessions | 0.82x | 32 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 1 down | 25 |
 
 ## The connections
@@ -87,7 +87,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is moving sideways (neither above a rising 30-week average nor below a falling one), 40.6% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -20.9%.
+**The price** is moving sideways (neither above a rising 30-week average nor below a falling one), 37.6% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -16.7%.
 
 **The earnings**: the latest quarter is not strong (EPS a loss now on sales +40.9%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: a loss now → a loss a year ago, a profit now → a loss now.
 
@@ -99,25 +99,25 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 
 | Pattern | Base | Breakout | Qualifies | Earnings known then (EPS · sales) | Results in the base | Sessions from results to breakout | §9 drastic earnings | What followed (best · last close vs pivot) |
 |---|---|---|---|---|---|---:|---|---|
-| High tight flag | 2026-07-10 → 2026-08-04 | 2026-08-05 | no | Jun 2026: a loss a year ago, a profit now · +43.4% | Jun 2026 | 1 · **on the results** | yes | +9.8% · -33.9% |
-| Saucer with handle | 2025-08-29 → 2026-04-09 | 2026-04-10 | no | Dec 2025: -256.9% · +14.5% | Sep 2025, Dec 2025 | 47 | no | +203.9% · +83.1% |
-| Double bottom | 2026-02-09 → 2026-04-07 | 2026-04-08 | no | Dec 2025: -256.9% · +14.5% | — | 45 | no | +246.3% · +108.5% |
+| High tight flag | 2026-07-10 → 2026-08-04 | 2026-08-05 | no | Jun 2026: a loss a year ago, a profit now · +43.4% | Jun 2026 | 1 · **on the results** | yes | +9.8% · -30.5% |
+| Saucer with handle | 2025-08-29 → 2026-04-09 | 2026-04-10 | no | Dec 2025: -256.9% · +14.5% | Sep 2025, Dec 2025 | 47 | no | +203.9% · +92.3% |
+| Double bottom | 2026-02-09 → 2026-04-07 | 2026-04-08 | no | Dec 2025: -256.9% · +14.5% | — | 45 | no | +246.3% · +119.1% |
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,059). It ranks 1,059 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +173.8%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,059). It ranks 1,059 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +193.7%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2021-04-07 (5.7 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings).
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹504.70 | ₹850.00 | ₹172.34 | 40.6% | ₹575.35 | ₹644.29 |
+| ₹530.30 | ₹850.00 | ₹172.34 | 37.6% | ₹577.90 | ₹645.14 |
 
-**Volume.** The last 3 weeks traded 0.69x the average day of the 10 weeks before them — lighter — week by week 0.56x → 0.73x → 0.85x (rising), while the price went -8.3%: **selling drying up — lighter volume as the price falls**. Normal volume (the average of the last 50 sessions) is 35,449 shares a day. The last 10 sessions averaged 0.66x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 0.62x the volume of the down days (more on the way down). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 1 such down week (2026-11-08) — distribution. Inside the high tight flag (broke out 2026-08-05) — dry-up near the low: the quietest week near the low (2026-07-31) traded 52.2% of the base's average weekly volume; accumulation: 2 up week(s) on volume ≥ 1.5x the 10-week average (2026-05-22, 2026-08-07); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 0.77x the average day of the 10 weeks before them — about the same — week by week 0.56x → 0.73x → 0.97x (rising), while the price went -3.7%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 34,443 shares a day. The last 10 sessions averaged 0.89x the 50 before them — about the same. Over those 50 sessions the up days traded 0.82x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 1 such down week (2026-11-08) — distribution. Inside the high tight flag (broke out 2026-08-05) — dry-up near the low: the quietest week near the low (2026-07-31) traded 52.2% of the base's average weekly volume; accumulation: 2 up week(s) on volume ≥ 1.5x the 10-week average (2026-05-22, 2026-08-07); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹850.00 is 68.4% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 49,629 shares — 40% above today's normal volume of 35,449 (a major breakout: 200%+ above, 106,347+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹850.00 is 60.3% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 48,221 shares — 40% above today's normal volume of 34,443 (a major breakout: 200%+ above, 103,329+). The Nifty 500 is in an uptrend today.
 
-**§11:** -33.9% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -30.5% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 **High tight flag** — the rules, one by one (core rules must all pass for the pattern to qualify):
 

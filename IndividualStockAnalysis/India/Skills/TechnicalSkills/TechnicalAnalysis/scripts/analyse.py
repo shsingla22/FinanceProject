@@ -256,7 +256,7 @@ def run_one(job: tuple) -> dict:
             rs = CP.OV.rs_weekly(b, CP.S._MKT)
             if rs is not None and len(rs) > 26 and rs[-27] and rs[-27] == rs[-27] and rs[-1] == rs[-1]:
                 rs26 = float(rs[-1] / rs[-27] - 1)
-                rs_low = float(1 - rs[-1] / np.nanmax(rs[max(0, len(rs) - 52):]))       # the RS line below its 52-week high
+                rs_low = CN.rs_below_high(rs)
             vol3 = CP.R.recent_volume(b)
     with EG:
         tl = RS.timeline(c, b, _INDEX, RS.announced().get(sym), as_of)

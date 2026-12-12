@@ -91,13 +91,17 @@ left out of every measurement that depends on the day.
 
 ## Running it
 
+**Refresh first.** `python3 ../run_all.py` (in `Skills/TechnicalSkills/`) brings the prices, the results dates and the
+changed financials up to today, then runs the three skills and their evaluations in order. The commands below are the
+single steps.
+
 ```bash
 cd IndividualStockAnalysis/India/QuarterlyResults
 python3 fetch_result_dates.py                # the days not yet read from NSE's feeds, then the dates again
 python3 fetch_result_dates.py --derive       # only work the dates out again from the filings on file (no network)
 
 cd ../Skills/TechnicalSkills/TechnicalAnalysis/scripts
-python3 -m pytest -q test_skill.py           # 89 tests, offline
+python3 -m pytest -q test_skill.py           # 90 tests, offline
 python3 analyse.py                           # every company → the report, a page and a chart each (about 4 minutes)
 python3 analyse.py --only TDPOWERSYS,RUBICON # just these pages and charts (the report still covers everyone)
 python3 verify.py                            # checks of the run (exit 1 on a hard failure)
@@ -122,7 +126,7 @@ Output, in `Analysis/NiftyTotalMarketAnalysis/TechnicalAnalysis/`:
 
 ## Testing
 
-- `scripts/test_skill.py` (89 tests, offline): the two skills loaded side by side without their same-named modules
+- `scripts/test_skill.py` (90 tests, offline): the two skills loaded side by side without their same-named modules
   colliding; the first tradable session for a filing before the close, at it, after it, on a weekend, with no time;
   the reaction arithmetic on made-up bars; the earnings as known after each quarter, on the EarningsGrowth skill's own
   made-up company; that a pattern is never read against a result announced after its breakout; the five-session
@@ -135,7 +139,7 @@ Output, in `Analysis/NiftyTotalMarketAnalysis/TechnicalAnalysis/`:
   hair, a turnaround, a loss, rules that cannot be judged; each part of the chart rating; the grades at their edges);
   and one
   run end to end on three companies, compared with the two skills' own output.
-- `evals/mutate.py` changes each number and each rule in turn (239 changes) in a copy of the scripts; a test fails on
+- `evals/mutate.py` changes each number and each rule in turn (240 changes) in a copy of the scripts; a test fails on
   every one.
 - `scripts/verify.py` checks a run against things its code did not decide: a page and a chart for every company; the
   patterns equal the ChartPattern skill's last scan and the earnings the EarningsGrowth skill's; every dated result

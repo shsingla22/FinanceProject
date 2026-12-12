@@ -1,20 +1,20 @@
 # POWERICA — POWERICA LIMITED
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Double bottom: Breakout on 2026-09-29 over the pivot ₹598.70 on volume +308.6% vs normal; last close ₹476.95, -20.3% from the pivot.** Does not qualify — fails vs market, second bottom, rs recovery.
+**Double bottom: Breakout on 2026-09-29 over the pivot ₹598.70 on volume +308.6% vs normal; last close ₹447.75, -25.2% from the pivot.** Does not qualify — fails vs market, second bottom, rs recovery.
 
-**§11:** -20.3% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -25.2% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/POWERICA.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 690). Its size segment is the Nifty Microcap 250. Over the last year: the stock +22.3%, Nifty 500 +16.0%, Nifty Microcap 250 +26.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 690). Its size segment is the Nifty Microcap 250. Over the last year: the stock +14.8%, Nifty 500 +15.7%, Nifty Microcap 250 +26.2%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2026-04-02 (0.7 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.52x the average day of the 10 weeks before them — lighter — week by week 0.36x → 0.32x → 1.35x (mixed), while the price went -1.1%: **quiet — lighter volume with the price flat**.
+The last 3 weeks traded 0.69x the average day of the 10 weeks before them — lighter — week by week 0.36x → 0.32x → 1.33x (mixed), while the price went -7.2%: **selling drying up — lighter volume as the price falls**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (184,262 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 66,566 | 0.36x | -0.7% |
 | 2026-12-04 | 5 | 58,881 | 0.32x | +2.6% |
-| 2026-12-08 (in progress) | 2 | 247,910 | 1.35x | -3.0% |
-| **The 3 weeks** | 11 | 96,045 | **0.52x** | **-1.1%** |
+| 2026-12-11 | 5 | 244,485 | 1.33x | -8.9% |
+| **The 3 weeks** | 14 | 127,364 | **0.69x** | **-7.2%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹476.95 | ₹676.95 | ₹365.10 | 29.5% | ₹500.40 | ₹536.13 | 172,863 |
+| ₹447.75 | ₹676.95 | ₹365.10 | 33.9% | ₹497.48 | ₹535.15 | 163,371 |
 
 ## The pattern: Double bottom
 
@@ -41,7 +41,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd bottom -5.2% | 2026-08-07 | ₹510.00 |
 | Pivot | 2026-07-16 | ₹598.70 |
 | Breakout | 2026-09-29 | ₹599.75 |
-| Last close | 2026-12-08 | ₹476.95 |
+| Last close | 2026-12-11 | ₹447.75 |
 
 ## The rules, one by one
 
@@ -76,6 +76,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Flat base | 2026-08-13 | Breakout on 2026-09-29 over the pivot ₹594.25 on volume +308.6% vs normal; last close ₹476.95, -19.7% from the pivot — since fallen below the base's last low | no | clear uptrend, flat depth, rs recovery |
+| Flat base | 2026-08-13 | Breakout on 2026-09-29 over the pivot ₹594.25 on volume +308.6% vs normal; last close ₹447.75, -24.7% from the pivot — since fallen below the base's last low | no | clear uptrend, flat depth, rs recovery |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

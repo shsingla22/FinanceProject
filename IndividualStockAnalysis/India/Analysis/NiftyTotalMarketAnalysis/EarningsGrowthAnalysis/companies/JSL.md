@@ -14,7 +14,7 @@
 
 **Annual growth against its earlier rate:** EPS +8.8% a year from Mar 2023 to Mar 2025, then +27.4% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 17.8** — the close of 2026-12-08 (₹712.25) ÷ the EPS of the four quarters to Sep 2026 (₹40.10 with exceptional items taken out; ₹40.46 as reported); under the 25–50 at which most of the biggest winners began; a year ago 22.9. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **A lower P/E that the earnings explain:** the earnings are decelerating, as at the document's Gillette and Coca-Cola — "so low P/E was justified".
+**P/E 17.5** — the close of 2026-12-11 (₹699.80) ÷ the EPS of the four quarters to Sep 2026 (₹40.10 with exceptional items taken out; ₹40.46 as reported); under the 25–50 at which most of the biggest winners began; a year ago 23.2. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **A lower P/E that the earnings explain:** the earnings are decelerating, as at the document's Gillette and Coca-Cola — "so low P/E was justified".
 
 ## Quarterly results
 

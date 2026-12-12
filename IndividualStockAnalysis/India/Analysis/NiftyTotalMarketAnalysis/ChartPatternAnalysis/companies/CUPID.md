@@ -1,20 +1,20 @@
 # CUPID — Cupid Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-11-30 over the pivot ₹393.00 on volume +69.6% vs normal; last close ₹443.50, +12.8% from the pivot.** Does not qualify — fails second length, market new lows, consolidation.
+**Base on top of base: Breakout on 2026-11-30 over the pivot ₹393.00 on volume +69.6% vs normal; last close ₹465.20, +18.4% from the pivot.** Does not qualify — fails second length, market new lows, consolidation.
 
-**§11:** +12.8% from the pivot, its RS line at a 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +18.4% from the pivot, its RS line at a 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/CUPID.png)
 
-**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock +528.1%, Nifty 500 +2.0%, Nifty Midcap 150 +2.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock +537.1%, Nifty 500 +1.6%, Nifty Midcap 150 +2.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2016-09-16 (10.2 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.74x the average day of the 10 weeks before them — lighter — week by week 0.52x → 0.88x → 0.80x (mixed), while the price went +21.3%: **rising on lighter volume**.
+The last 3 weeks traded 0.75x the average day of the 10 weeks before them — about the same — week by week 0.52x → 0.88x → 0.80x (mixed), while the price went +27.2%: **volume about the same as before**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (22,161,647 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 11,521,057 | 0.52x | +6.5% |
 | 2026-12-04 | 5 | 19,602,295 | 0.88x | +12.9% |
-| 2026-12-08 (in progress) | 2 | 17,831,205 | 0.80x | +0.8% |
-| **The 3 weeks** | 11 | 16,341,647 | **0.74x** | **+21.3%** |
+| 2026-12-11 | 5 | 17,818,856 | 0.80x | +5.8% |
+| **The 3 weeks** | 14 | 16,656,428 | **0.75x** | **+27.2%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹443.50 | ₹459.25 | ₹67.42 | 3.4% | ₹370.99 | ₹273.98 | 19,332,239 |
+| ₹465.20 | ₹475.00 | ₹67.42 | 2.1% | ₹373.15 | ₹274.70 | 18,958,088 |
 
 ## The pattern: Base on top of base
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd base low | 2026-11-17 | ₹351.85 |
 | Pivot | 2026-11-13 | ₹393.00 |
 | Breakout | 2026-11-30 | ₹419.95 |
-| Last close | 2026-12-08 | ₹443.50 |
+| Last close | 2026-12-11 | ₹465.20 |
 
 ## The rules, one by one
 
@@ -75,11 +75,11 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Flat base | 2026-10-12 | Breakout on 2026-11-12 over the pivot ₹368.95 on volume +176.1% vs normal; last close ₹443.50, +20.2% from the pivot | no | flat length, flat depth, consolidation |
-| Cup with handle | 2026-10-12 | Breakout on 2026-11-11 over the pivot ₹352.85 on volume -52.0% vs normal; last close ₹443.50, +25.7% from the pivot | no | vs market, rounded, base length, shakeout, upper half, no wedge, breakout volume, consolidation, rs in base |
-| High tight flag | 2026-08-14 | Breakout on 2026-09-30 over the pivot ₹299.00 on volume +154.2% vs normal; last close ₹443.50, +48.3% from the pivot | no | pole weeks |
-| High tight flag | 2026-07-08 | Breakout on 2026-07-28 over the pivot ₹226.00 on volume +39.0% vs normal; last close ₹443.50, +96.2% from the pivot | no | flag volume, breakout volume |
-| Flat base | 2026-05-08 | Breakout on 2026-06-05 over the pivot ₹135.00 on volume -3.9% vs normal; last close ₹443.50, +228.5% from the pivot | no | flat length, flat depth, breakout volume, consolidation |
-| Cup with handle | 2026-01-02 | Breakout on 2026-04-17 over the pivot ₹96.60 on volume +68.8% vs normal; last close ₹443.50, +359.1% from the pivot | no | vs market, rounded, handle length, upper half, above 10wk, no wedge, handle drop |
+| Flat base | 2026-10-12 | Breakout on 2026-11-12 over the pivot ₹368.95 on volume +176.1% vs normal; last close ₹465.20, +26.1% from the pivot | no | flat length, flat depth, consolidation |
+| Cup with handle | 2026-10-12 | Breakout on 2026-11-11 over the pivot ₹352.85 on volume -52.0% vs normal; last close ₹465.20, +31.8% from the pivot | no | vs market, rounded, base length, shakeout, upper half, no wedge, breakout volume, consolidation, rs in base |
+| High tight flag | 2026-08-14 | Breakout on 2026-09-30 over the pivot ₹299.00 on volume +154.2% vs normal; last close ₹465.20, +55.6% from the pivot | no | pole weeks |
+| High tight flag | 2026-07-08 | Breakout on 2026-07-28 over the pivot ₹226.00 on volume +39.0% vs normal; last close ₹465.20, +105.8% from the pivot | no | flag volume, breakout volume |
+| Flat base | 2026-05-08 | Breakout on 2026-06-05 over the pivot ₹135.00 on volume -3.9% vs normal; last close ₹465.20, +244.6% from the pivot | no | flat length, flat depth, breakout volume, consolidation |
+| Cup with handle | 2026-01-02 | Breakout on 2026-04-17 over the pivot ₹96.60 on volume +68.8% vs normal; last close ₹465.20, +381.6% from the pivot | no | vs market, rounded, handle length, upper half, above 10wk, no wedge, handle drop |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

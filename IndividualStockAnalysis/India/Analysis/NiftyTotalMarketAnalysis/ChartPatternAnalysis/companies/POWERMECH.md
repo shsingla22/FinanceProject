@@ -1,20 +1,20 @@
 # POWERMECH — Power Mech Projects Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Cup with handle: Breakout on 2026-12-03 over the pivot ₹2,489.20 on volume +49.0% vs normal; last close ₹2,472.20, -0.7% from the pivot.** Does not qualify — fails clear uptrend, vs market, rounded, base length, shakeout, above 10wk, no wedge, rs recovery, rs outperform.
+**Cup with handle: Breakout on 2026-12-03 over the pivot ₹2,489.20 on volume +49.0% vs normal; last close ₹2,459.40, -1.2% from the pivot.** Does not qualify — fails clear uptrend, vs market, rounded, base length, shakeout, above 10wk, no wedge, rs recovery, rs outperform.
 
-**§11:** -0.7% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -1.2% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/POWERMECH.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock +4.6%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock +11.2%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2015-08-26 (11.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹1,717.70 on 2026-03-30, with the Nifty 500 in a correction, and is +43.9% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2015-08-26 (11.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.99x the average day of the 10 weeks before them — about the same — week by week 0.52x → 1.34x → 1.06x (mixed), while the price went +2.1%: **volume about the same as before**.
+The last 3 weeks traded 0.91x the average day of the 10 weeks before them — about the same — week by week 0.52x → 1.34x → 0.80x (mixed), while the price went +1.6%: **volume about the same as before**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (56,475 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 29,536 | 0.52x | -0.3% |
 | 2026-12-04 | 5 | 75,564 | 1.34x | +4.7% |
-| 2026-12-08 (in progress) | 2 | 59,644 | 1.06x | -2.2% |
-| **The 3 weeks** | 11 | 55,932 | **0.99x** | **+2.1%** |
+| 2026-12-11 | 5 | 45,066 | 0.80x | -2.7% |
+| **The 3 weeks** | 14 | 51,521 | **0.91x** | **+1.6%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹2,472.20 | ₹3,007.50 | ₹1,717.70 | 17.8% | ₹2,374.18 | ₹2,496.72 | 59,370 |
+| ₹2,459.40 | ₹3,007.50 | ₹1,717.70 | 18.2% | ₹2,372.90 | ₹2,496.30 | 57,215 |
 
 ## The pattern: Cup with handle
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | cup low −18% ₹2,066.20 | 2026-10-26 | ₹2,066.20 |
 | Pivot | 2026-11-11 | ₹2,489.20 |
 | Breakout | 2026-12-03 | ₹2,519.60 |
-| Last close | 2026-12-08 | ₹2,472.20 |
+| Last close | 2026-12-11 | ₹2,459.40 |
 
 ## The rules, one by one
 
@@ -81,9 +81,9 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2026-08-31 | Breakout on 2026-12-03 over the pivot ₹2,514.70 on volume +49.0% vs normal; last close ₹2,472.20, -1.7% from the pivot | no | clear uptrend, vs market, second bottom, handle length, upper half, above 10wk, no wedge, handle drop, rs recovery, rs outperform |
-| Flat base | 2026-11-11 | Breakout on 2026-12-03 over the pivot ₹2,489.20 on volume +49.0% vs normal; last close ₹2,472.20, -0.7% from the pivot | no | clear uptrend, flat length, consolidation, rs recovery, rs outperform |
-| Cup with handle | 2026-05-08 | Breakout on 2026-06-12 over the pivot ₹2,679.00 on volume +369.2% vs normal; last close ₹2,472.20, -7.7% from the pivot — since fallen below the base's last low | no | clear uptrend, depth, vs market, rounded, base length, shakeout, upper half, no wedge, rs recovery |
-| Flat base | 2026-05-08 | Breakout on 2026-06-12 over the pivot ₹2,679.00 on volume +369.2% vs normal; last close ₹2,472.20, -7.7% from the pivot | no | clear uptrend, flat length, rs recovery |
+| Double bottom | 2026-08-31 | Breakout on 2026-12-03 over the pivot ₹2,514.70 on volume +49.0% vs normal; last close ₹2,459.40, -2.2% from the pivot | no | clear uptrend, vs market, second bottom, handle length, upper half, above 10wk, no wedge, handle drop, rs recovery, rs outperform |
+| Flat base | 2026-11-11 | Breakout on 2026-12-03 over the pivot ₹2,489.20 on volume +49.0% vs normal; last close ₹2,459.40, -1.2% from the pivot | no | clear uptrend, flat length, consolidation, rs recovery, rs outperform |
+| Cup with handle | 2026-05-08 | Breakout on 2026-06-12 over the pivot ₹2,679.00 on volume +369.2% vs normal; last close ₹2,459.40, -8.2% from the pivot — since fallen below the base's last low | no | clear uptrend, depth, vs market, rounded, base length, shakeout, upper half, no wedge, rs recovery |
+| Flat base | 2026-05-08 | Breakout on 2026-06-12 over the pivot ₹2,679.00 on volume +369.2% vs normal; last close ₹2,459.40, -8.2% from the pivot | no | clear uptrend, flat length, rs recovery |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

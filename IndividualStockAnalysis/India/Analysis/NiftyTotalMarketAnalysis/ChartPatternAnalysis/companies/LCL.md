@@ -1,20 +1,20 @@
 # LCL — LOHIA CORP LIMITED
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Double bottom: Breakout on 2026-10-06 over the pivot ₹609.40; last close ₹481.75, -20.9% from the pivot — since fallen below the base's last low.** Does not qualify — fails vs market, base length, second bottom, upper half, above 10wk, consolidation.
+**Double bottom: Breakout on 2026-10-06 over the pivot ₹609.40; last close ₹481.45, -21.0% from the pivot — since fallen below the base's last low.** Does not qualify — fails vs market, base length, second bottom, upper half, above 10wk, consolidation.
 
-**§11:** -20.9% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -21.0% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/LCL.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 750). Its size segment is the Nifty Microcap 250. Over the last year: the stock -2.6%, Nifty 500 +4.0%, Nifty Microcap 250 +1.4%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 750). Its size segment is the Nifty Microcap 250. Over the last year: the stock -2.7%, Nifty 500 +3.7%, Nifty Microcap 250 +0.8%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2026-07-30 (0.4 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.33x the average day of the 10 weeks before them — heavier — week by week 1.42x → 1.00x → 1.97x (mixed), while the price went +4.6%: **buying — heavier volume as the price rises**.
+The last 3 weeks traded 1.36x the average day of the 10 weeks before them — heavier — week by week 1.42x → 1.00x → 1.66x (mixed), while the price went +4.5%: **buying — heavier volume as the price rises**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (488,502 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 693,682 | 1.42x | -4.7% |
 | 2026-12-04 | 5 | 487,124 | 1.00x | +7.1% |
-| 2026-12-08 (in progress) | 2 | 961,966 | 1.97x | +2.5% |
-| **The 3 weeks** | 11 | 648,571 | **1.33x** | **+4.6%** |
+| 2026-12-11 | 5 | 812,177 | 1.66x | +2.5% |
+| **The 3 weeks** | 14 | 662,231 | **1.36x** | **+4.5%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹481.75 | ₹680.70 | ₹424.40 | 29.2% | ₹522.92 | — | 527,546 |
+| ₹481.45 | ₹680.70 | ₹424.40 | 29.3% | ₹522.89 | — | 521,636 |
 
 ## The pattern: Double bottom
 
@@ -41,7 +41,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd bottom -5.2% | 2026-09-16 | ₹504.40 |
 | Pivot | 2026-09-25 | ₹609.40 |
 | Breakout | 2026-10-06 | ₹627.55 |
-| Last close | 2026-12-08 | ₹481.75 |
+| Last close | 2026-12-11 | ₹481.45 |
 
 ## The rules, one by one
 
@@ -83,6 +83,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Flat base | 2026-08-26 | Breakout on 2026-10-06 over the pivot ₹609.40; last close ₹481.75, -20.9% from the pivot — since fallen below the base's last low | no | flat depth |
+| Flat base | 2026-08-26 | Breakout on 2026-10-06 over the pivot ₹609.40; last close ₹481.45, -21.0% from the pivot — since fallen below the base's last low | no | flat depth |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

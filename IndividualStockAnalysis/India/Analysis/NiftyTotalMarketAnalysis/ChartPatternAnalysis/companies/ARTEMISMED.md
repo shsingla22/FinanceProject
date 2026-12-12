@@ -1,20 +1,20 @@
 # ARTEMISMED — ARTEMIS MED SERVICE LTD
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-07-29 over the pivot ₹295.00 on volume +1303.6% vs normal; last close ₹339.65, +15.1% from the pivot.** Qualifies — every core rule passes.
+**Flat base: Breakout on 2026-07-29 over the pivot ₹295.00 on volume +1303.6% vs normal; last close ₹341.00, +15.6% from the pivot.** Qualifies — every core rule passes.
 
-**§11:** +15.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +15.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/ARTEMISMED.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 787). It ranks 787 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +23.7%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 787). It ranks 787 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +26.3%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2020-01-23 (6.9 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹203.35 on 2026-03-30, with the Nifty 500 in a correction, and is +67.0% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2020-01-23 (6.9 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹203.35 on 2026-03-30, with the Nifty 500 in a correction, and is +67.7% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.20x the average day of the 10 weeks before them — lighter — week by week 0.20x → 0.21x → 0.17x (mixed), while the price went -0.3%: **quiet — lighter volume with the price flat**.
+The last 3 weeks traded 0.20x the average day of the 10 weeks before them — lighter — week by week 0.20x → 0.21x → 0.20x (mixed), while the price went +0.1%: **quiet — lighter volume with the price flat**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (747,275 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 148,078 | 0.20x | -4.2% |
 | 2026-12-04 | 5 | 158,395 | 0.21x | +0.9% |
-| 2026-12-08 (in progress) | 2 | 125,811 | 0.17x | +3.1% |
-| **The 3 weeks** | 11 | 148,719 | **0.20x** | **-0.3%** |
+| 2026-12-11 | 5 | 147,662 | 0.20x | +3.5% |
+| **The 3 weeks** | 14 | 151,614 | **0.20x** | **+0.1%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹339.65 | ₹378.80 | ₹203.35 | 10.3% | ₹317.18 | ₹304.53 | 681,305 |
+| ₹341.00 | ₹378.80 | ₹203.35 | 10.0% | ₹317.31 | ₹304.57 | 229,600 |
 
 ## The pattern: Flat base
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | low −14% | 2026-06-11 | ₹253.20 |
 | Pivot | 2026-05-26 | ₹295.00 |
 | Breakout | 2026-07-29 | ₹298.60 |
-| Last close | 2026-12-08 | ₹339.65 |
+| Last close | 2026-12-11 | ₹341.00 |
 
 ## The rules, one by one
 
@@ -73,9 +73,9 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Cup with handle | 2026-09-25 | Handle forming for 15 sessions; pivot ₹350.40 is 3.2% above the last close ₹339.65 | no | vs market, rounded, base length, upper half, above 10wk, handle drop |
-| Flat base | 2026-11-17 | Flat base forming for 15 sessions; pivot ₹350.40 is 3.2% above the last close ₹339.65 | no | flat length, consolidation |
-| Base on top of base | 2026-08-05 | Breakout on 2026-09-07 over the pivot ₹339.30 on volume +119.6% vs normal; last close ₹339.65, +0.1% from the pivot | no | market new lows |
-| Cup with handle | 2026-05-26 | Breakout on 2026-07-29 over the pivot ₹284.00 on volume +1303.6% vs normal; last close ₹339.65, +19.6% from the pivot | no | vs market, base length, upper half, above 10wk |
+| Cup with handle | 2026-09-25 | Handle forming for 18 sessions; pivot ₹350.40 is 2.8% above the last close ₹341.00 | no | vs market, rounded, base length, upper half, above 10wk, handle drop |
+| Flat base | 2026-11-17 | Flat base forming for 18 sessions; pivot ₹350.40 is 2.8% above the last close ₹341.00 | no | flat length, consolidation |
+| Base on top of base | 2026-08-05 | Breakout on 2026-09-07 over the pivot ₹339.30 on volume +119.6% vs normal; last close ₹341.00, +0.5% from the pivot | no | market new lows |
+| Cup with handle | 2026-05-26 | Breakout on 2026-07-29 over the pivot ₹284.00 on volume +1303.6% vs normal; last close ₹341.00, +20.1% from the pivot | no | vs market, base length, upper half, above 10wk |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

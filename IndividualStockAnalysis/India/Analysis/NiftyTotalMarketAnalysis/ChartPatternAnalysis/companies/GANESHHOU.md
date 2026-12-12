@@ -1,20 +1,20 @@
 # GANESHHOU — GANESH HOUSING LIMITED
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Saucer with handle: Breakout on 2026-07-03 over the pivot ₹799.00 on volume +93.4% vs normal; last close ₹623.55, -22.0% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, saucer shallow, rounded, vs market, rs recovery, rs outperform.
+**Saucer with handle: Breakout on 2026-07-03 over the pivot ₹799.00 on volume +93.4% vs normal; last close ₹623.45, -22.0% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, saucer shallow, rounded, vs market, rs recovery, rs outperform.
 
 **§11:** -22.0% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/GANESHHOU.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 758). It ranks 758 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -25.1%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 758). It ranks 758 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -22.2%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2007-03-02 (19.8 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.68x the average day of the 10 weeks before them — lighter — week by week 0.62x → 0.66x → 0.86x (rising), while the price went -6.3%: **selling drying up — lighter volume as the price falls**.
+The last 3 weeks traded 0.70x the average day of the 10 weeks before them — lighter — week by week 0.62x → 0.66x → 0.79x (rising), while the price went -6.3%: **selling drying up — lighter volume as the price falls**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (38,240 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 23,574 | 0.62x | -1.9% |
 | 2026-12-04 | 5 | 25,425 | 0.66x | -3.0% |
-| 2026-12-08 (in progress) | 2 | 32,777 | 0.86x | -1.5% |
-| **The 3 weeks** | 11 | 26,089 | **0.68x** | **-6.3%** |
+| 2026-12-11 | 5 | 30,136 | 0.79x | -1.5% |
+| **The 3 weeks** | 14 | 26,579 | **0.70x** | **-6.3%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹623.55 | ₹889.25 | ₹500.00 | 29.9% | ₹659.08 | ₹733.51 | 37,433 |
+| ₹623.45 | ₹889.25 | ₹500.00 | 29.9% | ₹659.07 | ₹733.51 | 36,991 |
 
 ## The pattern: Saucer with handle
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | saucer low −44% ₹500.00 | 2026-03-30 | ₹500.00 |
 | Pivot | 2026-06-05 | ₹799.00 |
 | Breakout | 2026-07-03 | ₹810.50 |
-| Last close | 2026-12-08 | ₹623.55 |
+| Last close | 2026-12-11 | ₹623.45 |
 
 ## The rules, one by one
 
@@ -80,8 +80,8 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Base on top of base | 2026-06-05 | Breakout on 2026-07-03 over the pivot ₹799.00 on volume +93.4% vs normal; last close ₹623.55, -22.0% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules) | no | clear uptrend, second length, market new lows, consolidation, rs recovery, rs outperform |
-| Double bottom | 2026-05-08 | Breakout on 2026-06-04 over the pivot ₹725.10 on volume +204.9% vs normal; last close ₹623.55, -14.0% from the pivot | no | clear uptrend, vs market, base length, consolidation, rs recovery, rs outperform |
-| Flat base | 2026-05-08 | Breakout on 2026-06-04 over the pivot ₹736.30 on volume +204.9% vs normal; last close ₹623.55, -15.3% from the pivot — since fallen below the base's last low | no | clear uptrend, flat length, consolidation, rs recovery, rs outperform |
+| Base on top of base | 2026-06-05 | Breakout on 2026-07-03 over the pivot ₹799.00 on volume +93.4% vs normal; last close ₹623.45, -22.0% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules) | no | clear uptrend, second length, market new lows, consolidation, rs recovery, rs outperform |
+| Double bottom | 2026-05-08 | Breakout on 2026-06-04 over the pivot ₹725.10 on volume +204.9% vs normal; last close ₹623.45, -14.0% from the pivot | no | clear uptrend, vs market, base length, consolidation, rs recovery, rs outperform |
+| Flat base | 2026-05-08 | Breakout on 2026-06-04 over the pivot ₹736.30 on volume +204.9% vs normal; last close ₹623.45, -15.3% from the pivot — since fallen below the base's last low | no | clear uptrend, flat length, consolidation, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

@@ -1,20 +1,20 @@
 # BIKAJI — Bikaji Foods International Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-04-17 over the pivot ₹648.60 on volume +81.3% vs normal; last close ₹500.55, -22.8% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, flat length, rs recovery, rs outperform.
+**Flat base: Breakout on 2026-04-17 over the pivot ₹648.60 on volume +81.3% vs normal; last close ₹498.60, -23.1% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, flat length, rs recovery, rs outperform.
 
-**§11:** -22.8% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -23.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/BIKAJI.png)
 
-**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock -28.6%, Nifty 500 +2.0%, Nifty Smallcap 250 +8.8%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock -30.4%, Nifty 500 +1.6%, Nifty Smallcap 250 +9.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2022-11-16 (4.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.72x the average day of the 10 weeks before them — lighter — week by week 1.29x → 0.41x → 0.36x (falling), while the price went -1.7%: **quiet — lighter volume with the price flat**.
+The last 3 weeks traded 0.63x the average day of the 10 weeks before them — lighter — week by week 1.29x → 0.41x → 0.32x (falling), while the price went -2.0%: **selling drying up — lighter volume as the price falls**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (369,566 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 476,440 | 1.29x | +3.6% |
 | 2026-12-04 | 5 | 152,419 | 0.41x | -3.2% |
-| 2026-12-08 (in progress) | 2 | 132,416 | 0.36x | -1.9% |
-| **The 3 weeks** | 11 | 266,608 | **0.72x** | **-1.7%** |
+| 2026-12-11 | 5 | 116,686 | 0.32x | -2.3% |
+| **The 3 weeks** | 14 | 232,234 | **0.63x** | **-2.0%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹500.55 | ₹768.50 | ₹446.10 | 34.9% | ₹487.75 | ₹575.95 | 295,818 |
+| ₹498.60 | ₹768.50 | ₹446.10 | 35.1% | ₹487.56 | ₹575.89 | 279,887 |
 
 ## The pattern: Flat base
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | base high ₹648.60 | 2026-04-09 | ₹648.60 |
 | Pivot | 2026-04-09 | ₹648.60 |
 | Breakout | 2026-04-17 | ₹660.05 |
-| Last close | 2026-12-08 | ₹500.55 |
+| Last close | 2026-12-11 | ₹498.60 |
 
 ## The rules, one by one
 
@@ -73,6 +73,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Cup with handle | 2025-09-04 | Breakout on 2025-12-29 over the pivot ₹755.20 on volume +34.0% vs normal; last close ₹500.55, -33.7% from the pivot — since fallen below the base's last low | no | clear uptrend, vs market, shakeout, upper half, no wedge, breakout volume, rs recovery |
+| Cup with handle | 2025-09-04 | Breakout on 2025-12-29 over the pivot ₹755.20 on volume +34.0% vs normal; last close ₹498.60, -34.0% from the pivot — since fallen below the base's last low | no | clear uptrend, vs market, shakeout, upper half, no wedge, breakout volume, rs recovery |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

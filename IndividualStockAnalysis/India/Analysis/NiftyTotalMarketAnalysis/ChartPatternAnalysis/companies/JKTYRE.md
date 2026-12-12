@@ -1,20 +1,20 @@
 # JKTYRE — JK Tyre & Industries Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-02-03 over the pivot ₹528.95 on volume +50.4% vs normal; last close ₹377.30, -28.7% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules).** Qualifies — every core rule passes.
+**Base on top of base: Breakout on 2026-02-03 over the pivot ₹528.95 on volume +50.4% vs normal; last close ₹386.55, -26.9% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules).** Qualifies — every core rule passes.
 
-**§11:** -28.7% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -26.9% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/JKTYRE.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -17.0%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -16.7%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2007-03-19 (19.7 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.84x the average day of the 10 weeks before them — about the same — week by week 0.85x → 0.95x → 0.57x (mixed), while the price went +2.4%: **volume about the same as before**.
+The last 3 weeks traded 0.88x the average day of the 10 weeks before them — about the same — week by week 0.85x → 0.95x → 0.85x (mixed), while the price went +4.9%: **volume about the same as before**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (618,069 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 523,446 | 0.85x | -0.9% |
 | 2026-12-04 | 5 | 586,109 | 0.95x | +3.7% |
-| 2026-12-08 (in progress) | 2 | 352,688 | 0.57x | -0.4% |
-| **The 3 weeks** | 11 | 520,882 | **0.84x** | **+2.4%** |
+| 2026-12-11 | 5 | 522,278 | 0.85x | +2.1% |
+| **The 3 weeks** | 14 | 545,409 | **0.88x** | **+4.9%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹377.30 | ₹611.90 | ₹296.75 | 38.3% | ₹349.60 | ₹371.24 | 610,281 |
+| ₹386.55 | ₹611.90 | ₹296.75 | 36.8% | ₹350.52 | ₹371.55 | 613,206 |
 
 ## The pattern: Base on top of base
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd base low | 2026-01-12 | ₹482.60 |
 | Pivot | 2026-01-22 | ₹528.95 |
 | Breakout | 2026-02-03 | ₹534.25 |
-| Last close | 2026-12-08 | ₹377.30 |
+| Last close | 2026-12-11 | ₹386.55 |
 
 ## The rules, one by one
 
@@ -75,6 +75,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Base on top of base | 2025-11-04 | Breakout on 2025-12-19 over the pivot ₹476.90 on volume +353.4% vs normal; last close ₹377.30, -20.9% from the pivot — since fallen below the base's last low (the same base also meets the ascending base and flat base rules) | no | clear uptrend, market new lows |
+| Base on top of base | 2025-11-04 | Breakout on 2025-12-19 over the pivot ₹476.90 on volume +353.4% vs normal; last close ₹386.55, -18.9% from the pivot — since fallen below the base's last low (the same base also meets the ascending base and flat base rules) | no | clear uptrend, market new lows |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

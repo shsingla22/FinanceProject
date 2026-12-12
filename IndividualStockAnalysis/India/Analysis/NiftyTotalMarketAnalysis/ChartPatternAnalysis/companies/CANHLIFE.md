@@ -1,20 +1,20 @@
 # CANHLIFE — Canara HSBC Life Insurance Company Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2025-12-22 over the pivot ₹128.89; last close ₹130.53, +1.3% from the pivot.** Qualifies — every core rule passes.
+**Flat base: Breakout on 2025-12-22 over the pivot ₹128.89; last close ₹126.12, -2.1% from the pivot.** Qualifies — every core rule passes.
 
-**§11:** +1.3% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -2.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/CANHLIFE.png)
 
-**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock +6.2%, Nifty 500 +2.0%, Nifty Smallcap 250 +8.8%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock +2.8%, Nifty 500 +1.6%, Nifty Smallcap 250 +9.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2025-10-17 (1.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.90x the average day of the 10 weeks before them — about the same — week by week 0.99x → 1.05x → 0.33x (mixed), while the price went +2.5%: **volume about the same as before**.
+The last 3 weeks traded 0.91x the average day of the 10 weeks before them — about the same — week by week 0.99x → 1.05x → 0.72x (mixed), while the price went -0.9%: **volume about the same as before**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,115,002 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 1,108,900 | 0.99x | +0.8% |
 | 2026-12-04 | 5 | 1,165,282 | 1.05x | +2.8% |
-| 2026-12-08 (in progress) | 2 | 363,946 | 0.33x | -1.1% |
-| **The 3 weeks** | 11 | 999,082 | **0.90x** | **+2.5%** |
+| 2026-12-11 | 5 | 798,625 | 0.72x | -4.5% |
+| **The 3 weeks** | 14 | 1,018,224 | **0.91x** | **-0.9%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹130.53 | ₹166.69 | ₹114.06 | 21.7% | ₹128.93 | ₹140.54 | 1,035,535 |
+| ₹126.12 | ₹166.69 | ₹114.06 | 24.3% | ₹128.49 | ₹140.39 | 1,041,254 |
 
 ## The pattern: Flat base
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | base high ₹128.89 | 2025-12-19 | ₹128.89 |
 | Pivot | 2025-12-19 | ₹128.89 |
 | Breakout | 2025-12-22 | ₹133.23 |
-| Last close | 2026-12-08 | ₹130.53 |
+| Last close | 2026-12-11 | ₹126.12 |
 
 ## The rules, one by one
 
@@ -73,8 +73,10 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Flat base | 2026-11-13 | Flat base forming for 17 sessions; pivot ₹139.89 is 7.2% above the last close ₹130.53 | no | clear uptrend, prior uptrend, flat length, consolidation, rs in base, rs recovery, rs outperform |
-| Double bottom | 2026-02-16 | Breakout on 2026-07-15 over the pivot ₹151.59 on volume +134.5% vs normal; last close ₹130.53, -13.9% from the pivot | no | rs in base, rs recovery |
-| Double bottom | 2026-04-17 | Breakout on 2026-07-13 over the pivot ₹145.00 on volume +2508.6% vs normal; last close ₹130.53, -10.0% from the pivot — since fallen below the base's last low | no | vs market, shakeout, upper half, above 10wk, no wedge, rs in base, rs recovery, rs outperform |
+| Cup with handle | 2026-11-13 | Handle forming for 6 sessions; pivot ₹139.46 is 10.6% above the last close ₹126.12 | no | clear uptrend, prior uptrend, depth, vs market, rounded, base length, upper half, above 10wk, rs in base, rs recovery, rs outperform |
+| Double bottom | 2026-11-13 | Right side of the W forming for 20 sessions; pivot ₹139.46 is 10.6% above the last close ₹126.12 | no | clear uptrend, prior uptrend, depth, vs market, base length, rs in base, rs recovery, rs outperform |
+| Flat base | 2026-11-13 | Flat base forming for 20 sessions; pivot ₹139.89 is 10.9% above the last close ₹126.12 | no | clear uptrend, prior uptrend, flat length, rs in base, rs recovery, rs outperform |
+| Double bottom | 2026-02-16 | Breakout on 2026-07-15 over the pivot ₹151.59 on volume +134.5% vs normal; last close ₹126.12, -16.8% from the pivot | no | rs in base, rs recovery |
+| Double bottom | 2026-04-17 | Breakout on 2026-07-13 over the pivot ₹145.00 on volume +2508.6% vs normal; last close ₹126.12, -13.0% from the pivot — since fallen below the base's last low | no | vs market, shakeout, upper half, above 10wk, no wedge, rs in base, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

@@ -187,4 +187,5 @@ CONCORDBIO,2026-11-04,BONUS 1:1,bonus,0.5,stated ratio,0.4952,yes
 KMEW,2026-11-06,FV SPLT FRM RS 5 TO RE 1,split,0.2,stated ratio,0.2039,yes
 INTERARCH,2026-11-30,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.2027,yes
 TECHM,2026-11-30,BONUS 1:1,bonus,0.5,stated ratio,0.5022,yes
-SPAL,2026-12-10,FVSPLT FRM RS 10 TO RS 2,split,,ex-date after the last day on file,,
+SPAL,2026-12-10,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.2011,yes
+BOSCHLTD,2026-12-23,FVSPLT FRM RS 10 TO RS 2,split,,ex-date after the last day on file,,

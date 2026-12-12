@@ -1,20 +1,20 @@
 # BIOCON — Biocon Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-05-15 over the pivot ₹424.95 on volume +97.4% vs normal; last close ₹389.80, -8.3% from the pivot.** Qualifies — every core rule passes.
+**Base on top of base: Breakout on 2026-05-15 over the pivot ₹424.95 on volume +97.4% vs normal; last close ₹406.80, -4.3% from the pivot.** Qualifies — every core rule passes.
 
-**§11:** -8.3% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -4.3% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/BIOCON.png)
 
-**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -2.3%, Nifty 500 +2.0%, Nifty Midcap 150 +2.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock +3.6%, Nifty 500 +1.6%, Nifty Midcap 150 +2.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2004-04-07 (22.7 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.24x the average day of the 10 weeks before them — about the same — week by week 0.69x → 1.68x → 1.22x (mixed), while the price went +7.0%: **volume about the same as before**.
+The last 3 weeks traded 1.42x the average day of the 10 weeks before them — heavier — week by week 0.69x → 1.68x → 1.76x (rising), while the price went +11.6%: **buying — heavier volume as the price rises**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (3,176,765 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 2,182,500 | 0.69x | -0.7% |
 | 2026-12-04 | 5 | 5,340,102 | 1.68x | +4.1% |
-| 2026-12-08 (in progress) | 2 | 3,871,866 | 1.22x | +3.4% |
-| **The 3 weeks** | 11 | 3,924,931 | **1.24x** | **+7.0%** |
+| 2026-12-11 | 5 | 5,584,218 | 1.76x | +7.9% |
+| **The 3 weeks** | 14 | 4,525,114 | **1.42x** | **+11.6%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹389.80 | ₹447.15 | ₹318.40 | 12.8% | ₹359.84 | ₹395.27 | 3,326,989 |
+| ₹406.80 | ₹447.15 | ₹318.40 | 9.0% | ₹361.54 | ₹395.83 | 3,557,997 |
 
 ## The pattern: Base on top of base
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd base low | 2026-04-07 | ₹337.70 |
 | Pivot | 2025-11-18 | ₹424.95 |
 | Breakout | 2026-05-15 | ₹430.10 |
-| Last close | 2026-12-08 | ₹389.80 |
+| Last close | 2026-12-11 | ₹406.80 |
 
 ## The rules, one by one
 
@@ -75,7 +75,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Flat base | 2026-11-09 | Breakout on 2026-12-03 over the pivot ₹375.45 on volume +89.8% vs normal; last close ₹389.80, +3.8% from the pivot | no | clear uptrend, prior uptrend, flat length, consolidation, rs recovery, rs outperform |
-| Double bottom | 2026-05-26 | Breakout on 2026-07-14 over the pivot ₹432.15 on volume +1819.6% vs normal; last close ₹389.80, -9.8% from the pivot | no | depth, vs market, base length, rs in base |
+| Flat base | 2026-11-09 | Breakout on 2026-12-03 over the pivot ₹375.45 on volume +89.8% vs normal; last close ₹406.80, +8.3% from the pivot | no | clear uptrend, prior uptrend, flat length, consolidation, rs recovery, rs outperform |
+| Double bottom | 2026-05-26 | Breakout on 2026-07-14 over the pivot ₹432.15 on volume +1819.6% vs normal; last close ₹406.80, -5.9% from the pivot | no | depth, vs market, base length, rs in base |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

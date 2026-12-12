@@ -1,6 +1,6 @@
 # SHIPROCKET — SHIPROCKET LIMITED
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2026-08-21 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2026-08-21 → 2026-12-11*
 
 **Chart:** no chart pattern formed or broke out in the last year.
 
@@ -43,11 +43,11 @@ The pattern stays pass or fail; its part of the rating is the share of its core 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
 | **Pattern** (35%) — **0** | No pattern in the year | none formed or broke out | 0 |
-| **Price trend** (20%) — not rated | Against the 30-week average, and the 52-week high | too little history; 24.2% below the 52-week high | — |
+| **Price trend** (20%) — not rated | Against the 30-week average, and the 52-week high | too little history; 26.3% below the 52-week high | — |
 | **Relative strength** (25%) — not rated | The RS line against the Nifty 500 over 26 weeks | — | — |
 |  | The RS line against its 52-week high | — | — |
-| **Volume** (20%) — **76** | The last 3 weeks against the 10 before | 2.47x, the price +8.4%: buying — heavier volume as the price rises | 100 |
-|  | Volume on up days against down days, 50 sessions | 0.94x | 44 |
+| **Volume** (20%) — **76** | The last 3 weeks against the 10 before | 2.04x, the price +5.4%: buying — heavier volume as the price rises | 100 |
+|  | Volume on up days against down days, 50 sessions | 0.95x | 45 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 1 up, 0 down | 75 |
 
 ## The connections
@@ -65,7 +65,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is too newly listed for a 30-week average, 24.2% below its 52-week high.
+**The price** is too newly listed for a 30-week average, 26.3% below its 52-week high.
 
 **The earnings**: the latest quarter is strong (EPS a loss a year ago, a profit now on sales +34.7%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: a loss now → a loss a year ago, a profit now.
 
@@ -73,17 +73,17 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 626). Its size segment is the Nifty Microcap 250. Over the last year: the stock -17.1%, Nifty 500 +3.9%, Nifty Microcap 250 -3.3%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 626). Its size segment is the Nifty Microcap 250. Over the last year: the stock -19.4%, Nifty 500 +3.6%, Nifty Microcap 250 -3.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2026-08-19 (0.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹118.99 | ₹156.90 | ₹101.49 | 24.2% | ₹122.37 | — |
+| ₹115.68 | ₹156.90 | ₹101.49 | 26.3% | ₹122.04 | — |
 
-**Volume.** The last 3 weeks traded 2.47x the average day of the 10 weeks before them — heavier — week by week 1.25x → 4.12x → 0.77x (mixed), while the price went +8.4%: **buying — heavier volume as the price rises**. Normal volume (the average of the last 50 sessions) is 4,541,540 shares a day. The last 10 sessions averaged 2.58x the 50 before them — volume is rising. Over those 50 sessions the up days traded 0.94x the volume of the down days. In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-12-04) against 0 such down weeks — accumulation.
+**Volume.** The last 3 weeks traded 2.04x the average day of the 10 weeks before them — heavier — week by week 1.25x → 4.12x → 0.60x (mixed), while the price went +5.4%: **buying — heavier volume as the price rises**. Normal volume (the average of the last 50 sessions) is 4,474,139 shares a day. The last 10 sessions averaged 2.31x the 50 before them — volume is rising. Over those 50 sessions the up days traded 0.95x the volume of the down days. In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-12-04) against 0 such down weeks — accumulation.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹156.90 is 31.9% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 6,358,157 shares — 40% above today's normal volume of 4,541,540 (a major breakout: 200%+ above, 13,624,620+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹156.90 is 35.6% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 6,263,795 shares — 40% above today's normal volume of 4,474,139 (a major breakout: 200%+ above, 13,422,417+). The Nifty 500 is in an uptrend today.
 
 *The full pattern page: [ChartPatternAnalysis/companies/SHIPROCKET.md](../../ChartPatternAnalysis/companies/SHIPROCKET.md).*
 

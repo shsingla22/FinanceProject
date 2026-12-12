@@ -16,7 +16,7 @@
 
 **Annual growth against its earlier rate:** a loss in Mar 2025: no earlier growth rate to drop from.
 
-**P/E 14.2** — the close of 2026-12-08 (₹413.00) ÷ the EPS of the four quarters to Sep 2026 (₹29.15 with exceptional items taken out; ₹30.08 as reported); under the 25–50 at which most of the biggest winners began; a year ago 359.9. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 13.9** — the close of 2026-12-11 (₹406.50) ÷ the EPS of the four quarters to Sep 2026 (₹29.15 with exceptional items taken out; ₹30.08 as reported); under the 25–50 at which most of the biggest winners began; a year ago 367.2. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ## Quarterly results
 

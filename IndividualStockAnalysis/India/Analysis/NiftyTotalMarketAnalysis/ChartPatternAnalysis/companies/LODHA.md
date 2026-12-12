@@ -1,20 +1,20 @@
 # LODHA — Lodha Developers Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-07-28 over the pivot ₹1,225.20 on volume +336.9% vs normal; last close ₹1,198.00, -2.2% from the pivot.** Does not qualify — fails clear uptrend, short advance, second length, market new lows, consolidation, rs recovery.
+**Base on top of base: Breakout on 2026-07-28 over the pivot ₹1,225.20 on volume +336.9% vs normal; last close ₹1,205.70, -1.6% from the pivot.** Does not qualify — fails clear uptrend, short advance, second length, market new lows, consolidation, rs recovery.
 
-**§11:** -2.2% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -1.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/LODHA.png)
 
-**The market around it.** Its size segment is the Nifty 100. Over the last year: the stock +7.0%, Nifty 500 +2.0%, Nifty 100 +0.8%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty 100. Over the last year: the stock +8.5%, Nifty 500 +1.6%, Nifty 100 +0.4%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2021-04-19 (5.6 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹650.80 on 2026-04-02, with the Nifty 500 in a correction, and is +84.1% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2021-04-19 (5.6 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹650.80 on 2026-04-02, with the Nifty 500 in a correction, and is +85.3% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.45x the average day of the 10 weeks before them — heavier — week by week 1.55x → 1.52x → 1.05x (falling), while the price went -1.7%: **heavier volume with the price flat**.
+The last 3 weeks traded 1.26x the average day of the 10 weeks before them — heavier — week by week 1.55x → 1.52x → 0.76x (falling), while the price went -1.1%: **heavier volume with the price flat**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,597,577 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 2,480,237 | 1.55x | +2.7% |
 | 2026-12-04 | 5 | 2,426,365 | 1.52x | -0.6% |
-| 2026-12-08 (in progress) | 2 | 1,677,354 | 1.05x | -3.7% |
-| **The 3 weeks** | 11 | 2,309,771 | **1.45x** | **-1.7%** |
+| 2026-12-11 | 5 | 1,218,920 | 0.76x | -3.1% |
+| **The 3 weeks** | 14 | 2,010,526 | **1.26x** | **-1.1%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹1,198.00 | ₹1,344.95 | ₹650.80 | 10.9% | ₹1,142.99 | ₹1,116.71 | 1,737,401 |
+| ₹1,205.70 | ₹1,344.95 | ₹650.80 | 10.3% | ₹1,143.76 | ₹1,116.97 | 1,590,618 |
 
 ## The pattern: Base on top of base
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd base low | 2026-07-24 | ₹1,124.00 |
 | Pivot | 2026-07-10 | ₹1,225.20 |
 | Breakout | 2026-07-28 | ₹1,301.40 |
-| Last close | 2026-12-08 | ₹1,198.00 |
+| Last close | 2026-12-11 | ₹1,205.70 |
 
 ## The rules, one by one
 
@@ -75,7 +75,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2026-05-08 | Breakout on 2026-07-01 over the pivot ₹969.00 on volume +17.6% vs normal; last close ₹1,198.00, +23.6% from the pivot | no | clear uptrend, vs market, base length, second bottom, breakout volume, rs recovery, rs outperform |
-| Ascending base | 2026-03-11 | Breakout on 2026-07-01 over the pivot ₹974.90 on volume +17.6% vs normal; last close ₹1,198.00, +22.9% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, three pullbacks, breakout volume, rs recovery, rs outperform |
+| Double bottom | 2026-05-08 | Breakout on 2026-07-01 over the pivot ₹969.00 on volume +17.6% vs normal; last close ₹1,205.70, +24.4% from the pivot | no | clear uptrend, vs market, base length, second bottom, breakout volume, rs recovery, rs outperform |
+| Ascending base | 2026-03-11 | Breakout on 2026-07-01 over the pivot ₹974.90 on volume +17.6% vs normal; last close ₹1,205.70, +23.7% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, three pullbacks, breakout volume, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

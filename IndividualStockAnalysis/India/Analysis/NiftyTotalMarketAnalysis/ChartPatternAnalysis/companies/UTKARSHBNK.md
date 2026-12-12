@@ -1,20 +1,20 @@
 # UTKARSHBNK — UTKARSH SMALL FIN BANK L
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Double bottom: Breakout on 2026-09-08 over the pivot ₹15.24 on volume +1454.5% vs normal; last close ₹10.76, -29.4% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, vs market, base length, second bottom, upper half, above 10wk, rs recovery.
+**Double bottom: Breakout on 2026-09-08 over the pivot ₹15.24 on volume +1454.5% vs normal; last close ₹10.44, -31.5% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, vs market, base length, second bottom, upper half, above 10wk, rs recovery.
 
-**§11:** -29.4% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -31.5% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/UTKARSHBNK.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,099). It ranks 1,099 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -34.5%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,099). It ranks 1,099 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -33.8%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2023-07-21 (3.4 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.18x the average day of the 10 weeks before them — about the same — week by week 1.50x → 1.17x → 0.58x (falling), while the price went -9.4%: **volume about the same as before**.
+The last 3 weeks traded 1.10x the average day of the 10 weeks before them — about the same — week by week 1.50x → 1.17x → 0.72x (falling), while the price went -12.0%: **volume about the same as before**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (6,120,965 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 9,159,806 | 1.50x | -9.1% |
 | 2026-12-04 | 5 | 7,173,678 | 1.17x | +1.7% |
-| 2026-12-08 (in progress) | 2 | 3,546,587 | 0.58x | -1.9% |
-| **The 3 weeks** | 11 | 7,236,435 | **1.18x** | **-9.4%** |
+| 2026-12-11 | 5 | 4,402,371 | 0.72x | -4.8% |
+| **The 3 weeks** | 14 | 6,751,391 | **1.10x** | **-12.0%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹10.76 | ₹16.56 | ₹10.12 | 35.0% | ₹11.85 | ₹13.38 | 6,096,223 |
+| ₹10.44 | ₹16.49 | ₹10.12 | 36.7% | ₹11.82 | ₹13.37 | 6,109,702 |
 
 ## The pattern: Double bottom
 
@@ -41,7 +41,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd bottom +1.9% | 2026-07-24 | ₹14.15 |
 | Pivot | 2026-08-26 | ₹15.24 |
 | Breakout | 2026-09-08 | ₹15.69 |
-| Last close | 2026-12-08 | ₹10.76 |
+| Last close | 2026-12-11 | ₹10.44 |
 
 ## The rules, one by one
 
@@ -83,6 +83,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2026-01-06 | Breakout on 2026-02-24 over the pivot ₹14.45 on volume +764.4% vs normal; last close ₹10.76, -25.5% from the pivot | no | clear uptrend, prior uptrend, vs market, base length, second bottom, consolidation, rs recovery, rs outperform |
+| Double bottom | 2026-01-06 | Breakout on 2026-02-24 over the pivot ₹14.45 on volume +764.4% vs normal; last close ₹10.44, -27.8% from the pivot | no | clear uptrend, prior uptrend, vs market, base length, second bottom, consolidation, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

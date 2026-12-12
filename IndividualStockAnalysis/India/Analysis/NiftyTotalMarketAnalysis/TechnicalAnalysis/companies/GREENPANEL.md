@@ -1,6 +1,6 @@
 # GREENPANEL — GREENPANEL INDUSTRIES LTD
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
 
 **Chart:** no chart pattern formed or broke out in the last year.
 
@@ -43,11 +43,11 @@ The pattern stays pass or fail; its part of the rating is the share of its core 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
 | **Pattern** (35%) — **0** | No pattern in the year | none formed or broke out | 0 |
-| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 37.6% below the 52-week high | 10 |
-| **Relative strength** (25%) — **1** | The RS line against the Nifty 500 over 26 weeks | -24.5% | 1 |
-|  | The RS line against its 52-week high | 35.9% below it | 0 |
-| **Volume** (20%) — **58** | The last 3 weeks against the 10 before | 0.28x, the price +3.5%: rising on lighter volume | 40 |
-|  | Volume on up days against down days, 50 sessions | 1.30x | 65 |
+| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 36.9% below the 52-week high | 10 |
+| **Relative strength** (25%) — **1** | The RS line against the Nifty 500 over 26 weeks | -24.0% | 2 |
+|  | The RS line against its 52-week high | 35.5% below it | 0 |
+| **Volume** (20%) — **60** | The last 3 weeks against the 10 before | 0.27x, the price +3.9%: rising on lighter volume | 40 |
+|  | Volume on up days against down days, 50 sessions | 1.45x | 72 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 1 up, 0 down | 75 |
 
 ## The connections
@@ -73,7 +73,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is in a downtrend (below its falling 30-week average), 37.6% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -24.5%.
+**The price** is in a downtrend (below its falling 30-week average), 36.9% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -24.0%.
 
 **The earnings**: the latest quarter is not strong (EPS a loss now on sales +4.0%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: -95.4% → a loss a year ago, a profit now → a loss now.
 
@@ -81,17 +81,17 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,179). It ranks 1,179 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -36.5%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,179). It ranks 1,179 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -34.1%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2019-10-23 (7.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹116.07 on 2026-11-02, with the Nifty 500 in a correction, and is +35.4% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2019-10-23 (7.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings).
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹157.22 | ₹252.00 | ₹116.07 | 37.6% | ₹147.18 | ₹169.23 |
+| ₹157.77 | ₹250.00 | ₹116.07 | 36.9% | ₹147.23 | ₹169.25 |
 
-**Volume.** The last 3 weeks traded 0.28x the average day of the 10 weeks before them — lighter — week by week 0.21x → 0.26x → 0.49x (rising), while the price went +3.5%: **rising on lighter volume**. Normal volume (the average of the last 50 sessions) is 277,236 shares a day. The last 10 sessions averaged 0.28x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.30x the volume of the down days (more on the way up). In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-09-18) against 0 such down weeks — accumulation.
+**Volume.** The last 3 weeks traded 0.27x the average day of the 10 weeks before them — lighter — week by week 0.21x → 0.26x → 0.32x (rising), while the price went +3.9%: **rising on lighter volume**. Normal volume (the average of the last 50 sessions) is 266,905 shares a day. The last 10 sessions averaged 0.31x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.45x the volume of the down days (more on the way up). In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-09-18) against 0 such down weeks — accumulation.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹252.00 is 60.3% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 388,131 shares — 40% above today's normal volume of 277,236 (a major breakout: 200%+ above, 831,708+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹250.00 is 58.5% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 373,668 shares — 40% above today's normal volume of 266,905 (a major breakout: 200%+ above, 800,715+). The Nifty 500 is in an uptrend today.
 
 *The full pattern page: [ChartPatternAnalysis/companies/GREENPANEL.md](../../ChartPatternAnalysis/companies/GREENPANEL.md).*
 
@@ -105,7 +105,7 @@ Industry: Plywood Boards/ Laminates (Consumer Durables).
 
 **Annual growth against its earlier rate:** EPS -44.0% a year from Mar 2023 to Mar 2025, then -140.5% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 157.2** — the close of 2026-12-08 (₹157.22) ÷ the EPS of the four quarters to Sep 2026 (₹1.00); above the 60–115 the winners' P/Es expanded to. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 157.8** — the close of 2026-12-11 (₹157.77) ÷ the EPS of the four quarters to Sep 2026 (₹1.00); above the 60–115 the winners' P/Es expanded to. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 

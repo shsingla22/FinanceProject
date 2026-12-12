@@ -1,20 +1,20 @@
 # COLPAL — Colgate Palmolive (India) Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Double bottom: Breakout on 2026-07-20 over the pivot ₹2,086.60 on volume +79.9% vs normal; last close ₹1,730.00, -17.1% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, depth, vs market, base length, upper half, above 10wk, rs in base, rs recovery, rs outperform.
+**Double bottom: Breakout on 2026-07-20 over the pivot ₹2,086.60 on volume +79.9% vs normal; last close ₹1,726.40, -17.3% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, depth, vs market, base length, upper half, above 10wk, rs in base, rs recovery, rs outperform.
 
-**§11:** -17.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -17.3% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/COLPAL.png)
 
-**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -19.8%, Nifty 500 +2.0%, Nifty Midcap 150 +2.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -20.2%, Nifty 500 +1.6%, Nifty Midcap 150 +2.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2007-12-17 (19.0 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.79x the average day of the 10 weeks before them — about the same — week by week 0.89x → 0.89x → 0.37x (falling), while the price went -1.7%: **volume about the same as before**.
+The last 3 weeks traded 0.72x the average day of the 10 weeks before them — lighter — week by week 0.89x → 0.89x → 0.40x (falling), while the price went -1.9%: **quiet — lighter volume with the price flat**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (554,210 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 493,609 | 0.89x | +0.6% |
 | 2026-12-04 | 5 | 492,646 | 0.89x | -1.5% |
-| 2026-12-08 (in progress) | 2 | 203,222 | 0.37x | -0.8% |
-| **The 3 weeks** | 11 | 440,374 | **0.79x** | **-1.7%** |
+| 2026-12-11 | 5 | 224,255 | 0.40x | -1.0% |
+| **The 3 weeks** | 14 | 397,068 | **0.72x** | **-1.9%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹1,730.00 | ₹2,301.60 | ₹1,563.90 | 24.8% | ₹1,720.08 | ₹1,888.43 | 519,648 |
+| ₹1,726.40 | ₹2,301.60 | ₹1,563.90 | 25.0% | ₹1,719.72 | ₹1,888.31 | 512,576 |
 
 ## The pattern: Double bottom
 
@@ -41,7 +41,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd bottom -0.8% | 2026-06-24 | ₹1,957.80 |
 | Pivot | 2026-07-03 | ₹2,086.60 |
 | Breakout | 2026-07-20 | ₹2,113.10 |
-| Last close | 2026-12-08 | ₹1,730.00 |
+| Last close | 2026-12-11 | ₹1,726.40 |
 
 ## The rules, one by one
 

@@ -402,7 +402,7 @@ beyond is written at the edge. The two growth colours were checked as a pair for
 
 Three layers, as in the other two skills.
 
-**Tests** — `scripts/test_skill.py`, 89 offline tests:
+**Tests** — `scripts/test_skill.py`, 90 offline tests:
 
 - *the loader*: each skill keeps its own `config`, `data`, `rules`; nesting and leaving restore what was there;
 - *first tradable session*: 13:26 → that day; 15:29:59 → that day; 15:30:00 and 17:11 → the next; a Saturday → Monday;
@@ -442,7 +442,7 @@ Three layers, as in the other two skills.
   earnings the EarningsGrowth skill's; no pattern is read against a later result; the page and chart are written; and
   the evaluation's checks fail on a record tampered with in each way they guard against.
 
-**Mutation check** — `evals/mutate.py` changes each number and each rule in turn (239 changes: every setting, the close
+**Mutation check** — `evals/mutate.py` changes each number and each rule in turn (240 changes: every setting, the close
 of the market, the truncation to known quarters, each state's threshold, the de-duplication, the dating routes, which
 stocks are breaking out, each volume measure, each edge of what a breakout will take, the P/E as it stood on a day,
 the change since the market's low, each count by kind and by P/E, what a rally is, every point and weight of the

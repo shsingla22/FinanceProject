@@ -1,20 +1,20 @@
 # INA — INSOLATION ENERGY LIMITED
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-12-08 over the pivot ₹77.45 on volume +473.1% vs normal; last close ₹77.57, +0.2% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend, flat length, rs recovery, rs outperform.
+**Flat base: Breakout on 2026-12-08 over the pivot ₹77.45 on volume +473.1% vs normal; last close ₹74.89, -3.3% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend, flat length, rs recovery, rs outperform.
 
-**§11:** +0.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -3.3% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/INA.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,180). It ranks 1,180 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -19.9%, Nifty 500 +10.1%, Nifty Microcap 250 +26.8%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,180). It ranks 1,180 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -22.6%, Nifty 500 +9.8%, Nifty Microcap 250 +26.1%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2026-03-09 (0.8 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.08x the average day of the 10 weeks before them — about the same — week by week 0.85x → 0.56x → 2.86x (mixed), while the price went +14.0%: **volume about the same as before**.
+The last 3 weeks traded 1.09x the average day of the 10 weeks before them — about the same — week by week 0.85x → 0.56x → 1.81x (mixed), while the price went +10.1%: **volume about the same as before**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (703,077 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 599,967 | 0.85x | -0.1% |
 | 2026-12-04 | 5 | 393,817 | 0.56x | +3.2% |
-| 2026-12-08 (in progress) | 2 | 2,010,731 | 2.86x | +10.6% |
-| **The 3 weeks** | 11 | 762,765 | **1.08x** | **+14.0%** |
+| 2026-12-11 | 5 | 1,275,757 | 1.81x | +6.7% |
+| **The 3 weeks** | 14 | 767,696 | **1.09x** | **+10.1%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹77.57 | ₹161.81 | ₹62.03 | 52.1% | ₹71.38 | ₹95.75 | 693,750 |
+| ₹74.89 | ₹161.81 | ₹62.03 | 53.7% | ₹71.11 | ₹95.66 | 718,336 |
 
 ## The pattern: Flat base
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | low −15% | 2026-11-25 | ₹66.00 |
 | Pivot | 2026-11-05 | ₹77.45 |
 | Breakout | 2026-12-08 | ₹77.57 |
-| Last close | 2026-12-08 | ₹77.57 |
+| Last close | 2026-12-11 | ₹74.89 |
 
 ## The rules, one by one
 
@@ -49,9 +49,9 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 |---|---|---|---|
 | General · core | There should be a clear and definite price uptrend before the base begins. | the left peak is 52.1% under the year's high ₹161.81 (2026-04-28) — a lower high: the stock was not rising into the base | ❌ **fail** |
 | General · core | Look for at least a 30% increase in the prior uptrend. | up 24.9% from ₹62.03 (2026-10-26) to ₹77.45 (2026-11-05) | ❌ **fail** |
-| General | Constructive patterns have tight price areas — small variation from high to low of a week. | 1 tight week(s) of the last 6 (range ≤ 7.2%; the stock's usual weekly range 12.0%); ranges 13.2%, 8.8%, 6.7%, 7.3%, 7.3%, 11.9% | ❌ **fail** |
-| General | Look for volume dry-ups near the lows of a price pattern. | the quietest week near the low (2026-12-04) traded 74.0% of the base's average weekly volume | ✅ pass |
-| General | Big volume increases are valuable: on the buy side they signal accumulation — high volume with price advancing (weekly volume). | 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s) | ❌ **fail** |
+| General | Constructive patterns have tight price areas — small variation from high to low of a week. | 1 tight week(s) of the last 6 (range ≤ 7.2%; the stock's usual weekly range 12.0%); ranges 13.2%, 8.8%, 6.7%, 7.3%, 7.3%, 12.7% | ❌ **fail** |
+| General | Look for volume dry-ups near the lows of a price pattern. | the quietest week near the low (2026-12-04) traded 64.5% of the base's average weekly volume | ✅ pass |
+| General | Big volume increases are valuable: on the buy side they signal accumulation — high volume with price advancing (weekly volume). | 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-12-11); 0 such down week(s) | ✅ pass |
 | Flat base · core | It moves sideways for at least 5 or 6 weeks. | 22 sessions (4.4 weeks) from 2026-11-05 | ❌ **fail** |
 | Flat base · core | It does not correct more than 10% or 15%. | 14.8% from the base's high ₹77.45 to its low ₹66.00 (2026-11-25) | ✅ pass |
 | Flat base | … 10% is the tighter of the two. | 14.8% deep | ❌ **fail** |

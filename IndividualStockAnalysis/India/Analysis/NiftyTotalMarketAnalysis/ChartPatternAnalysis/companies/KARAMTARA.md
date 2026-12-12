@@ -1,20 +1,20 @@
 # KARAMTARA — KARAMTARA ENGINEERING L
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Double bottom: Breakout on 2026-12-03 over the pivot ₹395.80 on volume +7.0% vs normal; last close ₹387.45, -2.1% from the pivot.** Does not qualify — fails vs market, base length, breakout volume, rs in base.
+**Double bottom: Breakout on 2026-12-03 over the pivot ₹395.80 on volume +7.0% vs normal; last close ₹370.90, -6.3% from the pivot.** Does not qualify — fails vs market, base length, breakout volume, rs in base.
 
-**§11:** -2.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -6.3% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/KARAMTARA.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 552). Its size segment is the Nifty Microcap 250. Over the last year: the stock +10.1%, Nifty 500 +7.2%, Nifty Microcap 250 -2.7%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 552). Its size segment is the Nifty Microcap 250. Over the last year: the stock +5.4%, Nifty 500 +6.9%, Nifty Microcap 250 -3.2%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2026-09-17 (0.2 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.23x the average day of the 10 weeks before them — lighter — week by week 0.23x → 0.28x → 0.09x (mixed), while the price went +8.0%: **rising on lighter volume**.
+The last 3 weeks traded 0.20x the average day of the 10 weeks before them — lighter — week by week 0.23x → 0.28x → 0.08x (mixed), while the price went +3.4%: **rising on lighter volume**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (3,417,211 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 785,132 | 0.23x | +1.7% |
 | 2026-12-04 | 5 | 964,329 | 0.28x | +11.0% |
-| 2026-12-08 (in progress) | 2 | 316,686 | 0.09x | -4.3% |
-| **The 3 weeks** | 11 | 781,414 | **0.23x** | **+8.0%** |
+| 2026-12-11 | 5 | 284,345 | 0.08x | -8.4% |
+| **The 3 weeks** | 14 | 670,279 | **0.20x** | **+3.4%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹387.45 | ₹444.00 | ₹320.00 | 12.7% | ₹378.90 | — | 1,478,610 |
+| ₹370.90 | ₹444.00 | ₹320.00 | 16.5% | ₹377.25 | — | 1,391,435 |
 
 ## The pattern: Double bottom
 
@@ -41,7 +41,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd bottom +0.1% | 2026-11-26 | ₹339.10 |
 | Pivot | 2026-11-02 | ₹395.80 |
 | Breakout | 2026-12-03 | ₹416.05 |
-| Last close | 2026-12-08 | ₹387.45 |
+| Last close | 2026-12-11 | ₹370.90 |
 
 ## The rules, one by one
 

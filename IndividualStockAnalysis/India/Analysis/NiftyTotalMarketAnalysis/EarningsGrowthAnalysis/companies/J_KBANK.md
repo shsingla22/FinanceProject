@@ -18,7 +18,7 @@ A bank or finance company: its *revenue*, *financing profit* and *financing marg
 
 **Annual growth slowing — a red flag:** EPS +28.6% a year from Mar 2023 to Mar 2025, then +13.3% in Mar 2026 — half the earlier rate or less, and under 25%.
 
-**P/E 6.6** — the close of 2026-12-08 (₹141.90) ÷ the EPS of the four quarters to Sep 2026 (₹21.44); under the 25–50 at which most of the biggest winners began; a year ago 5.3. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **A lower P/E that the earnings explain:** the earnings are decelerating, as at the document's Gillette and Coca-Cola — "so low P/E was justified". **The lowest P/E of its industry** (19 companies with one; their median 13.6): buying the lowest P/E of a group is "another wrong use of P/E … the difference is because of a reason".
+**P/E 6.7** — the close of 2026-12-11 (₹143.89) ÷ the EPS of the four quarters to Sep 2026 (₹21.44); under the 25–50 at which most of the biggest winners began; a year ago 5.4. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **A lower P/E that the earnings explain:** the earnings are decelerating, as at the document's Gillette and Coca-Cola — "so low P/E was justified". **The lowest P/E of its industry** (19 companies with one; their median 13.6): buying the lowest P/E of a group is "another wrong use of P/E … the difference is because of a reason".
 
 ## Quarterly results
 

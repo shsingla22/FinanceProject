@@ -16,7 +16,7 @@ A bank or finance company: its *revenue*, *financing profit* and *financing marg
 
 **Annual growth against its earlier rate:** a loss in Mar 2025: no earlier growth rate to drop from.
 
-**P/E 7.9** — the close of 2026-12-08 (₹41.40) ÷ the EPS of the four quarters to Sep 2026 (₹5.25); under the 25–50 at which most of the biggest winners began. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **The lowest P/E of its industry** (5 companies with one; their median 8.7): buying the lowest P/E of a group is "another wrong use of P/E … the difference is because of a reason".
+**P/E 7.9** — the close of 2026-12-11 (₹41.25) ÷ the EPS of the four quarters to Sep 2026 (₹5.25); under the 25–50 at which most of the biggest winners began. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **The lowest P/E of its industry** (5 companies with one; their median 8.7): buying the lowest P/E of a group is "another wrong use of P/E … the difference is because of a reason".
 
 ## Quarterly results
 

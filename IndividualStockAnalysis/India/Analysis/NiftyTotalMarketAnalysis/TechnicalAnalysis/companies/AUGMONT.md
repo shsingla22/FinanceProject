@@ -1,6 +1,6 @@
 # AUGMONT — AUGMONT ENTERPRISES LTD
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2026-09-04 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2026-09-04 → 2026-12-11*
 
 **Chart:** no chart pattern formed or broke out in the last year.
 
@@ -8,7 +8,7 @@
 
 **Together:** no pattern in the last year; the latest quarter is not strong. Too little history to compare.
 
-**Rating: D 38** — earnings C 53, chart E 22 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+**Rating: D 39** — earnings C 53, chart E 24 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
 
 ![price, patterns and earnings on one time axis](../charts/AUGMONT.png)
 
@@ -36,18 +36,18 @@ Pass and fail above are the two skills' verdicts. The rating says how far the co
 | **Return on equity** (10%) — **100** | Return on equity | 51.0% (Mar 2026: profit ₹334 cr on average equity ₹654 cr) | 100 |
 | **Industry group** (5%) — **100** | Other strong companies in the industry | broad industry Non - Ferrous Metals: 5 other companies strong now — HINDCOPPER (+182.1%), HINDZINC (+142.1%), VAML (+117.8%), HINDALCO (+58.9%), NATIONALUM (+28.2%) | 100 |
 
-### Chart — E 22
+### Chart — E 24
 
 The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
 | **Pattern** (35%) — **0** | No pattern in the year | none formed or broke out | 0 |
-| **Price trend** (20%) — not rated | Against the 30-week average, and the 52-week high | too little history; 33.6% below the 52-week high | — |
+| **Price trend** (20%) — not rated | Against the 30-week average, and the 52-week high | too little history; 36.9% below the 52-week high | — |
 | **Relative strength** (25%) — not rated | The RS line against the Nifty 500 over 26 weeks | — | — |
 |  | The RS line against its 52-week high | — | — |
-| **Volume** (20%) — **61** | The last 3 weeks against the 10 before | 0.31x, the price +3.4%: rising on lighter volume | 40 |
-|  | Volume on up days against down days, 50 sessions | 2.41x | 100 |
+| **Volume** (20%) — **66** | The last 3 weeks against the 10 before | 0.28x, the price -1.7%: quiet — lighter volume with the price flat | 55 |
+|  | Volume on up days against down days, 50 sessions | 1.95x | 97 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 0 down | 50 |
 
 ## The connections
@@ -65,7 +65,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is too newly listed for a 30-week average, 33.6% below its 52-week high.
+**The price** is too newly listed for a 30-week average, 36.9% below its 52-week high.
 
 **The earnings**: the latest quarter is not strong (EPS +1.6% on sales -27.0%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: -15.3% → +1.6%.
 
@@ -73,17 +73,17 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 649). Its size segment is the Nifty Microcap 250. Over the last year: the stock +2.6%, Nifty 500 +3.6%, Nifty Microcap 250 -4.8%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 649). Its size segment is the Nifty Microcap 250. Over the last year: the stock -2.4%, Nifty 500 +3.3%, Nifty Microcap 250 -5.4%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2026-08-31 (0.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹932.15 | ₹1,404.60 | ₹806.05 | 33.6% | ₹1,038.10 | — |
+| ₹886.70 | ₹1,404.60 | ₹806.05 | 36.9% | ₹1,033.55 | — |
 
-**Volume.** The last 3 weeks traded 0.31x the average day of the 10 weeks before them — lighter — week by week 0.39x → 0.27x → 0.25x (falling), while the price went +3.4%: **rising on lighter volume**. Normal volume (the average of the last 50 sessions) is 574,981 shares a day. The last 10 sessions averaged 0.29x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 2.41x the volume of the down days (more on the way up). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out.
+**Volume.** The last 3 weeks traded 0.28x the average day of the 10 weeks before them — lighter — week by week 0.39x → 0.27x → 0.20x (falling), while the price went -1.7%: **quiet — lighter volume with the price flat**. Normal volume (the average of the last 50 sessions) is 518,063 shares a day. The last 10 sessions averaged 0.25x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.95x the volume of the down days (more on the way up). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹1,404.60 is 50.7% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 804,974 shares — 40% above today's normal volume of 574,981 (a major breakout: 200%+ above, 1,724,943+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹1,404.60 is 58.4% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 725,290 shares — 40% above today's normal volume of 518,063 (a major breakout: 200%+ above, 1,554,189+). The Nifty 500 is in an uptrend today.
 
 *The full pattern page: [ChartPatternAnalysis/companies/AUGMONT.md](../../ChartPatternAnalysis/companies/AUGMONT.md).*
 

@@ -1,20 +1,20 @@
 # HONAUT — Honeywell Automation India Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-06-18 over the pivot ₹37,150.00 on volume -51.2% vs normal; last close ₹29,250.00, -21.3% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules).** Does not qualify — fails clear uptrend, prior uptrend, second length, market new lows, breakout volume, consolidation, rs recovery.
+**Base on top of base: Breakout on 2026-06-18 over the pivot ₹37,150.00 on volume -51.2% vs normal; last close ₹28,895.00, -22.2% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules).** Does not qualify — fails clear uptrend, prior uptrend, second length, market new lows, breakout volume, consolidation, rs recovery.
 
-**§11:** -21.3% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -22.2% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/HONAUT.png)
 
-**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock -17.1%, Nifty 500 +2.0%, Nifty Smallcap 250 +8.8%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock -17.2%, Nifty 500 +1.6%, Nifty Smallcap 250 +9.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2003-07-18 (23.4 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.79x the average day of the 10 weeks before them — about the same — week by week 0.70x → 1.02x → 0.38x (mixed), while the price went -3.6%: **volume about the same as before**.
+The last 3 weeks traded 0.70x the average day of the 10 weeks before them — lighter — week by week 0.70x → 1.02x → 0.39x (mixed), while the price went -4.8%: **selling drying up — lighter volume as the price falls**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (4,669 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 3,292 | 0.70x | -3.9% |
 | 2026-12-04 | 5 | 4,742 | 1.02x | -0.2% |
-| 2026-12-08 (in progress) | 2 | 1,792 | 0.38x | +0.5% |
-| **The 3 weeks** | 11 | 3,678 | **0.79x** | **-3.6%** |
+| 2026-12-11 | 5 | 1,817 | 0.39x | -0.7% |
+| **The 3 weeks** | 14 | 3,283 | **0.70x** | **-4.8%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹29,250.00 | ₹41,495.00 | ₹26,220.00 | 29.5% | ₹30,468.50 | ₹34,564.50 | 4,525 |
+| ₹28,895.00 | ₹41,495.00 | ₹26,220.00 | 30.4% | ₹30,433.00 | ₹34,552.67 | 4,005 |
 
 ## The pattern: Base on top of base
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd base low | 2026-05-25 | ₹34,000.00 |
 | Pivot | 2026-06-17 | ₹37,150.00 |
 | Breakout | 2026-06-18 | ₹37,170.00 |
-| Last close | 2026-12-08 | ₹29,250.00 |
+| Last close | 2026-12-11 | ₹28,895.00 |
 
 ## The rules, one by one
 
@@ -75,7 +75,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Cup with handle | 2026-02-03 | Breakout on 2026-05-21 over the pivot ₹33,100.00 on volume +2507.2% vs normal; last close ₹29,250.00, -11.6% from the pivot | no | clear uptrend, prior uptrend, rounded, upper half, above 10wk, handle drop, rs recovery, rs outperform |
-| Flat base | 2026-04-20 | Breakout on 2026-05-21 over the pivot ₹33,100.00 on volume +2507.2% vs normal; last close ₹29,250.00, -11.6% from the pivot | no | clear uptrend, prior uptrend, flat length, flat depth, sideways, consolidation, rs recovery, rs outperform |
+| Cup with handle | 2026-02-03 | Breakout on 2026-05-21 over the pivot ₹33,100.00 on volume +2507.2% vs normal; last close ₹28,895.00, -12.7% from the pivot | no | clear uptrend, prior uptrend, rounded, upper half, above 10wk, handle drop, rs recovery, rs outperform |
+| Flat base | 2026-04-20 | Breakout on 2026-05-21 over the pivot ₹33,100.00 on volume +2507.2% vs normal; last close ₹28,895.00, -12.7% from the pivot | no | clear uptrend, prior uptrend, flat length, flat depth, sideways, consolidation, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

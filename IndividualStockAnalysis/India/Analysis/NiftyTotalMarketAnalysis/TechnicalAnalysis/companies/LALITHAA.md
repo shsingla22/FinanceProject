@@ -1,6 +1,6 @@
 # LALITHAA — LALITHAA JEWELLERY MART L
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2026-08-28 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2026-08-28 → 2026-12-11*
 
 **Chart:** no chart pattern formed or broke out in the last year.
 
@@ -8,7 +8,7 @@
 
 **Together:** no pattern in the last year; the latest quarter is not strong. Too little history to compare.
 
-**Rating: D 34** — earnings C 51, chart E 17 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+**Rating: D 35** — earnings C 51, chart E 19 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
 
 ![price, patterns and earnings on one time axis](../charts/LALITHAA.png)
 
@@ -36,18 +36,18 @@ Pass and fail above are the two skills' verdicts. The rating says how far the co
 | **Return on equity** (10%) — **94** | Return on equity | 40.1% (Mar 2026: profit ₹1,009 cr on average equity ₹2,514 cr) | 94 |
 | **Industry group** (5%) — **100** | Other strong companies in the industry | industry Gems, Jewellery And Watches: 8 other companies strong now — SKYGOLD (+90.8%), SENCO (+77.5%), KDDL (+75.1%), SHRINGARMS (+72.6%), KALYANKJIL (+64.3%) | 100 |
 
-### Chart — E 17
+### Chart — E 19
 
 The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
 | **Pattern** (35%) — **0** | No pattern in the year | none formed or broke out | 0 |
-| **Price trend** (20%) — not rated | Against the 30-week average, and the 52-week high | too little history; 23.7% below the 52-week high | — |
+| **Price trend** (20%) — not rated | Against the 30-week average, and the 52-week high | too little history; 27.9% below the 52-week high | — |
 | **Relative strength** (25%) — not rated | The RS line against the Nifty 500 over 26 weeks | — | — |
 |  | The RS line against its 52-week high | — | — |
-| **Volume** (20%) — **47** | The last 3 weeks against the 10 before | 0.62x, the price -0.2%: quiet — lighter volume with the price flat | 55 |
-|  | Volume on up days against down days, 50 sessions | 0.82x | 32 |
+| **Volume** (20%) — **53** | The last 3 weeks against the 10 before | 0.55x, the price -5.7%: selling drying up — lighter volume as the price falls | 65 |
+|  | Volume on up days against down days, 50 sessions | 0.91x | 41 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 0 down | 50 |
 
 ## The connections
@@ -58,14 +58,14 @@ Each quarter's results on the first session that could trade on them (published 
 
 | Quarter | Announced | EPS vs a year earlier | Sales | That session, vs the market | Volume vs normal | Month before | Month after | Quarter after | Where the price was |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Jun 2026 | 2026-09-11 17:59 | -21.7% | +26.0% | -3.3% | — | — | +14.9% | — | — |
-| Sep 2026 | 2026-11-11 20:52 | -6.6% | +7.5% | -1.0% | 0.6x | -5.3% | — | — | — |
+| Jun 2026 | 2026-09-11 17:59 | -21.7% | +26.0% | -3.3% | — | — | +14.9% | -14.9% | — |
+| Sep 2026 | 2026-11-11 20:52 | -6.6% | +7.5% | -1.0% | 0.6x | -5.3% | -20.3% | — | — |
 
 **Next results:** Dec 2026, expected about 2027-02-27 — 58 days after the quarter's end, the company's own usual gap (2 quarters on file).
 
 ### The price trend and the earnings trend
 
-**The price** is too newly listed for a 30-week average, 23.7% below its 52-week high.
+**The price** is too newly listed for a 30-week average, 27.9% below its 52-week high.
 
 **The earnings**: the latest quarter is not strong (EPS -6.6% on sales +7.5%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: -21.7% → -6.6%.
 
@@ -73,17 +73,17 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 366). Its size segment is the Nifty Smallcap 250. Over the last year: the stock +27.2%, Nifty 500 +3.3%, Nifty Smallcap 250 -1.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 366). Its size segment is the Nifty Smallcap 250. Over the last year: the stock +20.3%, Nifty 500 +3.0%, Nifty Smallcap 250 -1.6%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2026-08-24 (0.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹315.90 | ₹414.10 | ₹240.35 | 23.7% | ₹341.76 | — |
+| ₹298.75 | ₹414.10 | ₹240.35 | 27.9% | ₹340.05 | — |
 
-**Volume.** The last 3 weeks traded 0.62x the average day of the 10 weeks before them — lighter — week by week 0.64x → 0.57x → 0.71x (mixed), while the price went -0.2%: **quiet — lighter volume with the price flat**. Normal volume (the average of the last 50 sessions) is 3,773,604 shares a day. The last 10 sessions averaged 0.63x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 0.82x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out.
+**Volume.** The last 3 weeks traded 0.55x the average day of the 10 weeks before them — lighter — week by week 0.64x → 0.57x → 0.47x (falling), while the price went -5.7%: **selling drying up — lighter volume as the price falls**. Normal volume (the average of the last 50 sessions) is 3,302,952 shares a day. The last 10 sessions averaged 0.53x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 0.91x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹414.10 is 31.1% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 5,283,046 shares — 40% above today's normal volume of 3,773,604 (a major breakout: 200%+ above, 11,320,812+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹414.10 is 38.6% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 4,624,134 shares — 40% above today's normal volume of 3,302,952 (a major breakout: 200%+ above, 9,908,856+). The Nifty 500 is in an uptrend today.
 
 *The full pattern page: [ChartPatternAnalysis/companies/LALITHAA.md](../../ChartPatternAnalysis/companies/LALITHAA.md).*
 

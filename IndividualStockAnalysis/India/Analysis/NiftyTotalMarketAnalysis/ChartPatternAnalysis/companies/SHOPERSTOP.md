@@ -1,20 +1,20 @@
 # SHOPERSTOP — SHOPPERS STOP LIMITED
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Cup with handle: Breakout on 2026-07-15 over the pivot ₹390.00 on volume +46.8% vs normal; last close ₹382.75, -1.9% from the pivot.** Does not qualify — fails clear uptrend, vs market, upper half, above 10wk, rs recovery.
+**Cup with handle: Breakout on 2026-07-15 over the pivot ₹390.00 on volume +46.8% vs normal; last close ₹404.85, +3.8% from the pivot.** Does not qualify — fails clear uptrend, vs market, upper half, above 10wk, rs recovery.
 
-**§11:** -1.9% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +3.8% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/SHOPERSTOP.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 870). It ranks 870 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -8.2%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 870). It ranks 870 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +0.3%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2005-05-23 (21.5 years ago).
+**Listed on NSE** on 2005-05-23 (21.6 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.22x the average day of the 10 weeks before them — lighter — week by week 0.03x → 0.05x → 1.00x (rising), while the price went +0.7%: **quiet — lighter volume with the price flat**.
+The last 3 weeks traded 0.23x the average day of the 10 weeks before them — lighter — week by week 0.03x → 0.05x → 0.58x (rising), while the price went +6.5%: **rising on lighter volume**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (762,655 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 26,572 | 0.03x | -1.0% |
 | 2026-12-04 | 5 | 36,227 | 0.05x | +1.7% |
-| 2026-12-08 (in progress) | 2 | 761,130 | 1.00x | +0.0% |
-| **The 3 weeks** | 11 | 164,517 | **0.22x** | **+0.7%** |
+| 2026-12-11 | 5 | 441,197 | 0.58x | +5.8% |
+| **The 3 weeks** | 14 | 178,101 | **0.23x** | **+6.5%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹382.75 | ₹456.05 | ₹275.95 | 16.1% | ₹369.73 | ₹378.10 | 673,080 |
+| ₹404.85 | ₹456.05 | ₹275.95 | 11.2% | ₹371.94 | ₹378.84 | 607,867 |
 
 ## The pattern: Cup with handle
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | cup low −35% ₹275.95 | 2026-03-02 | ₹275.95 |
 | Pivot | 2026-06-15 | ₹390.00 |
 | Breakout | 2026-07-15 | ₹393.45 |
-| Last close | 2026-12-08 | ₹382.75 |
+| Last close | 2026-12-11 | ₹404.85 |
 
 ## The rules, one by one
 
@@ -81,8 +81,8 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Base on top of base | 2026-06-12 | Breakout on 2026-07-15 over the pivot ₹390.00 on volume +46.8% vs normal; last close ₹382.75, -1.9% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, market new lows, rs recovery |
-| Flat base | 2026-05-07 | Breakout on 2026-06-12 over the pivot ₹373.75 on volume -45.0% vs normal; last close ₹382.75, +2.4% from the pivot | no | clear uptrend, flat depth, breakout volume, rs recovery, rs outperform |
-| Cup with handle | 2026-05-07 | Breakout on 2026-05-27 over the pivot ₹345.30 on volume -5.3% vs normal; last close ₹382.75, +10.8% from the pivot | no | clear uptrend, vs market, rounded, base length, shakeout, upper half, no wedge, breakout volume, consolidation, rs in base, rs recovery, rs outperform |
+| Base on top of base | 2026-06-12 | Breakout on 2026-07-15 over the pivot ₹390.00 on volume +46.8% vs normal; last close ₹404.85, +3.8% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, market new lows, rs recovery |
+| Flat base | 2026-05-07 | Breakout on 2026-06-12 over the pivot ₹373.75 on volume -45.0% vs normal; last close ₹404.85, +8.3% from the pivot | no | clear uptrend, flat depth, breakout volume, rs recovery, rs outperform |
+| Cup with handle | 2026-05-07 | Breakout on 2026-05-27 over the pivot ₹345.30 on volume -5.3% vs normal; last close ₹404.85, +17.2% from the pivot | no | clear uptrend, vs market, rounded, base length, shakeout, upper half, no wedge, breakout volume, consolidation, rs in base, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

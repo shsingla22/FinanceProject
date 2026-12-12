@@ -1,6 +1,6 @@
 # STEAMHOUSE — STEAMHOUSE INDIA LIMITED
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2026-09-18 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2026-09-18 → 2026-12-11*
 
 **Chart:** no chart pattern formed or broke out in the last year.
 
@@ -8,7 +8,7 @@
 
 **Together:** no pattern in the last year; the latest quarter is not strong. Too little history to compare.
 
-**Rating: C 48** — earnings B+ 72, chart E 24 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+**Rating: C 49** — earnings B+ 72, chart D 26 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
 
 ![price, patterns and earnings on one time axis](../charts/STEAMHOUSE.png)
 
@@ -36,18 +36,18 @@ Pass and fail above are the two skills' verdicts. The rating says how far the co
 | **Return on equity** (10%) — **85** | Return on equity | 25.3% (Mar 2026: profit ₹39 cr on average equity ₹152 cr) | 85 |
 | **Industry group** (5%) — **0** | Other strong companies in the industry | industry Industrial Gases: 0 other companies strong now | 0 |
 
-### Chart — E 24
+### Chart — D 26
 
 The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
 | **Pattern** (35%) — **0** | No pattern in the year | none formed or broke out | 0 |
-| **Price trend** (20%) — not rated | Against the 30-week average, and the 52-week high | too little history; 12.9% below the 52-week high | — |
+| **Price trend** (20%) — not rated | Against the 30-week average, and the 52-week high | too little history; 16.8% below the 52-week high | — |
 | **Relative strength** (25%) — not rated | The RS line against the Nifty 500 over 26 weeks | — | — |
 |  | The RS line against its 52-week high | — | — |
-| **Volume** (20%) — **65** | The last 3 weeks against the 10 before | 0.29x, the price +0.6%: quiet — lighter volume with the price flat | 55 |
-|  | Volume on up days against down days, 50 sessions | 1.86x | 93 |
+| **Volume** (20%) — **71** | The last 3 weeks against the 10 before | 0.26x, the price -3.8%: selling drying up — lighter volume as the price falls | 65 |
+|  | Volume on up days against down days, 50 sessions | 2.06x | 100 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 0 down | 50 |
 
 ## The connections
@@ -65,7 +65,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is too newly listed for a 30-week average, 12.9% below its 52-week high.
+**The price** is too newly listed for a 30-week average, 16.8% below its 52-week high.
 
 **The earnings**: the latest quarter is not strong (EPS +133.3% on sales +2.4%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: +79.5% → +133.3%.
 
@@ -73,17 +73,17 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,011). It ranks 1,011 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +57.9%, Nifty 500 +7.2%, Nifty Microcap 250 -2.7%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,011). It ranks 1,011 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +51.0%, Nifty 500 +6.9%, Nifty Microcap 250 -3.2%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2026-09-17 (0.2 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹161.93 | ₹186.00 | ₹91.60 | 12.9% | ₹147.84 | — |
+| ₹154.83 | ₹186.00 | ₹91.60 | 16.8% | ₹147.13 | — |
 
-**Volume.** The last 3 weeks traded 0.29x the average day of the 10 weeks before them — lighter — week by week 0.21x → 0.41x → 0.14x (mixed), while the price went +0.6%: **quiet — lighter volume with the price flat**. Normal volume (the average of the last 50 sessions) is 4,027,686 shares a day. Over those 50 sessions the up days traded 1.86x the volume of the down days (more on the way up). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out.
+**Volume.** The last 3 weeks traded 0.26x the average day of the 10 weeks before them — lighter — week by week 0.21x → 0.41x → 0.13x (mixed), while the price went -3.8%: **selling drying up — lighter volume as the price falls**. Normal volume (the average of the last 50 sessions) is 3,741,533 shares a day. Over those 50 sessions the up days traded 2.06x the volume of the down days (more on the way up). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹186.00 is 14.9% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 5,638,762 shares — 40% above today's normal volume of 4,027,686 (a major breakout: 200%+ above, 12,083,058+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹186.00 is 20.1% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 5,238,146 shares — 40% above today's normal volume of 3,741,533 (a major breakout: 200%+ above, 11,224,599+). The Nifty 500 is in an uptrend today.
 
 *The full pattern page: [ChartPatternAnalysis/companies/STEAMHOUSE.md](../../ChartPatternAnalysis/companies/STEAMHOUSE.md).*
 

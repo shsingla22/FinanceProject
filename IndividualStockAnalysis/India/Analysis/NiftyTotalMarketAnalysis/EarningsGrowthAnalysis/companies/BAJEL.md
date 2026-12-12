@@ -16,7 +16,7 @@
 
 **Annual growth against its earlier rate:** only 3 consecutive year(s) of EPS on file.
 
-**P/E 60.6** — the close of 2026-12-08 (₹146.62) ÷ the EPS of the four quarters to Sep 2026 (₹2.42); in the range the winners' P/Es expanded to; a year ago 125.6. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **A lower P/E that the earnings explain:** the earnings are decelerating, as at the document's Gillette and Coca-Cola — "so low P/E was justified".
+**P/E 60.4** — the close of 2026-12-11 (₹146.22) ÷ the EPS of the four quarters to Sep 2026 (₹2.42); in the range the winners' P/Es expanded to; a year ago 122.0. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **A lower P/E that the earnings explain:** the earnings are decelerating, as at the document's Gillette and Coca-Cola — "so low P/E was justified".
 
 ## Quarterly results
 

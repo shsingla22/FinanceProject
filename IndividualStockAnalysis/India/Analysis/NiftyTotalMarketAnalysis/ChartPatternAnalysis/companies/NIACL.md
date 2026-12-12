@@ -1,20 +1,20 @@
 # NIACL — The New India Assurance Company Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-09-04 over the pivot ₹203.82 on volume +1949.3% vs normal; last close ₹148.49, -27.1% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, flat length.
+**Flat base: Breakout on 2026-09-04 over the pivot ₹203.82 on volume +1949.3% vs normal; last close ₹145.87, -28.4% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, flat length.
 
-**§11:** -27.2% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -28.4% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/NIACL.png)
 
-**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock -11.4%, Nifty 500 +2.0%, Nifty Smallcap 250 +8.8%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock -8.5%, Nifty 500 +1.6%, Nifty Smallcap 250 +9.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2017-11-13 (9.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.13x the average day of the 10 weeks before them — lighter — week by week 0.12x → 0.08x → 0.31x (mixed), while the price went -2.7%: **selling drying up — lighter volume as the price falls**.
+The last 3 weeks traded 0.12x the average day of the 10 weeks before them — lighter — week by week 0.12x → 0.08x → 0.16x (mixed), while the price went -4.4%: **selling drying up — lighter volume as the price falls**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (5,220,006 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 602,676 | 0.12x | -2.4% |
 | 2026-12-04 | 5 | 412,175 | 0.08x | -2.2% |
-| 2026-12-08 (in progress) | 2 | 1,609,316 | 0.31x | +1.9% |
-| **The 3 weeks** | 11 | 699,111 | **0.13x** | **-2.7%** |
+| 2026-12-11 | 5 | 838,469 | 0.16x | +0.1% |
+| **The 3 weeks** | 14 | 618,852 | **0.12x** | **-4.4%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹148.49 | ₹242.60 | ₹116.97 | 38.8% | ₹157.36 | ₹171.92 | 3,760,176 |
+| ₹145.87 | ₹242.60 | ₹116.97 | 39.9% | ₹157.09 | ₹171.84 | 3,613,532 |
 
 ## The pattern: Flat base
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | base high ₹203.82 | 2026-09-03 | ₹203.82 |
 | Pivot | 2026-09-03 | ₹203.82 |
 | Breakout | 2026-09-04 | ₹229.91 |
-| Last close | 2026-12-08 | ₹148.49 |
+| Last close | 2026-12-11 | ₹145.87 |
 
 ## The rules, one by one
 
@@ -73,7 +73,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Base on top of base | 2026-06-22 | Breakout on 2026-09-04 over the pivot ₹218.00 on volume +1949.3% vs normal; last close ₹148.49, -31.9% from the pivot — since fallen below the base's last low | no | clear uptrend, on top, market new lows |
-| Flat base | 2026-04-15 | Breakout on 2026-06-19 over the pivot ₹188.50 on volume +2078.5% vs normal; last close ₹148.49, -21.2% from the pivot | no | clear uptrend, flat depth, three bottoms, rs recovery |
+| Base on top of base | 2026-06-22 | Breakout on 2026-09-04 over the pivot ₹218.00 on volume +1949.3% vs normal; last close ₹145.87, -33.1% from the pivot — since fallen below the base's last low | no | clear uptrend, on top, market new lows |
+| Flat base | 2026-04-15 | Breakout on 2026-06-19 over the pivot ₹188.50 on volume +2078.5% vs normal; last close ₹145.87, -22.6% from the pivot | no | clear uptrend, flat depth, three bottoms, rs recovery |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

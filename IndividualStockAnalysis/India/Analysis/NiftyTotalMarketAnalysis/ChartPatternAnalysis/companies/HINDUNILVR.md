@@ -1,20 +1,20 @@
 # HINDUNILVR — Hindustan Unilever Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Cup with handle: Breakout on 2026-11-19 over the pivot ₹2,027.00 on volume +94.7% vs normal; last close ₹2,253.30, +11.2% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend, rounded, shakeout, upper half, no wedge, rs in base, rs recovery, rs outperform.
+**Cup with handle: Breakout on 2026-11-19 over the pivot ₹2,027.00 on volume +94.7% vs normal; last close ₹2,198.80, +8.5% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend, rounded, shakeout, upper half, no wedge, rs in base, rs recovery, rs outperform.
 
-**§11:** +11.2% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +8.5% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/HINDUNILVR.png)
 
-**The market around it.** Its size segment is the Nifty 100. Over the last year: the stock -7.6%, Nifty 500 +2.0%, Nifty 100 +0.8%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty 100. Over the last year: the stock -6.0%, Nifty 500 +1.6%, Nifty 100 +0.4%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 1995-07-06 (31.4 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 2.09x the average day of the 10 weeks before them — heavier — week by week 1.94x → 2.00x → 2.64x (rising), while the price went +9.8%: **buying — heavier volume as the price rises**.
+The last 3 weeks traded 2.00x the average day of the 10 weeks before them — heavier — week by week 1.94x → 2.00x → 2.06x (rising), while the price went +7.1%: **buying — heavier volume as the price rises**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,581,051 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 3,070,350 | 1.94x | +3.2% |
 | 2026-12-04 | 5 | 3,157,718 | 2.00x | +4.2% |
-| 2026-12-08 (in progress) | 2 | 4,171,959 | 2.64x | +2.1% |
-| **The 3 weeks** | 11 | 3,310,355 | **2.09x** | **+9.8%** |
+| 2026-12-11 | 5 | 3,255,125 | 2.06x | -0.4% |
+| **The 3 weeks** | 14 | 3,167,544 | **2.00x** | **+7.1%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹2,253.30 | ₹2,479.60 | ₹1,758.20 | 9.1% | ₹2,004.97 | ₹2,053.92 | 2,001,061 |
+| ₹2,198.80 | ₹2,479.60 | ₹1,758.20 | 11.3% | ₹1,999.52 | ₹2,052.10 | 2,063,485 |
 
 ## The pattern: Cup with handle
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | cup low −21% ₹1,758.20 | 2026-10-27 | ₹1,758.20 |
 | Pivot | 2026-11-11 | ₹2,027.00 |
 | Breakout | 2026-11-19 | ₹2,074.20 |
-| Last close | 2026-12-08 | ₹2,253.30 |
+| Last close | 2026-12-11 | ₹2,198.80 |
 
 ## The rules, one by one
 
@@ -81,6 +81,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2025-10-23 | Breakout on 2026-02-10 over the pivot ₹2,447.45 on volume -49.1% vs normal; last close ₹2,253.30, -7.9% from the pivot | no | prior uptrend, vs market, second bottom, breakout volume, rs recovery, rs outperform |
+| Double bottom | 2025-10-23 | Breakout on 2026-02-10 over the pivot ₹2,447.45 on volume -49.1% vs normal; last close ₹2,198.80, -10.2% from the pivot | no | prior uptrend, vs market, second bottom, breakout volume, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

@@ -1,20 +1,20 @@
 # ADFFOODS — ADF FOODS LIMITED
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Cup with handle: Breakout on 2026-10-01 over the pivot ₹276.00 on volume +78.0% vs normal; last close ₹226.55, -17.9% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, vs market, rounded, base length, shakeout, upper half, above 10wk, no wedge.
+**Cup with handle: Breakout on 2026-10-01 over the pivot ₹276.00 on volume +78.0% vs normal; last close ₹221.47, -19.8% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, vs market, rounded, base length, shakeout, upper half, above 10wk, no wedge.
 
-**§11:** -17.9% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -19.8% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/ADFFOODS.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,019). It ranks 1,019 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +9.6%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,019). It ranks 1,019 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +9.9%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2010-09-15 (16.2 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 2.52x the average day of the 10 weeks before them — heavier — week by week 5.05x → 1.38x → 0.31x (falling), while the price went +3.8%: **buying — heavier volume as the price rises**.
+The last 3 weeks traded 2.06x the average day of the 10 weeks before them — heavier — week by week 5.05x → 1.38x → 0.34x (falling), while the price went +1.5%: **heavier volume with the price flat**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (108,000 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 545,024 | 5.05x | +2.3% |
 | 2026-12-04 | 5 | 148,889 | 1.38x | +1.4% |
-| 2026-12-08 (in progress) | 2 | 33,710 | 0.31x | +0.1% |
-| **The 3 weeks** | 11 | 271,996 | **2.52x** | **+3.8%** |
+| 2026-12-11 | 5 | 36,726 | 0.34x | -2.2% |
+| **The 3 weeks** | 14 | 222,012 | **2.06x** | **+1.5%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹226.55 | ₹346.95 | ₹153.10 | 34.7% | ₹241.09 | ₹268.72 | 144,472 |
+| ₹221.47 | ₹346.95 | ₹153.10 | 36.2% | ₹240.58 | ₹268.55 | 143,531 |
 
 ## The pattern: Cup with handle
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | cup low −13% ₹248.80 | 2026-09-16 | ₹248.80 |
 | Pivot | 2026-09-17 | ₹276.00 |
 | Breakout | 2026-10-01 | ₹281.40 |
-| Last close | 2026-12-08 | ₹226.55 |
+| Last close | 2026-12-11 | ₹221.47 |
 
 ## The rules, one by one
 
@@ -81,7 +81,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2026-08-26 | Breakout on 2026-10-01 over the pivot ₹276.00 on volume +78.0% vs normal; last close ₹226.55, -17.9% from the pivot — since fallen below the base's last low | no | clear uptrend, vs market, base length, second bottom, shakeout, upper half, above 10wk, no wedge |
-| Cup with handle | 2026-05-14 | Breakout on 2026-06-03 over the pivot ₹290.00 on volume +189.9% vs normal; last close ₹226.55, -21.9% from the pivot — since fallen below the base's last low | no | clear uptrend, vs market, rounded, base length, upper half, consolidation |
+| Double bottom | 2026-08-26 | Breakout on 2026-10-01 over the pivot ₹276.00 on volume +78.0% vs normal; last close ₹221.47, -19.8% from the pivot — since fallen below the base's last low | no | clear uptrend, vs market, base length, second bottom, shakeout, upper half, above 10wk, no wedge |
+| Cup with handle | 2026-05-14 | Breakout on 2026-06-03 over the pivot ₹290.00 on volume +189.9% vs normal; last close ₹221.47, -23.6% from the pivot — since fallen below the base's last low | no | clear uptrend, vs market, rounded, base length, upper half, consolidation |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

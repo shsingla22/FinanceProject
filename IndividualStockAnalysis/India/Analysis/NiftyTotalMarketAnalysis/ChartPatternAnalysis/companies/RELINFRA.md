@@ -1,20 +1,20 @@
 # RELINFRA — RELIANCE INFRASTRUCTU LTD
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Cup with handle: Breakout on 2026-12-04 over the pivot ₹60.13 on volume +197.6% vs normal; last close ₹68.28, +13.6% from the pivot.** Does not qualify — fails clear uptrend, vs market, rounded, base length, upper half, above 10wk, no wedge, handle drop, rs recovery, rs outperform.
+**Cup with handle: Breakout on 2026-12-04 over the pivot ₹60.13 on volume +197.6% vs normal; last close ₹64.28, +6.9% from the pivot.** Does not qualify — fails clear uptrend, vs market, rounded, base length, upper half, above 10wk, no wedge, handle drop, rs recovery, rs outperform.
 
-**§11:** +13.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +6.9% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/RELINFRA.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,206). It ranks 1,206 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -76.9%, Nifty 500 +7.2%, Nifty Microcap 250 +8.2%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,206). It ranks 1,206 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -76.6%, Nifty 500 +7.0%, Nifty Microcap 250 +8.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 1995-02-08 (31.8 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.18x the average day of the 10 weeks before them — about the same — week by week 0.13x → 1.24x → 3.13x (rising), while the price went +20.6%: **volume about the same as before**.
+The last 3 weeks traded 0.96x the average day of the 10 weeks before them — about the same — week by week 0.13x → 1.24x → 1.34x (rising), while the price went +13.5%: **volume about the same as before**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (427,549 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 57,657 | 0.13x | -7.7% |
 | 2026-12-04 | 5 | 529,972 | 1.24x | +19.1% |
-| 2026-12-08 (in progress) | 2 | 1,337,094 | 3.13x | +9.7% |
-| **The 3 weeks** | 11 | 504,971 | **1.18x** | **+20.6%** |
+| 2026-12-11 | 5 | 571,008 | 1.34x | +3.3% |
+| **The 3 weeks** | 14 | 409,681 | **0.96x** | **+13.5%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹68.28 | ₹303.00 | ₹42.56 | 77.5% | ₹55.69 | ₹62.27 | 478,157 |
+| ₹64.28 | ₹303.00 | ₹42.56 | 78.8% | ₹55.29 | ₹62.14 | 472,429 |
 
 ## The pattern: Cup with handle
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | cup low −23% ₹45.64 | 2026-11-02 | ₹45.64 |
 | Pivot | 2026-11-19 | ₹60.13 |
 | Breakout | 2026-12-04 | ₹62.24 |
-| Last close | 2026-12-08 | ₹68.28 |
+| Last close | 2026-12-11 | ₹64.28 |
 
 ## The rules, one by one
 

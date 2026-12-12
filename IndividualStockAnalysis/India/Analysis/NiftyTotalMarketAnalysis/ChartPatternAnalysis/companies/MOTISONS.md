@@ -1,20 +1,20 @@
 # MOTISONS — MOTISONS JEWELLERS LTD
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Double bottom: Breakout on 2026-09-17 over the pivot ₹17.50 on volume +406.6% vs normal; last close ₹12.86, -26.5% from the pivot.** Does not qualify — fails clear uptrend, vs market, base length, second bottom, consolidation.
+**Double bottom: Breakout on 2026-09-17 over the pivot ₹17.50 on volume +406.6% vs normal; last close ₹12.34, -29.5% from the pivot.** Does not qualify — fails clear uptrend, vs market, base length, second bottom, consolidation.
 
-**§11:** -26.5% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -29.5% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/MOTISONS.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,172). It ranks 1,172 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -23.6%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,172). It ranks 1,172 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -25.0%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2023-12-26 (3.0 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.15x the average day of the 10 weeks before them — lighter — week by week 0.27x → 0.08x → 0.10x (mixed), while the price went -0.9%: **quiet — lighter volume with the price flat**.
+The last 3 weeks traded 0.13x the average day of the 10 weeks before them — lighter — week by week 0.27x → 0.08x → 0.08x (falling), while the price went -4.9%: **selling drying up — lighter volume as the price falls**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (43,006,247 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 11,506,844 | 0.27x | -0.2% |
 | 2026-12-04 | 5 | 3,468,634 | 0.08x | -1.0% |
-| 2026-12-08 (in progress) | 2 | 4,425,200 | 0.10x | +0.3% |
-| **The 3 weeks** | 11 | 6,565,541 | **0.15x** | **-0.9%** |
+| 2026-12-11 | 5 | 3,280,588 | 0.08x | -3.7% |
+| **The 3 weeks** | 14 | 5,698,106 | **0.13x** | **-4.9%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹12.86 | ₹19.78 | ₹10.62 | 35.0% | ₹14.52 | ₹14.83 | 24,111,564 |
+| ₹12.34 | ₹19.78 | ₹10.62 | 37.6% | ₹14.47 | ₹14.82 | 20,039,102 |
 
 ## The pattern: Double bottom
 
@@ -41,7 +41,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd bottom -4.1% | 2026-09-16 | ₹15.02 |
 | Pivot | 2026-09-04 | ₹17.50 |
 | Breakout | 2026-09-17 | ₹17.94 |
-| Last close | 2026-12-08 | ₹12.86 |
+| Last close | 2026-12-11 | ₹12.34 |
 
 ## The rules, one by one
 
@@ -76,9 +76,9 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Base on top of base | 2026-08-14 | Breakout on 2026-09-17 over the pivot ₹17.70 on volume +406.6% vs normal; last close ₹12.86, -27.3% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules) | no | clear uptrend |
-| Cup with handle | 2026-02-13 | Breakout on 2026-08-14 over the pivot ₹16.34 on volume +927.0% vs normal; last close ₹12.86, -21.3% from the pivot — since fallen below the base's last low | no | clear uptrend, vs market, rounded, handle length, upper half, above 10wk, handle drop |
-| Double bottom | 2026-06-16 | Breakout on 2026-08-14 over the pivot ₹15.08 on volume +927.0% vs normal; last close ₹12.86, -14.7% from the pivot — since fallen below the base's last low (another base of the same kind, from 2025-09-17, broke out the same day) | no | clear uptrend, vs market, base length, upper half, above 10wk, rs in base |
-| Flat base | 2026-06-16 | Breakout on 2026-08-14 over the pivot ₹16.34 on volume +927.0% vs normal; last close ₹12.86, -21.3% from the pivot — since fallen below the base's last low | no | clear uptrend, flat depth, rs in base |
+| Base on top of base | 2026-08-14 | Breakout on 2026-09-17 over the pivot ₹17.70 on volume +406.6% vs normal; last close ₹12.34, -30.3% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules) | no | clear uptrend |
+| Cup with handle | 2026-02-13 | Breakout on 2026-08-14 over the pivot ₹16.34 on volume +927.0% vs normal; last close ₹12.34, -24.5% from the pivot — since fallen below the base's last low | no | clear uptrend, vs market, rounded, handle length, upper half, above 10wk, handle drop |
+| Double bottom | 2026-06-16 | Breakout on 2026-08-14 over the pivot ₹15.08 on volume +927.0% vs normal; last close ₹12.34, -18.2% from the pivot — since fallen below the base's last low (another base of the same kind, from 2025-09-17, broke out the same day) | no | clear uptrend, vs market, base length, upper half, above 10wk, rs in base |
+| Flat base | 2026-06-16 | Breakout on 2026-08-14 over the pivot ₹16.34 on volume +927.0% vs normal; last close ₹12.34, -24.5% from the pivot — since fallen below the base's last low | no | clear uptrend, flat depth, rs in base |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

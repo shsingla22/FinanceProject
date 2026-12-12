@@ -1,20 +1,20 @@
 # MAZDOCK — Mazagoan Dock Shipbuilders Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Double bottom: Breakout on 2026-08-26 over the pivot ₹2,597.00 on volume +105.1% vs normal; last close ₹1,948.00, -25.0% from the pivot.** Does not qualify — fails clear uptrend, vs market.
+**Double bottom: Breakout on 2026-08-26 over the pivot ₹2,597.00 on volume +105.1% vs normal; last close ₹1,918.00, -26.1% from the pivot.** Does not qualify — fails clear uptrend, vs market.
 
-**§11:** -25.0% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -26.2% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/MAZDOCK.png)
 
-**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -26.5%, Nifty 500 +2.0%, Nifty Midcap 150 +2.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -26.7%, Nifty 500 +1.6%, Nifty Midcap 150 +2.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2020-10-12 (6.2 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.27x the average day of the 10 weeks before them — heavier — week by week 1.21x → 1.38x → 1.11x (mixed), while the price went +5.8%: **buying — heavier volume as the price rises**.
+The last 3 weeks traded 1.29x the average day of the 10 weeks before them — heavier — week by week 1.21x → 1.38x → 1.26x (mixed), while the price went +4.2%: **buying — heavier volume as the price rises**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (877,964 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 1,064,127 | 1.21x | +2.6% |
 | 2026-12-04 | 5 | 1,215,778 | 1.38x | +2.4% |
-| 2026-12-08 (in progress) | 2 | 973,774 | 1.11x | +0.7% |
-| **The 3 weeks** | 11 | 1,116,632 | **1.27x** | **+5.8%** |
+| 2026-12-11 | 5 | 1,105,728 | 1.26x | -0.9% |
+| **The 3 weeks** | 14 | 1,133,146 | **1.29x** | **+4.2%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹1,948.00 | ₹2,810.00 | ₹1,687.50 | 30.7% | ₹1,903.08 | ₹2,244.08 | 943,136 |
+| ₹1,918.00 | ₹2,810.00 | ₹1,687.50 | 31.7% | ₹1,900.08 | ₹2,243.08 | 974,076 |
 
 ## The pattern: Double bottom
 
@@ -41,7 +41,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd bottom -1.9% | 2026-07-30 | ₹2,270.10 |
 | Pivot | 2026-07-03 | ₹2,597.00 |
 | Breakout | 2026-08-26 | ₹2,625.00 |
-| Last close | 2026-12-08 | ₹1,948.00 |
+| Last close | 2026-12-11 | ₹1,918.00 |
 
 ## The rules, one by one
 
@@ -76,7 +76,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2025-11-20 | Breakout on 2026-04-21 over the pivot ₹2,635.90 on volume +3.3% vs normal; last close ₹1,948.00, -26.1% from the pivot | no | clear uptrend, vs market, breakout volume, rs recovery, rs outperform |
-| Double bottom | 2026-02-01 | Breakout on 2026-04-16 over the pivot ₹2,560.00 on volume -9.1% vs normal; last close ₹1,948.00, -23.9% from the pivot | no | clear uptrend, base length, breakout volume, rs recovery, rs outperform |
+| Double bottom | 2025-11-20 | Breakout on 2026-04-21 over the pivot ₹2,635.90 on volume +3.3% vs normal; last close ₹1,918.00, -27.2% from the pivot | no | clear uptrend, vs market, breakout volume, rs recovery, rs outperform |
+| Double bottom | 2026-02-01 | Breakout on 2026-04-16 over the pivot ₹2,560.00 on volume -9.1% vs normal; last close ₹1,918.00, -25.1% from the pivot | no | clear uptrend, base length, breakout volume, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

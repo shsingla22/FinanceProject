@@ -1,20 +1,20 @@
 # TCI — TRANSPORT CORPN OF INDIA
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-02-01 over the pivot ₹1,095.20 on volume -13.2% vs normal; last close ₹799.55, -27.0% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, flat length, breakout volume, rs recovery, rs outperform.
+**Flat base: Breakout on 2026-02-01 over the pivot ₹1,095.20 on volume -13.2% vs normal; last close ₹783.55, -28.5% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, flat length, breakout volume, rs recovery, rs outperform.
 
-**§11:** -27.0% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -28.5% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/TCI.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 719). Its size segment is the Nifty Microcap 250. Over the last year: the stock -26.6%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 719). Its size segment is the Nifty Microcap 250. Over the last year: the stock -24.8%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2002-01-21 (24.9 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.75x the average day of the 10 weeks before them — heavier — week by week 2.77x → 1.44x → 0.51x (falling), while the price went -0.1%: **heavier volume with the price flat**.
+The last 3 weeks traded 1.42x the average day of the 10 weeks before them — heavier — week by week 2.77x → 1.44x → 0.31x (falling), while the price went -2.1%: **selling — heavier volume as the price falls**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (188,801 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 523,410 | 2.77x | -6.3% |
 | 2026-12-04 | 5 | 270,974 | 1.44x | +4.0% |
-| 2026-12-08 (in progress) | 2 | 96,760 | 0.51x | +2.5% |
-| **The 3 weeks** | 11 | 331,094 | **1.75x** | **-0.1%** |
+| 2026-12-11 | 5 | 58,459 | 0.31x | +0.5% |
+| **The 3 weeks** | 14 | 267,201 | **1.42x** | **-2.1%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹799.55 | ₹1,129.00 | ₹702.05 | 29.2% | ₹828.95 | ₹881.65 | 244,179 |
+| ₹783.55 | ₹1,129.00 | ₹702.05 | 30.6% | ₹827.35 | ₹881.12 | 112,703 |
 
 ## The pattern: Flat base
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | low −13% | 2026-01-21 | ₹957.60 |
 | Pivot | 2026-01-01 | ₹1,095.20 |
 | Breakout | 2026-02-01 | ₹1,095.50 |
-| Last close | 2026-12-08 | ₹799.55 |
+| Last close | 2026-12-11 | ₹783.55 |
 
 ## The rules, one by one
 

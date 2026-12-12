@@ -1,20 +1,20 @@
 # ORCHPHARMA — ORCHID PHARMA LIMITED
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Double bottom: Breakout on 2026-07-09 over the pivot ₹1,029.90 on volume +295.2% vs normal; last close ₹1,143.45, +11.0% from the pivot.** Does not qualify — fails clear uptrend, vs market, base length, consolidation.
+**Double bottom: Breakout on 2026-07-09 over the pivot ₹1,029.90 on volume +295.2% vs normal; last close ₹1,114.65, +8.2% from the pivot.** Does not qualify — fails clear uptrend, vs market, base length, consolidation.
 
-**§11:** +11.0% from the pivot, its RS line at a 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +8.2% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/ORCHPHARMA.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 807). It ranks 807 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +34.5%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 807). It ranks 807 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +28.5%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2020-11-02 (6.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹480.00 on 2026-03-30, with the Nifty 500 in a correction, and is +138.2% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2020-11-02 (6.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹480.00 on 2026-03-30, with the Nifty 500 in a correction, and is +132.2% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.09x the average day of the 10 weeks before them — about the same — week by week 0.52x → 1.06x → 2.28x (rising), while the price went +19.1%: **volume about the same as before**.
+The last 3 weeks traded 1.14x the average day of the 10 weeks before them — about the same — week by week 0.52x → 1.06x → 1.72x (rising), while the price went +16.1%: **volume about the same as before**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (125,399 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 65,589 | 0.52x | +3.3% |
 | 2026-12-04 | 5 | 133,195 | 1.06x | +9.4% |
-| 2026-12-08 (in progress) | 2 | 285,477 | 2.28x | +5.3% |
-| **The 3 weeks** | 11 | 136,298 | **1.09x** | **+19.1%** |
+| 2026-12-11 | 5 | 215,984 | 1.72x | +2.7% |
+| **The 3 weeks** | 14 | 143,446 | **1.14x** | **+16.1%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹1,143.45 | ₹1,182.75 | ₹480.00 | 3.3% | ₹950.75 | ₹957.44 | 111,474 |
+| ₹1,114.65 | ₹1,182.75 | ₹480.00 | 5.8% | ₹947.87 | ₹956.48 | 115,721 |
 
 ## The pattern: Double bottom
 
@@ -41,7 +41,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd bottom -3.5% | 2026-07-07 | ₹916.75 |
 | Pivot | 2026-06-24 | ₹1,029.90 |
 | Breakout | 2026-07-09 | ₹1,050.95 |
-| Last close | 2026-12-08 | ₹1,143.45 |
+| Last close | 2026-12-11 | ₹1,114.65 |
 
 ## The rules, one by one
 

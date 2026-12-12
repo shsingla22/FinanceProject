@@ -16,7 +16,7 @@ A bank or finance company: its *revenue*, *financing profit* and *financing marg
 
 **Annual growth against its earlier rate:** EPS +22.1% a year from Mar 2023 to Mar 2025, then +0.9% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 4.4** — the close of 2026-12-08 (₹348.35) ÷ the EPS of the four quarters to Sep 2026 (₹78.54); under the 25–50 at which most of the biggest winners began; a year ago 5.3. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **The lowest P/E of its industry** (11 companies with one; their median 12.0): buying the lowest P/E of a group is "another wrong use of P/E … the difference is because of a reason".
+**P/E 4.3** — the close of 2026-12-11 (₹340.75) ÷ the EPS of the four quarters to Sep 2026 (₹78.54); under the 25–50 at which most of the biggest winners began; a year ago 5.4. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **The lowest P/E of its industry** (11 companies with one; their median 12.4): buying the lowest P/E of a group is "another wrong use of P/E … the difference is because of a reason".
 
 ## Quarterly results
 

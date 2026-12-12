@@ -1,20 +1,20 @@
 # AMBER — Amber Enterprises India Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Cup with handle: Breakout on 2026-12-08 over the pivot ₹7,006.00 on volume +42.8% vs normal; last close ₹7,100.00, +1.3% from the pivot.** Does not qualify — fails clear uptrend, vs market, upper half, rs in base, rs recovery, rs outperform.
+**Cup with handle: Breakout on 2026-12-08 over the pivot ₹7,006.00 on volume +42.8% vs normal; last close ₹6,804.50, -2.9% from the pivot.** Does not qualify — fails clear uptrend, vs market, upper half, rs in base, rs recovery, rs outperform.
 
-**§11:** +1.3% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -2.9% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/AMBER.png)
 
-**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock +0.8%, Nifty 500 +2.0%, Nifty Smallcap 250 +8.8%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock +3.7%, Nifty 500 +1.6%, Nifty Smallcap 250 +9.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2018-01-30 (8.9 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.79x the average day of the 10 weeks before them — about the same — week by week 0.97x → 0.54x → 1.06x (mixed), while the price went +5.3%: **volume about the same as before**.
+The last 3 weeks traded 0.81x the average day of the 10 weeks before them — about the same — week by week 0.97x → 0.54x → 0.96x (mixed), while the price went +0.9%: **volume about the same as before**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (286,170 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 277,912 | 0.97x | +0.4% |
 | 2026-12-04 | 5 | 154,841 | 0.54x | -0.3% |
-| 2026-12-08 (in progress) | 2 | 303,080 | 1.06x | +5.2% |
-| **The 3 weeks** | 11 | 226,547 | **0.79x** | **+5.3%** |
+| 2026-12-11 | 5 | 273,755 | 0.96x | +0.8% |
+| **The 3 weeks** | 14 | 232,474 | **0.81x** | **+0.9%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹7,100.00 | ₹8,974.00 | ₹5,400.50 | 20.9% | ₹6,546.80 | ₹7,132.93 | 301,091 |
+| ₹6,804.50 | ₹8,974.00 | ₹5,400.50 | 24.2% | ₹6,517.25 | ₹7,123.08 | 305,643 |
 
 ## The pattern: Cup with handle
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | cup low −25% ₹5,855.50 | 2026-10-30 | ₹5,855.50 |
 | Pivot | 2026-11-26 | ₹7,006.00 |
 | Breakout | 2026-12-08 | ₹7,100.00 |
-| Last close | 2026-12-08 | ₹7,100.00 |
+| Last close | 2026-12-11 | ₹6,804.50 |
 
 ## The rules, one by one
 
@@ -49,7 +49,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 |---|---|---|---|
 | General · core | There should be a clear and definite price uptrend before the base begins. | the left peak is 13.1% under the year's high ₹8,974.00 (2026-05-07) — a lower high: the stock was not rising into the base; the 30-week average rising into the peak | ❌ **fail** |
 | General · core | Look for at least a 30% increase in the prior uptrend. | up 44.3% from ₹5,400.50 (2026-01-27) to ₹7,794.00 (2026-08-28) | ✅ pass |
-| General | Constructive patterns have tight price areas — small variation from high to low of a week. | 2 tight week(s) of the last 5 (range ≤ 3.9%; the stock's usual weekly range 6.4%); ranges 14.5%, 10.0%, 3.5%, 3.8%, 6.7% | ✅ pass |
+| General | Constructive patterns have tight price areas — small variation from high to low of a week. | 2 tight week(s) of the last 5 (range ≤ 3.9%; the stock's usual weekly range 6.4%); ranges 14.5%, 10.0%, 3.5%, 3.8%, 7.8% | ✅ pass |
 | General | Look for volume dry-ups near the lows of a price pattern. | the quietest week near the low (2026-10-23) traded 44.9% of the base's average weekly volume | ✅ pass |
 | General | Big volume increases are valuable: on the buy side they signal accumulation — high volume with price advancing (weekly volume). | 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-11-13); 1 such down week(s) (2026-11-20) | ❌ **fail** |
 | Cup · core | The usual correction from top to bottom varies from 12–15% to upwards of 33%; deep 50% cuts generally don't work. | 24.9% from the left peak ₹7,794.00 (2026-08-28) to the low ₹5,855.50 (2026-10-30) | ✅ pass |
@@ -81,6 +81,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2026-07-16 | Breakout on 2026-08-27 over the pivot ₹7,567.00 on volume +83.9% vs normal; last close ₹7,100.00, -6.2% from the pivot | no | vs market, base length, rs recovery, rs outperform |
+| Double bottom | 2026-07-16 | Breakout on 2026-08-27 over the pivot ₹7,567.00 on volume +83.9% vs normal; last close ₹6,804.50, -10.1% from the pivot | no | vs market, base length, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

@@ -1,20 +1,20 @@
 # GNFC — Gujarat Narmada Valley Fertilizers and Chemicals Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-09-23 over the pivot ₹619.00 on volume +150.2% vs normal; last close ₹443.55, -28.3% from the pivot — since fallen below the base's last low (the same base also meets the base on top of base and flat base rules).** Does not qualify — fails clear uptrend.
+**Base on top of base: Breakout on 2026-09-23 over the pivot ₹619.00 on volume +150.2% vs normal; last close ₹438.85, -29.1% from the pivot — since fallen below the base's last low (the same base also meets the base on top of base and flat base rules).** Does not qualify — fails clear uptrend.
 
-**§11:** -28.3% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -29.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/GNFC.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -11.6%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -12.7%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 1995-05-17 (31.6 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.31x the average day of the 10 weeks before them — lighter — week by week 0.30x → 0.35x → 0.26x (mixed), while the price went -4.7%: **selling drying up — lighter volume as the price falls**.
+The last 3 weeks traded 0.32x the average day of the 10 weeks before them — lighter — week by week 0.30x → 0.35x → 0.30x (mixed), while the price went -5.7%: **selling drying up — lighter volume as the price falls**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (868,570 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 259,033 | 0.30x | -2.9% |
 | 2026-12-04 | 5 | 302,414 | 0.35x | -1.9% |
-| 2026-12-08 (in progress) | 2 | 222,693 | 0.26x | +0.1% |
-| **The 3 weeks** | 11 | 272,144 | **0.31x** | **-4.7%** |
+| 2026-12-11 | 5 | 260,280 | 0.30x | -1.0% |
+| **The 3 weeks** | 14 | 274,971 | **0.32x** | **-5.7%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹443.55 | ₹636.00 | ₹365.00 | 30.3% | ₹489.38 | ₹526.84 | 535,505 |
+| ₹438.85 | ₹636.00 | ₹365.00 | 31.0% | ₹488.91 | ₹526.69 | 491,793 |
 
 ## The pattern: Base on top of base
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd base low | 2026-07-24 | ₹492.10 |
 | Pivot | 2026-08-18 | ₹619.00 |
 | Breakout | 2026-09-23 | ₹623.05 |
-| Last close | 2026-12-08 | ₹443.55 |
+| Last close | 2026-12-11 | ₹438.85 |
 
 ## The rules, one by one
 
@@ -75,10 +75,10 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Ascending base | 2026-03-12 | Breakout on 2026-09-23 over the pivot ₹616.00 on volume +150.2% vs normal; last close ₹443.55, -28.0% from the pivot — since fallen below the base's last low | no | clear uptrend, prior uptrend, three pullbacks, market pullbacks |
-| Cup with handle | 2026-06-22 | Breakout on 2026-08-14 over the pivot ₹561.95 on volume +93.1% vs normal; last close ₹443.55, -21.1% from the pivot — since fallen below the base's last low | no | vs market, base length, shakeout, upper half, no wedge |
-| Double bottom | 2026-05-19 | Breakout on 2026-06-17 over the pivot ₹539.60 on volume +190.1% vs normal; last close ₹443.55, -17.8% from the pivot | no | clear uptrend, vs market, base length, second bottom |
-| Base on top of base | 2026-05-19 | Breakout on 2026-06-17 over the pivot ₹552.00 on volume +190.1% vs normal; last close ₹443.55, -19.6% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, market new lows |
-| Cup with handle | 2026-02-10 | Breakout on 2026-05-06 over the pivot ₹496.80 on volume +246.4% vs normal; last close ₹443.55, -10.7% from the pivot — since fallen below the base's last low | no | clear uptrend, prior uptrend, rounded, shakeout, rs recovery, rs outperform |
+| Ascending base | 2026-03-12 | Breakout on 2026-09-23 over the pivot ₹616.00 on volume +150.2% vs normal; last close ₹438.85, -28.8% from the pivot — since fallen below the base's last low | no | clear uptrend, prior uptrend, three pullbacks, market pullbacks |
+| Cup with handle | 2026-06-22 | Breakout on 2026-08-14 over the pivot ₹561.95 on volume +93.1% vs normal; last close ₹438.85, -21.9% from the pivot — since fallen below the base's last low | no | vs market, base length, shakeout, upper half, no wedge |
+| Double bottom | 2026-05-19 | Breakout on 2026-06-17 over the pivot ₹539.60 on volume +190.1% vs normal; last close ₹438.85, -18.7% from the pivot | no | clear uptrend, vs market, base length, second bottom |
+| Base on top of base | 2026-05-19 | Breakout on 2026-06-17 over the pivot ₹552.00 on volume +190.1% vs normal; last close ₹438.85, -20.5% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, market new lows |
+| Cup with handle | 2026-02-10 | Breakout on 2026-05-06 over the pivot ₹496.80 on volume +246.4% vs normal; last close ₹438.85, -11.7% from the pivot — since fallen below the base's last low | no | clear uptrend, prior uptrend, rounded, shakeout, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

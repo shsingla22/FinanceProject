@@ -1,20 +1,20 @@
 # VIMTALABS — VIMTA LABS LIMITED
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Saucer with handle: Breakout on 2026-08-04 over the pivot ₹634.00 on volume -9.7% vs normal; last close ₹486.15, -23.3% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, saucer shallow, vs market, shakeout, no wedge, breakout volume.
+**Saucer with handle: Breakout on 2026-08-04 over the pivot ₹634.00 on volume -9.7% vs normal; last close ₹481.75, -24.0% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, saucer shallow, vs market, shakeout, no wedge, breakout volume.
 
-**§11:** -23.3% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -24.0% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/VIMTALABS.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,067). It ranks 1,067 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -19.6%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,067). It ranks 1,067 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -19.9%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2005-12-15 (21.0 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.54x the average day of the 10 weeks before them — lighter — week by week 0.70x → 0.47x → 0.41x (falling), while the price went +4.0%: **rising on lighter volume**.
+The last 3 weeks traded 0.47x the average day of the 10 weeks before them — lighter — week by week 0.70x → 0.47x → 0.30x (falling), while the price went +3.0%: **rising on lighter volume**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (128,368 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 90,061 | 0.70x | +6.2% |
 | 2026-12-04 | 5 | 60,587 | 0.47x | -2.1% |
-| 2026-12-08 (in progress) | 2 | 52,573 | 0.41x | +0.0% |
-| **The 3 weeks** | 11 | 69,848 | **0.54x** | **+4.0%** |
+| 2026-12-11 | 5 | 37,988 | 0.30x | -0.9% |
+| **The 3 weeks** | 14 | 60,937 | **0.47x** | **+3.0%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹486.15 | ₹675.00 | ₹376.05 | 28.0% | ₹495.49 | ₹553.41 | 106,860 |
+| ₹481.75 | ₹675.00 | ₹376.05 | 28.6% | ₹495.05 | ₹553.26 | 99,916 |
 
 ## The pattern: Saucer with handle
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | saucer low −42% ₹376.05 | 2026-03-30 | ₹376.05 |
 | Pivot | 2026-07-22 | ₹634.00 |
 | Breakout | 2026-08-04 | ₹642.25 |
-| Last close | 2026-12-08 | ₹486.15 |
+| Last close | 2026-12-11 | ₹481.75 |
 
 ## The rules, one by one
 
@@ -80,6 +80,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Flat base | 2026-06-25 | Breakout on 2026-08-04 over the pivot ₹634.00 on volume -9.7% vs normal; last close ₹486.15, -23.3% from the pivot — since fallen below the base's last low | no | clear uptrend, flat depth, breakout volume |
+| Flat base | 2026-06-25 | Breakout on 2026-08-04 over the pivot ₹634.00 on volume -9.7% vs normal; last close ₹481.75, -24.0% from the pivot — since fallen below the base's last low | no | clear uptrend, flat depth, breakout volume |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

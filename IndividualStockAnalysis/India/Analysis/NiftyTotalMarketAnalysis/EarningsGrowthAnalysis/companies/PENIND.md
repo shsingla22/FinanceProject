@@ -14,7 +14,7 @@
 
 **Annual growth against its earlier rate:** EPS +25.8% a year from Mar 2023 to Mar 2025, then +16.4% in Mar 2026.
 
-**P/E 16.2** — the close of 2026-12-08 (₹176.84) ÷ the EPS of the four quarters to Sep 2026 (₹10.94); under the 25–50 at which most of the biggest winners began; a year ago 20.8. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 16.3** — the close of 2026-12-11 (₹178.42) ÷ the EPS of the four quarters to Sep 2026 (₹10.94); under the 25–50 at which most of the biggest winners began; a year ago 20.2. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **The lowest P/E of its industry** (30 companies with one; their median 64.9): buying the lowest P/E of a group is "another wrong use of P/E … the difference is because of a reason".
 
 ## Quarterly results
 

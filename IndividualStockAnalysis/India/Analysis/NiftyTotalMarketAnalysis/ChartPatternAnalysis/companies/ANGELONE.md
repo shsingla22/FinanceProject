@@ -1,20 +1,20 @@
 # ANGELONE — Angel One Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-11-30 over the pivot ₹382.90 on volume +202.5% vs normal; last close ₹388.35, +1.4% from the pivot.** Does not qualify — fails second length, market new lows, consolidation.
+**Base on top of base: Breakout on 2026-11-30 over the pivot ₹382.90 on volume +202.5% vs normal; last close ₹387.70, +1.3% from the pivot.** Does not qualify — fails second length, market new lows, consolidation.
 
-**§11:** +1.4% from the pivot, its RS line at a 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +1.2% from the pivot, its RS line at a 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/ANGELONE.png)
 
-**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock +38.0%, Nifty 500 +2.0%, Nifty Smallcap 250 +8.8%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock +46.8%, Nifty 500 +1.6%, Nifty Smallcap 250 +9.7%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2020-10-05 (6.2 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹208.63 on 2026-03-13, with the Nifty 500 in a correction, and is +86.1% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2020-10-05 (6.2 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹208.63 on 2026-03-13, with the Nifty 500 in a correction, and is +85.8% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.56x the average day of the 10 weeks before them — heavier — week by week 1.86x → 1.56x → 0.94x (falling), while the price went +11.5%: **buying — heavier volume as the price rises**.
+The last 3 weeks traded 1.44x the average day of the 10 weeks before them — heavier — week by week 1.86x → 1.56x → 0.97x (falling), while the price went +11.3%: **buying — heavier volume as the price rises**.
 
 Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (8,138,608 shares):
 
@@ -22,14 +22,14 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 |---|---:|---:|---:|---:|
 | 2026-11-27 | 4 | 15,157,289 | 1.86x | +8.0% |
 | 2026-12-04 | 5 | 12,718,120 | 1.56x | +3.6% |
-| 2026-12-08 (in progress) | 2 | 7,675,212 | 0.94x | -0.3% |
-| **The 3 weeks** | 11 | 12,688,198 | **1.56x** | **+11.5%** |
+| 2026-12-11 | 5 | 7,902,335 | 0.97x | -0.4% |
+| **The 3 weeks** | 14 | 11,695,102 | **1.44x** | **+11.3%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹388.35 | ₹396.95 | ₹208.63 | 2.2% | ₹333.72 | ₹321.26 | 9,914,494 |
+| ₹387.70 | ₹401.00 | ₹208.63 | 3.3% | ₹333.65 | ₹321.24 | 10,144,870 |
 
 ## The pattern: Base on top of base
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd base low | 2026-11-20 | ₹331.35 |
 | Pivot | 2026-11-27 | ₹382.90 |
 | Breakout | 2026-11-30 | ₹385.50 |
-| Last close | 2026-12-08 | ₹388.35 |
+| Last close | 2026-12-11 | ₹387.70 |
 
 ## The rules, one by one
 
@@ -75,14 +75,14 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Cup with handle | 2026-06-19 | Breakout on 2026-11-05 over the pivot ₹321.90 on volume +64.8% vs normal; last close ₹388.35, +20.6% from the pivot | no | vs market, upper half, above 10wk, no wedge, handle drop, rs outperform |
-| Double bottom | 2026-06-19 | Breakout on 2026-11-05 over the pivot ₹321.90 on volume +64.8% vs normal; last close ₹388.35, +20.6% from the pivot | no | vs market, second bottom, rs outperform |
-| Base on top of base | 2026-10-15 | Breakout on 2026-11-05 over the pivot ₹321.90 on volume +64.8% vs normal; last close ₹388.35, +20.6% from the pivot (the same base also meets the ascending base rules) | no | clear uptrend, on top, second length, market new lows, consolidation, rs outperform |
-| Flat base | 2026-09-15 | Breakout on 2026-10-15 over the pivot ₹312.00 on volume +108.7% vs normal; last close ₹388.35, +24.5% from the pivot | no | clear uptrend, flat length |
-| Base on top of base | 2026-05-25 | Breakout on 2026-06-15 over the pivot ₹351.00 on volume +42.3% vs normal; last close ₹388.35, +10.6% from the pivot | no | clear uptrend, second length, market new lows, consolidation |
-| Saucer with handle | 2025-06-05 | Breakout on 2026-05-21 over the pivot ₹334.95 on volume +130.8% vs normal; last close ₹388.35, +15.9% from the pivot | no | clear uptrend, saucer shallow, rounded, vs market, no wedge, three bottoms |
-| Flat base | 2026-04-22 | Breakout on 2026-05-21 over the pivot ₹334.95 on volume +130.8% vs normal; last close ₹388.35, +15.9% from the pivot | no | flat length |
-| Ascending base | 2026-03-11 | Breakout on 2026-05-19 over the pivot ₹324.40 on volume +102.3% vs normal; last close ₹388.35, +19.7% from the pivot | no | clear uptrend, prior uptrend, three pullbacks, market pullbacks |
-| Double bottom | 2025-11-18 | Breakout on 2026-01-16 over the pivot ₹260.80 on volume +563.0% vs normal; last close ₹388.35, +48.9% from the pivot | no | clear uptrend, vs market, base length, second bottom, rs in base, rs outperform |
+| Cup with handle | 2026-06-19 | Breakout on 2026-11-05 over the pivot ₹321.90 on volume +64.8% vs normal; last close ₹387.70, +20.4% from the pivot | no | vs market, upper half, above 10wk, no wedge, handle drop, rs outperform |
+| Double bottom | 2026-06-19 | Breakout on 2026-11-05 over the pivot ₹321.90 on volume +64.8% vs normal; last close ₹387.70, +20.4% from the pivot | no | vs market, second bottom, rs outperform |
+| Base on top of base | 2026-10-15 | Breakout on 2026-11-05 over the pivot ₹321.90 on volume +64.8% vs normal; last close ₹387.70, +20.4% from the pivot (the same base also meets the ascending base rules) | no | clear uptrend, on top, second length, market new lows, consolidation, rs outperform |
+| Flat base | 2026-09-15 | Breakout on 2026-10-15 over the pivot ₹312.00 on volume +108.7% vs normal; last close ₹387.70, +24.3% from the pivot | no | clear uptrend, flat length |
+| Base on top of base | 2026-05-25 | Breakout on 2026-06-15 over the pivot ₹351.00 on volume +42.3% vs normal; last close ₹387.70, +10.5% from the pivot | no | clear uptrend, second length, market new lows, consolidation |
+| Saucer with handle | 2025-06-05 | Breakout on 2026-05-21 over the pivot ₹334.95 on volume +130.8% vs normal; last close ₹387.70, +15.7% from the pivot | no | clear uptrend, saucer shallow, rounded, vs market, no wedge, three bottoms |
+| Flat base | 2026-04-22 | Breakout on 2026-05-21 over the pivot ₹334.95 on volume +130.8% vs normal; last close ₹387.70, +15.7% from the pivot | no | flat length |
+| Ascending base | 2026-03-11 | Breakout on 2026-05-19 over the pivot ₹324.40 on volume +102.3% vs normal; last close ₹387.70, +19.5% from the pivot | no | clear uptrend, prior uptrend, three pullbacks, market pullbacks |
+| Double bottom | 2025-11-18 | Breakout on 2026-01-16 over the pivot ₹260.80 on volume +563.0% vs normal; last close ₹387.70, +48.7% from the pivot | no | clear uptrend, vs market, base length, second bottom, rs in base, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

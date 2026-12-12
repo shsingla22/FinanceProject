@@ -1,6 +1,6 @@
 # NIITMTS — NIIT LEARNING SYSTEMS LTD
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-08*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
 
 **Chart:** no chart pattern formed or broke out in the last year.
 
@@ -8,7 +8,7 @@
 
 **Together:** no pattern in the last year; the latest quarter is not strong. Neither rising.
 
-**Rating: E 14** — earnings E 20, chart E 9 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+**Rating: E 20** — earnings E 20, chart E 21 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
 
 ![price, patterns and earnings on one time axis](../charts/NIITMTS.png)
 
@@ -36,19 +36,19 @@ Pass and fail above are the two skills' verdicts. The rating says how far the co
 | **Return on equity** (10%) — **68** | Return on equity | 18.0% (Mar 2026: profit ₹248 cr on average equity ₹1,376 cr) | 68 |
 | **Industry group** (5%) — **75** | Other strong companies in the industry | broad industry Other Consumer Services: 1 other company strong now — SIS (+36.6%) | 75 |
 
-### Chart — E 9
+### Chart — E 21
 
 The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
 | **Pattern** (35%) — **0** | No pattern in the year | none formed or broke out | 0 |
-| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 60.6% below the 52-week high | 10 |
-| **Relative strength** (25%) — **2** | The RS line against the Nifty 500 over 26 weeks | -23.6% | 3 |
-|  | The RS line against its 52-week high | 60.8% below it | 0 |
-| **Volume** (20%) — **31** | The last 3 weeks against the 10 before | 0.80x, the price +3.9%: volume about the same as before | 50 |
-|  | Volume on up days against down days, 50 sessions | 0.62x | 12 |
-|  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 1 down | 25 |
+| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 55.0% below the 52-week high | 10 |
+| **Relative strength** (25%) — **15** | The RS line against the Nifty 500 over 26 weeks | -12.4% | 25 |
+|  | The RS line against its 52-week high | 55.1% below it | 0 |
+| **Volume** (20%) — **74** | The last 3 weeks against the 10 before | 11.29x, the price +18.7%: buying — heavier volume as the price rises | 100 |
+|  | Volume on up days against down days, 50 sessions | 1.28x | 64 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 1 up, 1 down | 50 |
 
 ## The connections
 
@@ -73,7 +73,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is in a downtrend (below its falling 30-week average), 60.6% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -23.6%.
+**The price** is in a downtrend (below its falling 30-week average), 55.0% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -12.4%.
 
 **The earnings**: the latest quarter is not strong (EPS -21.3% on sales +11.1%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: +56.7% → +15.5% → -21.3% (two quarters of major deceleration).
 
@@ -81,17 +81,17 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,026). It ranks 1,026 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -55.2%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,026). It ranks 1,026 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -45.7%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2023-08-08 (3.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
+**Listed on NSE** on 2023-08-08 (3.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹155.04 on 2026-10-30, with the Nifty 500 in a correction, and is +28.9% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹174.91 | ₹443.90 | ₹155.04 | 60.6% | ₹177.96 | ₹210.25 |
+| ₹199.90 | ₹443.90 | ₹155.04 | 55.0% | ₹180.46 | ₹211.08 |
 
-**Volume.** The last 3 weeks traded 0.80x the average day of the 10 weeks before them — about the same — week by week 0.58x → 1.08x → 0.54x (mixed), while the price went +3.9%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 171,901 shares a day. The last 10 sessions averaged 0.75x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 0.62x the volume of the down days (more on the way down). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 1 such down week (2026-10-30) — distribution.
+**Volume.** The last 3 weeks traded 11.29x the average day of the 10 weeks before them — heavier — week by week 0.58x → 1.08x → 30.06x (rising), while the price went +18.7%: **buying — heavier volume as the price rises**. Normal volume (the average of the last 50 sessions) is 692,913 shares a day. The last 10 sessions averaged 16.37x the 50 before them — volume is rising. Over those 50 sessions the up days traded 1.28x the volume of the down days (more on the way up). In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-12-11) against 1 such down week (2026-10-30) — neither buying nor selling stands out.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹443.90 is 153.8% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 240,662 shares — 40% above today's normal volume of 171,901 (a major breakout: 200%+ above, 515,703+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹443.90 is 122.1% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 970,079 shares — 40% above today's normal volume of 692,913 (a major breakout: 200%+ above, 2,078,739+). The Nifty 500 is in an uptrend today.
 
 *The full pattern page: [ChartPatternAnalysis/companies/NIITMTS.md](../../ChartPatternAnalysis/companies/NIITMTS.md).*
 
@@ -105,7 +105,7 @@ Industry: Education (Other Consumer Services).
 
 **Annual growth against its earlier rate:** only 3 consecutive year(s) of EPS on file.
 
-**P/E 11.0** — the close of 2026-12-08 (₹174.91) ÷ the EPS of the four quarters to Sep 2026 (₹15.87 with exceptional items taken out; ₹17.90 as reported); under the 25–50 at which most of the biggest winners began; a year ago 22.8. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **A lower P/E that the earnings explain:** the earnings are decelerating, as at the document's Gillette and Coca-Cola — "so low P/E was justified".
+**P/E 12.6** — the close of 2026-12-11 (₹199.90) ÷ the EPS of the four quarters to Sep 2026 (₹15.87 with exceptional items taken out; ₹17.90 as reported); under the 25–50 at which most of the biggest winners began; a year ago 25.8. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **A lower P/E that the earnings explain:** the earnings are decelerating, as at the document's Gillette and Coca-Cola — "so low P/E was justified".
 
 ### Quarterly results
 

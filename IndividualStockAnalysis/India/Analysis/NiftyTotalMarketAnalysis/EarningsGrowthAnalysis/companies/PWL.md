@@ -18,7 +18,7 @@ EPS restated by the skill: annual EPS before the listing on 2025-11-18 put on th
 
 **Annual growth against its earlier rate:** a loss in Mar 2025: no earlier growth rate to drop from.
 
-**P/E 269.3** — the close of 2026-12-08 (₹137.92) ÷ the EPS of the four quarters to Sep 2026 (₹0.51 with exceptional items taken out; ₹0.37 as reported); above the 60–115 the winners' P/Es expanded to. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 284.7** — the close of 2026-12-11 (₹145.78) ÷ the EPS of the four quarters to Sep 2026 (₹0.51 with exceptional items taken out; ₹0.37 as reported); above the 60–115 the winners' P/Es expanded to. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ## Quarterly results
 
