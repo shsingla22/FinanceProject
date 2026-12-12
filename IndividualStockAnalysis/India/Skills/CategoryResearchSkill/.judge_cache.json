@@ -223,24 +223,24 @@
    "_model": "claude-opus-5",
    "evidence": [
     {
-     "passage": 2,
-     "quote": "we are getting up a dedicated peptide manufacturing facility with an installed capacity of approximately 250 kg per annum, targeted for commissioning by Q4 2027"
+     "passage": 1,
+     "quote": "Peptides (under construction): A dedicated 250 kg-per-annum peptide API plant (solid-phase synthesis plus fermentation) for pharmaceutical, nutraceutical and cosmetic peptides, including Semaglutide, due to be completed by 31 March 2027"
     },
     {
-     "passage": 6,
-     "quote": "the R&D team has successfully developed four peptide molecules, and two of these peptides have already been scaled up at the pilot level and total, six peptide molecules are currently under development"
+     "passage": 8,
+     "quote": "To date, the R&D team has successfully developed four peptide molecules, and two of these peptides have already been scaled up at the pilot level and total, six peptide molecules are currently under development"
     },
     {
-     "passage": 13,
-     "quote": "Bajaj Healthcare is actively developing selective peptide molecules tailored to client requirements. The company is utilizing both solid and liquid phase peptide synthesis methods, scaling from milligram to gram levels"
+     "passage": 15,
+     "quote": "Bajaj Healthcare is actively developing selective peptide molecules tailored to client requirements. The company is utilizing both solid and liquid phase peptide synthesis methods, scaling from milligram to gram levels in its new R&D laboratory."
     }
    ],
    "focus": "emerging",
-   "made_for": "customers",
-   "scale": "Installed capacity ~250 kg per annum (commissioning Q4 FY27, revenue 2028); four peptide molecules developed, two scaled at pilot level, six under development",
-   "what": "Bajaj Healthcare is building a dedicated commercial peptide plant (~250 kg per annum, solid-phase synthesis plus fermentation) targeted for commissioning by Q4 FY27 with revenue expected in 2028, backed by an R&D peptide synthesis lab and pilot-scale facility. It has developed four peptide molecules with six more under development, using solid- and liquid-phase synthesis for client-specified molecules, with semaglutide (GLP-1) a key targeted launch."
+   "made_for": "both",
+   "scale": "Dedicated plant of ~250 kg per annum, completion by 31 March 2027; six peptide molecules under development (four developed, two scaled to pilot); management guides INR70-100 crores in the first full year (FY28-29) rising to roughly INR300 crores at 18-20% EBITDA margin",
+   "what": "Bajaj Healthcare is building a dedicated commercial peptide API plant (solid-phase synthesis plus fermentation) for pharmaceutical, nutraceutical and cosmetic peptides, including semaglutide, with a pilot-scale peptide lab already running and six peptide molecules in development, some tailored to client requirements. No commercial peptide revenue yet — commissioning is targeted for Q4 FY27 with revenue from FY28."
   },
-  "stamp": "39cabeafe1a706c1e27af19752fcade8"
+  "stamp": "bad018a1f6033a194dbfd4d4365a31f2"
  },
  "cdmo::highlight::peptides::BIOCON": {
   "answer": {
@@ -587,48 +587,48 @@
    "_model": "claude-opus-5",
    "evidence": [
     {
-     "passage": 5,
-     "quote": "Peptides R&D: Paving the Way for In-house Critical API Manufacturing: Our foray into peptides research and development aligns seamlessly with our broader vision of internalizing the production of critical APIs."
-    },
-    {
-     "passage": 14,
-     "quote": "The Compan y is building in-house capability in synthetic peptides and select ed comple x activ es — across gonadotr ophin-r eleasing hormone analogues, soma tostatin analogues, antifung als, anticoagulan ts and progestins."
-    },
-    {
-     "passage": 2,
+     "passage": 4,
      "quote": "So in terms of GLP-1 specifically semaglutide, as we have mentioned in the calls before, we have partnered up with Hetero."
+    },
+    {
+     "passage": 3,
+     "quote": "At the same time, the revenue of semaglutide has still not been captured in a proper way. I still feel there's a long way to go."
+    },
+    {
+     "passage": 16,
+     "quote": "The Compan y is building in-house capability in synthetic peptides and select ed comple x activ es — across gonadotr ophin-r eleasing hormone analogues, soma tostatin analogues"
     }
    ],
    "focus": "emerging",
-   "made_for": "its own products",
-   "scale": "not stated",
-   "what": "Gufic is building in-house peptide R&D and API capability — synthetic peptides such as thymosin, leuprolide, octreotide and cetrorelix plus GnRH/somatostatin analogues — mainly to internalise critical APIs for its own gynaec, aesthetic and anti-infective brands, and markets a semaglutide pen sourced through a CMO partnership with Hetero rather than its own peptide manufacturing."
+   "made_for": "both",
+   "scale": "Indore CMO capacity cited at roughly 52 million lyophilized injectables, 60 million ampoules and 30 million vials a year (not peptide-specific); semaglutide revenue 'still not been captured in a proper way'; no peptide revenue or dedicated peptide capacity figure stated",
+   "what": "Gufic makes semaglutide (GLP-1) on a CMO basis for Hetero at its new Indore injectables site, with revenue still ramping, and runs a peptides R&D programme plus an API facility aimed at in-house manufacture of synthetic peptides such as leuprolide, octreotide, cetrorelix and thymosin for its own formulations."
   },
-  "stamp": "cc659ee5eca602200633159cafdb25c0"
+  "stamp": "1c81a417601b34e5d0b4d7c0f65a9bfa"
  },
  "cdmo::highlight::peptides::GUJTHEM": {
   "answer": {
    "_model": "claude-opus-5",
    "evidence": [
     {
-     "passage": 7,
-     "quote": "The move will also add technical capabilities such as peptides, plasmids, ADCs and enzyme engineering, to GTBL. This acquisition includes 3 manufacturing units and access to new geographies across Asia and Europe."
-    },
-    {
-     "passage": 2,
+     "passage": 3,
      "quote": "But all the other technologies, meaning peptides, plasmids, onco, precision fermentation, immunosuppressants, anti -infectives, these are all commercialized or at least one product from each of them is commercialized."
     },
     {
-     "passage": 5,
-     "quote": "Broadens GTBL's API and intermediates portfolio across oncology, immunosuppressants, and peptides — enhancing product depth and revenue diversification"
+     "passage": 8,
+     "quote": "The move will also add technical capabilities such as peptides, plasmids, ADCs and enzyme engineering, to GTBL. This acquisition includes 3 manufacturing units and access to new geographies across Asia and Europe."
+    },
+    {
+     "passage": 6,
+     "quote": "Q2 FY2027 Expected Close | Subject to regulatory approvals JPY 9.5 Bn Revenue (FY26E) | ~INR 575 Crore Wider Product Portfolio & Therapeutic Coverage Broadens GTBL's API and intermediates portfolio across oncology, immunosuppressants, and peptides"
     }
    ],
    "focus": "emerging",
    "made_for": "customers",
-   "scale": "not stated — peptides are listed only as one of several added capabilities; the acquired MBJ business as a whole is ~INR 575 crore revenue (FY26E) across 3 Japanese plants",
-   "what": "Gujarat Themis Biosyn has no peptide operations of its own; it is acquiring MicroBioPharm Japan, which brings peptide technical capability and at least one commercialised peptide product, into GTBL's fermentation-based CDMO platform. The acquisition was still pending regulatory approval with an expected close in Q2 FY2027."
+   "scale": "Not stated for peptides specifically; the acquired Japanese business has FY26E revenue of JPY 9.5 Bn (~INR 575 crore) with ~60% from contract development and manufacturing, and peptides are one of several added capabilities with 'at least one product' commercialised.",
+   "what": "Gujarat Themis Biosyn has no peptide operations of its own; peptides come in as one of several technical capabilities from its pending acquisition of MicroBioPharm Japan (expected to close around Q2 FY2027/end-August 2026), where at least one peptide product is already commercialised. The company presents peptides as a capability and product-portfolio expansion on top of its existing fermentation-based anti-TB/anti-infective API business."
   },
-  "stamp": "b7af2d840f361a5d6920aecb1507da88"
+  "stamp": "ba32f4c4d6e8dcd9c195d12a45e50507"
  },
  "cdmo::highlight::peptides::HIKAL": {
   "answer": {
@@ -755,23 +755,23 @@
    "evidence": [
     {
      "passage": 1,
-     "quote": "In case of peptides, the margins is roughly around 40% and in case of routine oncology, it's roughly around 25%. So, the contribution of peptide would be 40% of the total sales."
+     "quote": "higher-value peptides (~40% margin, about 40% of onco sales), worth roughly INR 100 crore in FY26 and targeted at INR 150 crore in FY27 and INR 300 crore"
     },
     {
-     "passage": 10,
-     "quote": "Liquid Injection (Non peptide) —47 Million Lyophilized Powder & Cake — 15 Million (Peptide based) EU GMP, INVIMA, DIGEMED, COFEPRIS"
+     "passage": 11,
+     "quote": "Lyophilized Powder & Cake — 15 Million (Peptide based) EU GMP, INVIMA, DIGEMED, COFEPRIS"
     },
     {
-     "passage": 13,
-     "quote": "Establishing KPL as global peptide based product supplier • Achieving 50+ product approvals from markets"
+     "passage": 14,
+     "quote": "Establishing KPL as global peptide based product supplier"
     }
    ],
    "focus": "significant",
    "made_for": "customers",
-   "scale": "Peptides are ~40% of total oncology sales; peptide-based lyophilized powder & cake capacity of 15 million units at Unit 3; peptides together with emulsions and liposomes contribute INR150-160 crores of INR503 crores revenue",
-   "what": "KPL manufactures peptide-based injectables (long-acting depot/lyophilized peptide oncology products) at a dedicated EU-GMP oncology unit, supplied largely on an out-licensing/contract basis, with peptide registrations and global peptide-supplier status as a stated growth plan."
+   "scale": "Peptides are ~40% of oncology sales at ~40% EBITDA margin, roughly INR 100 crore in FY26, targeted INR 150 crore FY27 and INR 300 crore of the INR 1,000 crore FY29 goal; Unit 3 lyophilized powder & cake (peptide based) capacity 15 million units",
+   "what": "KPL manufactures peptide-based (long-acting) oncology injectables — lyophilised peptide vials — as a formulations/out-licensing supplier, with a dedicated peptide-based lyophilisation line and peptide registrations/filings being pursued across geographies."
   },
-  "stamp": "24f7eb54c129a7c84c5b1479f365fb3a"
+  "stamp": "9245d34001635e9440853d4c6d2a3871"
  },
  "cdmo::highlight::peptides::LAURUSLABS": {
   "answer": {
@@ -957,20 +957,24 @@
    "_model": "claude-opus-5",
    "evidence": [
     {
-     "passage": 1,
+     "passage": 2,
      "quote": "In October, we also entered the GLP -1 space with the launch of semaglutide injections across our nephrology and cardiology divisions."
     },
     {
-     "passage": 2,
+     "passage": 3,
      "quote": "In domestic formulations, we aim to grow faster than the market, retain our top 50 position, and scale our new launches, including semaglutide."
+    },
+    {
+     "passage": 1,
+     "quote": "in October, semaglutide injections entering the GLP-1 weight/diabetes space through the nephrology and cardiology divisions"
     }
    ],
    "focus": "emerging",
    "made_for": "its own products",
-   "scale": "not stated",
-   "what": "RPG Life Sciences launched semaglutide injections in October under its own nephrology and cardiology divisions, entering the GLP-1 space, and plans to scale this new launch in domestic formulations. No peptide API, synthesis capacity or customer CDMO peptide work is described."
+   "scale": "not stated (semaglutide is one of the FY27 new launches; the 12 FY26 brands together contributed INR 12.4 crores in H1, but no separate peptide figure is given)",
+   "what": "RPG Life Sciences entered the GLP-1 space in October by launching its own branded semaglutide injections through its nephrology and cardiology divisions, and lists scaling semaglutide among its domestic formulation priorities. The passages show no peptide API or CDMO peptide capacity, synthesis lines or customer programmes."
   },
-  "stamp": "dd38a8e152ab6b32ceaac66d6f23211b"
+  "stamp": "9e908d38b994ea650ab6affd561e4cd9"
  },
  "cdmo::highlight::peptides::RUBICON": {
   "answer": {
@@ -1012,24 +1016,24 @@
    "_model": "claude-opus-5",
    "evidence": [
     {
-     "passage": 3,
-     "quote": "Lyophilisation technology and GLP -1 products, with injectable capacity rising to ~154.66 mn units p.a., ~47% above the ~105 mn the Units I and II upgradation would have delivered"
-    },
-    {
-     "passage": 4,
-     "quote": "PO placed PFS & cartridge combi -filling Precise, automated line filling pre -filled syringes and cartridges for GLP -1 products"
+     "passage": 1,
+     "quote": "will raise injectable capacity to about 154.66 million units with new lyophilisation and GLP-1 capability, replacing the old Jeedimetla Units I and II; targeted for completion July 2027, exports from FY28"
     },
     {
      "passage": 5,
-     "quote": "215 cr project; completion Jul 2027Adds lyophilisation and GLP -1 manufacturing; ~47% more capacity, EU - GMP plus USFDA, room to expand"
+     "quote": "PO placed PFS & cartridge combi -filling Precise, automated line filling pre -filled syringes and cartridges for GLP -1 products"
+    },
+    {
+     "passage": 3,
+     "quote": "we will be focusing more on these lines because we are building a lyophili sation , GLP -1 ampoules, and critical care injectables for these markets"
     }
    ],
    "focus": "emerging",
    "made_for": "not clear",
-   "scale": "Rs.215 crore project with completion Jul 2027; injectable capacity rising to ~154.66 mn units p.a. (~47% above the ~105 mn from the earlier upgradation plan); Unit III expansion +81% capacity; existing domestic critical care franchise ~INR52 crores",
-   "what": "Through an asset acquisition and its Rs.215 crore Unit IV project (completion July 2027), the company is adding lyophilisation and GLP-1 injectable manufacturing, including GLP-1 ampoules and a pre-filled syringe/cartridge combi-filling line for GLP-1 products. Nothing is commercial yet — equipment purchase orders have been placed and the facility is targeted at EU-GMP/USFDA standards."
+   "scale": "₹215 crore project (₹83.83 crore of IPO money) lifting total injectable capacity to ~154.66 mn units p.a., ~47% above the ~105 mn alternative; no GLP-1-specific capacity or revenue figure stated",
+   "what": "Through 60%-owned Saicriti Pharma, Sai Parenterals is building out a part-built injectable plant at Gummadidala that adds lyophilisation and GLP-1 manufacturing capability, including a pre-filled syringe and cartridge combi-filling line for GLP-1 products. Nothing is commercial yet — completion is targeted for July 2027 with exports from FY28."
   },
-  "stamp": "e564e08bb3fad11c20769e7df2dd1508"
+  "stamp": "d77495abc652bcfc55debfffe19c6de8"
  },
  "cdmo::highlight::peptides::SAKAR": {
   "answer": {
@@ -1116,24 +1120,24 @@
    "_model": "claude-opus-5",
    "evidence": [
     {
-     "passage": 4,
+     "passage": 5,
      "quote": "Peptides R&D facility is now fully operational and pilot scale production is targeted for Q4FY27, with initial CRO revenue from pilot scale production anticipated in Q2FY28"
     },
     {
-     "passage": 5,
-     "quote": "Board approves infusion of up to ₹50 crore, as a loan, into subsidiary SMS Peptides Private Limited; building on the ₹8 crore investment made in FY26 to establish its dedicated peptide R&D facility"
+     "passage": 2,
+     "quote": "parallelly at the same time, we are looking for CRO and CDMO opportunities at peptide scale, starting off with Tier C, Tier B customers and then probably proceed up the ladder for a Tier A customer"
     },
     {
-     "passage": 1,
-     "quote": "the first one would be generic peptides. So that -- so there are different type s of peptides that we've selected. Some range from GLPs to we are looking at cosmetic peptides as well."
+     "passage": 6,
+     "quote": "Board approves infusion of up to ₹50 crore, as a loan, into subsidiary SMS Peptides Private Limited; building on the ₹8 crore investment made in FY26 to establish its dedicated peptide R&D facility"
     }
    ],
    "focus": "emerging",
    "made_for": "both",
-   "scale": "₹8 crore invested in FY26 to establish the peptide R&D facility plus board approval for up to ₹50 crore loan into SMS Peptides Private Limited; pilot-scale samples targeted Q4FY27, initial CRO revenue Q2FY28, pipeline fully operational by FY29; 'multiple products' under development (number not stated)",
-   "what": "SMS Pharma has set up a dedicated peptide R&D facility under subsidiary SMS Peptides Private Limited, with a separate CEO and team, developing generic peptides (including GLP-1s and cosmetic peptides) and building peptide CRO/CDMO services. Pilot-scale production is targeted for Q4FY27 with first CRO revenue expected Q2FY28 and meaningful contribution from FY29."
+   "scale": "₹8 crore invested in FY26 to set up the peptide R&D facility plus a board-approved loan of up to ₹50 crore into SMS Peptides Private Limited (99.9%-owned); development across 'multiple products'; pipeline projected fully operational by FY29; currently no revenue",
+   "what": "SMS Pharmaceuticals is building a peptide business through its subsidiary SMS Peptides, with an operational peptide R&D facility working on generic peptides (including GLP-type and cosmetic peptides) plus CRO/CDMO services for external customers. Pilot-scale production is targeted for Q4FY27 with first CRO revenue expected in Q2FY28; the business is currently pre-revenue."
   },
-  "stamp": "369b4da9fed78da38e7eb91d094a4e59"
+  "stamp": "750062c5c41692eff1ffaf1f78f830d5"
  },
  "cdmo::highlight::peptides::SOLARA": {
   "answer": {
@@ -1400,41 +1404,31 @@
     {
      "confidence": "medium",
      "symbol": "524202",
-     "what": "Besides pharma-grade lactose/excipients, runs a formulations unit doing contract and loan-licence manufacturing of tablets, capsules and liquids for other pharma brands."
-    },
-    {
-     "confidence": "medium",
-     "symbol": "524790",
-     "what": "API manufacturer at Aurangabad (Telangana) that also undertakes custom synthesis and contract manufacturing of APIs/intermediates for other pharma companies."
-    },
-    {
-     "confidence": "medium",
-     "symbol": "530313",
-     "what": "Makes APIs and intermediates, including contract/custom manufacturing of molecules for other pharmaceutical companies."
+     "what": "Besides its own pharma-grade lactose/excipients, it manufactures oral solid and liquid formulations on contract/loan-licence basis for other pharmaceutical companies."
     },
     {
      "confidence": "medium",
      "symbol": "524828",
-     "what": "Manufactures finished dosage forms (tablets, capsules, injectables) largely on contract/loan-licence basis for other pharma brands and export customers."
+     "what": "Manufactures tablets, capsules and injectables on contract for Indian and overseas pharmaceutical companies alongside its own branded/export formulations."
     },
     {
      "confidence": "medium",
      "symbol": "523620",
-     "what": "Hyderabad formulations plant making injectables, ointments and liquids on contract manufacturing basis for other pharma brands alongside its own products."
+     "what": "Hyderabad-based formulations plant that does loan-licence/contract manufacturing of finished dosage forms for other pharma brands."
+    },
+    {
+     "confidence": "medium",
+     "symbol": "524790",
+     "what": "API and intermediate maker that also undertakes custom synthesis/contract manufacturing of APIs for other pharma companies."
     },
     {
      "confidence": "medium",
      "symbol": "524288",
-     "what": "Agrochemical formulator and technical manufacturer that also does toll/contract manufacturing of pesticide actives and formulations for other crop-science companies."
-    },
-    {
-     "confidence": "medium",
-     "symbol": "524506",
-     "what": "Manufactures pharmaceutical formulations on contract basis for group/third-party brands (notably Themis Medicare) in addition to its own products."
+     "what": "Agrochemical technicals and formulations plant that does toll/contract manufacturing of pesticide actives and formulations for crop-science companies."
     }
    ]
   },
-  "stamp": "68ad94ac0dbb52ded918dce05332a97e"
+  "stamp": "06ef70ff27ccbca316f78955bfe0040c"
  },
  "cdmo::knowledge-listed::10": {
   "answer": {
@@ -2115,6 +2109,18 @@
   },
   "stamp": "a6e4bb632d53733153857741ec9cc0a0"
  },
+ "cdmo::member::524400": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [],
+   "membership": "not a member",
+   "share_of_business": "not stated",
+   "what_it_sells": "",
+   "why": "The passages only describe the company's internal R&D — process development for its own bulk drugs, analytical methods and chemical synthesis — with benefits accruing to its own yields, margins and product quality. Nothing indicates it develops or manufactures drug substances, intermediates or formulations to order for other companies' products."
+  },
+  "stamp": "805988375fcc95f48fff748d4a112737"
+ },
  "cdmo::member::524790": {
   "answer": {
    "_model": "claude-opus-5",
@@ -2197,30 +2203,47 @@
   },
   "stamp": "7c548ae9fa4fd83c56ff2ef81a01fb04"
  },
+ "cdmo::member::531173": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "low",
+   "evidence": [
+    {
+     "passage": 1,
+     "quote": "OPPORTUNITIES @) Increased usage of contract manufacturing services by large Pharmaceutical Companies / Pharmaceutical Traders."
+    }
+   ],
+   "membership": "peripheral",
+   "share_of_business": "not stated",
+   "what_it_sells": "The passages only hint that the company could act as a contract manufacturer for large pharmaceutical companies and pharmaceutical traders; no actual contract development or manufacturing service, customer or product is described.",
+   "why": "The single passage lists rising use of contract manufacturing services by large pharma companies and traders as an OPPORTUNITY in the company's SWOT, which implies it positions itself as a potential supplier of such services rather than reporting any existing CDMO revenue or business line. With no named segment, customer, order or revenue figure anywhere in the passages, the connection is at the edge of the business."
+  },
+  "stamp": "46dcffbb6c84dd70e5a54e7fbaf7a445"
+ },
  "cdmo::member::531569": {
   "answer": {
    "_model": "claude-opus-5",
    "confidence": "high",
    "evidence": [
     {
-     "passage": 4,
+     "passage": 6,
      "quote": "CDMO : Contract manufacturing for injectables & orals"
     },
     {
-     "passage": 8,
-     "quote": "our CDMO business is not a job work. It's a brand that we have been manufacturing for them and have regulatory approvals for those brands from the DCGI , as well as various countries."
+     "passage": 10,
+     "quote": "No, o ur CDMO business is not a job work. It's a brand that we have been manufacturing for them and have regulatory approvals for those brands from the DCGI"
     },
     {
-     "passage": 15,
+     "passage": 17,
      "quote": "Regarding the CDMO business, it is not an area of focus for us, currently it contributes around 10% to 11% in the total revenue mix of the base business."
     }
    ],
    "membership": "core segment",
-   "share_of_business": "Around 10-11% of the total revenue mix of the base business (Aug 2024 call); described repeatedly as a 'very small portion' of revenue with 'nominal revenue', against exports of own formulations at 78.5%-93.1% of revenue; order book guided for ~20% CDMO growth.",
-   "what_it_sells": "Sanjivani manufactures other companies' branded injectables and oral solid dosages under contract — holding the regulatory approvals (DCGI and other countries) for those third-party brands — mainly for the Indian domestic market, for clients such as Macleods and Gland Pharma, plus oral/nutraceutical CDMO work.",
-   "why": "CDMO is a separately named and reported line — it appears as a listed 'CDMO Key Clients' section in every investor presentation and annual report and in the 'Business At A Glance' facts as 'Contract manufacturing for injectables & orals', with its own order book and growth guidance. It is not the main business, since most revenue is export sales of the company's own formulations, so it is a core segment rather than pure play."
+   "share_of_business": "About 10-11% of the total revenue mix of the base business (Aug 2024 call); domestic sales were 21.5% of FY26 revenue, with management repeatedly calling CDMO revenue 'nominal'/'a very small portion', growing ~20% a year",
+   "what_it_sells": "Contract development and manufacturing of injectables and oral solids (and nutraceuticals) for other pharmaceutical companies' brands in India — manufacturing their brands under its own DCGI and country regulatory approvals, not job work, for clients such as Macleods and Gland Pharma.",
+   "why": "The passages show Sanjivani selling contract manufacturing to third-party pharma clients as its primary Indian-market activity, and it is reported as a distinct named line — a 'CDMO Key Clients' section and CDMO disclosure in every investor presentation and annual report, with its own order book and growth guidance. It is not pure play because exports of the company's own formulations (78-93% of revenue) dominate, so CDMO is a separately described segment rather than the main business."
   },
-  "stamp": "c1e1be5a3cac64daf70a3d14267c44f8"
+  "stamp": "7035ff925c564461090ac7f271a3fb84"
  },
  "cdmo::member::532039": {
   "answer": {
@@ -2292,6 +2315,18 @@
    "why": "The company repeatedly lists 'our contract manufacturing and institutional sales business' among its own competitive strengths, showing it genuinely sells injectable contract manufacturing to other companies rather than only buying it. The passages give no revenue split or separate segment reporting, and contract manufacturing sits alongside its own diverse injectable product portfolio and distribution network, so it is one part of a broader offering rather than a reported segment."
   },
   "stamp": "fbc2e33749bd0195e0c6276147de5add"
+ },
+ "cdmo::member::538964": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [],
+   "membership": "not a member",
+   "share_of_business": "not stated",
+   "what_it_sells": "",
+   "why": "The single passage is a generic industry-outlook remark from the annual report about the role CDMOs and CMOs can play in India's pharmaceutical landscape, not a statement that Mercury Laboratories offers contract development or manufacturing services. Nothing in the passages shows the company selling development or manufacturing capacity to other companies' products."
+  },
+  "stamp": "e5cca1f03cea65e7f289a1a7224d0be5"
  },
  "cdmo::member::540686": {
   "answer": {
@@ -2453,24 +2488,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 4,
-     "quote": "ACCPL provides Contract Development and Manufacturing (CDMO) services to domestic and international pharmaceutical companies."
+     "passage": 2,
+     "quote": "The core and essentially the whole business: it develops and manufactures formulations to customers' specifications, who then market them under their own brands"
     },
     {
-     "passage": 16,
+     "passage": 18,
      "quote": "we operate a manufacturing u nits for our CDMO business, with a cumulative formulations manufacturing capacity of 1.027 billion units annually."
     },
     {
-     "passage": 9,
-     "quote": "Year-on-year growth of 135.59%, driven by strong volume expansion post IPO funded capex, a richer mix of value-added CDMO and private label formulation across oral solids, oral liquids, external preparations and oral powders"
+     "passage": 4,
+     "quote": "Accretion provides contract development and manufacturing operations services, private label and third-party manufacturing for merchant exporter, domestic marketer and international clients."
     }
    ],
    "membership": "pure play",
-   "share_of_business": "Revenue of Rs 43.74 crore, up 135.59% YoY, driven by a richer value-added CDMO/private-label mix; CDMO manufacturing capacity of 1.027 billion units annually. Exact CDMO revenue share not stated.",
-   "what_it_sells": "Accretion provides contract development and manufacturing (CDMO) services — making oral solid, liquid, powder, capsule and external-preparation formulations to order for domestic and international pharmaceutical companies, merchant exporters and domestic marketers, including private label/third-party manufacturing and CTD dossier licensing.",
-   "why": "The company repeatedly identifies itself as a CDMO — 'As a CDMO, our vision...', 'we operate a manufacturing unit for our CDMO business' — and its revenue growth is attributed to the CDMO/private-label formulation mix, so contract manufacturing for other companies' brands is the primary business rather than one line among many. Own-brand exports and dossier licensing are described as adjacent parts of the same diversified model, but CDMO services lead the business model and the self-description throughout."
+   "share_of_business": "Described as 'the core and essentially the whole business', with domestic sales 'contract manufacturing only as of now'; revenue Rs 43.74 crore, up 135.59% YoY on a richer value-added CDMO/private-label mix; CDMO manufacturing capacity of 1.027 billion units annually.",
+   "what_it_sells": "Accretion develops and manufactures finished pharmaceutical formulations — tablets, capsules, oral liquids, oral powders and external preparations — to the specifications of domestic and international pharma companies, merchant exporters and marketers, who sell them under their own brands (CDMO, private label and third-party/loan-licence manufacturing). It also licenses CTD dossiers it has developed.",
+   "why": "Multiple company documents — business description, earnings call, presentation and annual report — state it operates as a CDMO on a B2B basis, making formulations to customers' specifications for them to market under their own brands, and its whole installed capacity is described as serving 'our CDMO business'. The only adjacent lines (own-brand exports, dossier licensing) are minor next to a model management itself calls essentially all contract manufacturing."
   },
-  "stamp": "b91c88fe5ce9832560daa0344bd561e1"
+  "stamp": "6fd4aae07c7c1107c1e5cee456972443"
  },
  "cdmo::member::ACUTAAS": {
   "answer": {
@@ -2856,24 +2891,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 6,
+     "passage": 8,
      "quote": "Business Verticals Active Pharmaceutical Ingredients (APIs) & Intermediates Finished Dosage Formulation (FDFs)CDMO"
     },
     {
-     "passage": 11,
+     "passage": 13,
      "quote": "The Company has entered into a definitive CDMO agreement with esteemed UK/EU based customers for the supply of 30 Active Pharmaceutical Ingredient (APIs) ▪BHL will undertake the development and supply of these molecules, which will be exclusively manufactured for its clientele"
     },
     {
-     "passage": 12,
-     "quote": "our API export business delivered standout growth of 68.4% YoY, supported by growing demand in regulated markets and the ramp -up of commercial CDMO supplies"
+     "passage": 3,
+     "quote": "It's called a CDMO business. It's a CDMO where we do our development, we give it to the like we gave Cenobamate to the eight partners."
     }
    ],
    "membership": "core segment",
-   "share_of_business": "Not stated as a revenue share; a 30-API CDMO agreement with UK/EU customers, commercial CDMO supplies cited behind 68.4% YoY API export growth, and a nutraceutical CDMO launch worth about INR10–12 crore this year.",
-   "what_it_sells": "Bajaj Healthcare develops and manufactures APIs, intermediates and finished dosage formulations exclusively for third-party clients under CDMO agreements — including a definitive contract with UK/EU customers for 30 APIs — plus CDMO formulation/nutraceutical supply for partners' brands.",
-   "why": "CDMO is listed as one of the company's three named business verticals alongside APIs/Intermediates and FDFs, with its own slide, contracts and validation-batch supplies, so it is reported separately rather than incidentally. It is not the majority of revenue — the core remains its own APIs, intermediates and formulations — so it sits as a core segment rather than pure play."
+   "share_of_business": "Not stated as a revenue share; disclosed items are a 30-API CDMO agreement with UK/EU customers (earlier 15 APIs), commercial CDMO supplies cited as supporting 68.4% YoY API export growth, and Cenobamate CDMO launch of about INR 10–12 crore in FY27.",
+   "what_it_sells": "Bajaj Healthcare sells contract development and manufacturing to other pharma companies: a definitive CDMO agreement with UK/EU customers for development and exclusive supply of 30 APIs, plus formulation CDMO where it develops products and hands them to marketing partners (e.g. Cenobamate tablets through eight Indian partners) and nutraceutical raw material for an innovator.",
+   "why": "The company lists CDMO as one of its three named business verticals alongside APIs/Intermediates and Finished Dosage Formulations, and reports it separately with its own contracts, DMF/CEP filings and dedicated capacity. It is clearly a seller of development and manufacturing for other companies' products, but APIs and formulations remain the bulk of revenue, so it is a core segment rather than a pure play."
   },
-  "stamp": "8ede873efaddaf8324097650e86cd59c"
+  "stamp": "c24b4c511456ebf78bafe69685fb0c09"
  },
  "cdmo::member::BALPHARMA": {
   "answer": {
@@ -2893,24 +2928,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 4,
-     "quote": "CDMO business expected to grow at sustainable 5 -7% CAGR"
+     "passage": 1,
+     "quote": "CDMO / CMO business: Contract development and manufacturing of cytotoxic oncology products for other Indian pharma majors"
     },
     {
-     "passage": 5,
-     "quote": "CMO: Most trusted CMO partner in India catering to marquee customers Trusted PartnersWe value our CDMO partners Growth StrategyLargest Oncology CMO"
+     "passage": 6,
+     "quote": "Branded Segment CDMO Exports Others 140 Cr 149 Cr 71 Cr 25 Cr FY26 Revenue"
     },
     {
-     "passage": 27,
-     "quote": "Strong Growth in CMO aided by Established supplier to leading Indian pharma companies"
+     "passage": 7,
+     "quote": "CMO: Most trusted CMO partner in India catering to marquee customers Trusted Partners We value our CDMO partners Growth Strategy Largest Oncology CMO"
     }
    ],
    "membership": "core segment",
-   "share_of_business": "CDMO was INR 149 Crs of FY26 revenue (vs Branded 140 Cr, Exports 71 Cr, Others 25 Cr), roughly 39% of sales; H1 FY27 CMO grew 21% to INR 95 Crs from INR 79 Crs, with 50+ partner companies.",
-   "what_it_sells": "Beta Drugs manufactures oncology formulations — including injectables and lyophilized products, backed by in-house API and NDDS capability — on a contract basis for other Indian pharma brands, which it reports as its CMO/CDMO business with 50+ partner companies.",
-   "why": "The company explicitly sells contract manufacturing of its partners' oncology products and reports CDMO/CMO as a distinct reported vertical alongside branded, exports and API, with its own revenue figure and growth rate. At ~INR 149 Crs of ~INR 385 Crs FY26 revenue it is the largest single line but not most of the business, so it is a core segment rather than pure play."
+   "share_of_business": "INR 149 crores of FY26 revenue (vs branded 140 Cr, exports 71 Cr, API 25 Cr), the single largest revenue line at roughly 39% of sales; ~50% gross margin; grew 8% in FY25-26 and 21% in H1 FY27 (INR 79 Cr to 95 Cr); 50+ partner companies, 20+ top pharma clients over 5 years.",
+   "what_it_sells": "Beta Drugs does contract development and manufacturing of cytotoxic/oncology formulations — including injectables and lyophilized products, and increasingly its NDDS molecules — for other large Indian pharma companies such as Glenmark, Intas, Alkem, Cadila and Torrent. It reports this CDMO/CMO business as a separate revenue vertical alongside branded sales, exports and API.",
+   "why": "The passages show Beta selling contract development and manufacturing of oncology products to other innovator/generic pharma companies, reported and discussed as its own named vertical with its own revenue figure, growth rate and partner list. It is the largest single line but under half of total revenue, with branded formulations, exports and API making up the rest, so it is a core segment rather than a pure play."
   },
-  "stamp": "4dbfee34a4e2d961c683bb0486e81124"
+  "stamp": "ceb5963197302495e007272ffe356467"
  },
  "cdmo::member::BHAGCHEM": {
   "answer": {
@@ -3017,24 +3052,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 21,
-     "quote": "Contract Development and Manufacturing Operaons Parculars Manufacturing Trading of Contract Total of Pharma Pharma Development and products products Manufacturing Operaons Revenue from operaons 21,096.57 6,215.69 7,230.87 34,543.13"
+     "passage": 23,
+     "quote": "Contract Development and Manufacturing Operaons ... Revenue from operaons 21,096.57 6,215.69 7,230.87 34,543.13"
     },
     {
-     "passage": 20,
+     "passage": 8,
      "quote": "Business model —(1) own products out -licensed to global front -end partners (milestone + transfer price + profit -share); (2) CDMO / CMO services for large generic & innovator pharma"
     },
     {
-     "passage": 3,
+     "passage": 5,
      "quote": "We are we are currently working on 48 different projects under both CDMO and CMO banner across 18 to 19 different clients."
     }
    ],
    "membership": "core segment",
-   "share_of_business": "Reported as a separate segment: 'Contract Development and Manufacturing Operations' revenue of 7,230.87 out of total 34,543.13 (c.21% of group revenue); 48 projects under CDMO and CMO across 18-19 clients; Innoxel FY27 out-licensing revenue guidance ₹70-90 Cr.",
-   "what_it_sells": "Through subsidiaries (Innoxel Lifesciences, and the planned Varenyam Bio biologics unit) the group sells CDMO/CMO services — development and sterile manufacturing of complex injectables, liposomal and long-acting injectables, prefilled syringes and oral liquids — to large generic and innovator pharma clients for US/EU markets.",
-   "why": "Contract Development and Manufacturing Operations is a distinct reported segment in the annual report and the CDMO business is housed in named subsidiaries (Innoxel, Varenyam Bio) described separately in the investor presentation. It is not the majority of revenue — the anchor standalone business is export-led own FDF manufacturing and trading — so it is a core segment rather than pure play."
+   "share_of_business": "Segment revenue from Contract Development and Manufacturing Operations of 7,230.87 (lakhs) out of total 34,543.13, i.e. about 21% of consolidated revenue; Innoxel revenue grew 174% to INR 72.4 crore, with 48 projects across 18-19 clients and FY27 out-licensing revenue guidance of ₹70-90 Cr.",
+   "what_it_sells": "Through its 55.9%-owned subsidiary Innoxel Lifesciences (and the planned Varenyam Bio biologics/biosimilars plant), the group sells CDMO and CMO services — development and USFDA/EU-GMP-cleared manufacture of complex injectables, liposomal and long-acting formulations, oncology products and 505(b)(2)/ANDA products — to large generic and innovator pharma partners in the US and Europe. It also reports a separate 'Contract Development and Manufacturing Operations' segment alongside its own-product formulation manufacturing and trading.",
+   "why": "The company reports 'Contract Development and Manufacturing Operations' as a distinct accounting segment and describes Innoxel Lifesciences as an 'innovation-driven CDMO' subsidiary selling CDMO/CMO services to large generic and innovator pharma, so the category is a named, separately reported business line. It is not pure play because the anchor standalone business is export-led manufacture and sale of its own finished dosage formulations, plus a branded-generic arm, with CDMO at roughly a fifth of revenue."
   },
-  "stamp": "5a50d6850f8a1d2b5534f704b55f13f0"
+  "stamp": "d3b7c492cf845a719b8303995e56562d"
  },
  "cdmo::member::BROOKS": {
   "answer": {
@@ -3230,24 +3265,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 31,
-     "quote": "The contribution of the Contract Development and Manufacturing Organisation (“CDMO”) segment of the business stood at 83% of the overall business generated during the year."
+     "passage": 7,
+     "quote": "Dishman Carbogen Amcis Limited is a fully integrated CDMO (Contract Development and Manufacturing Organisation) company with strong capabilities right from process research & development to late stage clinical and commercial manufacturing and supply of API to innovator pharmaceutical companies."
     },
     {
-     "passage": 4,
-     "quote": "Dishman Carbogen Amcis Limited is a fully integrated CDMO (Contract Development and Manufacturing Organisation) company with strong capabilities right from process research & development to late stage clinical and commercial manufacturing"
+     "passage": 27,
+     "quote": "roughly about 81% of the revenue was contributed by the CDMO segment for the quarter, and it was 83% for the full financial year"
     },
     {
-     "passage": 21,
+     "passage": 24,
      "quote": "Contract Development and Manufacturing Organisation (CDMO) services are the cornerstone of our business and the engine of our clients' success."
     }
    ],
    "membership": "pure play",
-   "share_of_business": "CDMO segment was 83% of revenue in FY26 (₹2,441 crore / ₹24,412.5 mn), 78% of H1FY27 revenue (₹9,290.4 mn) and 77% of Q2FY27 (₹3,887.5 mn); the rest is the Marketable Molecules segment.",
-   "what_it_sells": "Dishman Carbogen Amcis sells integrated contract development and manufacturing services to innovator pharmaceutical companies — process R&D in Switzerland, late-stage clinical and commercial manufacture of APIs, high-potent APIs and intermediates in India, and finished/sterile injectable formulations from its French site.",
-   "why": "The company describes itself as a fully integrated CDMO selling development and manufacturing to innovator pharma clients, and reports CDMO as its primary reporting segment. That segment contributes roughly 77–83% of revenue, so the category is the main business rather than one line among many."
+   "share_of_business": "CDMO is a reported segment at ₹24,412.5 mn in FY26 (83% of ₹29,319 mn total revenue); 78% of H1FY27 revenue (₹9,290 mn of ₹11,850 mn), with Marketable Molecules the remainder.",
+   "what_it_sells": "Dishman Carbogen Amcis sells integrated contract development and manufacturing services to innovator pharmaceutical companies — process R&D in Switzerland, clinical to commercial API/intermediate/high-potent API manufacturing in India, and finished sterile injectable formulations from its French plant.",
+   "why": "The company describes itself as a fully integrated CDMO and reports CDMO as its primary revenue segment, accounting for roughly 78–83% of total revenue across recent quarters. The remaining 'Marketable Molecules' segment is the minority, so contract development and manufacturing is unambiguously the main business."
   },
-  "stamp": "08e837b685c70e971fe1add0b5a5f91b"
+  "stamp": "03fef7d2d66b11d87065f5405f687f40"
  },
  "cdmo::member::DEEPAKNTR": {
   "answer": {
@@ -3477,6 +3512,31 @@
   },
   "stamp": "b67451b5901e96ee4d99ab28e13400bc"
  },
+ "cdmo::member::FREDUN": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "passage": 8,
+     "quote": "we are metamo rphizing from a contract manufacturing company with our own brands and expor ts to actually having our own branded lines in India"
+    },
+    {
+     "passage": 6,
+     "quote": "we are reshaping our pharmaceutical core through Fredun Gx, with a clear roadmap to transition from contract manufacturing to building a branded generics portfolio over the longer term"
+    },
+    {
+     "passage": 7,
+     "quote": "to penetrate the local Tier 2, Tier 3, Tier 4 distribution markets in India and to reduce our dependency on OEM and third-party manufacturing"
+    }
+   ],
+   "membership": "pure play",
+   "share_of_business": "Not stated as a figure; management describes the company as having been \"a contract manufacturing company\" being transitioned away from, with FY25 revenue mix given only as domestic 83% / export 17%.",
+   "what_it_sells": "Fredun manufactures and supplies pharmaceutical formulations (generics across antidiabetics, anti-infectives, cardiac and related ranges) on an OEM/third-party basis for other pharma companies' brands, from its Palghar plant and outsourced sites, alongside exports. It is now building its own branded generics line (Fredun Gx) to reduce dependence on that contract manufacturing revenue.",
+   "why": "Management self-describes the business as metamorphosing \"from a contract manufacturing company\" and the annual report sets a roadmap to \"transition from contract manufacturing to building a branded generics portfolio,\" with supply to leading Indian pharma companies — so selling OEM/third-party manufacturing is currently the core revenue base, not a side line. The passages also show it buys contract manufacturing at 37 sites, but that is capacity for its own supply obligations and does not displace its clear role as a seller of OEM/third-party manufacturing."
+  },
+  "stamp": "44f62da5c1f97a6008d06f0791e09176"
+ },
  "cdmo::member::GLAND": {
   "answer": {
    "_model": "claude-opus-5",
@@ -3616,24 +3676,24 @@
    "confidence": "medium",
    "evidence": [
     {
-     "passage": 10,
+     "passage": 12,
      "quote": "So MicroBiopharm is 100% API CDMO. There is very little formulation, probably about 4% or 5% formulation, which is there and APIs, which are predominantly made by fermentation. And 60% of their business is currently CDMO."
     },
     {
-     "passage": 14,
-     "quote": "is a Japan based pharmaceutical Company engaged in the research, development and manufacturing of APIs, intermediates and contract development and manufacturing (CDMO) services."
+     "passage": 4,
+     "quote": "these initiatives position GTBL as an innovation -led pharmaceutical company with a growing CDMO capability, a wide therapy area and a strong foundation for sustainable long term growth."
     },
     {
-     "passage": 5,
-     "quote": "Rare domestic CDMO player capable of providing services from discovery, development to commercial manufacturing"
+     "passage": 16,
+     "quote": "is a Japan based pharmaceutical Company engaged in the research, development and manufacturing of APIs, intermediates and contract development and manufacturing (CDMO) services."
     }
    ],
-   "membership": "core segment",
-   "share_of_business": "MBJ's FY26 revenue was JPY 9.5 Bn (INR 561.82 Crs) and '60% of their business is currently CDMO'; MBJ serves the top 6 global pharma customers for 20+ years with 40% of revenues from outside Japan.",
-   "what_it_sells": "Through its acquired Japanese subsidiary MicroBioPharm Japan, the company sells contract development and manufacturing services — fermentation-based APIs and intermediates (plus a little formulation) made to order for other pharmaceutical companies, spanning discovery, clinical development and commercial manufacturing, alongside GTBL's own fermentation-based API/intermediate business.",
-   "why": "The passages describe CDMO as a separately reported and described business — MBJ is a named subsidiary 'engaged in the research, development and manufacturing of APIs, intermediates and contract development and manufacturing (CDMO) services', with 60% of its revenue from CDMO and its own 'end-to-end CDMO platform' slides. It is not yet pure play because GTBL's legacy base is its own fermentation API/intermediate manufacturing and management repeatedly frames full CDMO status as a transition/aspiration ('growing CDMO capability')."
+   "membership": "offering",
+   "share_of_business": "Not stated for GTBL standalone — its own revenue today is Rifa-S intermediates at roughly INR40 crores a quarter; the acquired MBJ has FY26 revenue of JPY 9.5 bn (INR 561.82 crs) of which about 60% is CDMO.",
+   "what_it_sells": "Fermentation-based contract development and manufacturing: GTBL is moving from selling its own Rifa-based fermentation intermediates/APIs into offering CDMO services (precision fermentation, peptides, plasmids, bio-conversion, immunosuppressant and oncology APIs), largely through its MicroBiopharm Japan acquisition, which supplies APIs and intermediates on contract to other pharmaceutical companies.",
+   "why": "The passages show management repeatedly describing a 'growing CDMO capability' and an explicit transition to a 'fermentation-based CDMO', with the acquired Japanese business selling contract development and manufacturing (about 60% of its revenue) to other pharma companies. But GTBL's own revenue today is still its intermediates sold to API makers and the CDMO work is not yet a separately reported segment of GTBL, so it is a genuine but not-yet-named part of a broader offering."
   },
-  "stamp": "78b8de59896e92ea9b476496056b9678"
+  "stamp": "49a466f78b59f097654b83222c2f067e"
  },
  "cdmo::member::HESTERBIO": {
   "answer": {
@@ -3653,24 +3713,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 12,
+     "passage": 15,
      "quote": "In % Q1FY27 Q2FY26 Q2FY27 CDMO 59% 52% 51% Own Products 41% 48% 49%"
     },
     {
-     "passage": 4,
-     "quote": "We signed a multi -year CDMO contract with a Europe -based global agrochemical company for the manufacture and supply of a specialised product to international markets ."
+     "passage": 3,
+     "quote": "CDMO segment (within Pharma): Contract development and manufacturing of APIs, intermediates and key starting materials for global drug innovators and emerging biopharma firms in the US, Europe and Japan"
     },
     {
      "passage": 7,
-     "quote": "What We Offer • Contract development and manufacturing • APIs and intermediates"
+     "quote": "We signed a multi -year CDMO contract with a Europe -based global agrochemical company for the manufacture and supply of a specialised product to international markets"
     }
    ],
    "membership": "core segment",
-   "share_of_business": "CDMO is reported as a revenue split line in both segments: Pharmaceuticals CDMO 51% of segment revenue in Q2FY27 (₹278 Cr segment revenue) and 52% in FY26; Crop Protection CDMO 54% in Q1FY27 and 65% in FY26 — roughly half to two-thirds of each segment, versus Own Products.",
-   "what_it_sells": "Hikal sells contract development and manufacturing to innovator and generic customers — process development through commercial-scale manufacture of APIs, intermediates and specialty molecules for pharmaceutical companies, plus custom synthesis and custom manufacturing for global agrochemical innovators.",
-   "why": "The passages show Hikal selling contract development and manufacturing to pharma innovators and to a Europe-based global agrochemical company, including a signed multi-year CDMO supply contract, so it is clearly a seller in the category. It is reported as a discrete, separately quantified business line (\"CDMO\" vs \"Own Products\" revenue split in both the Pharmaceutical and Crop Protection segments) rather than the whole company, which still retains a large own-products/API portfolio."
+   "share_of_business": "CDMO was 51% of pharma revenue in Q2FY27 (pharma revenue Rs 278 crore; CDMO 59% in Q1FY27, 52% in Q2FY26), described elsewhere as roughly 30-40% of pharma sales; crop protection also has a CDMO portion, and a multi-year CDMO contract with a Europe-based global agrochemical company was signed.",
+   "what_it_sells": "Hikal sells contract development and manufacturing — process development through commercial-scale manufacture of APIs, intermediates and key starting materials for global pharma innovators and emerging biopharma, plus custom synthesis/CDMO for agrochemical innovators and long-term CDMO contracts in animal health.",
+   "why": "The passages show Hikal explicitly selling contract development and manufacturing to innovator customers and reporting 'CDMO' as a separate revenue line against 'Own Products' in its pharma and crop protection disclosures. It is a distinctly named and separately reported business line and strategic growth driver, but the company also sells its own catalogue APIs and legacy agrochemicals, so CDMO is not the whole company."
   },
-  "stamp": "e873c06b88ba60e85704533f734a150b"
+  "stamp": "d5310939869c382e953e945a36f1adf9"
  },
  "cdmo::member::INDGN": {
   "answer": {
@@ -3727,49 +3787,49 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 8,
+     "passage": 10,
      "quote": "Out of this, CDMO revenue was approximately ■65 crore, and ■125 crore was for our ownbranding products. Aaryan Bhatia: So the ■65 crore is CDMO contract manufacturing? Gagan Aggarwal: Yes, that is correct."
     },
     {
-     "passage": 28,
+     "passage": 30,
      "quote": "The first is the international CDMO and out-licensing business, anchored by partnerships with Viatris, Manx, Arrotex, Chanelle and Wockhardt. Contract manufacturing relationships here average 9 to 10 years"
     },
     {
-     "passage": 16,
-     "quote": "we should do export sales of around ■750 crores and 45% of this should be the CDMO business"
+     "passage": 8,
+     "quote": "The quarter saw the commercialization of our Viatris (Ireland, Europe), Manx (UK) and Arrotex (Australia) CDMO Partnerships /Own -Brands , expected to contribute an incremental ₹200 -220 crore of revenue in FY27"
     }
    ],
    "membership": "core segment",
-   "share_of_business": "CDMO revenue was ~₹65 crore of ~₹190 crore export revenue in Q2FY27 (~₹100 crore in H1FY27); management expects ~45% of ~₹750 crore export sales in FY27 to be CDMO, with incremental ₹100-130 crore in FY27 and the CDMO business targeted to grow from ₹180 crore to over ₹600 crore in three years.",
-   "what_it_sells": "Contract development and manufacturing of finished dosage formulations (tablets, capsules, sachets, liquids) for other pharmaceutical companies' brands — commercialized CDMO partnerships with Viatris (Europe), Manx (UK), Arrotex (Australia), Chanelle, Wockhardt and a Tiefenbacher deal for Atorvastatin. It previously also ran an API/CRAMS contract research and manufacturing business, since divested.",
-   "why": "Management reports CDMO as a distinct, separately quantified business line alongside own-brand exports and domestic formulations, naming its customers, revenue run-rate and growth targets. It is clearly selling contract manufacturing of other companies' products, but it is one of several engines rather than the majority of revenue, so core segment rather than pure play."
+   "share_of_business": "~₹65 crore of ~₹190 crore export revenue in Q2 FY27 (about 27% of total sales); CDMO business targeted to grow from ₹180 crore to over ₹600 crore in three years, with ₹100-130 crore incremental revenue in FY27.",
+   "what_it_sells": "Contract development and manufacturing of finished dosage formulations (tablets, capsules, granules, sachets) for global generic companies — Viatris, Manx, Arrotex, Tiefenbacher, Chanelle and Wockhardt — including products it developed itself (Macrogol) and technology transferred in (Ibuprofen, Clarithromycin granules).",
+   "why": "The company reports CDMO as a distinct revenue line separate from own-brand exports and domestic formulations, naming the partners, products and quarterly CDMO revenue. It is a substantial but minority share of sales (~27%), with own-brand and domestic formulations making up the rest, so it is a core segment rather than a pure play."
   },
-  "stamp": "a1cbc93468d512a211dfb9034cc12669"
+  "stamp": "66e6bb2e555ec1f686de666f6b2ca961"
  },
  "cdmo::member::INFLUX": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "medium",
+   "confidence": "high",
    "evidence": [
     {
-     "passage": 4,
-     "quote": "Influx Healthtech is a contract development and manufacturing organization (CDMO) specializing in nutraceuticals, cosmetics, pet care, and homecare"
+     "passage": 1,
+     "quote": "Influx Healthtech is an Indian contract development and manufacturing organisation (CDMO) — it does not sell its own brands, but develops and manufactures finished consumer health and wellness products that other companies sell under their own labels."
     },
     {
-     "passage": 14,
-     "quote": "reinforcing its role as a leading CDMO in the wellness sector. (e)Risk and Concerns Influx Healthtech Limited faces competition and pricing pressure in the fragmented CDMO market, with revenue heavily concentrated in nutraceuticals and a limited client base."
+     "passage": 15,
+     "quote": "reinforcing its role as a leading CDMO in the wellness sector. (e)Risk and Concerns Influx Healthtech Limited faces competition and pricing pressure in the fragmented CDMO market, with revenue heavily concentrated in nutraceuticals"
     },
     {
-     "passage": 16,
+     "passage": 17,
      "quote": "Secondly, we work as a 365 CDMO. S o we have an in -house regulatory service, we have our designing service."
     }
    ],
    "membership": "pure play",
-   "share_of_business": "Not stated as a percentage; the company describes CDMO as its entire business model and says revenue is heavily concentrated in nutraceuticals with a limited client base, and is scaling the nutraceutical CDMO facility from ~35,000 to 75,000 sq ft with a ₹1,009.31 lakh IPO-fund reallocation.",
-   "what_it_sells": "Influx Healthtech is a contract development and manufacturing organisation that formulates and manufactures products to order for other companies' brands — dietary and nutritional supplements, cosmetics, ayurvedic/herbal formulations, veterinary/pet feed supplements and homecare products — out of its own GMP-certified facilities, with in-house R&D, regulatory and design services bundled in.",
-   "why": "Every self-description across calls, presentations and annual reports defines the whole company as a contract development and manufacturing organisation making products to order for client brands, not as a seller of its own labels, so the category is the entire business rather than one line. The dosage forms are nutraceutical, ayurvedic, cosmetic, pet-care and homecare rather than pharma APIs or injectables, but the contract development-and-manufacturing-for-innovators model and the GMP/regulatory service stack are exactly what the category describes."
+   "share_of_business": "Effectively the whole company — it sells no own brands; revenue is 'heavily concentrated in nutraceuticals' with a limited client base, and ₹1,009.31 lakhs of IPO proceeds were reallocated to scale the nutraceutical CDMO facility from ~35,000 to 75,000 sq ft; no revenue split stated",
+   "what_it_sells": "Contract development and manufacturing services — it develops and manufactures finished nutraceutical/dietary supplement, cosmetic, ayurvedic/herbal, veterinary-and-pet-care and home-care formulations to order for other companies, which sell them under their own labels. It offers end-to-end support including in-house regulatory, design and GMP-compliant manufacturing capacity.",
+   "why": "Every self-description across calls, presentations and annual reports defines Influx as a contract development and manufacturing organisation that makes products for other companies' labels rather than its own brands, so the category is the entire business model, not a segment. Its CDMO scope is wellness-side (nutraceuticals, cosmetics, ayurveda, pet care, home care) rather than drug substances, but it is genuinely selling contract development and manufacturing of health/wellness formulations to other companies, including regulated ayurvedic and veterinary supplement forms."
   },
-  "stamp": "2dff305c9ae0510d00292b0c8346b167"
+  "stamp": "36e41dd724fcc5de4d384a1e1409e2df"
  },
  "cdmo::member::INNOVACAP": {
   "answer": {
@@ -3777,24 +3837,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 11,
+     "passage": 14,
      "quote": "CDMO Services & Products remained the key growth engine, contributing approximately 70% of total revenue in both Q2 and H1 FY27, highlighting the strength of the Company's core business"
     },
     {
-     "passage": 4,
-     "quote": "Preferred CDMO partner for prominent pharmaceutical companies worldwide, with a strong direct presence across geographies through our branded generics business"
+     "passage": 11,
+     "quote": "Our CDMO business reported revenue of INR345.2 crores in Q2 FY27 and INR673.9 crores in H1 FY27, growing by 30% and 31% year -on-year in the respective periods."
     },
     {
-     "passage": 21,
+     "passage": 24,
      "quote": "Our Company's CDMO business grew 23.8% YoY in FY 2026, serving 350+ customers across a comprehensive range of dosage forms."
     }
    ],
    "membership": "pure play",
-   "share_of_business": "CDMO Services & Products contributed approximately 70% of total revenue in both Q2 and H1 FY27; ₹345.2 crore in Q2 FY27 (+30% YoY) and ₹673.9 crore in H1 FY27 (+31%); 350+ CDMO customers.",
-   "what_it_sells": "Innova Captab manufactures and develops pharmaceutical formulations and APIs on a contract basis for other pharmaceutical companies — a CDMO business serving 350+ clients across multiple dosage forms, including complex dosage capabilities, from facilities such as its Jammu Kathua plant.",
-   "why": "The company reports CDMO Services & Products as a named reporting line that contributes roughly 70% of total revenue, making it the majority of the business rather than one part of a broader offering. It explicitly positions itself as a 'Preferred CDMO partner for prominent pharmaceutical companies worldwide', with its own branded generics arm treated internally as just another CDMO customer of its plants."
+   "share_of_business": "CDMO Services & Products was ~70% of total revenue in Q2 and H1 FY27 (INR 345.2 crore in Q2 FY27, INR 673.9 crore in H1 FY27, +30%/+31% YoY); 350+ CDMO customers globally; FY26 total revenue INR 1,630 crore with CDMO business up 23.8% YoY.",
+   "what_it_sells": "Innova Captab develops and manufactures finished dosage formulations — tablets, capsules, oral liquids, dry syrups, ointments and injectables — on a contract basis for other pharmaceutical companies to market under their own brands, across domestic and export markets.",
+   "why": "The passages show the company selling contract development and manufacturing of finished medicines to 350+ pharmaceutical company clients, and this CDMO line contributes roughly 70% of total revenue — the clear majority. Management itself calls it the company's core business and growth engine, with branded generics as the smaller second vertical."
   },
-  "stamp": "d8f2309164ee439c461b79922052c44a"
+  "stamp": "dfda4356902d8425d159e1effa62ff10"
  },
  "cdmo::member::INTELLECT": {
   "answer": {
@@ -3814,24 +3874,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 14,
-     "quote": "we have established a new CDMO facility with a capacity of approximately 1,500 million tablets per annum or equivalent volume of Direct Compressible Grade . This marks our entry into CDMO formulations segment"
-    },
-    {
-     "passage": 10,
+     "passage": 11,
      "quote": "we have three business, chemicals, API, and CDMO, this is again the forward integration for our API. So, generally CDMO commands better than API."
     },
     {
-     "passage": 8,
+     "passage": 15,
+     "quote": "we have established a new CDMO facility with a capacity of approximately 1,500 million tablets per annum or equivalent volume of Direct Compressible Grade . This marks our entry into CDMO formulations segment"
+    },
+    {
+     "passage": 9,
      "quote": "Ibuprofen, paracetamol, any type of API, which are in our current portfolio, we can make tablets for that."
     }
    ],
    "membership": "core segment",
-   "share_of_business": "Not yet commercialised: ₹110 Cr investment for the 1,500 mn tablet CDMO facility within ₹495 Cr of planned projects, commercialisation expected FY27, development underway with two-three customers; no revenue share stated.",
-   "what_it_sells": "IOLCP has built a dedicated pharmaceutical formulations CDMO facility (1,500 mn tablets/DC-grade per annum) to make finished dosage forms — tablets of ibuprofen, paracetamol and other APIs from its portfolio — to order for customers, mainly anchor customers in Europe. It is also setting up a dedicated plant to toll-manufacture a specialty chemical for a leading global chemical company under a long-term contract.",
-   "why": "Management names CDMO as one of its three businesses alongside chemicals and API, reports it as a separate strategic project with its own capex, capacity, GMP certification and customer pipeline, and discusses its expected margins — so it is a named line, not an incidental activity. It is not a pure play or mere peripheral touch because the facility is installed and dedicated to making other companies' branded products, but commercial operations begin only in FY27, so it does not yet carry revenue."
+   "share_of_business": "Not yet revenue-generating: ₹110 Cr invested in the CDMO plant within a ₹495 Cr three-project programme, commercialisation expected FY27 (Q3 FY27), with development underway with two-three customers; no revenue share stated.",
+   "what_it_sells": "IOLCP has built a dedicated 1,500 million tablets per annum EU/Hungary-GMP certified formulations CDMO facility to make finished tablets to order for pharmaceutical customers (mainly anchor customers in Europe), converting its own APIs such as ibuprofen and paracetamol into bulk/finished dosage for those clients. It also has a dedicated specialty chemical tolling facility manufacturing under a long-term arrangement for a leading global chemical company.",
+   "why": "Management names CDMO as one of its three businesses alongside chemicals and API, with a separately reported project, dedicated plant, capex figure, GMP certification and customer pipeline, so it is a named business line rather than an incidental activity. It is placed at core segment rather than pure play because the company's revenue today comes from its own APIs (global ibuprofen leadership) and chemicals, with CDMO sales only expected from FY27."
   },
-  "stamp": "56051c635f3c811df031f3360aed87e9"
+  "stamp": "33208c5562be11fd325da13bb4bc675d"
  },
  "cdmo::member::IPCALAB": {
   "answer": {
@@ -3864,24 +3924,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 4,
+     "passage": 5,
      "quote": "The Company also offers Custom Synthesis and Contract Manufacturing services for various active ingredients and intermediates."
     },
     {
-     "passage": 6,
-     "quote": "We continue to invest in our Contract Research, Development, and Manufacturing Organisation (CRDMO) initiative. Through this model, IPL is partnering with international firms to help scale their research compounds to commercial levels."
+     "passage": 2,
+     "quote": "On the CDMO front, we have projects underway with customers from Japan, U.S.A."
     },
     {
-     "passage": 1,
-     "quote": "On the CDMO front, we have projects underway with customers from Japan, U.S.A."
+     "passage": 7,
+     "quote": "Through this model, IPL is partnering with international firms to help scale their research compounds to commercial levels."
     }
    ],
-   "membership": "core segment",
-   "share_of_business": "not stated — only that CDMO projects are underway with customers in Japan and the U.S.A. and that CDMO scale-up is one internal milestone toward the promoters' INR 3,000 crore 5-year vision",
-   "what_it_sells": "Alongside its own agrochemical technicals and formulations, IPL sells custom synthesis and contract manufacturing of active ingredients and intermediates, and runs a named CRDMO/CDMO initiative that takes international innovators' research compounds to commercial scale.",
-   "why": "The passages show IPL genuinely selling contract development and manufacturing to crop-science and specialty-chemical innovators, and the activity is named and described separately as its 'CRDMO initiative' with its own annual-report section and strategic milestones. It is not the majority of revenue — the core remains its own product portfolio — so it is a named line rather than a pure play."
+   "membership": "offering",
+   "share_of_business": "Not stated — as of FY25 the CRDMO initiative was still at feasibility stage with no revenue attributed to it; by Feb 2026 CDMO projects were underway with customers in Japan and the USA, with no figures given.",
+   "what_it_sells": "Custom synthesis and contract manufacturing of agrochemical active ingredients and intermediates for third parties, plus a named CRDMO initiative under which it helps international innovators scale research-stage compounds to commercial manufacture.",
+   "why": "The company's own annual report states it offers custom synthesis and contract manufacturing of active ingredients and intermediates to customer requirements, and management confirms live CDMO projects with Japanese and US customers, so it genuinely sells in the category. But its main business remains its own technicals and formulations, and the CRDMO effort carries no reported revenue or separate segment disclosure, so it is one part of a broader offering rather than a core segment."
   },
-  "stamp": "3039e93c618427151d9269062b091653"
+  "stamp": "9183021d8354ae4b638dcc81d10976e3"
  },
  "cdmo::member::ITI": {
   "answer": {
@@ -3963,24 +4023,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 17,
+     "passage": 19,
      "quote": "We have been engaged in various CMO projects for 15 dosage forms and CDMO projects for 11 dosage forms, which are either completed or near completion and focused for the regulated markets."
     },
     {
-     "passage": 4,
+     "passage": 6,
      "quote": "The Company is strategically strengthening its CDMO and CMO business to enhance its presence in regulated markets. It has entered into development and manufacturing agreements with several international pharmaceutical companies."
     },
     {
-     "passage": 13,
-     "quote": "So, how much the pie of the revenue comes from CDMO? Surendra Somani : Less than 5%."
+     "passage": 15,
+     "quote": "how much the pie of the revenue comes from CDMO? Surendra Somani : Less than 5%."
     }
    ],
    "membership": "core segment",
-   "share_of_business": "Less than 5% of revenue (Feb 2024 and May 2024 calls); management targets 50%+ of business from CMO/CDMO within two years; CMO projects for 15 dosage forms and CDMO projects for 11 dosage forms completed or near completion, plus 8 CMO and 10 CDMO dosage forms under development.",
-   "what_it_sells": "Kopran provides contract development and manufacturing to other pharmaceutical companies — CMO and CDMO projects for oral solid dosage forms/formulations for regulated markets (UK, Canada, US), plus API custom synthesis and development under development-and-manufacturing agreements with international drug companies.",
-   "why": "The company repeatedly describes a distinct \"CDMO and CMO business\" that it reports on separately — with its own project counts, long-term contracts with international pharmaceutical companies, and a stated revenue share and growth target — so it is a named business line rather than an incidental activity. It is not a pure play or core-majority business because formulations/generic exports and APIs still dominate revenue, with CDMO/CMO at under 5% at last disclosure."
+   "share_of_business": "Less than 5% of revenue as stated in the Feb 2024 and May 2024 calls ('we are only covering 5% of our revenue on the CDMO side'); management targets 20-25% next year rising to over 50-60% of business within two years.",
+   "what_it_sells": "Kopran does contract development and contract manufacturing of finished dosage forms (and offers custom synthesis/custom manufacturing of APIs) for other pharmaceutical companies' brands, aimed at regulated markets such as the UK, Europe and Canada. It reports CMO/CDMO projects by count — 15 CMO and 11 CDMO dosage forms completed or near completion, with 8 CMO and 10 CDMO more under development — under development and manufacturing agreements with international drug companies.",
+   "why": "The company explicitly describes CDMO/CMO as a distinct, separately reported business alongside branded formulations and generic exports, with its own project counts, agreements with international pharma companies and a stated revenue share and growth target. It is clearly selling development and manufacturing to other companies' brands, but at under 5% of revenue today it is a named segment rather than the main business."
   },
-  "stamp": "89ed13cefb8648573b378e4bb00651f0"
+  "stamp": "9b1cbaeae81be330692e9d751c580fde"
  },
  "cdmo::member::KPL": {
   "answer": {
@@ -4063,24 +4123,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 2,
-     "quote": "See, particularly CDMO, CMO model, we are the manufacturer."
+     "passage": 1,
+     "quote": "CMO / CDMO and regulated markets (Canada, EU, Australia): Contract development and manufacturing for partners in strictly regulated markets — about 23–25 products signed, 15–17 already commercialised in Canada"
     },
     {
-     "passage": 5,
+     "passage": 7,
      "quote": "It is through a CDMO and a CMO project, which is contributing to this year, somewhere around about $4 million, $5 million of business roughly."
     },
     {
      "passage": 4,
-     "quote": "So probably around 24, 25 CDMO projects will be commercialized. So that's where we get the regulated market approval"
+     "quote": "See, particularly CDMO, CMO model, we are the manufacturer."
     }
    ],
-   "membership": "offering",
-   "share_of_business": "Management says the CDMO/CMO projects contribute roughly $4 million–$5 million of business this year (of which Canada is about $3 million–$4 million), with 18–19 projects processed and around 24–25 CDMO projects expected to be commercialized; no percentage of total revenue given.",
-   "what_it_sells": "Lincoln manufactures pharmaceutical products under CMO/CDMO arrangements for partner companies that hold the marketing rights, using its own manufacturing licences and approvals — chiefly for regulated markets such as Canada.",
-   "why": "Management states directly that under the CDMO/CMO model Lincoln is the manufacturer for other companies' marketed products, with signed regulated-market contracts and a quantified revenue contribution. It sits alongside the company's own branded business rather than being reported as a separate named segment, and the stated dollar contribution is a modest slice, so it is an offering rather than a core segment or pure play."
+   "membership": "core segment",
+   "share_of_business": "Roughly USD 4–5 million of revenue this year from CMO/CDMO projects (of which about USD 3–4 million from Canada), with about 23–25 products signed and 15–19 commercialised/processed; share of total sales not stated.",
+   "what_it_sells": "Lincoln manufactures and develops pharmaceutical products on a contract (CMO/CDMO) basis for partner companies that market them, particularly for regulated markets such as Canada, the EU and Australia, using its own manufacturing licences and Health Canada-cleared production lines.",
+   "why": "Management describes CMO/CDMO as a distinct, separately discussed business line with its own signed projects, regulated-market approvals and quantified revenue, alongside its own branded/generic sales. It is clearly sold to partner companies who market the products, but the passages show it as one named stream rather than the majority of revenue."
   },
-  "stamp": "e468402d41ca362bc0b125f9f8af77f3"
+  "stamp": "30c123ce5af3fdad06ca84567ed486f0"
  },
  "cdmo::member::LUPIN": {
   "answer": {
@@ -4234,24 +4294,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 14,
+     "passage": 16,
      "quote": "Morepen is positioned to provide CDMO services for drug substances and finished drug products, while also offering analytical research suppor t through both short-term engagements and long-duration collaborations."
     },
     {
-     "passage": 8,
-     "quote": "Q1, CDMO revenue was INR58 crores ; Q2, it moved to INR253 crores , and H1, in first 6 months, the CDMO revenue reached to INR311 crores ."
+     "passage": 9,
+     "quote": "the Company secured a multi-year Contract Development and Manufacturing Organization (CDMO) mandate valued at approximately `825 Crore (USD 91 million) from a leading global pharmaceutical company"
     },
     {
-     "passage": 7,
-     "quote": "the Company secured a multi-year Contract Development and Manufacturing Organization (CDMO) mandate valued at approximately `825 Crore (USD 91 million) from a leading global pharmaceutical company"
+     "passage": 10,
+     "quote": "Q1, CDMO revenue was INR58 crores ; Q2, it moved to INR253 crores , and H1, in first 6 months, the CDMO revenue reached to INR311 crores ."
     }
    ],
    "membership": "core segment",
-   "share_of_business": "CDMO revenue of Rs. 58 Cr in Q1 FY27, Rs. 253 Cr in Q2 FY27 and Rs. 311 Cr in H1 FY27; CDMO crossed 52% of API + CDMO revenue in Q2; multi-year mandate of ~Rs. 825 Cr (USD 91 million) from one leading global pharma company.",
-   "what_it_sells": "Morepen provides contract development and manufacturing services to global pharmaceutical innovators — drug substances (APIs/intermediates) and finished drug products made to customer order, plus analytical research support — under multi-year programmes.",
-   "why": "The passages show Morepen selling development and manufacturing capacity to other companies' products, with CDMO reported as a distinct line with its own quarterly revenue, capacity and customer pipeline. It is not yet most of the company — API base business and the medical devices franchise (Rs. 596.98 Cr FY26) are reported alongside it — so it is a named core segment rather than a pure play."
+   "share_of_business": "INR825 crore (~USD 91 million) multi-year CDMO mandate; CDMO revenue INR58 crores in Q1 FY27, INR253 crores in Q2 and INR311 crores in H1 FY27, over 52% of API+CDMO revenue, against half-year total revenue of about INR1,330 crores.",
+   "what_it_sells": "Morepen sells contract development and manufacturing services — drug substances and finished drug products, plus analytical research support — under multi-year programmes for global pharmaceutical clients, built off its API chemistry and manufacturing capacity.",
+   "why": "The passages describe CDMO as a separately named and separately reported business line with its own revenue, margin and order-book disclosure alongside API and Medical Devices, so it is a core segment rather than an unnamed part of the offer. It is not yet a pure play because API exports and the devices franchise still account for the majority of revenue."
   },
-  "stamp": "c263d7c3d6d3847101573700f9eb7e30"
+  "stamp": "326a3634f46c6421464598fff60eba72"
  },
  "cdmo::member::NACLIND": {
   "answer": {
@@ -4411,6 +4471,18 @@
   },
   "stamp": "0a62dfd57b0a1590a9e38f36481abeb5"
  },
+ "cdmo::member::ORCHPHARMA": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [],
+   "membership": "not a member",
+   "share_of_business": "not stated",
+   "what_it_sells": "",
+   "why": "The company explicitly denies doing contract development/manufacturing work, stating it does not do CRAMS and that all IP is owned by Orchid itself. The only CDMO reference is a discussion that admittedly never materialized and is merely a possible future option, so the passages show no actual selling of contract development or manufacturing services."
+  },
+  "stamp": "18ea76cbeaf99d376d43c4c36ae803ac"
+ },
  "cdmo::member::PANACEABIO": {
   "answer": {
    "_model": "claude-opus-5",
@@ -4565,24 +4637,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 15,
-     "quote": "My last question would be like with increasing CDMO exposure, what share of total revenue now comes from CDMO versus your own product? Vinod Gupta: Close to 55% to 60% is CDMO and balance is our own products."
+     "passage": 17,
+     "quote": "with increasing CDMO exposure, what share of total revenue now comes from CDMO versus your own product? Vinod Gupta: Close to 55% to 60% is CDMO and balance is our own products."
     },
     {
-     "passage": 6,
-     "quote": "Punjab Chemicals has the advantage of being a go- to CDMO provider for both domestic & international agrochemical companies, thus, positioned to gain further advantages as the industry expands"
+     "passage": 22,
+     "quote": "Punjab Chemicals has the advantage of being a go -to CDMO provider for both domestic & international agrochemical companies, thus , positioned to gain further advantages as the industry expands"
     },
     {
-     "passage": 14,
-     "quote": "reinforcing its position as a preferred Contract Research and Manufacturing Services (CRAMS) partner for both domestic and international customers"
+     "passage": 7,
+     "quote": "PARTNER FOR CONTRACT MANUFACTURING We continue to build CDMO portfolio with following strengths: •Faster Turnaround •Quality delivery with safety & reliability •Inhouse R&D to add value to customer"
     }
    ],
    "membership": "pure play",
-   "share_of_business": "CDMO is 55%-60% of total revenue (up from about 45%-48% three years earlier), with the balance being own products; total turnover INR 10.3 Bn / INR 1,030 Crores.",
-   "what_it_sells": "Contract development and manufacturing (CDMO/CRAMS) of agrochemical and specialty/performance chemical intermediates and actives made to order for domestic and international innovator agrochemical and pharma companies, backed by in-house R&D, process development, route optimisation and scale-up. It also sells its own catalogue products alongside this.",
-   "why": "Management states CDMO accounts for roughly 55-60% of revenue versus its own catalogue products, and the company describes a 2016 'strategic shift to CRAMS business' with its vision being to be a major CRAMS player. Presentations and the annual report consistently position PCCPL as a 'go-to CDMO provider' and CRAMS partner for domestic and international agrochemical customers, making contract manufacturing the majority business."
+   "share_of_business": "Management states CDMO is close to 55%-60% of total revenue, up from roughly 45%-48% three years earlier; total turnover INR 10.3 Bn (INR 1,030 Crores).",
+   "what_it_sells": "Punjab Chemicals develops and manufactures molecules to order for other companies — chiefly agrochemical and specialty-chemical innovators in India, Europe and Japan — under CDMO/CRAMS arrangements, often on an exclusive basis, alongside its own catalogue products.",
+   "why": "The company describes itself as a \"go-to CDMO provider\" for domestic and international agrochemical companies, made a \"strategic shift to CRAMS business\", and management quantifies CDMO at 55%-60% of revenue versus its own products. That majority share, plus the stated vision of becoming a major player in CRAMS, makes custom development and manufacturing the main business rather than one segment among many."
   },
-  "stamp": "b2eb39fcb5d57a4bd9bb115b0fdb4586"
+  "stamp": "26c0b8a18e1439a429067a7a2cf415a3"
  },
  "cdmo::member::RALLIS": {
   "answer": {
@@ -4627,24 +4699,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 1,
+     "passage": 2,
      "quote": "We also completed our first CDMO project on time, which is expected to add about INR 8 crores from FY29 in the U.K., and CDMO inquiries will continue to grow for us."
     },
     {
-     "passage": 3,
-     "quote": "Our CDMO projects, we completed in time. So we are getting another 3 products to develop for them."
+     "passage": 1,
+     "quote": "International formulations: Exports of finished medicines to over 50 countries plus contract development and manufacturing (CDMO) work for other companies"
     },
     {
      "passage": 4,
-     "quote": "Continuous investment in R&D and CDMO to drive new launches and specialty expansion"
+     "quote": "Our CDMO projects, we completed in time. So we are getting another 3 products to develop for them."
     }
    ],
    "membership": "offering",
-   "share_of_business": "Expected to add about INR 8 crores of revenue from FY29 in the U.K.; no current revenue share stated.",
-   "what_it_sells": "Contract development and manufacturing services for other companies' products, having completed its first CDMO project (for a UK-based customer) and taken on three further products to develop for that client, alongside its own formulations and API business.",
-   "why": "The passages show the company delivering paid development/manufacturing work for an external customer, with more products awarded and growing inquiries, and CDMO named as a strategic investment area alongside R&D. But it is still a small, early-stage addition (~INR 8 crore from FY29) rather than a separately reported segment or the bulk of revenue, so it sits as one part of a broader formulations and API offering."
+   "share_of_business": "Not stated separately; the completed UK CDMO project is expected to add about INR 8 crores from FY29, and CDMO work sits inside international formulations revenue of INR 36.7 crores in Q2 and INR 71.7 crores in H1.",
+   "what_it_sells": "Contract development and manufacturing of formulations for other pharmaceutical companies, sold alongside its own exported finished medicines within the international formulations business; it completed a first CDMO project for a UK customer and has been awarded three further products to develop.",
+   "why": "The passages show the company actively selling development and manufacturing services to an external customer — a first CDMO project completed on time, three more products awarded, and growing inquiries — so it is a genuine seller, not a buyer or user. But CDMO is reported inside the broader international formulations business rather than as a separate named segment, and its disclosed contribution (~INR 8 crores from FY29) is small relative to that line."
   },
-  "stamp": "5401a179b594006043401a7110584528"
+  "stamp": "e9dcf7211a4cd024701dd4c08e3e21de"
  },
  "cdmo::member::RUBICON": {
   "answer": {
@@ -4702,24 +4774,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 4,
+     "passage": 9,
+     "quote": "We optimise our operations through two business verticals, Branded Generic Formulations and Contract Development and Manufacturing Organisation (CDMO) Services"
+    },
+    {
+     "passage": 6,
      "quote": "End-to-end contract development and manufacturing for international customers •Covering development, validation, stability, dossiers, international filings and commercial supply 63% of FY26 net revenue"
     },
     {
-     "passage": 1,
+     "passage": 3,
      "quote": "Coming to revenue mix, CDMO contributed about 73% of Q2 revenue and branded generics about 27%."
-    },
-    {
-     "passage": 12,
-     "quote": "CDMO Exports Partnering customers across product development, technology transfer and commercial manufacturing under long -term agreements REVENUE STREAMS •Development fees •Commercial supply under CDMO"
     }
    ],
-   "membership": "pure play",
-   "share_of_business": "63% of FY26 net revenue (355.6% CAGR FY23–FY26); about 73% of Q2 FY27 revenue; contracted international book includes AUD 232 mn Australian supply and a USD 11 mn 4-year Philippines contract",
-   "what_it_sells": "End-to-end contract development and manufacturing for international pharmaceutical customers — formulation development, stability studies, dossier compilation and regulatory filing, tech transfer and commercial supply of injectables and oral dosage forms under long-term export contracts.",
-   "why": "CDMO is one of the company's two named business verticals and already the larger one, at 63% of FY26 net revenue and ~73% of the latest quarter, with revenue from development fees plus per-batch commercial supply. The company is plainly the seller — it partners customers across development, tech transfer and commercial manufacturing under long-term export agreements."
+   "membership": "core segment",
+   "share_of_business": "63% of FY26 net revenue (355.6% CAGR over FY23–FY26); about 73% of Q2 FY27 revenue; over 50% of consolidated revenue contracted under long-term regulated-market agreements",
+   "what_it_sells": "End-to-end contract development and manufacturing for international pharmaceutical customers — formulation development, stability studies, dossier compilation and regulatory filings, tech transfer and commercial supply of injectables and oral dosage forms under long-term export agreements.",
+   "why": "The company reports CDMO Products & Services as one of two named business verticals alongside Branded Generic Formulations, with its own revenue share, growth engine and revenue streams (development fees plus commercial supply). It is the larger vertical at 63% of FY26 net revenue and ~73% in Q2, but is reported as a distinct named segment rather than the company's sole business, which still includes a substantial own-brand generics book."
   },
-  "stamp": "e5fe323e5179216bce2366fabce97729"
+  "stamp": "5836816b3dd572930bbe1ea06e3d77d7"
  },
  "cdmo::member::SAKAR": {
   "answer": {
@@ -4727,24 +4799,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 4,
+     "passage": 5,
      "quote": "Sakar Healthcare provides Contract Development and Manufacturing (CDMO/CMO) services to leading multinational and dstic pharmaceutical companies"
     },
     {
-     "passage": 16,
+     "passage": 17,
      "quote": "Our strategic business model comprises three strategic verticals ; CDMO -CMO services, own brand export, out -licensing and contract development with technology transfer"
     },
     {
-     "passage": 24,
+     "passage": 25,
      "quote": "Roughly it was INR35 crores last year domestic CMO and this year we are going to double that number."
     }
    ],
    "membership": "core segment",
-   "share_of_business": "Reported as one of three named verticals; FY25 business-vertical contribution split across CDMO/CMO, Own Brand Export and Loan Licensing is 3.39% / 41.14% / 55.48% (passage 34), with domestic CMO at about INR35 crores last year and management guiding to double it; 33 technology-transfer projects underway across four partners.",
-   "what_it_sells": "Sakar Healthcare sells contract development and manufacturing (CDMO/CMO) services — oncology and non-oncology injectables, lyophilised vials, oral solids, cephalosporins and branded formulations manufactured for leading multinational and domestic pharma companies, plus loan-licence conversion/packaging, technology transfer, scale-up and EU-CTD dossier support.",
-   "why": "The company repeatedly describes 'CDMO / CMO Services' as one of three separately reported verticals in its diversified model, providing contract development and manufacturing to other pharma companies' brands, and reports its revenue contribution separately. It is a major named business line rather than the whole company, since own-brand exports and loan licensing are reported alongside it."
+   "share_of_business": "Domestic CMO was about INR35 crores last year with plans to double it; 33 technology transfer projects underway across four partners; one named Intas deal cited at INR50-100 crores incremental revenue; CDMO/CMO is one of three named verticals alongside own-brand exports and product development/tech transfer.",
+   "what_it_sells": "Sakar Healthcare provides contract development and manufacturing (CDMO/CMO) services to Indian and multinational pharma companies — making their branded products across tablets, capsules, injectables (liquid and lyophilised oncology), dry powders, oral liquids and inhalers, plus technology transfer, scale-up and EU-CTD dossier support, and loan-licence conversion/packaging.",
+   "why": "The passages repeatedly present 'CDMO / CMO Services' as one of three explicitly named verticals in the company's diversified business model, with its own description, customer list and revenue contribution in presentations and annual reports. It is clearly sold to other pharma companies rather than bought, but own-brand exports and product development/licensing are presented as comparable verticals, so it is a core named segment rather than the whole business."
   },
-  "stamp": "7a2d071ba983e82f4ba4ec3f14f176ee"
+  "stamp": "301cd017b2c0a427cd690d131dd998de"
  },
  "cdmo::member::SANOFI": {
   "answer": {
@@ -4764,24 +4836,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 9,
-     "quote": "And the fourth is our CDMO, CMO vertical, right? Where not necessarily the product belongs to us, but we either make, develop, commercialize, there are various ways we engage with our partner on CDMO, CMO side."
+     "passage": 11,
+     "quote": "And the fourth is our CDMO, CMO vertical, right? Where not necessarily the product belongs to us, but we either make, develop, commercialize, there are various ways we engage with our partner"
     },
     {
-     "passage": 24,
-     "quote": "on a regulated market, we have two verticals, as you know, our own products and the CDMO, CMO. Mix today on the split is largely about 55% on our own product and about 45% on the CDMO, CMO side"
+     "passage": 5,
+     "quote": "CDMO CMO continues to be about 35% of overall regulated market revenue for us"
     },
     {
-     "passage": 27,
-     "quote": "Our Atlanta facility supports CDMO/CMO operations across the US, Canada and UK, offering end-to-end capabilities from formulation and product development to analytical services, validation, stability testing, regulatory support and manufacturing."
+     "passage": 7,
+     "quote": "CDMO / CMO Business Model Customized formulation, development & manufacturing capabilities for customers"
     }
    ],
    "membership": "core segment",
-   "share_of_business": "Reported as a separate vertical at roughly 35-48% of regulated-market revenue: ~45% in the first nine months of FY26 (own products ~55%), ~47-48% combined CDMO-CMO in May 2026, and ~35% of regulated market revenue by Nov 2026; contracts for more than 40 products across US, Canada, UK, South Africa, UAE, Israel, Denmark, Saudi Arabia and Vietnam.",
-   "what_it_sells": "Senores runs a named CDMO/CMO vertical in which it develops, manufactures and commercialises formulations (oral solids — IR/ER tablets and capsules, including controlled substances and government-supply products) for other pharmaceutical companies' products in the US, Canada, UK and other regulated markets. It offers end-to-end services from formulation development, analytical, validation and stability work to regulatory support and commercial manufacturing.",
-   "why": "The company repeatedly describes CDMO/CMO as one of its two reported regulated-market verticals, with its own business model slide, commercialised and pipeline product counts, and disclosed revenue mix, so it is a named segment rather than an incidental offering. It is not a pure play because management states own-brand ANDA products are the larger and faster-growing share of revenue."
+   "share_of_business": "About 35% of regulated-market revenue in Q2 FY27 (was ~45-48% earlier, ~40% expected for FY26); 16 commercialised CDMO/CMO products with 13 in pipeline and contracts for more than 40 products across the US, Canada, UK and other markets",
+   "what_it_sells": "Senores develops and manufactures finished dosage formulations for other pharmaceutical companies on contract — formulation development, tech transfer, exhibit batches, regulatory support and commercial supply of oral solids including controlled substances and government-supply products. It runs this as a named CDMO/CMO vertical alongside its own ANDA portfolio.",
+   "why": "Management reports CDMO/CMO as one of its explicitly named verticals with its own business model, revenue model, product counts and revenue-mix percentages disclosed each quarter, so it is a separately described business line rather than an incidental offering. It is a large minority of revenue (roughly 35-48% of regulated-market sales) rather than the majority, so it falls short of pure play."
   },
-  "stamp": "4c6fc8f16b8675836661463d59361c9e"
+  "stamp": "17ec8cc6a5b12e423e69011a9277f1ad"
  },
  "cdmo::member::SGRL": {
   "answer": {
@@ -4789,24 +4861,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 14,
-     "quote": "Speciality and fine chemicals, the Company’s growth engine, encompass patented and customer-specific molecules developed in partnership with multinational corporations, often under contract research and manufacturing arrangements."
+     "passage": 16,
+     "quote": "Speciality and fine chemicals, the Company's growth engine, encompasses patented and customer-specific molecules developed in partnership with multinational corporations, often under contract research and manufacturing arrangements."
     },
     {
-     "passage": 4,
-     "quote": "Our CRAMS business has made strong progress during the quarter. On our specialty chemicals project for South -East Asian markets, we have successfully completed the pilot trials"
+     "passage": 2,
+     "quote": "CRAMS / custom synthesis (contract research and manufacturing): Developing and scaling up client-owned molecules under NDAs for customers in Europe, Japan and South East Asia across agrochemical, pharmaceutical and electronics applications"
     },
     {
-     "passage": 11,
-     "quote": "further strengthening our position as the preferred custom synthesis partner of choice from India"
+     "passage": 13,
+     "quote": "further strengthening our position as the preferred custom synthesis partner of choice from India."
     }
    ],
    "membership": "core segment",
-   "share_of_business": "Not stated separately — management has \"refrained from giving CRAMS-specific revenue numbers, but it will definitely be a significant amount\"; CRAMS projects are at pilot/commercial-trial stage with commercial supplies expected from Q1FY28, and management expects most future revenue to come from CRAMS.",
-   "what_it_sells": "Custom synthesis and contract research-and-manufacturing (CRAMS) of complex, multi-step molecules — customer-specific and patented intermediates for global pharma, agrochemical, specialty-chemical and electronics/semiconductor innovators — alongside its own catalogue pharmaceutical intermediates.",
-   "why": "The company describes a distinct \"CRAMS business\"/\"Speciality and Fine Chemicals\" vertical of patented, customer-specific molecules developed and manufactured under contract research and manufacturing arrangements for European, Japanese and South-East Asian clients, which it reports on separately from its pharmaceutical-intermediates vertical. It is a named line it sells rather than the current revenue majority — the base intermediates business still carries sales and CRAMS commercialisation starts Q1FY28 — so core segment rather than pure play."
+   "share_of_business": "Not stated as a figure — management says it has \"refrained from giving CRAMS-specific revenue numbers, but it will definitely be a significant amount\"; pilot trials completed in Q4 FY26 with commercial supplies expected from Q1 FY28, so current revenue contribution is small, while management expects most future revenue to come from CRAMS.",
+   "what_it_sells": "SGRL does custom synthesis and contract manufacturing of client-owned, customer-specific molecules — complex multi-step intermediates for pharmaceutical, agrochemical, electronics/semiconductor applications — developed and scaled up under NDAs for global customers in Europe, Japan and South East Asia. This sits in its Speciality & Fine Chemicals vertical alongside its own pharmaceutical intermediates business.",
+   "why": "CRAMS/custom synthesis is a repeatedly named and separately described business line — the Speciality & Fine Chemicals vertical of \"patented and customer-specific molecules developed in partnership with multinational corporations, often under contract research and manufacturing arrangements\" — with its own pipeline, projects and dedicated Block-7 capacity. It is not yet pure play because the established pharmaceutical intermediates base (its own products sold to generic makers) still carries revenue and CRAMS commercial supplies only begin in Q1 FY28."
   },
-  "stamp": "f4d3c5bad478d35ae64552c7fd750893"
+  "stamp": "ae143792fc98b1f1966cdaf52fef8f6f"
  },
  "cdmo::member::SHAILY": {
   "answer": {
@@ -4845,6 +4917,31 @@
   },
   "stamp": "19128481ce76951bc54572fb8af3cc97"
  },
+ "cdmo::member::SHIVALIK": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 5,
+     "quote": "CDMO Platform Strengthened CDMO capabilities through the development of NCE-1 molecules Commercial Execution Successfully deliv ered the first NCE-1 project in April 2026"
+    },
+    {
+     "passage": 7,
+     "quote": "Building an Integrated CDMO Platform Our ability to develop, execute and manufacture differentiated molecules through non-infringing routes strengthens our proposition for customers operating in regulated markets."
+    },
+    {
+     "passage": 9,
+     "quote": "7 high-potential products under development for European markets under the CDMO model"
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "Not stated in revenue terms; passages cite 7 products under development for European markets under the CDMO model and the first NCE-1 project delivered in April 2026.",
+   "what_it_sells": "Contract development and manufacturing services to other pharmaceutical innovators — developing and manufacturing complex molecules, APIs (including NCE-1 and non-infringing routes) and formulations for external customers in regulated markets, plus custom development of agrochemical/specialty molecules.",
+   "why": "The annual reports describe CDMO as a separately named and reported platform of the company ('CDMO Platform', 'Formulations and CDMO Solutions'), with its own pipeline, NCE-1 development and a first commercial delivery to an external customer. It sits alongside the larger agrochemical and proprietary-API businesses rather than being the majority of revenue, so it is a named core segment rather than a pure play."
+  },
+  "stamp": "a19f54d30a1ce753b7955a94b1a8be2b"
+ },
  "cdmo::member::SIGACHI": {
   "answer": {
    "_model": "claude-opus-5",
@@ -4863,24 +4960,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 11,
+     "passage": 12,
      "quote": "CRAMS Business ▪Engaged in providing quality alternative manufacturing destination to multinationals for their contract research and manufacturing needs . ▪Installed Capacity : 1951 KL ▪Top Customers : Mylan, Laurus, Pharmathen & Lupin"
     },
     {
-     "passage": 26,
+     "passage": 27,
      "quote": "CDMO and value-added services Beyond APIs, we partner with global pharmaceutical companies through Contract Development and Manufacturing Organisation (CDMO) arrangements."
     },
     {
-     "passage": 18,
+     "passage": 19,
      "quote": "We have also set up SMS coLab Private Limited, a wholly owned subsidiary which will serve as a dedicated CDMO platform for APIs and peptides."
     }
    ],
    "membership": "core segment",
-   "share_of_business": "Not stated separately; passages only note \"increased traction in CMO business\" within total revenue of ₹783 Cr in FY25 and a ₹250–280 Cr capex partly for new products and CMO/CDMO, with meaningful commercial contribution from the new CDMO/peptide platforms expected from FY2028-29.",
-   "what_it_sells": "Alongside its own API portfolio, SMS Pharmaceuticals sells contract research and manufacturing services (CRAMS/CMO/CDMO) to multinational pharma companies — custom API process development and commercial-scale manufacture for partners such as Mylan, Laurus, Pharmathen and Lupin — and is building dedicated CDMO/peptide platforms (SMS coLab, SMS Peptides) plus a greenfield CDMO site.",
-   "why": "CRAMS/CDMO is presented as a distinct, separately described business line with its own installed capacity and named customers, and is repeatedly reported as a driver alongside the core API portfolio, including dedicated subsidiaries and a greenfield CDMO site. It is clearly not the majority of revenue — APIs remain the main business — so it sits as a named core segment rather than pure play."
+   "share_of_business": "not stated (presentations note only 'increased traction in CMO business' against total revenue of ₹783 Cr in FY25; CRAMS installed capacity 1,951 KL; the new SMS coLab CDMO platform has no revenue yet)",
+   "what_it_sells": "Alongside its own generic API portfolio, SMS Pharma sells contract research and manufacturing services (CRAMS/CMO) — manufacturing APIs and intermediates to order for multinational pharma customers such as Mylan, Laurus, Pharmathen and Lupin — and is building a dedicated CDMO platform (SMS coLab) for APIs and peptides.",
+   "why": "Investor presentations and annual reports describe a separately named 'CRAMS Business' / 'CDMO and value-added services' line with its own customers and capacity, plus a dedicated CDMO subsidiary, so it is a named business line rather than an incidental activity. It is not the majority of revenue, which comes from the company's own catalogue APIs, so it falls short of pure play."
   },
-  "stamp": "18e84ca6aff649e8aae145ae6f83669a"
+  "stamp": "e2275869c394d4a1bf7d51931d873091"
  },
  "cdmo::member::SOLARA": {
   "answer": {
@@ -4888,24 +4985,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 21,
+     "passage": 24,
      "quote": "We are a global pure-play Active Pharmaceutical Ingredients (API) company engaged in the development and manufacture of APIs, alongside providing CDMO services to pharmaceutical companies worldwide."
     },
     {
-     "passage": 6,
+     "passage": 9,
      "quote": "the Company announced the carve -out of the CRAMS and Polymers business, which delivered revenues of ~INR 1,080 Mn in FY25, from its' Legacy Catalog API business"
     },
     {
-     "passage": 9,
+     "passage": 12,
      "quote": "our annual numbers from CRAMS are close to INR 10 crores - INR12 crores, and we don't have that kind of a stronger pipeline"
     }
    ],
    "membership": "core segment",
-   "share_of_business": "CRAMS plus Polymers delivered revenues of ~INR 1,080 Mn in FY25; CRAMS alone is ~INR 10-12 crore annually and described as 'very subscale', against total company revenue of ~INR 10,131 Mn in 9M'25.",
-   "what_it_sells": "Contract research and manufacturing services (CRAMS/CDMO) — custom development and manufacture of molecules and intermediates for pharmaceutical customers — alongside its own catalogue/generic APIs. The CRAMS business is reported and managed separately and was to be carved out into a new entity, Synthix Global Pharma Solutions.",
-   "why": "The company explicitly states it provides CDMO/contract manufacturing services to pharmaceutical companies in over 73 countries, and runs CRAMS as a separately named and separately reported business line slated for carve-out into Synthix Global Pharma Solutions with its own revenue, debt push-down and capex plan. It is not pure play because the bulk of revenue comes from its own catalogue/generic API and ibuprofen business, with CRAMS itself acknowledged as very small."
+   "share_of_business": "CRAMS alone ~INR 10-12 crores per year; CRAMS plus Polymers delivered ~INR 1,080 Mn (~INR 108 crores) of FY25 revenue, versus quarterly company revenue of ~INR 3,000 Mn — explicitly called 'very subscale'",
+   "what_it_sells": "Contract research and manufacturing services (CRAMS/CDMO) — development and manufacture of molecules to order for other pharmaceutical companies, alongside its own catalogue API business.",
+   "why": "CRAMS is a separately named and separately reported business line, slated for carve-out into a dedicated company (Synthix Global Pharma Solutions) with its own revenue disclosure and debt push-down, and the annual report states the company provides CDMO services to pharmaceutical companies worldwide. It is not the main business — the catalogue/generic API and ibuprofen businesses dominate revenue — so it sits as a core segment rather than pure play."
   },
-  "stamp": "32f30ee8a6435111c8afd4640e9a4940"
+  "stamp": "34295117df1470e16731f1bdafc6b923"
  },
  "cdmo::member::SOTAC": {
   "answer": {
@@ -5054,24 +5151,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 14,
+     "passage": 15,
      "quote": "Symbiotec, as you know, operates across these three complimentary and interlinked business verticals, right, this API and this fermentation CDMO and our complex injectables platform."
     },
     {
-     "passage": 24,
-     "quote": "Insulin Drug Substance (already entered a five years take -or-pay arrangement) Classic fermentation -based APIs Alternate proteins (already entered a ten - year take -or-pay contract with a United States company"
+     "passage": 17,
+     "quote": "In Biotech - CDMO Services, engagement is widening steadily . New customers are exploring manufacturing programmes across our capabilities, and existing conversations are progressing favourably ."
     },
     {
-     "passage": 20,
-     "quote": "On Biotech CDMO Services business, we have multiple customers onboarded to utilize our capacities."
+     "passage": 25,
+     "quote": "Insulin Drug Substance (already entered a five years take -or-pay arrangement) Classic fermentation -based APIs Alternate proteins (already entered a ten - year take -or-pay contract"
     }
    ],
    "membership": "core segment",
-   "share_of_business": "A new vertical with revenue yet to start: over 90% of FY27 revenue is estimated to come from the API business; CDMO services capex is Rs 471-584 crs of Rs 1,666 crs total gross capex, with small biotech CDMO revenues expected in Q4.",
-   "what_it_sells": "Fermentation-based biotech CDMO/CMO services — development and contract manufacturing of insulin drug substance, fermentation-based APIs and alternate proteins/bio-based polymers for innovator customers under take-or-pay arrangements — plus complex injectable (dual-chamber vial) manufacturing agreements for other companies' products.",
-   "why": "The passages describe 'Biotech - CDMO Services' as one of three named, separately reported business verticals, with its own site (Ujjain), capex line, customers and signed take-or-pay agreements, so the company genuinely sells contract development and manufacturing. It is not a pure play because management states more than 90% of current-year revenue still comes from its own API business and CDMO revenue has barely commenced."
+   "share_of_business": "Not yet revenue-generating: >90% of FY revenue comes from the API business, with only 'some small revenues from biotech CDMO services in quarter four' expected; CDMO capex of ₹471 Crs invested (₹584 Crs est. by FY27) on 400kl+14kl capacity, plus a 10-year take-or-pay alternate-protein contract and a 5-year insulin drug substance arrangement.",
+   "what_it_sells": "Symbiotec sells fermentation-based contract development and manufacturing services from its Ujjain site — renting out large-scale fermentation capacity and scale-up know-how to innovator customers for bio-pharma products (e.g. insulin drug substance) and bio-manufacturing (alternate proteins, bio-based polymers) under take-or-pay contracts.",
+   "why": "The passages present 'Biotech - CDMO Services' as one of three explicitly named, separately described business verticals, with its own capex line, customers, contracts and site, so it is a reported segment rather than an incidental offering. It is not pure play or the main business because management states more than 90% of current-year revenue comes from the steroid-hormone API business and CDMO revenue is only just beginning."
   },
-  "stamp": "1ee2872f4845130fec1d3caeebf11eac"
+  "stamp": "3794d34845f3273b91e25f2537aa88b6"
  },
  "cdmo::member::SYNGENE": {
   "answer": {
@@ -5360,24 +5457,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 7,
-     "quote": "Windlas Biotech Limited, celebrating 25 years of success, is among India’s leading Contract Development and Manufacturing Organisation, offering end-to-end solutions across the generic formulations value chain."
+     "passage": 14,
+     "quote": "Generic Fomulations CDMO focuses on Branded Generic Products which are sold to pharma companies who market products under their own brands •Windlas is amongst the leading Domestic Generic Formulations CDMO players in India"
     },
     {
-     "passage": 11,
-     "quote": "Generic Fomulations CDMO focuses on Branded Generic Products which are sold to pharma companies who market products under their own brands"
-    },
-    {
-     "passage": 21,
+     "passage": 24,
      "quote": "The Generic Formulations CDMO vertical contributed 73% of revenue, Trade Generics & Institutional 22%, and Exports 5%"
+    },
+    {
+     "passage": 10,
+     "quote": "is among India’s leading Contract Development and Manufacturing Organisation, offering end-to-end solutions across the generic formulations value chain"
     }
    ],
    "membership": "pure play",
-   "share_of_business": "Generic Formulations CDMO was 73% of FY26 revenue (Rs 6,637 Mn / Rs 664 Cr, +20%) and 82% of H1FY27 revenue (Rs 422 Cr); 926 CDMO customers including 8 of the top 10, 5,644 products.",
-   "what_it_sells": "Windlas sells contract development and manufacturing of generic formulations to other pharma companies, which market them under their own brands — oral solids, modified-release and chewable/dispersible tablets, complex generics, FDCs and injectables (vials, lyophilized vials, ampoules), with end-to-end product development, licensing and commercial GMP manufacturing.",
-   "why": "The company describes itself as among India's leading Contract Development and Manufacturing Organisations, and its largest reported vertical — Generic Formulations CDMO — is the majority of revenue (73% FY26, 82% H1FY27). Even the other verticals (trade generics, exports) sit on the same manufacturing base, so CDMO is the main business rather than one line among equals."
+   "share_of_business": "Generic Formulations CDMO was INR6,637 million / 73% of FY26 revenue (+20% YoY), 926 customers including 8 of the top 10; rising to 82% of H1FY27 revenue (INR422 crores) and 84% in Q1FY27; 5,644 products.",
+   "what_it_sells": "Windlas develops and manufactures generic formulations on contract for other pharmaceutical companies that sell them under their own brands — oral solids (tablets, capsules, modified-release, chewables), complex generics and fixed-dose combinations, and injectables including liquid and lyophilized vials, with end-to-end services from product development through regulatory licensing to commercial GMP manufacturing.",
+   "why": "The passages describe the CDMO vertical as the company's self-declared 'anchor' and 'Largest Business Vertical', contributing 73-84% of revenue across recent periods, with Windlas describing itself as 'among India's leading Contract Development and Manufacturing Organisation'. It is selling development and manufacturing to other pharma companies' branded products, which is the majority of total revenue, so it is a pure play rather than merely a named segment."
   },
-  "stamp": "39b321be84bac12c3864bf0bb82ab130"
+  "stamp": "cd34da25c805dedc329ce9d0ada6c5e8"
  },
  "cdmo::member::WOCKPHARMA": {
   "answer": {
@@ -5449,23 +5546,23 @@
  "cdmo::synthesis": {
   "answer": {
    "_model": "claude-opus-5",
-   "events": "Leadership turnover is widespread: **COHANCE** moved its Executive Chairman from Vivek Sharma to Umang Vohra (effective) with a CFO change, **CIPLA** moved MD & CEO from Umang Vohra to Achin Gupta (effective), and **NEULANDLAB** handed MD & CEO from Sucheth Rao Davuluri to Saharsh Rao Davuluri (effective). On ownership, **ANTHEM** and **SHILPAMED** each record a promoter exit (completed) and **GRANULES** a hand-over inside the promoter family (completed); on structure, **BIOCON** carries a subsidiary listing — indicated, rumoured, plus 3 other scheme or capital filings, with scheme and capital filings common across the category.",
-   "exposure": "True pure plays are a minority and even there the share varies: CDMO is 83% of FY26 revenue at **ANTHEM** and 83% at **DCAL**, about three-fourths at **AKUMS**, but only 39% of FY26 sales at **COHANCE**. For the core-segment names it is usually a slice: about one-third of revenue at **SYNGENE**, roughly half at **DIVISLAB**, and as little as 3% of Q2FY27 revenue at **GRANULES**. At the far end sit members where it is barely a line at all — **ERIS** describes EU-CDMO revenue as not yet material against a INR 1,000 crore-plus order book, and several offerings disclose no figure whatsoever.",
-   "headline": "On the evidence this is a wide, two-tier category: a long tail of sub-scale contract manufacturers rated Weak or Mixed on thin returns and strained balance sheets, sitting under a handful of diversified pharma majors and a few disciplined pure plays that the records rate Strong — and for most members CDMO is a growing line item rather than the business.",
-   "momentum": "Over the last year the clearest improvers are **LAURUSLABS** at 73/100 (Strong); improved, **IPCALAB** at 80/100 (Outstanding); improved and **GUFICBIO** at 70/100 (Strong); improved, while **ONESOURCE** declined to 51/100 (Decent) and **BETA** declined to 54/100 (Decent) despite its 72/100 headline. The Darvas reading offers almost nothing: every member reads 'no signal' or 'too few daily bars to read' except **CHEMPLASTS**, which reads 'BUY — all three gates passed' on a 27/100 (Weak) rating.",
-   "shared_patterns": "Innovation Dominance and Market Share Gainers recur more than any others, as strong or likely patterns across most of the better-rated members, with Corporate Culture clustering in the Strong cohort and Friendly Middleman and Brand Strength recurring among the diversified pharma houses. Forward Integrators, Pricing Power, Cost to Replicate and Toll Roads appear in smaller pockets, and a large share of the Weak and Mixed members carry no patterns at all.",
-   "shared_risks": "Stakeholder Concentration and Cyclicality are the dominant channels, appearing as high or elevated risks across pure plays and core-segment members alike, with Good Enough Goods close behind wherever the work is commoditised contract manufacture. Government Dependency and New Entrants form the second ring, and Technological Innovation shows up at the few members doing the most novel chemistry.",
-   "strongest": "The highest numbers belong mostly to big diversified houses where CDMO is a core segment: **ZYDUSLIFE** at 78/100 (Strong) on multibagger fit of 95 with Innovation Dominance and Corporate Culture, **IPCALAB** at 76/100 (Strong) with the category's best one-year reading at 80/100 (Outstanding) on Friendly Middleman, Pricing Power and Corporate Culture, and **TORNTPHARM** at 75/100 (Strong) with multibagger fit of 100 and no high risks on record. Among members closer to the work itself, **BETA** rates 72/100 (Strong) on Friendly Middleman, Innovation Dominance and Market Share Gainers with risk safety of 84, and pure play **WINDLAS** rates 72/100 (Strong) on risk safety of 88 with Market Share Gainers and Corporate Culture. **533315** carries the top headline rating at 83/100 (Outstanding) but on an unusually thin record — business quality and multibagger fit not scored, risk safety 100, return on capital -9%.",
+   "events": "Leadership turned over widely: **COHANCE** moved its Executive Chairman from Vivek Sharma to Umang Vohra plus one CFO change, **CIPLA** moved MD & CEO from Umang Vohra to Achin Gupta plus one CFO change, and **NEULANDLAB** handed MD & CEO from Sucheth Rao Davuluri to Saharsh Rao Davuluri. On ownership, **ANTHEM** and **SHILPAMED** each record a completed promoter exit, **GRANULES** a completed hand-over inside the promoter family, and **BIOCON** a subsidiary listing recorded as indicated, rumoured alongside 3 other scheme or capital filings.",
+   "exposure": "The genuine pure plays disclose the share: **ONESOURCE** is described as a pure-play specialty pharmaceutical CDMO with no product marketing of its own, **DCAL** reports CDMO at 83% of FY26 revenue and **ANTHEM** at 83% of FY26 revenue. For the diversified names it is one line or less: **GRANULES** books peptide CDMO at 3% of Q2FY27 revenue, **TORNTPHARM** does not state the CMO/CDMO business at all, and **ZYDUSLIFE** declined to quantify it, management saying it will take 2-3 years to become 'meaningful' — so the category's best ratings sit on businesses the category barely touches.",
+   "headline": "On the records this is a wide, mostly mediocre category where the highest ratings belong to diversified drugmakers for whom contract manufacturing is a small or unquantified line, while the declared pure plays cluster in the Mixed-to-Weak band.",
+   "momentum": "**IPCALAB** improved over the last year to 80/100 (Outstanding) and **LAURUSLABS** improved to 73/100 (Strong), while **CIPLA** declined to 68/100 (Strong), **GRANULES** declined to 65/100 (Strong) and **ONESOURCE** declined to 51/100 (Decent). The Darvas reading offers almost nothing: every member reads 'no signal' (two have too few daily bars to read) except **CHEMPLASTS**, the lowest-rated-but-one name, which reads 'BUY — all three gates passed'.",
+   "shared_patterns": "Innovation Dominance and Market Share Gainers recur across most members as likely or strong patterns, with Corporate Culture the other repeated strong pattern among the better-rated names and Friendly Middleman and Brand Strength clustering in the diversified drugmakers.",
+   "shared_risks": "Stakeholder Concentration and Cyclicality are the two channels that appear again and again, with Good Enough Goods, New Entrants and Government Dependency close behind, and STRAINED or STRESSED financial resilience attached to a sizeable minority of the group.",
+   "strongest": "The top of the table is **533315** at 83/100 (Outstanding) — but on a risk safety pillar of 100 with no business quality or multibagger fit pillar on record and no sales figure — followed by **ZYDUSLIFE** at 78/100 (Strong) on a multibagger fit of 95 with Innovation Dominance and Corporate Culture as strong patterns and no high or elevated risks. **IPCALAB** at 76/100 (Strong) and **TORNTPHARM** at 75/100 (Strong) each carry a multibagger fit of 100 with Friendly Middleman and Pricing Power, and **EMCURE** at 74/100 (Strong) adds Innovation Dominance to the same Friendly Middleman base; among the pure plays only **WINDLAS** reaches that band, at 72/100 (Strong) with risk safety of 88 and no high or elevated risks at all.",
    "watch": [
-    "**ONESOURCE** earns 54/100 (Decent) on business quality of 63 and Market Share Gainers, yet return on capital is 1% on sales down 2% — does the pure-play specialty book start converting, or does the 51/100 (Decent); declined reading continue?",
-    "**COHANCE** rates 34/100 (Weak) with STRAINED resilience, risk safety of 24 and Cyclicality as a high risk, even after sales rose 89% — can a 39%-of-sales pharma CDMO line carry that balance sheet?",
-    "Stakeholder Concentration is the category's most repeated high or elevated risk — watch whether the members whose CDMO revenue is described as one or two commercial projects (**CONCORDBIO** states 'we have only one project') broaden the customer base.",
-    "**GRANULES** rates 69/100 (Strong) on Forward Integrators and Market Share Gainers, but peptide CDMO was only 3% of Q2FY27 revenue against a USD 50 million run-rate target — watch the gap between stated target and disclosed share.",
-    "**CHEMPLASTS** is the single 'BUY — all three gates passed' Darvas reading in the category while rating 27/100 (Weak) with STRAINED resilience and high Cyclicality and Government Dependency — watch whether the signal and the fundamentals ever meet."
+    "Whether **ONESOURCE** can turn its Market Share Gainers strong pattern into revenue — sales fell 2% and return on capital is 1% while its rating declined to 51/100 (Decent)",
+    "Whether the Stakeholder Concentration high risk at **ANTHEM** — the one blemish on a 62/100 (Decent) with 39% operating margin — widens or narrows now the promoter exit is completed",
+    "Whether **COHANCE** converts 89% sales growth into returns, given a 34/100 (Weak) rating, STRAINED resilience, return on capital of 8% and Cyclicality as a high risk",
+    "Whether the Good Enough Goods risk flagged at **DCAL**, **HIKAL** and **INDSWFTLAB** is what keeps their multibagger fit pillars at 10, 10 and 0 despite CDMO being the bulk of their work",
+    "Whether the unquantified CDMO lines at **ZYDUSLIFE** and **TORNTPHARM** ever become large enough to matter to ratings that currently rest on the rest of the business"
    ],
-   "weakest": "The floor is **SOLARA** at 24/100 (Weak) with risk safety of 0, STRAINED resilience and four high risks — Cyclicality, Technological Innovation, New Entrants and Good Enough Goods — while **CHEMPLASTS** at 27/100 (Weak) and **KOPRAN** at 28/100 (Weak) pair multibagger fit of 10 and 0 with STRAINED resilience, Cyclicality and Good Enough Goods. **ASTEC** at 30/100 (Weak) and **VIVIMEDLAB** at 30/100 (Weak) are loss-making at the operating line (-1% and -218% margins), and **532039** at 32/100 (Weak) scores business quality of 23 on a -143% operating margin despite risk safety of 96. What costs this group is the same combination: no strong or likely patterns on file, negative or near-zero returns on capital, and resilience graded STRAINED or STRESSED."
+   "weakest": "**SOLARA** is lowest at 24/100 (Weak) with a risk safety pillar of 0, STRAINED resilience and four high risks — Cyclicality, Technological Innovation, New Entrants and Good Enough Goods. **CHEMPLASTS** at 27/100 (Weak) and **KOPRAN** at 28/100 (Weak) pair STRAINED resilience with multibagger fit of 10 and 0, and **ASTEC** at 30/100 (Weak) and **VIVIMEDLAB** at 30/100 (Weak) both run negative operating margins; **532039** at 32/100 (Weak) scores business quality of 23 on an operating margin of -143% while selling exclusively to one promoter customer."
   },
-  "stamp": "f943699b18eccf8a501328b9fb855cc2"
+  "stamp": "0fd9e572c867212acb99f95f8366339a"
  },
  "cyber_security::knowledge-listed::0": {
   "answer": {

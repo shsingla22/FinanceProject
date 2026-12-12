@@ -14,6 +14,8 @@ by three routes, none of which is evidence:
              names the companies it knows to sell in the category
   nominated  a name someone put forward — reference/nominated/<category>.csv
              (symbol, name, source, note): a chart, an article, a hunch
+  earlier    a company fetched into the stores as a lead for this category
+             in an earlier run stays a lead in every later one
 
 A lead with no document on file is ONBOARDED — its statements, calls,
 reports and filings fetched into the stores by
@@ -157,6 +159,12 @@ def leads(cat, allow_ai: bool = True, runner=None) -> dict:
     nom, lost = nominated(cat)
     for s, r in nom.items():
         add(s, "nominated", (r.get("source") or "").strip())
+    # a lead stays a lead: the model's list of names varies a little from run to run, so every company
+    # once fetched into the stores as a lead for THIS category is read again, whoever names it today
+    mine = f"category lead: {cat.name}".lower()
+    for s, r in registry().items():
+        if (r.get("reason") or "").lower().startswith(mine):
+            add(s, "earlier lead")
     return {"rows": rows, "knowledge": know, "not_listed": lost, "listed": len(lst)}
 
 

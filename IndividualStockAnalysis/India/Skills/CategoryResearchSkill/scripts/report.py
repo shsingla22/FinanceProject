@@ -33,7 +33,8 @@ TIER_TITLE = {"pure play": "Pure plays", "core segment": "A named business line"
               "known, unconfirmed": "Named from general knowledge — no document on file to confirm",
               "likely member (mechanical)": "Likely members — mechanical placement, not read by the model"}
 EXCHANGE_WORDS = {"NSE": "NSE", "NSE-SME": "NSE Emerge (SME board)", "BSE": "BSE only", "BSE-SME": "BSE SME board"}
-ROUTE_WORDS = {"name": "its own name", "knowledge": "the reading model's knowledge", "nominated": "put forward"}
+ROUTE_WORDS = {"name": "its own name", "knowledge": "the reading model's knowledge", "nominated": "put forward",
+               "earlier lead": "a lead in an earlier run"}
 OWN_WORDS = {"change_of_control": "change of control", "new_co_promoter": "new co-promoter",
              "promoter_exit": "promoter exit", "within_promoter_family": "hand-over inside the promoter family",
              "stake_change_no_control_change": "promoter stake change, control unchanged",

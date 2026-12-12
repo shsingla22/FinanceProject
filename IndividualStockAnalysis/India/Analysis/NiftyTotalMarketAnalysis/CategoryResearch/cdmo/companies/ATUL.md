@@ -76,8 +76,8 @@ Long-term view: Decent (57/100). Last one year: Strong (66/100). The last year l
 
 Of the 34 quality checks, 6 could be genuinely re-tested on both views: 2 improved, 0 regressed, 4 unchanged. 1 check carries the long view's verdict forward unchanged (the window could not re-test them).
 
-- **Improved — Barriers to entry and rationality** (Good → Excellent): Now: Profit margins have barely moved over the years (±0.0 points) — consistent with rational pricing and few new competitors. \| The long view had said: Profit margins have barely moved over the years (±3.3 points) — consistent with rational pricing and few new competitors.
 - **Improved — Profit margin** (Good → Excellent): Now: Out of every ₹100 of sales, ₹16 is operating profit. Margins have moved about ±0 points a year — very steady, a sign costs are under control. \| The long view had said: Out of every ₹100 of sales, ₹16 is operating profit. Margins have moved about ±3.3 points a year — very steady, a sign costs are under control.
+- **Improved — Barriers to entry and rationality** (Good → Excellent): Now: Profit margins have barely moved over the years (±0.0 points) — consistent with rational pricing and few new competitors. \| The long view had said: Profit margins have barely moved over the years (±3.3 points) — consistent with rational pricing and few new competitors.
 
 **Patterns.** The long view matches 1 of the 11 winning patterns; the one-year view matches 3. Genuinely re-tested pattern verdicts: 2 strengthened, 0 weakened, 3 unchanged; 4 carried forward unchanged from the long view; 2 could not be compared.
 

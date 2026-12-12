@@ -526,6 +526,19 @@ def test_leads_carry_every_route_that_gave_them(listed_world):
     assert "EMUDHRA | EMUDHRA LIMITED" in seen[0], "and every company in the stores"
 
 
+def test_a_lead_stays_a_lead_in_later_runs(listed_world, monkeypatch):
+    """The model's list of names varies from run to run; a company once
+    fetched as a lead for this category is read again whoever names it."""
+    monkeypatch.setattr(D, "registry", lambda: {
+        "QUICKHEAL": {"symbol": "QUICKHEAL", "reason": "category lead: Cyber security"},
+        "TATACOMM": {"symbol": "TATACOMM", "reason": "category lead: CDMO"},
+        "TATAELXSI": {"symbol": "TATAELXSI", "reason": ""}})
+    L = D.leads(CYBER, runner=lambda p: '{"members": []}')
+    assert L["rows"]["QUICKHEAL"]["routes"] == ["earlier lead"]
+    assert "TATACOMM" not in L["rows"] and "TATAELXSI" not in L["rows"], "another category's leads are not this one's"
+    assert D.to_onboard(L["rows"])[0] == ["TAC", "TECHD"], "already fetched once: read again, not fetched again"
+
+
 def test_without_the_model_the_name_and_the_nominations_still_give_leads(listed_world):
     (listed_world / "nominated" / "cyber_security.csv").write_text("symbol,name,source,note\nQUICKHEAL,Quick Heal,x,\n")
     L = D.leads(CYBER, allow_ai=False)

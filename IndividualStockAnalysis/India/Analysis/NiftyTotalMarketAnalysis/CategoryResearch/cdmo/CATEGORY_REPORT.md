@@ -1,6 +1,6 @@
 # CDMO — category research
 
-*Run 2026-12-12 · companies with documents in the stores: 1,358 · listed companies searched for leads: 5,088 (NSE, NSE Emerge, BSE) · members identified: 108 · identification: claude-opus-5 · analysis: with the reading model. Research tooling — not investment advice.*
+*Run 2026-12-12 · companies with documents in the stores: 1,358 · listed companies searched for leads: 5,088 (NSE, NSE Emerge, BSE) · members identified: 111 · identification: claude-opus-5 · analysis: with the reading model. Research tooling — not investment advice.*
 
 ## 1. The category at a glance
 
@@ -8,21 +8,21 @@
 
 **What does not.** A company that only makes and sells its OWN products — generics, branded formulations, catalogue APIs sold on the open market — or that BUYS contract manufacturing from others, is not a member; nor is a pure contract research organisation doing clinical trials or testing with no manufacturing. Contract manufacturing of electronics, appliances, garments, food or consumer goods (EMS, OEM, ODM) is a different business and not this category.
 
-**Where the search looked.** The stores were built for the NiftyTotalMarket constituents and the 1,250 largest companies, and a category's specialists are often smaller than that. So leads were first sought among all **5,088** companies on the NSE main board, NSE Emerge and BSE — by the company's own name, by the reading model's knowledge of the list, and from the names put forward for this category: **149** leads. **93** of them had nothing on file until they were fetched into the stores — statements, calls, annual reports, presentations and filings, from the exchanges and screener.in (2 of them in this run). A lead decides nothing: each was then read and placed on its own documents (section 5 lists every lead from beyond the stores and what became of it).
+**Where the search looked.** The stores were built for the NiftyTotalMarket constituents and the 1,250 largest companies, and a category's specialists are often smaller than that. So leads were first sought among all **5,088** companies on the NSE main board, NSE Emerge and BSE — by the company's own name, by the reading model's knowledge of the list, and from the names put forward for this category: **160** leads. **104** of them had nothing on file until they were fetched into the stores — statements, calls, annual reports, presentations and filings, from the exchanges and screener.in (in earlier runs; none in this one). A lead decides nothing: each was then read and placed on its own documents (section 5 lists every lead from beyond the stores and what became of it).
 
-**How the list was built.** Every stored document of 1,358 companies was swept for the category's terms: **165** companies use them somewhere; **164** speak of the category in a way that could be a seller's, or were leads, and were read in full. Of those, **18** are pure plays, **70** run it as a named business line, **19** sell it as part of a broader offering; **9** touch it only at the edge and **47** turned out to be buyers, users or victims of it (section 5). **1** more is named from general knowledge with no document on file to confirm.
+**How the list was built.** Every stored document of 1,358 companies was swept for the category's terms: **165** companies use them somewhere; **175** speak of the category in a way that could be a seller's, or were leads, and were read in full. Of those, **18** are pure plays, **72** run it as a named business line, **21** sell it as part of a broader offering; **10** touch it only at the edge and **54** turned out to be buyers, users or victims of it (section 5).
 
 ### In focus — Peptides
 
 *Within the category: peptides inside the CDMO business — peptide APIs, GLP-1 drugs such as semaglutide, liraglutide and tirzepatide, peptide building blocks and protected amino acids, solid- and liquid-phase peptide synthesis capacity, peptide fill-finish — made or developed for customers. Every member's documents were swept for it (peptide, GLP-1, GLP 1, semaglutide, liraglutide, tirzepatide, solid phase peptide synthesis, SPPS, peptide building block, protected amino acid, oligonucleotide and peptide, peptide API, peptide synthesizer) and each member that mentions it was read for how much of a focus it is. Each placement stands on a quote found in the company's own documents.*
 
-**43 of the 108 members are focused on peptides:** **1** core (the centre of its business in this category); **13** significant (an established line — commercial revenue, dedicated capacity or named customers); **29** emerging (being built — capacity under way, early projects, stated plans). For 8 of them it is for their own products rather than for customers (AUROPHARMA, BIOCON, CIPLA, DRREDDY, GUFICBIO, RPGLIFE, SENORES, WOCKPHARMA) — see the 'Made for' column.
+**43 of the 111 members are focused on peptides:** **1** core (the centre of its business in this category); **13** significant (an established line — commercial revenue, dedicated capacity or named customers); **29** emerging (being built — capacity under way, early projects, stated plans). For 7 of them it is for their own products rather than for customers (AUROPHARMA, BIOCON, CIPLA, DRREDDY, RPGLIFE, SENORES, WOCKPHARMA) — see the 'Made for' column.
 
 | Company | Place in the category | Peptides focus | Made for | Rating /100 | What it does | Scale, as stated | In its own words |
 |---|---|---|---|---|---|---|---|
 | **ONESOURCE** Onesource Specialty Pharma Ltd. | pure play | core | customers | 54 | OneSource's main business is GLP-1 peptide drug-device combinations — complex peptide development plus filling and assembly of semaglutide, liraglutide and tirzepatide pens and cartridges for global generic and biotech customers, including an internally developed recombinant peptide DDC product.… | 20+ customers across the DDC portfolio and over 20 in GLP-1 alone; 3 GLP-1 molecules, 11 device platforms and 50+ DDC projects; capacity expansion toward more than 200 million pen units by end-CY2026 on a US$100… | "Fills and assembles injectable pens and cartridges — above all generic semaglutide and other GLP-1s — for around 20 global generic customers; it is the company's main growth engine and current earnings driver" — About the business (AnalystSkill) |
 | **LAURUSLABS** Laurus Labs Ltd. | core segment | significant | customers | 58 | Laurus is building an end-to-end peptide CDMO platform for customers — resins, amino acid derivatives, SPPS/LPPS and hybrid synthesis, purification/isolation and fill-finish — spanning pre-clinical development, clinical supplies and commercial API supply for GLP-1 and non-GLP-1 peptide drugs. It… | First commercial-scale peptide plant in Vizag inaugurated ahead of schedule with total SPPS capacity >16,000 L, with further expansion under way; proposed 52% stake in SI&C Resins; peptide revenue not separately… | "Inaugurated Peptide manufacturing facility in Vizag with t otal Solid Phase Peptide Synthes is (SPPS ) capacity >16,000L and we are further expanding capacities to meet growing needs from various partners." — [Filing, 2026-10-29 — Press Release](https://nsearchives.nseindia.com/corporate/LAURUSLABS_29102026153754_1PressRelease29102026.pdf) |
-| **KPL** Kwality Pharmaceuticals Limited | core segment | significant | customers | 51 | KPL manufactures peptide-based injectables (long-acting depot/lyophilized peptide oncology products) at a dedicated EU-GMP oncology unit, supplied largely on an out-licensing/contract basis, with peptide registrations and global peptide-supplier status as a stated growth plan. | Peptides are ~40% of total oncology sales; peptide-based lyophilized powder & cake capacity of 15 million units at Unit 3; peptides together with emulsions and liposomes contribute INR150-160 crores of INR503 crores… | "In case of peptides, the margins is roughly around 40% and in case of routine oncology, it's roughly around 25%. So, the contribution of peptide would be 40% of the total sales." — [Call, May 2026](../../../../ConferenceCalls/NiftyTotalMarket/KPL.pdf) |
+| **KPL** Kwality Pharmaceuticals Limited | core segment | significant | customers | 51 | KPL manufactures peptide-based (long-acting) oncology injectables — lyophilised peptide vials — as a formulations/out-licensing supplier, with a dedicated peptide-based lyophilisation line and peptide registrations/filings being pursued across geographies. | Peptides are ~40% of oncology sales at ~40% EBITDA margin, roughly INR 100 crore in FY26, targeted INR 150 crore FY27 and INR 300 crore of the INR 1,000 crore FY29 goal; Unit 3 lyophilized powder & cake (peptide based)… | "higher-value peptides (~40% margin, about 40% of onco sales), worth roughly INR 100 crore in FY26 and targeted at INR 150 crore in FY27 and INR 300 crore" — About the business (AnalystSkill) |
 | **DIVISLAB** Divi's Laboratories Ltd. | core segment | significant | customers | 50 | Divi's makes protected amino acids, peptide building blocks and fragments for GLP-1/GLP-2 drugs as a custom-synthesis supplier, backed by investment in both solid-phase and liquid-phase peptide synthesis. It has completed a peptide pilot plant and a commercial block with several large-scale SPPS… | Several 3,000-litre SPPS units (management claims no one else in India has these), one pilot plant plus one commercial building completed; customer programmes across all clinical phases and several validated fragments;… | "We have several 3,000-liter SPPS, which by far in India nobody has. We are quite strong and committed towards this segment, and we are targeting to be one of the largest global players" — [Call, May 2026](../../../../ConferenceCalls/NiftyTotalMarket/DIVISLAB.pdf) |
 | **PPLPHARMA** Piramal Pharma Ltd. | core segment | significant | customers | 49 | Within its CDMO business Piramal offers peptide API development and manufacturing as one of its differentiated/specialised service lines, with dedicated sites (Turbhe peptide API manufacturing, Thane peptide API R&D) acquired via Hemmo and expanded capacity that went live in H2 FY23. The base was… | Not stated separately; peptides are grouped with ADC, high-potent API, sterile injectables and on-patent API development, which together grew at 19% CAGR between FY21 and FY23. Dedicated sites: Turbhe (peptide API… | "Turbhe, India Peptide API Development and Manufacturing USFDA, WHO-GMP, EDQM, KFDA, AIFA, Health Canada" — [Filing, 2024-07-02 — Shareholders meeting](https://nsearchives.nseindia.in/corporate/PPLPHARMA_02072024151519_NoticeandARSEintimation.pdf) |
 | **GLAND** Gland Pharma Ltd. | core segment | significant | customers | 45 | Gland Pharma runs a contract fill-finish business for GLP-1 drug-device combinations — producing liraglutide, semaglutide and tirzepatide in pens/cartridges for partners — with liraglutide already launched in the US, and has added further CDMO partnerships in peptides alongside its… | Pen/cartridge capacity expanded from ~40 million to 140 million units per annum, with management stating all contracted capacity (8 contracts referenced) is GLP-1 molecules; CDMO overall is 46% of FY26 revenue growing… | "We are only a CDMO for GLP -1. So we will be producing all Liraglutide, sema and tirzepatide. So all the 3 GLP -1 versions will be manufacturing, but mostly for -- but everything for other customers." — [Call, May 2026](../../../../ConferenceCalls/NiftyTotalMarket/GLAND.pdf) |
@@ -41,11 +41,10 @@
 | **SAILIFE** Sai Life Sciences Ltd. | pure play | emerging | customers | 67 | Sai Life Sciences is building peptide capability for customers, 'following the molecule' from discovery into development and scale-up — it inaugurated a Peptide Research Center in Hyderabad and is constructing a peptide process development and pilot facility, with development/optimization work… | Peptide process development and pilot facility targeted for September 2026 as part of a Process R&D expansion that doubles Process R&D capacity; peptides included in capex of INR 633 crore in FY26 with INR 1,100-1,300… | "Our peptide process development and pilot facility is also targeted for September '26 to significantly expand both our discovery and development peptide capabilities up to pilot scale." — [Call, Feb 2026](../../../../ConferenceCalls/NiftyTotalMarket/SAILIFE.pdf) |
 | **SYMBIOTEC** Symbiotec Pharmalab Limited | core segment | emerging | customers | 59 | Symbiotec is building a dedicated 14 KL biologics facility at Ujjain to make GLP-1 analogues (semaglutide) and insulin drug substance, extending its fermentation platform; the facility is still under construction while customer enquiries build. | Dedicated 14 KL biologics capacity under construction; no revenue, project count or molecule count stated | "New biologics facility (14KL) under construction ... Biologics capacity (dedicated 14 KL capacity) to cater to GLP -1 & Insulin" — [Presentation, 2026-11, page 20](../../../../InvestorPresentations/NiftyTotalMarket/SYMBIOTEC/2026-11_presentation.txt) |
 | **LUPIN** Lupin Ltd. | core segment | emerging | customers | 54 | Lupin Manufacturing Solutions, the wholly owned CDMO/API arm, is expanding capacity to supply peptide building blocks including protected amino acids, and offers peptides (alongside ADCs) as an advanced modality for biopharma innovators from early development to commercial scale. Lupin's much… | not stated | "This expansion underscores our commitment to building advanced, scalable capabilities that support complex development programs and reinforce our role in the global peptide ecosystem, enabling meaningful partnerships with innovators…" — [Filing, 2026-03-19 — Press Release](https://nsearchives.nseindia.com/corporate/Lupin2_19032026081037_SE_LetterwithPressRelease_19032026.pdf) |
-| **GUJTHEM** Gujarat Themis Biosyn Limited | core segment | emerging | customers | 53 | Gujarat Themis Biosyn has no peptide operations of its own; it is acquiring MicroBioPharm Japan, which brings peptide technical capability and at least one commercialised peptide product, into GTBL's fermentation-based CDMO platform. The acquisition was still pending regulatory approval with an… | not stated — peptides are listed only as one of several added capabilities; the acquired MBJ business as a whole is ~INR 575 crore revenue (FY26E) across 3 Japanese plants | "The move will also add technical capabilities such as peptides, plasmids, ADCs and enzyme engineering, to GTBL. This acquisition includes 3 manufacturing units and access to new geographies across Asia and Europe." — [Annual Report 2026, page 27](../../../../AnnualReports/NiftyTotalMarket/GUJTHEM/Annual_Report_2026.txt) |
+| **GUJTHEM** Gujarat Themis Biosyn Limited | offering | emerging | customers | 53 | Gujarat Themis Biosyn has no peptide operations of its own; peptides come in as one of several technical capabilities from its pending acquisition of MicroBioPharm Japan (expected to close around Q2 FY2027/end-August 2026), where at least one peptide product is already commercialised. The company… | Not stated for peptides specifically; the acquired Japanese business has FY26E revenue of JPY 9.5 Bn (~INR 575 crore) with ~60% from contract development and manufacturing, and peptides are one of several added… | "But all the other technologies, meaning peptides, plasmids, onco, precision fermentation, immunosuppressants, anti -infectives, these are all commercialized or at least one product from each of them is commercialized." — [Call, Aug 2026](../../../../ConferenceCalls/NiftyTotalMarket/GUJTHEM.pdf) |
 | **JUBLPHARMA** Jubilant Pharmova Ltd. | core segment | emerging | customers | 53 | Within its CDMO/drug discovery services Jubilant says it is working on peptides alongside PROTACs and oligonucleotides as advanced modalities, and its CDMO leadership includes peptide expertise; on the generics side it plans to enter the GLP-1/obesity space mainly through in-licensing rather than… | not stated | "We are doing advanced technology such as PROTAC , we are doing oligonucleotides, we are doing peptides in drug discovery" — [Call, Feb 2025](../../../../ConferenceCalls/NiftyTotalMarket/JUBLPHARMA.pdf) |
 | **BLUEJET** Blue Jet Healthcare Ltd. | pure play | emerging | customers | 52 | Blue Jet is building a peptide offering inside its pharma intermediates/CDMO business, starting with peptide building blocks and peptide fragments (pentamers/decamers) and intermediates linked to GLP-1 programmes, with capability and capacity being developed at Vizag and the final peptide seen as… | ~20 active RFPs across chronic areas including GLP-1-linked intermediates and peptide building blocks, of which 2 are expected to move into commercialization during the current year; no peptide revenue or capacity… | "we have been tracking approximately 20 active RFPs, primarily across chronic therapeutic areas, including intermediates linked to GLP -1 programs and peptide building blocks" — [Call, May 2026](../../../../ConferenceCalls/NiftyTotalMarket/BLUEJET.pdf) |
 | **SYNGENE** Syngene International Ltd. | core segment | emerging | customers | 49 | Syngene commissioned a dedicated discovery peptide laboratory at its Bengaluru campus (peptide synthesis, purification and characterization) and is planning a larger GMP peptide facility in Mangalore to serve clients from discovery through clinical and commercial supply. Peptides are described as… | not stated — one dedicated discovery peptide laboratory in Bengaluru commissioned in Q1 FY26 plus a planned larger-scale GMP peptide facility in Mangalore; no revenue, capacity or project count given | "In quarter 1, we had commissioned a dedicated peptide laboratory at our Bengaluru facility, expanding our discovery capabilities in this area. We are now planning to enhance this capability with a larger scale GMP peptide facility in M…" — [Call, Nov 2025](../../../../ConferenceCalls/NiftyTotalMarket/SYNGENE.pdf) |
-| **BAJAJHCARE** Bajaj Healthcare Limited | core segment | emerging | customers | 44 | Bajaj Healthcare is building a dedicated commercial peptide plant (~250 kg per annum, solid-phase synthesis plus fermentation) targeted for commissioning by Q4 FY27 with revenue expected in 2028, backed by an R&D peptide synthesis lab and pilot-scale facility. It has developed four peptide… | Installed capacity ~250 kg per annum (commissioning Q4 FY27, revenue 2028); four peptide molecules developed, two scaled at pilot level, six under development | "we are getting up a dedicated peptide manufacturing facility with an installed capacity of approximately 250 kg per annum, targeted for commissioning by Q4 2027" — [Call, Jul 2026](../../../../ConferenceCalls/NiftyTotalMarket/BAJAJHCARE.pdf) |
 | **AARTIPHARM** Aarti Pharmalabs Ltd. | core segment | emerging | customers | 43 | Aarti Pharmalabs is building peptide capability inside its CDMO business — initiating R&D investment in TIDES (peptides and oligonucleotides), starting with lower-molecular-weight liquid-phase peptides and mid-size peptides, and seeking innovator partnerships. No commercial peptide projects yet. | not stated — described as early stage; FY27 R&D investment in TIDES is part of overall ~INR 400 cr capex, with a few mid-size peptide projects being attempted | "on the peptide we are preparing our R&D to have a look at peptides. I think we will start with the liquid peptide which has a little bit lower molecular weight" — [Call, Nov 2025](../../../../ConferenceCalls/NiftyTotalMarket/AARTIPHARM.pdf) |
 | **COHANCE** Cohance Lifesciences Ltd. | pure play | emerging | customers | 34 | Cohance has a small peptide capability within its CDMO platform and is now expanding it, both organically and inorganically, over the next 12–24 months alongside flow chemistry; peptides already contribute incremental revenue as a niche technology project. On GLP-1 specifically, management said it… | not stated — only that peptides rate 'l' (lowest) on its own capability comparison table and that expansion is targeted over the next 12–24 months | "Flow Chemistry and Peptide capabilities are actively under development — extending the platform’s reach into the next generation of high-value synthetic modalities." — [Annual Report 2026, page 63](../../../../AnnualReports/NiftyTotalMarket/COHANCE/Annual_Report_2026.txt) |
 | **DCAL** Dishman Carbogen Amcis Limited | pure play | emerging | customers | 34 | Dishman Carbogen Amcis is not a peptide producer per se, but its Naroda site manufactured a macrocyclic peptide for a US multinational that launched in the US in July 2026 and is now in the commercial pipeline; it also works with peptide linkers for ADCs and a peptide-derivative oncology project.… | one commercial macrocyclic peptide programme manufactured at Naroda, launched in the US in July 2026; no peptide or GLP-1 capacity stated | "the manufacture at Naroda, which supported the launch of a macrocyclic peptide in the U.S. market is now part of our commercial pipeline" — [Call, Nov 2026](../../../../ConferenceCalls/NiftyTotalMarket/DCAL.pdf) |
@@ -53,20 +52,21 @@
 | **SOLARA** Solara Active Pharma Sciences Limited | core segment | emerging | customers | 24 | Solara has recently entered the peptide space, positioning itself in the peptide manufacturing value chain supplying some of the larger players rather than big pharma. Management describes it as early days with no revenue or capacity detail disclosed. | not stated | "We are in the value chain of the peptide manufacturing for some of the larger players. We don't do any work with big pharma... And it's early days, but we are in the peptide space, yes." — [Call, Oct 2024](../../../../ConferenceCalls/NiftyTotalMarket/SOLARA.pdf) |
 | **ERIS** Eris Lifesciences Ltd. | core segment | emerging | both | 71 | Eris's peptide activity is overwhelmingly for its own branded GLP-1 products (Sundae semaglutide, Erly liraglutide), but it has validated form-fill-finish of synthetic semaglutide at its AMD injectable site and lists a 'Semaglutide CMO opportunity' plus AMD-site exports as new business… | not stated | "•New business opportunities •Semaglutide CMO opportunity •Eris AMD site exports2•Strong visibility on FY27 Revenue of Rs." — [Presentation, 2026-02, page 15](../../../../InvestorPresentations/NiftyTotalMarket/ERIS/2026-02_presentation.txt) |
 | **ALKEM** Alkem Laboratories Ltd. | core segment | emerging | both | 70 | Alkem's CDMO arm Enzene lists synthetic peptides alongside biosimilars and novel biologics among its contract development and manufacturing capabilities, with 10+ biosimilars and peptides in the pipeline. Separately, Alkem launched its own semaglutide injectables in India on day one and has signed… | 10+ biosimilars and peptides in the pipeline (Mar 2025 presentation; 7 biosimilars and peptides in pipeline in Sep 2024); no peptide CDMO revenue or dedicated peptide capacity stated | "Enzene specialises in the development and production of biosimilars, novel biologics, synthetic peptides, and phytopharmaceuticals. The Company offers a wide range of Contract Development and Manufacturing Organisation (CDMO) services" — [Annual Report 2025, page 82](../../../../AnnualReports/NiftyTotalMarket/ALKEM/Annual_Report_2025.txt) |
+| **GUFICBIO** Gufic Biosciences Limited | core segment | emerging | both | 61 | Gufic makes semaglutide (GLP-1) on a CMO basis for Hetero at its new Indore injectables site, with revenue still ramping, and runs a peptides R&D programme plus an API facility aimed at in-house manufacture of synthetic peptides such as leuprolide, octreotide, cetrorelix and thymosin for its own… | Indore CMO capacity cited at roughly 52 million lyophilized injectables, 60 million ampoules and 30 million vials a year (not peptide-specific); semaglutide revenue 'still not been captured in a proper way'; no peptide… | "So in terms of GLP-1 specifically semaglutide, as we have mentioned in the calls before, we have partnered up with Hetero." — [Call, Aug 2026](../../../../ConferenceCalls/NiftyTotalMarket/GUFICBIO.pdf) |
 | **SUPRIYA** Supriya Lifescience Ltd. | core segment | emerging | both | 60 | Supriya has an early-stage GLP-1 interest on the finished formulation side rather than peptide API, including a patented novel oral semaglutide tablet formulation and a GLP-1 product development arrangement with an Indian generic company that is still at an advanced discussion stage. It has… | not stated | "So we do have a lot of interest in the GLP -1, but this is mainly on the finished formulation side. We don't intend to manufacture the API in -house at our Lote site." — [Call, Nov 2025](../../../../ConferenceCalls/NiftyTotalMarket/SUPRIYA.pdf) |
-| **SMSPHARMA** SMS Pharmaceuticals Limited | core segment | emerging | both | 47 | SMS Pharma has set up a dedicated peptide R&D facility under subsidiary SMS Peptides Private Limited, with a separate CEO and team, developing generic peptides (including GLP-1s and cosmetic peptides) and building peptide CRO/CDMO services. Pilot-scale production is targeted for Q4FY27 with first… | ₹8 crore invested in FY26 to establish the peptide R&D facility plus board approval for up to ₹50 crore loan into SMS Peptides Private Limited; pilot-scale samples targeted Q4FY27, initial CRO revenue Q2FY28, pipeline… | "Peptides R&D facility is now fully operational and pilot scale production is targeted for Q4FY27, with initial CRO revenue from pilot scale production anticipated in Q2FY28" — [Presentation, 2026-11, page 5](../../../../InvestorPresentations/NiftyTotalMarket/SMSPHARMA/2026-11_presentation.txt) |
-| **RPGLIFE** RPG Life Sciences Limited | offering | emerging | its own products | 70 | RPG Life Sciences launched semaglutide injections in October under its own nephrology and cardiology divisions, entering the GLP-1 space, and plans to scale this new launch in domestic formulations. No peptide API, synthesis capacity or customer CDMO peptide work is described. | not stated | "In October, we also entered the GLP -1 space with the launch of semaglutide injections across our nephrology and cardiology divisions." — [Call, Oct 2026](../../../../ConferenceCalls/NiftyTotalMarket/RPGLIFE.pdf) |
+| **SMSPHARMA** SMS Pharmaceuticals Limited | core segment | emerging | both | 47 | SMS Pharmaceuticals is building a peptide business through its subsidiary SMS Peptides, with an operational peptide R&D facility working on generic peptides (including GLP-type and cosmetic peptides) plus CRO/CDMO services for external customers. Pilot-scale production is targeted for Q4FY27 with… | ₹8 crore invested in FY26 to set up the peptide R&D facility plus a board-approved loan of up to ₹50 crore into SMS Peptides Private Limited (99.9%-owned); development across 'multiple products'; pipeline projected… | "Peptides R&D facility is now fully operational and pilot scale production is targeted for Q4FY27, with initial CRO revenue from pilot scale production anticipated in Q2FY28" — [Presentation, 2026-11, page 5](../../../../InvestorPresentations/NiftyTotalMarket/SMSPHARMA/2026-11_presentation.txt) |
+| **BAJAJHCARE** Bajaj Healthcare Limited | core segment | emerging | both | 44 | Bajaj Healthcare is building a dedicated commercial peptide API plant (solid-phase synthesis plus fermentation) for pharmaceutical, nutraceutical and cosmetic peptides, including semaglutide, with a pilot-scale peptide lab already running and six peptide molecules in development, some tailored to… | Dedicated plant of ~250 kg per annum, completion by 31 March 2027; six peptide molecules under development (four developed, two scaled to pilot); management guides INR70-100 crores in the first full year (FY28-29)… | "Peptides (under construction): A dedicated 250 kg-per-annum peptide API plant (solid-phase synthesis plus fermentation) for pharmaceutical, nutraceutical and cosmetic peptides, including Semaglutide, due to be completed by 31 March 2027" — About the business (AnalystSkill) |
+| **RPGLIFE** RPG Life Sciences Limited | offering | emerging | its own products | 70 | RPG Life Sciences entered the GLP-1 space in October by launching its own branded semaglutide injections through its nephrology and cardiology divisions, and lists scaling semaglutide among its domestic formulation priorities. The passages show no peptide API or CDMO peptide capacity, synthesis… | not stated (semaglutide is one of the FY27 new launches; the 12 FY26 brands together contributed INR 12.4 crores in H1, but no separate peptide figure is given) | "In October, we also entered the GLP -1 space with the launch of semaglutide injections across our nephrology and cardiology divisions." — [Call, Oct 2026](../../../../ConferenceCalls/NiftyTotalMarket/RPGLIFE.pdf) |
 | **SENORES** Senores Pharmaceuticals Limited | core segment | emerging | its own products | 65 | Senores is commercializing a GLP-1/peptide portfolio — led by semaglutide — in emerging markets, with tablet dossiers filed in roughly 12-14 markets and an in-house prefilled syringe line installed to support GLP-1 injectable launches. The activity is product launches via partners rather than… | commercialization in progress in about 18 to 20 emerging markets; semaglutide tablet dossiers filed in close to 12 to 14 markets; one prefilled syringe line installed | "As far as GLP-1s is concerned, we have already in the process of commercializing the product in about 18 to 20 emerging markets" — [Call, Nov 2026](../../../../ConferenceCalls/NiftyTotalMarket/SENORES.pdf) |
 | **WOCKPHARMA** Wockhardt Ltd. | offering | emerging | its own products | 65 | Wockhardt is developing semaglutide and other GLP-1 analogs as part of its diabetes biosimilar/insulin franchise; semaglutide is one of five pipeline molecules alongside insulin analogs, still in development rather than commercialised, and for Wockhardt's own branded portfolio rather than as CDMO… | Semaglutide is one of five pipeline products (with Aspart, 30/70 mix, Degludec, Degludec-Aspart) versus two commercialised insulins; described as a 3-5 year development horizon. No peptide capacity or revenue figure… | "we have two products commercialized and five more products in the pipeline, which include Aspart, RN 30/70 , Degludec , Degludec Aspart , and Semaglutide" — [Call, Jun 2026](../../../../ConferenceCalls/NiftyTotalMarket/WOCKPHARMA.pdf) |
-| **GUFICBIO** Gufic Biosciences Limited | core segment | emerging | its own products | 61 | Gufic is building in-house peptide R&D and API capability — synthetic peptides such as thymosin, leuprolide, octreotide and cetrorelix plus GnRH/somatostatin analogues — mainly to internalise critical APIs for its own gynaec, aesthetic and anti-infective brands, and markets a semaglutide pen… | not stated | "Peptides R&D: Paving the Way for In-house Critical API Manufacturing: Our foray into peptides research and development aligns seamlessly with our broader vision of internalizing the production of critical APIs." — [Presentation, 2026-02, page 13](../../../../InvestorPresentations/NiftyTotalMarket/GUFICBIO/2026-02_presentation.txt) |
-| **SAIPARENT** Sai Parenterals Limited | pure play | emerging | not clear | 57 | Through an asset acquisition and its Rs.215 crore Unit IV project (completion July 2027), the company is adding lyophilisation and GLP-1 injectable manufacturing, including GLP-1 ampoules and a pre-filled syringe/cartridge combi-filling line for GLP-1 products. Nothing is commercial yet —… | Rs.215 crore project with completion Jul 2027; injectable capacity rising to ~154.66 mn units p.a. (~47% above the ~105 mn from the earlier upgradation plan); Unit III expansion +81% capacity; existing domestic… | "Lyophilisation technology and GLP -1 products, with injectable capacity rising to ~154.66 mn units p.a., ~47% above the ~105 mn the Units I and II upgradation would have delivered" — [Presentation, 2026-11, page 16](../../../../InvestorPresentations/NiftyTotalMarket/SAIPARENT/2026-11_presentation.txt) |
+| **SAIPARENT** Sai Parenterals Limited | core segment | emerging | not clear | 57 | Through 60%-owned Saicriti Pharma, Sai Parenterals is building out a part-built injectable plant at Gummadidala that adds lyophilisation and GLP-1 manufacturing capability, including a pre-filled syringe and cartridge combi-filling line for GLP-1 products. Nothing is commercial yet — completion is… | ₹215 crore project (₹83.83 crore of IPO money) lifting total injectable capacity to ~154.66 mn units p.a., ~47% above the ~105 mn alternative; no GLP-1-specific capacity or revenue figure stated | "will raise injectable capacity to about 154.66 million units with new lyophilisation and GLP-1 capability, replacing the old Jeedimetla Units I and II; targeted for completion July 2027, exports from FY28" — About the business (AnalystSkill) |
 | **INNOVACAP** Innova Captab Limited | pure play | emerging | not clear | 55 | Innova Captab is at the R&D/development stage on peptides, with early work on semaglutide — initial R&D batches being run by the R&D and plant teams while it monitors the market. It flags peptides as a complex, niche segment it is moving into, but no commercial peptide capacity or revenue is… | not stated | "for semaglutide, we are closely monitoring the market and we are working in our R&D and our initial R&D have worked on the product, and we are getting a positive figure from there" — [Call, May 2026](../../../../ConferenceCalls/NiftyTotalMarket/INNOVACAP.pdf) |
 | **SAKAR** Sakar Healthcare Limited | core segment | emerging | not clear | 54 | Sakar Healthcare mentions peptides among the complex molecules it is working on alongside liposomal products such as nab-paclitaxel and liposomal doxorubicin, indicating early-stage/developmental capability rather than an established peptide line. | not stated | "So, there we have so me complex molecules in terms of peptides, in terms of lipo somal products." — [Call, Aug 2026](../../../../ConferenceCalls/NiftyTotalMarket/SAKAR.pdf) |
 | **ADVENZYMES** Advanced Enzyme Tech Ltd. | core segment | emerging | not clear | 45 | Advanced Enzyme is exploring peptide-related enzymes as a new chemistry opportunity, described by management as an interesting area under exploration rather than an established line. | not stated | "since we are also on the peptide enzymes , and peptide is in, you know, finding lot of relevance globally, what are the opportunities that we are seeing in these chemistries?" — [Call, May 2026](../../../../ConferenceCalls/NiftyTotalMarket/ADVENZYMES.pdf) |
 
-*Mention it only in passing (20): 531569, 532039, AARTIDRUGS, AKUMS, BAFNAPH, BPLPHARMA, BROOKS, CONCORDBIO, EMCURE, EXCELINDUS, GLENMARK, IOLCP, KOPRAN, MANGALAM, MOREPENLAB, PIIND, RALLIS, SGRL, TORNTPHARM, VIVIMEDLAB.*
+*Mention it only in passing (21): 531569, 532039, AARTIDRUGS, AKUMS, BAFNAPH, BPLPHARMA, BROOKS, CONCORDBIO, EMCURE, EXCELINDUS, GLENMARK, IOLCP, KOPRAN, MANGALAM, MOREPENLAB, PIIND, RALLIS, SGRL, TORNTPHARM, VENUSREM, VIVIMEDLAB.*
 
-*Never mention it in any stored document (45): 524790, 533315, 537536, 540686, 540694, 544409, AARTIIND, ACCPL, AETHER, ALIVUS, AMANTA, ANURAS, ASTEC, ATUL, BETA, BHAGCHEM, CHEMPLASTS, COROMANDEL, DSFCL, ENCUBE, FERMENTA, GODREJAGRO, INDOCO, INDSWFTLAB, INFLUX, IPL, JUBLINGREA, KREBSBIO, LINCOLN, LXCHEM, MAKERSL, MEDICAMEQ, NACLIND, NAVINFLUOR, NECLIFE, NEOGEN, PAUSHAKLTD, PUNJABCHEM, SOTAC, SRF, SUMICHEM, TIINDIA, TRANSPEK, UNICHEMLAB, VIYASH.*
+*Never mention it in any stored document (47): 524790, 530697, 533315, 537536, 540686, 540694, 544409, AARTIIND, ACCPL, AETHER, ALIVUS, AMANTA, ANURAS, ASTEC, ATUL, BETA, BHAGCHEM, CHEMPLASTS, COROMANDEL, DSFCL, FERMENTA, FREDUN, GODREJAGRO, INDOCO, INDSWFTLAB, INFLUX, IPL, JUBLINGREA, KREBSBIO, LINCOLN, LXCHEM, MAKERSL, MEDICAMEQ, NACLIND, NAVINFLUOR, NECLIFE, NEOGEN, PAUSHAKLTD, PUNJABCHEM, SHIVALIK, SOTAC, SRF, SUMICHEM, TIINDIA, TRANSPEK, UNICHEMLAB, VIYASH.*
 
 **Every member, every skill, one line each.**
 
@@ -74,28 +74,39 @@
 |---|---|---|---|---|---|---|---|---|
 | **COHANCE** Cohance Lifesciences Ltd. | pure play | emerging | 34 — Weak | 43 — Mixed | improved (+9) | no signal (2 of 3 gates) | Executive Chairman: Vivek Sharma → Umang Vohra (effective); 1 CFO change | no spin-off; 1 other scheme or capital filing |
 | **ONESOURCE** Onesource Specialty Pharma Ltd. | pure play | core | 54 — Decent | 51 — Decent | declined (-3) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 3 other scheme or capital filings |
+| **DCAL** Dishman Carbogen Amcis Limited | pure play | emerging | 34 — Weak | 51 — Decent | improved (+17) | no signal (2 of 3 gates) | outside the skill's universe | nothing on file |
+| **INNOVACAP** Innova Captab Limited | pure play | emerging | 55 — Decent | 54 — Decent | held steady (-1) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **PUNJABCHEM** Punjab Chemicals & Crop Protection Limited | pure play | — | 34 — Weak | 41 — Mixed | improved (+7) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **WINDLAS** Windlas Biotech Limited | pure play | emerging | 72 — Strong | 67 — Strong | declined (-5) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
 | **ANTHEM** Anthem Biosciences Ltd. | pure play | significant | 62 — Decent | 63 — Decent | held steady (+1) | no signal (2 of 3 gates) | promoter exit (completed) | nothing on file |
 | **NEULANDLAB** Neuland Laboratories Ltd. | pure play | emerging | 68 — Strong | 67 — Strong | held steady (-1) | no signal (0 of 3 gates) | MD & CEO: Sucheth Rao Davuluri → Saharsh Rao Davuluri (effective) | nothing on file |
 | **SAILIFE** Sai Life Sciences Ltd. | pure play | emerging | 67 — Strong | 65 — Strong | held steady (-2) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 1 other scheme or capital filing |
 | **ANURAS** Anupam Rasayan India Ltd. | pure play | — | 50 — Decent | 45 — Mixed | declined (-5) | no signal (1 of 3 gates) | nothing in the window | no spin-off; 3 other scheme or capital filings; 3 forward-looking mentions on… |
-| **AKUMS** Akums Drugs and Pharmaceuticals Ltd. | pure play | — | 62 — Decent | 57 — Decent | declined (-5) | no signal (1 of 3 gates) | nothing in the window | nothing on file |
-| **DCAL** Dishman Carbogen Amcis Limited | pure play | emerging | 34 — Weak | 51 — Decent | improved (+17) | no signal (2 of 3 gates) | outside the skill's universe | nothing on file |
-| **INNOVACAP** Innova Captab Limited | pure play | emerging | 55 — Decent | 54 — Decent | held steady (-1) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **PIIND** PI Industries Ltd. | pure play | — | 59 — Decent | 56 — Decent | declined (-3) | no signal (1 of 3 gates) | nothing in the window | nothing on file |
-| **PUNJABCHEM** Punjab Chemicals & Crop Protection Limited | pure play | — | 34 — Weak | 41 — Mixed | improved (+7) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **WINDLAS** Windlas Biotech Limited | pure play | emerging | 72 — Strong | 67 — Strong | declined (-5) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **BLUEJET** Blue Jet Healthcare Ltd. | pure play | emerging | 52 — Decent | 48 — Mixed | declined (-4) | no signal (1 of 3 gates) | dilution only (completed) | no spin-off; 1 other scheme or capital filing |
-| **SAIPARENT** Sai Parenterals Limited | pure play | emerging | 57 — Decent | 53 — Decent | declined (-4) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
 | **ACCPL** Accretion Pharmaceuticals Limited | pure play | — | 56 — Decent | 59 — Decent | improved (+3) | too few daily bars to read | outside the skill's universe | nothing on file |
+| **AKUMS** Akums Drugs and Pharmaceuticals Ltd. | pure play | — | 62 — Decent | 57 — Decent | declined (-5) | no signal (1 of 3 gates) | nothing in the window | nothing on file |
+| **PIIND** PI Industries Ltd. | pure play | — | 59 — Decent | 56 — Decent | declined (-3) | no signal (1 of 3 gates) | nothing in the window | nothing on file |
+| **BLUEJET** Blue Jet Healthcare Ltd. | pure play | emerging | 52 — Decent | 48 — Mixed | declined (-4) | no signal (1 of 3 gates) | dilution only (completed) | no spin-off; 1 other scheme or capital filing |
 | **INFLUX** Influx Healthtech Limited | pure play | — | 45 — Mixed | 50 — Decent | improved (+5) | too few daily bars to read | outside the skill's universe | nothing on file |
 | **532039** Zenotech Laboratories Ltd. | pure play | — | 32 — Weak | 33 — Weak | held steady (+1) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **FREDUN** Fredun Pharmaceuticals Limited | pure play | — | 63 — Decent | 56 — Decent | declined (-7) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
 | **SOTAC** Sotac Pharmaceuticals Limited | pure play | — | 49 — Mixed | 52 — Decent | improved (+3) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
 | **AARTIPHARM** Aarti Pharmalabs Ltd. | core segment | emerging | 43 — Mixed | 46 — Mixed | improved (+3) | no signal (2 of 3 gates) | MD: Hetal Gogri Gala → Rashesh C. Gogri (effective); 1 CFO change; promoter stake… | no spin-off; 1 other scheme or capital filing |
 | **ERIS** Eris Lifesciences Ltd. | core segment | emerging | 71 — Strong | 69 — Strong | held steady (-2) | no signal (1 of 3 gates) | dilution only (completed) | no spin-off; 4 other scheme or capital filings |
 | **LAURUSLABS** Laurus Labs Ltd. | core segment | significant | 58 — Decent | 73 — Strong | improved (+15) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 5 other scheme or capital filings |
 | **SHILPAMED** Shilpa Medicare Ltd. | core segment | significant | 57 — Decent | 61 — Decent | improved (+4) | no signal (0 of 3 gates) | promoter exit (completed) | no spin-off; 3 other scheme or capital filings |
 | **VIYASH** Viyash Scientific Ltd. | core segment | — | 59 — Decent | 60 — Decent | held steady (+1) | no signal (0 of 3 gates) | MD & CEO: Rajaram Narayanan → Haribabu Bodepudi (effective); 1 CFO change; promoter… | no spin-off; 4 other scheme or capital filings |
+| **HIKAL** Hikal Limited | core segment | emerging | 33 — Weak | 36 — Mixed | improved (+3) | no signal (2 of 3 gates) | outside the skill's universe | nothing on file |
+| **INDSWFTLAB** Ind-Swift Laboratories Limited | core segment | — | 38 — Mixed | 41 — Mixed | improved (+3) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **SENORES** Senores Pharmaceuticals Limited | core segment | emerging | 65 — Strong | 66 — Strong | held steady (+1) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **SGRL** Shree Ganesh Remedies Limited | core segment | — | 44 — Mixed | 42 — Mixed | held steady (-2) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **SOLARA** Solara Active Pharma Sciences Limited | core segment | emerging | 24 — Weak | 34 — Weak | improved (+10) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **MOREPENLAB** Morepen Laboratories Limited | core segment | — | 41 — Mixed | 39 — Mixed | held steady (-2) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **SAIPARENT** Sai Parenterals Limited | core segment | emerging | 57 — Decent | 53 — Decent | declined (-4) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
 | **ALKEM** Alkem Laboratories Ltd. | core segment | emerging | 70 — Strong | 68 — Strong | held steady (-2) | no signal (0 of 3 gates) | CEO: Vikas Gupta → Amrut Naik (effective); 1 CFO change; promoter stake change, control… | no spin-off; 4 other scheme or capital filings |
+| **BPLPHARMA** Bharat Parenterals Limited | core segment | — | 49 — Mixed | 62 — Decent | improved (+13) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **BETA** Beta Drugs Limited | core segment | — | 72 — Strong | 54 — Decent | declined (-18) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **SMSPHARMA** SMS Pharmaceuticals Limited | core segment | emerging | 47 — Mixed | 61 — Decent | improved (+14) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **531569** Sanjivani Paranteral Ltd. | core segment | — | 52 — Decent | 57 — Decent | improved (+5) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
 | **ACUTAAS** Acutaas Chemicals Ltd. | core segment | emerging | 68 — Strong | 69 — Strong | held steady (+1) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 2 other scheme or capital filings |
 | **AETHER** Aether Industries Ltd. | core segment | — | 58 — Decent | 64 — Decent | improved (+6) | no signal (0 of 3 gates) | nothing in the window | nothing on file |
 | **BIOCON** Biocon Ltd. | core segment | significant | 45 — Mixed | 47 — Mixed | held steady (+2) | no signal (1 of 3 gates) | MD & CEO: Siddharth Mittal → Shreehas Pradeep Tambe (effective); 1 CFO change; dilution… | subsidiary listing — indicated, rumoured; 3 other scheme or capital filings |
@@ -109,44 +120,34 @@
 | **SYNGENE** Syngene International Ltd. | core segment | emerging | 49 — Mixed | 52 — Decent | improved (+3) | no signal (1 of 3 gates) | MD & CEO: Peter Bains → Siddharth Mittal (effective); 1 CFO change | no spin-off; 2 other scheme or capital filings |
 | **ALIVUS** Alivus Life Sciences Ltd. | core segment | — | 63 — Decent | 57 — Decent | declined (-6) | no signal (1 of 3 gates) | promoter stake change, control unchanged (completed) | no spin-off; 1 other scheme or capital filing |
 | **AARTIIND** Aarti Industries Ltd. | core segment | — | 42 — Mixed | 42 — Mixed | held steady (+0) | no signal (0 of 3 gates) | MD & CEO: Rajendra V. Gogri → Suyog K. Kotecha (announced, not yet effective) | no spin-off; 4 other scheme or capital filings |
-| **HIKAL** Hikal Limited | core segment | emerging | 33 — Weak | 36 — Mixed | improved (+3) | no signal (2 of 3 gates) | outside the skill's universe | nothing on file |
-| **INDSWFTLAB** Ind-Swift Laboratories Limited | core segment | — | 38 — Mixed | 41 — Mixed | improved (+3) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **SENORES** Senores Pharmaceuticals Limited | core segment | emerging | 65 — Strong | 66 — Strong | held steady (+1) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **SGRL** Shree Ganesh Remedies Limited | core segment | — | 44 — Mixed | 42 — Mixed | held steady (-2) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **SOLARA** Solara Active Pharma Sciences Limited | core segment | emerging | 24 — Weak | 34 — Weak | improved (+10) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **KOPRAN** Kopran Limited | core segment | — | 28 — Weak | 32 — Weak | improved (+4) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **SAKAR** Sakar Healthcare Limited | core segment | emerging | 54 — Decent | 59 — Decent | improved (+5) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **SYMBIOTEC** Symbiotec Pharmalab Limited | core segment | emerging | 59 — Decent | 70 — Strong | improved (+11) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **BAJAJHCARE** Bajaj Healthcare Limited | core segment | emerging | 44 — Mixed | 52 — Decent | improved (+8) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
 | **JUBLINGREA** Jubilant Ingrevia Ltd. | core segment | — | 50 — Decent | 54 — Decent | improved (+4) | no signal (0 of 3 gates) | 1 CFO change | nothing on file |
 | **DIVISLAB** Divi's Laboratories Ltd. | core segment | significant | 50 — Decent | 59 — Decent | improved (+9) | no signal (0 of 3 gates) | nothing in the window | nothing on file |
 | **GUFICBIO** Gufic Biosciences Limited | core segment | emerging | 61 — Decent | 70 — Strong | improved (+9) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **MOREPENLAB** Morepen Laboratories Limited | core segment | — | 41 — Mixed | 39 — Mixed | held steady (-2) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
 | **CHEMPLASTS** Chemplast Sanmar Limited | core segment | — | 27 — Weak | 31 — Weak | improved (+4) | BUY — all three gates passed | outside the skill's universe | nothing on file |
 | **SUPRIYA** Supriya Lifescience Ltd. | core segment | emerging | 60 — Decent | 63 — Decent | improved (+3) | no signal (0 of 3 gates) | nothing in the window | nothing on file |
-| **BPLPHARMA** Bharat Parenterals Limited | core segment | — | 49 — Mixed | 62 — Decent | improved (+13) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
 | **NEOGEN** NEOGEN CHEMICALS LTD. | core segment | — | 35 — Mixed | 39 — Mixed | improved (+4) | no signal (1 of 3 gates) | same owner, different vehicle (completed) | no spin-off; 4 other scheme or capital filings |
 | **CONCORDBIO** Concord Biotech Ltd. | core segment | — | 54 — Decent | 58 — Decent | improved (+4) | no signal (1 of 3 gates) | 1 CFO change | no spin-off; 1 other scheme or capital filing |
-| **SAKAR** Sakar Healthcare Limited | core segment | emerging | 54 — Decent | 59 — Decent | improved (+5) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **BETA** Beta Drugs Limited | core segment | — | 72 — Strong | 54 — Decent | declined (-18) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **SYMBIOTEC** Symbiotec Pharmalab Limited | core segment | emerging | 59 — Decent | 70 — Strong | improved (+11) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
 | **AUROPHARMA** Aurobindo Pharma Ltd. | core segment | significant | 42 — Mixed | 49 — Mixed | improved (+7) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 5 other scheme or capital filings |
-| **SMSPHARMA** SMS Pharmaceuticals Limited | core segment | emerging | 47 — Mixed | 61 — Decent | improved (+14) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **531569** Sanjivani Paranteral Ltd. | core segment | — | 52 — Decent | 57 — Decent | improved (+5) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **LUPIN** Lupin Ltd. | core segment | emerging | 54 — Decent | 68 — Strong | improved (+14) | no signal (1 of 3 gates) | dilution only (completed) | no spin-off; 2 other scheme or capital filings |
-| **GUJTHEM** Gujarat Themis Biosyn Limited | core segment | emerging | 53 — Decent | 44 — Mixed | declined (-9) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **KOPRAN** Kopran Limited | core segment | — | 28 — Weak | 32 — Weak | improved (+4) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **BAJAJHCARE** Bajaj Healthcare Limited | core segment | emerging | 44 — Mixed | 52 — Decent | improved (+8) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
 | **IOLCP** IOL Chemicals and Pharmaceuticals Limited | core segment | — | 50 — Decent | 50 — Decent | held steady (+0) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **LUPIN** Lupin Ltd. | core segment | emerging | 54 — Decent | 68 — Strong | improved (+14) | no signal (1 of 3 gates) | dilution only (completed) | no spin-off; 2 other scheme or capital filings |
 | **TIINDIA** Tube Investments of India Ltd. | core segment | — | 39 — Mixed | 45 — Mixed | improved (+6) | no signal (0 of 3 gates) | nothing in the window | nothing on file |
 | **ZYDUSLIFE** Zydus Lifesciences Ltd. | core segment | significant | 78 — Strong | 67 — Strong | declined (-11) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 5 other scheme or capital filings |
 | **533315** Innovassynth Technologies (Ind | core segment | — | 83 — Outstanding | 72 — Strong | declined (-11) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
 | **KPL** Kwality Pharmaceuticals Limited | core segment | significant | 51 — Decent | 56 — Decent | improved (+5) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **LINCOLN** Lincoln Pharmaceuticals Limited | core segment | — | 58 — Decent | 64 — Decent | improved (+6) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
 | **RALLIS** Rallis India Ltd. | core segment | — | 36 — Mixed | 38 — Mixed | held steady (+2) | no signal (0 of 3 gates) | 1 CFO change | nothing on file |
 | **TORNTPHARM** Torrent Pharmaceuticals Ltd. | core segment | — | 75 — Strong | 74 — Strong | held steady (-1) | no signal (0 of 3 gates) | dilution only (completed) | no spin-off; 5 other scheme or capital filings |
 | **INDOCO** Indoco Remedies Limited | core segment | — | 33 — Weak | 56 — Decent | improved (+23) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
 | **GLENMARK** Glenmark Pharmaceuticals Ltd. | core segment | — | 60 — Decent | 72 — Strong | improved (+12) | no signal (0 of 3 gates) | nothing in the window | nothing on file |
 | **IPCALAB** Ipca Laboratories Ltd. | core segment | emerging | 76 — Strong | 80 — Outstanding | improved (+4) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 3 other scheme or capital filings |
+| **SHIVALIK** Shivalik Rasayan Limited | core segment | — | 34 — Weak | 40 — Mixed | improved (+6) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
 | **MEDICAMEQ** Medicamen Biotech Limited | core segment | — | 36 — Mixed | 46 — Mixed | improved (+10) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
 | **ASTEC** Astec LifeSciences Limited | core segment | — | 30 — Weak | 36 — Mixed | improved (+6) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
 | **BAFNAPH** Bafna Pharmaceuticals Limited | core segment | — | 32 — Weak | 36 — Mixed | improved (+4) | no signal (2 of 3 gates) | outside the skill's universe | nothing on file |
-| **IPL** India Pesticides Limited | core segment | — | 38 — Mixed | 50 — Decent | improved (+12) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
 | **SRF** SRF Ltd. | core segment | — | 50 — Decent | 40 — Mixed | declined (-10) | no signal (1 of 3 gates) | 1 CFO change | nothing on file |
 | **EXCELINDUS** Excel Industries Limited | core segment | — | 36 — Mixed | 46 — Mixed | improved (+10) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
 | **BHAGCHEM** Bhagiradha Chemicals & Industries Limited | core segment | — | 42 — Mixed | 45 — Mixed | improved (+3) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
@@ -160,13 +161,15 @@
 | **540694** ANG Lifesciences India Limited | core segment | — | 33 — Weak | 39 — Mixed | improved (+6) | no signal (2 of 3 gates) | outside the skill's universe | nothing on file |
 | **ADVENZYMES** Advanced Enzyme Tech Ltd. | core segment | emerging | 45 — Mixed | 58 — Decent | improved (+13) | no signal (1 of 3 gates) | dilution only (completed) | no spin-off; 4 other scheme or capital filings |
 | **DSFCL** DCM Shriram Fine Chemicals Limited | core segment | — | 60 — Decent | 60 — Decent | held steady (+0) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **VENUSREM** Venus Remedies Limited | core segment | — | 53 — Decent | 57 — Decent | improved (+4) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **GUJTHEM** Gujarat Themis Biosyn Limited | offering | emerging | 53 — Decent | 44 — Mixed | declined (-9) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
 | **COROMANDEL** Coromandel International Ltd. | offering | — | 69 — Strong | 59 — Decent | declined (-10) | no signal (1 of 3 gates) | nothing in the window | no spin-off; 2 other scheme or capital filings |
 | **VIVIMEDLAB** Vivimed Labs Limited | offering | — | 30 — Weak | 28 — Weak | held steady (-2) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **RPGLIFE** RPG Life Sciences Limited | offering | emerging | 70 — Strong | 64 — Decent | declined (-6) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **IPL** India Pesticides Limited | offering | — | 38 — Mixed | 50 — Decent | improved (+12) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
 | **KREBSBIO** Krebs Biochemicals and Industries Limited | offering | — | 42 — Mixed | 41 — Mixed | held steady (-1) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
 | **MAKERSL** Makers Laboratories Limited | offering | — | 49 — Mixed | 50 — Decent | held steady (+1) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
 | **AMANTA** Amanta Healthcare Limited | offering | — | 62 — Decent | 64 — Decent | held steady (+2) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **RPGLIFE** RPG Life Sciences Limited | offering | emerging | 70 — Strong | 64 — Decent | declined (-6) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **LINCOLN** Lincoln Pharmaceuticals Limited | offering | — | 58 — Decent | 64 — Decent | improved (+6) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
 | **AARTIDRUGS** Aarti Drugs Ltd. | offering | — | 37 — Mixed | 41 — Mixed | improved (+4) | no signal (1 of 3 gates) | MD & CEO: Prakash Moreshwar Patil → Adhish Prakash Patil (effective); 1 CFO change | no spin-off; 2 other scheme or capital filings |
 | **FERMENTA** Fermenta Biotech Limited | offering | — | 46 — Mixed | 47 — Mixed | held steady (+1) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
 | **MANGALAM** Mangalam Drugs And Organics Limited | offering | — | 45 — Mixed | 41 — Mixed | declined (-4) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
@@ -174,34 +177,34 @@
 | **NACLIND** NACL Industries Limited | offering | — | 37 — Mixed | 38 — Mixed | held steady (+1) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
 | **540686** Smruthi Organics Limited | offering | — | 41 — Mixed | 47 — Mixed | improved (+6) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
 | **PAUSHAKLTD** Paushak Limited | offering | — | 55 — Decent | 61 — Decent | improved (+6) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **530697** Zenlabs Ethica Limited | offering | — | 44 — Mixed | 45 — Mixed | held steady (+1) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
 | **537536** Denis Chem Lab Ltd | offering | — | 54 — Decent | 56 — Decent | held steady (+2) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
 | **ATUL** Atul Ltd. | offering | — | 57 — Decent | 66 — Strong | improved (+9) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 1 other scheme or capital filing |
 | **LXCHEM** Laxmi Organic Industries Ltd. | offering | — | 35 — Mixed | 33 — Weak | held steady (-2) | no signal (1 of 3 gates) | MD & CEO: Rajan Venkatesh → Harshvardhan Goenka (effective); 2 CFO changes | no spin-off; 3 other scheme or capital filings |
 | **TRANSPEK** Transpek Industry Limited | offering | — | 39 — Mixed | 42 — Mixed | improved (+3) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
 | **WOCKPHARMA** Wockhardt Ltd. | offering | emerging | 65 — Strong | 56 — Decent | declined (-9) | no signal (1 of 3 gates) | nothing in the window | no spin-off; 3 other scheme or capital filings |
-| **ENCUBE** Encube Ethicals Limited | known, unconfirmed | — | 68 — Strong | 71 — Strong | improved (+3) | too few daily bars to read | outside the skill's universe | nothing on file |
 
 ### The read across the category
 
 *Written by the reading model from the records in this report only; it may name only the members and quote only their ratings, and is discarded if it does otherwise.*
 
-**On the evidence this is a wide, two-tier category: a long tail of sub-scale contract manufacturers rated Weak or Mixed on thin returns and strained balance sheets, sitting under a handful of diversified pharma majors and a few disciplined pure plays that the records rate Strong — and for most members CDMO is a growing line item rather than the business.**
+**On the records this is a wide, mostly mediocre category where the highest ratings belong to diversified drugmakers for whom contract manufacturing is a small or unquantified line, while the declared pure plays cluster in the Mixed-to-Weak band.**
 
-- **The strongest.** The highest numbers belong mostly to big diversified houses where CDMO is a core segment: **ZYDUSLIFE** at 78/100 (Strong) on multibagger fit of 95 with Innovation Dominance and Corporate Culture, **IPCALAB** at 76/100 (Strong) with the category's best one-year reading at 80/100 (Outstanding) on Friendly Middleman, Pricing Power and Corporate Culture, and **TORNTPHARM** at 75/100 (Strong) with multibagger fit of 100 and no high risks on record. Among members closer to the work itself, **BETA** rates 72/100 (Strong) on Friendly Middleman, Innovation Dominance and Market Share Gainers with risk safety of 84, and pure play **WINDLAS** rates 72/100 (Strong) on risk safety of 88 with Market Share Gainers and Corporate Culture. **533315** carries the top headline rating at 83/100 (Outstanding) but on an unusually thin record — business quality and multibagger fit not scored, risk safety 100, return on capital -9%.
-- **The weakest.** The floor is **SOLARA** at 24/100 (Weak) with risk safety of 0, STRAINED resilience and four high risks — Cyclicality, Technological Innovation, New Entrants and Good Enough Goods — while **CHEMPLASTS** at 27/100 (Weak) and **KOPRAN** at 28/100 (Weak) pair multibagger fit of 10 and 0 with STRAINED resilience, Cyclicality and Good Enough Goods. **ASTEC** at 30/100 (Weak) and **VIVIMEDLAB** at 30/100 (Weak) are loss-making at the operating line (-1% and -218% margins), and **532039** at 32/100 (Weak) scores business quality of 23 on a -143% operating margin despite risk safety of 96. What costs this group is the same combination: no strong or likely patterns on file, negative or near-zero returns on capital, and resilience graded STRAINED or STRESSED.
-- **How much of each business the category is.** True pure plays are a minority and even there the share varies: CDMO is 83% of FY26 revenue at **ANTHEM** and 83% at **DCAL**, about three-fourths at **AKUMS**, but only 39% of FY26 sales at **COHANCE**. For the core-segment names it is usually a slice: about one-third of revenue at **SYNGENE**, roughly half at **DIVISLAB**, and as little as 3% of Q2FY27 revenue at **GRANULES**. At the far end sit members where it is barely a line at all — **ERIS** describes EU-CDMO revenue as not yet material against a INR 1,000 crore-plus order book, and several offerings disclose no figure whatsoever.
-- **Patterns they share.** Innovation Dominance and Market Share Gainers recur more than any others, as strong or likely patterns across most of the better-rated members, with Corporate Culture clustering in the Strong cohort and Friendly Middleman and Brand Strength recurring among the diversified pharma houses. Forward Integrators, Pricing Power, Cost to Replicate and Toll Roads appear in smaller pockets, and a large share of the Weak and Mixed members carry no patterns at all.
-- **Risks they share.** Stakeholder Concentration and Cyclicality are the dominant channels, appearing as high or elevated risks across pure plays and core-segment members alike, with Good Enough Goods close behind wherever the work is commoditised contract manufacture. Government Dependency and New Entrants form the second ring, and Technological Innovation shows up at the few members doing the most novel chemistry.
-- **The last year and the tape.** Over the last year the clearest improvers are **LAURUSLABS** at 73/100 (Strong); improved, **IPCALAB** at 80/100 (Outstanding); improved and **GUFICBIO** at 70/100 (Strong); improved, while **ONESOURCE** declined to 51/100 (Decent) and **BETA** declined to 54/100 (Decent) despite its 72/100 headline. The Darvas reading offers almost nothing: every member reads 'no signal' or 'too few daily bars to read' except **CHEMPLASTS**, which reads 'BUY — all three gates passed' on a 27/100 (Weak) rating.
-- **Events on record.** Leadership turnover is widespread: **COHANCE** moved its Executive Chairman from Vivek Sharma to Umang Vohra (effective) with a CFO change, **CIPLA** moved MD & CEO from Umang Vohra to Achin Gupta (effective), and **NEULANDLAB** handed MD & CEO from Sucheth Rao Davuluri to Saharsh Rao Davuluri (effective). On ownership, **ANTHEM** and **SHILPAMED** each record a promoter exit (completed) and **GRANULES** a hand-over inside the promoter family (completed); on structure, **BIOCON** carries a subsidiary listing — indicated, rumoured, plus 3 other scheme or capital filings, with scheme and capital filings common across the category.
+- **The strongest.** The top of the table is **533315** at 83/100 (Outstanding) — but on a risk safety pillar of 100 with no business quality or multibagger fit pillar on record and no sales figure — followed by **ZYDUSLIFE** at 78/100 (Strong) on a multibagger fit of 95 with Innovation Dominance and Corporate Culture as strong patterns and no high or elevated risks. **IPCALAB** at 76/100 (Strong) and **TORNTPHARM** at 75/100 (Strong) each carry a multibagger fit of 100 with Friendly Middleman and Pricing Power, and **EMCURE** at 74/100 (Strong) adds Innovation Dominance to the same Friendly Middleman base; among the pure plays only **WINDLAS** reaches that band, at 72/100 (Strong) with risk safety of 88 and no high or elevated risks at all.
+- **The weakest.** **SOLARA** is lowest at 24/100 (Weak) with a risk safety pillar of 0, STRAINED resilience and four high risks — Cyclicality, Technological Innovation, New Entrants and Good Enough Goods. **CHEMPLASTS** at 27/100 (Weak) and **KOPRAN** at 28/100 (Weak) pair STRAINED resilience with multibagger fit of 10 and 0, and **ASTEC** at 30/100 (Weak) and **VIVIMEDLAB** at 30/100 (Weak) both run negative operating margins; **532039** at 32/100 (Weak) scores business quality of 23 on an operating margin of -143% while selling exclusively to one promoter customer.
+- **How much of each business the category is.** The genuine pure plays disclose the share: **ONESOURCE** is described as a pure-play specialty pharmaceutical CDMO with no product marketing of its own, **DCAL** reports CDMO at 83% of FY26 revenue and **ANTHEM** at 83% of FY26 revenue. For the diversified names it is one line or less: **GRANULES** books peptide CDMO at 3% of Q2FY27 revenue, **TORNTPHARM** does not state the CMO/CDMO business at all, and **ZYDUSLIFE** declined to quantify it, management saying it will take 2-3 years to become 'meaningful' — so the category's best ratings sit on businesses the category barely touches.
+- **Patterns they share.** Innovation Dominance and Market Share Gainers recur across most members as likely or strong patterns, with Corporate Culture the other repeated strong pattern among the better-rated names and Friendly Middleman and Brand Strength clustering in the diversified drugmakers.
+- **Risks they share.** Stakeholder Concentration and Cyclicality are the two channels that appear again and again, with Good Enough Goods, New Entrants and Government Dependency close behind, and STRAINED or STRESSED financial resilience attached to a sizeable minority of the group.
+- **The last year and the tape.** **IPCALAB** improved over the last year to 80/100 (Outstanding) and **LAURUSLABS** improved to 73/100 (Strong), while **CIPLA** declined to 68/100 (Strong), **GRANULES** declined to 65/100 (Strong) and **ONESOURCE** declined to 51/100 (Decent). The Darvas reading offers almost nothing: every member reads 'no signal' (two have too few daily bars to read) except **CHEMPLASTS**, the lowest-rated-but-one name, which reads 'BUY — all three gates passed'.
+- **Events on record.** Leadership turned over widely: **COHANCE** moved its Executive Chairman from Vivek Sharma to Umang Vohra plus one CFO change, **CIPLA** moved MD & CEO from Umang Vohra to Achin Gupta plus one CFO change, and **NEULANDLAB** handed MD & CEO from Sucheth Rao Davuluri to Saharsh Rao Davuluri. On ownership, **ANTHEM** and **SHILPAMED** each record a completed promoter exit, **GRANULES** a completed hand-over inside the promoter family, and **BIOCON** a subsidiary listing recorded as indicated, rumoured alongside 3 other scheme or capital filings.
 
 **What to watch**
 
-- **ONESOURCE** earns 54/100 (Decent) on business quality of 63 and Market Share Gainers, yet return on capital is 1% on sales down 2% — does the pure-play specialty book start converting, or does the 51/100 (Decent); declined reading continue?
-- **COHANCE** rates 34/100 (Weak) with STRAINED resilience, risk safety of 24 and Cyclicality as a high risk, even after sales rose 89% — can a 39%-of-sales pharma CDMO line carry that balance sheet?
-- Stakeholder Concentration is the category's most repeated high or elevated risk — watch whether the members whose CDMO revenue is described as one or two commercial projects (**CONCORDBIO** states 'we have only one project') broaden the customer base.
-- **GRANULES** rates 69/100 (Strong) on Forward Integrators and Market Share Gainers, but peptide CDMO was only 3% of Q2FY27 revenue against a USD 50 million run-rate target — watch the gap between stated target and disclosed share.
-- **CHEMPLASTS** is the single 'BUY — all three gates passed' Darvas reading in the category while rating 27/100 (Weak) with STRAINED resilience and high Cyclicality and Government Dependency — watch whether the signal and the fundamentals ever meet.
+- Whether **ONESOURCE** can turn its Market Share Gainers strong pattern into revenue — sales fell 2% and return on capital is 1% while its rating declined to 51/100 (Decent)
+- Whether the Stakeholder Concentration high risk at **ANTHEM** — the one blemish on a 62/100 (Decent) with 39% operating margin — widens or narrows now the promoter exit is completed
+- Whether **COHANCE** converts 89% sales growth into returns, given a 34/100 (Weak) rating, STRAINED resilience, return on capital of 8% and Cyclicality as a high risk
+- Whether the Good Enough Goods risk flagged at **DCAL**, **HIKAL** and **INDSWFTLAB** is what keeps their multibagger fit pillars at 10, 10 and 0 despite CDMO being the bulk of their work
+- Whether the unquantified CDMO lines at **ZYDUSLIFE** and **TORNTPHARM** ever become large enough to matter to ratings that currently rest on the rest of the business
 
 ## 2. Who is in the category, and why
 
@@ -224,6 +227,39 @@
 - *In its own words:* "OneSource Specialty Pharma Limited (OneSource) is a pure-play specialty pharmaceutical Contract Development and Manufacturing Organisation (CDMO) providing integrated development and manufacturing solutions across complex pharmaceutical modalities." — [Annual Report 2026, page 137](../../../../AnnualReports/NiftyTotalMarket/ONESOURCE/Annual_Report_2026.txt)
 - *In its own words:* "As we operate under the CDMO (Contract Development and Manufacturing Organisation) model and do not directly market any products, this requirement is not applicable to us." — [Annual Report 2026, page 202](../../../../AnnualReports/NiftyTotalMarket/ONESOURCE/Annual_Report_2026.txt)
 - *In its own words:* "we are am ong a very, very small group of CDMOs offering integrated drug substance and drug product in the same site" — [Call, Jul 2026](../../../../ConferenceCalls/NiftyTotalMarket/ONESOURCE.pdf)
+
+**Dishman Carbogen Amcis Limited (DCAL)** — Dishman Carbogen Amcis sells integrated contract development and manufacturing services to innovator pharmaceutical companies — process R&D in Switzerland, clinical to commercial API/intermediate/high-potent API manufacturing in India, and finished sterile injectable formulations from its French plant.
+
+- *Size of this business:* CDMO is a reported segment at ₹24,412.5 mn in FY26 (83% of ₹29,319 mn total revenue); 78% of H1FY27 revenue (₹9,290 mn of ₹11,850 mn), with Marketable Molecules the remainder.
+- *Why it is placed here:* The company describes itself as a fully integrated CDMO and reports CDMO as its primary revenue segment, accounting for roughly 78–83% of total revenue across recent quarters. The remaining 'Marketable Molecules' segment is the minority, so contract development and manufacturing is unambiguously the main business. *(confidence: high)*
+- *In its own words:* "Dishman Carbogen Amcis Limited is a fully integrated CDMO (Contract Development and Manufacturing Organisation) company with strong capabilities right from process research & development to late stage clinical and commercial manufacturing and supply of API to innovator pharmaceutical companies." — [Presentation, 2026-11, page 15](../../../../InvestorPresentations/NiftyTotalMarket/DCAL/2026-11_presentation.txt)
+- *In its own words:* "roughly about 81% of the revenue was contributed by the CDMO segment for the quarter, and it was 83% for the full financial year" — [Call, May 2026](../../../../ConferenceCalls/NiftyTotalMarket/DCAL.pdf)
+- *In its own words:* "Contract Development and Manufacturing Organisation (CDMO) services are the cornerstone of our business and the engine of our clients' success." — [Annual Report 2026, page 10](../../../../AnnualReports/NiftyTotalMarket/DCAL/Annual_Report_2026.txt)
+
+**Innova Captab Limited (INNOVACAP)** — Innova Captab develops and manufactures finished dosage formulations — tablets, capsules, oral liquids, dry syrups, ointments and injectables — on a contract basis for other pharmaceutical companies to market under their own brands, across domestic and export markets.
+
+- *Size of this business:* CDMO Services & Products was ~70% of total revenue in Q2 and H1 FY27 (INR 345.2 crore in Q2 FY27, INR 673.9 crore in H1 FY27, +30%/+31% YoY); 350+ CDMO customers globally; FY26 total revenue INR 1,630 crore with CDMO business up 23.8% YoY.
+- *Why it is placed here:* The passages show the company selling contract development and manufacturing of finished medicines to 350+ pharmaceutical company clients, and this CDMO line contributes roughly 70% of total revenue — the clear majority. Management itself calls it the company's core business and growth engine, with branded generics as the smaller second vertical. *(confidence: high)*
+- *In its own words:* "CDMO Services & Products remained the key growth engine, contributing approximately 70% of total revenue in both Q2 and H1 FY27, highlighting the strength of the Company's core business" — [Presentation, 2026-11, page 11](../../../../InvestorPresentations/NiftyTotalMarket/INNOVACAP/2026-11_presentation.txt)
+- *In its own words:* "Our CDMO business reported revenue of INR345.2 crores in Q2 FY27 and INR673.9 crores in H1 FY27, growing by 30% and 31% year -on-year in the respective periods." — [Call, Nov 2026](../../../../ConferenceCalls/NiftyTotalMarket/INNOVACAP.pdf)
+- *In its own words:* "Our Company's CDMO business grew 23.8% YoY in FY 2026, serving 350+ customers across a comprehensive range of dosage forms." — [Annual Report 2026, page 14](../../../../AnnualReports/NiftyTotalMarket/INNOVACAP/Annual_Report_2026.txt)
+
+**Punjab Chemicals & Crop Protection Limited (PUNJABCHEM)** — Punjab Chemicals develops and manufactures molecules to order for other companies — chiefly agrochemical and specialty-chemical innovators in India, Europe and Japan — under CDMO/CRAMS arrangements, often on an exclusive basis, alongside its own catalogue products.
+
+- *Listing:* NSE — outside the NiftyTotalMarket constituents; brought into the stores as a lead
+- *Size of this business:* Management states CDMO is close to 55%-60% of total revenue, up from roughly 45%-48% three years earlier; total turnover INR 10.3 Bn (INR 1,030 Crores).
+- *Why it is placed here:* The company describes itself as a "go-to CDMO provider" for domestic and international agrochemical companies, made a "strategic shift to CRAMS business", and management quantifies CDMO at 55%-60% of revenue versus its own products. That majority share, plus the stated vision of becoming a major player in CRAMS, makes custom development and manufacturing the main business rather than one segment among many. *(confidence: high)*
+- *In its own words:* "with increasing CDMO exposure, what share of total revenue now comes from CDMO versus your own product? Vinod Gupta: Close to 55% to 60% is CDMO and balance is our own products." — [Call, Nov 2025](../../../../ConferenceCalls/NiftyTotalMarket/PUNJABCHEM.pdf)
+- *In its own words:* "Punjab Chemicals has the advantage of being a go -to CDMO provider for both domestic & international agrochemical companies, thus , positioned to gain further advantages as the industry expands" — [Presentation, 2026-05, page 18](../../../../InvestorPresentations/NiftyTotalMarket/PUNJABCHEM/2026-05_presentation.txt)
+- *In its own words:* "PARTNER FOR CONTRACT MANUFACTURING We continue to build CDMO portfolio with following strengths: •Faster Turnaround •Quality delivery with safety & reliability •Inhouse R&D to add value to customer" — [Presentation, 2026-11, page 15](../../../../InvestorPresentations/NiftyTotalMarket/PUNJABCHEM/2026-11_presentation.txt)
+
+**Windlas Biotech Limited (WINDLAS)** — Windlas develops and manufactures generic formulations on contract for other pharmaceutical companies that sell them under their own brands — oral solids (tablets, capsules, modified-release, chewables), complex generics and fixed-dose combinations, and injectables including liquid and lyophilized vials, with end-to-end services from product development through regulatory licensing to commercial GMP manufacturing.
+
+- *Size of this business:* Generic Formulations CDMO was INR6,637 million / 73% of FY26 revenue (+20% YoY), 926 customers including 8 of the top 10; rising to 82% of H1FY27 revenue (INR422 crores) and 84% in Q1FY27; 5,644 products.
+- *Why it is placed here:* The passages describe the CDMO vertical as the company's self-declared 'anchor' and 'Largest Business Vertical', contributing 73-84% of revenue across recent periods, with Windlas describing itself as 'among India's leading Contract Development and Manufacturing Organisation'. It is selling development and manufacturing to other pharma companies' branded products, which is the majority of total revenue, so it is a pure play rather than merely a named segment. *(confidence: high)*
+- *In its own words:* "Generic Fomulations CDMO focuses on Branded Generic Products which are sold to pharma companies who market products under their own brands •Windlas is amongst the leading Domestic Generic Formulations CDMO players in India" — [Presentation, 2026-11, page 18](../../../../InvestorPresentations/NiftyTotalMarket/WINDLAS/2026-11_presentation.txt)
+- *In its own words:* "The Generic Formulations CDMO vertical contributed 73% of revenue, Trade Generics & Institutional 22%, and Exports 5%" — [Annual Report 2026, page 28](../../../../AnnualReports/NiftyTotalMarket/WINDLAS/Annual_Report_2026.txt)
+- *In its own words:* "is among India’s leading Contract Development and Manufacturing Organisation, offering end-to-end solutions across the generic formulations value chain" — [Annual Report 2026, page 5](../../../../AnnualReports/NiftyTotalMarket/WINDLAS/Annual_Report_2026.txt)
 
 **Anthem Biosciences Ltd. (ANTHEM)** — Contract research, development and manufacturing (CRDMO) for pharma and biotech innovators — discovery and R&D programmes plus commercial manufacturing of drug substances, advanced intermediates, developmental batches, including custom synthesis, peptides, RNAi and fermentation-based biology capacity.
 
@@ -257,6 +293,15 @@
 - *In its own words:* "By acquiring a US-based CDMO platform, we now offer global pharma companies an essential alternative for leading their supply chains away from restricted geographies." — [Call, Dec 2025](../../../../ConferenceCalls/NiftyTotalMarket/ANURAS.pdf)
 - *In its own words:* "sustained momentum across our businesses and continued execution of our strategy to build a globally integrated specialty chemicals and CDMO platform" — [Filing, 2026-08-14 — Press Release](https://nsearchives.nseindia.com/corporate/ANURAS_14082026115931_ARILSLDSTX20260814042PressRelease.pdf)
 
+**Accretion Pharmaceuticals Limited (ACCPL)** — Accretion develops and manufactures finished pharmaceutical formulations — tablets, capsules, oral liquids, oral powders and external preparations — to the specifications of domestic and international pharma companies, merchant exporters and marketers, who sell them under their own brands (CDMO, private label and third-party/loan-licence manufacturing). It also licenses CTD dossiers it has developed.
+
+- *Listing:* NSE Emerge (SME board) — outside the NiftyTotalMarket constituents; brought into the stores as a lead
+- *Size of this business:* Described as 'the core and essentially the whole business', with domestic sales 'contract manufacturing only as of now'; revenue Rs 43.74 crore, up 135.59% YoY on a richer value-added CDMO/private-label mix; CDMO manufacturing capacity of 1.027 billion units annually.
+- *Why it is placed here:* Multiple company documents — business description, earnings call, presentation and annual report — state it operates as a CDMO on a B2B basis, making formulations to customers' specifications for them to market under their own brands, and its whole installed capacity is described as serving 'our CDMO business'. The only adjacent lines (own-brand exports, dossier licensing) are minor next to a model management itself calls essentially all contract manufacturing. *(confidence: high)*
+- *In its own words:* "The core and essentially the whole business: it develops and manufactures formulations to customers' specifications, who then market them under their own brands" — About the business (AnalystSkill)
+- *In its own words:* "we operate a manufacturing u nits for our CDMO business, with a cumulative formulations manufacturing capacity of 1.027 billion units annually." — [Annual Report 2025, page 273](../../../../AnnualReports/NiftyTotalMarket/ACCPL/Annual_Report_2025.txt)
+- *In its own words:* "Accretion provides contract development and manufacturing operations services, private label and third-party manufacturing for merchant exporter, domestic marketer and international clients." — [Call, Nov 2025](../../../../ConferenceCalls/NiftyTotalMarket/ACCPL.pdf)
+
 **Akums Drugs and Pharmaceuticals Ltd. (AKUMS)** — Akums develops and manufactures finished dosage medicines — tablets, capsules, liquids, injections, creams, eye drops, nasal sprays, gummies — to order for other pharmaceutical companies, which sell them under their own brands, on a largely cost-plus basis. It also has a named CDMO reporting segment and is expanding into European and Zambian contract manufacturing.
 
 - *Size of this business:* CDMO was Rs 3,485 crore of FY26's Rs 4,359 crore revenue (about three-fourths, with Rs 467 crore EBITDA); Q2 FY27 CDMO revenue Rs 1,115 crore; 1,500+ clients a year including 26 of India's top 30 pharma companies; over 30% India CDMO market share; European contract ~EUR 35 million annually.
@@ -264,22 +309,6 @@
 - *In its own words:* "Akums is an Indian pharmaceutical manufacturer whose main business is contract development and manufacturing (CDMO): other pharma companies hire it to develop and make finished medicines" — About the business (AnalystSkill)
 - *In its own words:* "by far the biggest piece — about three-fourths of revenue at listing and Rs 3,485 crore of FY26's Rs 4,359 crore, with Rs 467 crore of EBITDA" — About the business (AnalystSkill)
 - *In its own words:* "since we are manufacturing a brand owned by someone else, so it will be classified under CDMO" — [Call, Feb 2026](../../../../ConferenceCalls/NiftyTotalMarket/AKUMS.pdf)
-
-**Dishman Carbogen Amcis Limited (DCAL)** — Dishman Carbogen Amcis sells integrated contract development and manufacturing services to innovator pharmaceutical companies — process R&D in Switzerland, late-stage clinical and commercial manufacture of APIs, high-potent APIs and intermediates in India, and finished/sterile injectable formulations from its French site.
-
-- *Size of this business:* CDMO segment was 83% of revenue in FY26 (₹2,441 crore / ₹24,412.5 mn), 78% of H1FY27 revenue (₹9,290.4 mn) and 77% of Q2FY27 (₹3,887.5 mn); the rest is the Marketable Molecules segment.
-- *Why it is placed here:* The company describes itself as a fully integrated CDMO selling development and manufacturing to innovator pharma clients, and reports CDMO as its primary reporting segment. That segment contributes roughly 77–83% of revenue, so the category is the main business rather than one line among many. *(confidence: high)*
-- *In its own words:* "The contribution of the Contract Development and Manufacturing Organisation (“CDMO”) segment of the business stood at 83% of the overall business generated during the year." — [Annual Report 2026, page 64](../../../../AnnualReports/NiftyTotalMarket/DCAL/Annual_Report_2026.txt)
-- *In its own words:* "Dishman Carbogen Amcis Limited is a fully integrated CDMO (Contract Development and Manufacturing Organisation) company with strong capabilities right from process research & development to late stage clinical and commercial manufacturing" — [Presentation, 2026-11, page 15](../../../../InvestorPresentations/NiftyTotalMarket/DCAL/2026-11_presentation.txt)
-- *In its own words:* "Contract Development and Manufacturing Organisation (CDMO) services are the cornerstone of our business and the engine of our clients' success." — [Annual Report 2026, page 10](../../../../AnnualReports/NiftyTotalMarket/DCAL/Annual_Report_2026.txt)
-
-**Innova Captab Limited (INNOVACAP)** — Innova Captab manufactures and develops pharmaceutical formulations and APIs on a contract basis for other pharmaceutical companies — a CDMO business serving 350+ clients across multiple dosage forms, including complex dosage capabilities, from facilities such as its Jammu Kathua plant.
-
-- *Size of this business:* CDMO Services & Products contributed approximately 70% of total revenue in both Q2 and H1 FY27; ₹345.2 crore in Q2 FY27 (+30% YoY) and ₹673.9 crore in H1 FY27 (+31%); 350+ CDMO customers.
-- *Why it is placed here:* The company reports CDMO Services & Products as a named reporting line that contributes roughly 70% of total revenue, making it the majority of the business rather than one part of a broader offering. It explicitly positions itself as a 'Preferred CDMO partner for prominent pharmaceutical companies worldwide', with its own branded generics arm treated internally as just another CDMO customer of its plants. *(confidence: high)*
-- *In its own words:* "CDMO Services & Products remained the key growth engine, contributing approximately 70% of total revenue in both Q2 and H1 FY27, highlighting the strength of the Company's core business" — [Presentation, 2026-11, page 11](../../../../InvestorPresentations/NiftyTotalMarket/INNOVACAP/2026-11_presentation.txt)
-- *In its own words:* "Preferred CDMO partner for prominent pharmaceutical companies worldwide, with a strong direct presence across geographies through our branded generics business" — [Presentation, 2026-11, page 5](../../../../InvestorPresentations/NiftyTotalMarket/INNOVACAP/2026-11_presentation.txt)
-- *In its own words:* "Our Company's CDMO business grew 23.8% YoY in FY 2026, serving 350+ customers across a comprehensive range of dosage forms." — [Annual Report 2026, page 14](../../../../AnnualReports/NiftyTotalMarket/INNOVACAP/Annual_Report_2026.txt)
 
 **PI Industries Ltd. (PIIND)** — PI develops processes for and manufactures patented molecules to order for global innovator companies — agrochemical custom synthesis and manufacturing (CSM) exports for crop-science patent holders, plus non-AgChem custom manufacturing for specialty/electronics customers and end-to-end pharma CRDMO services (PI Health Sciences) for pharma innovators and biotechs.
 
@@ -289,23 +318,6 @@
 - *In its own words:* "Makes patented agrochemical molecules under contract for global innovator companies, handling process research through commercial-scale manufacture; this is the largest business (roughly three-quarters of revenue in the FY23 quarter shown)" — About the business (AnalystSkill)
 - *In its own words:* "PI ranks among the world's top five agrochemical custom synthesis and manufacturing (CSM) players, serving customers across 40+ countries. PI AgSciences provides differentiated crop solutions across key global markets, while PI Health Sciences delivers end-to-end CRDMO services worldwide." — [Filing, 2026-10-29 — Press Release](https://nsearchives.nseindia.com/corporate/PIIND_29102026183134_SE_Intimation_sd.pdf)
 
-**Punjab Chemicals & Crop Protection Limited (PUNJABCHEM)** — Contract development and manufacturing (CDMO/CRAMS) of agrochemical and specialty/performance chemical intermediates and actives made to order for domestic and international innovator agrochemical and pharma companies, backed by in-house R&D, process development, route optimisation and scale-up. It also sells its own catalogue products alongside this.
-
-- *Listing:* NSE — outside the NiftyTotalMarket constituents; brought into the stores as a lead
-- *Size of this business:* CDMO is 55%-60% of total revenue (up from about 45%-48% three years earlier), with the balance being own products; total turnover INR 10.3 Bn / INR 1,030 Crores.
-- *Why it is placed here:* Management states CDMO accounts for roughly 55-60% of revenue versus its own catalogue products, and the company describes a 2016 'strategic shift to CRAMS business' with its vision being to be a major CRAMS player. Presentations and the annual report consistently position PCCPL as a 'go-to CDMO provider' and CRAMS partner for domestic and international agrochemical customers, making contract manufacturing the majority business. *(confidence: high)*
-- *In its own words:* "My last question would be like with increasing CDMO exposure, what share of total revenue now comes from CDMO versus your own product? Vinod Gupta: Close to 55% to 60% is CDMO and balance is our own products." — [Call, Nov 2025](../../../../ConferenceCalls/NiftyTotalMarket/PUNJABCHEM.pdf)
-- *In its own words:* "Punjab Chemicals has the advantage of being a go- to CDMO provider for both domestic & international agrochemical companies, thus, positioned to gain further advantages as the industry expands" — [Presentation, 2026-11, page 17](../../../../InvestorPresentations/NiftyTotalMarket/PUNJABCHEM/2026-11_presentation.txt)
-- *In its own words:* "reinforcing its position as a preferred Contract Research and Manufacturing Services (CRAMS) partner for both domestic and international customers" — [Annual Report 2026, page 46](../../../../AnnualReports/NiftyTotalMarket/PUNJABCHEM/Annual_Report_2026.txt)
-
-**Windlas Biotech Limited (WINDLAS)** — Windlas sells contract development and manufacturing of generic formulations to other pharma companies, which market them under their own brands — oral solids, modified-release and chewable/dispersible tablets, complex generics, FDCs and injectables (vials, lyophilized vials, ampoules), with end-to-end product development, licensing and commercial GMP manufacturing.
-
-- *Size of this business:* Generic Formulations CDMO was 73% of FY26 revenue (Rs 6,637 Mn / Rs 664 Cr, +20%) and 82% of H1FY27 revenue (Rs 422 Cr); 926 CDMO customers including 8 of the top 10, 5,644 products.
-- *Why it is placed here:* The company describes itself as among India's leading Contract Development and Manufacturing Organisations, and its largest reported vertical — Generic Formulations CDMO — is the majority of revenue (73% FY26, 82% H1FY27). Even the other verticals (trade generics, exports) sit on the same manufacturing base, so CDMO is the main business rather than one line among equals. *(confidence: high)*
-- *In its own words:* "Windlas Biotech Limited, celebrating 25 years of success, is among India’s leading Contract Development and Manufacturing Organisation, offering end-to-end solutions across the generic formulations value chain." — [Annual Report 2026, page 5](../../../../AnnualReports/NiftyTotalMarket/WINDLAS/Annual_Report_2026.txt)
-- *In its own words:* "Generic Fomulations CDMO focuses on Branded Generic Products which are sold to pharma companies who market products under their own brands" — [Presentation, 2026-11, page 18](../../../../InvestorPresentations/NiftyTotalMarket/WINDLAS/2026-11_presentation.txt)
-- *In its own words:* "The Generic Formulations CDMO vertical contributed 73% of revenue, Trade Generics & Institutional 22%, and Exports 5%" — [Annual Report 2026, page 28](../../../../AnnualReports/NiftyTotalMarket/WINDLAS/Annual_Report_2026.txt)
-
 **Blue Jet Healthcare Ltd. (BLUEJET)** — Blue Jet develops and manufactures pharmaceutical intermediates and active ingredients — contrast media intermediates, patented/innovator molecules, and emerging peptide/GLP-1 building blocks — to order for innovator drug companies and global CDMOs, from lab scale to commercial bulk.
 
 - *Size of this business:* Whole company operates under a CDMO business model; the PI/API (CDMO/CRAMS) segment was INR 298 crores in FY26 (down 35%), with ~20 active RFPs tracked in the PI and CDMO segment.
@@ -314,30 +326,13 @@
 - *In its own words:* "At Blue Jet, we remain committed to building a resilient multi -segment CDMO platform anchored in innovation, customer intimacy and capital discipline." — [Call, Nov 2025](../../../../ConferenceCalls/NiftyTotalMarket/BLUEJET.pdf)
 - *In its own words:* "The GMP compliant approximately 30 reactor plant will be a versatile plant with capability to supply from a few kilos to multi -tons to our CDMO cl ients in any geography." — [Call, Jul 2025](../../../../ConferenceCalls/NiftyTotalMarket/BLUEJET.pdf)
 
-**Sai Parenterals Limited (SAIPARENT)** — End-to-end contract development and manufacturing for international pharmaceutical customers — formulation development, stability studies, dossier compilation and regulatory filing, tech transfer and commercial supply of injectables and oral dosage forms under long-term export contracts.
-
-- *Size of this business:* 63% of FY26 net revenue (355.6% CAGR FY23–FY26); about 73% of Q2 FY27 revenue; contracted international book includes AUD 232 mn Australian supply and a USD 11 mn 4-year Philippines contract
-- *Why it is placed here:* CDMO is one of the company's two named business verticals and already the larger one, at 63% of FY26 net revenue and ~73% of the latest quarter, with revenue from development fees plus per-batch commercial supply. The company is plainly the seller — it partners customers across development, tech transfer and commercial manufacturing under long-term export agreements. *(confidence: high)*
-- *In its own words:* "End-to-end contract development and manufacturing for international customers •Covering development, validation, stability, dossiers, international filings and commercial supply 63% of FY26 net revenue" — [Presentation, 2026-11, page 6](../../../../InvestorPresentations/NiftyTotalMarket/SAIPARENT/2026-11_presentation.txt)
-- *In its own words:* "Coming to revenue mix, CDMO contributed about 73% of Q2 revenue and branded generics about 27%." — [Call, Nov 2026](../../../../ConferenceCalls/NiftyTotalMarket/SAIPARENT.pdf)
-- *In its own words:* "CDMO Exports Partnering customers across product development, technology transfer and commercial manufacturing under long -term agreements REVENUE STREAMS •Development fees •Commercial supply under CDMO" — [Presentation, 2026-11, page 26](../../../../InvestorPresentations/NiftyTotalMarket/SAIPARENT/2026-11_presentation.txt)
-
-**Accretion Pharmaceuticals Limited (ACCPL)** — Accretion provides contract development and manufacturing (CDMO) services — making oral solid, liquid, powder, capsule and external-preparation formulations to order for domestic and international pharmaceutical companies, merchant exporters and domestic marketers, including private label/third-party manufacturing and CTD dossier licensing.
+**Influx Healthtech Limited (INFLUX)** — Contract development and manufacturing services — it develops and manufactures finished nutraceutical/dietary supplement, cosmetic, ayurvedic/herbal, veterinary-and-pet-care and home-care formulations to order for other companies, which sell them under their own labels. It offers end-to-end support including in-house regulatory, design and GMP-compliant manufacturing capacity.
 
 - *Listing:* NSE Emerge (SME board) — outside the NiftyTotalMarket constituents; brought into the stores as a lead
-- *Size of this business:* Revenue of Rs 43.74 crore, up 135.59% YoY, driven by a richer value-added CDMO/private-label mix; CDMO manufacturing capacity of 1.027 billion units annually. Exact CDMO revenue share not stated.
-- *Why it is placed here:* The company repeatedly identifies itself as a CDMO — 'As a CDMO, our vision...', 'we operate a manufacturing unit for our CDMO business' — and its revenue growth is attributed to the CDMO/private-label formulation mix, so contract manufacturing for other companies' brands is the primary business rather than one line among many. Own-brand exports and dossier licensing are described as adjacent parts of the same diversified model, but CDMO services lead the business model and the self-description throughout. *(confidence: high)*
-- *In its own words:* "ACCPL provides Contract Development and Manufacturing (CDMO) services to domestic and international pharmaceutical companies." — [Presentation, 2026-11, page 14](../../../../InvestorPresentations/NiftyTotalMarket/ACCPL/2026-11_presentation.txt)
-- *In its own words:* "we operate a manufacturing u nits for our CDMO business, with a cumulative formulations manufacturing capacity of 1.027 billion units annually." — [Annual Report 2025, page 273](../../../../AnnualReports/NiftyTotalMarket/ACCPL/Annual_Report_2025.txt)
-- *In its own words:* "Year-on-year growth of 135.59%, driven by strong volume expansion post IPO funded capex, a richer mix of value-added CDMO and private label formulation across oral solids, oral liquids, external preparations and oral powders" — [Call, Nov 2025](../../../../ConferenceCalls/NiftyTotalMarket/ACCPL.pdf)
-
-**Influx Healthtech Limited (INFLUX)** — Influx Healthtech is a contract development and manufacturing organisation that formulates and manufactures products to order for other companies' brands — dietary and nutritional supplements, cosmetics, ayurvedic/herbal formulations, veterinary/pet feed supplements and homecare products — out of its own GMP-certified facilities, with in-house R&D, regulatory and design services bundled in.
-
-- *Listing:* NSE Emerge (SME board) — outside the NiftyTotalMarket constituents; brought into the stores as a lead
-- *Size of this business:* Not stated as a percentage; the company describes CDMO as its entire business model and says revenue is heavily concentrated in nutraceuticals with a limited client base, and is scaling the nutraceutical CDMO facility from ~35,000 to 75,000 sq ft with a ₹1,009.31 lakh IPO-fund reallocation.
-- *Why it is placed here:* Every self-description across calls, presentations and annual reports defines the whole company as a contract development and manufacturing organisation making products to order for client brands, not as a seller of its own labels, so the category is the entire business rather than one line. The dosage forms are nutraceutical, ayurvedic, cosmetic, pet-care and homecare rather than pharma APIs or injectables, but the contract development-and-manufacturing-for-innovators model and the GMP/regulatory service stack are exactly what the category describes. *(confidence: medium)*
-- *In its own words:* "Influx Healthtech is a contract development and manufacturing organization (CDMO) specializing in nutraceuticals, cosmetics, pet care, and homecare" — [Presentation, 2026-11, page 8](../../../../InvestorPresentations/NiftyTotalMarket/INFLUX/2026-11_presentation.txt)
-- *In its own words:* "reinforcing its role as a leading CDMO in the wellness sector. (e)Risk and Concerns Influx Healthtech Limited faces competition and pricing pressure in the fragmented CDMO market, with revenue heavily concentrated in nutraceuticals and a limited client base." — [Annual Report 2026, page 60](../../../../AnnualReports/NiftyTotalMarket/INFLUX/Annual_Report_2026.txt)
+- *Size of this business:* Effectively the whole company — it sells no own brands; revenue is 'heavily concentrated in nutraceuticals' with a limited client base, and ₹1,009.31 lakhs of IPO proceeds were reallocated to scale the nutraceutical CDMO facility from ~35,000 to 75,000 sq ft; no revenue split stated
+- *Why it is placed here:* Every self-description across calls, presentations and annual reports defines Influx as a contract development and manufacturing organisation that makes products for other companies' labels rather than its own brands, so the category is the entire business model, not a segment. Its CDMO scope is wellness-side (nutraceuticals, cosmetics, ayurveda, pet care, home care) rather than drug substances, but it is genuinely selling contract development and manufacturing of health/wellness formulations to other companies, including regulated ayurvedic and veterinary supplement forms. *(confidence: high)*
+- *In its own words:* "Influx Healthtech is an Indian contract development and manufacturing organisation (CDMO) — it does not sell its own brands, but develops and manufactures finished consumer health and wellness products that other companies sell under their own labels." — About the business (AnalystSkill)
+- *In its own words:* "reinforcing its role as a leading CDMO in the wellness sector. (e)Risk and Concerns Influx Healthtech Limited faces competition and pricing pressure in the fragmented CDMO market, with revenue heavily concentrated in nutraceuticals" — [Annual Report 2026, page 60](../../../../AnnualReports/NiftyTotalMarket/INFLUX/Annual_Report_2026.txt)
 - *In its own words:* "Secondly, we work as a 365 CDMO. S o we have an in -house regulatory service, we have our designing service." — [Call, May 2026](../../../../ConferenceCalls/NiftyTotalMarket/INFLUX.pdf)
 
 **Zenotech Laboratories Ltd. (532039)** — Loan licence contract manufacturing/processing of pharmaceutical formulations — parenteral depot formulations, ophthalmic, oncology orals and injectables, and general injectables — made to order exclusively for Sun Pharmaceutical Industries, its promoter and holding company.
@@ -349,6 +344,14 @@
 - *In its own words:* "specialized contract manufacturing services /processing in parenteral depot formulations, ophthalmic, oncology oral & injectables and general injectables" — [Annual Report 2025, page 51](../../../../AnnualReports/NiftyTotalMarket/532039/Annual_Report_2025.txt)
 - *In its own words:* "FY24 Business Highlights Our Company is a loan licensing company catering exclusively to Sun Pharmaceutical Industries Limited, Promoter & holding company" — [Annual Report 2024, page 45](../../../../AnnualReports/NiftyTotalMarket/532039/Annual_Report_2024.txt)
 
+**Fredun Pharmaceuticals Limited (FREDUN)** — Fredun manufactures and supplies pharmaceutical formulations (generics across antidiabetics, anti-infectives, cardiac and related ranges) on an OEM/third-party basis for other pharma companies' brands, from its Palghar plant and outsourced sites, alongside exports. It is now building its own branded generics line (Fredun Gx) to reduce dependence on that contract manufacturing revenue.
+
+- *Listing:* NSE — outside the NiftyTotalMarket constituents; brought into the stores as a lead
+- *Size of this business:* Not stated as a figure; management describes the company as having been "a contract manufacturing company" being transitioned away from, with FY25 revenue mix given only as domestic 83% / export 17%.
+- *Why it is placed here:* Management self-describes the business as metamorphosing "from a contract manufacturing company" and the annual report sets a roadmap to "transition from contract manufacturing to building a branded generics portfolio," with supply to leading Indian pharma companies — so selling OEM/third-party manufacturing is currently the core revenue base, not a side line. The passages also show it buys contract manufacturing at 37 sites, but that is capacity for its own supply obligations and does not displace its clear role as a seller of OEM/third-party manufacturing. *(confidence: medium)*
+- *In its own words:* "we are metamo rphizing from a contract manufacturing company with our own brands and expor ts to actually having our own branded lines in India" — [Call, Aug 2025](../../../../ConferenceCalls/NiftyTotalMarket/FREDUN.pdf)
+- *In its own words:* "we are reshaping our pharmaceutical core through Fredun Gx, with a clear roadmap to transition from contract manufacturing to building a branded generics portfolio over the longer term" — [Annual Report 2025, page 10](../../../../AnnualReports/NiftyTotalMarket/FREDUN/Annual_Report_2025.txt)
+
 **Sotac Pharmaceuticals Limited (SOTAC)** — Contract manufacturing and loan licence manufacturing of pharmaceutical formulations — tablets, capsules, oral liquids, dry syrups, ointments, creams and lotions, including beta-lactam and non-beta-lactam lines — made to order for other pharmaceutical marketers, plus exclusive loan-licence production of tablet-coating ready-mix for Kerry Ingredients India.
 
 - *Listing:* NSE Emerge (SME board) — outside the NiftyTotalMarket constituents; brought into the stores as a lead
@@ -358,7 +361,7 @@
 - *In its own words:* "Similar to Non -Beta -Lactam operations, this vertical also operates on a contract manufacturing and loan licence model, serving over 162 corporate clients." — [Annual Report 2025, page 69](../../../../AnnualReports/NiftyTotalMarket/SOTAC/Annual_Report_2025.txt)
 - *In its own words:* "The manufacturing is primarily undertaken for pharmaceutical marketers on a contract manufacturing and/or loan licence basis." — [Annual Report 2025, page 69](../../../../AnnualReports/NiftyTotalMarket/SOTAC/Annual_Report_2025.txt)
 
-### A named business line (70)
+### A named business line (72)
 
 *A named, separately run business line.*
 
@@ -402,6 +405,62 @@
 - *In its own words:* "an integrated pharmaceutical company with businesses across Formulations, APIs and CDMO services for Human and Animal Health" — [Filing, 2026-11-13 — Press Release](https://nsearchives.nseindia.in/corporate/SEQUENT2_13112026183701_Press_Release_for_Q2FY27.pdf)
 - *In its own words:* "Developed and validated 4 complex Generics CDMO projects for 3+ US, EU and Indian based customers" — [Presentation, 2025-05, page 32](../../../../InvestorPresentations/NiftyTotalMarket/VIYASH/2025-05_presentation.txt)
 
+**Hikal Limited (HIKAL)** — Hikal sells contract development and manufacturing — process development through commercial-scale manufacture of APIs, intermediates and key starting materials for global pharma innovators and emerging biopharma, plus custom synthesis/CDMO for agrochemical innovators and long-term CDMO contracts in animal health.
+
+- *Size of this business:* CDMO was 51% of pharma revenue in Q2FY27 (pharma revenue Rs 278 crore; CDMO 59% in Q1FY27, 52% in Q2FY26), described elsewhere as roughly 30-40% of pharma sales; crop protection also has a CDMO portion, and a multi-year CDMO contract with a Europe-based global agrochemical company was signed.
+- *Why it is placed here:* The passages show Hikal explicitly selling contract development and manufacturing to innovator customers and reporting 'CDMO' as a separate revenue line against 'Own Products' in its pharma and crop protection disclosures. It is a distinctly named and separately reported business line and strategic growth driver, but the company also sells its own catalogue APIs and legacy agrochemicals, so CDMO is not the whole company. *(confidence: high)*
+- *In its own words:* "In % Q1FY27 Q2FY26 Q2FY27 CDMO 59% 52% 51% Own Products 41% 48% 49%" — [Presentation, 2026-11, page 7](../../../../InvestorPresentations/NiftyTotalMarket/HIKAL/2026-11_presentation.txt)
+- *In its own words:* "CDMO segment (within Pharma): Contract development and manufacturing of APIs, intermediates and key starting materials for global drug innovators and emerging biopharma firms in the US, Europe and Japan" — About the business (AnalystSkill)
+- *In its own words:* "We signed a multi -year CDMO contract with a Europe -based global agrochemical company for the manufacture and supply of a specialised product to international markets" — [Presentation, 2026-11, page 4](../../../../InvestorPresentations/NiftyTotalMarket/HIKAL/2026-11_presentation.txt)
+
+**Ind-Swift Laboratories Limited (INDSWFTLAB)** — Contract development and manufacturing of finished dosage formulations (tablets, capsules, granules, sachets) for global generic companies — Viatris, Manx, Arrotex, Tiefenbacher, Chanelle and Wockhardt — including products it developed itself (Macrogol) and technology transferred in (Ibuprofen, Clarithromycin granules).
+
+- *Size of this business:* ~₹65 crore of ~₹190 crore export revenue in Q2 FY27 (about 27% of total sales); CDMO business targeted to grow from ₹180 crore to over ₹600 crore in three years, with ₹100-130 crore incremental revenue in FY27.
+- *Why it is placed here:* The company reports CDMO as a distinct revenue line separate from own-brand exports and domestic formulations, naming the partners, products and quarterly CDMO revenue. It is a substantial but minority share of sales (~27%), with own-brand and domestic formulations making up the rest, so it is a core segment rather than a pure play. *(confidence: high)*
+- *In its own words:* "Out of this, CDMO revenue was approximately ■65 crore, and ■125 crore was for our ownbranding products. Aaryan Bhatia: So the ■65 crore is CDMO contract manufacturing? Gagan Aggarwal: Yes, that is correct." — [Call, Nov 2026](../../../../ConferenceCalls/NiftyTotalMarket/INDSWFTLAB.pdf)
+- *In its own words:* "The first is the international CDMO and out-licensing business, anchored by partnerships with Viatris, Manx, Arrotex, Chanelle and Wockhardt. Contract manufacturing relationships here average 9 to 10 years" — [Annual Report 2026, page 9](../../../../AnnualReports/NiftyTotalMarket/INDSWFTLAB/Annual_Report_2026.txt)
+- *In its own words:* "The quarter saw the commercialization of our Viatris (Ireland, Europe), Manx (UK) and Arrotex (Australia) CDMO Partnerships /Own -Brands , expected to contribute an incremental ₹200 -220 crore of revenue in FY27" — [Presentation, 2026-08, page 3](../../../../InvestorPresentations/NiftyTotalMarket/INDSWFTLAB/2026-08_presentation.txt)
+
+**Senores Pharmaceuticals Limited (SENORES)** — Senores develops and manufactures finished dosage formulations for other pharmaceutical companies on contract — formulation development, tech transfer, exhibit batches, regulatory support and commercial supply of oral solids including controlled substances and government-supply products. It runs this as a named CDMO/CMO vertical alongside its own ANDA portfolio.
+
+- *Size of this business:* About 35% of regulated-market revenue in Q2 FY27 (was ~45-48% earlier, ~40% expected for FY26); 16 commercialised CDMO/CMO products with 13 in pipeline and contracts for more than 40 products across the US, Canada, UK and other markets
+- *Why it is placed here:* Management reports CDMO/CMO as one of its explicitly named verticals with its own business model, revenue model, product counts and revenue-mix percentages disclosed each quarter, so it is a separately described business line rather than an incidental offering. It is a large minority of revenue (roughly 35-48% of regulated-market sales) rather than the majority, so it falls short of pure play. *(confidence: high)*
+- *In its own words:* "And the fourth is our CDMO, CMO vertical, right? Where not necessarily the product belongs to us, but we either make, develop, commercialize, there are various ways we engage with our partner" — [Call, Aug 2026](../../../../ConferenceCalls/NiftyTotalMarket/SENORES.pdf)
+- *In its own words:* "CDMO CMO continues to be about 35% of overall regulated market revenue for us" — [Call, Nov 2026](../../../../ConferenceCalls/NiftyTotalMarket/SENORES.pdf)
+- *In its own words:* "CDMO / CMO Business Model Customized formulation, development & manufacturing capabilities for customers" — [Presentation, 2026-11, page 22](../../../../InvestorPresentations/NiftyTotalMarket/SENORES/2026-11_presentation.txt)
+
+**Shree Ganesh Remedies Limited (SGRL)** — SGRL does custom synthesis and contract manufacturing of client-owned, customer-specific molecules — complex multi-step intermediates for pharmaceutical, agrochemical, electronics/semiconductor applications — developed and scaled up under NDAs for global customers in Europe, Japan and South East Asia. This sits in its Speciality & Fine Chemicals vertical alongside its own pharmaceutical intermediates business.
+
+- *Listing:* NSE — outside the NiftyTotalMarket constituents; brought into the stores as a lead
+- *Size of this business:* Not stated as a figure — management says it has "refrained from giving CRAMS-specific revenue numbers, but it will definitely be a significant amount"; pilot trials completed in Q4 FY26 with commercial supplies expected from Q1 FY28, so current revenue contribution is small, while management expects most future revenue to come from CRAMS.
+- *Why it is placed here:* CRAMS/custom synthesis is a repeatedly named and separately described business line — the Speciality & Fine Chemicals vertical of "patented and customer-specific molecules developed in partnership with multinational corporations, often under contract research and manufacturing arrangements" — with its own pipeline, projects and dedicated Block-7 capacity. It is not yet pure play because the established pharmaceutical intermediates base (its own products sold to generic makers) still carries revenue and CRAMS commercial supplies only begin in Q1 FY28. *(confidence: high)*
+- *In its own words:* "CRAMS / custom synthesis (contract research and manufacturing): Developing and scaling up client-owned molecules under NDAs for customers in Europe, Japan and South East Asia across agrochemical, pharmaceutical and electronics applications" — About the business (AnalystSkill)
+- *In its own words:* "further strengthening our position as the preferred custom synthesis partner of choice from India." — [Presentation, 2026-11, page 16](../../../../InvestorPresentations/NiftyTotalMarket/SGRL/2026-11_presentation.txt)
+
+**Solara Active Pharma Sciences Limited (SOLARA)** — Contract research and manufacturing services (CRAMS/CDMO) — development and manufacture of molecules to order for other pharmaceutical companies, alongside its own catalogue API business.
+
+- *Size of this business:* CRAMS alone ~INR 10-12 crores per year; CRAMS plus Polymers delivered ~INR 1,080 Mn (~INR 108 crores) of FY25 revenue, versus quarterly company revenue of ~INR 3,000 Mn — explicitly called 'very subscale'
+- *Why it is placed here:* CRAMS is a separately named and separately reported business line, slated for carve-out into a dedicated company (Synthix Global Pharma Solutions) with its own revenue disclosure and debt push-down, and the annual report states the company provides CDMO services to pharmaceutical companies worldwide. It is not the main business — the catalogue/generic API and ibuprofen businesses dominate revenue — so it sits as a core segment rather than pure play. *(confidence: high)*
+- *In its own words:* "We are a global pure-play Active Pharmaceutical Ingredients (API) company engaged in the development and manufacture of APIs, alongside providing CDMO services to pharmaceutical companies worldwide." — [Annual Report 2026, page 42](../../../../AnnualReports/NiftyTotalMarket/SOLARA/Annual_Report_2026.txt)
+- *In its own words:* "the Company announced the carve -out of the CRAMS and Polymers business, which delivered revenues of ~INR 1,080 Mn in FY25, from its' Legacy Catalog API business" — [Presentation, 2025-11, page 7](../../../../InvestorPresentations/NiftyTotalMarket/SOLARA/2025-11_presentation.txt)
+- *In its own words:* "our annual numbers from CRAMS are close to INR 10 crores - INR12 crores, and we don't have that kind of a stronger pipeline" — [Call, May 2026](../../../../ConferenceCalls/NiftyTotalMarket/SOLARA.pdf)
+
+**Morepen Laboratories Limited (MOREPENLAB)** — Morepen sells contract development and manufacturing services — drug substances and finished drug products, plus analytical research support — under multi-year programmes for global pharmaceutical clients, built off its API chemistry and manufacturing capacity.
+
+- *Size of this business:* INR825 crore (~USD 91 million) multi-year CDMO mandate; CDMO revenue INR58 crores in Q1 FY27, INR253 crores in Q2 and INR311 crores in H1 FY27, over 52% of API+CDMO revenue, against half-year total revenue of about INR1,330 crores.
+- *Why it is placed here:* The passages describe CDMO as a separately named and separately reported business line with its own revenue, margin and order-book disclosure alongside API and Medical Devices, so it is a core segment rather than an unnamed part of the offer. It is not yet a pure play because API exports and the devices franchise still account for the majority of revenue. *(confidence: high)*
+- *In its own words:* "Morepen is positioned to provide CDMO services for drug substances and finished drug products, while also offering analytical research suppor t through both short-term engagements and long-duration collaborations." — [Annual Report 2026, page 13](../../../../AnnualReports/NiftyTotalMarket/MOREPENLAB/Annual_Report_2026.txt)
+- *In its own words:* "the Company secured a multi-year Contract Development and Manufacturing Organization (CDMO) mandate valued at approximately `825 Crore (USD 91 million) from a leading global pharmaceutical company" — [Annual Report 2026, page 5](../../../../AnnualReports/NiftyTotalMarket/MOREPENLAB/Annual_Report_2026.txt)
+- *In its own words:* "Q1, CDMO revenue was INR58 crores ; Q2, it moved to INR253 crores , and H1, in first 6 months, the CDMO revenue reached to INR311 crores ." — [Call, Nov 2026](../../../../ConferenceCalls/NiftyTotalMarket/MOREPENLAB.pdf)
+
+**Sai Parenterals Limited (SAIPARENT)** — End-to-end contract development and manufacturing for international pharmaceutical customers — formulation development, stability studies, dossier compilation and regulatory filings, tech transfer and commercial supply of injectables and oral dosage forms under long-term export agreements.
+
+- *Size of this business:* 63% of FY26 net revenue (355.6% CAGR over FY23–FY26); about 73% of Q2 FY27 revenue; over 50% of consolidated revenue contracted under long-term regulated-market agreements
+- *Why it is placed here:* The company reports CDMO Products & Services as one of two named business verticals alongside Branded Generic Formulations, with its own revenue share, growth engine and revenue streams (development fees plus commercial supply). It is the larger vertical at 63% of FY26 net revenue and ~73% in Q2, but is reported as a distinct named segment rather than the company's sole business, which still includes a substantial own-brand generics book. *(confidence: high)*
+- *In its own words:* "We optimise our operations through two business verticals, Branded Generic Formulations and Contract Development and Manufacturing Organisation (CDMO) Services" — [Annual Report 2026, page 4](../../../../AnnualReports/NiftyTotalMarket/SAIPARENT/Annual_Report_2026.txt)
+- *In its own words:* "End-to-end contract development and manufacturing for international customers •Covering development, validation, stability, dossiers, international filings and commercial supply 63% of FY26 net revenue" — [Presentation, 2026-11, page 6](../../../../InvestorPresentations/NiftyTotalMarket/SAIPARENT/2026-11_presentation.txt)
+- *In its own words:* "Coming to revenue mix, CDMO contributed about 73% of Q2 revenue and branded generics about 27%." — [Call, Nov 2026](../../../../ConferenceCalls/NiftyTotalMarket/SAIPARENT.pdf)
+
 **Alkem Laboratories Ltd. (ALKEM)** — Through its subsidiary Enzene Biosciences (and Enzene Inc. in New Jersey), Alkem sells biologics contract development and manufacturing — clone-to-vial services from clone development and gene-to-Phase 1 through GMP drug substance and fill-finish drug product manufacturing — to innovator and biotech clients in the US, EU and India.
 
 - *Size of this business:* Small relative to the group: ~INR40–45 crore booked in US CDMO in H1 FY26 with ~INR20 crore/quarter guided, INR70–80 crore expected for FY26 US CDMO, Pune contributing ~INR25–30 crore/quarter; management cites ~INR500 crore of sales at full capacity utilisation and 40+ Bio CDMO projects delivered globally.
@@ -409,6 +468,38 @@
 - *In its own words:* "The Company offers a wide range of Contract Development and Manufacturing Organisation (CDMO) services, catering to both domestic and international markets." — [Annual Report 2025, page 82](../../../../AnnualReports/NiftyTotalMarket/ALKEM/Annual_Report_2025.txt)
 - *In its own words:* "Biotech \| Biosimilars & Bio-CDMO We are building capabilities in next-generation biologics and complex molecules through Enzene Biosciences, strengthening our presence across the biotechnology value chain." — [Annual Report 2026, page 6](../../../../AnnualReports/NiftyTotalMarket/ALKEM/Annual_Report_2026.txt)
 - *In its own words:* "we have already booked around INR40 crores to INR45 crores of revenue from CDMO business in U.S. And going forward for the next 2 quarters, again, we see around INR20 crores per quarter" — [Call, Nov 2025](../../../../ConferenceCalls/NiftyTotalMarket/ALKEM.pdf)
+
+**Bharat Parenterals Limited (BPLPHARMA)** — Through its 55.9%-owned subsidiary Innoxel Lifesciences (and the planned Varenyam Bio biologics/biosimilars plant), the group sells CDMO and CMO services — development and USFDA/EU-GMP-cleared manufacture of complex injectables, liposomal and long-acting formulations, oncology products and 505(b)(2)/ANDA products — to large generic and innovator pharma partners in the US and Europe. It also reports a separate 'Contract Development and Manufacturing Operations' segment alongside its own-product formulation manufacturing and trading.
+
+- *Listing:* NSE — outside the NiftyTotalMarket constituents; brought into the stores as a lead
+- *Size of this business:* Segment revenue from Contract Development and Manufacturing Operations of 7,230.87 (lakhs) out of total 34,543.13, i.e. about 21% of consolidated revenue; Innoxel revenue grew 174% to INR 72.4 crore, with 48 projects across 18-19 clients and FY27 out-licensing revenue guidance of ₹70-90 Cr.
+- *Why it is placed here:* The company reports 'Contract Development and Manufacturing Operations' as a distinct accounting segment and describes Innoxel Lifesciences as an 'innovation-driven CDMO' subsidiary selling CDMO/CMO services to large generic and innovator pharma, so the category is a named, separately reported business line. It is not pure play because the anchor standalone business is export-led manufacture and sale of its own finished dosage formulations, plus a branded-generic arm, with CDMO at roughly a fifth of revenue. *(confidence: high)*
+- *In its own words:* "Contract Development and Manufacturing Operaons ... Revenue from operaons 21,096.57 6,215.69 7,230.87 34,543.13" — [Annual Report 2026, page 170](../../../../AnnualReports/NiftyTotalMarket/BPLPHARMA/Annual_Report_2026.txt)
+- *In its own words:* "Business model —(1) own products out -licensed to global front -end partners (milestone + transfer price + profit -share); (2) CDMO / CMO services for large generic & innovator pharma" — [Presentation, 2026-11, page 18](../../../../InvestorPresentations/NiftyTotalMarket/BPLPHARMA/2026-11_presentation.txt)
+- *In its own words:* "We are we are currently working on 48 different projects under both CDMO and CMO banner across 18 to 19 different clients." — [Call, Nov 2026](../../../../ConferenceCalls/NiftyTotalMarket/BPLPHARMA.pdf)
+
+**Beta Drugs Limited (BETA)** — Beta Drugs does contract development and manufacturing of cytotoxic/oncology formulations — including injectables and lyophilized products, and increasingly its NDDS molecules — for other large Indian pharma companies such as Glenmark, Intas, Alkem, Cadila and Torrent. It reports this CDMO/CMO business as a separate revenue vertical alongside branded sales, exports and API.
+
+- *Size of this business:* INR 149 crores of FY26 revenue (vs branded 140 Cr, exports 71 Cr, API 25 Cr), the single largest revenue line at roughly 39% of sales; ~50% gross margin; grew 8% in FY25-26 and 21% in H1 FY27 (INR 79 Cr to 95 Cr); 50+ partner companies, 20+ top pharma clients over 5 years.
+- *Why it is placed here:* The passages show Beta selling contract development and manufacturing of oncology products to other innovator/generic pharma companies, reported and discussed as its own named vertical with its own revenue figure, growth rate and partner list. It is the largest single line but under half of total revenue, with branded formulations, exports and API making up the rest, so it is a core segment rather than a pure play. *(confidence: high)*
+- *In its own words:* "CDMO / CMO business: Contract development and manufacturing of cytotoxic oncology products for other Indian pharma majors" — About the business (AnalystSkill)
+
+**SMS Pharmaceuticals Limited (SMSPHARMA)** — Alongside its own generic API portfolio, SMS Pharma sells contract research and manufacturing services (CRAMS/CMO) — manufacturing APIs and intermediates to order for multinational pharma customers such as Mylan, Laurus, Pharmathen and Lupin — and is building a dedicated CDMO platform (SMS coLab) for APIs and peptides.
+
+- *Size of this business:* not stated (presentations note only 'increased traction in CMO business' against total revenue of ₹783 Cr in FY25; CRAMS installed capacity 1,951 KL; the new SMS coLab CDMO platform has no revenue yet)
+- *Why it is placed here:* Investor presentations and annual reports describe a separately named 'CRAMS Business' / 'CDMO and value-added services' line with its own customers and capacity, plus a dedicated CDMO subsidiary, so it is a named business line rather than an incidental activity. It is not the majority of revenue, which comes from the company's own catalogue APIs, so it falls short of pure play. *(confidence: high)*
+- *In its own words:* "CRAMS Business ▪Engaged in providing quality alternative manufacturing destination to multinationals for their contract research and manufacturing needs . ▪Installed Capacity : 1951 KL ▪Top Customers : Mylan, Laurus, Pharmathen & Lupin" — [Presentation, 2024-06, page 6](../../../../InvestorPresentations/NiftyTotalMarket/SMSPHARMA/2024-06_presentation.txt)
+- *In its own words:* "CDMO and value-added services Beyond APIs, we partner with global pharmaceutical companies through Contract Development and Manufacturing Organisation (CDMO) arrangements." — [Annual Report 2025, page 8](../../../../AnnualReports/NiftyTotalMarket/SMSPHARMA/Annual_Report_2025.txt)
+- *In its own words:* "We have also set up SMS coLab Private Limited, a wholly owned subsidiary which will serve as a dedicated CDMO platform for APIs and peptides." — [Call, Nov 2026](../../../../ConferenceCalls/NiftyTotalMarket/SMSPHARMA.pdf)
+
+**Sanjivani Paranteral Ltd. (531569)** — Contract development and manufacturing of injectables and oral solids (and nutraceuticals) for other pharmaceutical companies' brands in India — manufacturing their brands under its own DCGI and country regulatory approvals, not job work, for clients such as Macleods and Gland Pharma.
+
+- *Listing:* BSE only — outside the NiftyTotalMarket constituents; brought into the stores as a lead
+- *Size of this business:* About 10-11% of the total revenue mix of the base business (Aug 2024 call); domestic sales were 21.5% of FY26 revenue, with management repeatedly calling CDMO revenue 'nominal'/'a very small portion', growing ~20% a year
+- *Why it is placed here:* The passages show Sanjivani selling contract manufacturing to third-party pharma clients as its primary Indian-market activity, and it is reported as a distinct named line — a 'CDMO Key Clients' section and CDMO disclosure in every investor presentation and annual report, with its own order book and growth guidance. It is not pure play because exports of the company's own formulations (78-93% of revenue) dominate, so CDMO is a separately described segment rather than the main business. *(confidence: high)*
+- *In its own words:* "CDMO : Contract manufacturing for injectables & orals" — [Presentation, 2026-11, page 6](../../../../InvestorPresentations/NiftyTotalMarket/531569/2026-11_presentation.txt)
+- *In its own words:* "No, o ur CDMO business is not a job work. It's a brand that we have been manufacturing for them and have regulatory approvals for those brands from the DCGI" — [Call, Aug 2025](../../../../ConferenceCalls/NiftyTotalMarket/531569.pdf)
+- *In its own words:* "Regarding the CDMO business, it is not an area of focus for us, currently it contributes around 10% to 11% in the total revenue mix of the base business." — [Call, Aug 2024](../../../../ConferenceCalls/NiftyTotalMarket/531569.pdf)
 
 **Acutaas Chemicals Ltd. (ACUTAAS)** — Contract development and manufacturing of advanced pharmaceutical intermediates, APIs and NCE molecules made to innovator and generic customers' specifications, including custom synthesis of specialty chemicals for pharma applications. It is run as a named 'Pharmaceutical CDMO' vertical alongside battery and semiconductor chemicals.
 
@@ -514,46 +605,39 @@
 - *In its own words:* "AIL remains focused on higher-value offerings and the ramp-up of its CDMO business, which is experiencing strong visibility into demand for new products in the advanced materials space." — [Annual Report 2026, page 98](../../../../AnnualReports/NiftyTotalMarket/AARTIIND/Annual_Report_2026.txt)
 - *In its own words:* "Long-term contracts / custom manufacturing: Multi-year dedicated supply arrangements with global chemical and agrochemical companies, sometimes with capex built specifically for the customer" — About the business (AnalystSkill)
 
-**Hikal Limited (HIKAL)** — Hikal sells contract development and manufacturing to innovator and generic customers — process development through commercial-scale manufacture of APIs, intermediates and specialty molecules for pharmaceutical companies, plus custom synthesis and custom manufacturing for global agrochemical innovators.
-
-- *Size of this business:* CDMO is reported as a revenue split line in both segments: Pharmaceuticals CDMO 51% of segment revenue in Q2FY27 (₹278 Cr segment revenue) and 52% in FY26; Crop Protection CDMO 54% in Q1FY27 and 65% in FY26 — roughly half to two-thirds of each segment, versus Own Products.
-- *Why it is placed here:* The passages show Hikal selling contract development and manufacturing to pharma innovators and to a Europe-based global agrochemical company, including a signed multi-year CDMO supply contract, so it is clearly a seller in the category. It is reported as a discrete, separately quantified business line ("CDMO" vs "Own Products" revenue split in both the Pharmaceutical and Crop Protection segments) rather than the whole company, which still retains a large own-products/API portfolio. *(confidence: high)*
-- *In its own words:* "In % Q1FY27 Q2FY26 Q2FY27 CDMO 59% 52% 51% Own Products 41% 48% 49%" — [Presentation, 2026-11, page 7](../../../../InvestorPresentations/NiftyTotalMarket/HIKAL/2026-11_presentation.txt)
-- *In its own words:* "We signed a multi -year CDMO contract with a Europe -based global agrochemical company for the manufacture and supply of a specialised product to international markets ." — [Presentation, 2026-11, page 4](../../../../InvestorPresentations/NiftyTotalMarket/HIKAL/2026-11_presentation.txt)
-- *In its own words:* "What We Offer • Contract development and manufacturing • APIs and intermediates" — [Annual Report 2026, page 12](../../../../AnnualReports/NiftyTotalMarket/HIKAL/Annual_Report_2026.txt)
-
-**Ind-Swift Laboratories Limited (INDSWFTLAB)** — Contract development and manufacturing of finished dosage formulations (tablets, capsules, sachets, liquids) for other pharmaceutical companies' brands — commercialized CDMO partnerships with Viatris (Europe), Manx (UK), Arrotex (Australia), Chanelle, Wockhardt and a Tiefenbacher deal for Atorvastatin. It previously also ran an API/CRAMS contract research and manufacturing business, since divested.
-
-- *Size of this business:* CDMO revenue was ~₹65 crore of ~₹190 crore export revenue in Q2FY27 (~₹100 crore in H1FY27); management expects ~45% of ~₹750 crore export sales in FY27 to be CDMO, with incremental ₹100-130 crore in FY27 and the CDMO business targeted to grow from ₹180 crore to over ₹600 crore in three years.
-- *Why it is placed here:* Management reports CDMO as a distinct, separately quantified business line alongside own-brand exports and domestic formulations, naming its customers, revenue run-rate and growth targets. It is clearly selling contract manufacturing of other companies' products, but it is one of several engines rather than the majority of revenue, so core segment rather than pure play. *(confidence: high)*
-- *In its own words:* "Out of this, CDMO revenue was approximately ■65 crore, and ■125 crore was for our ownbranding products. Aaryan Bhatia: So the ■65 crore is CDMO contract manufacturing? Gagan Aggarwal: Yes, that is correct." — [Call, Nov 2026](../../../../ConferenceCalls/NiftyTotalMarket/INDSWFTLAB.pdf)
-- *In its own words:* "The first is the international CDMO and out-licensing business, anchored by partnerships with Viatris, Manx, Arrotex, Chanelle and Wockhardt. Contract manufacturing relationships here average 9 to 10 years" — [Annual Report 2026, page 9](../../../../AnnualReports/NiftyTotalMarket/INDSWFTLAB/Annual_Report_2026.txt)
-- *In its own words:* "we should do export sales of around ■750 crores and 45% of this should be the CDMO business" — [Call, Aug 2026](../../../../ConferenceCalls/NiftyTotalMarket/INDSWFTLAB.pdf)
-
-**Senores Pharmaceuticals Limited (SENORES)** — Senores runs a named CDMO/CMO vertical in which it develops, manufactures and commercialises formulations (oral solids — IR/ER tablets and capsules, including controlled substances and government-supply products) for other pharmaceutical companies' products in the US, Canada, UK and other regulated markets. It offers end-to-end services from formulation development, analytical, validation and stability work to regulatory support and commercial manufacturing.
-
-- *Size of this business:* Reported as a separate vertical at roughly 35-48% of regulated-market revenue: ~45% in the first nine months of FY26 (own products ~55%), ~47-48% combined CDMO-CMO in May 2026, and ~35% of regulated market revenue by Nov 2026; contracts for more than 40 products across US, Canada, UK, South Africa, UAE, Israel, Denmark, Saudi Arabia and Vietnam.
-- *Why it is placed here:* The company repeatedly describes CDMO/CMO as one of its two reported regulated-market verticals, with its own business model slide, commercialised and pipeline product counts, and disclosed revenue mix, so it is a named segment rather than an incidental offering. It is not a pure play because management states own-brand ANDA products are the larger and faster-growing share of revenue. *(confidence: high)*
-- *In its own words:* "And the fourth is our CDMO, CMO vertical, right? Where not necessarily the product belongs to us, but we either make, develop, commercialize, there are various ways we engage with our partner on CDMO, CMO side." — [Call, Aug 2026](../../../../ConferenceCalls/NiftyTotalMarket/SENORES.pdf)
-- *In its own words:* "on a regulated market, we have two verticals, as you know, our own products and the CDMO, CMO. Mix today on the split is largely about 55% on our own product and about 45% on the CDMO, CMO side" — [Call, Jan 2026](../../../../ConferenceCalls/NiftyTotalMarket/SENORES.pdf)
-- *In its own words:* "Our Atlanta facility supports CDMO/CMO operations across the US, Canada and UK, offering end-to-end capabilities from formulation and product development to analytical services, validation, stability testing, regulatory support and manufacturing." — [Annual Report 2026, page 11](../../../../AnnualReports/NiftyTotalMarket/SENORES/Annual_Report_2026.txt)
-
-**Shree Ganesh Remedies Limited (SGRL)** — Custom synthesis and contract research-and-manufacturing (CRAMS) of complex, multi-step molecules — customer-specific and patented intermediates for global pharma, agrochemical, specialty-chemical and electronics/semiconductor innovators — alongside its own catalogue pharmaceutical intermediates.
+**Kopran Limited (KOPRAN)** — Kopran does contract development and contract manufacturing of finished dosage forms (and offers custom synthesis/custom manufacturing of APIs) for other pharmaceutical companies' brands, aimed at regulated markets such as the UK, Europe and Canada. It reports CMO/CDMO projects by count — 15 CMO and 11 CDMO dosage forms completed or near completion, with 8 CMO and 10 CDMO more under development — under development and manufacturing agreements with international drug companies.
 
 - *Listing:* NSE — outside the NiftyTotalMarket constituents; brought into the stores as a lead
-- *Size of this business:* Not stated separately — management has "refrained from giving CRAMS-specific revenue numbers, but it will definitely be a significant amount"; CRAMS projects are at pilot/commercial-trial stage with commercial supplies expected from Q1FY28, and management expects most future revenue to come from CRAMS.
-- *Why it is placed here:* The company describes a distinct "CRAMS business"/"Speciality and Fine Chemicals" vertical of patented, customer-specific molecules developed and manufactured under contract research and manufacturing arrangements for European, Japanese and South-East Asian clients, which it reports on separately from its pharmaceutical-intermediates vertical. It is a named line it sells rather than the current revenue majority — the base intermediates business still carries sales and CRAMS commercialisation starts Q1FY28 — so core segment rather than pure play. *(confidence: high)*
-- *In its own words:* "Speciality and fine chemicals, the Company’s growth engine, encompass patented and customer-specific molecules developed in partnership with multinational corporations, often under contract research and manufacturing arrangements." — [Annual Report 2026, page 20](../../../../AnnualReports/NiftyTotalMarket/SGRL/Annual_Report_2026.txt)
-- *In its own words:* "Our CRAMS business has made strong progress during the quarter. On our specialty chemicals project for South -East Asian markets, we have successfully completed the pilot trials" — [Presentation, 2026-11, page 5](../../../../InvestorPresentations/NiftyTotalMarket/SGRL/2026-11_presentation.txt)
-- *In its own words:* "further strengthening our position as the preferred custom synthesis partner of choice from India" — [Presentation, 2026-11, page 16](../../../../InvestorPresentations/NiftyTotalMarket/SGRL/2026-11_presentation.txt)
+- *Size of this business:* Less than 5% of revenue as stated in the Feb 2024 and May 2024 calls ('we are only covering 5% of our revenue on the CDMO side'); management targets 20-25% next year rising to over 50-60% of business within two years.
+- *Why it is placed here:* The company explicitly describes CDMO/CMO as a distinct, separately reported business alongside branded formulations and generic exports, with its own project counts, agreements with international pharma companies and a stated revenue share and growth target. It is clearly selling development and manufacturing to other companies' brands, but at under 5% of revenue today it is a named segment rather than the main business. *(confidence: high)*
+- *In its own words:* "We have been engaged in various CMO projects for 15 dosage forms and CDMO projects for 11 dosage forms, which are either completed or near completion and focused for the regulated markets." — [Call, Feb 2025](../../../../ConferenceCalls/NiftyTotalMarket/KOPRAN.pdf)
+- *In its own words:* "The Company is strategically strengthening its CDMO and CMO business to enhance its presence in regulated markets. It has entered into development and manufacturing agreements with several international pharmaceutical companies." — [Annual Report 2026, page 28](../../../../AnnualReports/NiftyTotalMarket/KOPRAN/Annual_Report_2026.txt)
+- *In its own words:* "how much the pie of the revenue comes from CDMO? Surendra Somani : Less than 5%." — [Call, Feb 2024](../../../../ConferenceCalls/NiftyTotalMarket/KOPRAN.pdf)
 
-**Solara Active Pharma Sciences Limited (SOLARA)** — Contract research and manufacturing services (CRAMS/CDMO) — custom development and manufacture of molecules and intermediates for pharmaceutical customers — alongside its own catalogue/generic APIs. The CRAMS business is reported and managed separately and was to be carved out into a new entity, Synthix Global Pharma Solutions.
+**Sakar Healthcare Limited (SAKAR)** — Sakar Healthcare provides contract development and manufacturing (CDMO/CMO) services to Indian and multinational pharma companies — making their branded products across tablets, capsules, injectables (liquid and lyophilised oncology), dry powders, oral liquids and inhalers, plus technology transfer, scale-up and EU-CTD dossier support, and loan-licence conversion/packaging.
 
-- *Size of this business:* CRAMS plus Polymers delivered revenues of ~INR 1,080 Mn in FY25; CRAMS alone is ~INR 10-12 crore annually and described as 'very subscale', against total company revenue of ~INR 10,131 Mn in 9M'25.
-- *Why it is placed here:* The company explicitly states it provides CDMO/contract manufacturing services to pharmaceutical companies in over 73 countries, and runs CRAMS as a separately named and separately reported business line slated for carve-out into Synthix Global Pharma Solutions with its own revenue, debt push-down and capex plan. It is not pure play because the bulk of revenue comes from its own catalogue/generic API and ibuprofen business, with CRAMS itself acknowledged as very small. *(confidence: high)*
-- *In its own words:* "We are a global pure-play Active Pharmaceutical Ingredients (API) company engaged in the development and manufacture of APIs, alongside providing CDMO services to pharmaceutical companies worldwide." — [Annual Report 2026, page 42](../../../../AnnualReports/NiftyTotalMarket/SOLARA/Annual_Report_2026.txt)
-- *In its own words:* "the Company announced the carve -out of the CRAMS and Polymers business, which delivered revenues of ~INR 1,080 Mn in FY25, from its' Legacy Catalog API business" — [Presentation, 2025-11, page 7](../../../../InvestorPresentations/NiftyTotalMarket/SOLARA/2025-11_presentation.txt)
-- *In its own words:* "our annual numbers from CRAMS are close to INR 10 crores - INR12 crores, and we don't have that kind of a stronger pipeline" — [Call, May 2026](../../../../ConferenceCalls/NiftyTotalMarket/SOLARA.pdf)
+- *Size of this business:* Domestic CMO was about INR35 crores last year with plans to double it; 33 technology transfer projects underway across four partners; one named Intas deal cited at INR50-100 crores incremental revenue; CDMO/CMO is one of three named verticals alongside own-brand exports and product development/tech transfer.
+- *Why it is placed here:* The passages repeatedly present 'CDMO / CMO Services' as one of three explicitly named verticals in the company's diversified business model, with its own description, customer list and revenue contribution in presentations and annual reports. It is clearly sold to other pharma companies rather than bought, but own-brand exports and product development/licensing are presented as comparable verticals, so it is a core named segment rather than the whole business. *(confidence: high)*
+- *In its own words:* "Sakar Healthcare provides Contract Development and Manufacturing (CDMO/CMO) services to leading multinational and dstic pharmaceutical companies" — [Presentation, 2026-11, page 14](../../../../InvestorPresentations/NiftyTotalMarket/SAKAR/2026-11_presentation.txt)
+- *In its own words:* "Our strategic business model comprises three strategic verticals ; CDMO -CMO services, own brand export, out -licensing and contract development with technology transfer" — [Call, Nov 2025](../../../../ConferenceCalls/NiftyTotalMarket/SAKAR.pdf)
+- *In its own words:* "Roughly it was INR35 crores last year domestic CMO and this year we are going to double that number." — [Call, Aug 2026](../../../../ConferenceCalls/NiftyTotalMarket/SAKAR.pdf)
+
+**Symbiotec Pharmalab Limited (SYMBIOTEC)** — Symbiotec sells fermentation-based contract development and manufacturing services from its Ujjain site — renting out large-scale fermentation capacity and scale-up know-how to innovator customers for bio-pharma products (e.g. insulin drug substance) and bio-manufacturing (alternate proteins, bio-based polymers) under take-or-pay contracts.
+
+- *Size of this business:* Not yet revenue-generating: >90% of FY revenue comes from the API business, with only 'some small revenues from biotech CDMO services in quarter four' expected; CDMO capex of ₹471 Crs invested (₹584 Crs est. by FY27) on 400kl+14kl capacity, plus a 10-year take-or-pay alternate-protein contract and a 5-year insulin drug substance arrangement.
+- *Why it is placed here:* The passages present 'Biotech - CDMO Services' as one of three explicitly named, separately described business verticals, with its own capex line, customers, contracts and site, so it is a reported segment rather than an incidental offering. It is not pure play or the main business because management states more than 90% of current-year revenue comes from the steroid-hormone API business and CDMO revenue is only just beginning. *(confidence: high)*
+- *In its own words:* "Symbiotec, as you know, operates across these three complimentary and interlinked business verticals, right, this API and this fermentation CDMO and our complex injectables platform." — [Call, Sep 2026](../../../../ConferenceCalls/NiftyTotalMarket/SYMBIOTEC.pdf)
+- *In its own words:* "In Biotech - CDMO Services, engagement is widening steadily . New customers are exploring manufacturing programmes across our capabilities, and existing conversations are progressing favourably ." — [Presentation, 2026-09, page 9](../../../../InvestorPresentations/NiftyTotalMarket/SYMBIOTEC/2026-09_presentation.txt)
+- *In its own words:* "Insulin Drug Substance (already entered a five years take -or-pay arrangement) Classic fermentation -based APIs Alternate proteins (already entered a ten - year take -or-pay contract" — [Presentation, 2026-09, page 19](../../../../InvestorPresentations/NiftyTotalMarket/SYMBIOTEC/2026-09_presentation.txt)
+
+**Bajaj Healthcare Limited (BAJAJHCARE)** — Bajaj Healthcare sells contract development and manufacturing to other pharma companies: a definitive CDMO agreement with UK/EU customers for development and exclusive supply of 30 APIs, plus formulation CDMO where it develops products and hands them to marketing partners (e.g. Cenobamate tablets through eight Indian partners) and nutraceutical raw material for an innovator.
+
+- *Listing:* NSE — outside the NiftyTotalMarket constituents; brought into the stores as a lead
+- *Size of this business:* Not stated as a revenue share; disclosed items are a 30-API CDMO agreement with UK/EU customers (earlier 15 APIs), commercial CDMO supplies cited as supporting 68.4% YoY API export growth, and Cenobamate CDMO launch of about INR 10–12 crore in FY27.
+- *Why it is placed here:* The company lists CDMO as one of its three named business verticals alongside APIs/Intermediates and Finished Dosage Formulations, and reports it separately with its own contracts, DMF/CEP filings and dedicated capacity. It is clearly a seller of development and manufacturing for other companies' products, but APIs and formulations remain the bulk of revenue, so it is a core segment rather than a pure play. *(confidence: high)*
+- *In its own words:* "Business Verticals Active Pharmaceutical Ingredients (APIs) & Intermediates Finished Dosage Formulation (FDFs)CDMO" — [Presentation, 2025-12, page 10](../../../../InvestorPresentations/NiftyTotalMarket/BAJAJHCARE/2025-12_presentation.txt)
+- *In its own words:* "The Company has entered into a definitive CDMO agreement with esteemed UK/EU based customers for the supply of 30 Active Pharmaceutical Ingredient (APIs) ▪BHL will undertake the development and supply of these molecules, which will be exclusively manufactured for its clientele" — [Presentation, 2025-12, page 12](../../../../InvestorPresentations/NiftyTotalMarket/BAJAJHCARE/2025-12_presentation.txt)
+- *In its own words:* "It's called a CDMO business. It's a CDMO where we do our development, we give it to the like we gave Cenobamate to the eight partners." — [Call, Oct 2026](../../../../ConferenceCalls/NiftyTotalMarket/BAJAJHCARE.pdf)
 
 **Jubilant Ingrevia Ltd. (JUBLINGREA)** — Custom development and manufacturing of intermediates and specialty molecules made to innovator customers' own patented processes in dedicated GMP and non-GMP plants, serving pharmaceutical, agrochemical, personal care and semiconductor innovators. Includes a large multi-year agro innovator CDMO contract described as one of India's largest.
 
@@ -579,14 +663,6 @@
 - *In its own words:* "remaining around 25% comes from our CMO business and the re maining would be APIs. This is a broad breakup of percentage-wise revenues of overall Gufi c" — [Call, Jun 2025](../../../../ConferenceCalls/NiftyTotalMarket/GUFICBIO.pdf)
 - *In its own words:* "Filed with US authorities on behalf of a client to trigger inspection; Gufic participates as a pure -play CDMO partner" — [Presentation, 2026-08, page 5](../../../../InvestorPresentations/NiftyTotalMarket/GUFICBIO/2026-08_presentation.txt)
 
-**Morepen Laboratories Limited (MOREPENLAB)** — Morepen provides contract development and manufacturing services to global pharmaceutical innovators — drug substances (APIs/intermediates) and finished drug products made to customer order, plus analytical research support — under multi-year programmes.
-
-- *Size of this business:* CDMO revenue of Rs. 58 Cr in Q1 FY27, Rs. 253 Cr in Q2 FY27 and Rs. 311 Cr in H1 FY27; CDMO crossed 52% of API + CDMO revenue in Q2; multi-year mandate of ~Rs. 825 Cr (USD 91 million) from one leading global pharma company.
-- *Why it is placed here:* The passages show Morepen selling development and manufacturing capacity to other companies' products, with CDMO reported as a distinct line with its own quarterly revenue, capacity and customer pipeline. It is not yet most of the company — API base business and the medical devices franchise (Rs. 596.98 Cr FY26) are reported alongside it — so it is a named core segment rather than a pure play. *(confidence: high)*
-- *In its own words:* "Morepen is positioned to provide CDMO services for drug substances and finished drug products, while also offering analytical research suppor t through both short-term engagements and long-duration collaborations." — [Annual Report 2026, page 13](../../../../AnnualReports/NiftyTotalMarket/MOREPENLAB/Annual_Report_2026.txt)
-- *In its own words:* "Q1, CDMO revenue was INR58 crores ; Q2, it moved to INR253 crores , and H1, in first 6 months, the CDMO revenue reached to INR311 crores ." — [Call, Nov 2026](../../../../ConferenceCalls/NiftyTotalMarket/MOREPENLAB.pdf)
-- *In its own words:* "the Company secured a multi-year Contract Development and Manufacturing Organization (CDMO) mandate valued at approximately `825 Crore (USD 91 million) from a leading global pharmaceutical company" — [Annual Report 2026, page 5](../../../../AnnualReports/NiftyTotalMarket/MOREPENLAB/Annual_Report_2026.txt)
-
 **Chemplast Sanmar Limited (CHEMPLASTS)** — Chemplast Sanmar runs a Custom Manufacturing Chemicals Division (CMCD/CMC) that develops and manufactures exclusive, specialised molecules to order for global agrochemical and life-science innovators, out of multi-purpose production blocks at Mettur/Berigai. It is one of its four named speciality chemicals businesses alongside Paste PVC, refrigerant gases and fumed silica.
 
 - *Size of this business:* Capacity 4,500 mtpa across MPB Phases 1-3; cumulative revenue potential of INR15-17 billion with peak revenue potential of INR7 billion; addressable market USD 2 billion; H1 FY25 Speciality Chemicals revenue INR654 crore (up 49%) driven partly by custom manufacturing — a minority of group revenue, which is dominated by Suspension/Paste PVC
@@ -601,15 +677,6 @@
 - *Why it is placed here:* Management repeatedly names CMO/CDMO as its own segment and strategy, with a board-approved dedicated Ambernath CDMO facility and one contract already commercialised, so the company genuinely sells contract manufacturing to other pharma companies. It is not the main business — prime APIs still drive revenue and the CDMO pipeline is largely under discussion — so it is a separately described segment rather than a pure play. *(confidence: high)*
 - *In its own words:* "This is a key milestone for our CDMO segment. We will capitalize this site in Q4 FY26 , reflecting the completion of commissioning and readiness of the sustained commercial operations." — [Call, Feb 2026](../../../../ConferenceCalls/NiftyTotalMarket/SUPRIYA.pdf)
 - *In its own words:* "So in the existing opportunity, what we have in the CMO /CDMO space, which have already commercialized, it is only one, which is the DSM opportunity." — [Call, Nov 2025](../../../../ConferenceCalls/NiftyTotalMarket/SUPRIYA.pdf)
-
-**Bharat Parenterals Limited (BPLPHARMA)** — Through subsidiaries (Innoxel Lifesciences, and the planned Varenyam Bio biologics unit) the group sells CDMO/CMO services — development and sterile manufacturing of complex injectables, liposomal and long-acting injectables, prefilled syringes and oral liquids — to large generic and innovator pharma clients for US/EU markets.
-
-- *Listing:* NSE — outside the NiftyTotalMarket constituents; brought into the stores as a lead
-- *Size of this business:* Reported as a separate segment: 'Contract Development and Manufacturing Operations' revenue of 7,230.87 out of total 34,543.13 (c.21% of group revenue); 48 projects under CDMO and CMO across 18-19 clients; Innoxel FY27 out-licensing revenue guidance ₹70-90 Cr.
-- *Why it is placed here:* Contract Development and Manufacturing Operations is a distinct reported segment in the annual report and the CDMO business is housed in named subsidiaries (Innoxel, Varenyam Bio) described separately in the investor presentation. It is not the majority of revenue — the anchor standalone business is export-led own FDF manufacturing and trading — so it is a core segment rather than pure play. *(confidence: high)*
-- *In its own words:* "Contract Development and Manufacturing Operaons Parculars Manufacturing Trading of Contract Total of Pharma Pharma Development and products products Manufacturing Operaons Revenue from operaons 21,096.57 6,215.69 7,230.87 34,543.13" — [Annual Report 2026, page 170](../../../../AnnualReports/NiftyTotalMarket/BPLPHARMA/Annual_Report_2026.txt)
-- *In its own words:* "Business model —(1) own products out -licensed to global front -end partners (milestone + transfer price + profit -share); (2) CDMO / CMO services for large generic & innovator pharma" — [Presentation, 2026-08, page 18](../../../../InvestorPresentations/NiftyTotalMarket/BPLPHARMA/2026-08_presentation.txt)
-- *In its own words:* "We are we are currently working on 48 different projects under both CDMO and CMO banner across 18 to 19 different clients." — [Call, Nov 2026](../../../../ConferenceCalls/NiftyTotalMarket/BPLPHARMA.pdf)
 
 **NEOGEN CHEMICALS LTD. (NEOGEN)** — Custom synthesis and contract manufacturing (described by management as its CSM/CRAMS/CDMO and advanced intermediates vertical) of multi-stage, higher-value molecules and intermediates made to specific customers' specifications, including intermediates supplied to an innovator's APIs, plus agrochemical, flavours-and-fragrance and industrial custom synthesis.
 
@@ -627,30 +694,6 @@
 - *In its own words:* "we remain focused on expanding our API , formulation and CDMO business, delivering high quality products, maintaining global standards and s ecuring regulatory approvals." — [Call, Aug 2025](../../../../ConferenceCalls/NiftyTotalMarket/CONCORDBIO.pdf)
 - *In its own words:* "our CDMO business continues to progress well and represents a significant long -term growth driver, with a large addressable opportunity" — [Call, Nov 2025](../../../../ConferenceCalls/NiftyTotalMarket/CONCORDBIO.pdf)
 
-**Sakar Healthcare Limited (SAKAR)** — Sakar Healthcare sells contract development and manufacturing (CDMO/CMO) services — oncology and non-oncology injectables, lyophilised vials, oral solids, cephalosporins and branded formulations manufactured for leading multinational and domestic pharma companies, plus loan-licence conversion/packaging, technology transfer, scale-up and EU-CTD dossier support.
-
-- *Size of this business:* Reported as one of three named verticals; FY25 business-vertical contribution split across CDMO/CMO, Own Brand Export and Loan Licensing is 3.39% / 41.14% / 55.48% (passage 34), with domestic CMO at about INR35 crores last year and management guiding to double it; 33 technology-transfer projects underway across four partners.
-- *Why it is placed here:* The company repeatedly describes 'CDMO / CMO Services' as one of three separately reported verticals in its diversified model, providing contract development and manufacturing to other pharma companies' brands, and reports its revenue contribution separately. It is a major named business line rather than the whole company, since own-brand exports and loan licensing are reported alongside it. *(confidence: high)*
-- *In its own words:* "Sakar Healthcare provides Contract Development and Manufacturing (CDMO/CMO) services to leading multinational and dstic pharmaceutical companies" — [Presentation, 2026-11, page 14](../../../../InvestorPresentations/NiftyTotalMarket/SAKAR/2026-11_presentation.txt)
-- *In its own words:* "Our strategic business model comprises three strategic verticals ; CDMO -CMO services, own brand export, out -licensing and contract development with technology transfer" — [Call, Nov 2025](../../../../ConferenceCalls/NiftyTotalMarket/SAKAR.pdf)
-- *In its own words:* "Roughly it was INR35 crores last year domestic CMO and this year we are going to double that number." — [Call, Aug 2026](../../../../ConferenceCalls/NiftyTotalMarket/SAKAR.pdf)
-
-**Beta Drugs Limited (BETA)** — Beta Drugs manufactures oncology formulations — including injectables and lyophilized products, backed by in-house API and NDDS capability — on a contract basis for other Indian pharma brands, which it reports as its CMO/CDMO business with 50+ partner companies.
-
-- *Size of this business:* CDMO was INR 149 Crs of FY26 revenue (vs Branded 140 Cr, Exports 71 Cr, Others 25 Cr), roughly 39% of sales; H1 FY27 CMO grew 21% to INR 95 Crs from INR 79 Crs, with 50+ partner companies.
-- *Why it is placed here:* The company explicitly sells contract manufacturing of its partners' oncology products and reports CDMO/CMO as a distinct reported vertical alongside branded, exports and API, with its own revenue figure and growth rate. At ~INR 149 Crs of ~INR 385 Crs FY26 revenue it is the largest single line but not most of the business, so it is a core segment rather than pure play. *(confidence: high)*
-- *In its own words:* "CDMO business expected to grow at sustainable 5 -7% CAGR" — [Presentation, 2026-05, page 6](../../../../InvestorPresentations/NiftyTotalMarket/BETA/2026-05_presentation.txt)
-- *In its own words:* "CMO: Most trusted CMO partner in India catering to marquee customers Trusted PartnersWe value our CDMO partners Growth StrategyLargest Oncology CMO" — [Presentation, 2026-05, page 14](../../../../InvestorPresentations/NiftyTotalMarket/BETA/2026-05_presentation.txt)
-- *In its own words:* "Strong Growth in CMO aided by Established supplier to leading Indian pharma companies" — [Presentation, 2026-10, page 18](../../../../InvestorPresentations/NiftyTotalMarket/BETA/2026-10_presentation.txt)
-
-**Symbiotec Pharmalab Limited (SYMBIOTEC)** — Fermentation-based biotech CDMO/CMO services — development and contract manufacturing of insulin drug substance, fermentation-based APIs and alternate proteins/bio-based polymers for innovator customers under take-or-pay arrangements — plus complex injectable (dual-chamber vial) manufacturing agreements for other companies' products.
-
-- *Size of this business:* A new vertical with revenue yet to start: over 90% of FY27 revenue is estimated to come from the API business; CDMO services capex is Rs 471-584 crs of Rs 1,666 crs total gross capex, with small biotech CDMO revenues expected in Q4.
-- *Why it is placed here:* The passages describe 'Biotech - CDMO Services' as one of three named, separately reported business verticals, with its own site (Ujjain), capex line, customers and signed take-or-pay agreements, so the company genuinely sells contract development and manufacturing. It is not a pure play because management states more than 90% of current-year revenue still comes from its own API business and CDMO revenue has barely commenced. *(confidence: high)*
-- *In its own words:* "Symbiotec, as you know, operates across these three complimentary and interlinked business verticals, right, this API and this fermentation CDMO and our complex injectables platform." — [Call, Sep 2026](../../../../ConferenceCalls/NiftyTotalMarket/SYMBIOTEC.pdf)
-- *In its own words:* "Insulin Drug Substance (already entered a five years take -or-pay arrangement) Classic fermentation -based APIs Alternate proteins (already entered a ten - year take -or-pay contract with a United States company" — [Presentation, 2026-09, page 19](../../../../InvestorPresentations/NiftyTotalMarket/SYMBIOTEC/2026-09_presentation.txt)
-- *In its own words:* "On Biotech CDMO Services business, we have multiple customers onboarded to utilize our capacities." — [Call, Sep 2026](../../../../ConferenceCalls/NiftyTotalMarket/SYMBIOTEC.pdf)
-
 **Aurobindo Pharma Ltd. (AUROPHARMA)** — Aurobindo sells biologics contract manufacturing through TheraNym Biologics, its dedicated biologics CMO anchored by a long-term partnership with MSD, and is building a CRDMO platform (Apitoria plus acquired custom-synthesis/medicinal-chemistry labs); it also acquired Lannett's CDMO business for development and manufacturing of controlled substances in the US.
 
 - *Size of this business:* Not stated as revenue; TheraNym CapEx is about USD 120-130 million over the last seven quarters and was still pre-commercial, and the acquired A1 Biochem CRO business had turnover of INR 1,024.42 Mn in FY2025-26, against group revenue from operations of ₹33,653 crore
@@ -659,21 +702,13 @@
 - *In its own words:* "TheraNym represents Aurobindo's strategic foray into biologics contract manufacturing, as sponsors increasingly outsource complex biologics manufacturing to meet global demand." — [Presentation, 2026-08, page 20](../../../../InvestorPresentations/NiftyTotalMarket/AUROPHARMA/2026-08_presentation.txt)
 - *In its own words:* "Entered into a definitive agreement to acquire Lannett CDMO, engaged in development and manufacturing of controlled substances, including ADHD products, in the US" — [Annual Report 2026, page 5](../../../../AnnualReports/NiftyTotalMarket/AUROPHARMA/Annual_Report_2026.txt)
 
-**SMS Pharmaceuticals Limited (SMSPHARMA)** — Alongside its own API portfolio, SMS Pharmaceuticals sells contract research and manufacturing services (CRAMS/CMO/CDMO) to multinational pharma companies — custom API process development and commercial-scale manufacture for partners such as Mylan, Laurus, Pharmathen and Lupin — and is building dedicated CDMO/peptide platforms (SMS coLab, SMS Peptides) plus a greenfield CDMO site.
+**IOL Chemicals and Pharmaceuticals Limited (IOLCP)** — IOLCP has built a dedicated 1,500 million tablets per annum EU/Hungary-GMP certified formulations CDMO facility to make finished tablets to order for pharmaceutical customers (mainly anchor customers in Europe), converting its own APIs such as ibuprofen and paracetamol into bulk/finished dosage for those clients. It also has a dedicated specialty chemical tolling facility manufacturing under a long-term arrangement for a leading global chemical company.
 
-- *Size of this business:* Not stated separately; passages only note "increased traction in CMO business" within total revenue of ₹783 Cr in FY25 and a ₹250–280 Cr capex partly for new products and CMO/CDMO, with meaningful commercial contribution from the new CDMO/peptide platforms expected from FY2028-29.
-- *Why it is placed here:* CRAMS/CDMO is presented as a distinct, separately described business line with its own installed capacity and named customers, and is repeatedly reported as a driver alongside the core API portfolio, including dedicated subsidiaries and a greenfield CDMO site. It is clearly not the majority of revenue — APIs remain the main business — so it sits as a named core segment rather than pure play. *(confidence: high)*
-- *In its own words:* "CRAMS Business ▪Engaged in providing quality alternative manufacturing destination to multinationals for their contract research and manufacturing needs . ▪Installed Capacity : 1951 KL ▪Top Customers : Mylan, Laurus, Pharmathen & Lupin" — [Presentation, 2024-06, page 6](../../../../InvestorPresentations/NiftyTotalMarket/SMSPHARMA/2024-06_presentation.txt)
-- *In its own words:* "CDMO and value-added services Beyond APIs, we partner with global pharmaceutical companies through Contract Development and Manufacturing Organisation (CDMO) arrangements." — [Annual Report 2025, page 8](../../../../AnnualReports/NiftyTotalMarket/SMSPHARMA/Annual_Report_2025.txt)
-- *In its own words:* "We have also set up SMS coLab Private Limited, a wholly owned subsidiary which will serve as a dedicated CDMO platform for APIs and peptides." — [Call, Nov 2026](../../../../ConferenceCalls/NiftyTotalMarket/SMSPHARMA.pdf)
-
-**Sanjivani Paranteral Ltd. (531569)** — Sanjivani manufactures other companies' branded injectables and oral solid dosages under contract — holding the regulatory approvals (DCGI and other countries) for those third-party brands — mainly for the Indian domestic market, for clients such as Macleods and Gland Pharma, plus oral/nutraceutical CDMO work.
-
-- *Listing:* BSE only — outside the NiftyTotalMarket constituents; brought into the stores as a lead
-- *Size of this business:* Around 10-11% of the total revenue mix of the base business (Aug 2024 call); described repeatedly as a 'very small portion' of revenue with 'nominal revenue', against exports of own formulations at 78.5%-93.1% of revenue; order book guided for ~20% CDMO growth.
-- *Why it is placed here:* CDMO is a separately named and reported line — it appears as a listed 'CDMO Key Clients' section in every investor presentation and annual report and in the 'Business At A Glance' facts as 'Contract manufacturing for injectables & orals', with its own order book and growth guidance. It is not the main business, since most revenue is export sales of the company's own formulations, so it is a core segment rather than pure play. *(confidence: high)*
-- *In its own words:* "CDMO : Contract manufacturing for injectables & orals" — [Presentation, 2026-11, page 6](../../../../InvestorPresentations/NiftyTotalMarket/531569/2026-11_presentation.txt)
-- *In its own words:* "Regarding the CDMO business, it is not an area of focus for us, currently it contributes around 10% to 11% in the total revenue mix of the base business." — [Call, Aug 2024](../../../../ConferenceCalls/NiftyTotalMarket/531569.pdf)
+- *Size of this business:* Not yet revenue-generating: ₹110 Cr invested in the CDMO plant within a ₹495 Cr three-project programme, commercialisation expected FY27 (Q3 FY27), with development underway with two-three customers; no revenue share stated.
+- *Why it is placed here:* Management names CDMO as one of its three businesses alongside chemicals and API, with a separately reported project, dedicated plant, capex figure, GMP certification and customer pipeline, so it is a named business line rather than an incidental activity. It is placed at core segment rather than pure play because the company's revenue today comes from its own APIs (global ibuprofen leadership) and chemicals, with CDMO sales only expected from FY27. *(confidence: high)*
+- *In its own words:* "we have three business, chemicals, API, and CDMO, this is again the forward integration for our API. So, generally CDMO commands better than API." — [Call, Nov 2026](../../../../ConferenceCalls/NiftyTotalMarket/IOLCP.pdf)
+- *In its own words:* "we have established a new CDMO facility with a capacity of approximately 1,500 million tablets per annum or equivalent volume of Direct Compressible Grade . This marks our entry into CDMO formulations segment" — [Call, Sep 2026](../../../../ConferenceCalls/NiftyTotalMarket/IOLCP.pdf)
+- *In its own words:* "Ibuprofen, paracetamol, any type of API, which are in our current portfolio, we can make tablets for that." — [Call, Nov 2026](../../../../ConferenceCalls/NiftyTotalMarket/IOLCP.pdf)
 
 **Lupin Ltd. (LUPIN)** — Through its wholly owned subsidiary Lupin Manufacturing Solutions (LMS), Lupin sells contract development and manufacturing (CDMO/CRDMO) services to innovator and generic pharma customers — drug substances, complex chemistry, high-potency APIs, drug product, ADCs and peptides, alongside its API business.
 
@@ -682,40 +717,6 @@
 - *In its own words:* "Lupin Manufacturing Solutions Limited, a wholly owned subsidiary of Lupin Limited, is a leading manufacturer of Active Pharmaceutical Ingredients (APIs) and a global Contract Development and Manufacturing Organization (CDMO)" — [Filing, 2026-03-19 — Press Release](https://nsearchives.nseindia.com/corporate/Lupin2_19032026081037_SE_LetterwithPressRelease_19032026.pdf)
 - *In its own words:* "And the last of the adjacencies, Lupin Manufacturing Solutions, our CDMO business. We have a full Global team, all the structures in place." — [Call, May 2025](../../../../ConferenceCalls/NiftyTotalMarket/LUPIN.pdf)
 - *In its own words:* "This partnership strengthens LMS as a leading CDMO supplier of peptide materials for both innovator and generic markets" — [Filing, 2025-12-12 — Press Release](https://nsearchives.nseindia.com/corporate/Lupin2_12122025114300_SE_LetterwithPressRelease_12122025.pdf)
-
-**Gujarat Themis Biosyn Limited (GUJTHEM)** — Through its acquired Japanese subsidiary MicroBioPharm Japan, the company sells contract development and manufacturing services — fermentation-based APIs and intermediates (plus a little formulation) made to order for other pharmaceutical companies, spanning discovery, clinical development and commercial manufacturing, alongside GTBL's own fermentation-based API/intermediate business.
-
-- *Size of this business:* MBJ's FY26 revenue was JPY 9.5 Bn (INR 561.82 Crs) and '60% of their business is currently CDMO'; MBJ serves the top 6 global pharma customers for 20+ years with 40% of revenues from outside Japan.
-- *Why it is placed here:* The passages describe CDMO as a separately reported and described business — MBJ is a named subsidiary 'engaged in the research, development and manufacturing of APIs, intermediates and contract development and manufacturing (CDMO) services', with 60% of its revenue from CDMO and its own 'end-to-end CDMO platform' slides. It is not yet pure play because GTBL's legacy base is its own fermentation API/intermediate manufacturing and management repeatedly frames full CDMO status as a transition/aspiration ('growing CDMO capability'). *(confidence: medium)*
-- *In its own words:* "So MicroBiopharm is 100% API CDMO. There is very little formulation, probably about 4% or 5% formulation, which is there and APIs, which are predominantly made by fermentation. And 60% of their business is currently CDMO." — [Call, Aug 2026](../../../../ConferenceCalls/NiftyTotalMarket/GUJTHEM.pdf)
-- *In its own words:* "is a Japan based pharmaceutical Company engaged in the research, development and manufacturing of APIs, intermediates and contract development and manufacturing (CDMO) services." — [Annual Report 2026, page 6](../../../../AnnualReports/NiftyTotalMarket/GUJTHEM/Annual_Report_2026.txt)
-- *In its own words:* "Rare domestic CDMO player capable of providing services from discovery, development to commercial manufacturing" — [Presentation, 2026-11, page 8](../../../../InvestorPresentations/NiftyTotalMarket/GUJTHEM/2026-11_presentation.txt)
-
-**Kopran Limited (KOPRAN)** — Kopran provides contract development and manufacturing to other pharmaceutical companies — CMO and CDMO projects for oral solid dosage forms/formulations for regulated markets (UK, Canada, US), plus API custom synthesis and development under development-and-manufacturing agreements with international drug companies.
-
-- *Listing:* NSE — outside the NiftyTotalMarket constituents; brought into the stores as a lead
-- *Size of this business:* Less than 5% of revenue (Feb 2024 and May 2024 calls); management targets 50%+ of business from CMO/CDMO within two years; CMO projects for 15 dosage forms and CDMO projects for 11 dosage forms completed or near completion, plus 8 CMO and 10 CDMO dosage forms under development.
-- *Why it is placed here:* The company repeatedly describes a distinct "CDMO and CMO business" that it reports on separately — with its own project counts, long-term contracts with international pharmaceutical companies, and a stated revenue share and growth target — so it is a named business line rather than an incidental activity. It is not a pure play or core-majority business because formulations/generic exports and APIs still dominate revenue, with CDMO/CMO at under 5% at last disclosure. *(confidence: high)*
-- *In its own words:* "We have been engaged in various CMO projects for 15 dosage forms and CDMO projects for 11 dosage forms, which are either completed or near completion and focused for the regulated markets." — [Call, Feb 2025](../../../../ConferenceCalls/NiftyTotalMarket/KOPRAN.pdf)
-- *In its own words:* "The Company is strategically strengthening its CDMO and CMO business to enhance its presence in regulated markets. It has entered into development and manufacturing agreements with several international pharmaceutical companies." — [Annual Report 2026, page 28](../../../../AnnualReports/NiftyTotalMarket/KOPRAN/Annual_Report_2026.txt)
-- *In its own words:* "So, how much the pie of the revenue comes from CDMO? Surendra Somani : Less than 5%." — [Call, Feb 2024](../../../../ConferenceCalls/NiftyTotalMarket/KOPRAN.pdf)
-
-**Bajaj Healthcare Limited (BAJAJHCARE)** — Bajaj Healthcare develops and manufactures APIs, intermediates and finished dosage formulations exclusively for third-party clients under CDMO agreements — including a definitive contract with UK/EU customers for 30 APIs — plus CDMO formulation/nutraceutical supply for partners' brands.
-
-- *Listing:* NSE — outside the NiftyTotalMarket constituents; brought into the stores as a lead
-- *Size of this business:* Not stated as a revenue share; a 30-API CDMO agreement with UK/EU customers, commercial CDMO supplies cited behind 68.4% YoY API export growth, and a nutraceutical CDMO launch worth about INR10–12 crore this year.
-- *Why it is placed here:* CDMO is listed as one of the company's three named business verticals alongside APIs/Intermediates and FDFs, with its own slide, contracts and validation-batch supplies, so it is reported separately rather than incidentally. It is not the majority of revenue — the core remains its own APIs, intermediates and formulations — so it sits as a core segment rather than pure play. *(confidence: high)*
-- *In its own words:* "Business Verticals Active Pharmaceutical Ingredients (APIs) & Intermediates Finished Dosage Formulation (FDFs)CDMO" — [Presentation, 2025-12, page 10](../../../../InvestorPresentations/NiftyTotalMarket/BAJAJHCARE/2025-12_presentation.txt)
-- *In its own words:* "The Company has entered into a definitive CDMO agreement with esteemed UK/EU based customers for the supply of 30 Active Pharmaceutical Ingredient (APIs) ▪BHL will undertake the development and supply of these molecules, which will be exclusively manufactured for its clientele" — [Presentation, 2025-12, page 12](../../../../InvestorPresentations/NiftyTotalMarket/BAJAJHCARE/2025-12_presentation.txt)
-- *In its own words:* "our API export business delivered standout growth of 68.4% YoY, supported by growing demand in regulated markets and the ramp -up of commercial CDMO supplies" — [Presentation, 2025-07, page 2](../../../../InvestorPresentations/NiftyTotalMarket/BAJAJHCARE/2025-07_presentation.txt)
-
-**IOL Chemicals and Pharmaceuticals Limited (IOLCP)** — IOLCP has built a dedicated pharmaceutical formulations CDMO facility (1,500 mn tablets/DC-grade per annum) to make finished dosage forms — tablets of ibuprofen, paracetamol and other APIs from its portfolio — to order for customers, mainly anchor customers in Europe. It is also setting up a dedicated plant to toll-manufacture a specialty chemical for a leading global chemical company under a long-term contract.
-
-- *Size of this business:* Not yet commercialised: ₹110 Cr investment for the 1,500 mn tablet CDMO facility within ₹495 Cr of planned projects, commercialisation expected FY27, development underway with two-three customers; no revenue share stated.
-- *Why it is placed here:* Management names CDMO as one of its three businesses alongside chemicals and API, reports it as a separate strategic project with its own capex, capacity, GMP certification and customer pipeline, and discusses its expected margins — so it is a named line, not an incidental activity. It is not a pure play or mere peripheral touch because the facility is installed and dedicated to making other companies' branded products, but commercial operations begin only in FY27, so it does not yet carry revenue. *(confidence: high)*
-- *In its own words:* "we have established a new CDMO facility with a capacity of approximately 1,500 million tablets per annum or equivalent volume of Direct Compressible Grade . This marks our entry into CDMO formulations segment" — [Call, Sep 2026](../../../../ConferenceCalls/NiftyTotalMarket/IOLCP.pdf)
-- *In its own words:* "we have three business, chemicals, API, and CDMO, this is again the forward integration for our API. So, generally CDMO commands better than API." — [Call, Nov 2026](../../../../ConferenceCalls/NiftyTotalMarket/IOLCP.pdf)
-- *In its own words:* "Ibuprofen, paracetamol, any type of API, which are in our current portfolio, we can make tablets for that." — [Call, Nov 2026](../../../../ConferenceCalls/NiftyTotalMarket/IOLCP.pdf)
 
 **Tube Investments of India Ltd. (TIINDIA)** — Through its subsidiary 3xper Innoventure, the company sells contract development and manufacturing services to pharmaceutical customers — a lab doing development work for customers plus a commercial drug manufacturing plant at Naidupet, Andhra Pradesh, entering commercial production.
 
@@ -750,6 +751,15 @@
 - *In its own words:* "Revenue share 90%10% Outlicensing and Supply CDMO Regulatory Approvals : EU GMP, ANVISA (Brazil), INVIMA (Colombia), etc., prove quality for tough markets." — [Presentation, 2026-02, page 10](../../../../InvestorPresentations/NiftyTotalMarket/KPL/2026-02_presentation.txt)
 - *In its own words:* "These are basically a CDMO model-based U.S. FDA filing of the cephalosporin product and a two beta-lactam product, initially starting with one molecule from each side." — [Call, Nov 2026](../../../../ConferenceCalls/NiftyTotalMarket/KPL.pdf)
 - *In its own words:* "Basically, sir, there are few CDMO models what we have already signed for Canadian market." — [Call, Nov 2026](../../../../ConferenceCalls/NiftyTotalMarket/KPL.pdf)
+
+**Lincoln Pharmaceuticals Limited (LINCOLN)** — Lincoln manufactures and develops pharmaceutical products on a contract (CMO/CDMO) basis for partner companies that market them, particularly for regulated markets such as Canada, the EU and Australia, using its own manufacturing licences and Health Canada-cleared production lines.
+
+- *Listing:* NSE — outside the NiftyTotalMarket constituents; brought into the stores as a lead
+- *Size of this business:* Roughly USD 4–5 million of revenue this year from CMO/CDMO projects (of which about USD 3–4 million from Canada), with about 23–25 products signed and 15–19 commercialised/processed; share of total sales not stated.
+- *Why it is placed here:* Management describes CMO/CDMO as a distinct, separately discussed business line with its own signed projects, regulated-market approvals and quantified revenue, alongside its own branded/generic sales. It is clearly sold to partner companies who market the products, but the passages show it as one named stream rather than the majority of revenue. *(confidence: high)*
+- *In its own words:* "CMO / CDMO and regulated markets (Canada, EU, Australia): Contract development and manufacturing for partners in strictly regulated markets — about 23–25 products signed, 15–17 already commercialised in Canada" — About the business (AnalystSkill)
+- *In its own words:* "It is through a CDMO and a CMO project, which is contributing to this year, somewhere around about $4 million, $5 million of business roughly." — [Call, Feb 2026](../../../../ConferenceCalls/NiftyTotalMarket/LINCOLN.pdf)
+- *In its own words:* "See, particularly CDMO, CMO model, we are the manufacturer." — [Call, Feb 2026](../../../../ConferenceCalls/NiftyTotalMarket/LINCOLN.pdf)
 
 **Rallis India Ltd. (RALLIS)** — Rallis sells custom synthesis and manufacturing (CSM/CRAMS) to innovator crop-science companies — making intermediates and formulations to order in its multipurpose plant (MPP), backed by a dedicated contract-business team and R&D group.
 
@@ -788,6 +798,15 @@
 - *In its own words:* "And another subsidiary that w e have is Pisgah, that subsidy we have created company we have created for CRAMS business in U.S. because we have very successful business operating from U.K." — [Call, Jun 2024](../../../../ConferenceCalls/NiftyTotalMarket/IPCALAB.pdf)
 - *In its own words:* "OcyonBio Puerto Rico is a state-of-the-art biomanufacturing platform and the Puerto Rico ’s first purpose-built biologies contract development and manufacturing organization (CDMO)." — [Filing, 2025-09-24 — Press Release](https://nsearchives.nseindia.in/corporate/IPCALAB_24092025170714_IpcaPressReleaseBSS.pdf)
 
+**Shivalik Rasayan Limited (SHIVALIK)** — Contract development and manufacturing services to other pharmaceutical innovators — developing and manufacturing complex molecules, APIs (including NCE-1 and non-infringing routes) and formulations for external customers in regulated markets, plus custom development of agrochemical/specialty molecules.
+
+- *Listing:* NSE — outside the NiftyTotalMarket constituents; brought into the stores as a lead
+- *Size of this business:* Not stated in revenue terms; passages cite 7 products under development for European markets under the CDMO model and the first NCE-1 project delivered in April 2026.
+- *Why it is placed here:* The annual reports describe CDMO as a separately named and reported platform of the company ('CDMO Platform', 'Formulations and CDMO Solutions'), with its own pipeline, NCE-1 development and a first commercial delivery to an external customer. It sits alongside the larger agrochemical and proprietary-API businesses rather than being the majority of revenue, so it is a named core segment rather than a pure play. *(confidence: high)*
+- *In its own words:* "CDMO Platform Strengthened CDMO capabilities through the development of NCE-1 molecules Commercial Execution Successfully deliv ered the first NCE-1 project in April 2026" — [Annual Report 2026, page 8](../../../../AnnualReports/NiftyTotalMarket/SHIVALIK/Annual_Report_2026.txt)
+- *In its own words:* "Building an Integrated CDMO Platform Our ability to develop, execute and manufacture differentiated molecules through non-infringing routes strengthens our proposition for customers operating in regulated markets." — [Annual Report 2026, page 11](../../../../AnnualReports/NiftyTotalMarket/SHIVALIK/Annual_Report_2026.txt)
+- *In its own words:* "7 high-potential products under development for European markets under the CDMO model" — [Annual Report 2025, page 11](../../../../AnnualReports/NiftyTotalMarket/SHIVALIK/Annual_Report_2025.txt)
+
 **Medicamen Biotech Limited (MEDICAMEQ)** — Contract development and manufacturing services to other pharmaceutical companies, notably complex oncology formulations and injectables from its US FDA-approved Haridwar oncology facility, plus CDO/CMO/CRAMS services alongside APIs and dosage forms.
 
 - *Listing:* NSE — outside the NiftyTotalMarket constituents; brought into the stores as a lead
@@ -814,15 +833,6 @@
 - *In its own words:* "CRAMS Contract manufacturing, dossier filing All solid or al dosage formsUK, Australia, EU clients CONTRACT RESEARCH AND MANUFACTURING SERVICES (CRAMS) Bafna Pharma manufactures specialty and complex generics and develops differentiated dosage forms under contract research and manufacturing services (CRAMS) for the partner companies" — [Annual Report 2026, page 75](../../../../AnnualReports/NiftyTotalMarket/BAFNAPH/Annual_Report_2026.txt)
 - *In its own words:* "we have built an impeccable lineage and strong client relations as a Contract Manufacturing Organization (CMO) for leading pharmaceutical world-class players. We also have the right capabilities to manufacture high potent molecule(s)." — [Annual Report 2025, page 5](../../../../AnnualReports/NiftyTotalMarket/BAFNAPH/Annual_Report_2025.txt)
 - *In its own words:* "CRAMS & Specialty Contract research, dossier filings, custom solid oral formulationsSolid Orals UK, Australia, EU partners" — [Annual Report 2026, page 18](../../../../AnnualReports/NiftyTotalMarket/BAFNAPH/Annual_Report_2026.txt)
-
-**India Pesticides Limited (IPL)** — Alongside its own agrochemical technicals and formulations, IPL sells custom synthesis and contract manufacturing of active ingredients and intermediates, and runs a named CRDMO/CDMO initiative that takes international innovators' research compounds to commercial scale.
-
-- *Listing:* NSE — outside the NiftyTotalMarket constituents; brought into the stores as a lead
-- *Size of this business:* not stated — only that CDMO projects are underway with customers in Japan and the U.S.A. and that CDMO scale-up is one internal milestone toward the promoters' INR 3,000 crore 5-year vision
-- *Why it is placed here:* The passages show IPL genuinely selling contract development and manufacturing to crop-science and specialty-chemical innovators, and the activity is named and described separately as its 'CRDMO initiative' with its own annual-report section and strategic milestones. It is not the majority of revenue — the core remains its own product portfolio — so it is a named line rather than a pure play. *(confidence: high)*
-- *In its own words:* "The Company also offers Custom Synthesis and Contract Manufacturing services for various active ingredients and intermediates." — [Annual Report 2026, page 72](../../../../AnnualReports/NiftyTotalMarket/IPL/Annual_Report_2026.txt)
-- *In its own words:* "We continue to invest in our Contract Research, Development, and Manufacturing Organisation (CRDMO) initiative. Through this model, IPL is partnering with international firms to help scale their research compounds to commercial levels." — [Annual Report 2025, page 15](../../../../AnnualReports/NiftyTotalMarket/IPL/Annual_Report_2025.txt)
-- *In its own words:* "On the CDMO front, we have projects underway with customers from Japan, U.S.A." — [Call, Feb 2026](../../../../ConferenceCalls/NiftyTotalMarket/IPL.pdf)
 
 **SRF Ltd. (SRF)** — Custom synthesis and custom manufacturing of molecules to order for global innovator customers — mainly agrochemical/crop-protection intermediates and, increasingly, pharmaceutical intermediates — backed by its own R&D and patent portfolio.
 
@@ -924,9 +934,25 @@
 - *Why it is placed here:* The annual report's business performance discussion names 'contract manufacturing products' as one of the company's two reported product groups alongside PG & derivatives, and ties its demand to customers' final APIs, showing the company sells this manufacturing to others. It is described as a distinct product line rather than an incidental activity, but no revenue figure or share is given in the passages. *(confidence: medium)*
 - *In its own words:* "the Company faced demand shrinkage in PG & derivatives and contract manufacturing products, primarily due to lower demand for the final APls and the impact of cheaper Chinese" — [Annual Report 2026, page 65](../../../../AnnualReports/NiftyTotalMarket/DSFCL/Annual_Report_2026.txt)
 
-### Part of a broader offering (19)
+**Venus Remedies Limited (VENUSREM)** — Venus Remedies manufactures injectable/pharmaceutical formulations on contract for other pharmaceutical companies under ongoing contract manufacturing agreements with Cipla, Zydus Life Sciences, Intas, Ajanta Pharma and Lupin.
+
+- *Size of this business:* not stated (two new contract manufacturing agreements added in FY25; company-level EBITDA of ₹84.49 crore is not attributed to this vertical)
+- *Why it is placed here:* The annual report reports Contract Manufacturing as a separately described segment/vertical of the Institutional Marketing Division, naming the innovator/generic clients it manufactures for and noting target achievement and two new agreements in FY25. It is clearly a named, reported business line rather than the company's main business, which remains its own injectable formulations. *(confidence: high)*
+- *In its own words:* "CONTRACT MANUFACTURING During the year, the Institutional Marketing Division achieved a significant milestone by successfully meeting its ambitious target in the Contract Manufacturing segment." — [Annual Report 2025, page 29](../../../../AnnualReports/NiftyTotalMarket/VENUSREM/Annual_Report_2025.txt)
+- *In its own words:* "Venus Remedies nurtured ongoing contract manufacturing agreements with reputed pharmaceutical companies, including Cipla Ltd, Zydus Life Sciences Ltd, Intas Pharmaceuticals Ltd, Ajanta Pharma Ltd, and Lupin Ltd." — [Annual Report 2025, page 29](../../../../AnnualReports/NiftyTotalMarket/VENUSREM/Annual_Report_2025.txt)
+- *In its own words:* "further expanded its contract manufacturing business by entering into two new agreements during FY25, enhancing its client base and revenue streams in this vertical." — [Annual Report 2025, page 29](../../../../AnnualReports/NiftyTotalMarket/VENUSREM/Annual_Report_2025.txt)
+
+### Part of a broader offering (21)
 
 *Sold as one part of a broader offering.*
+
+**Gujarat Themis Biosyn Limited (GUJTHEM)** — Fermentation-based contract development and manufacturing: GTBL is moving from selling its own Rifa-based fermentation intermediates/APIs into offering CDMO services (precision fermentation, peptides, plasmids, bio-conversion, immunosuppressant and oncology APIs), largely through its MicroBiopharm Japan acquisition, which supplies APIs and intermediates on contract to other pharmaceutical companies.
+
+- *Size of this business:* Not stated for GTBL standalone — its own revenue today is Rifa-S intermediates at roughly INR40 crores a quarter; the acquired MBJ has FY26 revenue of JPY 9.5 bn (INR 561.82 crs) of which about 60% is CDMO.
+- *Why it is placed here:* The passages show management repeatedly describing a 'growing CDMO capability' and an explicit transition to a 'fermentation-based CDMO', with the acquired Japanese business selling contract development and manufacturing (about 60% of its revenue) to other pharma companies. But GTBL's own revenue today is still its intermediates sold to API makers and the CDMO work is not yet a separately reported segment of GTBL, so it is a genuine but not-yet-named part of a broader offering. *(confidence: medium)*
+- *In its own words:* "So MicroBiopharm is 100% API CDMO. There is very little formulation, probably about 4% or 5% formulation, which is there and APIs, which are predominantly made by fermentation. And 60% of their business is currently CDMO." — [Call, Aug 2026](../../../../ConferenceCalls/NiftyTotalMarket/GUJTHEM.pdf)
+- *In its own words:* "these initiatives position GTBL as an innovation -led pharmaceutical company with a growing CDMO capability, a wide therapy area and a strong foundation for sustainable long term growth." — [Call, Aug 2026](../../../../ConferenceCalls/NiftyTotalMarket/GUJTHEM.pdf)
+- *In its own words:* "is a Japan based pharmaceutical Company engaged in the research, development and manufacturing of APIs, intermediates and contract development and manufacturing (CDMO) services." — [Annual Report 2026, page 6](../../../../AnnualReports/NiftyTotalMarket/GUJTHEM/Annual_Report_2026.txt)
 
 **Coromandel International Ltd. (COROMANDEL)** — Custom development and manufacturing of agrochemical/specialty molecules for innovator customers (CDMO/CRAMS) out of its crop protection and multi-purpose plant capacities, and through acquired subsidiary NACL, which has offered contract manufacturing to global crop-science players for over two decades.
 
@@ -944,6 +970,23 @@
 - *In its own words:* "Additionally, Vivimed offers contract manufacturing services to other prominent pharmaceutical firms." — [Annual Report 2025, page 18](../../../../AnnualReports/NiftyTotalMarket/VIVIMEDLAB/Annual_Report_2025.txt)
 - *In its own words:* "the Company, through its custom synthesis business, supports innovator pharma companies for their patented products business right from gram scale requirements for clinical trials to launch as well as late life cycle management" — [Annual Report 2025, page 89](../../../../AnnualReports/NiftyTotalMarket/VIVIMEDLAB/Annual_Report_2025.txt)
 - *In its own words:* "Today, it focuses exclusively on formulations, delivering high-quality products to its customers. Additionally, Vivimed offers contract manufacturing services to leading pharmaceutical companies." — [Annual Report 2024, page 25](../../../../AnnualReports/NiftyTotalMarket/VIVIMEDLAB/Annual_Report_2024.txt)
+
+**RPG Life Sciences Limited (RPGLIFE)** — Contract development and manufacturing of formulations for other pharmaceutical companies, sold alongside its own exported finished medicines within the international formulations business; it completed a first CDMO project for a UK customer and has been awarded three further products to develop.
+
+- *Size of this business:* Not stated separately; the completed UK CDMO project is expected to add about INR 8 crores from FY29, and CDMO work sits inside international formulations revenue of INR 36.7 crores in Q2 and INR 71.7 crores in H1.
+- *Why it is placed here:* The passages show the company actively selling development and manufacturing services to an external customer — a first CDMO project completed on time, three more products awarded, and growing inquiries — so it is a genuine seller, not a buyer or user. But CDMO is reported inside the broader international formulations business rather than as a separate named segment, and its disclosed contribution (~INR 8 crores from FY29) is small relative to that line. *(confidence: high)*
+- *In its own words:* "We also completed our first CDMO project on time, which is expected to add about INR 8 crores from FY29 in the U.K., and CDMO inquiries will continue to grow for us." — [Call, Oct 2026](../../../../ConferenceCalls/NiftyTotalMarket/RPGLIFE.pdf)
+- *In its own words:* "International formulations: Exports of finished medicines to over 50 countries plus contract development and manufacturing (CDMO) work for other companies" — About the business (AnalystSkill)
+- *In its own words:* "Our CDMO projects, we completed in time. So we are getting another 3 products to develop for them." — [Call, Oct 2026](../../../../ConferenceCalls/NiftyTotalMarket/RPGLIFE.pdf)
+
+**India Pesticides Limited (IPL)** — Custom synthesis and contract manufacturing of agrochemical active ingredients and intermediates for third parties, plus a named CRDMO initiative under which it helps international innovators scale research-stage compounds to commercial manufacture.
+
+- *Listing:* NSE — outside the NiftyTotalMarket constituents; brought into the stores as a lead
+- *Size of this business:* Not stated — as of FY25 the CRDMO initiative was still at feasibility stage with no revenue attributed to it; by Feb 2026 CDMO projects were underway with customers in Japan and the USA, with no figures given.
+- *Why it is placed here:* The company's own annual report states it offers custom synthesis and contract manufacturing of active ingredients and intermediates to customer requirements, and management confirms live CDMO projects with Japanese and US customers, so it genuinely sells in the category. But its main business remains its own technicals and formulations, and the CRDMO effort carries no reported revenue or separate segment disclosure, so it is one part of a broader offering rather than a core segment. *(confidence: high)*
+- *In its own words:* "The Company also offers Custom Synthesis and Contract Manufacturing services for various active ingredients and intermediates." — [Annual Report 2026, page 72](../../../../AnnualReports/NiftyTotalMarket/IPL/Annual_Report_2026.txt)
+- *In its own words:* "On the CDMO front, we have projects underway with customers from Japan, U.S.A." — [Call, Feb 2026](../../../../ConferenceCalls/NiftyTotalMarket/IPL.pdf)
+- *In its own words:* "Through this model, IPL is partnering with international firms to help scale their research compounds to commercial levels." — [Annual Report 2025, page 15](../../../../AnnualReports/NiftyTotalMarket/IPL/Annual_Report_2025.txt)
 
 **Krebs Biochemicals and Industries Limited (KREBSBIO)** — Loan licence and contract manufacturing services, including conversion of materials on job work basis, provided in the ordinary course of business — notably to promoter company Ipca Laboratories Limited.
 
@@ -971,23 +1014,6 @@
 - *In its own words:* "Contract manufacturing must be around 8% to 10% of our revenue and in terms of percentage it may further reduce, because SteriPort will expand." — [Call, May 2026](../../../../ConferenceCalls/NiftyTotalMarket/AMANTA.pdf)
 - *In its own words:* "we are not the classic CMO or CDMO, although we do develop some products and license out. For example, ophthalmic portfolio, we are developing the products" — [Call, Nov 2026](../../../../ConferenceCalls/NiftyTotalMarket/AMANTA.pdf)
 - *In its own words:* "opportunity for Amanta to deepen existing contract manufacturing relationships and pursue new pa" — [Annual Report 2026, page 21](../../../../AnnualReports/NiftyTotalMarket/AMANTA/Annual_Report_2026.txt)
-
-**RPG Life Sciences Limited (RPGLIFE)** — Contract development and manufacturing services for other companies' products, having completed its first CDMO project (for a UK-based customer) and taken on three further products to develop for that client, alongside its own formulations and API business.
-
-- *Size of this business:* Expected to add about INR 8 crores of revenue from FY29 in the U.K.; no current revenue share stated.
-- *Why it is placed here:* The passages show the company delivering paid development/manufacturing work for an external customer, with more products awarded and growing inquiries, and CDMO named as a strategic investment area alongside R&D. But it is still a small, early-stage addition (~INR 8 crore from FY29) rather than a separately reported segment or the bulk of revenue, so it sits as one part of a broader formulations and API offering. *(confidence: high)*
-- *In its own words:* "We also completed our first CDMO project on time, which is expected to add about INR 8 crores from FY29 in the U.K., and CDMO inquiries will continue to grow for us." — [Call, Oct 2026](../../../../ConferenceCalls/NiftyTotalMarket/RPGLIFE.pdf)
-- *In its own words:* "Our CDMO projects, we completed in time. So we are getting another 3 products to develop for them." — [Call, Oct 2026](../../../../ConferenceCalls/NiftyTotalMarket/RPGLIFE.pdf)
-- *In its own words:* "Continuous investment in R&D and CDMO to drive new launches and specialty expansion" — [Presentation, 2026-05, page 10](../../../../InvestorPresentations/NiftyTotalMarket/RPGLIFE/2026-05_presentation.txt)
-
-**Lincoln Pharmaceuticals Limited (LINCOLN)** — Lincoln manufactures pharmaceutical products under CMO/CDMO arrangements for partner companies that hold the marketing rights, using its own manufacturing licences and approvals — chiefly for regulated markets such as Canada.
-
-- *Listing:* NSE — outside the NiftyTotalMarket constituents; brought into the stores as a lead
-- *Size of this business:* Management says the CDMO/CMO projects contribute roughly $4 million–$5 million of business this year (of which Canada is about $3 million–$4 million), with 18–19 projects processed and around 24–25 CDMO projects expected to be commercialized; no percentage of total revenue given.
-- *Why it is placed here:* Management states directly that under the CDMO/CMO model Lincoln is the manufacturer for other companies' marketed products, with signed regulated-market contracts and a quantified revenue contribution. It sits alongside the company's own branded business rather than being reported as a separate named segment, and the stated dollar contribution is a modest slice, so it is an offering rather than a core segment or pure play. *(confidence: high)*
-- *In its own words:* "See, particularly CDMO, CMO model, we are the manufacturer." — [Call, Feb 2026](../../../../ConferenceCalls/NiftyTotalMarket/LINCOLN.pdf)
-- *In its own words:* "It is through a CDMO and a CMO project, which is contributing to this year, somewhere around about $4 million, $5 million of business roughly." — [Call, Feb 2026](../../../../ConferenceCalls/NiftyTotalMarket/LINCOLN.pdf)
-- *In its own words:* "So probably around 24, 25 CDMO projects will be commercialized. So that's where we get the regulated market approval" — [Call, Feb 2026](../../../../ConferenceCalls/NiftyTotalMarket/LINCOLN.pdf)
 
 **Aarti Drugs Ltd. (AARTIDRUGS)** — Aarti Drugs does some contract manufacturing for other companies — a domestic CMO business in pharma that it is deliberately shrinking, plus specialty-chemical products made to order (described by management as CDMO/CMO work) using its chlorosulfonation chemistry. Its main business remains its own APIs and formulations.
 
@@ -1047,6 +1073,14 @@
 - *In its own words:* "The pharmaceutical, agrochemical, performance, and custom synthesis industries are our main clients." — [Annual Report 2025, page 49](../../../../AnnualReports/NiftyTotalMarket/PAUSHAKLTD/Annual_Report_2025.txt)
 - *In its own words:* "Our major customers are industries engaged in pharmaceuticals, agrochemicals, performance and custom synthesis." — [Annual Report 2024, page 45](../../../../AnnualReports/NiftyTotalMarket/PAUSHAKLTD/Annual_Report_2024.txt)
 
+**Zenlabs Ethica Limited (530697)** — Pharmaceutical contract manufacturing of formulations — the company describes itself as one of India's top 10 pharmaceutical contract manufacturing companies, backed by group contract-manufacturing infrastructure under WHO-GMP compliance, alongside developing, marketing and exporting its own branded drug range.
+
+- *Listing:* BSE only — outside the NiftyTotalMarket constituents; brought into the stores as a lead
+- *Size of this business:* not stated
+- *Why it is placed here:* The annual report's own 'About' description positions Zenlabs Ethica as a pharmaceutical contract manufacturing company with WHO-GMP contract manufacturing infrastructure, which is selling-side language rather than a description of buying or governing it. However, the same passages say it develops, markets and exports its own branded drug portfolio and give no separately reported contract-manufacturing segment or revenue figure, so it reads as one part of a broader offering rather than a named line or pure play. *(confidence: medium)*
+- *In its own words:* "ZENLABS ETHICA LIMITED is one of the top 10 pharmaceutical contract manufacturing companies in India that develops, markets and exports a wide range of branded drugs" — [Annual Report 2024, page 2](../../../../AnnualReports/NiftyTotalMarket/530697/Annual_Report_2024.txt)
+- *In its own words:* "A part of the Preet Remedies Group, the company benefits from a robust contract manufacturing infrastructure." — [Annual Report 2026, page 2](../../../../AnnualReports/NiftyTotalMarket/530697/Annual_Report_2026.txt)
+
 **Denis Chem Lab Ltd (537536)** — Contract manufacturing of sterile injectables — filling/manufacturing injectable products for other pharmaceutical companies' brands alongside its own portfolio and institutional supply business.
 
 - *Listing:* BSE only — outside the NiftyTotalMarket constituents; brought into the stores as a lead
@@ -1085,14 +1119,6 @@
 - *In its own words:* "It makes money mainly by manufacturing in its own 11-12 plants across India, the UK and Ireland and selling through local sales operations, plus contract manufacturing and licensing/milestone deals." — About the business (AnalystSkill)
 - *In its own words:* "And in addition to a contract manufacturing, there is a joint venture component in the agreement , where there is a profit share of 51:49 in favor of Wockhardt." — [Call, Feb 2023](../../../../ConferenceCalls/NiftyTotalMarket/WOCKPHARMA.pdf)
 
-### Named from general knowledge — no document on file to confirm (1)
-
-**Encube Ethicals Limited (ENCUBE)** — Topicals-focused CDMO manufacturing creams, ointments, gels and other semi-solids for global pharma and consumer-health customers
-
-- *Listing:* NSE — outside the NiftyTotalMarket constituents; brought into the stores as a lead
-- *Size of this business:* not stated
-- *Why it is placed here:* No call, presentation, annual report or business description of this company is on file; the reading model names it from its own knowledge. *(confidence: high)*
-
 ## 3. The members side by side
 
 ### 3.1 The combined rating and its four pillars (AnalystSkill)
@@ -1115,14 +1141,14 @@
 | 12 | COROMANDEL | 69 | Strong | 75 | 67 | 64 | 60 | numbers + calls |
 | 13 | GRANULES | 69 | Strong | 64 | 71 | 80 | 62 | numbers + calls |
 | 14 | ACUTAAS | 68 | Strong | 73 | 48 | 68 | 100 | numbers + calls |
-| 15 | ENCUBE | 68 | Strong | 61 | 40 | 100 | 100 | numbers only — no calls on file |
-| 16 | NEULANDLAB | 68 | Strong | 71 | 56 | 64 | 94 | numbers + calls |
-| 17 | NAVINFLUOR | 67 | Strong | 76 | 56 | 54 | 90 | numbers + calls |
-| 18 | SAILIFE | 67 | Strong | 69 | 48 | 72 | 100 | numbers + calls |
-| 19 | SENORES | 65 | Strong | 61 | 41 | 84 | 100 | numbers + calls |
-| 20 | WOCKPHARMA | 65 | Strong | 70 | 53 | 80 | 47 | numbers + calls |
-| 21 | SUMICHEM | 64 | Decent | 69 | 78 | 58 | 17 | numbers + calls |
-| 22 | ALIVUS | 63 | Decent | 68 | 34 | 88 | 62 | numbers + calls |
+| 15 | NEULANDLAB | 68 | Strong | 71 | 56 | 64 | 94 | numbers + calls |
+| 16 | NAVINFLUOR | 67 | Strong | 76 | 56 | 54 | 90 | numbers + calls |
+| 17 | SAILIFE | 67 | Strong | 69 | 48 | 72 | 100 | numbers + calls |
+| 18 | SENORES | 65 | Strong | 61 | 41 | 84 | 100 | numbers + calls |
+| 19 | WOCKPHARMA | 65 | Strong | 70 | 53 | 80 | 47 | numbers + calls |
+| 20 | SUMICHEM | 64 | Decent | 69 | 78 | 58 | 17 | numbers + calls |
+| 21 | ALIVUS | 63 | Decent | 68 | 34 | 88 | 62 | numbers + calls |
+| 22 | FREDUN | 63 | Decent | 63 | 30 | 84 | 100 | numbers + calls |
 | 23 | AKUMS | 62 | Decent | 64 | 48 | 72 | 66 | numbers + calls |
 | 24 | AMANTA | 62 | Decent | 72 | 33 | 82 | 56 | numbers + calls |
 | 25 | ANTHEM | 62 | Decent | 68 | 56 | 60 | 62 | numbers + calls |
@@ -1151,66 +1177,69 @@
 | 48 | SAKAR | 54 | Decent | 59 | 34 | 52 | 94 | numbers + calls |
 | 49 | GUJTHEM | 53 | Decent | 62 | 31 | 76 | 25 | numbers + calls |
 | 50 | JUBLPHARMA | 53 | Decent | 70 | 33 | 58 | 30 | numbers + calls |
-| 51 | 531569 | 52 | Decent | 50 | — | 52 | 58 | numbers + calls |
-| 52 | BLUEJET | 52 | Decent | 70 | 26 | 68 | 17 | numbers + calls |
-| 53 | KPL | 51 | Decent | 53 | 26 | 56 | 100 | numbers + calls |
-| 54 | ANURAS | 50 | Decent | 53 | 29 | 58 | 72 | numbers + calls |
-| 55 | DIVISLAB | 50 | Decent | 62 | 41 | 42 | 46 | numbers + calls |
-| 56 | IOLCP | 50 | Decent | 62 | 10 | 74 | 56 | numbers + calls |
-| 57 | JUBLINGREA | 50 | Decent | 57 | 33 | 56 | 58 | numbers + calls |
-| 58 | SRF | 50 | Decent | 71 | 21 | 48 | 52 | numbers + calls |
-| 59 | BPLPHARMA | 49 | Mixed | 68 | 33 | 38 | 40 | numbers + calls |
-| 60 | DRREDDY | 49 | Mixed | 55 | 44 | 58 | 19 | numbers + calls |
-| 61 | MAKERSL | 49 | Mixed | 43 | 13 | 92 | 70 | numbers only — no calls on file |
-| 62 | PPLPHARMA | 49 | Mixed | 64 | 10 | 74 | 33 | numbers + calls |
-| 63 | SOTAC | 49 | Mixed | 43 | 13 | 92 | 71 | numbers only — no calls on file |
-| 64 | SYNGENE | 49 | Mixed | 61 | 36 | 64 | 5 | numbers + calls |
-| 65 | SMSPHARMA | 47 | Mixed | 62 | 26 | 40 | 61 | numbers + calls |
-| 66 | FERMENTA | 46 | Mixed | 46 | 19 | 76 | 50 | numbers only — no calls on file |
-| 67 | ADVENZYMES | 45 | Mixed | 55 | 33 | 46 | 34 | numbers + calls |
-| 68 | BIOCON | 45 | Mixed | 47 | 41 | 46 | 44 | numbers + calls |
-| 69 | GLAND | 45 | Mixed | 53 | 33 | 44 | 47 | numbers + calls |
-| 70 | INFLUX | 45 | Mixed | 58 | 8 | 64 | — | numbers + calls |
-| 71 | MANGALAM | 45 | Mixed | 28 | — | 96 | 0 | numbers only — no calls on file |
-| 72 | BAJAJHCARE | 44 | Mixed | 59 | 18 | 58 | 18 | numbers + calls |
-| 73 | SGRL | 44 | Mixed | 57 | 33 | 44 | 25 | numbers + calls |
-| 74 | 524790 | 43 | Mixed | 52 | 10 | 60 | 56 | numbers only — no calls on file |
-| 75 | AARTIPHARM | 43 | Mixed | 59 | 27 | 48 | 12 | numbers + calls |
-| 76 | AARTIIND | 42 | Mixed | 59 | 25 | 40 | 23 | numbers + calls |
-| 77 | AUROPHARMA | 42 | Mixed | 54 | 33 | 32 | 42 | numbers + calls |
-| 78 | BHAGCHEM | 42 | Mixed | 50 | 10 | 72 | 28 | numbers only — no calls on file |
-| 79 | KREBSBIO | 42 | Mixed | 36 | 6 | 92 | 48 | numbers only — no calls on file |
-| 80 | 540686 | 41 | Mixed | 49 | 10 | 76 | 17 | numbers only — no calls on file |
-| 81 | MOREPENLAB | 41 | Mixed | 57 | 18 | 44 | 29 | numbers + calls |
-| 82 | TIINDIA | 39 | Mixed | 61 | 10 | 26 | 58 | numbers + calls |
-| 83 | TRANSPEK | 39 | Mixed | 61 | 10 | 44 | 12 | numbers + calls |
-| 84 | INDSWFTLAB | 38 | Mixed | 55 | 0 | 54 | 36 | numbers + calls |
-| 85 | IPL | 38 | Mixed | 48 | 18 | 46 | 31 | numbers + calls |
-| 86 | AARTIDRUGS | 37 | Mixed | 43 | 25 | 48 | 19 | numbers + calls |
-| 87 | NACLIND | 37 | Mixed | 44 | 0 | 72 | 28 | numbers only — no calls on file |
-| 88 | BROOKS | 36 | Mixed | 31 | 0 | 96 | 20 | numbers only — no calls on file |
-| 89 | EXCELINDUS | 36 | Mixed | 55 | 10 | 40 | 19 | numbers + calls |
-| 90 | MEDICAMEQ | 36 | Mixed | 47 | 0 | 64 | 25 | numbers only — no calls on file |
-| 91 | RALLIS | 36 | Mixed | 49 | 25 | 42 | 4 | numbers + calls |
-| 92 | LXCHEM | 35 | Mixed | 56 | 10 | 40 | 6 | numbers + calls |
-| 93 | NEOGEN | 35 | Mixed | 55 | 26 | 8 | 44 | numbers + calls |
-| 94 | COHANCE | 34 | Weak | 47 | 33 | 24 | 8 | numbers + calls |
-| 95 | DCAL | 34 | Weak | 44 | 10 | 42 | 44 | numbers + calls |
-| 96 | PUNJABCHEM | 34 | Weak | 52 | 10 | 24 | 44 | numbers + calls |
-| 97 | 540694 | 33 | Weak | — | 0 | 80 | 17 | numbers only — no calls on file |
-| 98 | HIKAL | 33 | Weak | 49 | 10 | 46 | 0 | numbers + calls |
-| 99 | INDOCO | 33 | Weak | 53 | 10 | 32 | 14 | numbers + calls |
-| 100 | UNICHEMLAB | 33 | Weak | 36 | 3 | 68 | 28 | numbers only — no calls on file |
-| 101 | 532039 | 32 | Weak | 23 | 3 | 96 | 0 | numbers only — no calls on file |
-| 102 | BAFNAPH | 32 | Weak | 36 | 0 | 60 | 42 | numbers only — no calls on file |
-| 103 | NECLIFE | 32 | Weak | — | 10 | 72 | 0 | numbers only — no calls on file |
-| 104 | ASTEC | 30 | Weak | 22 | 10 | 64 | 42 | numbers only — no calls on file |
-| 105 | VIVIMEDLAB | 30 | Weak | 20 | 10 | 68 | 36 | numbers only — no calls on file |
-| 106 | KOPRAN | 28 | Weak | 55 | 0 | 24 | 6 | numbers + calls |
-| 107 | CHEMPLASTS | 27 | Weak | 49 | 10 | 20 | 4 | numbers + calls |
-| 108 | SOLARA | 24 | Weak | 38 | 18 | 0 | 39 | numbers + calls |
+| 51 | VENUSREM | 53 | Decent | 56 | 13 | 84 | 83 | numbers only — no calls on file |
+| 52 | 531569 | 52 | Decent | 50 | — | 52 | 58 | numbers + calls |
+| 53 | BLUEJET | 52 | Decent | 70 | 26 | 68 | 17 | numbers + calls |
+| 54 | KPL | 51 | Decent | 53 | 26 | 56 | 100 | numbers + calls |
+| 55 | ANURAS | 50 | Decent | 53 | 29 | 58 | 72 | numbers + calls |
+| 56 | DIVISLAB | 50 | Decent | 62 | 41 | 42 | 46 | numbers + calls |
+| 57 | IOLCP | 50 | Decent | 62 | 10 | 74 | 56 | numbers + calls |
+| 58 | JUBLINGREA | 50 | Decent | 57 | 33 | 56 | 58 | numbers + calls |
+| 59 | SRF | 50 | Decent | 71 | 21 | 48 | 52 | numbers + calls |
+| 60 | BPLPHARMA | 49 | Mixed | 68 | 33 | 38 | 40 | numbers + calls |
+| 61 | DRREDDY | 49 | Mixed | 55 | 44 | 58 | 19 | numbers + calls |
+| 62 | MAKERSL | 49 | Mixed | 43 | 13 | 92 | 70 | numbers only — no calls on file |
+| 63 | PPLPHARMA | 49 | Mixed | 64 | 10 | 74 | 33 | numbers + calls |
+| 64 | SOTAC | 49 | Mixed | 43 | 13 | 92 | 71 | numbers only — no calls on file |
+| 65 | SYNGENE | 49 | Mixed | 61 | 36 | 64 | 5 | numbers + calls |
+| 66 | SMSPHARMA | 47 | Mixed | 62 | 26 | 40 | 61 | numbers + calls |
+| 67 | FERMENTA | 46 | Mixed | 46 | 19 | 76 | 50 | numbers only — no calls on file |
+| 68 | ADVENZYMES | 45 | Mixed | 55 | 33 | 46 | 34 | numbers + calls |
+| 69 | BIOCON | 45 | Mixed | 47 | 41 | 46 | 44 | numbers + calls |
+| 70 | GLAND | 45 | Mixed | 53 | 33 | 44 | 47 | numbers + calls |
+| 71 | INFLUX | 45 | Mixed | 58 | 8 | 64 | — | numbers + calls |
+| 72 | MANGALAM | 45 | Mixed | 28 | — | 96 | 0 | numbers only — no calls on file |
+| 73 | 530697 | 44 | Mixed | 60 | 0 | 84 | 12 | numbers only — no calls on file |
+| 74 | BAJAJHCARE | 44 | Mixed | 59 | 18 | 58 | 18 | numbers + calls |
+| 75 | SGRL | 44 | Mixed | 57 | 33 | 44 | 25 | numbers + calls |
+| 76 | 524790 | 43 | Mixed | 52 | 10 | 60 | 56 | numbers only — no calls on file |
+| 77 | AARTIPHARM | 43 | Mixed | 59 | 27 | 48 | 12 | numbers + calls |
+| 78 | AARTIIND | 42 | Mixed | 59 | 25 | 40 | 23 | numbers + calls |
+| 79 | AUROPHARMA | 42 | Mixed | 54 | 33 | 32 | 42 | numbers + calls |
+| 80 | BHAGCHEM | 42 | Mixed | 50 | 10 | 72 | 28 | numbers only — no calls on file |
+| 81 | KREBSBIO | 42 | Mixed | 36 | 6 | 92 | 48 | numbers only — no calls on file |
+| 82 | 540686 | 41 | Mixed | 49 | 10 | 76 | 17 | numbers only — no calls on file |
+| 83 | MOREPENLAB | 41 | Mixed | 57 | 18 | 44 | 29 | numbers + calls |
+| 84 | TIINDIA | 39 | Mixed | 61 | 10 | 26 | 58 | numbers + calls |
+| 85 | TRANSPEK | 39 | Mixed | 61 | 10 | 44 | 12 | numbers + calls |
+| 86 | INDSWFTLAB | 38 | Mixed | 55 | 0 | 54 | 36 | numbers + calls |
+| 87 | IPL | 38 | Mixed | 48 | 18 | 46 | 31 | numbers + calls |
+| 88 | AARTIDRUGS | 37 | Mixed | 43 | 25 | 48 | 19 | numbers + calls |
+| 89 | NACLIND | 37 | Mixed | 44 | 0 | 72 | 28 | numbers only — no calls on file |
+| 90 | BROOKS | 36 | Mixed | 31 | 0 | 96 | 20 | numbers only — no calls on file |
+| 91 | EXCELINDUS | 36 | Mixed | 55 | 10 | 40 | 19 | numbers + calls |
+| 92 | MEDICAMEQ | 36 | Mixed | 47 | 0 | 64 | 25 | numbers only — no calls on file |
+| 93 | RALLIS | 36 | Mixed | 49 | 25 | 42 | 4 | numbers + calls |
+| 94 | LXCHEM | 35 | Mixed | 56 | 10 | 40 | 6 | numbers + calls |
+| 95 | NEOGEN | 35 | Mixed | 55 | 26 | 8 | 44 | numbers + calls |
+| 96 | COHANCE | 34 | Weak | 47 | 33 | 24 | 8 | numbers + calls |
+| 97 | DCAL | 34 | Weak | 44 | 10 | 42 | 44 | numbers + calls |
+| 98 | PUNJABCHEM | 34 | Weak | 52 | 10 | 24 | 44 | numbers + calls |
+| 99 | SHIVALIK | 34 | Weak | 31 | 19 | 60 | 30 | numbers only — no calls on file |
+| 100 | 540694 | 33 | Weak | — | 0 | 80 | 17 | numbers only — no calls on file |
+| 101 | HIKAL | 33 | Weak | 49 | 10 | 46 | 0 | numbers + calls |
+| 102 | INDOCO | 33 | Weak | 53 | 10 | 32 | 14 | numbers + calls |
+| 103 | UNICHEMLAB | 33 | Weak | 36 | 3 | 68 | 28 | numbers only — no calls on file |
+| 104 | 532039 | 32 | Weak | 23 | 3 | 96 | 0 | numbers only — no calls on file |
+| 105 | BAFNAPH | 32 | Weak | 36 | 0 | 60 | 42 | numbers only — no calls on file |
+| 106 | NECLIFE | 32 | Weak | — | 10 | 72 | 0 | numbers only — no calls on file |
+| 107 | ASTEC | 30 | Weak | 22 | 10 | 64 | 42 | numbers only — no calls on file |
+| 108 | VIVIMEDLAB | 30 | Weak | 20 | 10 | 68 | 36 | numbers only — no calls on file |
+| 109 | KOPRAN | 28 | Weak | 55 | 0 | 24 | 6 | numbers + calls |
+| 110 | CHEMPLASTS | 27 | Weak | 49 | 10 | 20 | 4 | numbers + calls |
+| 111 | SOLARA | 24 | Weak | 38 | 18 | 0 | 39 | numbers + calls |
 
-*Across the 108 rated members: highest 83, median 50, lowest 24.*
+*Across the 111 rated members: highest 83, median 50, lowest 24.*
 
 ### 3.2 Then against now (ComparisonSkill: full history against the last one year)
 
@@ -1230,7 +1259,6 @@
 | COROMANDEL | 69 | 59 | -10 | declined | -4 | -16 | -12 | -10 |
 | GRANULES | 69 | 65 | -4 | declined | +3 | -12 | -16 | +13 |
 | ACUTAAS | 68 | 69 | +1 | held steady | -4 | +3 | +8 | +0 |
-| ENCUBE | 68 | 71 | +3 | improved | +8 | +0 | +0 | +0 |
 | NEULANDLAB | 68 | 67 | -1 | held steady | +0 | +3 | +0 | -19 |
 | NAVINFLUOR | 67 | 69 | +2 | held steady | -7 | +8 | +6 | +10 |
 | SAILIFE | 67 | 65 | -2 | held steady | +1 | -9 | +0 | +0 |
@@ -1238,6 +1266,7 @@
 | WOCKPHARMA | 65 | 56 | -9 | declined | -8 | -12 | -20 | +15 |
 | SUMICHEM | 64 | 67 | +3 | improved | +2 | -15 | +22 | +16 |
 | ALIVUS | 63 | 57 | -6 | declined | -1 | -5 | -16 | +0 |
+| FREDUN | 63 | 56 | -7 | declined | -5 | -15 | -4 | +0 |
 | AKUMS | 62 | 57 | -5 | declined | +1 | +0 | -12 | -28 |
 | AMANTA | 62 | 64 | +2 | held steady | -3 | +1 | +6 | +19 |
 | ANTHEM | 62 | 63 | +1 | held steady | -1 | -2 | +0 | +13 |
@@ -1266,6 +1295,7 @@
 | SAKAR | 54 | 59 | +5 | improved | +5 | -5 | +16 | +6 |
 | GUJTHEM | 53 | 44 | -9 | declined | -2 | -15 | -20 | +0 |
 | JUBLPHARMA | 53 | 53 | +0 | held steady | +0 | -4 | +2 | +3 |
+| VENUSREM | 53 | 57 | +4 | improved | +0 | +6 | +0 | +17 |
 | 531569 | 52 | 57 | +5 | improved | +0 | — | +36 | -41 |
 | BLUEJET | 52 | 48 | -4 | declined | +1 | -15 | -4 | +0 |
 | KPL | 51 | 56 | +5 | improved | +2 | +3 | +16 | +0 |
@@ -1287,6 +1317,7 @@
 | GLAND | 45 | 59 | +14 | improved | +12 | +3 | +22 | +36 |
 | INFLUX | 45 | 50 | +5 | improved | +1 | +0 | +20 | — |
 | MANGALAM | 45 | 41 | -4 | declined | -7 | — | +0 | +0 |
+| 530697 | 44 | 45 | +1 | held steady | +0 | +0 | +8 | -12 |
 | BAJAJHCARE | 44 | 52 | +8 | improved | +2 | +8 | +22 | +7 |
 | SGRL | 44 | 42 | -2 | held steady | +3 | +3 | -12 | -13 |
 | 524790 | 43 | 43 | +0 | held steady | +0 | +0 | +0 | +6 |
@@ -1312,6 +1343,7 @@
 | COHANCE | 34 | 43 | +9 | improved | +4 | +0 | +24 | +17 |
 | DCAL | 34 | 51 | +17 | improved | +14 | +3 | +38 | +14 |
 | PUNJABCHEM | 34 | 41 | +7 | improved | +4 | +0 | +12 | +31 |
+| SHIVALIK | 34 | 40 | +6 | improved | +13 | +3 | +0 | -5 |
 | 540694 | 33 | 39 | +6 | improved | — | +0 | +0 | +33 |
 | HIKAL | 33 | 36 | +3 | improved | -1 | +11 | +2 | +0 |
 | INDOCO | 33 | 56 | +23 | improved | +2 | +31 | +48 | +28 |
@@ -1325,7 +1357,7 @@
 | CHEMPLASTS | 27 | 31 | +4 | improved | +2 | +0 | +12 | +4 |
 | SOLARA | 24 | 34 | +10 | improved | +12 | +11 | +16 | -14 |
 
-*Improved over the last year: COHANCE, ANTHEM, DCAL, PUNJABCHEM, ACCPL, INFLUX, 532039, SOTAC, AARTIPHARM, LAURUSLABS, SHILPAMED, VIYASH, ACUTAAS, AETHER, BIOCON, GLAND, GODREJAGRO, NAVINFLUOR, PPLPHARMA, SYNGENE, HIKAL, INDSWFTLAB, SENORES, SOLARA, JUBLINGREA, DIVISLAB, GUFICBIO, CHEMPLASTS, SUPRIYA, BPLPHARMA, NEOGEN, CONCORDBIO, SAKAR, SYMBIOTEC, AUROPHARMA, SMSPHARMA, 531569, LUPIN, KOPRAN, BAJAJHCARE, TIINDIA, KPL, RALLIS, INDOCO, GLENMARK, IPCALAB, MEDICAMEQ, ASTEC, BAFNAPH, IPL, EXCELINDUS, BHAGCHEM, UNICHEMLAB, SUMICHEM, 540694, ADVENZYMES, MAKERSL, AMANTA, LINCOLN, AARTIDRUGS, FERMENTA, NACLIND, 540686, PAUSHAKLTD, 537536, ATUL, TRANSPEK, ENCUBE. Declined: ONESOURCE, NEULANDLAB, SAILIFE, ANURAS, AKUMS, INNOVACAP, PIIND, WINDLAS, BLUEJET, SAIPARENT, ERIS, ALKEM, DRREDDY, GRANULES, ALIVUS, SGRL, MOREPENLAB, BETA, GUJTHEM, ZYDUSLIFE, 533315, TORNTPHARM, SRF, BROOKS, CIPLA, EMCURE, COROMANDEL, VIVIMEDLAB, KREBSBIO, RPGLIFE, MANGALAM, LXCHEM, WOCKPHARMA. The last four columns are each pillar's move in points.*
+*Improved over the last year: COHANCE, DCAL, PUNJABCHEM, ANTHEM, ACCPL, INFLUX, 532039, SOTAC, AARTIPHARM, LAURUSLABS, SHILPAMED, VIYASH, HIKAL, INDSWFTLAB, SENORES, SOLARA, BPLPHARMA, SMSPHARMA, 531569, ACUTAAS, AETHER, BIOCON, GLAND, GODREJAGRO, NAVINFLUOR, PPLPHARMA, SYNGENE, KOPRAN, SAKAR, SYMBIOTEC, BAJAJHCARE, JUBLINGREA, DIVISLAB, GUFICBIO, CHEMPLASTS, SUPRIYA, NEOGEN, CONCORDBIO, AUROPHARMA, LUPIN, TIINDIA, KPL, LINCOLN, RALLIS, INDOCO, GLENMARK, IPCALAB, SHIVALIK, MEDICAMEQ, ASTEC, BAFNAPH, EXCELINDUS, BHAGCHEM, UNICHEMLAB, SUMICHEM, 540694, ADVENZYMES, VENUSREM, IPL, MAKERSL, AMANTA, AARTIDRUGS, FERMENTA, NACLIND, 540686, PAUSHAKLTD, 530697, 537536, ATUL, TRANSPEK. Declined: ONESOURCE, INNOVACAP, WINDLAS, NEULANDLAB, SAILIFE, ANURAS, AKUMS, PIIND, BLUEJET, FREDUN, ERIS, SGRL, MOREPENLAB, SAIPARENT, ALKEM, BETA, DRREDDY, GRANULES, ALIVUS, ZYDUSLIFE, 533315, TORNTPHARM, SRF, BROOKS, CIPLA, EMCURE, GUJTHEM, COROMANDEL, VIVIMEDLAB, RPGLIFE, KREBSBIO, MANGALAM, LXCHEM, WOCKPHARMA. The last four columns are each pillar's move in points.*
 
 ### 3.3 The numbers
 
@@ -1345,7 +1377,6 @@
 | COROMANDEL | 61,175 | 32.8 | 31,480 | ▲ 31% vs the year before | 10 | 22 | -1 |
 | GRANULES | 20,435 | 31.4 | 5,366 | ▲ 20% vs the year before | 22 | 16 | 256 |
 | ACUTAAS | 25,420 | 65.8 | 1,339 | ▲ 33% vs the year before | 36 | 32 | 149 |
-| ENCUBE | — | — | 1,849 | ▲ 37% vs the year before | 36 | 30 | 274 |
 | NEULANDLAB | 24,432 | 67.7 | 2,023 | ▲ 37% vs the year before | 29 | 26 | 214 |
 | NAVINFLUOR | 38,826 | 59.9 | 3,314 | ▲ 41% vs the year before | 33 | 21 | 60 |
 | SAILIFE | 27,919 | 78.7 | 2,192 | ▲ 29% vs the year before | 29 | 20 | -24 |
@@ -1353,6 +1384,7 @@
 | WOCKPHARMA | 31,844 | 112.0 | 3,373 | ▲ 12% vs the year before | 19 | 8 | 168 |
 | SUMICHEM | 25,471 | 44.6 | 3,238 | ▲ 3% vs the year before | 21 | 22 | 163 |
 | ALIVUS | — | — | 1,885 | ▲ 23% vs the year before | 31 | — | — |
+| FREDUN | — | — | 635 | ▲ 40% vs the year before | 14 | — | 201 |
 | AKUMS | — | — | 4,359 | ▲ 6% vs the year before | 12 | 15 | 89 |
 | AMANTA | — | — | 288 | ▲ 5% vs the year before | 21 | 12 | 354 |
 | ANTHEM | 45,574 | 76.8 | 2,124 | ▲ 15% vs the year before | 39 | 30 | 124 |
@@ -1381,6 +1413,7 @@
 | SAKAR | 1,097 | 36.4 | 251 | ▲ 41% vs the year before | 27 | 12 | 127 |
 | GUJTHEM | 2,496 | 53.0 | — | — | — | — | — |
 | JUBLPHARMA | 14,897 | 34.1 | 8,280 | ▲ 14% vs the year before | 15 | 9 | 47 |
+| VENUSREM | 1,066 | 10.7 | 766 | ▲ 19% vs the year before | 19 | 21 | 64 |
 | 531569 | 163 | 24.4 | 69 | ▼ 2% vs the year before | 15 | — | 143 |
 | BLUEJET | 11,853 | 84.1 | 499 | ▼ 7% vs the year before | 41 | — | 231 |
 | KPL | — | — | 503 | ▲ 36% vs the year before | 24 | 24 | 170 |
@@ -1402,6 +1435,7 @@
 | GLAND | 41,288 | 39.6 | 6,431 | ▲ 15% vs the year before | 25 | 15 | 255 |
 | INFLUX | — | — | — | — | — | — | — |
 | MANGALAM | 43 | -1.0 | 232 | ▼ 27% vs the year before | -6 | -14 | 126 |
+| 530697 | — | — | 47 | ▼ 9% vs the year before | 1 | 5 | 118 |
 | BAJAJHCARE | — | — | 611 | ▲ 13% vs the year before | 17 | 11 | 256 |
 | SGRL | — | — | 109 | ▬ 0% vs the year before | 32 | 14 | 236 |
 | 524790 | — | — | 196 | ▲ 23% vs the year before | 10 | 12 | 86 |
@@ -1427,6 +1461,7 @@
 | COHANCE | 16,261 | 82.4 | 2,269 | ▲ 89% vs the year before | 19 | 8 | 263 |
 | DCAL | 2,015 | -29.5 | 2,932 | ▲ 8% vs the year before | 19 | 3 | 805 |
 | PUNJABCHEM | 1,071 | 17.1 | 1,030 | ▲ 14% vs the year before | 11 | 19 | 115 |
+| SHIVALIK | 352 | 28.0 | 368 | ▲ 18% vs the year before | 13 | 5 | 244 |
 | 540694 | 24 | -2.2 | 93 | ▬ 0% vs the year before | 3 | -2 | 238 |
 | HIKAL | 1,838 | -37.1 | 1,713 | ▼ 8% vs the year before | 13 | 4 | 138 |
 | INDOCO | 1,476 | -15.9 | 1,845 | ▲ 11% vs the year before | 8 | 1 | 162 |
@@ -1460,7 +1495,6 @@
 | COROMANDEL | +1.6 | +0.3 | +0.7 | +1.2 | +0.8 | +1.0 | +1.5 |
 | GRANULES | +0.2 | +0.3 | +1.3 | +0.5 | +0.3 | +1.0 | +0.5 |
 | ACUTAAS | +0.8 | +0.7 | +1.3 | +1.0 | +0.5 | +1.2 | +1.0 |
-| ENCUBE | -2.0 | +0.3 | +2.0 | — | +0.0 | +2.0 | — |
 | NEULANDLAB | +0.0 | +0.7 | +0.8 | +1.5 | +0.5 | +1.5 | +1.0 |
 | NAVINFLUOR | +1.2 | +0.7 | +1.0 | +0.8 | +0.5 | +1.0 | +2.0 |
 | SAILIFE | +1.2 | +0.7 | +1.2 | +1.3 | +0.0 | +1.2 | +0.0 |
@@ -1468,6 +1502,7 @@
 | WOCKPHARMA | +0.2 | -0.7 | +1.2 | +0.8 | +1.2 | +1.5 | +1.5 |
 | SUMICHEM | +0.3 | +0.3 | +0.7 | +1.2 | +0.2 | +1.2 | +1.5 |
 | ALIVUS | +0.5 | +1.0 | +1.0 | +1.2 | +0.5 | +0.5 | +0.5 |
+| FREDUN | +0.4 | -0.3 | +1.2 | -0.2 | +0.7 | +1.0 | +1.0 |
 | AKUMS | +0.3 | +0.7 | +0.7 | +0.7 | +0.2 | +1.0 | +0.5 |
 | AMANTA | +0.2 | +0.7 | +0.7 | +1.2 | +1.0 | +1.2 | +1.0 |
 | ANTHEM | +0.5 | +1.0 | +0.5 | +1.3 | +0.2 | +1.5 | +0.3 |
@@ -1496,6 +1531,7 @@
 | SAKAR | +0.5 | +0.3 | +1.0 | +0.2 | +0.4 | +0.5 | -0.3 |
 | GUJTHEM | +0.3 | -0.3 | +0.6 | +0.3 | +1.2 | +0.8 | +0.5 |
 | JUBLPHARMA | +0.2 | +0.0 | +0.8 | +0.8 | +1.0 | +1.5 | +1.3 |
+| VENUSREM | +0.0 | +0.3 | +0.0 | — | +0.0 | +1.0 | — |
 | 531569 | +0.0 | -0.3 | +0.6 | +0.2 | +0.7 | -0.2 | -0.7 |
 | BLUEJET | +0.0 | +1.3 | +0.8 | +0.5 | +0.7 | +1.2 | +1.0 |
 | KPL | +0.0 | -0.7 | +0.6 | +0.2 | +0.3 | +0.0 | +0.5 |
@@ -1517,6 +1553,7 @@
 | GLAND | -0.2 | +0.3 | +0.2 | +0.7 | +0.0 | +0.0 | +0.0 |
 | INFLUX | +1.0 | -0.5 | +0.6 | +0.8 | +0.2 | +0.5 | +0.0 |
 | MANGALAM | -1.0 | -1.3 | — | — | -1.0 | +0.0 | — |
+| 530697 | — | +1.0 | -2.0 | — | +2.0 | +0.0 | — |
 | BAJAJHCARE | +0.0 | +0.0 | +0.5 | +0.7 | +0.5 | +0.5 | +0.5 |
 | SGRL | +0.0 | +0.3 | -0.2 | +1.0 | +0.5 | +0.2 | +0.0 |
 | 524790 | +0.0 | -0.7 | +0.0 | — | +1.0 | +0.0 | — |
@@ -1542,6 +1579,7 @@
 | COHANCE | -1.2 | -0.3 | -0.2 | -0.3 | +0.3 | +0.8 | +0.0 |
 | DCAL | -0.7 | -1.0 | +0.2 | +0.0 | -0.5 | +0.5 | +0.0 |
 | PUNJABCHEM | -0.3 | +0.0 | +0.3 | +0.3 | +0.0 | +0.2 | +0.0 |
+| SHIVALIK | -2.0 | -1.0 | -2.0 | — | +0.0 | +1.0 | — |
 | 540694 | -2.0 | -1.0 | -2.0 | — | +0.0 | +0.0 | — |
 | HIKAL | -0.2 | +0.3 | +0.2 | +0.5 | -0.5 | +0.2 | -0.7 |
 | INDOCO | -0.2 | +0.0 | +0.5 | +0.3 | +0.0 | +0.2 | +0.0 |
@@ -1577,7 +1615,6 @@
 | COROMANDEL | L | L | p | p | p | · | S | L | p | · | q |
 | GRANULES | L | S | · | p | p | · | S | L | p | · | p |
 | ACUTAAS | S | L | p | S | p | · | p | · | p | p | · |
-| ENCUBE | q | – | q | – | q | q | q | · | – | p | · |
 | NEULANDLAB | L | L | p | S | p | · | p | · | p | p | p |
 | NAVINFLUOR | S | L | p | p | p | L | · | · | p | p | p |
 | SAILIFE | L | S | p | S | · | · | · | p | p | p | p |
@@ -1585,6 +1622,7 @@
 | WOCKPHARMA | S | p | p | S | p | L | p | p | S | p | · |
 | SUMICHEM | S | p | S | S | L | S | · | · | p | p | p |
 | ALIVUS | L | p | · | S | q | · | · | · | p | L | · |
+| FREDUN | p | p | p | p | S | p | S | p | p | – | · |
 | AKUMS | L | S | · | p | p | · | p | p | p | p | · |
 | AMANTA | p | p | L | p | S | p | p | · | · | p | p |
 | ANTHEM | L | L | p | S | · | · | · | · | p | p | p |
@@ -1613,6 +1651,7 @@
 | SAKAR | L | L | L | p | · | · | · | · | p | p | p |
 | GUJTHEM | L | · | L | p | – | · | p | · | S | p | p |
 | JUBLPHARMA | p | p | p | p | · | p | L | · | S | p | p |
+| VENUSREM | p | · | q | – | p | p | p | · | – | p | p |
 | 531569 | p | p | · | · | · | · | p | · | p | · | · |
 | BLUEJET | L | p | q | p | – | · | · | p | p | S | · |
 | KPL | L | L | · | p | p | · | p | · | p | · | · |
@@ -1634,6 +1673,7 @@
 | GLAND | L | p | · | p | · | · | · | p | p | · | p |
 | INFLUX | L | p | · | p | · | · | · | p | p | p | · |
 | MANGALAM | · | – | · | – | · | · | · | · | – | · | p |
+| 530697 | · | – | · | – | · | · | · | · | – | · | p |
 | BAJAJHCARE | L | p | p | p | p | · | p | · | p | · | · |
 | SGRL | L | · | p | p | p | · | p | · | p | p | · |
 | 524790 | · | · | · | – | · | · | · | · | – | · | p |
@@ -1659,6 +1699,7 @@
 | COHANCE | L | p | p | · | · | · | p | p | p | p | p |
 | DCAL | · | · | · | p | · | · | · | p | p | p | p |
 | PUNJABCHEM | p | p | · | p | p | · | p | p | · | p | p |
+| SHIVALIK | q | q | p | – | p | q | p | · | – | · | p |
 | 540694 | · | · | · | – | · | · | · | · | – | · | p |
 | HIKAL | p | p | · | p | · | · | · | · | p | p | p |
 | INDOCO | p | p | p | p | p | · | · | · | · | · | p |
@@ -1672,9 +1713,9 @@
 | CHEMPLASTS | p | p | · | p | · | · | · | · | · | p | p |
 | SOLARA | L | p | · | p | · | · | · | · | · | p | p |
 
-*Most common across the members: Innovation Dominance (55 of 108), Market Share Gainers (33 of 108), Brand Strength (19 of 108), Corporate Culture (19 of 108).*
+*Most common across the members: Innovation Dominance (55 of 111), Market Share Gainers (33 of 111), Brand Strength (19 of 111), Corporate Culture (19 of 111).*
 
-*The foundation test (steady cash, high returns on capital, growth): 533315 UNKNOWN, ZYDUSLIFE PASS, IPCALAB PASS, TORNTPHARM PASS, EMCURE PASS, BETA PARTIAL, CIPLA PASS, WINDLAS PASS, ERIS PASS, ALKEM PASS, RPGLIFE UNKNOWN, COROMANDEL PASS, GRANULES PASS, ACUTAAS PARTIAL, ENCUBE PASS, NEULANDLAB PASS, NAVINFLUOR PASS, SAILIFE PARTIAL, SENORES PARTIAL, WOCKPHARMA FAIL, SUMICHEM PARTIAL, ALIVUS UNKNOWN, AKUMS PASS, AMANTA PARTIAL, ANTHEM PASS, GUFICBIO UNKNOWN, DSFCL UNKNOWN, GLENMARK PARTIAL, SUPRIYA PARTIAL, PIIND PASS, SYMBIOTEC PARTIAL, VIYASH PARTIAL, 544409 UNKNOWN, AETHER PARTIAL, LAURUSLABS PASS, LINCOLN PASS, ATUL PASS, GODREJAGRO PASS, SAIPARENT PASS, SHILPAMED PARTIAL, ACCPL UNKNOWN, INNOVACAP PARTIAL, PAUSHAKLTD PASS, 537536 PARTIAL, CONCORDBIO PASS, LUPIN PARTIAL, ONESOURCE PARTIAL, SAKAR PARTIAL, GUJTHEM UNKNOWN, JUBLPHARMA PARTIAL, 531569 UNKNOWN, BLUEJET UNKNOWN, KPL PARTIAL, ANURAS PARTIAL, DIVISLAB PASS, IOLCP PARTIAL, JUBLINGREA PARTIAL, SRF PARTIAL, BPLPHARMA PARTIAL, DRREDDY PARTIAL, MAKERSL PARTIAL, PPLPHARMA PARTIAL, SOTAC PARTIAL, SYNGENE PASS, SMSPHARMA PARTIAL, FERMENTA PARTIAL, ADVENZYMES PASS, BIOCON PARTIAL, GLAND PASS, INFLUX UNKNOWN, MANGALAM UNKNOWN, BAJAJHCARE PARTIAL, SGRL PASS, 524790 PARTIAL, AARTIPHARM PARTIAL, AARTIIND PASS, AUROPHARMA PASS, BHAGCHEM PARTIAL, KREBSBIO FAIL, 540686 PARTIAL, MOREPENLAB PARTIAL, TIINDIA PARTIAL, TRANSPEK PARTIAL, INDSWFTLAB FAIL, IPL PARTIAL, AARTIDRUGS PASS, NACLIND FAIL, BROOKS FAIL, EXCELINDUS PARTIAL, MEDICAMEQ FAIL, RALLIS PASS, LXCHEM PARTIAL, NEOGEN PARTIAL, COHANCE PASS, DCAL PARTIAL, PUNJABCHEM PARTIAL, 540694 FAIL, HIKAL PARTIAL, INDOCO PARTIAL, UNICHEMLAB FAIL, 532039 FAIL, BAFNAPH FAIL, NECLIFE PARTIAL, ASTEC PARTIAL, VIVIMEDLAB PARTIAL, KOPRAN FAIL, CHEMPLASTS PARTIAL, SOLARA PARTIAL.*
+*The foundation test (steady cash, high returns on capital, growth): 533315 UNKNOWN, ZYDUSLIFE PASS, IPCALAB PASS, TORNTPHARM PASS, EMCURE PASS, BETA PARTIAL, CIPLA PASS, WINDLAS PASS, ERIS PASS, ALKEM PASS, RPGLIFE UNKNOWN, COROMANDEL PASS, GRANULES PASS, ACUTAAS PARTIAL, NEULANDLAB PASS, NAVINFLUOR PASS, SAILIFE PARTIAL, SENORES PARTIAL, WOCKPHARMA FAIL, SUMICHEM PARTIAL, ALIVUS UNKNOWN, FREDUN UNKNOWN, AKUMS PASS, AMANTA PARTIAL, ANTHEM PASS, GUFICBIO UNKNOWN, DSFCL UNKNOWN, GLENMARK PARTIAL, SUPRIYA PARTIAL, PIIND PASS, SYMBIOTEC PARTIAL, VIYASH PARTIAL, 544409 UNKNOWN, AETHER PARTIAL, LAURUSLABS PASS, LINCOLN PASS, ATUL PASS, GODREJAGRO PASS, SAIPARENT PASS, SHILPAMED PARTIAL, ACCPL UNKNOWN, INNOVACAP PARTIAL, PAUSHAKLTD PASS, 537536 PARTIAL, CONCORDBIO PASS, LUPIN PARTIAL, ONESOURCE PARTIAL, SAKAR PARTIAL, GUJTHEM UNKNOWN, JUBLPHARMA PARTIAL, VENUSREM PARTIAL, 531569 UNKNOWN, BLUEJET UNKNOWN, KPL PARTIAL, ANURAS PARTIAL, DIVISLAB PASS, IOLCP PARTIAL, JUBLINGREA PARTIAL, SRF PARTIAL, BPLPHARMA PARTIAL, DRREDDY PARTIAL, MAKERSL PARTIAL, PPLPHARMA PARTIAL, SOTAC PARTIAL, SYNGENE PASS, SMSPHARMA PARTIAL, FERMENTA PARTIAL, ADVENZYMES PASS, BIOCON PARTIAL, GLAND PASS, INFLUX UNKNOWN, MANGALAM UNKNOWN, 530697 FAIL, BAJAJHCARE PARTIAL, SGRL PASS, 524790 PARTIAL, AARTIPHARM PARTIAL, AARTIIND PASS, AUROPHARMA PASS, BHAGCHEM PARTIAL, KREBSBIO FAIL, 540686 PARTIAL, MOREPENLAB PARTIAL, TIINDIA PARTIAL, TRANSPEK PARTIAL, INDSWFTLAB FAIL, IPL PARTIAL, AARTIDRUGS PASS, NACLIND FAIL, BROOKS FAIL, EXCELINDUS PARTIAL, MEDICAMEQ FAIL, RALLIS PASS, LXCHEM PARTIAL, NEOGEN PARTIAL, COHANCE PASS, DCAL PARTIAL, PUNJABCHEM PARTIAL, SHIVALIK PARTIAL, 540694 FAIL, HIKAL PARTIAL, INDOCO PARTIAL, UNICHEMLAB FAIL, 532039 FAIL, BAFNAPH FAIL, NECLIFE PARTIAL, ASTEC PARTIAL, VIVIMEDLAB PARTIAL, KOPRAN FAIL, CHEMPLASTS PARTIAL, SOLARA PARTIAL.*
 
 ### 3.6 The eight risk channels (QualityRisks)
 
@@ -1696,7 +1737,6 @@
 | COROMANDEL | w | w | w | H | · | w | l | l |
 | GRANULES | w | w | w | w | w | l | · | · |
 | ACUTAAS | E | w | E | w | w | l | · | · |
-| ENCUBE | – | – | – | – | – | – | – | – |
 | NEULANDLAB | E | w | E | w | w | w | · | · |
 | NAVINFLUOR | E | w | H | w | w | w | l | l |
 | SAILIFE | w | w | w | w | w | w | l | w |
@@ -1704,6 +1744,7 @@
 | WOCKPHARMA | w | w | l | w | l | w | l | w |
 | SUMICHEM | E | w | w | H | q | l | l | l |
 | ALIVUS | w | w | l | w | – | l | l | – |
+| FREDUN | l | w | l | w | w | l | w | l |
 | AKUMS | w | w | w | w | q | l | q | q |
 | AMANTA | l | E | l | w | l | w | l | l |
 | ANTHEM | H | w | w | w | w | w | l | – |
@@ -1732,6 +1773,7 @@
 | SAKAR | H | w | l | H | · | w | l | l |
 | GUJTHEM | w | w | l | w | l | w | l | l |
 | JUBLPHARMA | w | E | w | w | E | E | · | · |
+| VENUSREM | – | q | q | – | q | – | q | – |
 | 531569 | w | H | w | H | l | l | l | l |
 | BLUEJET | H | w | w | l | w | l | l | l |
 | KPL | E | E | l | H | w | l | l | · |
@@ -1753,6 +1795,7 @@
 | GLAND | E | H | l | w | E | w | · | – |
 | INFLUX | H | w | l | w | w | l | w | l |
 | MANGALAM | – | – | q | – | – | – | – | – |
+| 530697 | – | – | q | – | – | – | q | – |
 | BAJAJHCARE | E | w | w | w | E | l | E | l |
 | SGRL | H | w | H | – | w | w | q | – |
 | 524790 | q | – | – | – | q | q | q | q |
@@ -1778,6 +1821,7 @@
 | COHANCE | E | E | H | w | E | E | q | · |
 | DCAL | E | H | E | w | E | w | l | · |
 | PUNJABCHEM | H | E | H | w | E | l | q | · |
+| SHIVALIK | q | q | q | – | – | q | q | – |
 | 540694 | – | q | q | – | q | q | q | – |
 | HIKAL | E | H | E | w | E | l | l | l |
 | INDOCO | E | E | w | H | q | l | l | l |
@@ -1791,9 +1835,9 @@
 | CHEMPLASTS | w | E | H | H | E | l | q | q |
 | SOLARA | E | H | H | w | H | H | l | q |
 
-*Most common across the members: Stakeholder Concentration (46 of 108), Good Enough Goods (40 of 108), Cyclicality (34 of 108), Government Dependency (18 of 108).*
+*Most common across the members: Stakeholder Concentration (46 of 111), Good Enough Goods (40 of 111), Cyclicality (34 of 111), Government Dependency (18 of 111).*
 
-*Financial resilience (could the balance sheet absorb a risk that bites): 533315 SOUND, ZYDUSLIFE SOUND, IPCALAB SOUND, TORNTPHARM STRAINED, EMCURE SOUND, BETA SOUND, CIPLA SOUND, WINDLAS SOUND, ERIS STRAINED, ALKEM SOUND, RPGLIFE SOUND, COROMANDEL SOUND, GRANULES SOUND, ACUTAAS SOUND, ENCUBE SOUND, NEULANDLAB SOUND, NAVINFLUOR SOUND, SAILIFE SOUND, SENORES SOUND, WOCKPHARMA SOUND, SUMICHEM SOUND, ALIVUS UNKNOWN, AKUMS SOUND, AMANTA SOUND, ANTHEM SOUND, GUFICBIO SOUND, DSFCL SOUND, GLENMARK SOUND, SUPRIYA SOUND, PIIND SOUND, SYMBIOTEC SOUND, VIYASH SOUND, 544409 SOUND, AETHER SOUND, LAURUSLABS SOUND, LINCOLN SOUND, ATUL STRAINED, GODREJAGRO SOUND, SAIPARENT SOUND, SHILPAMED STRAINED, ACCPL SOUND, INNOVACAP SOUND, PAUSHAKLTD STRAINED, 537536 SOUND, CONCORDBIO SOUND, LUPIN SOUND, ONESOURCE SOUND, SAKAR SOUND, GUJTHEM STRAINED, JUBLPHARMA SOUND, 531569 SOUND, BLUEJET SOUND, KPL SOUND, ANURAS SOUND, DIVISLAB SOUND, IOLCP SOUND, JUBLINGREA STRAINED, SRF SOUND, BPLPHARMA STRAINED, DRREDDY SOUND, MAKERSL SOUND, PPLPHARMA SOUND, SOTAC SOUND, SYNGENE SOUND, SMSPHARMA STRAINED, FERMENTA SOUND, ADVENZYMES STRAINED, BIOCON STRAINED, GLAND STRAINED, INFLUX SOUND, MANGALAM SOUND, BAJAJHCARE SOUND, SGRL SOUND, 524790 STRESSED, AARTIPHARM SOUND, AARTIIND STRAINED, AUROPHARMA STRAINED, BHAGCHEM STRESSED, KREBSBIO SOUND, 540686 SOUND, MOREPENLAB STRAINED, TIINDIA STRAINED, TRANSPEK STRAINED, INDSWFTLAB STRAINED, IPL SOUND, AARTIDRUGS SOUND, NACLIND STRESSED, BROOKS SOUND, EXCELINDUS STRAINED, MEDICAMEQ STRESSED, RALLIS SOUND, LXCHEM STRAINED, NEOGEN STRESSED, COHANCE STRAINED, DCAL SOUND, PUNJABCHEM STRAINED, 540694 SOUND, HIKAL SOUND, INDOCO STRESSED, UNICHEMLAB STRESSED, 532039 SOUND, BAFNAPH STRESSED, NECLIFE STRAINED, ASTEC STRAINED, VIVIMEDLAB STRAINED, KOPRAN STRAINED, CHEMPLASTS STRAINED, SOLARA STRAINED.*
+*Financial resilience (could the balance sheet absorb a risk that bites): 533315 SOUND, ZYDUSLIFE SOUND, IPCALAB SOUND, TORNTPHARM STRAINED, EMCURE SOUND, BETA SOUND, CIPLA SOUND, WINDLAS SOUND, ERIS STRAINED, ALKEM SOUND, RPGLIFE SOUND, COROMANDEL SOUND, GRANULES SOUND, ACUTAAS SOUND, NEULANDLAB SOUND, NAVINFLUOR SOUND, SAILIFE SOUND, SENORES SOUND, WOCKPHARMA SOUND, SUMICHEM SOUND, ALIVUS UNKNOWN, FREDUN SOUND, AKUMS SOUND, AMANTA SOUND, ANTHEM SOUND, GUFICBIO SOUND, DSFCL SOUND, GLENMARK SOUND, SUPRIYA SOUND, PIIND SOUND, SYMBIOTEC SOUND, VIYASH SOUND, 544409 SOUND, AETHER SOUND, LAURUSLABS SOUND, LINCOLN SOUND, ATUL STRAINED, GODREJAGRO SOUND, SAIPARENT SOUND, SHILPAMED STRAINED, ACCPL SOUND, INNOVACAP SOUND, PAUSHAKLTD STRAINED, 537536 SOUND, CONCORDBIO SOUND, LUPIN SOUND, ONESOURCE SOUND, SAKAR SOUND, GUJTHEM STRAINED, JUBLPHARMA SOUND, VENUSREM SOUND, 531569 SOUND, BLUEJET SOUND, KPL SOUND, ANURAS SOUND, DIVISLAB SOUND, IOLCP SOUND, JUBLINGREA STRAINED, SRF SOUND, BPLPHARMA STRAINED, DRREDDY SOUND, MAKERSL SOUND, PPLPHARMA SOUND, SOTAC SOUND, SYNGENE SOUND, SMSPHARMA STRAINED, FERMENTA SOUND, ADVENZYMES STRAINED, BIOCON STRAINED, GLAND STRAINED, INFLUX SOUND, MANGALAM SOUND, 530697 STRAINED, BAJAJHCARE SOUND, SGRL SOUND, 524790 STRESSED, AARTIPHARM SOUND, AARTIIND STRAINED, AUROPHARMA STRAINED, BHAGCHEM STRESSED, KREBSBIO SOUND, 540686 SOUND, MOREPENLAB STRAINED, TIINDIA STRAINED, TRANSPEK STRAINED, INDSWFTLAB STRAINED, IPL SOUND, AARTIDRUGS SOUND, NACLIND STRESSED, BROOKS SOUND, EXCELINDUS STRAINED, MEDICAMEQ STRESSED, RALLIS SOUND, LXCHEM STRAINED, NEOGEN STRESSED, COHANCE STRAINED, DCAL SOUND, PUNJABCHEM STRAINED, SHIVALIK STRESSED, 540694 SOUND, HIKAL SOUND, INDOCO STRESSED, UNICHEMLAB STRESSED, 532039 SOUND, BAFNAPH STRESSED, NECLIFE STRAINED, ASTEC STRAINED, VIVIMEDLAB STRAINED, KOPRAN STRAINED, CHEMPLASTS STRAINED, SOLARA STRAINED.*
 
 ### 3.7 Against the Nifty 50 (StockToIndexPriceEarningsRatio)
 
@@ -1813,7 +1857,6 @@
 | COROMANDEL | GAINED on the index | MOVED WITH the index | +50% | -48% | -19% | -19% | +24% |
 | GRANULES | GAINED on the index | GAINED STRONGLY on the index | +25% | -60% | -31% | +4% | +23% |
 | ACUTAAS | GAINED STRONGLY on the index | GAINED STRONGLY on the index | — | +142% | +200% | +96% | +104% |
-| ENCUBE | GAINED STRONGLY on the index | GAINED STRONGLY on the index | — | — | — | +54% | +50% |
 | NEULANDLAB | GAINED STRONGLY on the index | GAINED STRONGLY on the index | +251% | +65% | +97% | +23% | +73% |
 | NAVINFLUOR | GAINED STRONGLY on the index | GAINED STRONGLY on the index | +36% | -6% | +75% | +102% | +100% |
 | SAILIFE | GAINED STRONGLY on the index | GAINED STRONGLY on the index | — | +110% | +89% | +80% | +52% |
@@ -1821,6 +1864,7 @@
 | WOCKPHARMA | MOVED WITH the index | GAINED on the index | +88% | -89% | — | — | +63% |
 | SUMICHEM | LAGGED the index badly | LAGGED the index | -24% | -42% | -31% | -6% | +4% |
 | ALIVUS | GAINED on the index | GAINED on the index | — | — | — | -6% | +13% |
+| FREDUN | GAINED STRONGLY on the index | GAINED STRONGLY on the index | — | — | — | +45% | +72% |
 | AKUMS | GAINED on the index | LAGGED the index | — | -24% | +10% | -35% | +11% |
 | AMANTA | GAINED on the index | GAINED STRONGLY on the index | — | — | -21% | +32% | -2% |
 | ANTHEM | GAINED on the index | GAINED STRONGLY on the index | — | -20% | +2% | +15% | +22% |
@@ -1849,6 +1893,7 @@
 | SAKAR | GAINED STRONGLY on the index | GAINED STRONGLY on the index | +169% | -0% | +50% | +46% | +36% |
 | GUJTHEM | LAGGED the index badly | LAGGED the index badly | — | — | — | — | — |
 | JUBLPHARMA | LAGGED the index | LAGGED the index | -27% | -83% | -55% | -58% | +6% |
+| VENUSREM | GAINED STRONGLY on the index | GAINED STRONGLY on the index | +291% | -39% | +36% | +101% | +110% |
 | 531569 | GAINED on the index | LAGGED the index badly | +636% | — | — | -27% | -2% |
 | BLUEJET | LAGGED the index badly | LAGGED the index badly | — | — | — | -22% | -13% |
 | KPL | GAINED STRONGLY on the index | GAINED STRONGLY on the index | — | +64% | +103% | +47% | +45% |
@@ -1870,6 +1915,7 @@
 | GLAND | MOVED WITH the index | GAINED STRONGLY on the index | -58% | -62% | -37% | +29% | +27% |
 | INFLUX | no comparable years in the stored data | no comparable years in the stored data | — | — | — | — | — |
 | MANGALAM | LAGGED the index badly | LAGGED the index badly | -83% | — | — | — | — |
+| 530697 | LAGGED the index badly | LAGGED the index badly | -50% | — | -49% | — | -32% |
 | BAJAJHCARE | LAGGED the index badly | LAGGED the index badly | — | -93% | -61% | -65% | +25% |
 | SGRL | LAGGED the index badly | LAGGED the index badly | — | -34% | +25% | -31% | -12% |
 | 524790 | MOVED WITH the index | GAINED on the index | -46% | -84% | -57% | — | +181% |
@@ -1895,6 +1941,7 @@
 | COHANCE | LAGGED the index badly | LAGGED the index badly | -63% | -85% | -52% | -50% | +12% |
 | DCAL | LAGGED the index | GAINED on the index | -27% | — | +3% | +2742% | +19% |
 | PUNJABCHEM | LAGGED the index | GAINED STRONGLY on the index | -38% | -52% | -39% | +44% | +17% |
+| SHIVALIK | LAGGED the index | LAGGED the index badly | — | -74% | -38% | -28% | +13% |
 | 540694 | LAGGED the index badly | MOVED WITH the index | -67% | — | -89% | +19% | — |
 | HIKAL | LAGGED the index badly | LAGGED the index badly | -38% | — | -66% | — | -34% |
 | INDOCO | LAGGED the index badly | LAGGED the index | -65% | — | -68% | -12% | +40% |
@@ -1912,7 +1959,7 @@
 
 ### 3.8 The tape (DarvasSkill)
 
-*The DarvasSkill's own engine on each member's daily bars, to 2026-12-11 (105 fetched now, 3 from the stored archive or unread). A Darvas signal needs all three gates: a weekly volume surge on a rising price, the month's volume against the year's, and a rising ladder of boxes.*
+*The DarvasSkill's own engine on each member's daily bars, to 2026-12-11 (109 fetched now, 2 from the stored archive or unread). A Darvas signal needs all three gates: a weekly volume surge on a rising price, the month's volume against the year's, and a rising ladder of boxes.*
 
 | Company | Close ₹ | 1 year | Off the high | Week volume × | Month volume × | Ladder | Now | Buy above ₹ | Stop ₹ | Earnings power | Signal |
 |---|---:|---:|---:|---:|---:|---|---|---:|---:|---|---|
@@ -1930,7 +1977,6 @@
 | COROMANDEL | 1,993.5 | -11.4% | -20.2% | 0.90 | 0.68 | rising ✓ | inside its box | 2,054.0 | 1,831.0 | FALLING | no signal (1 of 3 gates) |
 | GRANULES | 826.6 | +46.4% | -10.5% | 1.17 | 1.27 | not rising | inside its box | 850.7 | 743.0 | RISING | no signal (0 of 3 gates) |
 | ACUTAAS | 4,250.0 | +156.1% | -3.0% | 0.76 | 0.97 | not rising | above its box | — | 3,519.7 | RISING | no signal (0 of 3 gates) |
-| ENCUBE | — | — | — | — | — | — | too few daily bars to read | — | — | — | — |
 | NEULANDLAB | 21,985.0 | +35.9% | -9.2% | 0.98 | 0.78 | not rising | above its box | — | 16,911.0 | RISING | no signal (0 of 3 gates) |
 | NAVINFLUOR | 11,406.0 | +88.7% | -3.8% | 1.31 | 1.15 | rising ✓ | above its box | — | 9,322.4 | RISING | no signal (1 of 3 gates) |
 | SAILIFE | 2,014.2 | +122.9% | -1.7% | 1.25 | 1.23 | not rising | above its box | — | 1,651.1 | RISING | no signal (0 of 3 gates) |
@@ -1938,6 +1984,7 @@
 | WOCKPHARMA | 2,333.9 | +74.7% | -10.1% | 2.39 | 0.99 | rising ✓ | above its box | — | 2,223.9 | RISING | no signal (1 of 3 gates) |
 | SUMICHEM | 353.9 | -22.2% | -38.1% | 0.66 | 0.56 | not rising | inside its box | 422.3 | 277.4 | FLAT | no signal (0 of 3 gates) |
 | ALIVUS | 1,390.7 | +57.8% | -10.5% | 0.80 | 2.00 ✓ | not rising | above its box | — | 1,147.7 | FALLING | no signal (1 of 3 gates) |
+| FREDUN | 1,741.8 | +21.2% | -2.9% | 0.42 | — | rising ✓ | inside its box | 1,794.0 | 1,591.0 | RISING | no signal (1 of 3 gates) |
 | AKUMS | 900.5 | +109.2% | -1.9% | 1.84 ✓ | 1.19 | not rising | above its box | — | 617.8 | FALLING | no signal (1 of 3 gates) |
 | AMANTA | 199.3 | +92.3% | -18.9% | 0.86 | 2.48 ✓ | not rising | below its box | 245.7 | 188.2 | FLAT | no signal (1 of 3 gates) |
 | ANTHEM | 1,022.0 | +48.7% | -7.8% | 5.53 | 2.00 ✓ | rising ✓ | inside its box | 1,109.0 | 951.3 | RISING | no signal (2 of 3 gates) |
@@ -1966,6 +2013,7 @@
 | SAKAR | 1,084.4 | +157.1% | -11.8% | 0.72 | 0.46 | not rising | above its box | — | 899.2 | RISING | no signal (0 of 3 gates) |
 | GUJTHEM | 350.1 | -10.2% | -25.5% | 0.39 | 0.34 | not rising | inside its box | 393.4 | 290.2 | NO DATA | no signal (0 of 3 gates) |
 | JUBLPHARMA | 1,113.2 | +1.9% | -3.2% | 3.41 ✓ | 1.28 | not rising | above its box | — | 852.9 | FALLING | no signal (1 of 3 gates) |
+| VENUSREM | 1,446.0 | +73.5% | -29.3% | 1.10 | 0.49 | not rising | below its box | 1,595.0 | 1,359.5 | RISING | no signal (0 of 3 gates) |
 | 531569 | 165.0 | -26.5% | -32.4% | 0.63 | 0.63 | not rising | inside its box | 179.9 | 149.5 | FALLING | no signal (0 of 3 gates) |
 | BLUEJET | 498.6 | -10.0% | -23.0% | 1.48 | 0.60 | rising ✓ | below its box | 603.0 | 476.9 | FALLING | no signal (1 of 3 gates) |
 | KPL | 4,168.2 | +18.0% | -5.1% | 0.63 | — | rising ✓ | above its box | — | 3,827.7 | RISING | no signal (1 of 3 gates) |
@@ -1987,6 +2035,7 @@
 | GLAND | 3,320.5 | +96.3% | -6.0% | 0.57 | 0.55 | rising ✓ | above its box | — | 3,048.3 | RISING | no signal (1 of 3 gates) |
 | INFLUX | — | — | — | — | — | — | too few daily bars to read | — | — | — | — |
 | MANGALAM | 26.8 | +6.8% | -50.8% | 0.28 | 0.19 | not rising | inside its box | 28.6 | 24.8 | FALLING | no signal (0 of 3 gates) |
+| 530697 | 26.8 | +17.1% | -33.1% | 3.41 | 1.49 | not rising | inside its box | 32.0 | 22.9 | FALLING | no signal (0 of 3 gates) |
 | BAJAJHCARE | 341.4 | -17.2% | -21.5% | 0.57 | 0.56 | not rising | above its box | — | 299.0 | FALLING | no signal (0 of 3 gates) |
 | SGRL | 844.6 | +61.1% | -1.2% | 3.56 ✓ | — | not rising | above its box | — | 537.6 | FALLING | no signal (1 of 3 gates) |
 | 524790 | 225.0 | -53.1% | -58.1% | 1.11 | 0.44 | not rising | inside its box | 234.9 | 204.5 | RISING | no signal (0 of 3 gates) |
@@ -2012,6 +2061,7 @@
 | COHANCE | 573.1 | +8.0% | -2.1% | 1.98 ✓ | 1.40 | rising ✓ | recovered above a broken box | — | — | FALLING | no signal (2 of 3 gates) |
 | DCAL | 115.2 | -47.6% | -58.0% | 1.62 ✓ | 2.28 ✓ | not rising | inside its box | 176.5 | 80.0 | RISING | no signal (2 of 3 gates) |
 | PUNJABCHEM | 817.1 | -35.1% | -38.3% | 1.00 | 0.31 | not rising | below its box | 930.2 | 813.7 | RISING | no signal (0 of 3 gates) |
+| SHIVALIK | 255.6 | -32.3% | -41.5% | 0.80 | 0.81 | not rising | above its box | — | 260.2 | FALLING | no signal (0 of 3 gates) |
 | 540694 | 47.9 | +53.7% | -7.2% | 1.17 | 1.91 ✓ | rising ✓ | inside its box | 51.6 | 42.1 | RISING | no signal (2 of 3 gates) |
 | HIKAL | 257.1 | +0.9% | -3.5% | 16.62 ✓ | 2.14 ✓ | not rising | above its box | — | 200.3 | FALLING | no signal (2 of 3 gates) |
 | INDOCO | 237.4 | -0.8% | -17.5% | 0.36 | 4.30 ✓ | not rising | inside its box | 256.5 | 189.7 | FALLING | no signal (1 of 3 gates) |
@@ -2025,7 +2075,7 @@
 | CHEMPLASTS | 329.7 | +26.1% | -7.4% | 7.28 ✓ | 2.74 ✓ | rising ✓ | above its box | — | 217.4 | FALLING | BUY — all three gates passed |
 | SOLARA | 671.5 | +12.2% | -13.2% | 0.68 | 0.64 | not rising | inside its box | 759.0 | 542.9 | FALLING | no signal (0 of 3 gates) |
 
-*In the DarvasSkill's own ledger from its latest universe run (2026-10-03): ONESOURCE (WATCH), SAILIFE (ACCUMULATE), INNOVACAP (BUY), GRANULES (WATCH), SMSPHARMA (BUY). On its ladder watch: AARTIPHARM, CHEMPLASTS.*
+*In the DarvasSkill's own ledger from its latest universe run (2026-10-03): ONESOURCE (WATCH), INNOVACAP (BUY), SAILIFE (ACCUMULATE), SMSPHARMA (BUY), GRANULES (WATCH). On its ladder watch: AARTIPHARM, CHEMPLASTS.*
 
 ### 3.9 Management and ownership changes (ManagementChangeSkill)
 
@@ -2095,7 +2145,7 @@
 | AARTIIND | 2020-11-27 → 2021-11-27 | promoter exit | The company applied in October 2020 to reclassify certain promoters and told the exchange on 1 April 2021 that the reclassification of promoter and promoter group was approved. The persons and their stakes are not… |
 | COHANCE | 2022-11-27 → 2023-11-27 | change of control | Advent International's vehicle Berhyanda Limited bought 50.10% of Suven Pharmaceuticals from the Jasti Family Trust at ₹495 a share on 29 September 2023 and took sole control. The mandatory open offer drew only 2,549… |
 
-*Outside the skill's universe — its run reads the NiftyTotalMarket constituents' filings only: DCAL, INNOVACAP, PUNJABCHEM, WINDLAS, SAIPARENT, ACCPL, INFLUX, 532039, SOTAC, HIKAL, INDSWFTLAB, SENORES, SGRL, SOLARA, GUFICBIO, MOREPENLAB, CHEMPLASTS, BPLPHARMA, SAKAR, BETA, SYMBIOTEC, SMSPHARMA, 531569, GUJTHEM, KOPRAN, BAJAJHCARE, IOLCP, 533315, KPL, INDOCO, MEDICAMEQ, ASTEC, BAFNAPH, IPL, EXCELINDUS, BHAGCHEM, BROOKS, UNICHEMLAB, NECLIFE, 544409, 540694, DSFCL, VIVIMEDLAB, KREBSBIO, MAKERSL, AMANTA, RPGLIFE, LINCOLN, FERMENTA, MANGALAM, 524790, NACLIND, 540686, PAUSHAKLTD, 537536, TRANSPEK, ENCUBE.*
+*Outside the skill's universe — its run reads the NiftyTotalMarket constituents' filings only: DCAL, INNOVACAP, PUNJABCHEM, WINDLAS, ACCPL, INFLUX, 532039, FREDUN, SOTAC, HIKAL, INDSWFTLAB, SENORES, SGRL, SOLARA, MOREPENLAB, SAIPARENT, BPLPHARMA, BETA, SMSPHARMA, 531569, KOPRAN, SAKAR, SYMBIOTEC, BAJAJHCARE, GUFICBIO, CHEMPLASTS, IOLCP, 533315, KPL, LINCOLN, INDOCO, SHIVALIK, MEDICAMEQ, ASTEC, BAFNAPH, EXCELINDUS, BHAGCHEM, BROOKS, UNICHEMLAB, NECLIFE, 544409, 540694, DSFCL, VENUSREM, GUJTHEM, VIVIMEDLAB, RPGLIFE, IPL, KREBSBIO, MAKERSL, AMANTA, FERMENTA, MANGALAM, 524790, NACLIND, 540686, PAUSHAKLTD, 530697, 537536, TRANSPEK.*
 
 ### 3.10 Spin-offs and restructurings (SpinOffSkill)
 
@@ -2257,7 +2307,7 @@
 
 *Core segment · NSE · market cap ₹1,189 cr · full record: [companies/BETA.md](companies/BETA.md)*
 
-**In the category.** Beta Drugs manufactures oncology formulations — including injectables and lyophilized products, backed by in-house API and NDDS capability — on a contract basis for other Indian pharma brands, which it reports as its CMO/CDMO business with 50+ partner companies. *Size:* CDMO was INR 149 Crs of FY26 revenue (vs Branded 140 Cr, Exports 71 Cr, Others 25 Cr), roughly 39% of sales; H1 FY27 CMO grew 21% to INR 95 Crs from INR 79 Crs, with 50+ partner companies.
+**In the category.** Beta Drugs does contract development and manufacturing of cytotoxic/oncology formulations — including injectables and lyophilized products, and increasingly its NDDS molecules — for other large Indian pharma companies such as Glenmark, Intas, Alkem, Cadila and Torrent. It reports this CDMO/CMO business as a separate revenue vertical alongside branded sales, exports and API. *Size:* INR 149 crores of FY26 revenue (vs branded 140 Cr, exports 71 Cr, API 25 Cr), the single largest revenue line at roughly 39% of sales; ~50% gross margin; grew 8% in FY25-26 and 21% in H1 FY27 (INR 79 Cr to 95 Cr); 50+ partner companies, 20+ top pharma clients over 5 years.
 
 **The rating: Strong — 72 out of 100.** Overall = 40.5% × 74 (business quality) + 27% × 63 (multibagger fit) + 22.5% × 84 (risk safety) + 10% × 64 (relative to the index) = 72 out of 100 → Strong (4 stars).
 
@@ -2315,7 +2365,7 @@
 
 *Pure play · NSE · market cap ₹1,621 cr · full record: [companies/WINDLAS.md](companies/WINDLAS.md)*
 
-**In the category.** Windlas sells contract development and manufacturing of generic formulations to other pharma companies, which market them under their own brands — oral solids, modified-release and chewable/dispersible tablets, complex generics, FDCs and injectables (vials, lyophilized vials, ampoules), with end-to-end product development, licensing and commercial GMP manufacturing. *Size:* Generic Formulations CDMO was 73% of FY26 revenue (Rs 6,637 Mn / Rs 664 Cr, +20%) and 82% of H1FY27 revenue (Rs 422 Cr); 926 CDMO customers including 8 of the top 10, 5,644 products.
+**In the category.** Windlas develops and manufactures generic formulations on contract for other pharmaceutical companies that sell them under their own brands — oral solids (tablets, capsules, modified-release, chewables), complex generics and fixed-dose combinations, and injectables including liquid and lyophilized vials, with end-to-end services from product development through regulatory licensing to commercial GMP manufacturing. *Size:* Generic Formulations CDMO was INR6,637 million / 73% of FY26 revenue (+20% YoY), 926 customers including 8 of the top 10; rising to 82% of H1FY27 revenue (INR422 crores) and 84% in Q1FY27; 5,644 products.
 
 **Peptides: emerging focus.** Windlas has no in-house GLP-1/peptide manufacturing capability and is exploring the space with external development labs; it states its injectable facility is capable of vial fill-finish for GLP-1 products, but no commercial pipeline is in place. *Made for:* customers.
 
@@ -2405,9 +2455,9 @@
 
 *Offering · NSE · market cap ₹3,019 cr · full record: [companies/RPGLIFE.md](companies/RPGLIFE.md)*
 
-**In the category.** Contract development and manufacturing services for other companies' products, having completed its first CDMO project (for a UK-based customer) and taken on three further products to develop for that client, alongside its own formulations and API business. *Size:* Expected to add about INR 8 crores of revenue from FY29 in the U.K.; no current revenue share stated.
+**In the category.** Contract development and manufacturing of formulations for other pharmaceutical companies, sold alongside its own exported finished medicines within the international formulations business; it completed a first CDMO project for a UK customer and has been awarded three further products to develop. *Size:* Not stated separately; the completed UK CDMO project is expected to add about INR 8 crores from FY29, and CDMO work sits inside international formulations revenue of INR 36.7 crores in Q2 and INR 71.7 crores in H1.
 
-**Peptides: emerging focus.** RPG Life Sciences launched semaglutide injections in October under its own nephrology and cardiology divisions, entering the GLP-1 space, and plans to scale this new launch in domestic formulations. No peptide API, synthesis capacity or customer CDMO peptide work is described. *Made for:* its own products.
+**Peptides: emerging focus.** RPG Life Sciences entered the GLP-1 space in October by launching its own branded semaglutide injections through its nephrology and cardiology divisions, and lists scaling semaglutide among its domestic formulation priorities. The passages show no peptide API or CDMO peptide capacity, synthesis lines or customer programmes. *Made for:* its own products. *Scale:* not stated (semaglutide is one of the FY27 new launches; the 12 FY26 brands together contributed INR 12.4 crores in H1, but no separate peptide figure is given)
 
 **The rating: Strong — 70 out of 100.** Overall = 40.5% × 72 (business quality) + 27% × 54 (multibagger fit) + 22.5% × 88 (risk safety) + 10% × 62 (relative to the index) = 70 out of 100 → Strong (4 stars).
 
@@ -2519,34 +2569,6 @@
 
 *The sibling skills' full stored reports:* [the analyst's report](../../QualityAnalysis/ACUTAAS_analysis.md) · [then against now](../../QualityAnalysis/ACUTAAS_comparison.md) · [against the index](../../QualityAnalysis/ACUTAAS_stock_to_index.md)
 
-### Encube Ethicals Limited (ENCUBE)
-
-*Known, unconfirmed · NSE · full record: [companies/ENCUBE.md](companies/ENCUBE.md)*
-
-**In the category.** Topicals-focused CDMO manufacturing creams, ointments, gels and other semi-solids for global pharma and consumer-health customers *Size:* not stated
-
-**The rating: Strong — 68 out of 100.** Overall = 40.5% × 61 (business quality) + 27% × 40 (multibagger fit) + 22.5% × 100 (risk safety) + 10% × 100 (relative to the index) = 68 out of 100 → Strong (4 stars).
-
-**What the quality checks credit:** *Persistence of growth* — Sales have grown about 38% a year on average, with very consistent year-to-year growth. *Intangible benefits* — After direct input costs, the company keeps ₹70 of every ₹100 of sales — pricing power customers are happy to pay for. *Profit margin* — Out of every ₹100 of sales, ₹36 is operating profit. Margins have moved about ±4.6 points a year — sizeable swings, suggesting key costs are outside management's control.
-
-**What they mark down:** *Cost of working capital* — About 274 days of cash stays stuck between paying suppliers and collecting from customers — a long cycle that ties up capital.
-
-**Patterns.** No pattern reaches likely or strong fit. Foundation test: PASS.
-
-**Risks.** No risk channel is elevated or high. Financial resilience: SOUND.
-
-**Then against now.** Long-term view: Strong (68/100). Last one year: Strong (71/100). The last year looks STRONGER than the long-term picture (+3 points) — the company has improved in the recent period.
-
-**Against the Nifty 50.** GAINED STRONGLY on the index on the long view; GAINED STRONGLY on the index over the last year.
-
-**The tape.** Not read — too few daily bars to read.
-
-**Management and ownership.** Outside the skill's universe.
-
-**Restructuring.** Nothing on file.
-
-*The sibling skills' full stored reports:* [the analyst's report](../../QualityAnalysis/ENCUBE_analysis.md) · [then against now](../../QualityAnalysis/ENCUBE_comparison.md) · [against the index](../../QualityAnalysis/ENCUBE_stock_to_index.md)
-
 ### Neuland Laboratories Ltd. (NEULANDLAB)
 
 *Pure play · Healthcare · market cap ₹24,432 cr · full record: [companies/NEULANDLAB.md](companies/NEULANDLAB.md)*
@@ -2639,7 +2661,7 @@
 
 *Core segment · NSE · market cap ₹3,494 cr · full record: [companies/SENORES.md](companies/SENORES.md)*
 
-**In the category.** Senores runs a named CDMO/CMO vertical in which it develops, manufactures and commercialises formulations (oral solids — IR/ER tablets and capsules, including controlled substances and government-supply products) for other pharmaceutical companies' products in the US, Canada, UK and other regulated markets. It offers end-to-end services from formulation development, analytical, validation and stability work to regulatory support and commercial manufacturing. *Size:* Reported as a separate vertical at roughly 35-48% of regulated-market revenue: ~45% in the first nine months of FY26 (own products ~55%), ~47-48% combined CDMO-CMO in May 2026, and ~35% of regulated market revenue by Nov 2026; contracts for more than 40 products across US, Canada, UK, South Africa, UAE, Israel, Denmark, Saudi Arabia and Vietnam.
+**In the category.** Senores develops and manufactures finished dosage formulations for other pharmaceutical companies on contract — formulation development, tech transfer, exhibit batches, regulatory support and commercial supply of oral solids including controlled substances and government-supply products. It runs this as a named CDMO/CMO vertical alongside its own ANDA portfolio. *Size:* About 35% of regulated-market revenue in Q2 FY27 (was ~45-48% earlier, ~40% expected for FY26); 16 commercialised CDMO/CMO products with 13 in pipeline and contracts for more than 40 products across the US, Canada, UK and other markets
 
 **Peptides: emerging focus.** Senores is commercializing a GLP-1/peptide portfolio — led by semaglutide — in emerging markets, with tablet dossiers filed in roughly 12-14 markets and an in-house prefilled syringe line installed to support GLP-1 injectable launches. The activity is product launches via partners rather than peptide API or contract peptide synthesis for customers. *Made for:* its own products. *Scale:* commercialization in progress in about 18 to 20 emerging markets; semaglutide tablet dossiers filed in close to 12 to 14 markets; one prefilled syringe line installed
 
@@ -2751,6 +2773,34 @@
 
 *The sibling skills' full stored reports:* [the analyst's report](../../QualityAnalysis/ALIVUS_analysis.md) · [then against now](../../QualityAnalysis/ALIVUS_comparison.md) · [against the index](../../QualityAnalysis/ALIVUS_stock_to_index.md)
 
+### Fredun Pharmaceuticals Limited (FREDUN)
+
+*Pure play · NSE · full record: [companies/FREDUN.md](companies/FREDUN.md)*
+
+**In the category.** Fredun manufactures and supplies pharmaceutical formulations (generics across antidiabetics, anti-infectives, cardiac and related ranges) on an OEM/third-party basis for other pharma companies' brands, from its Palghar plant and outsourced sites, alongside exports. It is now building its own branded generics line (Fredun Gx) to reduce dependence on that contract manufacturing revenue. *Size:* Not stated as a figure; management describes the company as having been "a contract manufacturing company" being transitioned away from, with FY25 revenue mix given only as domestic 83% / export 17%.
+
+**The rating: Decent — 63 out of 100.** Overall = 40.5% × 63 (business quality) + 27% × 30 (multibagger fit) + 22.5% × 84 (risk safety) + 10% × 100 (relative to the index) = 63 out of 100 → Decent (3 stars).
+
+**What the quality checks credit:** *Gain in market share* — Share capture from a tiny base is visible and the runway is long: Fredun Gx is only ~INR100-110cr across 19 states against peers doing thousands of crores, and management claims to have… *Structural end-market growth* — End markets are in secular expansion — Indian pet care at 17%+ CAGR, under-penetrated domestic pharma, and newly regulated hormone and anti-aging categories — and the company is positioned… *Independent, long-term and tenacious* — A 38-39 year operating history with an explicitly decade-plus roadmap, products deliberately held back until the market was ready, and a stated 2032-33 pet-care vision shows long-horizon…
+
+**What they mark down:** *Return on capital (headline)* — For every ₹100 of capital in the business (shareholders' funds + borrowings), it generated ₹2 of operating cash this year — a 2% cash return on capital. *Cost of working capital* — About 201 days of cash stays stuck between paying suppliers and collecting from customers — a long cycle that ties up capital. *Out of limelight* — The MD is highly self-promotional on calls — the firm carries his own name, he accepts 'juggernaut' flattery, cites his 2008-09 110% growth for want of past applause, and layers…
+
+**Patterns.** Friendly Middleman — STRONG FIT; Forward Integrators — STRONG FIT. Foundation test: UNKNOWN.
+
+**Risks.** No risk channel is elevated or high. Financial resilience: SOUND.
+
+**Then against now.** Long-term view: Decent (63/100). Last one year: Decent (56/100). The last year looks WEAKER than the long-term picture (-7 points) — the company has declined in the recent period.
+
+**Against the Nifty 50.** GAINED STRONGLY on the index on the long view; GAINED STRONGLY on the index over the last year.
+
+**The tape.** ₹1,741.8 on 2026-12-11 (+21.2% on the year, -2.9% off the year's high); inside its box ₹1,674.7–1,794.0, stop ₹1,591.0. Darvas reading: no signal (1 of 3 gates) — not passed: weekly volume, month-vs-year volume. Earnings power: RISING.
+
+**Management and ownership.** Outside the skill's universe.
+
+**Restructuring.** Nothing on file.
+
+*The sibling skills' full stored reports:* [the analyst's report](../../QualityAnalysis/FREDUN_analysis.md) · [then against now](../../QualityAnalysis/FREDUN_comparison.md) · [against the index](../../QualityAnalysis/FREDUN_stock_to_index.md)
+
 ### Akums Drugs and Pharmaceuticals Ltd. (AKUMS)
 
 *Pure play · Healthcare · full record: [companies/AKUMS.md](companies/AKUMS.md)*
@@ -2843,7 +2893,7 @@
 
 **In the category.** Gufic manufactures injectables and lyophilised products on contract for other pharmaceutical companies' brands, with 70+ CMO partners and 50+ products, and positions its Indore injectable plant as a pure-play CDMO site for clients (including filing with the US FDA on a client's behalf). *Size:* Around 25% of overall revenue comes from the CMO business (Jun 2025 call); 70+ CMO partners and 50+ products; Indore could generate ~Rs 675-700 Cr at 75%+ utilisation (domestic + export pull-through).
 
-**Peptides: emerging focus.** Gufic is building in-house peptide R&D and API capability — synthetic peptides such as thymosin, leuprolide, octreotide and cetrorelix plus GnRH/somatostatin analogues — mainly to internalise critical APIs for its own gynaec, aesthetic and anti-infective brands, and markets a semaglutide pen sourced through a CMO partnership with Hetero rather than its own peptide manufacturing. *Made for:* its own products.
+**Peptides: emerging focus.** Gufic makes semaglutide (GLP-1) on a CMO basis for Hetero at its new Indore injectables site, with revenue still ramping, and runs a peptides R&D programme plus an API facility aimed at in-house manufacture of synthetic peptides such as leuprolide, octreotide, cetrorelix and thymosin for its own formulations. *Made for:* both. *Scale:* Indore CMO capacity cited at roughly 52 million lyophilized injectables, 60 million ampoules and 30 million vials a year (not peptide-specific); semaglutide revenue 'still not been captured in a proper way'; no peptide revenue or dedicated peptide capacity figure stated
 
 **The rating: Decent — 61 out of 100.** Overall = 40.5% × 71 (business quality) + 27% × 38 (multibagger fit) + 22.5% × 68 (risk safety) + 10% × 62 (relative to the index) = 61 out of 100 → Decent (3 stars).
 
@@ -2985,7 +3035,7 @@
 
 *Core segment · NSE · full record: [companies/SYMBIOTEC.md](companies/SYMBIOTEC.md)*
 
-**In the category.** Fermentation-based biotech CDMO/CMO services — development and contract manufacturing of insulin drug substance, fermentation-based APIs and alternate proteins/bio-based polymers for innovator customers under take-or-pay arrangements — plus complex injectable (dual-chamber vial) manufacturing agreements for other companies' products. *Size:* A new vertical with revenue yet to start: over 90% of FY27 revenue is estimated to come from the API business; CDMO services capex is Rs 471-584 crs of Rs 1,666 crs total gross capex, with small biotech CDMO revenues expected in Q4.
+**In the category.** Symbiotec sells fermentation-based contract development and manufacturing services from its Ujjain site — renting out large-scale fermentation capacity and scale-up know-how to innovator customers for bio-pharma products (e.g. insulin drug substance) and bio-manufacturing (alternate proteins, bio-based polymers) under take-or-pay contracts. *Size:* Not yet revenue-generating: >90% of FY revenue comes from the API business, with only 'some small revenues from biotech CDMO services in quarter four' expected; CDMO capex of ₹471 Crs invested (₹584 Crs est. by FY27) on 400kl+14kl capacity, plus a 10-year take-or-pay alternate-protein contract and a 5-year insulin drug substance arrangement.
 
 **Peptides: emerging focus.** Symbiotec is building a dedicated 14 KL biologics facility at Ujjain to make GLP-1 analogues (semaglutide) and insulin drug substance, extending its fermentation platform; the facility is still under construction while customer enquiries build. *Made for:* customers. *Scale:* Dedicated 14 KL biologics capacity under construction; no revenue, project count or molecule count stated
 
@@ -3125,9 +3175,9 @@
 
 ### Lincoln Pharmaceuticals Limited (LINCOLN)
 
-*Offering · NSE · market cap ₹1,130 cr · full record: [companies/LINCOLN.md](companies/LINCOLN.md)*
+*Core segment · NSE · market cap ₹1,130 cr · full record: [companies/LINCOLN.md](companies/LINCOLN.md)*
 
-**In the category.** Lincoln manufactures pharmaceutical products under CMO/CDMO arrangements for partner companies that hold the marketing rights, using its own manufacturing licences and approvals — chiefly for regulated markets such as Canada. *Size:* Management says the CDMO/CMO projects contribute roughly $4 million–$5 million of business this year (of which Canada is about $3 million–$4 million), with 18–19 projects processed and around 24–25 CDMO projects expected to be commercialized; no percentage of total revenue given.
+**In the category.** Lincoln manufactures and develops pharmaceutical products on a contract (CMO/CDMO) basis for partner companies that market them, particularly for regulated markets such as Canada, the EU and Australia, using its own manufacturing licences and Health Canada-cleared production lines. *Size:* Roughly USD 4–5 million of revenue this year from CMO/CDMO projects (of which about USD 3–4 million from Canada), with about 23–25 products signed and 15–19 commercialised/processed; share of total sales not stated.
 
 **The rating: Decent — 58 out of 100.** Overall = 40.5% × 51 (business quality) + 27% × 48 (multibagger fit) + 22.5% × 88 (risk safety) + 10% × 46 (relative to the index) = 58 out of 100 → Decent (3 stars).
 
@@ -3207,11 +3257,11 @@
 
 ### Sai Parenterals Limited (SAIPARENT)
 
-*Pure play · NSE · full record: [companies/SAIPARENT.md](companies/SAIPARENT.md)*
+*Core segment · NSE · full record: [companies/SAIPARENT.md](companies/SAIPARENT.md)*
 
-**In the category.** End-to-end contract development and manufacturing for international pharmaceutical customers — formulation development, stability studies, dossier compilation and regulatory filing, tech transfer and commercial supply of injectables and oral dosage forms under long-term export contracts. *Size:* 63% of FY26 net revenue (355.6% CAGR FY23–FY26); about 73% of Q2 FY27 revenue; contracted international book includes AUD 232 mn Australian supply and a USD 11 mn 4-year Philippines contract
+**In the category.** End-to-end contract development and manufacturing for international pharmaceutical customers — formulation development, stability studies, dossier compilation and regulatory filings, tech transfer and commercial supply of injectables and oral dosage forms under long-term export agreements. *Size:* 63% of FY26 net revenue (355.6% CAGR over FY23–FY26); about 73% of Q2 FY27 revenue; over 50% of consolidated revenue contracted under long-term regulated-market agreements
 
-**Peptides: emerging focus.** Through an asset acquisition and its Rs.215 crore Unit IV project (completion July 2027), the company is adding lyophilisation and GLP-1 injectable manufacturing, including GLP-1 ampoules and a pre-filled syringe/cartridge combi-filling line for GLP-1 products. Nothing is commercial yet — equipment purchase orders have been placed and the facility is targeted at EU-GMP/USFDA standards. *Made for:* not clear. *Scale:* Rs.215 crore project with completion Jul 2027; injectable capacity rising to ~154.66 mn units p.a. (~47% above the ~105 mn from the earlier upgradation plan); Unit III expansion +81% capacity; existing domestic critical care franchise ~INR52 crores
+**Peptides: emerging focus.** Through 60%-owned Saicriti Pharma, Sai Parenterals is building out a part-built injectable plant at Gummadidala that adds lyophilisation and GLP-1 manufacturing capability, including a pre-filled syringe and cartridge combi-filling line for GLP-1 products. Nothing is commercial yet — completion is targeted for July 2027 with exports from FY28. *Made for:* not clear. *Scale:* ₹215 crore project (₹83.83 crore of IPO money) lifting total injectable capacity to ~154.66 mn units p.a., ~47% above the ~105 mn alternative; no GLP-1-specific capacity or revenue figure stated
 
 **The rating: Decent — 57 out of 100.** Overall = 55.5% × 57 (business quality) + 30.8% × 52 (risk safety) + 13.7% × 69 (relative to the index) = 57 out of 100 → Decent (3 stars).
 
@@ -3269,7 +3319,7 @@
 
 *Pure play · NSE Emerge (SME board) · full record: [companies/ACCPL.md](companies/ACCPL.md)*
 
-**In the category.** Accretion provides contract development and manufacturing (CDMO) services — making oral solid, liquid, powder, capsule and external-preparation formulations to order for domestic and international pharmaceutical companies, merchant exporters and domestic marketers, including private label/third-party manufacturing and CTD dossier licensing. *Size:* Revenue of Rs 43.74 crore, up 135.59% YoY, driven by a richer value-added CDMO/private-label mix; CDMO manufacturing capacity of 1.027 billion units annually. Exact CDMO revenue share not stated.
+**In the category.** Accretion develops and manufactures finished pharmaceutical formulations — tablets, capsules, oral liquids, oral powders and external preparations — to the specifications of domestic and international pharma companies, merchant exporters and marketers, who sell them under their own brands (CDMO, private label and third-party/loan-licence manufacturing). It also licenses CTD dossiers it has developed. *Size:* Described as 'the core and essentially the whole business', with domestic sales 'contract manufacturing only as of now'; revenue Rs 43.74 crore, up 135.59% YoY on a richer value-added CDMO/private-label mix; CDMO manufacturing capacity of 1.027 billion units annually.
 
 **The rating: Decent — 56 out of 100.** Overall = 55.5% × 50 (business quality) + 30.8% × 52 (risk safety) + 13.7% × 88 (relative to the index) = 56 out of 100 → Decent (3 stars).
 
@@ -3297,7 +3347,7 @@
 
 *Pure play · NSE · market cap ₹3,932 cr · full record: [companies/INNOVACAP.md](companies/INNOVACAP.md)*
 
-**In the category.** Innova Captab manufactures and develops pharmaceutical formulations and APIs on a contract basis for other pharmaceutical companies — a CDMO business serving 350+ clients across multiple dosage forms, including complex dosage capabilities, from facilities such as its Jammu Kathua plant. *Size:* CDMO Services & Products contributed approximately 70% of total revenue in both Q2 and H1 FY27; ₹345.2 crore in Q2 FY27 (+30% YoY) and ₹673.9 crore in H1 FY27 (+31%); 350+ CDMO customers.
+**In the category.** Innova Captab develops and manufactures finished dosage formulations — tablets, capsules, oral liquids, dry syrups, ointments and injectables — on a contract basis for other pharmaceutical companies to market under their own brands, across domestic and export markets. *Size:* CDMO Services & Products was ~70% of total revenue in Q2 and H1 FY27 (INR 345.2 crore in Q2 FY27, INR 673.9 crore in H1 FY27, +30%/+31% YoY); 350+ CDMO customers globally; FY26 total revenue INR 1,630 crore with CDMO business up 23.8% YoY.
 
 **Peptides: emerging focus.** Innova Captab is at the R&D/development stage on peptides, with early work on semaglutide — initial R&D batches being run by the R&D and plant teams while it monitors the market. It flags peptides as a complex, niche segment it is moving into, but no commercial peptide capacity or revenue is described. *Made for:* not clear.
 
@@ -3471,7 +3521,7 @@
 
 *Core segment · NSE · market cap ₹1,097 cr · full record: [companies/SAKAR.md](companies/SAKAR.md)*
 
-**In the category.** Sakar Healthcare sells contract development and manufacturing (CDMO/CMO) services — oncology and non-oncology injectables, lyophilised vials, oral solids, cephalosporins and branded formulations manufactured for leading multinational and domestic pharma companies, plus loan-licence conversion/packaging, technology transfer, scale-up and EU-CTD dossier support. *Size:* Reported as one of three named verticals; FY25 business-vertical contribution split across CDMO/CMO, Own Brand Export and Loan Licensing is 3.39% / 41.14% / 55.48% (passage 34), with domestic CMO at about INR35 crores last year and management guiding to double it; 33 technology-transfer projects underway across four partners.
+**In the category.** Sakar Healthcare provides contract development and manufacturing (CDMO/CMO) services to Indian and multinational pharma companies — making their branded products across tablets, capsules, injectables (liquid and lyophilised oncology), dry powders, oral liquids and inhalers, plus technology transfer, scale-up and EU-CTD dossier support, and loan-licence conversion/packaging. *Size:* Domestic CMO was about INR35 crores last year with plans to double it; 33 technology transfer projects underway across four partners; one named Intas deal cited at INR50-100 crores incremental revenue; CDMO/CMO is one of three named verticals alongside own-brand exports and product development/tech transfer.
 
 **Peptides: emerging focus.** Sakar Healthcare mentions peptides among the complex molecules it is working on alongside liposomal products such as nab-paclitaxel and liposomal doxorubicin, indicating early-stage/developmental capability rather than an established peptide line. *Made for:* not clear.
 
@@ -3499,11 +3549,11 @@
 
 ### Gujarat Themis Biosyn Limited (GUJTHEM)
 
-*Core segment · NSE · market cap ₹2,496 cr · full record: [companies/GUJTHEM.md](companies/GUJTHEM.md)*
+*Offering · NSE · market cap ₹2,496 cr · full record: [companies/GUJTHEM.md](companies/GUJTHEM.md)*
 
-**In the category.** Through its acquired Japanese subsidiary MicroBioPharm Japan, the company sells contract development and manufacturing services — fermentation-based APIs and intermediates (plus a little formulation) made to order for other pharmaceutical companies, spanning discovery, clinical development and commercial manufacturing, alongside GTBL's own fermentation-based API/intermediate business. *Size:* MBJ's FY26 revenue was JPY 9.5 Bn (INR 561.82 Crs) and '60% of their business is currently CDMO'; MBJ serves the top 6 global pharma customers for 20+ years with 40% of revenues from outside Japan.
+**In the category.** Fermentation-based contract development and manufacturing: GTBL is moving from selling its own Rifa-based fermentation intermediates/APIs into offering CDMO services (precision fermentation, peptides, plasmids, bio-conversion, immunosuppressant and oncology APIs), largely through its MicroBiopharm Japan acquisition, which supplies APIs and intermediates on contract to other pharmaceutical companies. *Size:* Not stated for GTBL standalone — its own revenue today is Rifa-S intermediates at roughly INR40 crores a quarter; the acquired MBJ has FY26 revenue of JPY 9.5 bn (INR 561.82 crs) of which about 60% is CDMO.
 
-**Peptides: emerging focus.** Gujarat Themis Biosyn has no peptide operations of its own; it is acquiring MicroBioPharm Japan, which brings peptide technical capability and at least one commercialised peptide product, into GTBL's fermentation-based CDMO platform. The acquisition was still pending regulatory approval with an expected close in Q2 FY2027. *Made for:* customers. *Scale:* not stated — peptides are listed only as one of several added capabilities; the acquired MBJ business as a whole is ~INR 575 crore revenue (FY26E) across 3 Japanese plants
+**Peptides: emerging focus.** Gujarat Themis Biosyn has no peptide operations of its own; peptides come in as one of several technical capabilities from its pending acquisition of MicroBioPharm Japan (expected to close around Q2 FY2027/end-August 2026), where at least one peptide product is already commercialised. The company presents peptides as a capability and product-portfolio expansion on top of its existing fermentation-based anti-TB/anti-infective API business. *Made for:* customers. *Scale:* Not stated for peptides specifically; the acquired Japanese business has FY26E revenue of JPY 9.5 Bn (~INR 575 crore) with ~60% from contract development and manufacturing, and peptides are one of several added capabilities with 'at least one product' commercialised.
 
 **The rating: Decent — 53 out of 100.** Overall = 40.5% × 62 (business quality) + 27% × 31 (multibagger fit) + 22.5% × 76 (risk safety) + 10% × 25 (relative to the index) = 53 out of 100 → Decent (3 stars).
 
@@ -3557,11 +3607,37 @@
 
 *The sibling skills' full stored reports:* [the analyst's report](../../QualityAnalysis/JUBLPHARMA_analysis.md) · [then against now](../../QualityAnalysis/JUBLPHARMA_comparison.md) · [against the index](../../QualityAnalysis/JUBLPHARMA_stock_to_index.md)
 
+### Venus Remedies Limited (VENUSREM)
+
+*Core segment · NSE · market cap ₹1,066 cr · full record: [companies/VENUSREM.md](companies/VENUSREM.md)*
+
+**In the category.** Venus Remedies manufactures injectable/pharmaceutical formulations on contract for other pharmaceutical companies under ongoing contract manufacturing agreements with Cipla, Zydus Life Sciences, Intas, Ajanta Pharma and Lupin. *Size:* not stated (two new contract manufacturing agreements added in FY25; company-level EBITDA of ₹84.49 crore is not attributed to this vertical)
+
+**The rating: Decent — 53 out of 100.** Overall = 40.5% × 56 (business quality) + 27% × 13 (multibagger fit) + 22.5% × 84 (risk safety) + 10% × 83 (relative to the index) = 53 out of 100 → Decent (3 stars).
+
+**What the quality checks credit:** *Return on capital (headline)* — For every ₹100 of capital in the business (shareholders' funds + borrowings), it generated ₹22 of operating cash this year — a 22% cash return on capital. *Intangible benefits* — After direct input costs, the company keeps ₹49 of every ₹100 of sales — pricing power customers are happy to pay for.
+
+**Patterns.** No pattern reaches likely or strong fit. Foundation test: PARTIAL.
+
+**Risks.** No risk channel is elevated or high. Financial resilience: SOUND.
+
+**Then against now.** Long-term view: Decent (53/100). Last one year: Decent (57/100). The last year looks STRONGER than the long-term picture (+4 points) — the company has improved in the recent period.
+
+**Against the Nifty 50.** GAINED STRONGLY on the index on the long view; GAINED STRONGLY on the index over the last year.
+
+**The tape.** ₹1,446.0 on 2026-12-11 (+73.5% on the year, -29.3% off the year's high); below its box ₹1,431.0–1,595.0, stop ₹1,359.5. Darvas reading: no signal (0 of 3 gates) — not passed: weekly volume, month-vs-year volume, rising ladder. Earnings power: RISING.
+
+**Management and ownership.** Outside the skill's universe.
+
+**Restructuring.** Nothing on file.
+
+*The sibling skills' full stored reports:* [the analyst's report](../../QualityAnalysis/VENUSREM_analysis.md) · [then against now](../../QualityAnalysis/VENUSREM_comparison.md) · [against the index](../../QualityAnalysis/VENUSREM_stock_to_index.md)
+
 ### Sanjivani Paranteral Ltd. (531569)
 
 *Core segment · BSE only · market cap ₹163 cr · full record: [companies/531569.md](companies/531569.md)*
 
-**In the category.** Sanjivani manufactures other companies' branded injectables and oral solid dosages under contract — holding the regulatory approvals (DCGI and other countries) for those third-party brands — mainly for the Indian domestic market, for clients such as Macleods and Gland Pharma, plus oral/nutraceutical CDMO work. *Size:* Around 10-11% of the total revenue mix of the base business (Aug 2024 call); described repeatedly as a 'very small portion' of revenue with 'nominal revenue', against exports of own formulations at 78.5%-93.1% of revenue; order book guided for ~20% CDMO growth.
+**In the category.** Contract development and manufacturing of injectables and oral solids (and nutraceuticals) for other pharmaceutical companies' brands in India — manufacturing their brands under its own DCGI and country regulatory approvals, not job work, for clients such as Macleods and Gland Pharma. *Size:* About 10-11% of the total revenue mix of the base business (Aug 2024 call); domestic sales were 21.5% of FY26 revenue, with management repeatedly calling CDMO revenue 'nominal'/'a very small portion', growing ~20% a year
 
 **The rating: Decent — 52 out of 100.** Overall = 55.5% × 50 (business quality) + 30.8% × 52 (risk safety) + 13.7% × 58 (relative to the index) = 52 out of 100 → Decent (3 stars).
 
@@ -3621,7 +3697,7 @@
 
 **In the category.** Kwality manufactures and develops pharmaceutical products for other companies under CDMO/CMO arrangements — cephalosporin and beta-lactam products filed with the US FDA on a CDMO model, signed CDMO contracts for Canada and other fixed markets, plus planned fill-finish and biologics CDMO engagements once CDSCO licensing is in place. It presents CDMO as one of its two reported revenue streams alongside out-licensing and supply. *Size:* Presentations show a revenue split of 90% Outlicensing and Supply / 10% CDMO; management guides to INR950 crores total revenue in FY28 including CDMO, and says existing infrastructure can take six or seven CDMO projects.
 
-**Peptides: significant focus.** KPL manufactures peptide-based injectables (long-acting depot/lyophilized peptide oncology products) at a dedicated EU-GMP oncology unit, supplied largely on an out-licensing/contract basis, with peptide registrations and global peptide-supplier status as a stated growth plan. *Made for:* customers. *Scale:* Peptides are ~40% of total oncology sales; peptide-based lyophilized powder & cake capacity of 15 million units at Unit 3; peptides together with emulsions and liposomes contribute INR150-160 crores of INR503 crores revenue
+**Peptides: significant focus.** KPL manufactures peptide-based (long-acting) oncology injectables — lyophilised peptide vials — as a formulations/out-licensing supplier, with a dedicated peptide-based lyophilisation line and peptide registrations/filings being pursued across geographies. *Made for:* customers. *Scale:* Peptides are ~40% of oncology sales at ~40% EBITDA margin, roughly INR 100 crore in FY26, targeted INR 150 crore FY27 and INR 300 crore of the INR 1,000 crore FY29 goal; Unit 3 lyophilized powder & cake (peptide based) capacity 15 million units
 
 **The rating: Decent — 51 out of 100.** Overall = 40.5% × 53 (business quality) + 27% × 26 (multibagger fit) + 22.5% × 56 (risk safety) + 10% × 100 (relative to the index) = 51 out of 100 → Decent (3 stars).
 
@@ -3707,7 +3783,7 @@
 
 *Core segment · NSE · market cap ₹2,147 cr · full record: [companies/IOLCP.md](companies/IOLCP.md)*
 
-**In the category.** IOLCP has built a dedicated pharmaceutical formulations CDMO facility (1,500 mn tablets/DC-grade per annum) to make finished dosage forms — tablets of ibuprofen, paracetamol and other APIs from its portfolio — to order for customers, mainly anchor customers in Europe. It is also setting up a dedicated plant to toll-manufacture a specialty chemical for a leading global chemical company under a long-term contract. *Size:* Not yet commercialised: ₹110 Cr investment for the 1,500 mn tablet CDMO facility within ₹495 Cr of planned projects, commercialisation expected FY27, development underway with two-three customers; no revenue share stated.
+**In the category.** IOLCP has built a dedicated 1,500 million tablets per annum EU/Hungary-GMP certified formulations CDMO facility to make finished tablets to order for pharmaceutical customers (mainly anchor customers in Europe), converting its own APIs such as ibuprofen and paracetamol into bulk/finished dosage for those clients. It also has a dedicated specialty chemical tolling facility manufacturing under a long-term arrangement for a leading global chemical company. *Size:* Not yet revenue-generating: ₹110 Cr invested in the CDMO plant within a ₹495 Cr three-project programme, commercialisation expected FY27 (Q3 FY27), with development underway with two-three customers; no revenue share stated.
 
 **The rating: Decent — 50 out of 100.** Overall = 40.5% × 62 (business quality) + 27% × 10 (multibagger fit) + 22.5% × 74 (risk safety) + 10% × 56 (relative to the index) = 50 out of 100 → Decent (3 stars).
 
@@ -3791,7 +3867,7 @@
 
 *Core segment · NSE · full record: [companies/BPLPHARMA.md](companies/BPLPHARMA.md)*
 
-**In the category.** Through subsidiaries (Innoxel Lifesciences, and the planned Varenyam Bio biologics unit) the group sells CDMO/CMO services — development and sterile manufacturing of complex injectables, liposomal and long-acting injectables, prefilled syringes and oral liquids — to large generic and innovator pharma clients for US/EU markets. *Size:* Reported as a separate segment: 'Contract Development and Manufacturing Operations' revenue of 7,230.87 out of total 34,543.13 (c.21% of group revenue); 48 projects under CDMO and CMO across 18-19 clients; Innoxel FY27 out-licensing revenue guidance ₹70-90 Cr.
+**In the category.** Through its 55.9%-owned subsidiary Innoxel Lifesciences (and the planned Varenyam Bio biologics/biosimilars plant), the group sells CDMO and CMO services — development and USFDA/EU-GMP-cleared manufacture of complex injectables, liposomal and long-acting formulations, oncology products and 505(b)(2)/ANDA products — to large generic and innovator pharma partners in the US and Europe. It also reports a separate 'Contract Development and Manufacturing Operations' segment alongside its own-product formulation manufacturing and trading. *Size:* Segment revenue from Contract Development and Manufacturing Operations of 7,230.87 (lakhs) out of total 34,543.13, i.e. about 21% of consolidated revenue; Innoxel revenue grew 174% to INR 72.4 crore, with 48 projects across 18-19 clients and FY27 out-licensing revenue guidance of ₹70-90 Cr.
 
 **The rating: Mixed — 49 out of 100.** Overall = 40.5% × 68 (business quality) + 27% × 33 (multibagger fit) + 22.5% × 38 (risk safety) + 10% × 40 (relative to the index) = 49 out of 100 → Mixed (2 stars).
 
@@ -3965,9 +4041,9 @@
 
 *Core segment · NSE · market cap ₹3,374 cr · full record: [companies/SMSPHARMA.md](companies/SMSPHARMA.md)*
 
-**In the category.** Alongside its own API portfolio, SMS Pharmaceuticals sells contract research and manufacturing services (CRAMS/CMO/CDMO) to multinational pharma companies — custom API process development and commercial-scale manufacture for partners such as Mylan, Laurus, Pharmathen and Lupin — and is building dedicated CDMO/peptide platforms (SMS coLab, SMS Peptides) plus a greenfield CDMO site. *Size:* Not stated separately; passages only note "increased traction in CMO business" within total revenue of ₹783 Cr in FY25 and a ₹250–280 Cr capex partly for new products and CMO/CDMO, with meaningful commercial contribution from the new CDMO/peptide platforms expected from FY2028-29.
+**In the category.** Alongside its own generic API portfolio, SMS Pharma sells contract research and manufacturing services (CRAMS/CMO) — manufacturing APIs and intermediates to order for multinational pharma customers such as Mylan, Laurus, Pharmathen and Lupin — and is building a dedicated CDMO platform (SMS coLab) for APIs and peptides. *Size:* not stated (presentations note only 'increased traction in CMO business' against total revenue of ₹783 Cr in FY25; CRAMS installed capacity 1,951 KL; the new SMS coLab CDMO platform has no revenue yet)
 
-**Peptides: emerging focus.** SMS Pharma has set up a dedicated peptide R&D facility under subsidiary SMS Peptides Private Limited, with a separate CEO and team, developing generic peptides (including GLP-1s and cosmetic peptides) and building peptide CRO/CDMO services. Pilot-scale production is targeted for Q4FY27 with first CRO revenue expected Q2FY28 and meaningful contribution from FY29. *Made for:* both. *Scale:* ₹8 crore invested in FY26 to establish the peptide R&D facility plus board approval for up to ₹50 crore loan into SMS Peptides Private Limited; pilot-scale samples targeted Q4FY27, initial CRO revenue Q2FY28, pipeline fully operational by FY29; 'multiple products' under development (number not stated)
+**Peptides: emerging focus.** SMS Pharmaceuticals is building a peptide business through its subsidiary SMS Peptides, with an operational peptide R&D facility working on generic peptides (including GLP-type and cosmetic peptides) plus CRO/CDMO services for external customers. Pilot-scale production is targeted for Q4FY27 with first CRO revenue expected in Q2FY28; the business is currently pre-revenue. *Made for:* both. *Scale:* ₹8 crore invested in FY26 to set up the peptide R&D facility plus a board-approved loan of up to ₹50 crore into SMS Peptides Private Limited (99.9%-owned); development across 'multiple products'; pipeline projected fully operational by FY29; currently no revenue
 
 **The rating: Mixed — 47 out of 100.** Overall = 40.5% × 62 (business quality) + 27% × 26 (multibagger fit) + 22.5% × 40 (risk safety) + 10% × 61 (relative to the index) = 47 out of 100 → Mixed (2 stars).
 
@@ -4113,7 +4189,7 @@
 
 *Pure play · NSE Emerge (SME board) · full record: [companies/INFLUX.md](companies/INFLUX.md)*
 
-**In the category.** Influx Healthtech is a contract development and manufacturing organisation that formulates and manufactures products to order for other companies' brands — dietary and nutritional supplements, cosmetics, ayurvedic/herbal formulations, veterinary/pet feed supplements and homecare products — out of its own GMP-certified facilities, with in-house R&D, regulatory and design services bundled in. *Size:* Not stated as a percentage; the company describes CDMO as its entire business model and says revenue is heavily concentrated in nutraceuticals with a limited client base, and is scaling the nutraceutical CDMO facility from ~35,000 to 75,000 sq ft with a ₹1,009.31 lakh IPO-fund reallocation.
+**In the category.** Contract development and manufacturing services — it develops and manufactures finished nutraceutical/dietary supplement, cosmetic, ayurvedic/herbal, veterinary-and-pet-care and home-care formulations to order for other companies, which sell them under their own labels. It offers end-to-end support including in-house regulatory, design and GMP-compliant manufacturing capacity. *Size:* Effectively the whole company — it sells no own brands; revenue is 'heavily concentrated in nutraceuticals' with a limited client base, and ₹1,009.31 lakhs of IPO proceeds were reallocated to scale the nutraceutical CDMO facility from ~35,000 to 75,000 sq ft; no revenue split stated
 
 **The rating: Mixed — 45 out of 100.** Overall = 45% × 58 (business quality) + 30% × 8 (multibagger fit) + 25% × 64 (risk safety) = 45 out of 100 → Mixed (2 stars).
 
@@ -4163,13 +4239,41 @@
 
 *The sibling skills' full stored reports:* [the analyst's report](../../QualityAnalysis/MANGALAM_analysis.md) · [then against now](../../QualityAnalysis/MANGALAM_comparison.md) · [against the index](../../QualityAnalysis/MANGALAM_stock_to_index.md)
 
+### Zenlabs Ethica Limited (530697)
+
+*Offering · BSE only · full record: [companies/530697.md](companies/530697.md)*
+
+**In the category.** Pharmaceutical contract manufacturing of formulations — the company describes itself as one of India's top 10 pharmaceutical contract manufacturing companies, backed by group contract-manufacturing infrastructure under WHO-GMP compliance, alongside developing, marketing and exporting its own branded drug range. *Size:* not stated
+
+**The rating: Mixed — 44 out of 100.** Overall = 40.5% × 60 (business quality) + 27% × 0 (multibagger fit) + 22.5% × 84 (risk safety) + 10% × 12 (relative to the index) = 44 out of 100 → Mixed (2 stars).
+
+**What the quality checks credit:** *Asset turn* — Every ₹1 of assets produces ₹1.60 of sales — an asset-light business. *Barriers to entry and rationality* — Profit margins have barely moved over the years (±1.7 points) — consistent with rational pricing and few new competitors. *Return on capital (headline)* — For every ₹100 of capital in the business (shareholders' funds + borrowings), it generated ₹23 of operating cash this year — a 23% cash return on capital.
+
+**What they mark down:** *Persistence of growth* — Average sales growth unavailable, but the growth is lumpy from year to year.
+
+**Patterns.** No pattern reaches likely or strong fit. Foundation test: FAIL.
+
+**Risks.** No risk channel is elevated or high. Financial resilience: STRAINED.
+
+**Then against now.** Long-term view: Mixed (44/100). Last one year: Mixed (45/100). The last year looks in line with the long-term picture (+1 points) — the company has held steady in the recent period.
+
+**Against the Nifty 50.** LAGGED the index badly on the long view; LAGGED the index badly over the last year.
+
+**The tape.** ₹26.8 on 2026-12-11 (+17.1% on the year, -33.1% off the year's high); inside its box ₹25.0–32.0, stop ₹22.9. Darvas reading: no signal (0 of 3 gates) — not passed: weekly volume, month-vs-year volume, rising ladder. Earnings power: FALLING.
+
+**Management and ownership.** Outside the skill's universe.
+
+**Restructuring.** Nothing on file.
+
+*The sibling skills' full stored reports:* [the analyst's report](../../QualityAnalysis/530697_analysis.md) · [then against now](../../QualityAnalysis/530697_comparison.md) · [against the index](../../QualityAnalysis/530697_stock_to_index.md)
+
 ### Bajaj Healthcare Limited (BAJAJHCARE)
 
 *Core segment · NSE · full record: [companies/BAJAJHCARE.md](companies/BAJAJHCARE.md)*
 
-**In the category.** Bajaj Healthcare develops and manufactures APIs, intermediates and finished dosage formulations exclusively for third-party clients under CDMO agreements — including a definitive contract with UK/EU customers for 30 APIs — plus CDMO formulation/nutraceutical supply for partners' brands. *Size:* Not stated as a revenue share; a 30-API CDMO agreement with UK/EU customers, commercial CDMO supplies cited behind 68.4% YoY API export growth, and a nutraceutical CDMO launch worth about INR10–12 crore this year.
+**In the category.** Bajaj Healthcare sells contract development and manufacturing to other pharma companies: a definitive CDMO agreement with UK/EU customers for development and exclusive supply of 30 APIs, plus formulation CDMO where it develops products and hands them to marketing partners (e.g. Cenobamate tablets through eight Indian partners) and nutraceutical raw material for an innovator. *Size:* Not stated as a revenue share; disclosed items are a 30-API CDMO agreement with UK/EU customers (earlier 15 APIs), commercial CDMO supplies cited as supporting 68.4% YoY API export growth, and Cenobamate CDMO launch of about INR 10–12 crore in FY27.
 
-**Peptides: emerging focus.** Bajaj Healthcare is building a dedicated commercial peptide plant (~250 kg per annum, solid-phase synthesis plus fermentation) targeted for commissioning by Q4 FY27 with revenue expected in 2028, backed by an R&D peptide synthesis lab and pilot-scale facility. It has developed four peptide molecules with six more under development, using solid- and liquid-phase synthesis for client-specified molecules, with semaglutide (GLP-1) a key targeted launch. *Made for:* customers. *Scale:* Installed capacity ~250 kg per annum (commissioning Q4 FY27, revenue 2028); four peptide molecules developed, two scaled at pilot level, six under development
+**Peptides: emerging focus.** Bajaj Healthcare is building a dedicated commercial peptide API plant (solid-phase synthesis plus fermentation) for pharmaceutical, nutraceutical and cosmetic peptides, including semaglutide, with a pilot-scale peptide lab already running and six peptide molecules in development, some tailored to client requirements. No commercial peptide revenue yet — commissioning is targeted for Q4 FY27 with revenue from FY28. *Made for:* both. *Scale:* Dedicated plant of ~250 kg per annum, completion by 31 March 2027; six peptide molecules under development (four developed, two scaled to pilot); management guides INR70-100 crores in the first full year (FY28-29) rising to roughly INR300 crores at 18-20% EBITDA margin
 
 **The rating: Mixed — 44 out of 100.** Overall = 40.5% × 59 (business quality) + 27% × 18 (multibagger fit) + 22.5% × 58 (risk safety) + 10% × 18 (relative to the index) = 44 out of 100 → Mixed (2 stars).
 
@@ -4197,7 +4301,7 @@
 
 *Core segment · NSE · full record: [companies/SGRL.md](companies/SGRL.md)*
 
-**In the category.** Custom synthesis and contract research-and-manufacturing (CRAMS) of complex, multi-step molecules — customer-specific and patented intermediates for global pharma, agrochemical, specialty-chemical and electronics/semiconductor innovators — alongside its own catalogue pharmaceutical intermediates. *Size:* Not stated separately — management has "refrained from giving CRAMS-specific revenue numbers, but it will definitely be a significant amount"; CRAMS projects are at pilot/commercial-trial stage with commercial supplies expected from Q1FY28, and management expects most future revenue to come from CRAMS.
+**In the category.** SGRL does custom synthesis and contract manufacturing of client-owned, customer-specific molecules — complex multi-step intermediates for pharmaceutical, agrochemical, electronics/semiconductor applications — developed and scaled up under NDAs for global customers in Europe, Japan and South East Asia. This sits in its Speciality & Fine Chemicals vertical alongside its own pharmaceutical intermediates business. *Size:* Not stated as a figure — management says it has "refrained from giving CRAMS-specific revenue numbers, but it will definitely be a significant amount"; pilot trials completed in Q4 FY26 with commercial supplies expected from Q1 FY28, so current revenue contribution is small, while management expects most future revenue to come from CRAMS.
 
 **The rating: Mixed — 44 out of 100.** Overall = 40.5% × 57 (business quality) + 27% × 33 (multibagger fit) + 22.5% × 44 (risk safety) + 10% × 25 (relative to the index) = 44 out of 100 → Mixed (2 stars).
 
@@ -4425,7 +4529,7 @@
 
 *Core segment · NSE · market cap ₹1,852 cr · full record: [companies/MOREPENLAB.md](companies/MOREPENLAB.md)*
 
-**In the category.** Morepen provides contract development and manufacturing services to global pharmaceutical innovators — drug substances (APIs/intermediates) and finished drug products made to customer order, plus analytical research support — under multi-year programmes. *Size:* CDMO revenue of Rs. 58 Cr in Q1 FY27, Rs. 253 Cr in Q2 FY27 and Rs. 311 Cr in H1 FY27; CDMO crossed 52% of API + CDMO revenue in Q2; multi-year mandate of ~Rs. 825 Cr (USD 91 million) from one leading global pharma company.
+**In the category.** Morepen sells contract development and manufacturing services — drug substances and finished drug products, plus analytical research support — under multi-year programmes for global pharmaceutical clients, built off its API chemistry and manufacturing capacity. *Size:* INR825 crore (~USD 91 million) multi-year CDMO mandate; CDMO revenue INR58 crores in Q1 FY27, INR253 crores in Q2 and INR311 crores in H1 FY27, over 52% of API+CDMO revenue, against half-year total revenue of about INR1,330 crores.
 
 **The rating: Mixed — 41 out of 100.** Overall = 40.5% × 57 (business quality) + 27% × 18 (multibagger fit) + 22.5% × 44 (risk safety) + 10% × 29 (relative to the index) = 41 out of 100 → Mixed (2 stars).
 
@@ -4509,7 +4613,7 @@
 
 *Core segment · NSE · market cap ₹1,143 cr · full record: [companies/INDSWFTLAB.md](companies/INDSWFTLAB.md)*
 
-**In the category.** Contract development and manufacturing of finished dosage formulations (tablets, capsules, sachets, liquids) for other pharmaceutical companies' brands — commercialized CDMO partnerships with Viatris (Europe), Manx (UK), Arrotex (Australia), Chanelle, Wockhardt and a Tiefenbacher deal for Atorvastatin. It previously also ran an API/CRAMS contract research and manufacturing business, since divested. *Size:* CDMO revenue was ~₹65 crore of ~₹190 crore export revenue in Q2FY27 (~₹100 crore in H1FY27); management expects ~45% of ~₹750 crore export sales in FY27 to be CDMO, with incremental ₹100-130 crore in FY27 and the CDMO business targeted to grow from ₹180 crore to over ₹600 crore in three years.
+**In the category.** Contract development and manufacturing of finished dosage formulations (tablets, capsules, granules, sachets) for global generic companies — Viatris, Manx, Arrotex, Tiefenbacher, Chanelle and Wockhardt — including products it developed itself (Macrogol) and technology transferred in (Ibuprofen, Clarithromycin granules). *Size:* ~₹65 crore of ~₹190 crore export revenue in Q2 FY27 (about 27% of total sales); CDMO business targeted to grow from ₹180 crore to over ₹600 crore in three years, with ₹100-130 crore incremental revenue in FY27.
 
 **The rating: Mixed — 38 out of 100.** Overall = 40.5% × 55 (business quality) + 27% × 0 (multibagger fit) + 22.5% × 54 (risk safety) + 10% × 36 (relative to the index) = 38 out of 100 → Mixed (2 stars).
 
@@ -4535,9 +4639,9 @@
 
 ### India Pesticides Limited (IPL)
 
-*Core segment · NSE · market cap ₹1,504 cr · full record: [companies/IPL.md](companies/IPL.md)*
+*Offering · NSE · market cap ₹1,504 cr · full record: [companies/IPL.md](companies/IPL.md)*
 
-**In the category.** Alongside its own agrochemical technicals and formulations, IPL sells custom synthesis and contract manufacturing of active ingredients and intermediates, and runs a named CRDMO/CDMO initiative that takes international innovators' research compounds to commercial scale. *Size:* not stated — only that CDMO projects are underway with customers in Japan and the U.S.A. and that CDMO scale-up is one internal milestone toward the promoters' INR 3,000 crore 5-year vision
+**In the category.** Custom synthesis and contract manufacturing of agrochemical active ingredients and intermediates for third parties, plus a named CRDMO initiative under which it helps international innovators scale research-stage compounds to commercial manufacture. *Size:* Not stated — as of FY25 the CRDMO initiative was still at feasibility stage with no revenue attributed to it; by Feb 2026 CDMO projects were underway with customers in Japan and the USA, with no figures given.
 
 **The rating: Mixed — 38 out of 100.** Overall = 40.5% × 48 (business quality) + 27% × 18 (multibagger fit) + 22.5% × 46 (risk safety) + 10% × 31 (relative to the index) = 38 out of 100 → Mixed (2 stars).
 
@@ -4817,7 +4921,7 @@
 
 *Pure play · NSE · market cap ₹2,015 cr · full record: [companies/DCAL.md](companies/DCAL.md)*
 
-**In the category.** Dishman Carbogen Amcis sells integrated contract development and manufacturing services to innovator pharmaceutical companies — process R&D in Switzerland, late-stage clinical and commercial manufacture of APIs, high-potent APIs and intermediates in India, and finished/sterile injectable formulations from its French site. *Size:* CDMO segment was 83% of revenue in FY26 (₹2,441 crore / ₹24,412.5 mn), 78% of H1FY27 revenue (₹9,290.4 mn) and 77% of Q2FY27 (₹3,887.5 mn); the rest is the Marketable Molecules segment.
+**In the category.** Dishman Carbogen Amcis sells integrated contract development and manufacturing services to innovator pharmaceutical companies — process R&D in Switzerland, clinical to commercial API/intermediate/high-potent API manufacturing in India, and finished sterile injectable formulations from its French plant. *Size:* CDMO is a reported segment at ₹24,412.5 mn in FY26 (83% of ₹29,319 mn total revenue); 78% of H1FY27 revenue (₹9,290 mn of ₹11,850 mn), with Marketable Molecules the remainder.
 
 **Peptides: emerging focus.** Dishman Carbogen Amcis is not a peptide producer per se, but its Naroda site manufactured a macrocyclic peptide for a US multinational that launched in the US in July 2026 and is now in the commercial pipeline; it also works with peptide linkers for ADCs and a peptide-derivative oncology project. Management states GLP-1 and peptide production are not core and would need significant capex. *Made for:* customers. *Scale:* one commercial macrocyclic peptide programme manufactured at Naroda, launched in the US in July 2026; no peptide or GLP-1 capacity stated
 
@@ -4847,7 +4951,7 @@
 
 *Pure play · NSE · market cap ₹1,071 cr · full record: [companies/PUNJABCHEM.md](companies/PUNJABCHEM.md)*
 
-**In the category.** Contract development and manufacturing (CDMO/CRAMS) of agrochemical and specialty/performance chemical intermediates and actives made to order for domestic and international innovator agrochemical and pharma companies, backed by in-house R&D, process development, route optimisation and scale-up. It also sells its own catalogue products alongside this. *Size:* CDMO is 55%-60% of total revenue (up from about 45%-48% three years earlier), with the balance being own products; total turnover INR 10.3 Bn / INR 1,030 Crores.
+**In the category.** Punjab Chemicals develops and manufactures molecules to order for other companies — chiefly agrochemical and specialty-chemical innovators in India, Europe and Japan — under CDMO/CRAMS arrangements, often on an exclusive basis, alongside its own catalogue products. *Size:* Management states CDMO is close to 55%-60% of total revenue, up from roughly 45%-48% three years earlier; total turnover INR 10.3 Bn (INR 1,030 Crores).
 
 **The rating: Weak — 34 out of 100.** Overall = 40.5% × 52 (business quality) + 27% × 10 (multibagger fit) + 22.5% × 24 (risk safety) + 10% × 44 (relative to the index) = 34 out of 100 → Weak (1 star).
 
@@ -4870,6 +4974,34 @@
 **Restructuring.** Nothing on file.
 
 *The sibling skills' full stored reports:* [the analyst's report](../../QualityAnalysis/PUNJABCHEM_analysis.md) · [then against now](../../QualityAnalysis/PUNJABCHEM_comparison.md) · [against the index](../../QualityAnalysis/PUNJABCHEM_stock_to_index.md)
+
+### Shivalik Rasayan Limited (SHIVALIK)
+
+*Core segment · NSE · market cap ₹352 cr · full record: [companies/SHIVALIK.md](companies/SHIVALIK.md)*
+
+**In the category.** Contract development and manufacturing services to other pharmaceutical innovators — developing and manufacturing complex molecules, APIs (including NCE-1 and non-infringing routes) and formulations for external customers in regulated markets, plus custom development of agrochemical/specialty molecules. *Size:* Not stated in revenue terms; passages cite 7 products under development for European markets under the CDMO model and the first NCE-1 project delivered in April 2026.
+
+**The rating: Weak — 34 out of 100.** Overall = 40.5% × 31 (business quality) + 27% × 19 (multibagger fit) + 22.5% × 60 (risk safety) + 10% × 30 (relative to the index) = 34 out of 100 → Weak (1 star).
+
+**What the quality checks credit:** *Intangible benefits* — After direct input costs, the company keeps ₹49 of every ₹100 of sales — pricing power customers are happy to pay for.
+
+**What they mark down:** *Return on capital (headline)* — For every ₹100 of capital in the business (shareholders' funds + borrowings), it generated ₹-5 of operating cash this year — a -5% cash return on capital. *Cost of working capital* — About 244 days of cash stays stuck between paying suppliers and collecting from customers — a long cycle that ties up capital. *Persistence of growth* — Sales have grown about 22% a year on average, but the growth is lumpy from year to year.
+
+**Patterns.** No pattern reaches likely or strong fit. Foundation test: PARTIAL.
+
+**Risks.** No risk channel is elevated or high. Financial resilience: STRESSED.
+
+**Then against now.** Long-term view: Weak (34/100). Last one year: Mixed (40/100). The last year looks STRONGER than the long-term picture (+6 points) — the company has improved in the recent period.
+
+**Against the Nifty 50.** LAGGED the index on the long view; LAGGED the index badly over the last year.
+
+**The tape.** ₹255.6 on 2026-12-11 (-32.3% on the year, -41.5% off the year's high); above its box ₹273.9–284.6, stop ₹260.2. Darvas reading: no signal (0 of 3 gates) — not passed: weekly volume, month-vs-year volume, rising ladder. Earnings power: FALLING.
+
+**Management and ownership.** Outside the skill's universe.
+
+**Restructuring.** Nothing on file.
+
+*The sibling skills' full stored reports:* [the analyst's report](../../QualityAnalysis/SHIVALIK_analysis.md) · [then against now](../../QualityAnalysis/SHIVALIK_comparison.md) · [against the index](../../QualityAnalysis/SHIVALIK_stock_to_index.md)
 
 ### ANG Lifesciences India Limited (540694)
 
@@ -4901,7 +5033,7 @@
 
 *Core segment · NSE · market cap ₹1,838 cr · full record: [companies/HIKAL.md](companies/HIKAL.md)*
 
-**In the category.** Hikal sells contract development and manufacturing to innovator and generic customers — process development through commercial-scale manufacture of APIs, intermediates and specialty molecules for pharmaceutical companies, plus custom synthesis and custom manufacturing for global agrochemical innovators. *Size:* CDMO is reported as a revenue split line in both segments: Pharmaceuticals CDMO 51% of segment revenue in Q2FY27 (₹278 Cr segment revenue) and 52% in FY26; Crop Protection CDMO 54% in Q1FY27 and 65% in FY26 — roughly half to two-thirds of each segment, versus Own Products.
+**In the category.** Hikal sells contract development and manufacturing — process development through commercial-scale manufacture of APIs, intermediates and key starting materials for global pharma innovators and emerging biopharma, plus custom synthesis/CDMO for agrochemical innovators and long-term CDMO contracts in animal health. *Size:* CDMO was 51% of pharma revenue in Q2FY27 (pharma revenue Rs 278 crore; CDMO 59% in Q1FY27, 52% in Q2FY26), described elsewhere as roughly 30-40% of pharma sales; crop protection also has a CDMO portion, and a multi-year CDMO contract with a Europe-based global agrochemical company was signed.
 
 **Peptides: emerging focus.** Hikal is evaluating entry into peptides and the broader GLP-1 segment based on customer demand, and has built an HPAPI/high-potency laboratory with capability for next-generation modalities including peptide drug conjugates. It says it is already making one peptide product with cosmetics/specialty-chemical application. *Made for:* customers. *Scale:* one peptide product already being done (cosmetics/specialty chemicals); investment so far limited to a laboratory only
 
@@ -5121,7 +5253,7 @@
 
 *Core segment · NSE · market cap ₹519 cr · full record: [companies/KOPRAN.md](companies/KOPRAN.md)*
 
-**In the category.** Kopran provides contract development and manufacturing to other pharmaceutical companies — CMO and CDMO projects for oral solid dosage forms/formulations for regulated markets (UK, Canada, US), plus API custom synthesis and development under development-and-manufacturing agreements with international drug companies. *Size:* Less than 5% of revenue (Feb 2024 and May 2024 calls); management targets 50%+ of business from CMO/CDMO within two years; CMO projects for 15 dosage forms and CDMO projects for 11 dosage forms completed or near completion, plus 8 CMO and 10 CDMO dosage forms under development.
+**In the category.** Kopran does contract development and contract manufacturing of finished dosage forms (and offers custom synthesis/custom manufacturing of APIs) for other pharmaceutical companies' brands, aimed at regulated markets such as the UK, Europe and Canada. It reports CMO/CDMO projects by count — 15 CMO and 11 CDMO dosage forms completed or near completion, with 8 CMO and 10 CDMO more under development — under development and manufacturing agreements with international drug companies. *Size:* Less than 5% of revenue as stated in the Feb 2024 and May 2024 calls ('we are only covering 5% of our revenue on the CDMO side'); management targets 20-25% next year rising to over 50-60% of business within two years.
 
 **The rating: Weak — 28 out of 100.** Overall = 40.5% × 55 (business quality) + 27% × 0 (multibagger fit) + 22.5% × 24 (risk safety) + 10% × 6 (relative to the index) = 28 out of 100 → Weak (1 star).
 
@@ -5177,7 +5309,7 @@
 
 *Core segment · NSE · market cap ₹1,915 cr · full record: [companies/SOLARA.md](companies/SOLARA.md)*
 
-**In the category.** Contract research and manufacturing services (CRAMS/CDMO) — custom development and manufacture of molecules and intermediates for pharmaceutical customers — alongside its own catalogue/generic APIs. The CRAMS business is reported and managed separately and was to be carved out into a new entity, Synthix Global Pharma Solutions. *Size:* CRAMS plus Polymers delivered revenues of ~INR 1,080 Mn in FY25; CRAMS alone is ~INR 10-12 crore annually and described as 'very subscale', against total company revenue of ~INR 10,131 Mn in 9M'25.
+**In the category.** Contract research and manufacturing services (CRAMS/CDMO) — development and manufacture of molecules to order for other pharmaceutical companies, alongside its own catalogue API business. *Size:* CRAMS alone ~INR 10-12 crores per year; CRAMS plus Polymers delivered ~INR 1,080 Mn (~INR 108 crores) of FY25 revenue, versus quarterly company revenue of ~INR 3,000 Mn — explicitly called 'very subscale'
 
 **Peptides: emerging focus.** Solara has recently entered the peptide space, positioning itself in the peptide manufacturing value chain supplying some of the larger players rather than big pharma. Management describes it as early days with no revenue or capacity detail disclosed. *Made for:* customers.
 
@@ -5207,7 +5339,7 @@
 
 *So the list can be checked: every company the reading model read and did not list, with its reason.*
 
-### Touches the category only at the edge (9)
+### Touches the category only at the edge (10)
 
 | Company | What it does there | Why not a member |
 |---|---|---|
@@ -5218,10 +5350,11 @@
 | DEEPAKNTR — Deepak Nitrite Ltd. | Deepak Nitrite is a diversified chemical manufacturer that says its upgraded facilities/safety credentials are helping it attract global partnerships in the CDMO and CMO space, i.e. prospective custom manufacturing… | Management explicitly states it is not a CDMO company but a diversified chemical manufacturer, and elsewhere describes CDMO firms as its customers/importers of its products rather than itself as the service provider. The only positive signal is… |
 | POLYMED — Poly Medicure Ltd. | Poly Medicure describes exploring "contract design and manufacturing operations" (CDMO) for other companies in medical devices, including its acquired cardiology business PendraCare, which already supplies two large… | The passages present CDMO only as a prospective opportunity the company is "trying to figure out" and "the first time we have explored", with no revenue, named segment or disclosed scale, and the one concrete instance is an acquired subsidiary's OEM/device… |
 | ZIMLAB — Zim Laboratories Limited | Management describes a CDMO-type arrangement in which Zim develops formulations for other companies, while explicitly disclaiming pure contract manufacturing — i.e. development work for third-party products rather than… | The only passage is a fragmentary call remark in which the speaker accepts the label of a 'CDMO model where we develop for' others but immediately says the company is 'not into pure contract manufacturing', so the connection is real but marginal and… |
+| 531173 — Syschem (India) Ltd. | The passages only hint that the company could act as a contract manufacturer for large pharmaceutical companies and pharmaceutical traders; no actual contract development or manufacturing service, customer or product… | The single passage lists rising use of contract manufacturing services by large pharma companies and traders as an OPPORTUNITY in the company's SWOT, which implies it positions itself as a potential supplier of such services rather than reporting any… |
 | ANUHPHR — Anuh Pharma Limited | The passages indicate only a stated strategic focus on CDMO work alongside global market expansion, implying some contract development/manufacturing activity for other pharmaceutical companies; no products, customers… | The sole evidence is one repeated chairman-style sentence in two annual reports saying the company is positioned to leverage a trend 'through strategic CDMO focus', with no named CDMO segment, customer, contract or revenue figure. That shows an edge-level or… |
 | DAICHI — Dai-Ichi Karkaria Limited | A single ambiguous mention of beginning "third-party manufacturing" of dispersants used in agrochemical WP and WDG formulations, alongside its own SC formulation launches. | The only passage mentions third-party manufacturing of dispersants in the agrochemicals business, which at most is a toehold in contract manufacturing and is not described as a named segment, with no customers, revenue or custom-synthesis work for innovators… |
 
-### Read and found to be a buyer, a user or a victim (46)
+### Read and found to be a buyer, a user or a victim (50)
 
 | Company | Why not a member |
 |---|---|
@@ -5238,6 +5371,7 @@
 | VINEETLAB — Vineet Laboratories Limited | Every passage is generic industry or policy commentary about India's pharma sector — the growth of CDMOs/CROs and the trend of major pharma companies relying on contract manufacturers — with no statement that Vineet Laboratories itself provides contract development or manufacturing to other… |
 | FDC — FDC Limited | The passages show FDC on the buying side of contract development and manufacturing — its R&D does product development at a CDMO, tech transfer to CMO sites and site transfers between CMO sites and in-house facilities — rather than selling such services to other companies' products. The only other… |
 | 524288 — Aimco Pesticides Ltd. | All three passages appear under 'Future Plan of Action' and say only that the company is 'actively pursuing' contract research and manufacturing (CRAMS) opportunities alongside export registrations and its own branded retail products. No passage shows an existing CRAMS contract, customer, order or… |
+| ORCHPHARMA — Orchid Pharma Limited | The company explicitly denies doing contract development/manufacturing work, stating it does not do CRAMS and that all IP is owned by Orchid itself. The only CDMO reference is a discussion that admittedly never materialized and is merely a possible future option, so the passages show no actual… |
 | GLAXO — Glaxosmithkline Pharmaceuticals Ltd. | Both passages show GSK Pharmaceuticals as a BUYER of contract manufacturing — about two-thirds of its products are made by third-party CMOs, and a fire occurred at one of its contract manufacturers' sites. Nothing indicates it sells development or manufacturing services to other companies' products. |
 | INDGN — Indegene Ltd. | The only CDMO mentions come from management explicitly distinguishing Indegene from CDMOs/CRAMS players, stating CDMOs operate in lab and manufacturing segments the company does not. CDMOs are described as other participants in the pharma value chain, not a service Indegene sells. |
 | NATCOPHARM — NATCO Pharma Ltd. | Management states repeatedly and explicitly that NATCO does not do CDMO, because patent-challenging generics and contract manufacturing for innovators are incompatible positions. The only positive mention is a forward-looking Biosecure Act tailwind note about Indian manufacturers standing to… |
@@ -5250,6 +5384,7 @@
 | 542678 — Cian Healthcare Limited | Both passages are generic Indian pharmaceutical industry commentary from the annual report's market-overview section, describing the sector's CDMO and contract research and manufacturing presence rather than anything Cian Healthcare itself sells. No passage shows the company offering contract… |
 | TATVA — Tatva Chintan Pharma Chem Limited | The single passage is an analyst's question that uses "CDMO type exclusivity" only as a comparison when probing whether some intermediate supply is patented or generic, and the company's own answer is not included. Nothing here is the company describing itself as selling contract development or… |
 | SIGACHI — Sigachi Industries Limited | The single passage only cites an industry-level trend — India emerging as a preferred CDMO destination with a 14–15% CAGR — without stating that Sigachi itself develops or manufactures products to order for other companies. No passage shows the company selling contract development or manufacturing… |
+| 538964 — Mercury Laboratories Limited | The single passage is a generic industry-outlook remark from the annual report about the role CDMOs and CMOs can play in India's pharmaceutical landscape, not a statement that Mercury Laboratories offers contract development or manufacturing services. Nothing in the passages shows the company… |
 | 524828 — Bdh Industries Ltd. | The single passage is a generic description of India's pharmaceutical ecosystem, which merely mentions contract research and manufacturing as one part of the national industry. Nothing shows Bdh Industries selling contract development or manufacturing services to other companies' products. |
 | 524202 — Lactose (India) Ltd. | The single passage is generic industry commentary describing how the Indian pharmaceutical sector has evolved to include contract development and manufacturing capabilities, not a statement about what this company does. No passage shows Lactose (India) Ltd. selling contract development or… |
 | ONYX — Onyx Biotec Limited | The single passage is a generic industry-outlook note stating that India is emerging as a preferred CDMO hub, not a description of the company providing contract development or manufacturing services to customers. Nothing in the passages shows Onyx Biotec selling contract development or… |
@@ -5262,140 +5397,153 @@
 | SYNCOMF — Syncom Formulations (India) Limited | A lead, but none of its stored documents uses the category's terms, strong or supporting. |
 | TATACHEM — Tata Chemicals Ltd. | The two passages contain no mention of contract development or manufacturing for other companies — one discusses Chinese demand affecting synthetic (soda ash) and the other is a shareholder request about disclosing plant shutdowns. Nothing shows Tata Chemicals selling CDMO/CRAMS or custom… |
 | 523620 — Phaarmasia Ltd. | All three passages are identical boilerplate describing the Indian pharmaceutical sector's segments, listing 'contract research & manufacturing' as one industry segment alongside generics, vaccines and biosimilars. Nothing attributes contract development or manufacturing services to Phaarmasia… |
-| 524506 — Coral Laboratories Ltd. | A lead, but none of its stored documents uses the category's terms, strong or supporting. |
+| 524400 — Ishita Drugs & Industries Ltd. | The passages only describe the company's internal R&D — process development for its own bulk drugs, analytical methods and chemical synthesis — with benefits accruing to its own yields, margins and product quality. Nothing indicates it develops or manufactures drug substances, intermediates or… |
 | 530313 — Kimia Biosciences Limited | The only mentions of contract research & manufacturing appear in generic industry-overview text listing segments of the Indian pharmaceutical sector, not as something Kimia Biosciences offers. No passage shows the company developing or manufacturing drug substances, intermediates or formulations… |
 | 531726 — Panchsheel Organics Ltd. | A lead, but none of its stored documents uses the category's terms, strong or supporting. |
 | ALBERTDAVD — Albert David Limited | The only mentions are a senior-management job title ("Head- QA (Contract Manufacturing)") and a generic industry-level remark about how pharma contract manufacturing companies pursue growth — neither shows Albert David selling development or manufacturing services to other companies' products. The… |
 | ARISTO — Aristo Bio-Tech And Lifescience Limited | A lead, but none of its stored documents uses the category's terms, strong or supporting. |
+| ENCUBE — Encube Ethicals Limited | A lead, but none of its stored documents uses the category's terms, strong or supporting. |
 | INDOAMIN — Indo Amines Limited | The passages only mention in-house process development and scale-up of the company's own products (e.g. Benzoguanamine at its Mahad plant) and directors' experience in process development — no sale of development or manufacturing services to other companies' products. Nothing in the text shows… |
 | KILITCH — Kilitch Drugs (India) Limited | The only mention of contract manufacturing is a generic sentence about the Indian pharmaceutical industry's growth opportunities, not a description of what Kilitch Drugs itself sells. No passage shows the company developing or manufacturing products to order for other companies' brands. |
 | MEDICO — Medico Remedies Limited | A lead, but none of its stored documents uses the category's terms, strong or supporting. |
+| WANBURY — Wanbury Limited | The passages describe only in-house R&D for Wanbury's own molecules (Sertraline backward integration, Metformin yield improvement, process and cost optimisation) and sales of API/drug substance to customers who make drug products — i.e. its own catalogue products, not development or manufacturing… |
 | ZENITHDRUG — Zenith Drugs Limited | A lead, but none of its stored documents uses the category's terms, strong or supporting. |
 
-### Mention it, never as a seller (31)
+### Mention it, never as a seller (27)
 
 *The category's terms occur in these companies' documents, but not in a seller's voice in any call, presentation or filing — typically an annual report's own risk section. Not read by the model.*
 
-531173, 538964, ABSLAMC, APARINDS, APLLTD, AXISCADES, BALKRISIND, BIKAJI, BLUESTARCO, CHAMBLFERT, CORONA, CRAFTSMAN, GMMPFAUDLR, GODREJIND, HSCL, IFCI, INDIACEM, MAHSCOOTER, MANKIND, MOTHERSON, ORCHPHARMA, ROUTE, SHIVALIK, SHRIRAMFIN, SPARC, SYRMA, TATACAP, TATACONSUM, THYROCARE, TIMETECHNO, UPL
+ABSLAMC, APARINDS, APLLTD, AXISCADES, BALKRISIND, BIKAJI, BLUESTARCO, CHAMBLFERT, CORONA, CRAFTSMAN, GMMPFAUDLR, GODREJIND, HSCL, IFCI, INDIACEM, MAHSCOOTER, MANKIND, MOTHERSON, ROUTE, SHRIRAMFIN, SPARC, SYRMA, TATACAP, TATACONSUM, THYROCARE, TIMETECHNO, UPL
 
-### Leads from beyond the stores (93)
+### Leads from beyond the stores (104)
 
 *Companies with nothing on file before a category run fetched them: where the lead came from, what could be fetched, and where the company's own documents then placed it.*
 
 | Company | Listed on | Lead from | Fetched into the stores | Placed as |
 |---|---|---|---|---|
-| 524790 — Everest Organics Ltd. | BSE only | the reading model's knowledge, put forward | statements, annual reports, presentations | offering |
-| 531569 — Sanjivani Paranteral Ltd. | BSE only | the reading model's knowledge | statements, calls, annual reports, presentations | core segment |
-| 532039 — Zenotech Laboratories Ltd. | BSE only | the reading model's knowledge | statements, annual reports | pure play |
-| 533315 — Innovassynth Technologies (Ind | BSE only | the reading model's knowledge | statements, annual reports, presentations | core segment |
-| 537536 — Denis Chem Lab Ltd | BSE only | the reading model's knowledge | statements, annual reports | offering |
-| 540686 — Smruthi Organics Limited | BSE only | the reading model's knowledge, put forward | statements, annual reports | offering |
-| 540694 — ANG Lifesciences India Limited | BSE only | the reading model's knowledge | statements, annual reports, presentations | core segment |
-| 544409 — Astonea Labs Limited | BSE SME board | the reading model's knowledge | statements, annual reports, presentations | core segment |
-| ACCPL — Accretion Pharmaceuticals Limited | NSE Emerge (SME board) | the reading model's knowledge | statements, calls, annual reports, presentations | pure play |
-| AMANTA — Amanta Healthcare Limited | NSE | the reading model's knowledge, put forward | statements, calls, annual reports, presentations | offering |
-| ASTEC — Astec LifeSciences Limited | NSE | the reading model's knowledge, put forward | statements, annual reports | core segment |
-| ATUL — Atul Limited | NSE | the reading model's knowledge | statements, annual reports, presentations, filings | offering |
-| BAFNAPH — Bafna Pharmaceuticals Limited | NSE | put forward | statements, annual reports | core segment |
-| BAJAJHCARE — Bajaj Healthcare Limited | NSE | the reading model's knowledge | statements, calls, annual reports, presentations | core segment |
-| BETA — Beta Drugs Limited | NSE | the reading model's knowledge, put forward | statements, calls, annual reports, presentations | core segment |
-| BHAGCHEM — Bhagiradha Chemicals & Industries Limited | NSE | the reading model's knowledge | statements, annual reports, presentations | core segment |
-| BPLPHARMA — Bharat Parenterals Limited | NSE | the reading model's knowledge | statements, calls, annual reports, presentations | core segment |
-| BROOKS — Brooks Laboratories Limited | NSE | the reading model's knowledge, put forward | statements, annual reports | core segment |
-| CHEMPLASTS — Chemplast Sanmar Limited | NSE | the reading model's knowledge | statements, calls, annual reports, presentations | core segment |
-| DCAL — Dishman Carbogen Amcis Limited | NSE | the reading model's knowledge, put forward | statements, calls, annual reports, presentations | pure play |
-| DSFCL — DCM Shriram Fine Chemicals Limited | NSE | the reading model's knowledge | statements, annual reports | core segment |
-| EXCELINDUS — Excel Industries Limited | NSE | the reading model's knowledge | statements, calls, annual reports, presentations | core segment |
-| FERMENTA — Fermenta Biotech Limited | NSE | the reading model's knowledge, put forward | statements, annual reports, presentations | offering |
-| GUFICBIO — Gufic Biosciences Limited | NSE | the reading model's knowledge | statements, calls, annual reports, presentations | core segment |
-| GUJTHEM — Gujarat Themis Biosyn Limited | NSE | the reading model's knowledge, put forward | statements, calls, annual reports, presentations | core segment |
-| HIKAL — Hikal Limited | NSE | the reading model's knowledge, put forward | statements, calls, annual reports, presentations | core segment |
-| INDOCO — Indoco Remedies Limited | NSE | the reading model's knowledge, put forward | statements, calls, annual reports, presentations | core segment |
-| INDSWFTLAB — Ind-Swift Laboratories Limited | NSE | the reading model's knowledge, put forward | statements, calls, annual reports, presentations | core segment |
-| INFLUX — Influx Healthtech Limited | NSE Emerge (SME board) | the reading model's knowledge | statements, calls, annual reports, presentations | pure play |
-| INNOVACAP — Innova Captab Limited | NSE | the reading model's knowledge, put forward | statements, calls, annual reports, presentations | pure play |
-| IOLCP — IOL Chemicals and Pharmaceuticals Limited | NSE | put forward | statements, calls, annual reports, presentations | core segment |
-| IPL — India Pesticides Limited | NSE | the reading model's knowledge | statements, calls, annual reports, presentations | core segment |
-| KOPRAN — Kopran Limited | NSE | put forward | statements, calls, annual reports, presentations | core segment |
-| KPL — Kwality Pharmaceuticals Limited | NSE | put forward | statements, calls, annual reports, presentations | core segment |
-| KREBSBIO — Krebs Biochemicals and Industries Limited | NSE | the reading model's knowledge, put forward | statements, annual reports | offering |
-| LINCOLN — Lincoln Pharmaceuticals Limited | NSE | put forward | statements, calls, annual reports, presentations | offering |
-| MAKERSL — Makers Laboratories Limited | NSE | the reading model's knowledge | statements, annual reports | offering |
-| MANGALAM — Mangalam Drugs And Organics Limited | NSE | put forward | statements, annual reports, presentations | offering |
-| MEDICAMEQ — Medicamen Biotech Limited | NSE | the reading model's knowledge, put forward | statements, annual reports, presentations | core segment |
-| MOREPENLAB — Morepen Laboratories Limited | NSE | the reading model's knowledge, put forward | statements, calls, annual reports, presentations | core segment |
-| NACLIND — NACL Industries Limited | NSE | the reading model's knowledge | statements, annual reports, presentations | offering |
-| NECLIFE — Nectar Lifesciences Limited | NSE | put forward | statements, annual reports, presentations | core segment |
-| PAUSHAKLTD — Paushak Limited | NSE | the reading model's knowledge, put forward | statements, annual reports | offering |
-| PUNJABCHEM — Punjab Chemicals & Crop Protection Limited | NSE | the reading model's knowledge, put forward | statements, calls, annual reports, presentations | pure play |
-| RPGLIFE — RPG Life Sciences Limited | NSE | the reading model's knowledge | statements, calls, annual reports, presentations | offering |
-| SAIPARENT — Sai Parenterals Limited | NSE | the reading model's knowledge, put forward | statements, calls, annual reports, presentations | pure play |
-| SAKAR — Sakar Healthcare Limited | NSE | the reading model's knowledge | statements, calls, annual reports, presentations | core segment |
-| SENORES — Senores Pharmaceuticals Limited | NSE | the reading model's knowledge, put forward | statements, calls, annual reports, presentations | core segment |
-| SGRL — Shree Ganesh Remedies Limited | NSE | the reading model's knowledge | statements, calls, annual reports, presentations | core segment |
-| SMSPHARMA — SMS Pharmaceuticals Limited | NSE | the reading model's knowledge, put forward | statements, calls, annual reports, presentations | core segment |
-| SOLARA — Solara Active Pharma Sciences Limited | NSE | the reading model's knowledge, put forward | statements, calls, annual reports, presentations | core segment |
-| SOTAC — Sotac Pharmaceuticals Limited | NSE Emerge (SME board) | the reading model's knowledge, put forward | statements, annual reports | pure play |
-| SYMBIOTEC — Symbiotec Pharmalab Limited | NSE | the reading model's knowledge | statements, calls, presentations | core segment |
-| TRANSPEK — Transpek Industry Limited | NSE | the reading model's knowledge | statements, calls, annual reports, presentations | offering |
-| UNICHEMLAB — Unichem Laboratories Limited | NSE | the reading model's knowledge, put forward | statements, annual reports, presentations | core segment |
-| VIVIMEDLAB — Vivimed Labs Limited | NSE | put forward | statements, annual reports, presentations | offering |
-| WINDLAS — Windlas Biotech Limited | NSE | the reading model's knowledge, put forward | statements, calls, annual reports, presentations | pure play |
-| 523620 — Phaarmasia Ltd. | BSE only | the reading model's knowledge | statements, annual reports | not a member |
-| 524202 — Lactose (India) Ltd. | BSE only | the reading model's knowledge | statements, annual reports | not a member |
-| 524288 — Aimco Pesticides Ltd. | BSE only | the reading model's knowledge | statements, calls, annual reports, presentations | not a member |
-| 524506 — Coral Laboratories Ltd. | BSE only | the reading model's knowledge | statements, annual reports | not a member |
-| 524828 — Bdh Industries Ltd. | BSE only | the reading model's knowledge | statements, annual reports | not a member |
-| 530233 — Auro Laboratories Ltd. | BSE only | put forward | statements, annual reports | not a member |
-| 530313 — Kimia Biosciences Limited | BSE only | the reading model's knowledge | statements, annual reports | not a member |
-| 531726 — Panchsheel Organics Ltd. | BSE only | the reading model's knowledge | statements | not a member |
-| 542678 — Cian Healthcare Limited | BSE SME board | the reading model's knowledge | statements, annual reports | not a member |
-| ALBERTDAVD — Albert David Limited | NSE | put forward | statements, annual reports | not a member |
-| ANUHPHR — Anuh Pharma Limited | NSE | the reading model's knowledge | statements, annual reports, presentations | peripheral |
-| ARISTO — Aristo Bio-Tech And Lifescience Limited | NSE Emerge (SME board) | the reading model's knowledge | statements, annual reports | not a member |
-| BALPHARMA — Bal Pharma Limited | NSE | put forward | statements, annual reports, presentations | not a member |
-| BHARATRAS — Bharat Rasayan Limited | NSE | the reading model's knowledge, put forward | statements, annual reports | not a member |
-| BLISSGVS — Bliss GVS Pharma Limited | NSE | the reading model's knowledge, put forward | statements, annual reports, presentations | not a member |
-| DAICHI — Dai-Ichi Karkaria Limited | NSE | the reading model's knowledge | statements, annual reports, presentations | peripheral |
-| ENCUBE — Encube Ethicals Limited | NSE | the reading model's knowledge, put forward | statements | known, unconfirmed |
-| FDC — FDC Limited | NSE | put forward | statements, calls, annual reports, presentations | not a member |
-| HESTERBIO — Hester Biosciences Limited | NSE | put forward | statements, calls, annual reports, presentations | not a member |
-| INDOAMIN — Indo Amines Limited | NSE | the reading model's knowledge | statements, annual reports, presentations | not a member |
-| KILITCH — Kilitch Drugs (India) Limited | NSE | the reading model's knowledge | statements, calls, annual reports | not a member |
-| LYKALABS — Lyka Labs Limited | NSE | the reading model's knowledge | statements, annual reports | not a member |
-| MEDICO — Medico Remedies Limited | NSE | the reading model's knowledge | statements, annual reports, presentations | not a member |
-| ONYX — Onyx Biotec Limited | NSE Emerge (SME board) | the reading model's knowledge | statements, annual reports | not a member |
-| PANACEABIO — Panacea Biotec Limited | NSE | the reading model's knowledge, put forward | statements, annual reports, presentations | not a member |
-| PFIZER — Pfizer Limited | NSE | put forward | statements, annual reports, filings | not a member |
-| PRASOLCHEM — Prasol Chemicals Limited | NSE | the reading model's knowledge | statements, calls, presentations | not a member |
-| REMUS — Remus Pharmaceuticals Limited | NSE Emerge (SME board) | put forward | statements, calls, annual reports, presentations | not a member |
-| SIGACHI — Sigachi Industries Limited | NSE | put forward | statements, calls, annual reports, presentations | not a member |
-| SUVEN — Suven Life Sciences Limited | NSE | put forward | statements, annual reports, presentations | not a member |
-| SYNCOMF — Syncom Formulations (India) Limited | NSE | the reading model's knowledge | statements, annual reports | not a member |
-| TATVA — Tatva Chintan Pharma Chem Limited | NSE | the reading model's knowledge, put forward | statements, calls, annual reports, presentations | not a member |
-| THEMISMED — Themis Medicare Limited | NSE | put forward | statements, calls, annual reports, presentations | not a member |
-| VINEETLAB — Vineet Laboratories Limited | NSE | put forward | statements, annual reports | not a member |
-| ZENITHDRUG — Zenith Drugs Limited | NSE Emerge (SME board) | the reading model's knowledge | statements, annual reports | not a member |
-| ZIMLAB — Zim Laboratories Limited | NSE | the reading model's knowledge, put forward | statements, calls, annual reports, presentations | peripheral |
+| 524790 — Everest Organics Ltd. | BSE only | the reading model's knowledge, put forward, a lead in an earlier run | statements, annual reports, presentations | offering |
+| 530697 — Zenlabs Ethica Limited | BSE only | a lead in an earlier run | statements, annual reports | offering |
+| 531569 — Sanjivani Paranteral Ltd. | BSE only | the reading model's knowledge, a lead in an earlier run | statements, calls, annual reports, presentations | core segment |
+| 532039 — Zenotech Laboratories Ltd. | BSE only | the reading model's knowledge, a lead in an earlier run | statements, annual reports | pure play |
+| 533315 — Innovassynth Technologies (Ind | BSE only | the reading model's knowledge, a lead in an earlier run | statements, annual reports, presentations | core segment |
+| 537536 — Denis Chem Lab Ltd | BSE only | the reading model's knowledge, a lead in an earlier run | statements, annual reports | offering |
+| 540686 — Smruthi Organics Limited | BSE only | the reading model's knowledge, put forward, a lead in an earlier run | statements, annual reports | offering |
+| 540694 — ANG Lifesciences India Limited | BSE only | the reading model's knowledge, a lead in an earlier run | statements, annual reports, presentations | core segment |
+| 544409 — Astonea Labs Limited | BSE SME board | the reading model's knowledge, a lead in an earlier run | statements, annual reports, presentations | core segment |
+| ACCPL — Accretion Pharmaceuticals Limited | NSE Emerge (SME board) | the reading model's knowledge, a lead in an earlier run | statements, calls, annual reports, presentations | pure play |
+| AMANTA — Amanta Healthcare Limited | NSE | the reading model's knowledge, put forward, a lead in an earlier run | statements, calls, annual reports, presentations | offering |
+| ASTEC — Astec LifeSciences Limited | NSE | the reading model's knowledge, put forward, a lead in an earlier run | statements, annual reports | core segment |
+| ATUL — Atul Limited | NSE | the reading model's knowledge, a lead in an earlier run | statements, annual reports, presentations, filings | offering |
+| BAFNAPH — Bafna Pharmaceuticals Limited | NSE | put forward, a lead in an earlier run | statements, annual reports | core segment |
+| BAJAJHCARE — Bajaj Healthcare Limited | NSE | the reading model's knowledge, a lead in an earlier run | statements, calls, annual reports, presentations | core segment |
+| BETA — Beta Drugs Limited | NSE | the reading model's knowledge, put forward, a lead in an earlier run | statements, calls, annual reports, presentations | core segment |
+| BHAGCHEM — Bhagiradha Chemicals & Industries Limited | NSE | the reading model's knowledge, a lead in an earlier run | statements, annual reports, presentations | core segment |
+| BPLPHARMA — Bharat Parenterals Limited | NSE | the reading model's knowledge, a lead in an earlier run | statements, calls, annual reports, presentations | core segment |
+| BROOKS — Brooks Laboratories Limited | NSE | the reading model's knowledge, put forward, a lead in an earlier run | statements, annual reports | core segment |
+| CHEMPLASTS — Chemplast Sanmar Limited | NSE | the reading model's knowledge, a lead in an earlier run | statements, calls, annual reports, presentations | core segment |
+| DCAL — Dishman Carbogen Amcis Limited | NSE | the reading model's knowledge, put forward, a lead in an earlier run | statements, calls, annual reports, presentations | pure play |
+| DSFCL — DCM Shriram Fine Chemicals Limited | NSE | the reading model's knowledge, a lead in an earlier run | statements, annual reports | core segment |
+| EXCELINDUS — Excel Industries Limited | NSE | the reading model's knowledge, a lead in an earlier run | statements, calls, annual reports, presentations | core segment |
+| FERMENTA — Fermenta Biotech Limited | NSE | the reading model's knowledge, put forward, a lead in an earlier run | statements, annual reports, presentations | offering |
+| FREDUN — Fredun Pharmaceuticals Limited | NSE | a lead in an earlier run | statements, calls, annual reports, presentations | pure play |
+| GUFICBIO — Gufic Biosciences Limited | NSE | the reading model's knowledge, a lead in an earlier run | statements, calls, annual reports, presentations | core segment |
+| GUJTHEM — Gujarat Themis Biosyn Limited | NSE | the reading model's knowledge, put forward, a lead in an earlier run | statements, calls, annual reports, presentations | offering |
+| HIKAL — Hikal Limited | NSE | the reading model's knowledge, put forward, a lead in an earlier run | statements, calls, annual reports, presentations | core segment |
+| INDOCO — Indoco Remedies Limited | NSE | the reading model's knowledge, put forward, a lead in an earlier run | statements, calls, annual reports, presentations | core segment |
+| INDSWFTLAB — Ind-Swift Laboratories Limited | NSE | the reading model's knowledge, put forward, a lead in an earlier run | statements, calls, annual reports, presentations | core segment |
+| INFLUX — Influx Healthtech Limited | NSE Emerge (SME board) | the reading model's knowledge, a lead in an earlier run | statements, calls, annual reports, presentations | pure play |
+| INNOVACAP — Innova Captab Limited | NSE | the reading model's knowledge, put forward, a lead in an earlier run | statements, calls, annual reports, presentations | pure play |
+| IOLCP — IOL Chemicals and Pharmaceuticals Limited | NSE | put forward, a lead in an earlier run | statements, calls, annual reports, presentations | core segment |
+| IPL — India Pesticides Limited | NSE | the reading model's knowledge, a lead in an earlier run | statements, calls, annual reports, presentations | offering |
+| KOPRAN — Kopran Limited | NSE | put forward, a lead in an earlier run | statements, calls, annual reports, presentations | core segment |
+| KPL — Kwality Pharmaceuticals Limited | NSE | put forward, a lead in an earlier run | statements, calls, annual reports, presentations | core segment |
+| KREBSBIO — Krebs Biochemicals and Industries Limited | NSE | the reading model's knowledge, put forward, a lead in an earlier run | statements, annual reports | offering |
+| LINCOLN — Lincoln Pharmaceuticals Limited | NSE | put forward, a lead in an earlier run | statements, calls, annual reports, presentations | core segment |
+| MAKERSL — Makers Laboratories Limited | NSE | the reading model's knowledge, a lead in an earlier run | statements, annual reports | offering |
+| MANGALAM — Mangalam Drugs And Organics Limited | NSE | put forward, a lead in an earlier run | statements, annual reports, presentations | offering |
+| MEDICAMEQ — Medicamen Biotech Limited | NSE | the reading model's knowledge, put forward, a lead in an earlier run | statements, annual reports, presentations | core segment |
+| MOREPENLAB — Morepen Laboratories Limited | NSE | the reading model's knowledge, put forward, a lead in an earlier run | statements, calls, annual reports, presentations | core segment |
+| NACLIND — NACL Industries Limited | NSE | the reading model's knowledge, a lead in an earlier run | statements, annual reports, presentations | offering |
+| NECLIFE — Nectar Lifesciences Limited | NSE | put forward, a lead in an earlier run | statements, annual reports, presentations | core segment |
+| PAUSHAKLTD — Paushak Limited | NSE | the reading model's knowledge, put forward, a lead in an earlier run | statements, annual reports | offering |
+| PUNJABCHEM — Punjab Chemicals & Crop Protection Limited | NSE | the reading model's knowledge, put forward, a lead in an earlier run | statements, calls, annual reports, presentations | pure play |
+| RPGLIFE — RPG Life Sciences Limited | NSE | the reading model's knowledge, a lead in an earlier run | statements, calls, annual reports, presentations | offering |
+| SAIPARENT — Sai Parenterals Limited | NSE | the reading model's knowledge, put forward, a lead in an earlier run | statements, calls, annual reports, presentations | core segment |
+| SAKAR — Sakar Healthcare Limited | NSE | the reading model's knowledge, a lead in an earlier run | statements, calls, annual reports, presentations | core segment |
+| SENORES — Senores Pharmaceuticals Limited | NSE | the reading model's knowledge, put forward, a lead in an earlier run | statements, calls, annual reports, presentations | core segment |
+| SGRL — Shree Ganesh Remedies Limited | NSE | the reading model's knowledge, a lead in an earlier run | statements, calls, annual reports, presentations | core segment |
+| SHIVALIK — Shivalik Rasayan Limited | NSE | a lead in an earlier run | statements, annual reports, presentations | core segment |
+| SMSPHARMA — SMS Pharmaceuticals Limited | NSE | the reading model's knowledge, put forward, a lead in an earlier run | statements, calls, annual reports, presentations | core segment |
+| SOLARA — Solara Active Pharma Sciences Limited | NSE | the reading model's knowledge, put forward, a lead in an earlier run | statements, calls, annual reports, presentations | core segment |
+| SOTAC — Sotac Pharmaceuticals Limited | NSE Emerge (SME board) | the reading model's knowledge, put forward, a lead in an earlier run | statements, annual reports | pure play |
+| SYMBIOTEC — Symbiotec Pharmalab Limited | NSE | the reading model's knowledge, a lead in an earlier run | statements, calls, presentations | core segment |
+| TRANSPEK — Transpek Industry Limited | NSE | the reading model's knowledge, a lead in an earlier run | statements, calls, annual reports, presentations | offering |
+| UNICHEMLAB — Unichem Laboratories Limited | NSE | the reading model's knowledge, put forward, a lead in an earlier run | statements, annual reports, presentations | core segment |
+| VENUSREM — Venus Remedies Limited | NSE | a lead in an earlier run | statements, annual reports | core segment |
+| VIVIMEDLAB — Vivimed Labs Limited | NSE | put forward, a lead in an earlier run | statements, annual reports, presentations | offering |
+| WINDLAS — Windlas Biotech Limited | NSE | the reading model's knowledge, put forward, a lead in an earlier run | statements, calls, annual reports, presentations | pure play |
+| 523620 — Phaarmasia Ltd. | BSE only | the reading model's knowledge, a lead in an earlier run | statements, annual reports | not a member |
+| 524202 — Lactose (India) Ltd. | BSE only | the reading model's knowledge, a lead in an earlier run | statements, annual reports | not a member |
+| 524288 — Aimco Pesticides Ltd. | BSE only | the reading model's knowledge, a lead in an earlier run | statements, calls, annual reports, presentations | not a member |
+| 524400 — Ishita Drugs & Industries Ltd. | BSE only | a lead in an earlier run | statements, annual reports | not a member |
+| 524506 — Coral Laboratories Ltd. | BSE only | a lead in an earlier run | statements, annual reports | not a member |
+| 524828 — Bdh Industries Ltd. | BSE only | the reading model's knowledge, a lead in an earlier run | statements, annual reports | not a member |
+| 530233 — Auro Laboratories Ltd. | BSE only | put forward, a lead in an earlier run | statements, annual reports | not a member |
+| 530313 — Kimia Biosciences Limited | BSE only | a lead in an earlier run | statements, annual reports | not a member |
+| 530665 — Zenith Health Care Ltd. | BSE only | a lead in an earlier run | statements, annual reports | not a member |
+| 531173 — Syschem (India) Ltd. | BSE only | a lead in an earlier run | annual reports, presentations | peripheral |
+| 531726 — Panchsheel Organics Ltd. | BSE only | the reading model's knowledge, a lead in an earlier run | statements | not a member |
+| 531739 — Gennex Laboratories Ltd. | BSE only | a lead in an earlier run | statements, annual reports | not a member |
+| 538964 — Mercury Laboratories Limited | BSE only | a lead in an earlier run | statements, annual reports | not a member |
+| 542678 — Cian Healthcare Limited | BSE SME board | the reading model's knowledge, a lead in an earlier run | statements, annual reports | not a member |
+| ALBERTDAVD — Albert David Limited | NSE | put forward, a lead in an earlier run | statements, annual reports | not a member |
+| ANUHPHR — Anuh Pharma Limited | NSE | the reading model's knowledge, a lead in an earlier run | statements, annual reports, presentations | peripheral |
+| ARISTO — Aristo Bio-Tech And Lifescience Limited | NSE Emerge (SME board) | the reading model's knowledge, a lead in an earlier run | statements, annual reports | not a member |
+| BALPHARMA — Bal Pharma Limited | NSE | put forward, a lead in an earlier run | statements, annual reports, presentations | not a member |
+| BHARATRAS — Bharat Rasayan Limited | NSE | the reading model's knowledge, put forward, a lead in an earlier run | statements, annual reports | not a member |
+| BLISSGVS — Bliss GVS Pharma Limited | NSE | the reading model's knowledge, put forward, a lead in an earlier run | statements, annual reports, presentations | not a member |
+| DAICHI — Dai-Ichi Karkaria Limited | NSE | the reading model's knowledge, a lead in an earlier run | statements, annual reports, presentations | peripheral |
+| ENCUBE — Encube Ethicals Limited | NSE | the reading model's knowledge, put forward, a lead in an earlier run | statements | not a member |
+| FDC — FDC Limited | NSE | put forward, a lead in an earlier run | statements, calls, annual reports, presentations | not a member |
+| HESTERBIO — Hester Biosciences Limited | NSE | put forward, a lead in an earlier run | statements, calls, annual reports, presentations | not a member |
+| INDOAMIN — Indo Amines Limited | NSE | the reading model's knowledge, a lead in an earlier run | statements, annual reports, presentations | not a member |
+| KILITCH — Kilitch Drugs (India) Limited | NSE | the reading model's knowledge, a lead in an earlier run | statements, calls, annual reports | not a member |
+| LYKALABS — Lyka Labs Limited | NSE | the reading model's knowledge, a lead in an earlier run | statements, annual reports | not a member |
+| MEDICO — Medico Remedies Limited | NSE | the reading model's knowledge, a lead in an earlier run | statements, annual reports, presentations | not a member |
+| ONYX — Onyx Biotec Limited | NSE Emerge (SME board) | the reading model's knowledge, a lead in an earlier run | statements, annual reports | not a member |
+| ORCHPHARMA — Orchid Pharma Limited | NSE | a lead in an earlier run | statements, calls, annual reports, presentations | not a member |
+| PANACEABIO — Panacea Biotec Limited | NSE | the reading model's knowledge, put forward, a lead in an earlier run | statements, annual reports, presentations | not a member |
+| PFIZER — Pfizer Limited | NSE | put forward, a lead in an earlier run | statements, annual reports, filings | not a member |
+| PRASOLCHEM — Prasol Chemicals Limited | NSE | the reading model's knowledge, a lead in an earlier run | statements, calls, presentations | not a member |
+| REMUS — Remus Pharmaceuticals Limited | NSE Emerge (SME board) | put forward, a lead in an earlier run | statements, calls, annual reports, presentations | not a member |
+| SIGACHI — Sigachi Industries Limited | NSE | put forward, a lead in an earlier run | statements, calls, annual reports, presentations | not a member |
+| SUVEN — Suven Life Sciences Limited | NSE | put forward, a lead in an earlier run | statements, annual reports, presentations | not a member |
+| SYNCOMF — Syncom Formulations (India) Limited | NSE | the reading model's knowledge, a lead in an earlier run | statements, annual reports | not a member |
+| TATVA — Tatva Chintan Pharma Chem Limited | NSE | the reading model's knowledge, put forward, a lead in an earlier run | statements, calls, annual reports, presentations | not a member |
+| THEMISMED — Themis Medicare Limited | NSE | put forward, a lead in an earlier run | statements, calls, annual reports, presentations | not a member |
+| VINEETLAB — Vineet Laboratories Limited | NSE | put forward, a lead in an earlier run | statements, annual reports | not a member |
+| WANBURY — Wanbury Limited | NSE | a lead in an earlier run | statements, annual reports, presentations | not a member |
+| ZENITHDRUG — Zenith Drugs Limited | NSE Emerge (SME board) | the reading model's knowledge, a lead in an earlier run | statements, annual reports | not a member |
+| ZIMLAB — Zim Laboratories Limited | NSE | the reading model's knowledge, put forward, a lead in an earlier run | statements, calls, annual reports, presentations | peripheral |
 
 **Put forward, but not on the NSE or BSE lists:** Sequent Scientific (not found on the NSE or BSE lists); Shukra Pharmaceuticals (not found on the NSE or BSE lists); Lasa Supergenerics (not found on the NSE or BSE lists); Enzene (not found on the NSE or BSE lists); Stelis Biopharma (not found on the NSE or BSE lists); Tirupati Medicare (not found on the NSE or BSE lists); Bharat Biotech (not found on the NSE or BSE lists).
 
 ### The second route: the reading model's own knowledge
 
-Asked which companies it knows to sell in the category, from their names alone and without seeing any document, the model named **118**. The documents confirm 86 as members (524790, 531569, 532039, 533315, 537536, 540686, 540694, 544409, AARTIIND, AARTIPHARM, ACCPL, ACUTAAS, AETHER, AKUMS, ALIVUS, AMANTA, ANTHEM, ANURAS, ASTEC, ATUL, AUROPHARMA, BAJAJHCARE, BETA, BHAGCHEM, BIOCON, BLUEJET, BPLPHARMA, BROOKS, CHEMPLASTS, COHANCE, DCAL, DIVISLAB, DRREDDY, DSFCL, EXCELINDUS, FERMENTA, GLAND, GODREJAGRO, GRANULES, GUFICBIO, GUJTHEM, HIKAL, INDOCO, INDSWFTLAB, INFLUX, INNOVACAP, IPL, JUBLINGREA, JUBLPHARMA, KREBSBIO, LAURUSLABS, LUPIN, LXCHEM, MAKERSL, MEDICAMEQ, MOREPENLAB, NACLIND, NAVINFLUOR, NEOGEN, NEULANDLAB, ONESOURCE, PAUSHAKLTD, PIIND, PPLPHARMA, PUNJABCHEM, RALLIS, RPGLIFE, SAILIFE, SAIPARENT, SAKAR, SENORES, SGRL, SHILPAMED, SMSPHARMA, SOLARA, SOTAC, SRF, SUPRIYA, SYMBIOTEC, SYNGENE, TRANSPEK, UNICHEMLAB, VIYASH, WINDLAS, WOCKPHARMA, ZYDUSLIFE), place 7 at the edge (ANUHPHR, CAPLIPOINT, DAICHI, MARKSANS, RUBICON, STAR, ZIMLAB), and do not support 24 (523620, 524202, 524288, 524506, 524828, 530313, 531726, 542678, ARISTO, BHARATRAS, BLISSGVS, FLUOROCHEM, INDOAMIN, KILITCH, LYKALABS, MEDICO, ONYX, PANACEABIO, PRASOLCHEM, PRIVISCL, SYNCOMF, TATACHEM, TATVA, ZENITHDRUG). 1 have no business document on file and are listed in section 2 as unconfirmed (ENCUBE). The documents found 21 members the model did not name (AARTIDRUGS, ADVENZYMES, ALKEM, BAFNAPH, CIPLA, CONCORDBIO, COROMANDEL, EMCURE, ERIS, GLENMARK, IOLCP, IPCALAB, KOPRAN, KPL, LINCOLN, MANGALAM, NECLIFE, SUMICHEM, TIINDIA, TORNTPHARM, VIVIMEDLAB).
+Asked which companies it knows to sell in the category, from their names alone and without seeing any document, the model named **116**. The documents confirm 86 as members (524790, 531569, 532039, 533315, 537536, 540686, 540694, 544409, AARTIIND, AARTIPHARM, ACCPL, ACUTAAS, AETHER, AKUMS, ALIVUS, AMANTA, ANTHEM, ANURAS, ASTEC, ATUL, AUROPHARMA, BAJAJHCARE, BETA, BHAGCHEM, BIOCON, BLUEJET, BPLPHARMA, BROOKS, CHEMPLASTS, COHANCE, DCAL, DIVISLAB, DRREDDY, DSFCL, EXCELINDUS, FERMENTA, GLAND, GODREJAGRO, GRANULES, GUFICBIO, GUJTHEM, HIKAL, INDOCO, INDSWFTLAB, INFLUX, INNOVACAP, IPL, JUBLINGREA, JUBLPHARMA, KREBSBIO, LAURUSLABS, LUPIN, LXCHEM, MAKERSL, MEDICAMEQ, MOREPENLAB, NACLIND, NAVINFLUOR, NEOGEN, NEULANDLAB, ONESOURCE, PAUSHAKLTD, PIIND, PPLPHARMA, PUNJABCHEM, RALLIS, RPGLIFE, SAILIFE, SAIPARENT, SAKAR, SENORES, SGRL, SHILPAMED, SMSPHARMA, SOLARA, SOTAC, SRF, SUPRIYA, SYMBIOTEC, SYNGENE, TRANSPEK, UNICHEMLAB, VIYASH, WINDLAS, WOCKPHARMA, ZYDUSLIFE), place 7 at the edge (ANUHPHR, CAPLIPOINT, DAICHI, MARKSANS, RUBICON, STAR, ZIMLAB), and do not support 23 (523620, 524202, 524288, 524828, 531726, 542678, ARISTO, BHARATRAS, BLISSGVS, ENCUBE, FLUOROCHEM, INDOAMIN, KILITCH, LYKALABS, MEDICO, ONYX, PANACEABIO, PRASOLCHEM, PRIVISCL, SYNCOMF, TATACHEM, TATVA, ZENITHDRUG). The documents found 25 members the model did not name (530697, AARTIDRUGS, ADVENZYMES, ALKEM, BAFNAPH, CIPLA, CONCORDBIO, COROMANDEL, EMCURE, ERIS, FREDUN, GLENMARK, IOLCP, IPCALAB, KOPRAN, KPL, LINCOLN, MANGALAM, NECLIFE, SHIVALIK, SUMICHEM, TIINDIA, TORNTPHARM, VENUSREM, VIVIMEDLAB).
 
-### Companies with no business document on file (469)
+### Companies with no business document on file (468)
 
 *No call transcript, presentation, annual report or business description is stored for these, so the sweep could read only their name, industry tag and exchange filings. A member among them can be found only through those, or through the second route above.*
 
-360ONE, 3MINDIA, 63MOONS, ADFFOODS, ADOR, ADVAIT, AEROFLEX, AEROPLANE, AGI, AGIIL, AHCL, AJAXENGG, AJMERA, ALEMBICLTD, ALGOQUANT, AMAGI, ANTELOPUS, APCOTEXIND, APOLLOPIPE, ARCIL, ARKADE, ARMANFIN, ARSSBL, ARTEMISMED, ARVSMART, ASHIANA, ASIANENE, ASIANHOTNR, ASTRAZEN, AUGMONT, AURUM, AUTOAXLES, AVANTEL, AYE, AYMSYNTEX, BAJAJCON, BAJAJHIND, BAJEL, BALMLAWRIE, BANARISUG, BANSALWIRE, BASF, BBL, BCG, BEPL, BFINVEST, BFUTILITIE, BGRENERGY, BHAGERIA, BHARATCOAL, BLEL, BLSE, BLUSPRING, BODALCHEM, BOMDYEING, BOROLTD, BOSCH-HCIL, BRIGHOTEL, BUILDPRO, CAMLINFINE, CANTABIL, CARERATING, CARRARO, CARYSIL, CEIGALL, CENTUM, CLEANMAX, CMLL, CMPDI, CMRGREEN, CONFIPET, CORDELIA, COSMOFIRST, CYIENTDLM, DALMIASUG, DBCORP, DCXINDIA, DDEVPLSTIK, DEEDEV, DEEPA, DEEPINDS, DELTACORP, DHANUKA, DHOOTTRANS, DIAMONDYD, DIVGIITTS, DODLA, DOLPHIN, DPABHUSHAN, DREDGECORP, DYCL, E2E, EASEMYTRIP, EBGNG, EFCIL, EIHAHOTELS, EMSLIMITED, ENCUBE, EPACK, EPACKPEB, EPIGRAL, ESABINDIA, ESAFSFB, EUROPRATIK, EVEREADY, EXICOM, FCL, FILATEX, FINEORG, FISCHER, FLAIR, FMGOETZE, FOSECOIND, FRACTAL, FUSION, GAJA, GALAXYSURF, GANDHAR, GANECOS, GANESHHOU, GARFIBRES, GATEWAY, GENESYS, GENUSPOWER, GEOJITFSL, GIPCL, GKENERGY, GLASSWALL, GLOBUSSPR, GMBREW, GNA, GOCLCORP, GOCOLORS, GOLDIAM, GOODLUCK, GOPAL, GREENLAM, GREENPANEL, GREENPLY, GRINDWELL, GRINFRA, GRMOVER, GSPCROP, GUJALKALI, GUJENERGY, GULFOILLUB, GVPIL, GVT&D, HAPPYFORGE, HARSHA, HATHWAY, HATSUN, HEIDELBERG, HEROMOTORS, HGS, HINDOILEXP, HIRECT, HLEGLAS, HNDFDS, HONDAPOWER, HORIZONIND, HPL, HUBTOWN, HUHTAMAKI, IBULLSLTD, ICRA, IDEAFORGE, IGPL, IMAGICAA, INA, INDIANHUME, INDIQUBE, INDNIPPON, INDOMIM, INDORAMA, INDOSTAR, INDOTECH, INDRAMEDCO, INGERRAND, INSECTICID, INTERARCH, ISGEC, ITDC, J&KBANK, JAICORPLTD, JASH, JAYKAY, JGCHEM, JINDALPOLY, JINDRILL, JINDWORLD, JISLJALEQS, JKIL, JNKINDIA, JNPR, JSWHL, JTEKTINDIA, JTLIND, JUBLCPL, JUNIPER, KABRAEXTRU, KALPATARU, KANOHAR, KARAMTARA, KCP, KDDL, KERNEX, KICL, KINGFA, KIOCL, KIRIINDUS, KIRLOSIND, KISSHT, KKCL, KMEW, KNACK, KOLTEPATIL, KRISHANA, KROSS, KRSNAA, KSHINTL, KSL, KUSUMGAR, KWIL, LALITHAA, LANDMARK, LAOPALA, LASERPOWER, LCCPROJECT, LCL, LEAPIND, LGBBROSLTD, LMW, LUMAXIND, LUMINO, LUXIND, M&MFIN, MACPOWER, MAHASTEEL, MAHLIFE, MAHLOG, MAITHANALL, MANGLMCEM, MANINDS, MANINFRA, MANIPALHOS, MARATHON, MARINE, MARSONS, MASFIN, MAXESTATES, MAYURUNIQ, MBAPL, MEDIASSIST, MENONBE, METROBRAND, MHRIL, MIDWESTLTD, MILKYMIST, MMFL, MOLBIO, MOLDTKPAC, MONARCH, MOSCHIP, MOTISONS, MPIMANIPAL, MPSLTD, MSPL, MUFIN, MUKANDLTD, MUTHOOTMF, MVELECTRO, NAVNETEDUL, NDRAUTO, NELCO, NEPHROPLUS, NGLFINE, NIBE, NIITMTS, NILKAMAL, NITCO, NITINSPIN, NOCIL, NORTHARC, NPST, NRBBEARING, NSIL, NUCLEUS, OAL, OMAXE, OMNI, ONEPOINT, ORIENTELEC, ORIENTHOT, ORISSAMINE, PACEDIGITK, PAISALO, PANAMAPET, PARACABLES, PARAGMILK, PARKHOTELS, PATELENG, PDSL, PENIND, PERNIASPOP, PFS, PGHH, PGHL, PILANIINVS, PITTIENG, PIXTRANS, PNGSREVA, POCL, POKARNA, POLYPLEX, POWERICA, PRABHA, PRAKASH, PRECWIRE, PREMEXPLN, PRINCEPIPE, PSB, PSPPROJECT, QUADFUTURE, RACLGEAR, RAJRATAN, RAMCOIND, RAMCOSYS, RAMKY, RAMRAT, RANEHOLDIN, RATNAVEER, RAYMONDREL, RELINFRA, RELTD, RENTOMOJO, REPCOHOME, RESPONIND, RGL, RICOAUTO, RISHABH, RML, ROLEXRINGS, ROSSARI, ROSSTECH, RPEL, RPSGVENT, RPTECH, RUSTOMJEE, SAGCEM, SAMBHV, SANATHAN, SANDHAR, SANGAMIND, SANGHVIMOV, SANSTAR, SASKEN, SATIN, SBC, SBCL, SBIFUNDS, SCILAL, SEAMECLTD, SEDEMAC, SETL, SGFIN, SGMART, SHADOWFAX, SHANTIGEAR, SHANTIGOLD, SHARDAMOTR, SHILCTECH, SHIPROCKET, SHK, SHOPERSTOP, SHREEJISPG, SHRINGARMS, SHUKRAPHAR, SIGMAADV, SIMPLEXINF, SINDHUTRAD, SIRCA, SIS, SIYSIL, SJS, SKYWAYS, SMCGLOBAL, SOMANYCERA, SOTL, SPAL, SPECTRUM, SPORTKING, SSRETAIL, SSWL, STALLION, STEAMHOUSE, STEELCAS, STLNETWORK, STOVEKRAFT, STYLAMIND, STYLEBAAZA, SUNCLAY, SUNDRMFAST, SUNDROP, SUNFLAG, SUPRAJIT, SURAKSHA, SWANDEF, SWARAJENG, SYMPHONY, TAJGVK, TALBROAUTO, TARSONS, TASTYBITE, TBZ, TCI, TCIEXP, TCPLPACK, TEAMLEASE, TECHNOCRAF, TEMPSENS, TFCILTD, THEJO, TIIL, TIL, TINNARUBR, TIRUMALCHM, TRUALT, TTKPRESTIG, TURTLEMINT, TVSHLTD, TVSSRICHAK, UEL, UFBL, UFLEX, UNIMECH, UNIPARTS, UNIVCABLES, UTKARSHBNK, VADILALIND, VAML, VEDPOWER, VEEDOL, VENKEYS, VENTIVE, VENUSPIPES, VERANDA, VESUVIUS, VIDHIING, VIDYAWIRES, VIMTALABS, VINATIORGA, VINCOFE, VINDHYATEL, VISHNU, VISL, VOGL, VRLLOG, VSSL, VSTIND, VSTTILLERS, WENDT, WHEELS, WINDMACHIN, WONDERLA, WSTCSTPAPR, XPROINDIA, YASHO, ZOTA
+360ONE, 3MINDIA, 63MOONS, ADFFOODS, ADOR, ADVAIT, AEROFLEX, AEROPLANE, AGI, AGIIL, AHCL, AJAXENGG, AJMERA, ALEMBICLTD, ALGOQUANT, AMAGI, ANTELOPUS, APCOTEXIND, APOLLOPIPE, ARCIL, ARKADE, ARMANFIN, ARSSBL, ARTEMISMED, ARVSMART, ASHIANA, ASIANENE, ASIANHOTNR, ASTRAZEN, AUGMONT, AURUM, AUTOAXLES, AVANTEL, AYE, AYMSYNTEX, BAJAJCON, BAJAJHIND, BAJEL, BALMLAWRIE, BANARISUG, BANSALWIRE, BASF, BBL, BCG, BEPL, BFINVEST, BFUTILITIE, BGRENERGY, BHAGERIA, BHARATCOAL, BLEL, BLSE, BLUSPRING, BODALCHEM, BOMDYEING, BOROLTD, BOSCH-HCIL, BRIGHOTEL, BUILDPRO, CAMLINFINE, CANTABIL, CARERATING, CARRARO, CARYSIL, CEIGALL, CENTUM, CLEANMAX, CMLL, CMPDI, CMRGREEN, CONFIPET, CORDELIA, COSMOFIRST, CYIENTDLM, DALMIASUG, DBCORP, DCXINDIA, DDEVPLSTIK, DEEDEV, DEEPA, DEEPINDS, DELTACORP, DHANUKA, DHOOTTRANS, DIAMONDYD, DIVGIITTS, DODLA, DOLPHIN, DPABHUSHAN, DREDGECORP, DYCL, E2E, EASEMYTRIP, EBGNG, EFCIL, EIHAHOTELS, EMSLIMITED, EPACK, EPACKPEB, EPIGRAL, ESABINDIA, ESAFSFB, EUROPRATIK, EVEREADY, EXICOM, FCL, FILATEX, FINEORG, FISCHER, FLAIR, FMGOETZE, FOSECOIND, FRACTAL, FUSION, GAJA, GALAXYSURF, GANDHAR, GANECOS, GANESHHOU, GARFIBRES, GATEWAY, GENESYS, GENUSPOWER, GEOJITFSL, GIPCL, GKENERGY, GLASSWALL, GLOBUSSPR, GMBREW, GNA, GOCLCORP, GOCOLORS, GOLDIAM, GOODLUCK, GOPAL, GREENLAM, GREENPANEL, GREENPLY, GRINDWELL, GRINFRA, GRMOVER, GSPCROP, GUJALKALI, GUJENERGY, GULFOILLUB, GVPIL, GVT&D, HAPPYFORGE, HARSHA, HATHWAY, HATSUN, HEIDELBERG, HEROMOTORS, HGS, HINDOILEXP, HIRECT, HLEGLAS, HNDFDS, HONDAPOWER, HORIZONIND, HPL, HUBTOWN, HUHTAMAKI, IBULLSLTD, ICRA, IDEAFORGE, IGPL, IMAGICAA, INA, INDIANHUME, INDIQUBE, INDNIPPON, INDOMIM, INDORAMA, INDOSTAR, INDOTECH, INDRAMEDCO, INGERRAND, INSECTICID, INTERARCH, ISGEC, ITDC, J&KBANK, JAICORPLTD, JASH, JAYKAY, JGCHEM, JINDALPOLY, JINDRILL, JINDWORLD, JISLJALEQS, JKIL, JNKINDIA, JNPR, JSWHL, JTEKTINDIA, JTLIND, JUBLCPL, JUNIPER, KABRAEXTRU, KALPATARU, KANOHAR, KARAMTARA, KCP, KDDL, KERNEX, KICL, KINGFA, KIOCL, KIRIINDUS, KIRLOSIND, KISSHT, KKCL, KMEW, KNACK, KOLTEPATIL, KRISHANA, KROSS, KRSNAA, KSHINTL, KSL, KUSUMGAR, KWIL, LALITHAA, LANDMARK, LAOPALA, LASERPOWER, LCCPROJECT, LCL, LEAPIND, LGBBROSLTD, LMW, LUMAXIND, LUMINO, LUXIND, M&MFIN, MACPOWER, MAHASTEEL, MAHLIFE, MAHLOG, MAITHANALL, MANGLMCEM, MANINDS, MANINFRA, MANIPALHOS, MARATHON, MARINE, MARSONS, MASFIN, MAXESTATES, MAYURUNIQ, MBAPL, MEDIASSIST, MENONBE, METROBRAND, MHRIL, MIDWESTLTD, MILKYMIST, MMFL, MOLBIO, MOLDTKPAC, MONARCH, MOSCHIP, MOTISONS, MPIMANIPAL, MPSLTD, MSPL, MUFIN, MUKANDLTD, MUTHOOTMF, MVELECTRO, NAVNETEDUL, NDRAUTO, NELCO, NEPHROPLUS, NGLFINE, NIBE, NIITMTS, NILKAMAL, NITCO, NITINSPIN, NOCIL, NORTHARC, NPST, NRBBEARING, NSIL, NUCLEUS, OAL, OMAXE, OMNI, ONEPOINT, ORIENTELEC, ORIENTHOT, ORISSAMINE, PACEDIGITK, PAISALO, PANAMAPET, PARACABLES, PARAGMILK, PARKHOTELS, PATELENG, PDSL, PENIND, PERNIASPOP, PFS, PGHH, PGHL, PILANIINVS, PITTIENG, PIXTRANS, PNGSREVA, POCL, POKARNA, POLYPLEX, POWERICA, PRABHA, PRAKASH, PRECWIRE, PREMEXPLN, PRINCEPIPE, PSB, PSPPROJECT, QUADFUTURE, RACLGEAR, RAJRATAN, RAMCOIND, RAMCOSYS, RAMKY, RAMRAT, RANEHOLDIN, RATNAVEER, RAYMONDREL, RELINFRA, RELTD, RENTOMOJO, REPCOHOME, RESPONIND, RGL, RICOAUTO, RISHABH, RML, ROLEXRINGS, ROSSARI, ROSSTECH, RPEL, RPSGVENT, RPTECH, RUSTOMJEE, SAGCEM, SAMBHV, SANATHAN, SANDHAR, SANGAMIND, SANGHVIMOV, SANSTAR, SASKEN, SATIN, SBC, SBCL, SBIFUNDS, SCILAL, SEAMECLTD, SEDEMAC, SETL, SGFIN, SGMART, SHADOWFAX, SHANTIGEAR, SHANTIGOLD, SHARDAMOTR, SHILCTECH, SHIPROCKET, SHK, SHOPERSTOP, SHREEJISPG, SHRINGARMS, SHUKRAPHAR, SIGMAADV, SIMPLEXINF, SINDHUTRAD, SIRCA, SIS, SIYSIL, SJS, SKYWAYS, SMCGLOBAL, SOMANYCERA, SOTL, SPAL, SPECTRUM, SPORTKING, SSRETAIL, SSWL, STALLION, STEAMHOUSE, STEELCAS, STLNETWORK, STOVEKRAFT, STYLAMIND, STYLEBAAZA, SUNCLAY, SUNDRMFAST, SUNDROP, SUNFLAG, SUPRAJIT, SURAKSHA, SWANDEF, SWARAJENG, SYMPHONY, TAJGVK, TALBROAUTO, TARSONS, TASTYBITE, TBZ, TCI, TCIEXP, TCPLPACK, TEAMLEASE, TECHNOCRAF, TEMPSENS, TFCILTD, THEJO, TIIL, TIL, TINNARUBR, TIRUMALCHM, TRUALT, TTKPRESTIG, TURTLEMINT, TVSHLTD, TVSSRICHAK, UEL, UFBL, UFLEX, UNIMECH, UNIPARTS, UNIVCABLES, UTKARSHBNK, VADILALIND, VAML, VEDPOWER, VEEDOL, VENKEYS, VENTIVE, VENUSPIPES, VERANDA, VESUVIUS, VIDHIING, VIDYAWIRES, VIMTALABS, VINATIORGA, VINCOFE, VINDHYATEL, VISHNU, VISL, VOGL, VRLLOG, VSSL, VSTIND, VSTTILLERS, WENDT, WHEELS, WINDMACHIN, WONDERLA, WSTCSTPAPR, XPROINDIA, YASHO, ZOTA
 
 ## 6. How this report was built
 
 1. **The definition** (curated): strong terms — CDMO, CRDMO, CRAMS, CMO business, contract development and manufacturing, contract research and manufacturing, contract development manufacturing, contract manufacturing organisation, contract manufacturing organization, custom synthesis, custom manufacturing, custom development and manufacturing, contract manufacturing services, innovator customer, innovator client, big pharma customer; supporting terms — contract manufacturing, contract research, loan licence, loan license, third party manufacturing, late phase molecule, commercial molecule, phase III molecule, RFP, RFQ, NCE, process development, tech transfer, GMP intermediate, integrated drug discovery, fill finish, drug substance, drug product.
    **Leads** from all 5,088 listed companies (`ListedUniverse/listed_universe.csv`, built from NSE's main-board and Emerge lists and BSE's daily bhavcopy); a lead with nothing on file is fetched into the stores by `ListedUniverse/onboard_companies.py`, which calls each store's own fetcher.
-2. **The sweep**, mechanical and complete: business description — 779 documents of 779 companies; conference calls — 9,699 documents of 748 companies; investor presentations — 3,132 documents of 337 companies; annual reports — 1,082 documents of 389 companies; exchange filings — 225,283 documents of 780 companies.
-3. **The reading**: 164 companies shortlisted for the reading model (156 read and placed; 8 had no passage to read). A member's placement stands only on a verbatim quote found in the passages the model was given.
+2. **The sweep**, mechanical and complete: business description — 836 documents of 836 companies; conference calls — 9,699 documents of 748 companies; investor presentations — 3,132 documents of 337 companies; annual reports — 1,082 documents of 389 companies; exchange filings — 225,283 documents of 780 companies.
+3. **The reading**: 175 companies shortlisted for the reading model (165 read and placed; 10 had no passage to read). A member's placement stands only on a verbatim quote found in the passages the model was given.
 4. **Every sibling skill**, discovered from the skills folder:
 
 | Skill | How it was used |
@@ -5411,7 +5559,7 @@ Asked which companies it knows to sell in the category, from their names alone a
 | SpinOffSkill | the company's rows in its latest universe run (re-run with --fresh-scans) |
 | StockToIndexPriceEarningsRatio | executed inside the AnalystSkill run, through its extension contract |
 
-**What could not be run:** ACCPL: DarvasSkill too few daily bars to read; INFLUX: DarvasSkill too few daily bars to read; ENCUBE: DarvasSkill too few daily bars to read.
+**What could not be run:** ACCPL: DarvasSkill too few daily bars to read; INFLUX: DarvasSkill too few daily bars to read.
 
 **The rules this report keeps.** A company is a member for what it SELLS, never for what it buys or suffers. No placement without a quote that is really in the documents. The model's own knowledge is a second route for finding names, never evidence: where no document is on file the company is listed apart as unconfirmed. Every number in sections 3 and 4 is a sibling skill's own record, unaltered; a skill that could not run is named above, not papered over.
 
