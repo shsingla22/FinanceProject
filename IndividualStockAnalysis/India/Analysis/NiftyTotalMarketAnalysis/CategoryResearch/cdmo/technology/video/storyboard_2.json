@@ -1,0 +1,465 @@
+{
+ "title": "CDMO explained 2 - Discovery to drug substance",
+ "made": "2026-12-13",
+ "pace": 1.28,
+ "pause": 0.55,
+ "tail": 1.3,
+ "scenes": [
+  {
+   "id": "open",
+   "kicker": "Part 2 of 6",
+   "title": "From the first idea to the active ingredient",
+   "narration": "Welcome to part two. In part one we saw what a C D M O is, and why the money comes from the few molecules that reach the market. Now we walk through the first three stages of making a medicine. Stage one is discovery, finding a molecule worth making. Stage two is process development and scale up, turning a laboratory recipe into a factory recipe. Stage three is the chemical plant itself, where the active ingredient is made by the tonne. For each stage, we will look at what question it answers, how the work is done, a real example, and which listed Indian companies do it.",
+   "visual": {
+    "type": "title",
+    "subtitle": "Layer 1 Discovery services · Layer 2 Process development and scale-up · Layer 3 The chemical plant — for each: the question, how it works, an example, who does it"
+   }
+  },
+  {
+   "id": "map",
+   "kicker": "Part 2 of 6",
+   "title": "The eight layers of the CDMO business",
+   "narration": "First, the full map. There are eight layers. The first six follow the medicine. Discovery. Process development and scale up. The small molecule drug substance, which is the chemical plant. Peptides and oligonucleotides. Biologics. And drug product, where the ingredient becomes a tablet or an injection. Two more layers sit over all of them. Quality and regulation, which is the inspector. And contracts, customers and capacity, which is the money. Every company in this sector works in one or more of these layers. Today we cover the first three.",
+   "visual": {
+    "type": "layers",
+    "items": [
+     {
+      "title": "1 · Discovery and research services",
+      "text": "Which molecule is worth making?"
+     },
+     {
+      "title": "2 · Process development and scale-up",
+      "text": "Can the flask recipe run in a 10,000-litre vessel?"
+     },
+     {
+      "title": "3 · Small-molecule drug substance",
+      "text": "Who makes the active ingredient?"
+     },
+     {
+      "title": "4 · Peptides and oligonucleotides",
+      "text": "Built one link at a time"
+     },
+     {
+      "title": "5 · Biologics and new modalities",
+      "text": "Grown in living cells"
+     },
+     {
+      "title": "6 · Drug product and fill-finish",
+      "text": "Tablets and injections"
+     },
+     {
+      "title": "7 · Quality and regulation",
+      "text": "The inspector"
+     },
+     {
+      "title": "8 · Contracts, customers and capacity",
+      "text": "The money"
+     }
+    ]
+   }
+  },
+  {
+   "id": "d1",
+   "kicker": "Part 2 · Layer 1 · Discovery",
+   "title": "Discovery: finding a molecule worth making",
+   "narration": "Layer one. Discovery. A drug company starts with a target. For example, a protein in the body that helps a cancer grow. The task is to find a chemical that sticks to that protein and switches it off. Nobody can calculate the answer. So chemists make hundreds or thousands of slightly different molecules, and biologists test each one. Think of a locksmith who does not have the key. He cuts a thousand keys, each a little different, and tries them one by one. The few that turn in the lock are then filed and refined, again and again, until one fits perfectly. That one becomes the drug candidate.",
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "title": "A target",
+      "text": "A protein in the body linked to a disease."
+     },
+     {
+      "title": "Make many molecules",
+      "text": "Hundreds or thousands, each slightly different."
+     },
+     {
+      "title": "Test each one",
+      "text": "Does it stick to the target?"
+     },
+     {
+      "title": "Refine the best",
+      "text": "Round after round of improvement."
+     },
+     {
+      "title": "One candidate",
+      "text": "Good enough to test for safety."
+     }
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "kicker": "Part 2 · Layer 1 · Discovery",
+   "title": "How discovery work is paid for: scientists by the year",
+   "narration": "How is this paid for? Discovery is people work, not factory work. The usual arrangement is called F T E, which stands for full time equivalent. The customer hires a team, say forty chemists, for a year, and pays a fixed amount per scientist. It is like hiring a team of builders by the month, rather than paying for a finished house. The other arrangement is fee for service. A fixed price for a defined piece of work. Before any person can take the candidate, it must also be tested for safety, in the laboratory and in animals. That is called preclinical testing. You will see the words toxicology, and D M P K, which is the study of how the body absorbs and clears a chemical.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Term",
+     "Plain meaning",
+     "Everyday picture"
+    ],
+    "rows": [
+     [
+      "FTE (full-time equivalent)",
+      "Pay per scientist per year",
+      "Hiring builders by the month"
+     ],
+     [
+      "Fee-for-service",
+      "A fixed price for a defined job",
+      "Paying for one finished room"
+     ],
+     [
+      "Preclinical testing",
+      "Safety tests in the lab and in animals",
+      "Testing a new dish before serving anyone"
+     ],
+     [
+      "Toxicology",
+      "Is it poisonous? At what dose?",
+      "—"
+     ],
+     [
+      "DMPK",
+      "How the body absorbs and clears it",
+      "—"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "kicker": "Part 2 · Layer 1 · Discovery",
+   "title": "Why discovery matters: it is the front door",
+   "narration": "Discovery earns modest money. So why do it? Because it is the front door. The company that made the very first gram of a molecule knows it better than anyone. It is the natural choice to make the first kilogram, and later the first tonne. That is the logic behind the label C R D M O. Research leads to development, which leads to manufacturing. In India, Syngene is the largest in this layer. Its biggest partner is the American company Bristol Myers Squibb, with a contract that now runs to 2035. Sai Life Sciences earns about thirty five percent of its revenue from discovery work. Anthem Biosciences and Jubilant also do it. One caution. This layer depends on how much money small biotech companies have raised.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "Discovery earns modest money — but it is the front door",
+     "Whoever made the first gram is the natural choice for the first tonne",
+     "That is the logic of 'CRDMO': research → development → manufacturing",
+     "Syngene: the largest in India; Bristol Myers Squibb contract to 2035",
+     "Sai Life: about 35% of revenue from discovery · also Anthem, Jubilant, Aurigene",
+     "Caution: this work follows biotech funding, with a lag of 6–18 months"
+    ]
+   }
+  },
+  {
+   "id": "p1",
+   "kicker": "Part 2 · Layer 2 · Process development",
+   "title": "Process development: from a home recipe to a factory recipe",
+   "narration": "Layer two. Process development. The discovery chemist's recipe was made for speed, not for cost. It might have twelve steps. It might use a chemical that is too dangerous to handle in bulk. And it might waste ninety five percent of the material. That does not matter when you need one gram. It matters enormously when you need ten tonnes. So a different specialist takes over, the process chemist. Think of the difference between a home cook and a factory food engineer. Both can make the biscuit. But only one can make a million of them a day, identical, at a few rupees each. The process chemist's job is to redesign the recipe for the factory.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "",
+     "The discovery recipe",
+     "The factory recipe"
+    ],
+    "rows": [
+     [
+      "Made for",
+      "Speed",
+      "Cost, safety, the same result every time"
+     ],
+     [
+      "Number of steps",
+      "Perhaps 11 or 12",
+      "As few as possible"
+     ],
+     [
+      "Waste",
+      "Most of the material",
+      "As little as possible"
+     ],
+     [
+      "Dangerous reagents",
+      "Acceptable in a flask",
+      "Designed out"
+     ],
+     [
+      "Who does it",
+      "Discovery chemist",
+      "Process chemist"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p2",
+   "kicker": "Part 2 · Layer 2 · Process development",
+   "title": "Why yield is everything: the arithmetic",
+   "narration": "Why is this work so valuable? Because of a simple piece of arithmetic. A medicine is made in several steps, and at each step some material is lost. The share that survives a step is called the yield. Suppose there are ten steps, and each one keeps eighty percent. After ten steps you have only about eleven percent of what you started with. Now improve each step to ninety percent. After ten steps you have about thirty five percent. Three times as much medicine from the same raw material. And if you can remove two steps altogether, better still. This is how a good process chemist cuts the cost of a medicine, and it is a large part of what a C D M O is paid for.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Yield at each of 10 steps",
+     "What is left at the end"
+    ],
+    "rows": [
+     [
+      "70%",
+      "About 3%"
+     ],
+     [
+      "80%",
+      "About 11%"
+     ],
+     [
+      "90%",
+      "About 35% — three times as much"
+     ],
+     [
+      "95%",
+      "About 60%"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p3",
+   "kicker": "Part 2 · Layer 2 · Process development",
+   "title": "A real example: the diabetes drug sitagliptin",
+   "narration": "Here is a real and famous example. Sitagliptin is a widely used diabetes medicine. One step in making it needed a rare metal, and hydrogen gas at very high pressure. That is expensive, and it left traces of metal that had to be cleaned out. Scientists designed an enzyme to do the same step instead. An enzyme is a natural catalyst, the kind of thing your own body uses to digest food. The result. The overall yield went up by ten to thirteen percent. The factory's output per day went up by fifty six percent. Waste fell by nineteen percent. And the metal, and the high pressure equipment, were no longer needed. It won an American government award for green chemistry in 2010.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     {
+      "title": "The old step",
+      "text": "A rare metal catalyst and hydrogen at very high pressure."
+     },
+     {
+      "title": "The new step",
+      "text": "An engineered enzyme — a natural catalyst."
+     },
+     {
+      "title": "Yield",
+      "text": "Up 10–13%."
+     },
+     {
+      "title": "Output per day",
+      "text": "Up 56%."
+     },
+     {
+      "title": "Waste",
+      "text": "Down 19%."
+     },
+     {
+      "title": "Also",
+      "text": "No metal to clean out; no high-pressure vessel needed."
+     }
+    ]
+   }
+  },
+  {
+   "id": "s1",
+   "kicker": "Part 2 · Layer 2 · Scale-up",
+   "title": "Scale-up: the ladder from grams to tonnes",
+   "narration": "Next, scale up. You cannot jump from a glass flask to a giant steel vessel. You climb a ladder. In the laboratory, you make grams in glass flasks. In the kilo lab, you use vessels of ten to fifty litres, and make kilograms. That is enough for a phase one trial. In the pilot plant, the vessels hold a few hundred to a couple of thousand litres. That makes tens or hundreds of kilograms, for the later trials. And in the commercial plant, each vessel holds several thousand litres, and you make tonnes. Indian companies describe the size of their plants in kilolitres. One kilolitre is a thousand litres.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Rung",
+     "Vessel size",
+     "Makes",
+     "Used for"
+    ],
+    "rows": [
+     [
+      "Laboratory",
+      "Glass flasks, a few litres",
+      "Grams",
+      "Discovery"
+     ],
+     [
+      "Kilo lab",
+      "About 10–50 litres",
+      "Kilograms",
+      "Phase 1"
+     ],
+     [
+      "Pilot plant",
+      "About 200–2,500 litres",
+      "Tens to hundreds of kg",
+      "Phase 2 and 3"
+     ],
+     [
+      "Commercial plant",
+      "1,000–10,000+ litres each",
+      "Tonnes",
+      "The market"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s2",
+   "kicker": "Part 2 · Layer 2 · Scale-up",
+   "title": "Why scale-up is hard — and what validation is",
+   "narration": "Why is scale up hard? Because heat and mixing do not grow in step with size. Think about cooking. A small pan of milk heats evenly, and you can take it off the stove in a second. A giant vat heats unevenly, and cannot be cooled quickly. A chemical reaction that is gentle in a flask can run out of control in a vessel of five thousand litres. So each rung of the ladder must be tested. At the top of the ladder comes validation. The factory makes several full size batches in a row, usually three, to prove to the regulator that it produces the same thing every time. Only after that can the medicine be sold. For a C D M O, validation is the moment just before the big income begins.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "Heat and mixing do not scale evenly",
+     "A reaction that is gentle in a flask can run away in 5,000 litres",
+     "So every rung of the ladder is tested",
+     "Technology transfer: handing the documented recipe from lab to plant",
+     "Validation: several full-size batches in a row — usually three — to prove consistency",
+     "For a CDMO, validation is the moment just before the big income begins"
+    ]
+   }
+  },
+  {
+   "id": "c1",
+   "kicker": "Part 2 · Layer 3 · The chemical plant",
+   "title": "Inside the chemical plant: five steps, repeated",
+   "narration": "Layer three. The chemical plant, where the active ingredient is made. Picture rows of large steel vessels, each with a stirrer inside and a jacket around it for heating and cooling. These are called reactors. A batch moves through five operations. One, the reaction. The chemicals are combined in the reactor. Two, the work up. The product is separated from the leftovers. Three, crystallisation. The liquid is cooled until the pure product forms crystals, the way sugar crystals form from syrup. This is the main way the product is purified. Four, filtering and drying the crystals. Five, milling them to a set size. Then the whole sequence is repeated for the next chemical step.",
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "title": "1 · Reaction",
+      "text": "Chemicals combined in a stirred, jacketed reactor."
+     },
+     {
+      "title": "2 · Work-up",
+      "text": "Product separated from leftovers."
+     },
+     {
+      "title": "3 · Crystallisation",
+      "text": "Cooled until pure crystals form — like sugar from syrup."
+     },
+     {
+      "title": "4 · Filter and dry",
+      "text": "Crystals collected and dried."
+     },
+     {
+      "title": "5 · Mill",
+      "text": "Ground to a set particle size."
+     }
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "kicker": "Part 2 · Layer 3 · The chemical plant",
+   "title": "Speciality one: medicines too strong to touch",
+   "narration": "Four specialities earn higher prices, because few plants can do them. The first is high potency. Many cancer medicines are so strong that a speck of dust in the air would harm the worker. The trade calls them H P A P I, for highly potent active pharmaceutical ingredient. They are made inside sealed boxes, with the operator working through built in gloves, and the air pressure kept lower inside so that nothing leaks out. Strength is graded in five bands. The higher the band, the more expensive the plant, and the fewer the competitors. This matters for a new kind of cancer medicine we will meet in the next video, which carries one of these very strong chemicals as its warhead.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "Many cancer medicines are so strong that a speck harms the worker",
+     "Trade name: HPAPI — highly potent active pharmaceutical ingredient",
+     "Made inside sealed boxes, worked through built-in gloves",
+     "Air pressure kept lower inside, so nothing leaks out",
+     "Graded in five bands: the higher the band, the costlier the plant",
+     "Fewer plants can do it — so prices are better"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "kicker": "Part 2 · Layer 3 · The chemical plant",
+   "title": "Specialities two, three and four: dangerous, continuous and natural chemistry",
+   "narration": "The second speciality is hazardous chemistry. Reactions with hydrogen gas under high pressure. Reactions at seventy eight degrees below zero. Reactions using fluorine. Each needs a specially built vessel. The third is flow chemistry. Instead of one big tank, the chemicals are pumped continuously through narrow tubes. Only a little is reacting at any moment, so a dangerous reaction becomes manageable. Think of a tap, rather than a bucket. The fourth is using nature. Either an enzyme, as in our diabetes example, or fermentation, where microbes in a tank produce the chemical, the way yeast produces alcohol. When a company's presentation lists these, it is telling you why it can charge more than an ordinary plant.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     {
+      "title": "Hazardous chemistry",
+      "text": "Hydrogen under pressure; reactions at −78°C; fluorine. Each needs a special vessel."
+     },
+     {
+      "title": "Flow chemistry",
+      "text": "Pumped continuously through tubes — a tap, not a bucket. Makes dangerous reactions manageable."
+     },
+     {
+      "title": "Enzymes (biocatalysis)",
+      "text": "A natural catalyst does a step chemistry does badly."
+     },
+     {
+      "title": "Fermentation",
+      "text": "Microbes in a tank make the chemical, as yeast makes alcohol."
+     },
+     {
+      "title": "Why companies list these",
+      "text": "They explain why the company can charge more."
+     }
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "kicker": "Part 2 · Layer 3 · The chemical plant",
+   "title": "Who does this layer in India",
+   "narration": "Who does this in India? Divi's Laboratories is the largest. More than half its sales now come from making patented ingredients for global drug companies. Laurus Labs grew this business by thirty six percent last year. Sai Life Sciences, Neuland, Cohance, Anthem and Piramal are the other main names. Some are specialists. Blue Jet makes ingredients for the dyes used in medical scans. Concord Biotech uses fermentation. Navin Fluorine does fluorine chemistry. And the same business model exists for farm chemicals. P I Industries makes patented crop protection chemicals for their owners, in exactly the same way.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Company",
+     "What it is known for"
+    ],
+    "rows": [
+     [
+      "Divi's Laboratories",
+      "The largest; custom synthesis is 55–62% of sales"
+     ],
+     [
+      "Laurus Labs",
+      "CDMO revenue ₹2,080 crore in FY26, up 36%"
+     ],
+     [
+      "Sai Life, Neuland, Cohance, Anthem, Piramal",
+      "Innovator chemistry CDMOs"
+     ],
+     [
+      "Blue Jet Healthcare",
+      "Ingredients for medical-scan dyes"
+     ],
+     [
+      "Concord Biotech; Navin Fluorine",
+      "Fermentation; fluorine chemistry"
+     ],
+     [
+      "PI Industries, Anupam Rasayan",
+      "The same model for crop-protection chemicals"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "kicker": "End of part 2",
+   "title": "Layers one to three, in one line each",
+   "narration": "Let us repeat. Layer one, discovery. Many keys are cut to find one that fits. It is paid by the scientist year, and it is the front door. Layer two, process development and scale up. The home recipe becomes a factory recipe. Yield is everything, and you climb a ladder from grams to tonnes. Layer three, the chemical plant. Reactors, crystals and five repeated steps, with better prices for work that few plants can do. In the next video, we look at biologics, at tablets and injections, and at the inspector.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Layer",
+     "In one line",
+     "Listed in India"
+    ],
+    "rows": [
+     [
+      "1 · Discovery",
+      "Cut many keys to find one that fits; paid by the scientist-year",
+      "Syngene, Sai Life, Anthem, Jubilant"
+     ],
+     [
+      "2 · Process development and scale-up",
+      "Home recipe → factory recipe; yield is everything",
+      "Divi's, Sai Life, Laurus, Neuland, Syngene"
+     ],
+     [
+      "3 · The chemical plant",
+      "Reactors and crystals; better prices for rare skills",
+      "Divi's, Laurus, Cohance, Anthem, Piramal, Blue Jet"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,570 @@
+{
+ "title": "CDMO explained 6 - One medicine's journey, the money and what is changing",
+ "made": "2026-12-13",
+ "pace": 1.28,
+ "pause": 0.55,
+ "tail": 1.3,
+ "scenes": [
+  {
+   "id": "open",
+   "kicker": "Part 6 of 6",
+   "title": "One medicine's journey, the money, and what is changing",
+   "narration": "Welcome to the final part. We have now seen every layer. In this video we do three things. First, we follow one invented medicine for twelve years, from the first gram to the day its patent ends, and at each stage we see what the C D M O earns. Second, we follow the money. The different kinds of company in this sector, their margins, and how big the market is. And third, we look at what is changing. A new American law, new American tariffs, the risks, the opportunities, and the questions to ask of any company.",
+   "visual": {
+    "type": "title",
+    "subtitle": "One molecule, twelve years · The kinds of company and their margins · Biosecure and tariffs · Risks, opportunities, and seven questions"
+   }
+  },
+  {
+   "id": "cast",
+   "kicker": "Part 6 · A working system",
+   "title": "Meet the cast: a biotech, a CDMO and a molecule",
+   "narration": "Let us meet the cast. They are invented, but everything they do is real. Northgate Bio is a small American company. Twelve scientists, a patent, and sixty million dollars from investors. It has no factory at all. Deccan Synth is a C D M O in Hyderabad, with laboratories, a pilot plant and two large chemical plants. And the molecule is called N G one oh one. It is a cancer medicine, taken as a tablet, and strong enough to need a sealed plant. We will follow it for twelve years. Watch two numbers as we go. How much of it is made. And how much Deccan earns.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     {
+      "title": "Northgate Bio",
+      "text": "A small US company: 12 scientists, a patent, US$60 million from investors. No factory."
+     },
+     {
+      "title": "Deccan Synth",
+      "text": "A Hyderabad CDMO: laboratories, a pilot plant, two chemical plants."
+     },
+     {
+      "title": "NG-101",
+      "text": "A cancer medicine; a tablet; strong enough to need a sealed plant."
+     },
+     {
+      "title": "Watch two numbers",
+      "text": "How much is made — and how much the CDMO earns."
+     }
+    ]
+   }
+  },
+  {
+   "id": "j1",
+   "kicker": "Part 6 · A working system",
+   "title": "Years 0 to 3: grams, then kilograms — small fees",
+   "narration": "Year zero. Northgate hires a team of twenty five scientists at Deccan, paid by the year. Over eighteen months they make and test about fourteen hundred molecules. Number one hundred and one works. Deccan earns four or five million dollars a year for the team. Year two. Before any person can take it, a kilogram is needed for safety testing. Deccan's process chemists redesign the recipe, from eleven steps down to eight, and raise the yield from four percent to nineteen. Year three. Phase one, in sixty volunteers. Deccan makes six kilograms. The chance of moving on is about one in two. So far, Deccan has earned only small fees. On its slide, this molecule is one of a hundred and fifty early projects. Each one is a lottery ticket.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Year",
+     "Stage",
+     "Quantity",
+     "What the CDMO earns",
+     "Chance of moving on"
+    ],
+    "rows": [
+     [
+      "0–2",
+      "Discovery: 1,400 molecules tried",
+      "Grams",
+      "US$4–5 million a year for the team",
+      "—"
+     ],
+     [
+      "2",
+      "Safety testing; recipe cut from 11 steps to 8",
+      "1 kilogram",
+      "US$1–2 million",
+      "—"
+     ],
+     [
+      "3",
+      "Phase 1: 60 volunteers",
+      "6 kilograms",
+      "About US$2 million",
+      "52%"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "j2",
+   "kicker": "Part 6 · A working system",
+   "title": "Years 4 to 8: the great filter, a takeover and a hard decision",
+   "narration": "Years four to six. Phase two, in three hundred patients. Deccan makes sixty kilograms. This is the great filter. Seven in ten molecules stop here. But ours works. Northgate is bought by a large drug company for three billion dollars. That is a dangerous moment for Deccan, because the new owner has its own favourite suppliers. But it keeps Deccan. Why? Because Deccan's recipe is the one in the regulatory file, and changing it would cost a year. Years six to eight. Phase three, in two thousand patients. Deccan makes seven hundred kilograms. And now a hard decision. The customer wants twenty tonnes a year at launch. That needs a new forty million dollar building, and it must be started two years before anyone knows if the drug will be approved.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Year",
+     "Stage",
+     "Quantity",
+     "What happens"
+    ],
+    "rows": [
+     [
+      "4–6",
+      "Phase 2: 300 patients",
+      "60 kilograms",
+      "The great filter: only 29% pass. Ours does."
+     ],
+     [
+      "6",
+      "Takeover",
+      "—",
+      "A large company buys Northgate for US$3 billion — and keeps Deccan"
+     ],
+     [
+      "6–8",
+      "Phase 3: 2,000 patients",
+      "700 kilograms",
+      "The recipe is frozen. CDMO earns US$10–15 million."
+     ],
+     [
+      "7",
+      "The hard decision",
+      "—",
+      "Build a US$40 million block, two years before approval is known"
+     ],
+     [
+      "",
+      "The protection",
+      "—",
+      "A fee to reserve capacity, and take-or-pay for three years"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "j3",
+   "kicker": "Part 6 · A working system",
+   "title": "Year 8: validation — and the inspector arrives",
+   "narration": "Year eight. Deccan makes three full size batches in a row, to prove the factory produces the same thing every time. The customer files for approval, naming Deccan's plant. Then the inspectors arrive, unannounced. Four of them spend eight days reading records and walking the plant. They leave a list of three observations. Deccan replies within fifteen working days. The verdict comes back. Acceptable. Now think what a bad verdict would have meant. Not only would this medicine have been delayed. Every other customer's product filed from that plant would have been held up too. Nine years of work on this molecule, and the whole plant's reputation, rested on those eight days.",
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "title": "Three full-size batches",
+      "text": "To prove the plant makes the same thing every time."
+     },
+     {
+      "title": "The customer files",
+      "text": "Naming this plant as the place of manufacture."
+     },
+     {
+      "title": "Inspectors arrive",
+      "text": "Unannounced. Four people, eight days."
+     },
+     {
+      "title": "Three observations",
+      "text": "The company replies in 15 working days."
+     },
+     {
+      "title": "Verdict: acceptable",
+      "text": "A bad verdict would have held up every customer's product from the plant."
+     }
+    ]
+   }
+  },
+  {
+   "id": "j4",
+   "kicker": "Part 6 · A working system",
+   "title": "Year 9: launch — the pay-off the model waits for",
+   "narration": "Year nine. The medicine is approved. Remember, the chance of getting here from phase one was about one in thirteen. Deccan ships the first commercial tonnes. Its income from this one molecule goes from about five million dollars a year, to forty five million in the first year, and eighty million by the third. And this is in a company whose total sales were three hundred and fifty million. The new building is full. The fixed costs are covered. This is the pay off the whole model waits for. Nine years of small fees, and then one molecule becomes a fifth of the company. That is exactly what happened at Neuland last year, where sales rose thirty seven percent.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     {
+      "title": "Approved",
+      "text": "The chance of getting here from Phase 1: about 1 in 13."
+     },
+     {
+      "title": "Before launch",
+      "text": "About US$5 million a year from this molecule."
+     },
+     {
+      "title": "Year one after launch",
+      "text": "US$45 million."
+     },
+     {
+      "title": "Year three",
+      "text": "US$80 million — in a company with US$350 million of total sales."
+     },
+     {
+      "title": "The lesson",
+      "text": "Nine years of small fees; then one molecule is a fifth of the company."
+     },
+     {
+      "title": "In real life",
+      "text": "Neuland: revenue +37% in FY26. Laurus: CDMO revenue +36%."
+     }
+    ]
+   }
+  },
+  {
+   "id": "j5",
+   "kicker": "Part 6 · A working system",
+   "title": "Years 10 to 12: the bumps, and the end",
+   "narration": "Then come the bumps. Each one is typical. First, destocking. Before launch, the customer built up a year of spare stock. In year two it uses that up, and orders only half as much. Deccan's income from the molecule halves for two quarters, then recovers. This is exactly what hit Piramal and Cohance last year. Second, the customer approves a second supplier in Europe for part of the volume, as its rules require. Third, the new American tariff. And then, years later, the patent ends. Copies arrive, the price falls by up to eighty five percent, and the orders shrink. Deccan's building is half empty. What saves it? Only the other molecules it started years earlier. Every molecule ends. Only a full funnel replaces it.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Event",
+     "What happens",
+     "Real example"
+    ],
+    "rows": [
+     [
+      "Destocking",
+      "The customer uses up spare stock; orders halve for two quarters",
+      "Piramal and Cohance in FY26; Syngene with one product"
+     ],
+     [
+      "A second supplier",
+      "The customer gives 30% of volume to another CDMO",
+      "Standard policy at large drug companies"
+     ],
+     [
+      "A tariff",
+      "Up to 100% on patented medicines made outside the US",
+      "In force from mid-2026, with exemptions"
+     ],
+     [
+      "Patent expiry",
+      "Copies arrive; the price falls up to 85%; orders shrink",
+      "Every medicine, eventually"
+     ],
+     [
+      "What saves the CDMO",
+      "The other molecules it began years earlier",
+      "A full funnel"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "types",
+   "kicker": "Part 6 · The money",
+   "title": "Nine kinds of company share one label",
+   "narration": "Now the money. The category report lists one hundred and eleven companies. But they are not one kind of business. Here are the main kinds, with their margins. Chemistry C D M Os working for patent owners earn the most, between twenty seven and forty three percent. Anthem is at the top of that range, and Divi's around thirty two. Sterile filling in America earns in the mid twenties when a line is full. Suppliers of intermediates earn twenty to thirty six percent. And domestic contract manufacturers, such as Akums and Windlas, earn twelve to fifteen. Same label, very different profits. The reason is the one we met in part one. The customer of the first group cannot leave. The customer of the last group can.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Kind of company",
+     "Typical margin (FY26)",
+     "Examples"
+    ],
+    "rows": [
+     [
+      "Chemistry CDMO for patent owners",
+      "27–43%",
+      "Anthem 43%, Divi's ~32%, Sai Life 30%, Neuland 29%, Laurus 27%"
+     ],
+     [
+      "Peptide and pen specialist",
+      "20–32%",
+      "OneSource, Gland"
+     ],
+     [
+      "Sterile filling in the US",
+      "Mid-20s when full",
+      "Jubilant Pharmova, Piramal"
+     ],
+     [
+      "Intermediates supplier",
+      "20–36%",
+      "Blue Jet, Acutaas, Aarti Pharmalabs"
+     ],
+     [
+      "Crop-chemical custom synthesis",
+      "20–30%",
+      "PI Industries, Anupam Rasayan"
+     ],
+     [
+      "Domestic contract manufacturer",
+      "12–15%",
+      "Akums, Windlas, Innova Captab"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "capital",
+   "kicker": "Part 6 · The money",
+   "title": "India's real advantage — and the spending now under way",
+   "narration": "Where is India's real advantage? It is in how much a rupee of factory can earn. A Swiss biologics company, Lonza, earns about forty two paise of sales for every rupee it has invested in plant. Divi's earns about one rupee twenty. Anthem about one rupee fifty. Indian plants and Indian scientists cost less, so the same sales need less capital. That is why the better Indian companies earn higher returns on capital than their Western rivals. But now look at the spending. Divi's is investing about two thousand crore rupees a year. Laurus about three thousand crore over two years. Sai Life, in one year, more than half of its entire sales. Until those new plants fill up, returns will fall. That is the main thing to watch.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Company",
+     "Sales per rupee of plant (FY2024)",
+     "Now spending"
+    ],
+    "rows": [
+     [
+      "Lonza (Switzerland)",
+      "₹0.42",
+      "—"
+     ],
+     [
+      "Bachem (Switzerland)",
+      "₹0.54",
+      "—"
+     ],
+     [
+      "Syngene",
+      "₹0.74",
+      "—"
+     ],
+     [
+      "Sai Life",
+      "₹0.87",
+      "₹1,100–1,300 crore in FY27 — over half of FY26 sales"
+     ],
+     [
+      "Divi's",
+      "₹1.20",
+      "About ₹2,000 crore a year"
+     ],
+     [
+      "Anthem",
+      "₹1.51",
+      "₹1,200 crore for one new unit"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "size",
+   "kicker": "Part 6 · The money",
+   "title": "How big the market is",
+   "narration": "How big is all this? The world spends about two hundred and eighty six billion dollars a year on drug research. Of the development and manufacturing part, about thirty percent is hired out, and that share rises every year. The C D M O market was about one hundred and twenty nine billion dollars in 2024, and is expected to reach one hundred and ninety billion by 2029. A word of caution. Different research firms give figures that differ by a factor of two, so treat any number as rough. India's part is three to six billion dollars, depending on who is counting. For scale, one Chinese company, WuXi AppTec, sells over six billion dollars by itself.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "World drug research spending: about US$286 billion a year",
+     "About 30% of development and manufacturing is hired out — and rising",
+     "World CDMO market: about US$129 billion (2024) → US$190 billion (2029)",
+     "Caution: research firms differ by a factor of two",
+     "India: US$3–6 billion, depending on who is counting",
+     "For scale: WuXi AppTec alone sells over US$6 billion"
+    ]
+   }
+  },
+  {
+   "id": "bio",
+   "kicker": "Part 6 · What is changing",
+   "title": "Change one: America's law on Chinese suppliers",
+   "narration": "Now, what is changing. First, America passed a law called the Biosecure Act, in December 2025. You will hear it mentioned on every Indian company's call. Here is what it actually does. It stops the American government, and companies doing government work, from using certain Chinese biotech suppliers. It does not name any company. It does not stop ordinary private business. It will not take effect before about 2028. And existing contracts are protected until about 2033. So it is milder than the headlines suggested. And customers have not rushed. In a 2026 survey, two thirds of drug companies used a Chinese supplier, and almost all of them were still deciding. WuXi's sales grew thirty nine percent this year.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "",
+     "The headlines",
+     "What the law actually says"
+    ],
+    "rows": [
+     [
+      "Who is banned",
+      "Named Chinese companies",
+      "No company is named in the law"
+     ],
+     [
+      "What is banned",
+      "All dealings",
+      "US government purchases, and work on federal contracts"
+     ],
+     [
+      "When",
+      "Now",
+      "Not before about 2028"
+     ],
+     [
+      "Existing contracts",
+      "At risk",
+      "Protected to about 2033"
+     ],
+     [
+      "What customers did",
+      "Left China",
+      "Two-thirds still use a Chinese CDMO; WuXi grew 39% in 2026"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "chinaone",
+   "kicker": "Part 6 · What is changing",
+   "title": "So is 'China plus one' real?",
+   "narration": "So is the famous shift away from China real? Yes, but it is slow. What is happening is this. Existing medicines stay where they are, because moving them is costly. But new projects are increasingly placed with a second supplier outside China, and India is the main alternative. One bank estimates this is worth about seven hundred million dollars a year of extra sales for Indian companies. Evidence that it is happening. At Sai Life, large drug companies have grown from twenty eight percent to forty nine percent of sales in four years. Divi's has three large projects being validated for customers. But notice also. Last year, sales fell at Cohance and at Piramal's contract business, and were flat at Syngene. More enquiries are not yet more revenue for everyone.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "Yes — but slowly",
+     "Existing medicines stay put; new projects go to a second supplier outside China",
+     "Jefferies: about US$700 million a year of extra sales for Indian CRDMOs",
+     "Sai Life: large drug companies rose from 28% to 49% of sales in four years",
+     "Divi's: three large customer projects in validation",
+     "But: FY26 sales fell at Cohance and Piramal's CDMO arm, and were flat at Syngene",
+     "More enquiries are not yet more revenue for everyone"
+    ]
+   }
+  },
+  {
+   "id": "tariff",
+   "kicker": "Part 6 · What is changing",
+   "title": "Change two: American tariffs on medicines",
+   "narration": "The second change is tariffs. In April 2026, America announced a duty of one hundred percent on patented medicines made abroad. But there is a large exception. A drug company that agrees to lower its American prices, and to build factories in America, pays nothing until 2029. All seventeen of the largest companies have signed. So for now, the practical effect on Indian C D M Os is small, and it mostly rewards those that own a plant in America. Piramal, Jubilant and Syngene do. Generic medicines are exempt today. But in July 2026, the President said generics would face a one hundred percent duty from August 2028. That is not yet law. If it becomes law, it would be the biggest threat to Indian drug exports as a whole.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "",
+     "Patented medicines",
+     "Generic medicines"
+    ],
+    "rows": [
+     [
+      "The rule",
+      "100% duty if made outside the US (April 2026)",
+      "Exempt for now"
+     ],
+     [
+      "The exception",
+      "Nil until 2029 with a pricing deal and a US-factory plan",
+      "—"
+     ],
+     [
+      "Who has signed",
+      "All 17 named large companies",
+      "—"
+     ],
+     [
+      "The threat",
+      "Customers without a deal; CDMOs with no US plant",
+      "A proposed 100% duty from August 2028 — not yet law"
+     ],
+     [
+      "Who is better placed",
+      "Piramal, Jubilant, Syngene: they own US plants",
+      "—"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "risks",
+   "kicker": "Part 6 · For the investor",
+   "title": "Seven things that can go wrong",
+   "narration": "For an investor, here are the main risks. One. A few molecules and customers carry each company. Two. Quarterly results are lumpy. The same year brought plus thirty seven percent at one company and minus thirteen at another. Three. Plants are being built before the demand is certain. Four. A bad inspection can freeze a whole plant. Five. In peptides, a simple pill, falling prices and too much capacity. Six. China remains very strong. And seven. Valuations. These shares trade at very high multiples of their profits, so a single weak quarter is punished severely. And remember that for most of the one hundred and eleven companies, contract work is only a part of the business.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "1 · A few molecules and customers carry each company",
+     "2 · Lumpy quarters: FY26 brought +37% at one company and −13% at another",
+     "3 · Plants are built before the demand is certain",
+     "4 · A bad inspection can freeze a whole plant",
+     "5 · Peptides: a simple pill, falling prices, too much capacity",
+     "6 · China remains strong — WuXi grew 39% in 2026",
+     "7 · High valuations: one weak quarter is punished severely"
+    ]
+   }
+  },
+  {
+   "id": "opps",
+   "kicker": "Part 6 · For the investor",
+   "title": "Seven places demand is growing",
+   "narration": "And the opportunities. One. More of the work is hired out every year. Two. A second supplier outside China. Three. Peptides, for innovators, for generic companies, and in filling pens. Four. If pills win instead, very large volumes of ordinary chemistry. Five. Antibody drug conjugates, where Piramal and Cohance are among the few who can do the whole job. Six. Sterile filling inside America. And seven. In India itself, small factories closing under the new standard, which helps Akums, Innova and Windlas. The strongest companies have four things together. Molecules already on the market. Customers who own patents. Plants that are filling up. And a clean inspection record.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     {
+      "title": "1 · More outsourcing",
+      "text": "From 24% to 30% in five years; still rising."
+     },
+     {
+      "title": "2 · A second supplier outside China",
+      "text": "Slow, but real."
+     },
+     {
+      "title": "3 · Peptides",
+      "text": "For innovators, for generics, and in filling pens."
+     },
+     {
+      "title": "4 · If pills win",
+      "text": "Very large volumes of ordinary chemistry."
+     },
+     {
+      "title": "5 · Antibody-drug conjugates",
+      "text": "Piramal and Cohance are among the few."
+     },
+     {
+      "title": "6 · Sterile filling in the US",
+      "text": "Jubilant, Piramal."
+     },
+     {
+      "title": "7 · Small Indian plants closing",
+      "text": "Helps Akums, Innova Captab, Windlas."
+     }
+    ]
+   }
+  },
+  {
+   "id": "three",
+   "kicker": "Part 6 · For the investor",
+   "title": "Three companies through this lens",
+   "narration": "Let us apply all this to three companies. Divi's Laboratories. The largest. More than half its sales are custom work for patent owners. It supplies peptide building blocks to innovators only. Its risk is the heavy spending now under way. Syngene. Strong in discovery and in biologics, with a long contract with Bristol Myers Squibb. But last year one product stopped, and growth with it. That is concentration risk in real life. OneSource. Centred on filling peptide pens. A weak year, then a very strong quarter. That is lumpiness in real life, with the peptide argument on top. Three companies, three layers, three different sets of risk. The category report rates all one hundred and eleven.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "",
+     "Divi's Laboratories",
+     "Syngene",
+     "OneSource"
+    ],
+    "rows": [
+     [
+      "Main layers",
+      "Chemical plant; peptide building blocks",
+      "Discovery; biologics",
+      "Peptide pens and cartridges"
+     ],
+     [
+      "Customers",
+      "Patent owners",
+      "Patent owners; BMS contract to 2035",
+      "Generic and biotech companies"
+     ],
+     [
+      "FY26",
+      "Income about ₹11,067 crore; margin ~32%",
+      "Revenue +3%; one product stopped",
+      "Revenue −2%, then +37% in a quarter"
+     ],
+     [
+      "Strength",
+      "Scale; sticky customers",
+      "Front door to new molecules; a US plant",
+      "A scarce skill; 20+ customers"
+     ],
+     [
+      "Watch",
+      "₹2,000 crore a year of spending",
+      "Concentration",
+      "The pill; falling prices; lumpiness"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "close",
+   "kicker": "To finish",
+   "title": "Seven questions to ask of any company in this sector",
+   "narration": "To finish, seven questions to ask whenever a company says it is a C D M O. One. Whose medicines does it make? Patent owners', its own copies, or Indian brands'? Two. How many of its molecules are on the market, and how many in phase three? Three. How much of its sales come from the biggest customer and the biggest molecule? Four. How full are its plants, and how much more is it building? Five. What did the inspectors say, plant by plant? Six. Does it have a factory in America or Europe? And seven, for peptides. Which step, for whom, and is it running or only announced? The written chapters beside these videos go deeper on every point, and list every source. Thank you for watching.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "1 · Whose medicines: patent owners', its own copies, or Indian brands'?",
+     "2 · How many molecules on the market — and in Phase 3?",
+     "3 · How much from the biggest customer and the biggest molecule?",
+     "4 · How full are the plants — and how much more is being built?",
+     "5 · What did the inspectors say, plant by plant?",
+     "6 · Does it have a plant in America or Europe?",
+     "7 · For peptides: which step, for whom, running or only announced?"
+    ]
+   }
+  }
+ ]
+}

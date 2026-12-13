@@ -1,0 +1,521 @@
+{
+ "title": "CDMO explained 5 - Peptides part two",
+ "made": "2026-12-13",
+ "pace": 1.28,
+ "pause": 0.55,
+ "tail": 1.3,
+ "scenes": [
+  {
+   "id": "open",
+   "kicker": "Part 5 of 6",
+   "title": "Peptides, part two: purification, pens, capacity and the future",
+   "narration": "Welcome to part five, the second video on peptides. In the last video, we built a peptide chain, bead by bead, and ended with a crude mixture. The real product, mixed with its near twins. In this video, we finish the manufacturing. Purification, drying, testing, and filling into pens. Then we look at who in the world has the capacity. What happened in India when the patent on semaglutide ended in March 2026. Which listed Indian companies do which step. And finally, the argument about whether all this new capacity will be needed.",
+   "visual": {
+    "type": "title",
+    "subtitle": "Purification · Freeze-drying · Testing · Cartridges and pens · Who has capacity · India after the patent · The listed companies · The argument about the future"
+   }
+  },
+  {
+   "id": "pur1",
+   "kicker": "Part 5 · Finishing the peptide",
+   "title": "Purification: separating the product from its near-twins",
+   "narration": "We have a crude mixture. Perhaps sixty or seventy percent is the right chain. The rest is chains with one bead missing, or one bead the wrong way round. They must be removed. The method is called chromatography. Picture a tall steel column, packed tightly with very fine particles. The mixture is pushed through with a liquid. Each kind of chain sticks to the particles with a slightly different strength. So they travel down the column at slightly different speeds, and come out at slightly different times. Think of a crowd of runners who look alike. Start them together on a long track, and the small differences in speed gradually spread them out. You then collect only the ones you want.",
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "title": "The crude mixture",
+      "text": "The right chain, plus near-twins."
+     },
+     {
+      "title": "A packed steel column",
+      "text": "Filled with very fine particles."
+     },
+     {
+      "title": "Pushed through with liquid",
+      "text": "Each kind of chain sticks slightly differently."
+     },
+     {
+      "title": "They separate",
+      "text": "Like similar runners spreading out on a long track."
+     },
+     {
+      "title": "Collect the right fraction",
+      "text": "The rest is discarded or recycled."
+     }
+    ]
+   }
+  },
+  {
+   "id": "pur2",
+   "kicker": "Part 5 · Finishing the peptide",
+   "title": "Why purification, not synthesis, is the real bottleneck",
+   "narration": "Here is something that surprises people. The real limit on a peptide factory is usually not the building of the chain. It is the purification. Because the wrong chains are so similar to the right one, the separation must be run very slowly. Each column can only handle a little at a time. And to reach the required purity, some good product is thrown away along with the bad. So a factory may have plenty of synthesis vessels, and still be held back by its columns. When a company tells you how many litres of synthesis capacity it has, ask the next question. How much purification capacity does it have to match? Neuland, for example, discloses its columns and freeze dryers along with its vessels. That is a good sign.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "The limit on a peptide plant is usually purification — not building the chain",
+     "The wrong chains are near-identical, so the separation must run slowly",
+     "Each column handles only a little at a time",
+     "Some good product is thrown away to reach purity",
+     "A plant can have plenty of synthesis vessels and still be held back by its columns",
+     "Ask: how much purification capacity matches the synthesis litres?",
+     "A newer continuous method recycles the in-between fractions to waste less"
+    ]
+   }
+  },
+  {
+   "id": "dry",
+   "kicker": "Part 5 · Finishing the peptide",
+   "title": "Freeze-drying and testing",
+   "narration": "After purification, the peptide is dissolved in a large amount of liquid. It must be turned into a dry powder that will keep. Heating would damage it. So it is freeze dried. The solution is frozen solid, then placed under a vacuum, so that the ice turns directly into vapour and is drawn off. What remains is a light, dry powder. Instant coffee is made in the same way. It is slow, and the machines are expensive. That powder is the peptide active ingredient. Every batch is then tested for the near twins. This matters more than for ordinary drugs, because the body's immune system may react to them. For a generic copy, the American regulator insists that any new peptide impurity is no more than half of one percent.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     {
+      "title": "The problem",
+      "text": "After purification the peptide is in a large volume of liquid."
+     },
+     {
+      "title": "Freeze-drying",
+      "text": "Frozen, then put under vacuum: the ice turns straight to vapour."
+     },
+     {
+      "title": "Everyday example",
+      "text": "Instant coffee is made the same way."
+     },
+     {
+      "title": "The result",
+      "text": "A light, dry, stable powder: the peptide API."
+     },
+     {
+      "title": "Testing",
+      "text": "Every batch is checked for the near-twins."
+     },
+     {
+      "title": "The rule for generic copies",
+      "text": "Any new peptide impurity: no more than 0.5% (US FDA)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "pen",
+   "kicker": "Part 5 · Finishing the peptide",
+   "title": "Into the cartridge and the pen",
+   "narration": "The powder is not yet a medicine. It is dissolved again, in sterile water with a few added ingredients, and filled into small glass cartridges. This is the sterile filling we met in part three, done without a single germ entering. Each cartridge is then assembled into an injector pen, which lets the patient dial a dose. Most of these products must be kept cold all the way from the factory to the patient's fridge. For Novo Nordisk, this filling step, not the active ingredient, was the hard limit on supply. That is why it spent eleven billion dollars on three filling plants. So in peptides, there are two scarce skills. Making the ingredient, and filling the pen. They are usually done by different companies.",
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "title": "Dissolve",
+      "text": "The powder goes into sterile water with a few added ingredients."
+     },
+     {
+      "title": "Fill",
+      "text": "Into glass cartridges, with no germ entering."
+     },
+     {
+      "title": "Assemble",
+      "text": "Each cartridge goes into an injector pen."
+     },
+     {
+      "title": "Keep cold",
+      "text": "From the factory to the patient's fridge."
+     },
+     {
+      "title": "The lesson",
+      "text": "Two scarce skills: making the ingredient, and filling the pen — usually different companies."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chain",
+   "kicker": "Part 5 · The whole chain",
+   "title": "The whole chain, and who earns at each step",
+   "narration": "Let us lay the whole chain out, and put Indian companies on it. Step one, building blocks, the capped beads and special pieces. Divi's does this, selling to the global innovators. Step two to four, building the chain, purifying it, and freeze drying it. That produces the active ingredient. Laurus, Neuland, Anthem, Piramal, Shilpa and Aurobindo do this. Step five and six, filling cartridges and assembling pens. OneSource and Gland Pharma do this. Notice that no single listed Indian company does everything for outside customers, though Laurus says it is building towards it. When you hear a company say it is in peptides, the first question is, which step?",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Step",
+     "What happens",
+     "Listed Indian companies"
+    ],
+    "rows": [
+     [
+      "1 · Building blocks",
+      "Capped beads, fragments, the fatty-tail piece",
+      "Divi's; also Lupin, Blue Jet, Acutaas"
+     ],
+     [
+      "2 · Synthesis",
+      "The chain is built (SPPS, LPPS)",
+      "Laurus, Neuland, Anthem, Piramal, Shilpa, Aurobindo, Granules"
+     ],
+     [
+      "3 · Purification",
+      "The near-twins are removed",
+      "The same makers"
+     ],
+     [
+      "4 · Freeze-drying",
+      "Turned into a stable powder: the API",
+      "The same makers"
+     ],
+     [
+      "5 · Filling",
+      "Into sterile cartridges",
+      "OneSource, Gland Pharma"
+     ],
+     [
+      "6 · Pen assembly",
+      "Cartridge into injector",
+      "OneSource, Gland Pharma"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cap",
+   "kicker": "Part 5 · Capacity",
+   "title": "Who in the world has the capacity",
+   "narration": "Who has the capacity worldwide? The largest is WuXi of China. Its peptide unit had thirty two thousand litres of synthesis vessels in early 2024, and more than a hundred thousand litres by the end of 2025. The specialist leader in the West is Bachem of Switzerland, which opened a large new building in 2026 and plans another. CordenPharma is spending over a billion euros. And PolyPeptide is being bought by Samsung Biologics, the largest biologics maker, which wants to enter peptides. On top of that, the two big customers are building for themselves. Eli Lilly has promised at least twenty seven billion dollars for new American plants. So everyone is building at the same time, for the years 2027 to 2030.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Company",
+     "Country",
+     "What is known"
+    ],
+    "rows": [
+     [
+      "WuXi (TIDES unit)",
+      "China",
+      "32,000 litres in early 2024 → over 100,000 by end-2025 → 130,000 planned"
+     ],
+     [
+      "Bachem",
+      "Switzerland",
+      "The specialist leader; new building opened 2026; another site from 2030"
+     ],
+     [
+      "CordenPharma",
+      "Switzerland",
+      "Over €1 billion programme; a US plant above 42,000 litres by 2028"
+     ],
+     [
+      "PolyPeptide",
+      "Switzerland",
+      "Being bought by Samsung Biologics for about CHF 1.46 billion"
+     ],
+     [
+      "Eli Lilly, Novo Nordisk",
+      "—",
+      "Building their own: Lilly at least US$27 billion of new US plants"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "india_cap",
+   "kicker": "Part 5 · Capacity",
+   "title": "The Indian build-out, company by company",
+   "narration": "And in India. Laurus has opened a commercial peptide plant in Vizag with more than sixteen thousand litres of solid phase capacity. Divi's is installing several lines of three thousand litres each, for building blocks and fragments. Neuland has started the first of four sections of a new plant, with seven thousand litres in total, three purification columns and two freeze dryers. Anthem has about sixteen kilolitres of peptide capacity. Shilpa is spending fifty million dollars, aiming at up to a tonne a year. And on the filling side, Gland Pharma can make a hundred and forty million pens and cartridges a year. Compare these with WuXi's hundred thousand litres. India is building seriously, but from a small base.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Company",
+     "What it has said"
+    ],
+    "rows": [
+     [
+      "Laurus Labs",
+      "First commercial peptide plant at Vizag; over 16,000 litres of SPPS"
+     ],
+     [
+      "Divi's",
+      "Several 3,000-litre SPPS lines; building blocks and fragments, for innovators only"
+     ],
+     [
+      "Neuland",
+      "First of four modules running: 7,000 litres, 3 columns, 2 freeze-dryers"
+     ],
+     [
+      "Anthem",
+      "About 16 kL of peptide capacity; supplies generic customers"
+     ],
+     [
+      "Shilpa Medicare",
+      "US$50 million expansion; up to a tonne a year"
+     ],
+     [
+      "Gland Pharma",
+      "140 million pens and cartridges a year; eight GLP-1 contracts"
+     ],
+     [
+      "For scale: WuXi",
+      "Over 100,000 litres"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "patent1",
+   "kicker": "Part 5 · When the patent ends",
+   "title": "India, 20 March 2026: the patent on semaglutide ends",
+   "narration": "Now a real experiment in what happens when a patent ends. The main patent on semaglutide expired in India on the twentieth of March 2026. In America and Europe it runs until about 2031 or 2032. So India went first. What happened? On the very first day, more than a dozen brands were launched. Within weeks, about fifty were expected. Novo Nordisk's Ozempic had cost about eight thousand eight hundred rupees a month. The copies were launched at prices from about one thousand three hundred rupees for a vial, to four thousand two hundred for a pen. That is a discount of up to ninety percent. Novo cut its own prices by up to forty eight percent in reply.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     {
+      "title": "20 March 2026",
+      "text": "Semaglutide's main patent expires in India. (US and Europe: about 2031–32.)"
+     },
+     {
+      "title": "Day one",
+      "text": "More than a dozen brands launched; about 50 expected within weeks."
+     },
+     {
+      "title": "Novo's Ozempic before",
+      "text": "About ₹8,800 a month."
+     },
+     {
+      "title": "The copies",
+      "text": "From ₹1,290 a month (vial) to ₹4,200 (pen)."
+     },
+     {
+      "title": "Discount",
+      "text": "Up to 90%."
+     },
+     {
+      "title": "Novo's reply",
+      "text": "Price cuts of up to 48%."
+     }
+    ]
+   }
+  },
+  {
+   "id": "patent2",
+   "kicker": "Part 5 · When the patent ends",
+   "title": "The lessons from India and Canada",
+   "narration": "What do we learn? First, when many suppliers exist, prices collapse quickly. Second, volumes rise sharply, because many more people can afford the drug. Third, and most interesting, look at Canada. Canada approved its first copy in April 2026, from Dr. Reddy's. But by September, the copy makers there could not keep enough stock. Dr. Reddy's was held back by a problem with its active ingredient. So the thing in short supply was not customers, and not brands. It was a reliable ingredient, a filled pen, and a regulator's approval. That is good news for the companies that make the ingredient and fill the pens, as long as they deliver. And it shows why quality problems are so costly.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "When many suppliers exist, prices collapse quickly",
+     "Volumes rise sharply — many more people can afford it",
+     "Canada approved its first copy in April 2026 (Dr. Reddy's)",
+     "By September, copy makers there could not keep enough stock",
+     "Dr. Reddy's was held back by a problem with its active ingredient",
+     "What was scarce: a reliable ingredient, a filled pen, an approval — not a brand"
+    ]
+   }
+  },
+  {
+   "id": "own",
+   "kicker": "Part 5 · The listed companies",
+   "title": "A trap to avoid: making for customers, or for your own brand?",
+   "narration": "Before the companies, one trap to avoid. Many large Indian drug companies talk about peptides. Dr. Reddy's, Cipla, Biocon, Zydus, Sun and others. But they are mostly making these drugs to sell under their own brand names. That is a generics business. It can be a very good business, but it is not contract manufacturing, and its profits follow the price of the drug in the market. A C D M O makes the drug for someone else, and is paid for the work. In the category report, each of the forty three companies with a peptide connection is marked as making for customers, for its own products, or for both. Check that column first.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "",
+     "Made for customers (CDMO)",
+     "Made for its own brand (generics)"
+    ],
+    "rows": [
+     [
+      "Who sells the medicine",
+      "The customer",
+      "The maker itself"
+     ],
+     [
+      "What the maker earns",
+      "A fee and a supply price",
+      "The market price of the drug"
+     ],
+     [
+      "When prices fall 90%",
+      "Partly protected by the contract",
+      "Fully exposed"
+     ],
+     [
+      "Examples",
+      "Divi's, Laurus, Neuland, Anthem, OneSource, Gland",
+      "Dr. Reddy's, Cipla, Biocon, Zydus, Sun"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "onesource",
+   "kicker": "Part 5 · The listed companies",
+   "title": "OneSource and Gland: the pen fillers",
+   "narration": "Let us look at two groups. First, the pen fillers. OneSource Specialty Pharma is the only company in the whole category whose centre is peptides. It fills and assembles pens of semaglutide, liraglutide and tirzepatide for more than twenty customers. It says it makes ten of the twenty eight semaglutide pens sold in India. Its last financial year was weak, because approvals in Canada were delayed. Then its sales jumped thirty seven percent in a single quarter when those approvals came. That shows both the opportunity and the lumpiness. It is aiming for four hundred million dollars of sales by 2028. Gland Pharma is the other. It has eight contracts for these drugs.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     {
+      "title": "OneSource Specialty Pharma",
+      "text": "The only company in the category centred on peptides."
+     },
+     {
+      "title": "What it does",
+      "text": "Fills and assembles semaglutide, liraglutide and tirzepatide pens for 20+ customers."
+     },
+     {
+      "title": "In India",
+      "text": "Says it makes 10 of the 28 semaglutide pens sold."
+     },
+     {
+      "title": "FY26, then Q2 FY27",
+      "text": "Revenue −2% (Canadian approvals delayed), then +37% in one quarter."
+     },
+     {
+      "title": "Its target",
+      "text": "US$400 million of revenue by FY28, at about a 40% margin."
+     },
+     {
+      "title": "Gland Pharma",
+      "text": "140 million units a year; eight GLP-1 contracts."
+     }
+    ]
+   }
+  },
+  {
+   "id": "api_cos",
+   "kicker": "Part 5 · The listed companies",
+   "title": "Divi's, Laurus, Neuland and Anthem: the ingredient makers",
+   "narration": "Second, the ingredient makers. Divi's makes building blocks and pieces of the chain, and only for the innovator companies. Its management has said plainly, we do not make generic peptides right now. That means stickier customers, and less exposure to falling prices. Laurus is trying to build every step, from resin to filling. Neuland has sixteen years of peptide research behind it and a new plant just starting. Anthem supplies generic customers who are expected to launch later this financial year. Notice the difference. Divi's is tied to the innovators and their next generation drugs. Anthem is tied to the generic wave as patents end. Both can work, but they are different bets.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Company",
+     "What it makes",
+     "For whom",
+     "The bet"
+    ],
+    "rows": [
+     [
+      "Divi's",
+      "Building blocks and fragments",
+      "Innovators only",
+      "The next-generation drugs"
+     ],
+     [
+      "Laurus",
+      "Every step, resin to filling (being built)",
+      "Innovators and generics",
+      "End-to-end supply"
+     ],
+     [
+      "Neuland",
+      "Fragments, moving to full peptide APIs",
+      "Innovators mainly",
+      "Complex chains"
+     ],
+     [
+      "Anthem",
+      "GLP-1 peptide API",
+      "Generic customers",
+      "The generic wave as patents end"
+     ],
+     [
+      "Shilpa, Piramal, Granules",
+      "Peptide API",
+      "Mixed",
+      "Capacity now being added"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "for",
+   "kicker": "Part 5 · The argument about the future",
+   "title": "The case for: why demand could keep growing",
+   "narration": "Finally, the big argument. Will all this new capacity be needed? Here is the case for. One. Each new generation of drug is a longer or more complicated chain, needing more factory work per dose. Two. The pill form of semaglutide needs about seventy times more active ingredient per patient than the injection. Three. Patents are ending country by country, and each ending multiplies the number of patients. Four. Western buyers want suppliers outside China. And five. Only a small share of the people who could use these drugs take them today. On this view, the world will need many times today's capacity.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "Each new generation is a longer or more complicated chain",
+     "The semaglutide pill needs about 70 times more ingredient per patient",
+     "Patents are ending country by country — each multiplies the patients",
+     "Western buyers want suppliers outside China",
+     "Only a small share of possible patients take these drugs today",
+     "On this view, the world needs many times today's capacity"
+    ]
+   }
+  },
+  {
+   "id": "against",
+   "kicker": "Part 5 · The argument about the future",
+   "title": "The case against: five warning signs",
+   "narration": "And here is the case against. One, and the most important. In April 2026, America approved a pill from Eli Lilly called orforglipron. It does the same job as these peptides, but it is not a peptide. It is an ordinary small molecule, made by ordinary chemistry, as an ordinary tablet. No beads. No columns. No pens. No fridge. It produces less weight loss than the best injections, but it is far easier to make. Two. Everyone is building at once. Three. Prices are collapsing, and that pressure travels down to the suppliers. Four. The two biggest buyers are building their own factories. And five. There are early signs of a slowdown. The peptide sales of WuXi grew ninety six percent in 2025, and only six percent in the first quarter of 2026.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Warning sign",
+     "The evidence"
+    ],
+    "rows": [
+     [
+      "A pill that is not a peptide",
+      "Lilly's orforglipron, approved April 2026: an ordinary tablet — no beads, columns, pens or fridge"
+     ],
+     [
+      "Everyone building at once",
+      "WuXi, Bachem, CordenPharma, Lilly, Novo — and a dozen Indian companies"
+     ],
+     [
+      "Prices collapsing",
+      "−90% in India; Lilly's realised prices −15% in a quarter"
+     ],
+     [
+      "Customers building their own",
+      "Lilly: at least US$27 billion; Novo bought three filling plants"
+     ],
+     [
+      "A slowdown?",
+      "WuXi's peptide revenue: +96% in 2025, +6% in the first quarter of 2026"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ask",
+   "kicker": "Part 5 · The argument about the future",
+   "title": "Five questions to ask of any peptide story",
+   "narration": "Nobody knows which side is right. But you can ask the right questions of any company. One. Which step does it do? Building blocks, the ingredient, or filling? Two. For whom? Innovators, whose contracts are sticky, or generic companies, who buy on price? Three. Is the capacity actually running and approved, or only announced? Four. Does it have enough purification and freeze drying to match its synthesis vessels? And five. Is any of it under a contract where the customer must pay whether or not it takes the product? One more thought. If the pill wins, the winners are the big chemistry plants. Some companies, such as Divi's and Laurus, have both.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "1 · Which step: building blocks, the ingredient, or filling?",
+     "2 · For whom: innovators (sticky) or generic companies (price-driven)?",
+     "3 · Is the capacity running and approved — or only announced?",
+     "4 · Is there purification and freeze-drying to match the synthesis litres?",
+     "5 · Is any of it under take-or-pay?",
+     "And: if the pill wins, the big chemistry plants win — some companies have both"
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "kicker": "End of part 5",
+   "title": "Peptides in one page",
+   "narration": "Let us repeat the whole peptide story. A peptide is a necklace of beads. It is built on resin, one bead at a time. Because no step is perfect, the crude product contains near twins, and removing them on columns is the real bottleneck. It is then freeze dried, filled into cartridges and put into pens. The weight loss drugs created demand for tonnes where kilograms used to do, so the whole world is building. In India, the patent has ended, prices have fallen by up to ninety percent, and reliable supply is what is scarce. The open question is whether a simple pill will take the market. In the final video, we follow one medicine for twelve years, and then follow the money.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "A peptide is a necklace of beads, built on resin one bead at a time",
+     "Removing the near-twins on columns is the real bottleneck",
+     "Then freeze-dried, filled into cartridges, assembled into pens",
+     "The weight-loss drugs need tonnes where kilograms used to do — so everyone is building",
+     "India: patent ended March 2026; prices down up to 90%; reliable supply is scarce",
+     "The open question: will a simple pill take the market?",
+     "Next: one medicine's twelve-year journey, and the money"
+    ]
+   }
+  }
+ ]
+}

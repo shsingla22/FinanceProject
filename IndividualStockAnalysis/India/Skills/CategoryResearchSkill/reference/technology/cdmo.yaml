@@ -1,0 +1,151 @@
+# The concept map of the CDMO category's technology — see
+# cyber_security.yaml for how a map is read and used.
+
+category: CDMO
+layers:
+  - key: discover
+    title: Discovery and research services
+    question: Which molecule is worth making, and is it safe enough to try in people?
+    concepts:
+      - name: Drug discovery services
+        plain: Scientists for hire who design and make thousands of candidate molecules and test them against a disease target.
+        terms: [drug discovery, discovery services, discovery chemistry, medicinal chemistry, discovery biology, integrated drug discovery, hit to lead, lead optimisation, lead optimization]
+      - name: Preclinical testing (DMPK and toxicology)
+        plain: Testing in the lab and in animals how a candidate is absorbed, where it goes and whether it is poisonous, before any human takes it.
+        terms: [preclinical, pre-clinical, DMPK, toxicology, safety assessment, in vivo, in vitro, pharmacology]
+      - name: Clinical-stage supply
+        plain: Making the small, carefully documented batches that are given to volunteers and patients in trials.
+        terms: [clinical supply, clinical supplies, clinical trial material, clinical batches, clinical stage, clinical development]
+  - key: develop
+    title: Process development and scale-up
+    question: Can the recipe that worked in a flask be made to work safely and cheaply in a ten-thousand-litre vessel?
+    concepts:
+      - name: Process development and route scouting
+        plain: Finding the shortest, safest, cheapest recipe to make a molecule, and proving it works every time.
+        terms: [process development, process research, process chemistry, route scouting, process optimisation, process optimization, process R&D, CMC]
+      - name: Scale-up and technology transfer
+        plain: Taking a recipe from grams in a lab to kilograms in a pilot plant to tonnes in a factory, and handing it over without losing quality.
+        terms: [scale up, scale-up, kilo lab, pilot plant, technology transfer, tech transfer, site transfer]
+      - name: Process validation
+        plain: Making several full-size batches in a row to prove to the regulator that the factory makes the same thing every time.
+        terms: [process validation, validation batches, validation batch, PPQ, process performance qualification, exhibit batches]
+      - name: Analytical development
+        plain: Building the tests that prove what is in the vessel — how pure, which impurities, how stable.
+        terms: [analytical development, analytical method, analytical services, method validation, stability studies, impurity profiling]
+  - key: substance
+    title: Small-molecule drug substance
+    question: Who makes the active ingredient, and from what?
+    concepts:
+      - name: Intermediates and key starting materials
+        plain: The chemical building blocks, made in several steps, from which the active ingredient is finally assembled.
+        terms: [key starting material, KSM, advanced intermediate, pharma intermediate, pharmaceutical intermediate, regulatory starting material, RSM, GMP intermediate]
+      - name: Custom synthesis of active ingredients (API)
+        plain: Making the active ingredient of a patented medicine to order for the company that owns it.
+        terms: [custom synthesis, CMS, custom manufacturing, contract manufacturing of API, innovator API, NCE, new chemical entity, CDMO, CRAMS, CRDMO]
+      - name: High-potency ingredients (HPAPI)
+        plain: Substances so strong that a speck harms the worker, made inside sealed, negative-pressure enclosures.
+        terms: [HPAPI, high potency, highly potent, high potent, OEL, OEB, containment, cytotoxic, oncology API]
+      - name: Special chemistries
+        plain: Difficult or dangerous reactions — very cold, very high pressure, explosive gases, continuous flow — that few plants can run.
+        terms: [flow chemistry, continuous flow, continuous manufacturing, fluorination, hydrogenation, cryogenic, chiral, photochemistry, hazardous chemistry, ozonolysis, Grignard]
+      - name: Biocatalysis and fermentation
+        plain: Using enzymes or microbes as tiny factories to do a chemical step more cleanly than chemistry can.
+        terms: [biocatalysis, enzymatic, enzyme catalysis, fermentation, biotransformation, synthetic biology, precision fermentation]
+      - name: Custom synthesis for agrochemicals and speciality chemicals
+        plain: The same contract-making model applied to crop-protection and speciality chemical innovators.
+        terms: [custom synthesis and manufacturing, CSM, agrochemical, agro chemical, crop protection, speciality chemical, specialty chemical, electronic chemical]
+  - key: peptide
+    title: Peptides and oligonucleotides
+    question: How do you build a medicine one link at a time?
+    concepts:
+      - name: Peptide synthesis
+        plain: Building a chain of amino acids link by link — on resin beads (solid phase) or in solution — then cutting it free and purifying it.
+        terms: [peptide, SPPS, solid phase peptide synthesis, solid phase synthesis, LPPS, liquid phase peptide synthesis, polypeptide]
+      - name: GLP-1 medicines
+        plain: The diabetes and weight-loss peptides — semaglutide, liraglutide, tirzepatide — behind the current capacity race.
+        terms: [GLP-1, GLP 1, GLP1, semaglutide, liraglutide, tirzepatide, incretin, anti obesity, weight loss drug]
+      - name: Peptide building blocks
+        plain: The protected amino acids, resins and reagents that go into every peptide — the bricks, sold to whoever builds the wall.
+        terms: [protected amino acid, Fmoc, peptide building block, peptide reagent, coupling reagent, peptide fragment, amino acid derivative]
+      - name: Oligonucleotides
+        plain: Short strands of DNA- or RNA-like material, built link by link like peptides, that switch a gene's message off.
+        terms: [oligonucleotide, oligo, siRNA, antisense, amidite, phosphoramidite, nucleoside, nucleotide]
+      - name: Purification and freeze-drying
+        plain: Separating the right molecule from near-identical wrong ones on large chromatography columns, then drying it gently into a powder.
+        terms: [preparative HPLC, prep HPLC, chromatography, purification, lyophilisation, lyophilization, lyophilised, lyophilized, freeze drying]
+  - key: biologics
+    title: Biologics and new modalities
+    question: What if the medicine is too large for chemistry and must be grown in living cells?
+    concepts:
+      - name: Biologics manufacturing
+        plain: Growing living cells in steel or plastic tanks so that they produce a protein medicine, then purifying it.
+        terms: [biologics, biologic, monoclonal antibody, mAb, mammalian cell culture, cell culture, bioreactor, drug substance biologics, large molecule, biomanufacturing]
+      - name: Biosimilars
+        plain: Close copies of biologic medicines whose patents have ended.
+        terms: [biosimilar]
+      - name: Antibody-drug conjugates (ADC)
+        plain: A guided missile — an antibody that finds the cancer cell, chemically tied to a poison that kills it.
+        terms: [antibody drug conjugate, ADC, payload, linker, bioconjugation, conjugation]
+      - name: Cell, gene and mRNA therapies
+        plain: Medicines made of genes, engineered cells or messenger RNA rather than of a chemical or a protein.
+        terms: [cell and gene therapy, gene therapy, cell therapy, viral vector, plasmid DNA, mRNA, lipid nanoparticle, CAR-T, CGT]
+      - name: Microbial and recombinant production
+        plain: Getting bacteria or yeast to make a protein or peptide by giving them the gene for it.
+        terms: [recombinant, microbial fermentation, microbial, rDNA, yeast expression]
+  - key: product
+    title: Drug product and fill-finish
+    question: How does the active ingredient become something a patient can swallow or inject?
+    concepts:
+      - name: Formulation development
+        plain: Designing the tablet, capsule or injection — what else goes in besides the active ingredient so it survives, dissolves and works.
+        terms: [formulation development, formulation R&D, formulation services, pre-formulation, drug product development]
+      - name: Oral solid dosage
+        plain: Tablets and capsules, made by blending, granulating, pressing and coating powders.
+        terms: [oral solid, oral solids, OSD, solid oral, tablets and capsules, granulation, tablet compression]
+      - name: Sterile injectables and fill-finish
+        plain: Filling germ-free medicine into vials, syringes and cartridges inside sealed clean rooms — the scarcest capacity in the industry.
+        terms: [fill finish, fill-finish, fill and finish, sterile injectable, sterile injectables, aseptic, parenteral, injectable CDMO, isolator, vial filling]
+      - name: Drug-device combinations
+        plain: Medicine and its injector sold as one product — the pre-filled pen, syringe or auto-injector.
+        terms: [drug device combination, drug-device, pre-filled syringe, prefilled syringe, PFS, cartridge, auto injector, autoinjector, pen injector, pen device, injector pen]
+      - name: Soft gelatin capsules and complex products
+        plain: Hard-to-make forms — liquid-filled soft capsules, long-acting injections, liposomes, microspheres.
+        terms: [soft gelatin, softgel, soft gel, complex generic, complex injectable, liposomal, liposome, microsphere, long acting injectable, depot injection]
+      - name: Domestic contract manufacturing
+        plain: Making branded tablets, syrups and injections for Indian marketing companies that own no factory.
+        terms: [loan licence, loan license, third party manufacturing, third-party manufacturing, domestic CDMO, domestic contract manufacturing, branded generics CDMO, India CDMO]
+  - key: quality
+    title: Quality and regulation
+    question: Will the regulator let this factory ship to America and Europe — tomorrow as well as today?
+    concepts:
+      - name: Good manufacturing practice and inspections
+        plain: The rulebook for making medicines, and the regulator's visits that decide whether a plant may keep shipping.
+        terms: [USFDA, US FDA, cGMP, EU GMP, GMP inspection, FDA inspection, Form 483, EIR, establishment inspection report, warning letter, import alert, OAI, VAI, PMDA, ANVISA, EDQM]
+      - name: Regulatory filings
+        plain: The documents that let a factory's product be used in an approved medicine.
+        terms: [DMF, drug master file, CEP, ANDA, NDA, regulatory filing, regulatory filings, dossier]
+      - name: Data integrity and impurities
+        plain: Proving the test results are genuine and that no harmful trace chemicals are present.
+        terms: [data integrity, nitrosamine, genotoxic impurity, impurity]
+      - name: India's revised Schedule M
+        plain: The upgraded Indian manufacturing standard that small domestic factories must now meet.
+        terms: [Schedule M, revised Schedule M]
+  - key: commercial
+    title: Contracts, customers and capacity
+    question: Who pays, for how long, and what happens to the factory if one molecule fails?
+    concepts:
+      - name: The molecule pipeline by phase
+        plain: How many customer molecules a company is working on at each stage — early trials, late trials, on the market.
+        terms: [Phase I, Phase II, Phase III, Phase 1, Phase 2, Phase 3, late phase, late stage, commercial molecules, commercial molecule, commercial stage, pipeline of molecules]
+      - name: Innovator and biotech customers
+        plain: The patent-owning drug companies, large and small, that hire a CDMO.
+        terms: [innovator, innovators, big pharma, large pharma, emerging biotech, biotech funding, biotech customers, originator]
+      - name: Contract structures
+        plain: How the work is paid for — by the scientist-year, by the project, or by guaranteed long-term supply.
+        terms: [take or pay, FTE, fee for service, supply agreement, long term contract, long-term contract, master service agreement, MSA, letter of intent, dedicated facility]
+      - name: Capacity and capital spending
+        plain: How much reactor or filling capacity exists, how full it is, and how much is being built.
+        terms: [reactor capacity, KL, kilolitre, capex, capital expenditure, capacity utilisation, capacity utilization, greenfield, brownfield, asset turn]
+      - name: China plus one and the Biosecure Act
+        plain: Western drug companies adding suppliers outside China, pushed by a US law restricting certain Chinese biotech contractors.
+        terms: [China plus one, China+1, China + 1, Biosecure, BIOSECURE Act, supply chain diversification, de-risking, RFQ, RFP, PLI, production linked incentive]

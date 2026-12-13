@@ -1,0 +1,503 @@
+{
+ "title": "CDMO explained 3 - Biologics, tablets, injections and the inspector",
+ "made": "2026-12-13",
+ "pace": 1.28,
+ "pause": 0.55,
+ "tail": 1.3,
+ "scenes": [
+  {
+   "id": "open",
+   "kicker": "Part 3 of 6",
+   "title": "Biologics, tablets, injections — and the inspector",
+   "narration": "Welcome to part three. So far we have followed a medicine from discovery to the chemical plant. In this video we cover four more layers. First, biologics, the large medicines that are grown rather than made. We will cover those briefly, as a business. Second, drug product, how an ingredient becomes a tablet or an injection. Third, quality and regulation, which is the inspector. And fourth, contracts and capacity, which is how the money is agreed. Peptides have two videos of their own, which come next.",
+   "visual": {
+    "type": "title",
+    "subtitle": "Layer 5 Biologics, in brief · Layer 6 Tablets, sterile filling and pens · Layer 7 The inspector · Layer 8 Contracts and capacity"
+   }
+  },
+  {
+   "id": "bio1",
+   "kicker": "Part 3 · Layer 5 · Biologics",
+   "title": "Biologics: medicines that are grown, not made",
+   "narration": "Layer five. Biologics. Some medicines are far too large and complicated to build by chemistry. They are proteins, and the commonest kind are called antibodies. The only practical way to produce them is to have living cells make them, in large tanks. Think of the difference between a carpenter and a farmer. The chemist is a carpenter. He assembles the product, piece by piece, and controls every joint. The biologics maker is a farmer. He provides the right conditions, and lets living things do the growing. Farming is slower, less predictable, and one infection can ruin the whole crop.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "",
+     "Chemistry (small molecules)",
+     "Biologics"
+    ],
+    "rows": [
+     [
+      "Everyday picture",
+      "A carpenter assembling",
+      "A farmer growing"
+     ],
+     [
+      "Made by",
+      "Chemical reactions",
+      "Living cells in tanks"
+     ],
+     [
+      "Time per batch",
+      "Days",
+      "Weeks"
+     ],
+     [
+      "Biggest danger",
+      "A reaction going wrong",
+      "Contamination ruins the whole batch"
+     ],
+     [
+      "Cost of a plant",
+      "Lower",
+      "US$200–500 million; 3–5 years to build"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "bio2",
+   "kicker": "Part 3 · Layer 5 · Biologics",
+   "title": "The business of biologics: costly plants, high margins at scale",
+   "narration": "As a business, biologics has three features. One. The plants are very expensive, hundreds of millions of dollars, and take three to five years to build. Two. When such a plant is full, the margins are the highest in the industry. Samsung Biologics of Korea, the largest, earns an operating margin of about forty three to forty five percent. Three. It is growing about thirteen percent a year, almost twice as fast as the chemistry side. Copies of biologics, made after the patent ends, are called biosimilars. In India, the players are Syngene, which bought a plant in America, Aurobindo, whose biologics arm has the American company M S D as its anchor customer, and Biocon.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     {
+      "title": "Costly to enter",
+      "text": "US$200–500 million a plant; 3–5 years to build."
+     },
+     {
+      "title": "Very profitable when full",
+      "text": "Samsung Biologics: operating margin about 43–45%."
+     },
+     {
+      "title": "Growing fast",
+      "text": "About 13% a year, against about 7% for chemistry."
+     },
+     {
+      "title": "Biosimilars",
+      "text": "Copies made after a biologic's patent ends."
+     },
+     {
+      "title": "In India",
+      "text": "Syngene (with a US plant), Aurobindo (anchor customer MSD), Biocon, Alkem's Enzene."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bio3",
+   "kicker": "Part 3 · Layer 5 · New kinds of medicine",
+   "title": "Newer kinds of medicine: one booming, two in trouble",
+   "narration": "There are newer kinds of medicine too, and their fortunes differ sharply. The one that is booming is called an antibody drug conjugate, or A D C. Think of a guided missile. An antibody finds the cancer cell, and tied to it is a very strong poison that kills only that cell. Making one needs three skills at once. Biologics, the high potency chemistry from the last video, and sterile filling. Few companies have all three. Two Indian owned companies are among them, Piramal Pharma and Cohance. On the other hand, two fashions have faded. Cell and gene therapy has too many factories, and several closed in 2025 and 2026. And demand for m R N A products fell after the pandemic. The lesson is that a factory built for one fashion can end up empty.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Kind",
+     "In one line",
+     "State of the market"
+    ],
+    "rows": [
+     [
+      "Antibody-drug conjugate (ADC)",
+      "A guided missile: an antibody tied to a strong poison",
+      "Booming — sales forecast to grow about 28% a year"
+     ],
+     [
+      "Why few can make it",
+      "Needs biologics + high-potency chemistry + sterile filling",
+      "Piramal Pharma and Cohance are among the few"
+     ],
+     [
+      "Cell and gene therapy",
+      "Medicines made of genes or engineered cells",
+      "Too many plants; several closed in 2025–26"
+     ],
+     [
+      "mRNA",
+      "Messenger molecules",
+      "Weak demand since the pandemic"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "dp1",
+   "kicker": "Part 3 · Layer 6 · Drug product",
+   "title": "Drug product: tablets and capsules",
+   "narration": "Layer six. Drug product. The active ingredient must now become something a patient can use. The simplest form is the tablet. The ingredient is blended with inactive powders. The mixture is formed into small grains so that it flows evenly, which is called granulation. The grains are pressed into tablets by a machine that can make hundreds of thousands an hour. And the tablets are given a thin coating. It is rather like making biscuits in a factory. This is the most widely available skill in the industry. Many companies can do it, so it is the least well paid.",
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "title": "1 · Blend",
+      "text": "The ingredient is mixed with inactive powders."
+     },
+     {
+      "title": "2 · Granulate",
+      "text": "Formed into small, free-flowing grains."
+     },
+     {
+      "title": "3 · Compress",
+      "text": "Pressed into tablets — hundreds of thousands an hour."
+     },
+     {
+      "title": "4 · Coat",
+      "text": "A thin protective film."
+     },
+     {
+      "title": "The economics",
+      "text": "Many can do it, so it is the least well paid."
+     }
+    ]
+   }
+  },
+  {
+   "id": "dp2",
+   "kicker": "Part 3 · Layer 6 · Drug product",
+   "title": "Sterile injections: the scarcest capacity in the industry",
+   "narration": "Injections are a different world. A tablet passes through the stomach, which kills most germs. An injection goes straight into the body, so it must contain no germs at all. If the medicine can stand heat, the sealed container is simply heated at the end. But most modern medicines, including all biologics and peptides, are destroyed by heat. So they are filled in a room so clean that not one germ may enter. The liquid, the glass container and the stopper are each made sterile separately, and then brought together. People are the main source of germs, so the operators are kept outside sealed glass enclosures, and work through gloves. Think of bottling fresh milk a hundred million times a year, without a single germ getting in.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "An injection goes straight into the body: it must contain no germs at all",
+     "If the medicine can stand heat, the sealed container is heated at the end",
+     "Most modern medicines cannot — all biologics and peptides",
+     "So they are filled 'aseptically': liquid, container and stopper each sterilised, then joined",
+     "People are the main source of germs — operators work from outside sealed enclosures",
+     "Products unstable as a liquid are freeze-dried in the vial"
+    ]
+   }
+  },
+  {
+   "id": "dp3",
+   "kicker": "Part 3 · Layer 6 · Drug product",
+   "title": "Why sterile filling is scarce — and the proof",
+   "narration": "Why is this capacity so scarce? The plants are expensive. They take years to prove themselves to the regulator. They fail inspections more often than any other kind of plant. And Europe tightened its rules in 2023. Here is the proof of scarcity. In December 2024, the parent of Novo Nordisk, the maker of Ozempic and Wegovy, paid sixteen and a half billion dollars to buy a whole contract manufacturing company called Catalent. Novo Nordisk then took three of its filling plants for eleven billion dollars. It did this mainly because it could not fill its weight loss drug into pens fast enough. When a customer buys the whole supplier to get the capacity, you know the capacity is scarce.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     {
+      "title": "Expensive",
+      "text": "High cost to build, and years to qualify."
+     },
+     {
+      "title": "Hard to keep compliant",
+      "text": "Fails inspections more often than any other kind of plant."
+     },
+     {
+      "title": "Rules tightened",
+      "text": "Europe's new sterile rules took effect in 2023."
+     },
+     {
+      "title": "The proof",
+      "text": "December 2024: Novo's parent bought Catalent for US$16.5 billion."
+     },
+     {
+      "title": "Why",
+      "text": "Novo Nordisk took three filling plants for US$11 billion — to fill Wegovy and Ozempic."
+     },
+     {
+      "title": "In India",
+      "text": "Gland Pharma, OneSource, Jubilant Pharmova (US plant), Piramal (US plant)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "dp4",
+   "kicker": "Part 3 · Layer 6 · Drug product",
+   "title": "Vials, syringes, cartridges and pens",
+   "narration": "An injection can be packed in three ways. A vial is a small glass bottle, from which a nurse draws the dose. A pre filled syringe already contains one dose. And a cartridge is a small glass tube that sits inside an injector pen, which the patient uses at home. The weight loss drugs come in pens. When the medicine and its injector are sold together as one product, it is called a drug device combination. This is harder to copy than the medicine alone, because the copy's device must work in the same way too. In India, OneSource and Gland Pharma specialise in cartridges and pens. Gland has capacity for a hundred and forty million units a year.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Container",
+     "What it is",
+     "Who uses it"
+    ],
+    "rows": [
+     [
+      "Vial",
+      "A small glass bottle; the dose is drawn out",
+      "A nurse or doctor"
+     ],
+     [
+      "Pre-filled syringe",
+      "Already holds one dose",
+      "Nurse or patient"
+     ],
+     [
+      "Cartridge in a pen",
+      "A glass tube inside an injector the patient dials",
+      "The patient, at home"
+     ],
+     [
+      "Drug-device combination",
+      "Medicine and injector sold as one product",
+      "Harder to copy: the device must match"
+     ],
+     [
+      "In India",
+      "OneSource; Gland Pharma (140 million units a year)",
+      "—"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "dom",
+   "kicker": "Part 3 · Layer 6 · A different business",
+   "title": "A different business with a similar name: making tablets for Indian brands",
+   "narration": "Now a warning about a similar sounding business. Companies such as Akums, Innova Captab and Windlas also call themselves C D M Os. But they do something different. They make ordinary, off patent medicines for Indian companies that own a brand but no factory. There is no patent, and the customer can move to another factory easily. Prices are set as cost plus a small profit. So margins are twelve to fifteen percent, against thirty percent or more for the export companies. In return, their factories are cheap for the sales they produce. And a new Indian manufacturing standard, in force for small units from January 2026, may close thousands of small rivals. That would help the larger ones.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "",
+     "Export innovator CDMO",
+     "Domestic contract manufacturer"
+    ],
+    "rows": [
+     [
+      "Customer",
+      "A global company that owns a patent",
+      "An Indian brand owner with no factory"
+     ],
+     [
+      "Product",
+      "A patented medicine",
+      "Ordinary off-patent tablets and syrups"
+     ],
+     [
+      "Can the customer leave?",
+      "Rarely",
+      "Easily"
+     ],
+     [
+      "Pricing",
+      "Negotiated; value-based",
+      "Cost plus a small profit"
+     ],
+     [
+      "Margin",
+      "27–43%",
+      "12–15%"
+     ],
+     [
+      "Examples",
+      "Divi's, Sai Life, Anthem, Neuland",
+      "Akums, Innova Captab, Windlas"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "q1",
+   "kicker": "Part 3 · Layer 7 · Quality",
+   "title": "The inspector: what the rulebook covers",
+   "narration": "Layer seven. Quality and regulation. The rulebook for making medicines is called good manufacturing practice, or G M P. It covers everything. How each material is tested. How every action is written down at the moment it is done. How equipment is cleaned between products. The principle is simple. If it is not written down, it did not happen. The commonest serious failing is called a data integrity failure. That means the records cannot be trusted. For example, a test was repeated until it passed, and the failures were not recorded. To an inspector, that is worse than a failed test, because it means nothing in the building can be believed.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "The rulebook: good manufacturing practice — GMP (the US writes cGMP)",
+     "Covers testing, records, cleaning, training — everything",
+     "The principle: if it is not written down, it did not happen",
+     "Commonest serious failing: 'data integrity' — records that cannot be trusted",
+     "Example: a test repeated until it passes, with the failures not recorded",
+     "To an inspector, that is worse than a failed test"
+    ]
+   }
+  },
+  {
+   "id": "q2",
+   "kicker": "Part 3 · Layer 7 · Quality",
+   "title": "What happens in an inspection — the words you will read",
+   "narration": "Here are the words you will read in company announcements. After an inspection, the inspectors hand over a list of problems, on a document called Form 483. The company replies. Then the regulator gives a verdict, in three letters. N A I means no action indicated. All clear. V A I means voluntary action indicated. Some problems, which the company will fix. And O A I means official action indicated. Unacceptable. That last verdict can freeze the approval of every new product from the factory. Beyond that is a warning letter, which is public. And worst, an import alert, which stops the factory's products at the American border.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "What you will read",
+     "What it means",
+     "How serious"
+    ],
+    "rows": [
+     [
+      "Form 483",
+      "The inspectors' written list of problems",
+      "Common; depends on what it says"
+     ],
+     [
+      "NAI",
+      "No action indicated",
+      "All clear"
+     ],
+     [
+      "VAI",
+      "Voluntary action indicated — fix it yourselves",
+      "Acceptable"
+     ],
+     [
+      "OAI",
+      "Official action indicated",
+      "Serious: can freeze all new approvals from the site"
+     ],
+     [
+      "Warning letter",
+      "A public, formal notice of violations",
+      "Very serious"
+     ],
+     [
+      "Import alert",
+      "Products stopped at the US border",
+      "The worst"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "q3",
+   "kicker": "Part 3 · Layer 7 · Quality",
+   "title": "Real cases, and why a clean record is worth money",
+   "narration": "Some real cases. Hikal received a warning letter for its plant in Bengaluru in August 2025, and later took a charge of eighty five crore rupees. Jubilant's filling plant in Montreal was shut for a time for repairs. And inspections are getting tougher. In India, eighty seven percent of American inspections in the latest year were unannounced. On the other side, Piramal reported three inspections in the year, with none unacceptable. A clean record is a selling point, because a drug company choosing a supplier is betting its own approval on that supplier's factory. When you read a company's results, the inspection record matters as much as the sales.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     {
+      "title": "Hikal, Bengaluru",
+      "text": "Warning letter in August 2025; an ₹85 crore charge followed."
+     },
+     {
+      "title": "Jubilant, Montreal",
+      "text": "Sterile plant temporarily shut for repairs."
+     },
+     {
+      "title": "Tougher inspections",
+      "text": "87% of US inspections in India were unannounced in the latest year."
+     },
+     {
+      "title": "A clean record",
+      "text": "Piramal: three US inspections in FY26, none unacceptable."
+     },
+     {
+      "title": "Why it is worth money",
+      "text": "The customer bets its own approval on the supplier's factory."
+     }
+    ]
+   }
+  },
+  {
+   "id": "k1",
+   "kicker": "Part 3 · Layer 8 · Contracts",
+   "title": "How the work is paid for, stage by stage",
+   "narration": "Layer eight. Contracts. The way a C D M O is paid changes as a molecule grows up. In discovery, it is paid per scientist per year. In development, a fixed fee per project, sometimes with extra payments on reaching milestones. Once the medicine is on the market, it is paid per kilogram or per unit, under a supply agreement that runs from three to ten years. The best contracts contain a clause called take or pay. The customer must pay for a minimum quantity, whether or not it takes it. Some customers also pay a fee to reserve capacity, or pay for a block of the factory to be built just for them. These clauses matter, because they move the risk of an empty factory from the C D M O to the customer.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Stage",
+     "How the CDMO is paid",
+     "How locked-in is the customer?"
+    ],
+    "rows": [
+     [
+      "Discovery",
+      "Per scientist per year (FTE)",
+      "Hardly"
+     ],
+     [
+      "Development",
+      "A fixed fee per project; milestone payments",
+      "A little"
+     ],
+     [
+      "Phase 3",
+      "Per batch; sometimes a fee to reserve capacity",
+      "More — the recipe is now in the file"
+     ],
+     [
+      "On the market",
+      "Per kilogram or unit, under a 3–10 year agreement",
+      "Strongly"
+     ],
+     [
+      "Best protection",
+      "'Take-or-pay': pay for a minimum, taken or not",
+      "Shifts the empty-plant risk to the customer"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "k2",
+   "kicker": "Part 3 · Layer 8 · Contracts",
+   "title": "The pipeline slide — and the risk of a few big molecules",
+   "narration": "Every C D M O shows a slide with the number of molecules it has at each stage. That slide is its order book in disguise. But read it carefully. Early stage molecules are only possibilities. Phase three and commercial molecules are the money. Sai Life has thirty four commercial molecules and eleven in phase three. Anthem has fourteen commercial and ten in phase three. Now the risk. Success means a few molecules become a large share of sales. Syngene's growth stopped last year because orders for one single product ended. And the management of Cohance said plainly that reliance on a few molecules is the reason for its difficulties. So for every company, ask how much comes from its biggest molecule and its biggest customer.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     {
+      "title": "The pipeline slide",
+      "text": "How many molecules at each stage: the order book in disguise."
+     },
+     {
+      "title": "Weight it",
+      "text": "Early stage = possibilities. Phase 3 and commercial = money."
+     },
+     {
+      "title": "Sai Life",
+      "text": "34 commercial molecules; 11 in Phase 3. Top ten customers: 54% of revenue."
+     },
+     {
+      "title": "Anthem",
+      "text": "14 commercial; 10 in Phase 3. Commercial molecules: 60% of revenue."
+     },
+     {
+      "title": "Syngene",
+      "text": "Growth stopped in FY26 when one product's orders ended."
+     },
+     {
+      "title": "Cohance",
+      "text": "'Reliance on a few molecules is the reason we are in the situation we are in.'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "kicker": "End of part 3",
+   "title": "Layers five to eight, in one line each",
+   "narration": "Let us repeat. Biologics are grown, not made. The plants are costly, and very profitable when full. Drug product turns the ingredient into a tablet or an injection. Tablets are easy and poorly paid. Sterile filling is hard and scarce. Quality is the inspector, whose verdict covers the whole factory. And contracts decide who bears the risk of an empty plant. In the next two videos, we take one layer in full detail. Peptides. What they are, why the weight loss drugs changed everything, and exactly how a peptide is built, one link at a time.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Layer",
+     "In one line",
+     "Listed in India"
+    ],
+    "rows": [
+     [
+      "5 · Biologics",
+      "Grown, not made; costly plants; high margins when full",
+      "Syngene, Aurobindo, Biocon; ADCs: Piramal, Cohance"
+     ],
+     [
+      "6 · Drug product",
+      "Tablets are easy; sterile filling is scarce",
+      "Gland, OneSource, Jubilant, Piramal; domestic: Akums, Innova, Windlas"
+     ],
+     [
+      "7 · Quality",
+      "The inspector's verdict covers the whole plant",
+      "Everyone"
+     ],
+     [
+      "8 · Contracts",
+      "Who bears the risk of an empty plant?",
+      "Everyone"
+     ]
+    ]
+   }
+  }
+ ]
+}

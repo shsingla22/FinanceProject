@@ -1,0 +1,471 @@
+{
+ "title": "CDMO explained 1 - The basics",
+ "made": "2026-12-13",
+ "pace": 1.28,
+ "pause": 0.55,
+ "tail": 1.3,
+ "scenes": [
+  {
+   "id": "open",
+   "kicker": "Part 1 of 6",
+   "title": "CDMO explained: the basics",
+   "narration": "Welcome. This series explains the business of making medicines for other companies. It is called the C D M O business. We will go slowly, with everyday comparisons and real examples, and no science background is needed. There are six videos. This first one covers the basics. The second and third go through each stage of making a medicine. The fourth and fifth are about peptides, the family that includes the famous weight loss drugs. And the sixth follows one medicine for twelve years, and then follows the money.",
+   "visual": {
+    "type": "title",
+    "subtitle": "1 The basics · 2 Discovery to drug substance · 3 Biologics, tablets, injections, the inspector · 4 and 5 Peptides · 6 One medicine's journey, the money, what is changing"
+   }
+  },
+  {
+   "id": "chef",
+   "kicker": "Part 1 of 6",
+   "title": "One comparison we will use throughout: the chef and the commercial kitchen",
+   "narration": "Let us start with a comparison we will use all the way through. Imagine a famous chef who has invented a wonderful dish. She owns the recipe. But she does not want to build a huge kitchen for a dish that might never sell. So she hires a commercial kitchen. That kitchen first works out how to cook her recipe for ten thousand people instead of four. Safely, at a sensible cost, and tasting the same every time. Then it cooks the dish for her, year after year, under her name. In our industry, the chef is the drug company that owns the patent. The commercial kitchen is the C D M O. And the health inspector, who can close the kitchen overnight, is the drug regulator.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "In the kitchen",
+     "In the medicine business",
+     "What it does"
+    ],
+    "rows": [
+     [
+      "The chef who owns the recipe",
+      "The innovator drug company",
+      "Owns the patent and sells the medicine"
+     ],
+     [
+      "The commercial kitchen for hire",
+      "The CDMO",
+      "Works out how to make it at scale, then makes it"
+     ],
+     [
+      "Working out the recipe for 10,000",
+      "Development — the 'D'",
+      "Process development and scale-up"
+     ],
+     [
+      "Cooking it year after year",
+      "Manufacturing — the 'M'",
+      "Commercial supply"
+     ],
+     [
+      "The health inspector",
+      "The regulator (US FDA)",
+      "Can close the plant overnight"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "name",
+   "kicker": "Part 1 of 6",
+   "title": "What the letters mean",
+   "narration": "What do the letters stand for? C D M O means contract development and manufacturing organisation. Contract, because it works for someone else. Development, because it works out how to make the medicine. Manufacturing, because it then makes it. You will see other labels too. A C R O is a contract research organisation. It sells research work, such as testing new molecules. A C M O only manufactures, to a finished recipe. And a C R D M O does all three, research, development and manufacturing, under one roof. Indian companies also use older names, such as CRAMS and custom synthesis. They all mean roughly the same thing. What really matters is one question. Whose medicine is it?",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Letters",
+     "Stands for",
+     "Sells"
+    ],
+    "rows": [
+     [
+      "CRO",
+      "Contract research organisation",
+      "Research work — discovery, testing, trials"
+     ],
+     [
+      "CMO",
+      "Contract manufacturing organisation",
+      "Making to a finished recipe"
+     ],
+     [
+      "CDMO",
+      "Contract development and manufacturing",
+      "Working out the recipe at scale, then making"
+     ],
+     [
+      "CRDMO",
+      "Research + development + manufacturing",
+      "All three under one roof"
+     ],
+     [
+      "CRAMS, CMS, custom synthesis",
+      "Older Indian names",
+      "The same thing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "whose",
+   "kicker": "Part 1 of 6",
+   "title": "The question that matters most: whose medicine is it?",
+   "narration": "Here is why that question matters. The same factory can do three different kinds of work. One. It makes a patented medicine for the company that owns the patent. That is true C D M O work. The customer cannot easily leave, and the margins are high. Two. It makes its own copy of an old medicine and sells it to anyone. That is a generic business, and prices are set by the market. Three. It makes ordinary tablets for Indian brand owners who have no factory. That is domestic contract manufacturing. The customer can leave next month, and margins are thin. Many companies do a mix. So always ask, how much of each?",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Kind of work",
+     "Whose product?",
+     "Can the customer leave easily?",
+     "Typical margin"
+    ],
+    "rows": [
+     [
+      "Innovator CDMO",
+      "The customer's patented medicine",
+      "No — the factory is in the approval",
+      "27–43%"
+     ],
+     [
+      "Generic ingredient maker",
+      "The maker's own copy",
+      "Yes — sold at market price",
+      "15–25%"
+     ],
+     [
+      "Domestic contract manufacturing",
+      "An Indian brand owner's tablets",
+      "Yes — next quarter",
+      "12–15%"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "made",
+   "kicker": "Part 1 of 6",
+   "title": "What a medicine is made of",
+   "narration": "Now, what is a medicine made of? Take a simple headache tablet. Only a small part of it is the chemical that actually stops the pain. That working chemical is called the active pharmaceutical ingredient, or A P I. The trade also calls it the drug substance. The rest of the tablet is inactive material that holds it together and helps it dissolve. The finished tablet is called the drug product, or the formulation. In our kitchen, the A P I is the cooked dish itself. The drug product is the dish, plated and packed. Some companies make only the A P I. Some make only the finished product. Some do both.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Term",
+     "Plain meaning",
+     "In the kitchen"
+    ],
+    "rows": [
+     [
+      "API, or drug substance",
+      "The chemical that does the work in the body",
+      "The cooked dish"
+     ],
+     [
+      "Excipients",
+      "Inactive ingredients that hold it together",
+      "The packaging and garnish"
+     ],
+     [
+      "Drug product, or formulation",
+      "The finished tablet, capsule or injection",
+      "The dish, plated and packed"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "chain",
+   "kicker": "Part 1 of 6",
+   "title": "The chain from raw chemicals to finished medicine",
+   "narration": "An A P I is not made in one step. It is built up in stages, like a dish made from stock, then a sauce, then the final cooking. The chain begins with basic raw chemicals. From these come the key starting materials, which the trade shortens to K S M. Then come the intermediates, each one a step closer. Then the A P I. And finally the drug product. India imports about a third of its A P I needs, and about three quarters of those imports come from China. So even an Indian factory often depends on Chinese chemicals at the very start of this chain.",
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "title": "Raw chemicals",
+      "text": "Basic industrial materials."
+     },
+     {
+      "title": "Key starting materials (KSM)",
+      "text": "The first regulated building blocks."
+     },
+     {
+      "title": "Intermediates",
+      "text": "Each a step closer. Often several steps."
+     },
+     {
+      "title": "API",
+      "text": "The active ingredient."
+     },
+     {
+      "title": "Drug product",
+      "text": "The tablet or injection."
+     }
+    ]
+   }
+  },
+  {
+   "id": "families",
+   "kicker": "Part 1 of 6",
+   "title": "Three families of medicine",
+   "narration": "Medicines come in three families, and they are made in completely different ways. The first family is small molecules. These are tiny, simple chemicals made by chemistry, and usually taken as tablets. Paracetamol is one. The third family is biologics. These are huge, complicated proteins, made by living cells grown in tanks, and always injected. Most modern antibody medicines are biologics. In between is the second family, peptides. A peptide is a medium sized chain, built link by link. The famous weight loss drugs are peptides. Peptides are precise like biologics, but can be built by chemistry like small molecules. That is why Indian chemistry companies can enter the peptide business.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "",
+     "Small molecules",
+     "Peptides",
+     "Biologics"
+    ],
+    "rows": [
+     [
+      "Size",
+      "Tiny",
+      "Medium: a chain of 2 to about 50 links",
+      "Huge"
+     ],
+     [
+      "Made by",
+      "Chemistry",
+      "Chemistry, link by link",
+      "Living cells grown in tanks"
+     ],
+     [
+      "Taken as",
+      "Usually a tablet",
+      "Usually an injection",
+      "An injection"
+     ],
+     [
+      "Examples",
+      "Paracetamol; most pills",
+      "Semaglutide (Ozempic, Wegovy)",
+      "Antibodies such as Humira"
+     ],
+     [
+      "Share of CDMO market",
+      "About 81%",
+      "Counted inside small molecules",
+      "About 19%, growing faster"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "journey",
+   "kicker": "Part 1 of 6",
+   "title": "The journey of a medicine: about ten years",
+   "narration": "A new medicine takes about ten and a half years from the first human test to approval. First comes discovery, where thousands of molecules are tried. Then preclinical testing, for safety, in the laboratory and in animals. Then three phases of testing in people. Phase one asks, is it safe? It involves twenty to a hundred volunteers. Phase two asks, does it work? A few hundred patients. Phase three confirms it in hundreds or thousands of patients. Then the regulator reviews everything, including the factory. Only then can it be sold. Each stage needs more of the medicine than the one before. Grams, then kilograms, then tonnes.",
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "title": "Discovery",
+      "text": "Thousands of molecules tried. Grams needed."
+     },
+     {
+      "title": "Preclinical",
+      "text": "Safety tests in lab and animals. About a kilogram."
+     },
+     {
+      "title": "Phase 1",
+      "text": "Is it safe? 20–100 people. A few kilograms."
+     },
+     {
+      "title": "Phase 2",
+      "text": "Does it work? A few hundred patients. Tens of kilograms."
+     },
+     {
+      "title": "Phase 3",
+      "text": "Confirm it. 300–3,000 patients. Hundreds of kilograms."
+     },
+     {
+      "title": "Approval and sale",
+      "text": "The market. Tonnes, for years."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fail",
+   "kicker": "Part 1 of 6",
+   "title": "Most medicines fail — and that shapes the whole business",
+   "narration": "Here is the fact that shapes this whole business. Most medicines fail. Out of every hundred that start phase one, about fifty two move to phase two. Of those, only about twenty nine percent pass phase two. That is the great filter. Then fifty eight percent pass phase three, and ninety one percent of those are approved. Multiply it out, and only about one in thirteen medicines that enter human testing ever reaches the market. Think of a film studio. It funds many scripts, knowing only a few will become hits. A C D M O is in the same position. It works on many molecules, knowing most will be abandoned.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Step",
+     "Share that passes"
+    ],
+    "rows": [
+     [
+      "Phase 1 → Phase 2",
+      "52%"
+     ],
+     [
+      "Phase 2 → Phase 3",
+      "29% — the great filter"
+     ],
+     [
+      "Phase 3 → filing",
+      "58%"
+     ],
+     [
+      "Filing → approval",
+      "91%"
+     ],
+     [
+      "Overall, from Phase 1 to market",
+      "About 8% — roughly 1 in 13"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "follow",
+   "kicker": "Part 1 of 6",
+   "title": "'Follow the molecule': where the money really comes from",
+   "narration": "This leads to the most important phrase in the industry. Follow the molecule. A C D M O earns small fees while a molecule is in trials. But if that molecule reaches the market, the quantities jump from kilograms to tonnes, and the income jumps with them, for many years. So the value comes from the few molecules that survive. Here is a real example. The largest company in this field, WuXi AppTec of China, was working on three thousand four hundred and fifty two molecules at the end of 2025. Only eighty three of them were on the market. That is about two and a half percent. But those few carry most of the volume.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     {
+      "title": "WuXi AppTec's pipeline, end of 2025",
+      "text": "3,452 molecules in total."
+     },
+     {
+      "title": "Early stage",
+      "text": "2,901 — preclinical and Phase 1. Small fees."
+     },
+     {
+      "title": "Phase 2",
+      "text": "377."
+     },
+     {
+      "title": "Phase 3",
+      "text": "91."
+     },
+     {
+      "title": "On the market",
+      "text": "83 — about 2.4% of the total, carrying most of the volume."
+     },
+     {
+      "title": "The lesson",
+      "text": "A CDMO needs a wide funnel to land a few winners."
+     }
+    ]
+   }
+  },
+  {
+   "id": "why",
+   "kicker": "Part 1 of 6",
+   "title": "Why drug companies hire a CDMO at all",
+   "narration": "Why would a drug company hire someone else to make its medicine? Four reasons. First, to avoid building a factory for a drug that may fail. A modern plant can cost hundreds of millions of dollars and take three to five years to build. Second, many drug companies today are tiny. They are a dozen scientists with a patent and some investor money. They have no factory at all, so they hire everything. Third, speed. A company that has scaled up a hundred medicines does the next one faster. And fourth, special skills. Some chemistry is so dangerous, or some medicines so strong, that only a few plants in the world can handle them. About thirty percent of this work is now hired out, and the share rises every year.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "To avoid building a plant for a medicine that may fail",
+     "Small biotech companies have no plants at all — they hire everything",
+     "Speed: the hundred-and-first scale-up is faster than the first",
+     "Special skills that only a few plants have",
+     "About 30% of development and manufacturing is outsourced (24% in 2019)",
+     "The pool: about US$129 billion in 2024, growing about 8% a year"
+    ]
+   }
+  },
+  {
+   "id": "sticky",
+   "kicker": "Part 1 of 6",
+   "title": "Why customers rarely leave once a medicine is approved",
+   "narration": "Now the other side. Why do customers stay? When a medicine is approved, the factory that makes it is named in the approval. To move to another factory, the drug company must transfer all the knowledge, make fresh test batches to prove the new plant works, and file with the regulator again. That takes one to two years, costs millions of dollars, and risks the new product being slightly different. So nobody moves unless they must. This means a C D M O has real pricing power on medicines already on the market. But on early stage work there is no such lock. Customers shop around. Sticky once approved. Fickle before.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "",
+     "Early-stage work",
+     "An approved medicine"
+    ],
+    "rows": [
+     [
+      "Is the factory in the regulatory file?",
+      "Not yet binding",
+      "Yes"
+     ],
+     [
+      "Cost of moving",
+      "Low",
+      "12–24 months and millions of dollars"
+     ],
+     [
+      "Customer behaviour",
+      "Shops around",
+      "Stays for years"
+     ],
+     [
+      "CDMO's pricing power",
+      "Weak",
+      "Strong"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "util",
+   "kicker": "Part 1 of 6",
+   "title": "A fixed-cost business: full plants earn, empty ones do not",
+   "narration": "One more basic idea. Most of a C D M O's costs are fixed. The buildings, the equipment and the trained people must be paid for whether the plant is busy or idle. Think of a hotel. The cost of running it is almost the same whether it is half empty or full. So the profit depends on how full it is. The same holds here. A real example. The Swiss peptide maker PolyPeptide earned a margin of under three percent in early 2025. A year later, with sales forty two percent higher, its margin was over twenty percent. Same plants, fuller. And plants must be built before the demand is certain. That is the central risk.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "Most costs are fixed: buildings, equipment, trained people",
+     "Like a hotel: the cost is nearly the same half-empty or full",
+     "So profit depends on how full the plant is — 'utilisation'",
+     "PolyPeptide: margin 2.7% → 20.7% in a year, on 42% more sales",
+     "The catch: plants take years to build, before demand is certain"
+    ]
+   }
+  },
+  {
+   "id": "inspector",
+   "kicker": "Part 1 of 6",
+   "title": "The inspector can take it all away",
+   "narration": "And finally, the inspector. A factory that sells medicine to America must satisfy the United States Food and Drug Administration, the F D A. Its inspectors visit, often without warning, and read everything. If they find serious problems, they can stop the approval of every new product from that factory, not just one. In 2025 and 2026, one troubled filling plant in the American town of Bloomington held up medicines belonging to several different companies. So one factory's quality problem becomes many customers' problem. That is why customers audit their C D M Os constantly, and why a clean inspection record is worth real money.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "To sell in America, a plant must satisfy the US FDA",
+     "Inspectors now usually arrive unannounced",
+     "A serious finding can freeze every new approval from that plant",
+     "Bloomington, USA, 2025–26: one plant's problems held up several companies' medicines",
+     "One site's problem becomes many customers' problem",
+     "A clean record is a selling point — and worth money"
+    ]
+   }
+  },
+  {
+   "id": "india",
+   "kicker": "Part 1 of 6",
+   "title": "Where India stands",
+   "narration": "Where does India stand? The world market for this work is about one hundred and thirty billion dollars. India has only two to three percent of it. China has about twenty percent. One Chinese company alone, WuXi AppTec, is about twice the size of all of India's contract research and manufacturing companies put together. So India is small. But it is growing about fifteen percent a year. It has more American inspected plants than any country outside the United States. Its plants and its scientists cost less. And Western companies are now looking for a second supplier outside China. One study expects the Indian industry to grow from about three billion dollars to over twenty billion by 2035.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "World CDMO market: about US$130 billion",
+     "India's share: 2–3% · China's: about 20%",
+     "WuXi AppTec alone is about twice all Indian CRDMOs together",
+     "India is growing about 15% a year",
+     "Lower cost of plants and people; the most US-inspected plants outside America",
+     "BCG: from about US$3 billion today to US$22–25 billion by 2035"
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "kicker": "End of part 1",
+   "title": "What we have covered",
+   "narration": "Let us repeat the main points. A C D M O is a kitchen for hire. It does not own the medicine. A medicine is an active ingredient, turned into a finished product. Most new medicines fail, so the value comes from the few that reach the market. That is, follow the molecule. Customers are sticky once a medicine is approved. Profit depends on how full the plants are. And the inspector can stop everything. In the next video, we walk into the laboratory and the chemical plant, and see how a medicine is actually discovered, scaled up and made.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "A CDMO is a kitchen for hire — it does not own the medicine",
+     "API = the active ingredient · drug product = the finished medicine",
+     "Only about 1 in 13 medicines reaches the market",
+     "Follow the molecule: value comes from the few that survive",
+     "Sticky once approved; fickle before",
+     "Full plants earn; the inspector can stop everything",
+     "Next: discovery, scale-up and the chemical plant"
+    ]
+   }
+  }
+ ]
+}
