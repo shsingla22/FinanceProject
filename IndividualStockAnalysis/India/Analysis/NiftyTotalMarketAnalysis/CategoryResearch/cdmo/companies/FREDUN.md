@@ -59,14 +59,14 @@ Fredun manufactures and supplies pharmaceutical formulations (generics across an
 
 Long-term view: Decent (63/100). Last one year: Decent (56/100). The last year looks WEAKER than the long-term picture (-7 points) — the company has declined in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 63 | 58 | -5 |
 | Multibagger fit | 30 | 15 | -15 |
 | Risk safety | 84 | 80 | -4 |
 | Relative to the index | 100 | 100 | +0 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.4 (Neutral) | -0.2 (Neutral) | -0.6 |
 | Return on Capital | -0.3 (Neutral) | -0.3 (Neutral) | +0.0 |

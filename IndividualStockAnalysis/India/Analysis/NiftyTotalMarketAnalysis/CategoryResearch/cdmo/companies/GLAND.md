@@ -70,14 +70,14 @@ Gland Pharma provides contract development and manufacturing of sterile injectab
 
 Long-term view: Mixed (45/100). Last one year: Decent (59/100). The last year looks STRONGER than the long-term picture (+14 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 53 | 65 | +12 |
 | Multibagger fit | 33 | 36 | +3 |
 | Risk safety | 44 | 66 | +22 |
 | Relative to the index | 47 | 83 | +36 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | -0.2 (Neutral) | +0.2 (Neutral) | +0.5 |
 | Return on Capital | +0.3 (Neutral) | +0.7 (Good) | +0.3 |

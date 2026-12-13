@@ -66,14 +66,14 @@ Fermentation-based contract development and manufacturing: GTBL is moving from s
 
 Long-term view: Decent (53/100). Last one year: Mixed (44/100). The last year looks WEAKER than the long-term picture (-9 points) — the company has declined in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 62 | 60 | -2 |
 | Multibagger fit | 31 | 16 | -15 |
 | Risk safety | 76 | 56 | -20 |
 | Relative to the index | 25 | 25 | +0 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.3 (Neutral) | +0.2 (Neutral) | -0.2 |
 | Return on Capital | -0.3 (Neutral) | -0.3 (Neutral) | +0.0 |

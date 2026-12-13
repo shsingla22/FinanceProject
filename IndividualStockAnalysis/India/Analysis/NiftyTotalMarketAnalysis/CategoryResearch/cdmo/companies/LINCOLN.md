@@ -60,14 +60,14 @@ Lincoln manufactures and develops pharmaceutical products on a contract (CMO/CDM
 
 Long-term view: Decent (58/100). Last one year: Decent (64/100). The last year looks STRONGER than the long-term picture (+6 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 51 | 57 | +6 |
 | Multibagger fit | 48 | 59 | +11 |
 | Risk safety | 88 | 88 | +0 |
 | Relative to the index | 46 | 50 | +4 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.2 (Neutral) | +0.3 (Neutral) | +0.2 |
 | Return on Capital | +0.3 (Neutral) | +0.7 (Good) | +0.3 |

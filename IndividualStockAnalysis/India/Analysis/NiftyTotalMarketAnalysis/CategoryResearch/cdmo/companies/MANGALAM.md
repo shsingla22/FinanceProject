@@ -62,14 +62,14 @@ Alongside its own APIs and advanced intermediates, the company states it has con
 
 Long-term view: Mixed (45/100). Last one year: Mixed (41/100). The last year looks WEAKER than the long-term picture (-4 points) — the company has declined in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 28 | 21 | -7 |
 | Multibagger fit | — | — | — |
 | Risk safety | 96 | 96 | +0 |
 | Relative to the index | 0 | 0 | +0 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | -1.0 (Weak) | -1.0 (Weak) | +0.0 |
 | Return on Capital | -1.3 (Weak) | -1.3 (Weak) | +0.0 |

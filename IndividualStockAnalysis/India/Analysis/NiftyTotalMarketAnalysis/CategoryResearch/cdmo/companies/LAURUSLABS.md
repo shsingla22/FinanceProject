@@ -70,14 +70,14 @@ Laurus sells end-to-end contract development and manufacturing to innovators —
 
 Long-term view: Decent (58/100). Last one year: Strong (73/100). The last year looks STRONGER than the long-term picture (+15 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 69 | 70 | +1 |
 | Multibagger fit | 56 | 66 | +10 |
 | Risk safety | 38 | 76 | +38 |
 | Relative to the index | 68 | 100 | +32 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.4 (Neutral) | +0.4 (Neutral) | +0.0 |
 | Return on Capital | +0.7 (Good) | +0.7 (Good) | +0.0 |

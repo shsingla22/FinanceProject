@@ -60,14 +60,14 @@ Phosgene and phosgene-derivative chemistry, including custom synthesis work for 
 
 Long-term view: Decent (55/100). Last one year: Decent (61/100). The last year looks STRONGER than the long-term picture (+6 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 59 | 72 | +13 |
 | Multibagger fit | 31 | 34 | +3 |
 | Risk safety | 88 | 88 | +0 |
 | Relative to the index | 25 | 25 | +0 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | -1.0 (Weak) | -1.0 (Weak) | +0.0 |
 | Return on Capital | +0.0 (Neutral) | +0.3 (Neutral) | +0.3 |

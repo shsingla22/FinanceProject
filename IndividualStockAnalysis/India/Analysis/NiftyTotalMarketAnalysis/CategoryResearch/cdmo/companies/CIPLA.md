@@ -65,14 +65,14 @@ Through its acquisition of Kemwell, an Asia-based biologics CDMO, the company of
 
 Long-term view: Strong (72/100). Last one year: Strong (68/100). The last year looks WEAKER than the long-term picture (-4 points) — the company has declined in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 70 | 72 | +2 |
 | Multibagger fit | 87 | 71 | -16 |
 | Risk safety | 80 | 80 | +0 |
 | Relative to the index | 25 | 17 | -8 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.3 (Neutral) | +0.5 (Neutral) | +0.2 |
 | Return on Capital | +0.3 (Neutral) | +0.3 (Neutral) | +0.0 |

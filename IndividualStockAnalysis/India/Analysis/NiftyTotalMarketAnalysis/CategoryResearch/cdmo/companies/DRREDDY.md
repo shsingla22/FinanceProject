@@ -68,14 +68,14 @@ Through its subsidiary Aurigene Pharmaceutical Services Limited (APSL), Dr. Redd
 
 Long-term view: Mixed (49/100). Last one year: Mixed (45/100). The last year looks WEAKER than the long-term picture (-4 points) — the company has declined in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 55 | 50 | -5 |
 | Multibagger fit | 44 | 44 | +0 |
 | Risk safety | 58 | 48 | -10 |
 | Relative to the index | 19 | 25 | +6 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | -0.4 (Neutral) | -0.3 (Neutral) | +0.1 |
 | Return on Capital | +0.0 (Neutral) | +0.0 (Neutral) | +0.0 |

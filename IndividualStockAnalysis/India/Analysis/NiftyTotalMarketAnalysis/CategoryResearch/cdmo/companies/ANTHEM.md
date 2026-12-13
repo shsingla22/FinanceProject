@@ -68,14 +68,14 @@ Contract research, development and manufacturing (CRDMO) for pharma and biotech 
 
 Long-term view: Decent (62/100). Last one year: Decent (63/100). The last year looks in line with the long-term picture (+1 points) — the company has held steady in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 68 | 67 | -1 |
 | Multibagger fit | 56 | 54 | -2 |
 | Risk safety | 60 | 60 | +0 |
 | Relative to the index | 62 | 75 | +13 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.5 (Neutral) | +0.5 (Neutral) | +0.0 |
 | Return on Capital | +1.0 (Good) | +1.3 (Good) | +0.3 |

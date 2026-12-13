@@ -66,14 +66,14 @@ Windlas develops and manufactures generic formulations on contract for other pha
 
 Long-term view: Strong (72/100). Last one year: Strong (67/100). The last year looks WEAKER than the long-term picture (-5 points) — the company has declined in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 71 | 67 | -4 |
 | Multibagger fit | 63 | 55 | -8 |
 | Risk safety | 88 | 92 | +4 |
 | Relative to the index | 66 | 42 | -24 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +1.4 (Good) | +1.0 (Good) | -0.4 |
 | Return on Capital | +0.7 (Good) | +0.7 (Good) | +0.0 |

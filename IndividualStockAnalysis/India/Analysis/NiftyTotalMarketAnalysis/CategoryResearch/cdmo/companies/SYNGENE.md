@@ -69,14 +69,14 @@ Syngene sells contract development and manufacturing services to other pharmaceu
 
 Long-term view: Mixed (49/100). Last one year: Decent (52/100). The last year looks STRONGER than the long-term picture (+3 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 61 | 65 | +4 |
 | Multibagger fit | 36 | 41 | +5 |
 | Risk safety | 64 | 60 | -4 |
 | Relative to the index | 5 | 8 | +3 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.2 (Neutral) | +0.5 (Neutral) | +0.2 |
 | Return on Capital | +1.0 (Good) | +1.0 (Good) | +0.0 |

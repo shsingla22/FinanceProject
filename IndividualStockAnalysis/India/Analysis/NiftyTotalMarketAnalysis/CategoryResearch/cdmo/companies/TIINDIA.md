@@ -64,14 +64,14 @@ Through its subsidiary 3xper Innoventure, the company sells contract development
 
 Long-term view: Mixed (39/100). Last one year: Mixed (45/100). The last year looks STRONGER than the long-term picture (+6 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 61 | 59 | -2 |
 | Multibagger fit | 10 | 25 | +15 |
 | Risk safety | 26 | 36 | +10 |
 | Relative to the index | 58 | 58 | +0 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.2 (Neutral) | -0.2 (Neutral) | -0.4 |
 | Return on Capital | +1.0 (Good) | +1.0 (Good) | +0.0 |

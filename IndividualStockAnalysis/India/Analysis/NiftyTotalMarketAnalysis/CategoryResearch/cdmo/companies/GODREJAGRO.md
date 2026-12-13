@@ -63,14 +63,14 @@ Through its listed subsidiary Astec LifeSciences, the company does contract deve
 
 Long-term view: Decent (57/100). Last one year: Decent (61/100). The last year looks STRONGER than the long-term picture (+4 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 64 | 67 | +3 |
 | Multibagger fit | 48 | 66 | +18 |
 | Risk safety | 58 | 48 | -10 |
 | Relative to the index | 47 | 50 | +3 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.8 (Good) | +0.8 (Good) | +0.0 |
 | Return on Capital | +1.0 (Good) | +1.0 (Good) | +0.0 |

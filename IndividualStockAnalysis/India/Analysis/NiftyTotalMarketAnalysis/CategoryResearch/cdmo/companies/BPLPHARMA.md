@@ -69,14 +69,14 @@ Through its 55.9%-owned subsidiary Innoxel Lifesciences (and the planned Varenya
 
 Long-term view: Mixed (49/100). Last one year: Decent (62/100). The last year looks STRONGER than the long-term picture (+13 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 68 | 67 | -1 |
 | Multibagger fit | 33 | 26 | -7 |
 | Risk safety | 38 | 80 | +42 |
 | Relative to the index | 40 | 100 | +60 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.2 (Neutral) | +0.3 (Neutral) | +0.2 |
 | Return on Capital | -0.3 (Neutral) | -0.3 (Neutral) | +0.0 |

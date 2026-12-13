@@ -66,14 +66,14 @@ Senores develops and manufactures finished dosage formulations for other pharmac
 
 Long-term view: Strong (65/100). Last one year: Strong (66/100). The last year looks in line with the long-term picture (+1 points) — the company has held steady in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 61 | 63 | +2 |
 | Multibagger fit | 41 | 44 | +3 |
 | Risk safety | 84 | 84 | +0 |
 | Relative to the index | 100 | 100 | +0 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +1.2 (Good) | +1.4 (Good) | +0.2 |
 | Return on Capital | -0.3 (Neutral) | +0.3 (Neutral) | +0.7 |

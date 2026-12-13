@@ -60,14 +60,14 @@ Contract manufacturing and loan licence manufacturing of pharmaceutical formulat
 
 Long-term view: Mixed (49/100). Last one year: Decent (52/100). The last year looks STRONGER than the long-term picture (+3 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 43 | 58 | +15 |
 | Multibagger fit | 13 | 13 | +0 |
 | Risk safety | 92 | 92 | +0 |
 | Relative to the index | 71 | 42 | -29 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | -1.0 (Weak) | -1.0 (Weak) | +0.0 |
 | Return on Capital | +0.3 (Neutral) | +1.0 (Good) | +0.7 |

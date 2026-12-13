@@ -66,14 +66,14 @@ SGRL does custom synthesis and contract manufacturing of client-owned, customer-
 
 Long-term view: Mixed (44/100). Last one year: Mixed (42/100). The last year looks in line with the long-term picture (-2 points) — the company has held steady in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 57 | 60 | +3 |
 | Multibagger fit | 33 | 36 | +3 |
 | Risk safety | 44 | 32 | -12 |
 | Relative to the index | 25 | 12 | -13 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.0 (Neutral) | +0.2 (Neutral) | +0.2 |
 | Return on Capital | +0.3 (Neutral) | +0.7 (Good) | +0.3 |

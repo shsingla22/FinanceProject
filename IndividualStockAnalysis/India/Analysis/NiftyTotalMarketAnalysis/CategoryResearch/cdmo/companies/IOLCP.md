@@ -64,14 +64,14 @@ IOLCP has built a dedicated 1,500 million tablets per annum EU/Hungary-GMP certi
 
 Long-term view: Decent (50/100). Last one year: Decent (50/100). The last year looks in line with the long-term picture (+0 points) — the company has held steady in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 62 | 61 | -1 |
 | Multibagger fit | 10 | 10 | +0 |
 | Risk safety | 74 | 64 | -10 |
 | Relative to the index | 56 | 83 | +27 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.7 (Good) | +0.7 (Good) | +0.0 |
 | Return on Capital | +0.3 (Neutral) | +0.3 (Neutral) | +0.0 |

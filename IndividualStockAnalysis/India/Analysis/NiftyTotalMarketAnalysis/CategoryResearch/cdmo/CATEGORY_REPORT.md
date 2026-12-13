@@ -18,7 +18,7 @@
 
 **43 of the 111 members are focused on peptides:** **1** core (the centre of its business in this category); **13** significant (an established line — commercial revenue, dedicated capacity or named customers); **29** emerging (being built — capacity under way, early projects, stated plans). For 7 of them it is for their own products rather than for customers (AUROPHARMA, BIOCON, CIPLA, DRREDDY, RPGLIFE, SENORES, WOCKPHARMA) — see the 'Made for' column.
 
-| Company | Place in the category | Peptides focus | Made for | Rating /100 | What it does | Scale, as stated | In its own words |
+| Company | Place in the category | Peptides focus | Made for | Long-term rating /100 | What it does | Scale, as stated | In its own words |
 |---|---|---|---|---|---|---|---|
 | **ONESOURCE** Onesource Specialty Pharma Ltd. | pure play | core | customers | 54 | OneSource's main business is GLP-1 peptide drug-device combinations — complex peptide development plus filling and assembly of semaglutide, liraglutide and tirzepatide pens and cartridges for global generic and biotech customers, including an internally developed recombinant peptide DDC product.… | 20+ customers across the DDC portfolio and over 20 in GLP-1 alone; 3 GLP-1 molecules, 11 device platforms and 50+ DDC projects; capacity expansion toward more than 200 million pen units by end-CY2026 on a US$100… | "Fills and assembles injectable pens and cartridges — above all generic semaglutide and other GLP-1s — for around 20 global generic customers; it is the company's main growth engine and current earnings driver" — About the business (AnalystSkill) |
 | **LAURUSLABS** Laurus Labs Ltd. | core segment | significant | customers | 58 | Laurus is building an end-to-end peptide CDMO platform for customers — resins, amino acid derivatives, SPPS/LPPS and hybrid synthesis, purification/isolation and fill-finish — spanning pre-clinical development, clinical supplies and commercial API supply for GLP-1 and non-GLP-1 peptide drugs. It… | First commercial-scale peptide plant in Vizag inaugurated ahead of schedule with total SPPS capacity >16,000 L, with further expansion under way; proposed 52% stake in SI&C Resins; peptide revenue not separately… | "Inaugurated Peptide manufacturing facility in Vizag with t otal Solid Phase Peptide Synthes is (SPPS ) capacity >16,000L and we are further expanding capacities to meet growing needs from various partners." — [Filing, 2026-10-29 — Press Release](https://nsearchives.nseindia.com/corporate/LAURUSLABS_29102026153754_1PressRelease29102026.pdf) |
@@ -70,119 +70,121 @@
 
 **Every member, every skill, one line each.**
 
-| Company | Place in the category | Peptides | Rating /100 | Last year /100 | Direction | Darvas | Management / ownership | Restructuring |
+| Company | Place in the category | Peptides | Long-term rating /100 | Latest-year rating /100 | Latest year vs long-term | Darvas | Management / ownership | Restructuring |
 |---|---|---|---|---|---|---|---|---|
-| **COHANCE** Cohance Lifesciences Ltd. | pure play | emerging | 34 — Weak | 43 — Mixed | improved (+9) | no signal (2 of 3 gates) | Executive Chairman: Vivek Sharma → Umang Vohra (effective); 1 CFO change | no spin-off; 1 other scheme or capital filing |
-| **ONESOURCE** Onesource Specialty Pharma Ltd. | pure play | core | 54 — Decent | 51 — Decent | declined (-3) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 3 other scheme or capital filings |
-| **DCAL** Dishman Carbogen Amcis Limited | pure play | emerging | 34 — Weak | 51 — Decent | improved (+17) | no signal (2 of 3 gates) | outside the skill's universe | nothing on file |
-| **INNOVACAP** Innova Captab Limited | pure play | emerging | 55 — Decent | 54 — Decent | held steady (-1) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **PUNJABCHEM** Punjab Chemicals & Crop Protection Limited | pure play | — | 34 — Weak | 41 — Mixed | improved (+7) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **WINDLAS** Windlas Biotech Limited | pure play | emerging | 72 — Strong | 67 — Strong | declined (-5) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **ANTHEM** Anthem Biosciences Ltd. | pure play | significant | 62 — Decent | 63 — Decent | held steady (+1) | no signal (2 of 3 gates) | promoter exit (completed) | nothing on file |
-| **NEULANDLAB** Neuland Laboratories Ltd. | pure play | emerging | 68 — Strong | 67 — Strong | held steady (-1) | no signal (0 of 3 gates) | MD & CEO: Sucheth Rao Davuluri → Saharsh Rao Davuluri (effective) | nothing on file |
-| **SAILIFE** Sai Life Sciences Ltd. | pure play | emerging | 67 — Strong | 65 — Strong | held steady (-2) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 1 other scheme or capital filing |
-| **ANURAS** Anupam Rasayan India Ltd. | pure play | — | 50 — Decent | 45 — Mixed | declined (-5) | no signal (1 of 3 gates) | nothing in the window | no spin-off; 3 other scheme or capital filings; 3 forward-looking mentions on… |
-| **ACCPL** Accretion Pharmaceuticals Limited | pure play | — | 56 — Decent | 59 — Decent | improved (+3) | too few daily bars to read | outside the skill's universe | nothing on file |
-| **AKUMS** Akums Drugs and Pharmaceuticals Ltd. | pure play | — | 62 — Decent | 57 — Decent | declined (-5) | no signal (1 of 3 gates) | nothing in the window | nothing on file |
-| **PIIND** PI Industries Ltd. | pure play | — | 59 — Decent | 56 — Decent | declined (-3) | no signal (1 of 3 gates) | nothing in the window | nothing on file |
-| **BLUEJET** Blue Jet Healthcare Ltd. | pure play | emerging | 52 — Decent | 48 — Mixed | declined (-4) | no signal (1 of 3 gates) | dilution only (completed) | no spin-off; 1 other scheme or capital filing |
-| **INFLUX** Influx Healthtech Limited | pure play | — | 45 — Mixed | 50 — Decent | improved (+5) | too few daily bars to read | outside the skill's universe | nothing on file |
-| **532039** Zenotech Laboratories Ltd. | pure play | — | 32 — Weak | 33 — Weak | held steady (+1) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **FREDUN** Fredun Pharmaceuticals Limited | pure play | — | 63 — Decent | 56 — Decent | declined (-7) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **SOTAC** Sotac Pharmaceuticals Limited | pure play | — | 49 — Mixed | 52 — Decent | improved (+3) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **AARTIPHARM** Aarti Pharmalabs Ltd. | core segment | emerging | 43 — Mixed | 46 — Mixed | improved (+3) | no signal (2 of 3 gates) | MD: Hetal Gogri Gala → Rashesh C. Gogri (effective); 1 CFO change; promoter stake… | no spin-off; 1 other scheme or capital filing |
-| **ERIS** Eris Lifesciences Ltd. | core segment | emerging | 71 — Strong | 69 — Strong | held steady (-2) | no signal (1 of 3 gates) | dilution only (completed) | no spin-off; 4 other scheme or capital filings |
-| **LAURUSLABS** Laurus Labs Ltd. | core segment | significant | 58 — Decent | 73 — Strong | improved (+15) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 5 other scheme or capital filings |
-| **SHILPAMED** Shilpa Medicare Ltd. | core segment | significant | 57 — Decent | 61 — Decent | improved (+4) | no signal (0 of 3 gates) | promoter exit (completed) | no spin-off; 3 other scheme or capital filings |
-| **VIYASH** Viyash Scientific Ltd. | core segment | — | 59 — Decent | 60 — Decent | held steady (+1) | no signal (0 of 3 gates) | MD & CEO: Rajaram Narayanan → Haribabu Bodepudi (effective); 1 CFO change; promoter… | no spin-off; 4 other scheme or capital filings |
-| **HIKAL** Hikal Limited | core segment | emerging | 33 — Weak | 36 — Mixed | improved (+3) | no signal (2 of 3 gates) | outside the skill's universe | nothing on file |
-| **INDSWFTLAB** Ind-Swift Laboratories Limited | core segment | — | 38 — Mixed | 41 — Mixed | improved (+3) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **SENORES** Senores Pharmaceuticals Limited | core segment | emerging | 65 — Strong | 66 — Strong | held steady (+1) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **SGRL** Shree Ganesh Remedies Limited | core segment | — | 44 — Mixed | 42 — Mixed | held steady (-2) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **SOLARA** Solara Active Pharma Sciences Limited | core segment | emerging | 24 — Weak | 34 — Weak | improved (+10) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **MOREPENLAB** Morepen Laboratories Limited | core segment | — | 41 — Mixed | 39 — Mixed | held steady (-2) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **SAIPARENT** Sai Parenterals Limited | core segment | emerging | 57 — Decent | 53 — Decent | declined (-4) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **ALKEM** Alkem Laboratories Ltd. | core segment | emerging | 70 — Strong | 68 — Strong | held steady (-2) | no signal (0 of 3 gates) | CEO: Vikas Gupta → Amrut Naik (effective); 1 CFO change; promoter stake change, control… | no spin-off; 4 other scheme or capital filings |
-| **BPLPHARMA** Bharat Parenterals Limited | core segment | — | 49 — Mixed | 62 — Decent | improved (+13) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **BETA** Beta Drugs Limited | core segment | — | 72 — Strong | 54 — Decent | declined (-18) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **SMSPHARMA** SMS Pharmaceuticals Limited | core segment | emerging | 47 — Mixed | 61 — Decent | improved (+14) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **531569** Sanjivani Paranteral Ltd. | core segment | — | 52 — Decent | 57 — Decent | improved (+5) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **ACUTAAS** Acutaas Chemicals Ltd. | core segment | emerging | 68 — Strong | 69 — Strong | held steady (+1) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 2 other scheme or capital filings |
-| **AETHER** Aether Industries Ltd. | core segment | — | 58 — Decent | 64 — Decent | improved (+6) | no signal (0 of 3 gates) | nothing in the window | nothing on file |
-| **BIOCON** Biocon Ltd. | core segment | significant | 45 — Mixed | 47 — Mixed | held steady (+2) | no signal (1 of 3 gates) | MD & CEO: Siddharth Mittal → Shreehas Pradeep Tambe (effective); 1 CFO change; dilution… | subsidiary listing — indicated, rumoured; 3 other scheme or capital filings |
-| **DRREDDY** Dr. Reddy's Laboratories Ltd. | core segment | significant | 49 — Mixed | 45 — Mixed | declined (-4) | no signal (1 of 3 gates) | nothing in the window | no spin-off; 2 other scheme or capital filings |
-| **GLAND** Gland Pharma Ltd. | core segment | significant | 45 — Mixed | 59 — Decent | improved (+14) | no signal (1 of 3 gates) | CEO: Shyamakant Giri → Deepak Sapra (effective); promoter stake change, control… | no spin-off; 1 other scheme or capital filing |
-| **GODREJAGRO** Godrej Agrovet Ltd. | core segment | — | 57 — Decent | 61 — Decent | improved (+4) | no signal (0 of 3 gates) | 1 CFO change | no spin-off; 2 other scheme or capital filings; 12 forward-looking mentions on… |
-| **GRANULES** Granules India Ltd. | core segment | significant | 69 — Strong | 65 — Strong | declined (-4) | no signal (0 of 3 gates) | hand-over inside the promoter family (completed) | no spin-off; 2 other scheme or capital filings |
-| **JUBLPHARMA** Jubilant Pharmova Ltd. | core segment | emerging | 53 — Decent | 53 — Decent | held steady (+0) | no signal (1 of 3 gates) | 1 CFO change | no spin-off; 3 other scheme or capital filings |
-| **NAVINFLUOR** Navin Fluorine International Ltd. | core segment | — | 67 — Strong | 69 — Strong | held steady (+2) | no signal (1 of 3 gates) | nothing in the window | no spin-off; 1 other scheme or capital filing |
-| **PPLPHARMA** Piramal Pharma Ltd. | core segment | significant | 49 — Mixed | 59 — Decent | improved (+10) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 1 other scheme or capital filing |
-| **SYNGENE** Syngene International Ltd. | core segment | emerging | 49 — Mixed | 52 — Decent | improved (+3) | no signal (1 of 3 gates) | MD & CEO: Peter Bains → Siddharth Mittal (effective); 1 CFO change | no spin-off; 2 other scheme or capital filings |
-| **ALIVUS** Alivus Life Sciences Ltd. | core segment | — | 63 — Decent | 57 — Decent | declined (-6) | no signal (1 of 3 gates) | promoter stake change, control unchanged (completed) | no spin-off; 1 other scheme or capital filing |
-| **AARTIIND** Aarti Industries Ltd. | core segment | — | 42 — Mixed | 42 — Mixed | held steady (+0) | no signal (0 of 3 gates) | MD & CEO: Rajendra V. Gogri → Suyog K. Kotecha (announced, not yet effective) | no spin-off; 4 other scheme or capital filings |
-| **KOPRAN** Kopran Limited | core segment | — | 28 — Weak | 32 — Weak | improved (+4) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **SAKAR** Sakar Healthcare Limited | core segment | emerging | 54 — Decent | 59 — Decent | improved (+5) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **SYMBIOTEC** Symbiotec Pharmalab Limited | core segment | emerging | 59 — Decent | 70 — Strong | improved (+11) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **BAJAJHCARE** Bajaj Healthcare Limited | core segment | emerging | 44 — Mixed | 52 — Decent | improved (+8) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **JUBLINGREA** Jubilant Ingrevia Ltd. | core segment | — | 50 — Decent | 54 — Decent | improved (+4) | no signal (0 of 3 gates) | 1 CFO change | nothing on file |
-| **DIVISLAB** Divi's Laboratories Ltd. | core segment | significant | 50 — Decent | 59 — Decent | improved (+9) | no signal (0 of 3 gates) | nothing in the window | nothing on file |
-| **GUFICBIO** Gufic Biosciences Limited | core segment | emerging | 61 — Decent | 70 — Strong | improved (+9) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **CHEMPLASTS** Chemplast Sanmar Limited | core segment | — | 27 — Weak | 31 — Weak | improved (+4) | BUY — all three gates passed | outside the skill's universe | nothing on file |
-| **SUPRIYA** Supriya Lifescience Ltd. | core segment | emerging | 60 — Decent | 63 — Decent | improved (+3) | no signal (0 of 3 gates) | nothing in the window | nothing on file |
-| **NEOGEN** NEOGEN CHEMICALS LTD. | core segment | — | 35 — Mixed | 39 — Mixed | improved (+4) | no signal (1 of 3 gates) | same owner, different vehicle (completed) | no spin-off; 4 other scheme or capital filings |
-| **CONCORDBIO** Concord Biotech Ltd. | core segment | — | 54 — Decent | 58 — Decent | improved (+4) | no signal (1 of 3 gates) | 1 CFO change | no spin-off; 1 other scheme or capital filing |
-| **AUROPHARMA** Aurobindo Pharma Ltd. | core segment | significant | 42 — Mixed | 49 — Mixed | improved (+7) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 5 other scheme or capital filings |
-| **IOLCP** IOL Chemicals and Pharmaceuticals Limited | core segment | — | 50 — Decent | 50 — Decent | held steady (+0) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **LUPIN** Lupin Ltd. | core segment | emerging | 54 — Decent | 68 — Strong | improved (+14) | no signal (1 of 3 gates) | dilution only (completed) | no spin-off; 2 other scheme or capital filings |
-| **TIINDIA** Tube Investments of India Ltd. | core segment | — | 39 — Mixed | 45 — Mixed | improved (+6) | no signal (0 of 3 gates) | nothing in the window | nothing on file |
-| **ZYDUSLIFE** Zydus Lifesciences Ltd. | core segment | significant | 78 — Strong | 67 — Strong | declined (-11) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 5 other scheme or capital filings |
-| **533315** Innovassynth Technologies (Ind | core segment | — | 83 — Outstanding | 72 — Strong | declined (-11) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **KPL** Kwality Pharmaceuticals Limited | core segment | significant | 51 — Decent | 56 — Decent | improved (+5) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **LINCOLN** Lincoln Pharmaceuticals Limited | core segment | — | 58 — Decent | 64 — Decent | improved (+6) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **RALLIS** Rallis India Ltd. | core segment | — | 36 — Mixed | 38 — Mixed | held steady (+2) | no signal (0 of 3 gates) | 1 CFO change | nothing on file |
-| **TORNTPHARM** Torrent Pharmaceuticals Ltd. | core segment | — | 75 — Strong | 74 — Strong | held steady (-1) | no signal (0 of 3 gates) | dilution only (completed) | no spin-off; 5 other scheme or capital filings |
-| **INDOCO** Indoco Remedies Limited | core segment | — | 33 — Weak | 56 — Decent | improved (+23) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **GLENMARK** Glenmark Pharmaceuticals Ltd. | core segment | — | 60 — Decent | 72 — Strong | improved (+12) | no signal (0 of 3 gates) | nothing in the window | nothing on file |
-| **IPCALAB** Ipca Laboratories Ltd. | core segment | emerging | 76 — Strong | 80 — Outstanding | improved (+4) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 3 other scheme or capital filings |
-| **SHIVALIK** Shivalik Rasayan Limited | core segment | — | 34 — Weak | 40 — Mixed | improved (+6) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **MEDICAMEQ** Medicamen Biotech Limited | core segment | — | 36 — Mixed | 46 — Mixed | improved (+10) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **ASTEC** Astec LifeSciences Limited | core segment | — | 30 — Weak | 36 — Mixed | improved (+6) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **BAFNAPH** Bafna Pharmaceuticals Limited | core segment | — | 32 — Weak | 36 — Mixed | improved (+4) | no signal (2 of 3 gates) | outside the skill's universe | nothing on file |
-| **SRF** SRF Ltd. | core segment | — | 50 — Decent | 40 — Mixed | declined (-10) | no signal (1 of 3 gates) | 1 CFO change | nothing on file |
-| **EXCELINDUS** Excel Industries Limited | core segment | — | 36 — Mixed | 46 — Mixed | improved (+10) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **BHAGCHEM** Bhagiradha Chemicals & Industries Limited | core segment | — | 42 — Mixed | 45 — Mixed | improved (+3) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **BROOKS** Brooks Laboratories Limited | core segment | — | 36 — Mixed | 34 — Weak | held steady (-2) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **CIPLA** Cipla Ltd. | core segment | significant | 72 — Strong | 68 — Strong | declined (-4) | no signal (0 of 3 gates) | MD & CEO: Umang Vohra → Achin Gupta (effective); 1 CFO change | no spin-off; 2 other scheme or capital filings |
-| **EMCURE** Emcure Pharmaceuticals Ltd. | core segment | — | 74 — Strong | 72 — Strong | held steady (-2) | no signal (1 of 3 gates) | dilution only (completed) | no spin-off; 3 other scheme or capital filings |
-| **UNICHEMLAB** Unichem Laboratories Limited | core segment | — | 33 — Weak | 40 — Mixed | improved (+7) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **NECLIFE** Nectar Lifesciences Limited | core segment | — | 32 — Weak | 32 — Weak | held steady (+0) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **SUMICHEM** Sumitomo Chemical India Ltd. | core segment | — | 64 — Decent | 67 — Strong | improved (+3) | no signal (0 of 3 gates) | MD: Chetan Shah → Suresh Ramachandran (effective) | no spin-off; 1 other scheme or capital filing |
-| **544409** Astonea Labs Limited | core segment | — | 58 — Decent | 58 — Decent | held steady (+0) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **540694** ANG Lifesciences India Limited | core segment | — | 33 — Weak | 39 — Mixed | improved (+6) | no signal (2 of 3 gates) | outside the skill's universe | nothing on file |
-| **ADVENZYMES** Advanced Enzyme Tech Ltd. | core segment | emerging | 45 — Mixed | 58 — Decent | improved (+13) | no signal (1 of 3 gates) | dilution only (completed) | no spin-off; 4 other scheme or capital filings |
-| **DSFCL** DCM Shriram Fine Chemicals Limited | core segment | — | 60 — Decent | 60 — Decent | held steady (+0) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **VENUSREM** Venus Remedies Limited | core segment | — | 53 — Decent | 57 — Decent | improved (+4) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **GUJTHEM** Gujarat Themis Biosyn Limited | offering | emerging | 53 — Decent | 44 — Mixed | declined (-9) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **COROMANDEL** Coromandel International Ltd. | offering | — | 69 — Strong | 59 — Decent | declined (-10) | no signal (1 of 3 gates) | nothing in the window | no spin-off; 2 other scheme or capital filings |
-| **VIVIMEDLAB** Vivimed Labs Limited | offering | — | 30 — Weak | 28 — Weak | held steady (-2) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **RPGLIFE** RPG Life Sciences Limited | offering | emerging | 70 — Strong | 64 — Decent | declined (-6) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **IPL** India Pesticides Limited | offering | — | 38 — Mixed | 50 — Decent | improved (+12) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **KREBSBIO** Krebs Biochemicals and Industries Limited | offering | — | 42 — Mixed | 41 — Mixed | held steady (-1) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **MAKERSL** Makers Laboratories Limited | offering | — | 49 — Mixed | 50 — Decent | held steady (+1) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **AMANTA** Amanta Healthcare Limited | offering | — | 62 — Decent | 64 — Decent | held steady (+2) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **AARTIDRUGS** Aarti Drugs Ltd. | offering | — | 37 — Mixed | 41 — Mixed | improved (+4) | no signal (1 of 3 gates) | MD & CEO: Prakash Moreshwar Patil → Adhish Prakash Patil (effective); 1 CFO change | no spin-off; 2 other scheme or capital filings |
-| **FERMENTA** Fermenta Biotech Limited | offering | — | 46 — Mixed | 47 — Mixed | held steady (+1) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **MANGALAM** Mangalam Drugs And Organics Limited | offering | — | 45 — Mixed | 41 — Mixed | declined (-4) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **524790** Everest Organics Ltd. | offering | — | 43 — Mixed | 43 — Mixed | held steady (+0) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **NACLIND** NACL Industries Limited | offering | — | 37 — Mixed | 38 — Mixed | held steady (+1) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **540686** Smruthi Organics Limited | offering | — | 41 — Mixed | 47 — Mixed | improved (+6) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **PAUSHAKLTD** Paushak Limited | offering | — | 55 — Decent | 61 — Decent | improved (+6) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **530697** Zenlabs Ethica Limited | offering | — | 44 — Mixed | 45 — Mixed | held steady (+1) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **537536** Denis Chem Lab Ltd | offering | — | 54 — Decent | 56 — Decent | held steady (+2) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **ATUL** Atul Ltd. | offering | — | 57 — Decent | 66 — Strong | improved (+9) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 1 other scheme or capital filing |
-| **LXCHEM** Laxmi Organic Industries Ltd. | offering | — | 35 — Mixed | 33 — Weak | held steady (-2) | no signal (1 of 3 gates) | MD & CEO: Rajan Venkatesh → Harshvardhan Goenka (effective); 2 CFO changes | no spin-off; 3 other scheme or capital filings |
-| **TRANSPEK** Transpek Industry Limited | offering | — | 39 — Mixed | 42 — Mixed | improved (+3) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **WOCKPHARMA** Wockhardt Ltd. | offering | emerging | 65 — Strong | 56 — Decent | declined (-9) | no signal (1 of 3 gates) | nothing in the window | no spin-off; 3 other scheme or capital filings |
+| **COHANCE** Cohance Lifesciences Ltd. | pure play | emerging | 34 — Weak | 43 — Mixed | stronger now (+9) | no signal (2 of 3 gates) | Executive Chairman: Vivek Sharma → Umang Vohra (effective); 1 CFO change | no spin-off; 1 other scheme or capital filing |
+| **ONESOURCE** Onesource Specialty Pharma Ltd. | pure play | core | 54 — Decent | 51 — Decent | weaker now (-3) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 3 other scheme or capital filings |
+| **DCAL** Dishman Carbogen Amcis Limited | pure play | emerging | 34 — Weak | 51 — Decent | stronger now (+17) | no signal (2 of 3 gates) | outside the skill's universe | nothing on file |
+| **INNOVACAP** Innova Captab Limited | pure play | emerging | 55 — Decent | 54 — Decent | in line (-1) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **PUNJABCHEM** Punjab Chemicals & Crop Protection Limited | pure play | — | 34 — Weak | 41 — Mixed | stronger now (+7) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **WINDLAS** Windlas Biotech Limited | pure play | emerging | 72 — Strong | 67 — Strong | weaker now (-5) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **ANTHEM** Anthem Biosciences Ltd. | pure play | significant | 62 — Decent | 63 — Decent | in line (+1) | no signal (2 of 3 gates) | promoter exit (completed) | nothing on file |
+| **NEULANDLAB** Neuland Laboratories Ltd. | pure play | emerging | 68 — Strong | 67 — Strong | in line (-1) | no signal (0 of 3 gates) | MD & CEO: Sucheth Rao Davuluri → Saharsh Rao Davuluri (effective) | nothing on file |
+| **SAILIFE** Sai Life Sciences Ltd. | pure play | emerging | 67 — Strong | 65 — Strong | in line (-2) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 1 other scheme or capital filing |
+| **ANURAS** Anupam Rasayan India Ltd. | pure play | — | 50 — Decent | 45 — Mixed | weaker now (-5) | no signal (1 of 3 gates) | nothing in the window | no spin-off; 3 other scheme or capital filings; 3 forward-looking mentions on… |
+| **ACCPL** Accretion Pharmaceuticals Limited | pure play | — | 56 — Decent | 59 — Decent | stronger now (+3) | too few daily bars to read | outside the skill's universe | nothing on file |
+| **AKUMS** Akums Drugs and Pharmaceuticals Ltd. | pure play | — | 62 — Decent | 57 — Decent | weaker now (-5) | no signal (1 of 3 gates) | nothing in the window | nothing on file |
+| **PIIND** PI Industries Ltd. | pure play | — | 59 — Decent | 56 — Decent | weaker now (-3) | no signal (1 of 3 gates) | nothing in the window | nothing on file |
+| **BLUEJET** Blue Jet Healthcare Ltd. | pure play | emerging | 52 — Decent | 48 — Mixed | weaker now (-4) | no signal (1 of 3 gates) | dilution only (completed) | no spin-off; 1 other scheme or capital filing |
+| **INFLUX** Influx Healthtech Limited | pure play | — | 45 — Mixed | 50 — Decent | stronger now (+5) | too few daily bars to read | outside the skill's universe | nothing on file |
+| **532039** Zenotech Laboratories Ltd. | pure play | — | 32 — Weak | 33 — Weak | in line (+1) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **FREDUN** Fredun Pharmaceuticals Limited | pure play | — | 63 — Decent | 56 — Decent | weaker now (-7) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **SOTAC** Sotac Pharmaceuticals Limited | pure play | — | 49 — Mixed | 52 — Decent | stronger now (+3) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **AARTIPHARM** Aarti Pharmalabs Ltd. | core segment | emerging | 43 — Mixed | 46 — Mixed | stronger now (+3) | no signal (2 of 3 gates) | MD: Hetal Gogri Gala → Rashesh C. Gogri (effective); 1 CFO change; promoter stake… | no spin-off; 1 other scheme or capital filing |
+| **ERIS** Eris Lifesciences Ltd. | core segment | emerging | 71 — Strong | 69 — Strong | in line (-2) | no signal (1 of 3 gates) | dilution only (completed) | no spin-off; 4 other scheme or capital filings |
+| **LAURUSLABS** Laurus Labs Ltd. | core segment | significant | 58 — Decent | 73 — Strong | stronger now (+15) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 5 other scheme or capital filings |
+| **SHILPAMED** Shilpa Medicare Ltd. | core segment | significant | 57 — Decent | 61 — Decent | stronger now (+4) | no signal (0 of 3 gates) | promoter exit (completed) | no spin-off; 3 other scheme or capital filings |
+| **VIYASH** Viyash Scientific Ltd. | core segment | — | 59 — Decent | 60 — Decent | in line (+1) | no signal (0 of 3 gates) | MD & CEO: Rajaram Narayanan → Haribabu Bodepudi (effective); 1 CFO change; promoter… | no spin-off; 4 other scheme or capital filings |
+| **HIKAL** Hikal Limited | core segment | emerging | 33 — Weak | 36 — Mixed | stronger now (+3) | no signal (2 of 3 gates) | outside the skill's universe | nothing on file |
+| **INDSWFTLAB** Ind-Swift Laboratories Limited | core segment | — | 38 — Mixed | 41 — Mixed | stronger now (+3) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **SENORES** Senores Pharmaceuticals Limited | core segment | emerging | 65 — Strong | 66 — Strong | in line (+1) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **SGRL** Shree Ganesh Remedies Limited | core segment | — | 44 — Mixed | 42 — Mixed | in line (-2) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **SOLARA** Solara Active Pharma Sciences Limited | core segment | emerging | 24 — Weak | 34 — Weak | stronger now (+10) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **MOREPENLAB** Morepen Laboratories Limited | core segment | — | 41 — Mixed | 39 — Mixed | in line (-2) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **SAIPARENT** Sai Parenterals Limited | core segment | emerging | 57 — Decent | 53 — Decent | weaker now (-4) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **ALKEM** Alkem Laboratories Ltd. | core segment | emerging | 70 — Strong | 68 — Strong | in line (-2) | no signal (0 of 3 gates) | CEO: Vikas Gupta → Amrut Naik (effective); 1 CFO change; promoter stake change, control… | no spin-off; 4 other scheme or capital filings |
+| **BPLPHARMA** Bharat Parenterals Limited | core segment | — | 49 — Mixed | 62 — Decent | stronger now (+13) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **BETA** Beta Drugs Limited | core segment | — | 72 — Strong | 54 — Decent | weaker now (-18) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **SMSPHARMA** SMS Pharmaceuticals Limited | core segment | emerging | 47 — Mixed | 61 — Decent | stronger now (+14) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **531569** Sanjivani Paranteral Ltd. | core segment | — | 52 — Decent | 57 — Decent | stronger now (+5) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **ACUTAAS** Acutaas Chemicals Ltd. | core segment | emerging | 68 — Strong | 69 — Strong | in line (+1) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 2 other scheme or capital filings |
+| **AETHER** Aether Industries Ltd. | core segment | — | 58 — Decent | 64 — Decent | stronger now (+6) | no signal (0 of 3 gates) | nothing in the window | nothing on file |
+| **BIOCON** Biocon Ltd. | core segment | significant | 45 — Mixed | 47 — Mixed | in line (+2) | no signal (1 of 3 gates) | MD & CEO: Siddharth Mittal → Shreehas Pradeep Tambe (effective); 1 CFO change; dilution… | subsidiary listing — indicated, rumoured; 3 other scheme or capital filings |
+| **DRREDDY** Dr. Reddy's Laboratories Ltd. | core segment | significant | 49 — Mixed | 45 — Mixed | weaker now (-4) | no signal (1 of 3 gates) | nothing in the window | no spin-off; 2 other scheme or capital filings |
+| **GLAND** Gland Pharma Ltd. | core segment | significant | 45 — Mixed | 59 — Decent | stronger now (+14) | no signal (1 of 3 gates) | CEO: Shyamakant Giri → Deepak Sapra (effective); promoter stake change, control… | no spin-off; 1 other scheme or capital filing |
+| **GODREJAGRO** Godrej Agrovet Ltd. | core segment | — | 57 — Decent | 61 — Decent | stronger now (+4) | no signal (0 of 3 gates) | 1 CFO change | no spin-off; 2 other scheme or capital filings; 12 forward-looking mentions on… |
+| **GRANULES** Granules India Ltd. | core segment | significant | 69 — Strong | 65 — Strong | weaker now (-4) | no signal (0 of 3 gates) | hand-over inside the promoter family (completed) | no spin-off; 2 other scheme or capital filings |
+| **JUBLPHARMA** Jubilant Pharmova Ltd. | core segment | emerging | 53 — Decent | 53 — Decent | in line (+0) | no signal (1 of 3 gates) | 1 CFO change | no spin-off; 3 other scheme or capital filings |
+| **NAVINFLUOR** Navin Fluorine International Ltd. | core segment | — | 67 — Strong | 69 — Strong | in line (+2) | no signal (1 of 3 gates) | nothing in the window | no spin-off; 1 other scheme or capital filing |
+| **PPLPHARMA** Piramal Pharma Ltd. | core segment | significant | 49 — Mixed | 59 — Decent | stronger now (+10) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 1 other scheme or capital filing |
+| **SYNGENE** Syngene International Ltd. | core segment | emerging | 49 — Mixed | 52 — Decent | stronger now (+3) | no signal (1 of 3 gates) | MD & CEO: Peter Bains → Siddharth Mittal (effective); 1 CFO change | no spin-off; 2 other scheme or capital filings |
+| **ALIVUS** Alivus Life Sciences Ltd. | core segment | — | 63 — Decent | 57 — Decent | weaker now (-6) | no signal (1 of 3 gates) | promoter stake change, control unchanged (completed) | no spin-off; 1 other scheme or capital filing |
+| **AARTIIND** Aarti Industries Ltd. | core segment | — | 42 — Mixed | 42 — Mixed | in line (+0) | no signal (0 of 3 gates) | MD & CEO: Rajendra V. Gogri → Suyog K. Kotecha (announced, not yet effective) | no spin-off; 4 other scheme or capital filings |
+| **KOPRAN** Kopran Limited | core segment | — | 28 — Weak | 32 — Weak | stronger now (+4) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **SAKAR** Sakar Healthcare Limited | core segment | emerging | 54 — Decent | 59 — Decent | stronger now (+5) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **SYMBIOTEC** Symbiotec Pharmalab Limited | core segment | emerging | 59 — Decent | 70 — Strong | stronger now (+11) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **BAJAJHCARE** Bajaj Healthcare Limited | core segment | emerging | 44 — Mixed | 52 — Decent | stronger now (+8) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **JUBLINGREA** Jubilant Ingrevia Ltd. | core segment | — | 50 — Decent | 54 — Decent | stronger now (+4) | no signal (0 of 3 gates) | 1 CFO change | nothing on file |
+| **DIVISLAB** Divi's Laboratories Ltd. | core segment | significant | 50 — Decent | 59 — Decent | stronger now (+9) | no signal (0 of 3 gates) | nothing in the window | nothing on file |
+| **GUFICBIO** Gufic Biosciences Limited | core segment | emerging | 61 — Decent | 70 — Strong | stronger now (+9) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **CHEMPLASTS** Chemplast Sanmar Limited | core segment | — | 27 — Weak | 31 — Weak | stronger now (+4) | BUY — all three gates passed | outside the skill's universe | nothing on file |
+| **SUPRIYA** Supriya Lifescience Ltd. | core segment | emerging | 60 — Decent | 63 — Decent | stronger now (+3) | no signal (0 of 3 gates) | nothing in the window | nothing on file |
+| **NEOGEN** NEOGEN CHEMICALS LTD. | core segment | — | 35 — Mixed | 39 — Mixed | stronger now (+4) | no signal (1 of 3 gates) | same owner, different vehicle (completed) | no spin-off; 4 other scheme or capital filings |
+| **CONCORDBIO** Concord Biotech Ltd. | core segment | — | 54 — Decent | 58 — Decent | stronger now (+4) | no signal (1 of 3 gates) | 1 CFO change | no spin-off; 1 other scheme or capital filing |
+| **AUROPHARMA** Aurobindo Pharma Ltd. | core segment | significant | 42 — Mixed | 49 — Mixed | stronger now (+7) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 5 other scheme or capital filings |
+| **IOLCP** IOL Chemicals and Pharmaceuticals Limited | core segment | — | 50 — Decent | 50 — Decent | in line (+0) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **LUPIN** Lupin Ltd. | core segment | emerging | 54 — Decent | 68 — Strong | stronger now (+14) | no signal (1 of 3 gates) | dilution only (completed) | no spin-off; 2 other scheme or capital filings |
+| **TIINDIA** Tube Investments of India Ltd. | core segment | — | 39 — Mixed | 45 — Mixed | stronger now (+6) | no signal (0 of 3 gates) | nothing in the window | nothing on file |
+| **ZYDUSLIFE** Zydus Lifesciences Ltd. | core segment | significant | 78 — Strong | 67 — Strong | weaker now (-11) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 5 other scheme or capital filings |
+| **533315** Innovassynth Technologies (Ind | core segment | — | 83 — Outstanding | 72 — Strong | weaker now (-11) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **KPL** Kwality Pharmaceuticals Limited | core segment | significant | 51 — Decent | 56 — Decent | stronger now (+5) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **LINCOLN** Lincoln Pharmaceuticals Limited | core segment | — | 58 — Decent | 64 — Decent | stronger now (+6) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **RALLIS** Rallis India Ltd. | core segment | — | 36 — Mixed | 38 — Mixed | in line (+2) | no signal (0 of 3 gates) | 1 CFO change | nothing on file |
+| **TORNTPHARM** Torrent Pharmaceuticals Ltd. | core segment | — | 75 — Strong | 74 — Strong | in line (-1) | no signal (0 of 3 gates) | dilution only (completed) | no spin-off; 5 other scheme or capital filings |
+| **INDOCO** Indoco Remedies Limited | core segment | — | 33 — Weak | 56 — Decent | stronger now (+23) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **GLENMARK** Glenmark Pharmaceuticals Ltd. | core segment | — | 60 — Decent | 72 — Strong | stronger now (+12) | no signal (0 of 3 gates) | nothing in the window | nothing on file |
+| **IPCALAB** Ipca Laboratories Ltd. | core segment | emerging | 76 — Strong | 80 — Outstanding | stronger now (+4) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 3 other scheme or capital filings |
+| **SHIVALIK** Shivalik Rasayan Limited | core segment | — | 34 — Weak | 40 — Mixed | stronger now (+6) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **MEDICAMEQ** Medicamen Biotech Limited | core segment | — | 36 — Mixed | 46 — Mixed | stronger now (+10) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **ASTEC** Astec LifeSciences Limited | core segment | — | 30 — Weak | 36 — Mixed | stronger now (+6) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **BAFNAPH** Bafna Pharmaceuticals Limited | core segment | — | 32 — Weak | 36 — Mixed | stronger now (+4) | no signal (2 of 3 gates) | outside the skill's universe | nothing on file |
+| **SRF** SRF Ltd. | core segment | — | 50 — Decent | 40 — Mixed | weaker now (-10) | no signal (1 of 3 gates) | 1 CFO change | nothing on file |
+| **EXCELINDUS** Excel Industries Limited | core segment | — | 36 — Mixed | 46 — Mixed | stronger now (+10) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **BHAGCHEM** Bhagiradha Chemicals & Industries Limited | core segment | — | 42 — Mixed | 45 — Mixed | stronger now (+3) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **BROOKS** Brooks Laboratories Limited | core segment | — | 36 — Mixed | 34 — Weak | in line (-2) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **CIPLA** Cipla Ltd. | core segment | significant | 72 — Strong | 68 — Strong | weaker now (-4) | no signal (0 of 3 gates) | MD & CEO: Umang Vohra → Achin Gupta (effective); 1 CFO change | no spin-off; 2 other scheme or capital filings |
+| **EMCURE** Emcure Pharmaceuticals Ltd. | core segment | — | 74 — Strong | 72 — Strong | in line (-2) | no signal (1 of 3 gates) | dilution only (completed) | no spin-off; 3 other scheme or capital filings |
+| **UNICHEMLAB** Unichem Laboratories Limited | core segment | — | 33 — Weak | 40 — Mixed | stronger now (+7) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **NECLIFE** Nectar Lifesciences Limited | core segment | — | 32 — Weak | 32 — Weak | in line (+0) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **SUMICHEM** Sumitomo Chemical India Ltd. | core segment | — | 64 — Decent | 67 — Strong | stronger now (+3) | no signal (0 of 3 gates) | MD: Chetan Shah → Suresh Ramachandran (effective) | no spin-off; 1 other scheme or capital filing |
+| **544409** Astonea Labs Limited | core segment | — | 58 — Decent | 58 — Decent | in line (+0) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **540694** ANG Lifesciences India Limited | core segment | — | 33 — Weak | 39 — Mixed | stronger now (+6) | no signal (2 of 3 gates) | outside the skill's universe | nothing on file |
+| **ADVENZYMES** Advanced Enzyme Tech Ltd. | core segment | emerging | 45 — Mixed | 58 — Decent | stronger now (+13) | no signal (1 of 3 gates) | dilution only (completed) | no spin-off; 4 other scheme or capital filings |
+| **DSFCL** DCM Shriram Fine Chemicals Limited | core segment | — | 60 — Decent | 60 — Decent | in line (+0) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **VENUSREM** Venus Remedies Limited | core segment | — | 53 — Decent | 57 — Decent | stronger now (+4) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **GUJTHEM** Gujarat Themis Biosyn Limited | offering | emerging | 53 — Decent | 44 — Mixed | weaker now (-9) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **COROMANDEL** Coromandel International Ltd. | offering | — | 69 — Strong | 59 — Decent | weaker now (-10) | no signal (1 of 3 gates) | nothing in the window | no spin-off; 2 other scheme or capital filings |
+| **VIVIMEDLAB** Vivimed Labs Limited | offering | — | 30 — Weak | 28 — Weak | in line (-2) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **RPGLIFE** RPG Life Sciences Limited | offering | emerging | 70 — Strong | 64 — Decent | weaker now (-6) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **IPL** India Pesticides Limited | offering | — | 38 — Mixed | 50 — Decent | stronger now (+12) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **KREBSBIO** Krebs Biochemicals and Industries Limited | offering | — | 42 — Mixed | 41 — Mixed | in line (-1) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **MAKERSL** Makers Laboratories Limited | offering | — | 49 — Mixed | 50 — Decent | in line (+1) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **AMANTA** Amanta Healthcare Limited | offering | — | 62 — Decent | 64 — Decent | in line (+2) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **AARTIDRUGS** Aarti Drugs Ltd. | offering | — | 37 — Mixed | 41 — Mixed | stronger now (+4) | no signal (1 of 3 gates) | MD & CEO: Prakash Moreshwar Patil → Adhish Prakash Patil (effective); 1 CFO change | no spin-off; 2 other scheme or capital filings |
+| **FERMENTA** Fermenta Biotech Limited | offering | — | 46 — Mixed | 47 — Mixed | in line (+1) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **MANGALAM** Mangalam Drugs And Organics Limited | offering | — | 45 — Mixed | 41 — Mixed | weaker now (-4) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **524790** Everest Organics Ltd. | offering | — | 43 — Mixed | 43 — Mixed | in line (+0) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **NACLIND** NACL Industries Limited | offering | — | 37 — Mixed | 38 — Mixed | in line (+1) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **540686** Smruthi Organics Limited | offering | — | 41 — Mixed | 47 — Mixed | stronger now (+6) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **PAUSHAKLTD** Paushak Limited | offering | — | 55 — Decent | 61 — Decent | stronger now (+6) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **530697** Zenlabs Ethica Limited | offering | — | 44 — Mixed | 45 — Mixed | in line (+1) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **537536** Denis Chem Lab Ltd | offering | — | 54 — Decent | 56 — Decent | in line (+2) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **ATUL** Atul Ltd. | offering | — | 57 — Decent | 66 — Strong | stronger now (+9) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 1 other scheme or capital filing |
+| **LXCHEM** Laxmi Organic Industries Ltd. | offering | — | 35 — Mixed | 33 — Weak | in line (-2) | no signal (1 of 3 gates) | MD & CEO: Rajan Venkatesh → Harshvardhan Goenka (effective); 2 CFO changes | no spin-off; 3 other scheme or capital filings |
+| **TRANSPEK** Transpek Industry Limited | offering | — | 39 — Mixed | 42 — Mixed | stronger now (+3) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **WOCKPHARMA** Wockhardt Ltd. | offering | emerging | 65 — Strong | 56 — Decent | weaker now (-9) | no signal (1 of 3 gates) | nothing in the window | no spin-off; 3 other scheme or capital filings |
+
+*Two ratings of the same company: **long-term** uses every year of evidence on file; **latest year** uses only the most recent fiscal year and the last four calls. Latest year ABOVE long-term means the business looks stronger now than its long-run record ("stronger now"); below means weaker now.*
 
 ### The read across the category
 
@@ -1125,7 +1127,7 @@
 
 *Business quality 40.5% + multibagger fit 27% + risk safety 22.5% + relative to the index 10%; a pillar that cannot be scored is left out and the rest re-weighted. Highest first.*
 
-| # | Company | Rating | Grade | Business quality | Multibagger fit | Risk safety | Relative to index | Evidence |
+| # | Company | Long-term rating | Grade | Business quality | Multibagger fit | Risk safety | Relative to index | Evidence |
 |---:|---|---:|---|---:|---:|---:|---:|---|
 | 1 | 533315 | 83 | Outstanding | — | — | 100 | 46 | numbers only — no calls on file |
 | 2 | ZYDUSLIFE | 78 | Strong | 68 | 95 | 80 | 67 | numbers + calls |
@@ -1243,121 +1245,123 @@
 
 ### 3.2 Then against now (ComparisonSkill: full history against the last one year)
 
-| Company | Long-term | Last year | Change | Direction | Quality | Fit | Safety | Index |
-|---|---:|---:|---:|---|---:|---:|---:|---:|
-| 533315 | 83 | 72 | -11 | declined | — | — | +0 | -38 |
-| ZYDUSLIFE | 78 | 67 | -11 | declined | -5 | -32 | +4 | -9 |
-| IPCALAB | 76 | 80 | +4 | improved | +2 | +0 | +10 | +2 |
-| TORNTPHARM | 75 | 74 | -1 | held steady | +5 | +0 | -20 | +15 |
-| EMCURE | 74 | 72 | -2 | held steady | +4 | -15 | -10 | +24 |
-| BETA | 72 | 54 | -18 | declined | -8 | -14 | -32 | -39 |
-| CIPLA | 72 | 68 | -4 | declined | +2 | -16 | +0 | -8 |
-| WINDLAS | 72 | 67 | -5 | declined | -4 | -8 | +4 | -24 |
-| ERIS | 71 | 69 | -2 | held steady | +1 | +0 | -4 | -10 |
-| ALKEM | 70 | 68 | -2 | held steady | +1 | -3 | -6 | +2 |
-| RPGLIFE | 70 | 64 | -6 | declined | -2 | +0 | -4 | -37 |
-| COROMANDEL | 69 | 59 | -10 | declined | -4 | -16 | -12 | -10 |
-| GRANULES | 69 | 65 | -4 | declined | +3 | -12 | -16 | +13 |
-| ACUTAAS | 68 | 69 | +1 | held steady | -4 | +3 | +8 | +0 |
-| NEULANDLAB | 68 | 67 | -1 | held steady | +0 | +3 | +0 | -19 |
-| NAVINFLUOR | 67 | 69 | +2 | held steady | -7 | +8 | +6 | +10 |
-| SAILIFE | 67 | 65 | -2 | held steady | +1 | -9 | +0 | +0 |
-| SENORES | 65 | 66 | +1 | held steady | +2 | +3 | +0 | +0 |
-| WOCKPHARMA | 65 | 56 | -9 | declined | -8 | -12 | -20 | +15 |
-| SUMICHEM | 64 | 67 | +3 | improved | +2 | -15 | +22 | +16 |
-| ALIVUS | 63 | 57 | -6 | declined | -1 | -5 | -16 | +0 |
-| FREDUN | 63 | 56 | -7 | declined | -5 | -15 | -4 | +0 |
-| AKUMS | 62 | 57 | -5 | declined | +1 | +0 | -12 | -28 |
-| AMANTA | 62 | 64 | +2 | held steady | -3 | +1 | +6 | +19 |
-| ANTHEM | 62 | 63 | +1 | held steady | -1 | -2 | +0 | +13 |
-| GUFICBIO | 61 | 70 | +9 | improved | -1 | +38 | +12 | -29 |
-| DSFCL | 60 | 60 | +0 | held steady | +0 | — | +0 | +0 |
-| GLENMARK | 60 | 72 | +12 | improved | -4 | +14 | +32 | +23 |
-| SUPRIYA | 60 | 63 | +3 | improved | +4 | +0 | +6 | +4 |
-| PIIND | 59 | 56 | -3 | declined | +3 | +7 | -20 | -16 |
-| SYMBIOTEC | 59 | 70 | +11 | improved | +3 | +18 | +18 | +8 |
-| VIYASH | 59 | 60 | +1 | held steady | -6 | +8 | +0 | +12 |
-| 544409 | 58 | 58 | +0 | held steady | +0 | — | +0 | +0 |
-| AETHER | 58 | 64 | +6 | improved | +6 | +8 | +6 | +7 |
-| LAURUSLABS | 58 | 73 | +15 | improved | +1 | +10 | +38 | +32 |
-| LINCOLN | 58 | 64 | +6 | improved | +6 | +11 | +0 | +4 |
-| ATUL | 57 | 66 | +9 | improved | +8 | +6 | +0 | +34 |
-| GODREJAGRO | 57 | 61 | +4 | improved | +3 | +18 | -10 | +3 |
-| SAIPARENT | 57 | 53 | -4 | declined | -2 | — | +4 | -31 |
-| SHILPAMED | 57 | 61 | +4 | improved | +2 | -5 | +6 | +39 |
-| ACCPL | 56 | 59 | +3 | improved | -3 | — | +16 | +0 |
-| INNOVACAP | 55 | 54 | -1 | held steady | +1 | -8 | +10 | -24 |
-| PAUSHAKLTD | 55 | 61 | +6 | improved | +13 | +3 | +0 | +0 |
-| 537536 | 54 | 56 | +2 | held steady | +0 | +6 | +0 | +3 |
-| CONCORDBIO | 54 | 58 | +4 | improved | -3 | +8 | +16 | -4 |
-| LUPIN | 54 | 68 | +14 | improved | +6 | +15 | +26 | +17 |
-| ONESOURCE | 54 | 51 | -3 | declined | -5 | +23 | -12 | -37 |
-| SAKAR | 54 | 59 | +5 | improved | +5 | -5 | +16 | +6 |
-| GUJTHEM | 53 | 44 | -9 | declined | -2 | -15 | -20 | +0 |
-| JUBLPHARMA | 53 | 53 | +0 | held steady | +0 | -4 | +2 | +3 |
-| VENUSREM | 53 | 57 | +4 | improved | +0 | +6 | +0 | +17 |
-| 531569 | 52 | 57 | +5 | improved | +0 | — | +36 | -41 |
-| BLUEJET | 52 | 48 | -4 | declined | +1 | -15 | -4 | +0 |
-| KPL | 51 | 56 | +5 | improved | +2 | +3 | +16 | +0 |
-| ANURAS | 50 | 45 | -5 | declined | -3 | -16 | -6 | +20 |
-| DIVISLAB | 50 | 59 | +9 | improved | +5 | -5 | +32 | +12 |
-| IOLCP | 50 | 50 | +0 | held steady | -1 | +0 | -10 | +27 |
-| JUBLINGREA | 50 | 54 | +4 | improved | +12 | +3 | +0 | -16 |
-| SRF | 50 | 40 | -10 | declined | -9 | +0 | -36 | +15 |
-| BPLPHARMA | 49 | 62 | +13 | improved | -1 | -7 | +42 | +60 |
-| DRREDDY | 49 | 45 | -4 | declined | -5 | +0 | -10 | +6 |
-| MAKERSL | 49 | 50 | +1 | held steady | +5 | +6 | +0 | -20 |
-| PPLPHARMA | 49 | 59 | +10 | improved | +2 | +39 | +10 | -33 |
-| SOTAC | 49 | 52 | +3 | improved | +15 | +0 | +0 | -29 |
-| SYNGENE | 49 | 52 | +3 | improved | +4 | +5 | -4 | +3 |
-| SMSPHARMA | 47 | 61 | +14 | improved | +2 | +7 | +36 | +31 |
-| FERMENTA | 46 | 47 | +1 | held steady | +6 | +3 | +0 | -25 |
-| ADVENZYMES | 45 | 58 | +13 | improved | +6 | +6 | +20 | +41 |
-| BIOCON | 45 | 47 | +2 | held steady | +11 | -8 | +6 | -11 |
-| GLAND | 45 | 59 | +14 | improved | +12 | +3 | +22 | +36 |
-| INFLUX | 45 | 50 | +5 | improved | +1 | +0 | +20 | — |
-| MANGALAM | 45 | 41 | -4 | declined | -7 | — | +0 | +0 |
-| 530697 | 44 | 45 | +1 | held steady | +0 | +0 | +8 | -12 |
-| BAJAJHCARE | 44 | 52 | +8 | improved | +2 | +8 | +22 | +7 |
-| SGRL | 44 | 42 | -2 | held steady | +3 | +3 | -12 | -13 |
-| 524790 | 43 | 43 | +0 | held steady | +0 | +0 | +0 | +6 |
-| AARTIPHARM | 43 | 46 | +3 | improved | -3 | +0 | +16 | +0 |
-| AARTIIND | 42 | 42 | +0 | held steady | -1 | +0 | -16 | +44 |
-| AUROPHARMA | 42 | 49 | +7 | improved | +6 | +3 | +12 | +8 |
-| BHAGCHEM | 42 | 45 | +3 | improved | +0 | +0 | +0 | +30 |
-| KREBSBIO | 42 | 41 | -1 | held steady | +6 | +3 | +0 | -40 |
-| 540686 | 41 | 47 | +6 | improved | +6 | +9 | +0 | +8 |
-| MOREPENLAB | 41 | 39 | -2 | held steady | +1 | +15 | -14 | -29 |
-| TIINDIA | 39 | 45 | +6 | improved | -2 | +15 | +10 | +0 |
-| TRANSPEK | 39 | 42 | +3 | improved | +3 | +16 | -16 | +13 |
-| INDSWFTLAB | 38 | 41 | +3 | improved | -3 | +19 | -10 | +14 |
-| IPL | 38 | 50 | +12 | improved | +7 | +0 | +18 | +52 |
-| AARTIDRUGS | 37 | 41 | +4 | improved | +8 | +0 | -10 | +31 |
-| NACLIND | 37 | 38 | +1 | held steady | -8 | +0 | +0 | +47 |
-| BROOKS | 36 | 34 | -2 | held steady | +0 | +0 | +0 | -20 |
-| EXCELINDUS | 36 | 46 | +10 | improved | +3 | +16 | +12 | +14 |
-| MEDICAMEQ | 36 | 46 | +10 | improved | +8 | +9 | +0 | +42 |
-| RALLIS | 36 | 38 | +2 | held steady | +5 | +0 | -2 | -4 |
-| LXCHEM | 35 | 33 | -2 | held steady | +0 | +0 | -8 | -6 |
-| NEOGEN | 35 | 39 | +4 | improved | +0 | -5 | +32 | -19 |
-| COHANCE | 34 | 43 | +9 | improved | +4 | +0 | +24 | +17 |
-| DCAL | 34 | 51 | +17 | improved | +14 | +3 | +38 | +14 |
-| PUNJABCHEM | 34 | 41 | +7 | improved | +4 | +0 | +12 | +31 |
-| SHIVALIK | 34 | 40 | +6 | improved | +13 | +3 | +0 | -5 |
-| 540694 | 33 | 39 | +6 | improved | — | +0 | +0 | +33 |
-| HIKAL | 33 | 36 | +3 | improved | -1 | +11 | +2 | +0 |
-| INDOCO | 33 | 56 | +23 | improved | +2 | +31 | +48 | +28 |
-| UNICHEMLAB | 33 | 40 | +7 | improved | +11 | +6 | +0 | +5 |
-| 532039 | 32 | 33 | +1 | held steady | +0 | +6 | +0 | +0 |
-| BAFNAPH | 32 | 36 | +4 | improved | +0 | +9 | +0 | +8 |
-| NECLIFE | 32 | 32 | +0 | held steady | — | +0 | +0 | +0 |
-| ASTEC | 30 | 36 | +6 | improved | +6 | +0 | +0 | +33 |
-| VIVIMEDLAB | 30 | 28 | -2 | held steady | +0 | +0 | +0 | -19 |
-| KOPRAN | 28 | 32 | +4 | improved | +0 | +0 | +16 | +2 |
-| CHEMPLASTS | 27 | 31 | +4 | improved | +2 | +0 | +12 | +4 |
-| SOLARA | 24 | 34 | +10 | improved | +12 | +11 | +16 | -14 |
+*Two ratings of the same company: **long-term** uses every year of evidence on file; **latest year** uses only the most recent fiscal year and the last four calls. Latest year ABOVE long-term means the business looks stronger now than its long-run record ("stronger now"); below means weaker now.*
 
-*Improved over the last year: COHANCE, DCAL, PUNJABCHEM, ANTHEM, ACCPL, INFLUX, 532039, SOTAC, AARTIPHARM, LAURUSLABS, SHILPAMED, VIYASH, HIKAL, INDSWFTLAB, SENORES, SOLARA, BPLPHARMA, SMSPHARMA, 531569, ACUTAAS, AETHER, BIOCON, GLAND, GODREJAGRO, NAVINFLUOR, PPLPHARMA, SYNGENE, KOPRAN, SAKAR, SYMBIOTEC, BAJAJHCARE, JUBLINGREA, DIVISLAB, GUFICBIO, CHEMPLASTS, SUPRIYA, NEOGEN, CONCORDBIO, AUROPHARMA, LUPIN, TIINDIA, KPL, LINCOLN, RALLIS, INDOCO, GLENMARK, IPCALAB, SHIVALIK, MEDICAMEQ, ASTEC, BAFNAPH, EXCELINDUS, BHAGCHEM, UNICHEMLAB, SUMICHEM, 540694, ADVENZYMES, VENUSREM, IPL, MAKERSL, AMANTA, AARTIDRUGS, FERMENTA, NACLIND, 540686, PAUSHAKLTD, 530697, 537536, ATUL, TRANSPEK. Declined: ONESOURCE, INNOVACAP, WINDLAS, NEULANDLAB, SAILIFE, ANURAS, AKUMS, PIIND, BLUEJET, FREDUN, ERIS, SGRL, MOREPENLAB, SAIPARENT, ALKEM, BETA, DRREDDY, GRANULES, ALIVUS, ZYDUSLIFE, 533315, TORNTPHARM, SRF, BROOKS, CIPLA, EMCURE, GUJTHEM, COROMANDEL, VIVIMEDLAB, RPGLIFE, KREBSBIO, MANGALAM, LXCHEM, WOCKPHARMA. The last four columns are each pillar's move in points.*
+| Company | Long-term rating | Latest-year rating | Latest minus long-term | Latest year vs long-term | Quality | Fit | Safety | Index |
+|---|---:|---:|---:|---|---:|---:|---:|---:|
+| 533315 | 83 | 72 | -11 | weaker now | — | — | +0 | -38 |
+| ZYDUSLIFE | 78 | 67 | -11 | weaker now | -5 | -32 | +4 | -9 |
+| IPCALAB | 76 | 80 | +4 | stronger now | +2 | +0 | +10 | +2 |
+| TORNTPHARM | 75 | 74 | -1 | in line | +5 | +0 | -20 | +15 |
+| EMCURE | 74 | 72 | -2 | in line | +4 | -15 | -10 | +24 |
+| BETA | 72 | 54 | -18 | weaker now | -8 | -14 | -32 | -39 |
+| CIPLA | 72 | 68 | -4 | weaker now | +2 | -16 | +0 | -8 |
+| WINDLAS | 72 | 67 | -5 | weaker now | -4 | -8 | +4 | -24 |
+| ERIS | 71 | 69 | -2 | in line | +1 | +0 | -4 | -10 |
+| ALKEM | 70 | 68 | -2 | in line | +1 | -3 | -6 | +2 |
+| RPGLIFE | 70 | 64 | -6 | weaker now | -2 | +0 | -4 | -37 |
+| COROMANDEL | 69 | 59 | -10 | weaker now | -4 | -16 | -12 | -10 |
+| GRANULES | 69 | 65 | -4 | weaker now | +3 | -12 | -16 | +13 |
+| ACUTAAS | 68 | 69 | +1 | in line | -4 | +3 | +8 | +0 |
+| NEULANDLAB | 68 | 67 | -1 | in line | +0 | +3 | +0 | -19 |
+| NAVINFLUOR | 67 | 69 | +2 | in line | -7 | +8 | +6 | +10 |
+| SAILIFE | 67 | 65 | -2 | in line | +1 | -9 | +0 | +0 |
+| SENORES | 65 | 66 | +1 | in line | +2 | +3 | +0 | +0 |
+| WOCKPHARMA | 65 | 56 | -9 | weaker now | -8 | -12 | -20 | +15 |
+| SUMICHEM | 64 | 67 | +3 | stronger now | +2 | -15 | +22 | +16 |
+| ALIVUS | 63 | 57 | -6 | weaker now | -1 | -5 | -16 | +0 |
+| FREDUN | 63 | 56 | -7 | weaker now | -5 | -15 | -4 | +0 |
+| AKUMS | 62 | 57 | -5 | weaker now | +1 | +0 | -12 | -28 |
+| AMANTA | 62 | 64 | +2 | in line | -3 | +1 | +6 | +19 |
+| ANTHEM | 62 | 63 | +1 | in line | -1 | -2 | +0 | +13 |
+| GUFICBIO | 61 | 70 | +9 | stronger now | -1 | +38 | +12 | -29 |
+| DSFCL | 60 | 60 | +0 | in line | +0 | — | +0 | +0 |
+| GLENMARK | 60 | 72 | +12 | stronger now | -4 | +14 | +32 | +23 |
+| SUPRIYA | 60 | 63 | +3 | stronger now | +4 | +0 | +6 | +4 |
+| PIIND | 59 | 56 | -3 | weaker now | +3 | +7 | -20 | -16 |
+| SYMBIOTEC | 59 | 70 | +11 | stronger now | +3 | +18 | +18 | +8 |
+| VIYASH | 59 | 60 | +1 | in line | -6 | +8 | +0 | +12 |
+| 544409 | 58 | 58 | +0 | in line | +0 | — | +0 | +0 |
+| AETHER | 58 | 64 | +6 | stronger now | +6 | +8 | +6 | +7 |
+| LAURUSLABS | 58 | 73 | +15 | stronger now | +1 | +10 | +38 | +32 |
+| LINCOLN | 58 | 64 | +6 | stronger now | +6 | +11 | +0 | +4 |
+| ATUL | 57 | 66 | +9 | stronger now | +8 | +6 | +0 | +34 |
+| GODREJAGRO | 57 | 61 | +4 | stronger now | +3 | +18 | -10 | +3 |
+| SAIPARENT | 57 | 53 | -4 | weaker now | -2 | — | +4 | -31 |
+| SHILPAMED | 57 | 61 | +4 | stronger now | +2 | -5 | +6 | +39 |
+| ACCPL | 56 | 59 | +3 | stronger now | -3 | — | +16 | +0 |
+| INNOVACAP | 55 | 54 | -1 | in line | +1 | -8 | +10 | -24 |
+| PAUSHAKLTD | 55 | 61 | +6 | stronger now | +13 | +3 | +0 | +0 |
+| 537536 | 54 | 56 | +2 | in line | +0 | +6 | +0 | +3 |
+| CONCORDBIO | 54 | 58 | +4 | stronger now | -3 | +8 | +16 | -4 |
+| LUPIN | 54 | 68 | +14 | stronger now | +6 | +15 | +26 | +17 |
+| ONESOURCE | 54 | 51 | -3 | weaker now | -5 | +23 | -12 | -37 |
+| SAKAR | 54 | 59 | +5 | stronger now | +5 | -5 | +16 | +6 |
+| GUJTHEM | 53 | 44 | -9 | weaker now | -2 | -15 | -20 | +0 |
+| JUBLPHARMA | 53 | 53 | +0 | in line | +0 | -4 | +2 | +3 |
+| VENUSREM | 53 | 57 | +4 | stronger now | +0 | +6 | +0 | +17 |
+| 531569 | 52 | 57 | +5 | stronger now | +0 | — | +36 | -41 |
+| BLUEJET | 52 | 48 | -4 | weaker now | +1 | -15 | -4 | +0 |
+| KPL | 51 | 56 | +5 | stronger now | +2 | +3 | +16 | +0 |
+| ANURAS | 50 | 45 | -5 | weaker now | -3 | -16 | -6 | +20 |
+| DIVISLAB | 50 | 59 | +9 | stronger now | +5 | -5 | +32 | +12 |
+| IOLCP | 50 | 50 | +0 | in line | -1 | +0 | -10 | +27 |
+| JUBLINGREA | 50 | 54 | +4 | stronger now | +12 | +3 | +0 | -16 |
+| SRF | 50 | 40 | -10 | weaker now | -9 | +0 | -36 | +15 |
+| BPLPHARMA | 49 | 62 | +13 | stronger now | -1 | -7 | +42 | +60 |
+| DRREDDY | 49 | 45 | -4 | weaker now | -5 | +0 | -10 | +6 |
+| MAKERSL | 49 | 50 | +1 | in line | +5 | +6 | +0 | -20 |
+| PPLPHARMA | 49 | 59 | +10 | stronger now | +2 | +39 | +10 | -33 |
+| SOTAC | 49 | 52 | +3 | stronger now | +15 | +0 | +0 | -29 |
+| SYNGENE | 49 | 52 | +3 | stronger now | +4 | +5 | -4 | +3 |
+| SMSPHARMA | 47 | 61 | +14 | stronger now | +2 | +7 | +36 | +31 |
+| FERMENTA | 46 | 47 | +1 | in line | +6 | +3 | +0 | -25 |
+| ADVENZYMES | 45 | 58 | +13 | stronger now | +6 | +6 | +20 | +41 |
+| BIOCON | 45 | 47 | +2 | in line | +11 | -8 | +6 | -11 |
+| GLAND | 45 | 59 | +14 | stronger now | +12 | +3 | +22 | +36 |
+| INFLUX | 45 | 50 | +5 | stronger now | +1 | +0 | +20 | — |
+| MANGALAM | 45 | 41 | -4 | weaker now | -7 | — | +0 | +0 |
+| 530697 | 44 | 45 | +1 | in line | +0 | +0 | +8 | -12 |
+| BAJAJHCARE | 44 | 52 | +8 | stronger now | +2 | +8 | +22 | +7 |
+| SGRL | 44 | 42 | -2 | in line | +3 | +3 | -12 | -13 |
+| 524790 | 43 | 43 | +0 | in line | +0 | +0 | +0 | +6 |
+| AARTIPHARM | 43 | 46 | +3 | stronger now | -3 | +0 | +16 | +0 |
+| AARTIIND | 42 | 42 | +0 | in line | -1 | +0 | -16 | +44 |
+| AUROPHARMA | 42 | 49 | +7 | stronger now | +6 | +3 | +12 | +8 |
+| BHAGCHEM | 42 | 45 | +3 | stronger now | +0 | +0 | +0 | +30 |
+| KREBSBIO | 42 | 41 | -1 | in line | +6 | +3 | +0 | -40 |
+| 540686 | 41 | 47 | +6 | stronger now | +6 | +9 | +0 | +8 |
+| MOREPENLAB | 41 | 39 | -2 | in line | +1 | +15 | -14 | -29 |
+| TIINDIA | 39 | 45 | +6 | stronger now | -2 | +15 | +10 | +0 |
+| TRANSPEK | 39 | 42 | +3 | stronger now | +3 | +16 | -16 | +13 |
+| INDSWFTLAB | 38 | 41 | +3 | stronger now | -3 | +19 | -10 | +14 |
+| IPL | 38 | 50 | +12 | stronger now | +7 | +0 | +18 | +52 |
+| AARTIDRUGS | 37 | 41 | +4 | stronger now | +8 | +0 | -10 | +31 |
+| NACLIND | 37 | 38 | +1 | in line | -8 | +0 | +0 | +47 |
+| BROOKS | 36 | 34 | -2 | in line | +0 | +0 | +0 | -20 |
+| EXCELINDUS | 36 | 46 | +10 | stronger now | +3 | +16 | +12 | +14 |
+| MEDICAMEQ | 36 | 46 | +10 | stronger now | +8 | +9 | +0 | +42 |
+| RALLIS | 36 | 38 | +2 | in line | +5 | +0 | -2 | -4 |
+| LXCHEM | 35 | 33 | -2 | in line | +0 | +0 | -8 | -6 |
+| NEOGEN | 35 | 39 | +4 | stronger now | +0 | -5 | +32 | -19 |
+| COHANCE | 34 | 43 | +9 | stronger now | +4 | +0 | +24 | +17 |
+| DCAL | 34 | 51 | +17 | stronger now | +14 | +3 | +38 | +14 |
+| PUNJABCHEM | 34 | 41 | +7 | stronger now | +4 | +0 | +12 | +31 |
+| SHIVALIK | 34 | 40 | +6 | stronger now | +13 | +3 | +0 | -5 |
+| 540694 | 33 | 39 | +6 | stronger now | — | +0 | +0 | +33 |
+| HIKAL | 33 | 36 | +3 | stronger now | -1 | +11 | +2 | +0 |
+| INDOCO | 33 | 56 | +23 | stronger now | +2 | +31 | +48 | +28 |
+| UNICHEMLAB | 33 | 40 | +7 | stronger now | +11 | +6 | +0 | +5 |
+| 532039 | 32 | 33 | +1 | in line | +0 | +6 | +0 | +0 |
+| BAFNAPH | 32 | 36 | +4 | stronger now | +0 | +9 | +0 | +8 |
+| NECLIFE | 32 | 32 | +0 | in line | — | +0 | +0 | +0 |
+| ASTEC | 30 | 36 | +6 | stronger now | +6 | +0 | +0 | +33 |
+| VIVIMEDLAB | 30 | 28 | -2 | in line | +0 | +0 | +0 | -19 |
+| KOPRAN | 28 | 32 | +4 | stronger now | +0 | +0 | +16 | +2 |
+| CHEMPLASTS | 27 | 31 | +4 | stronger now | +2 | +0 | +12 | +4 |
+| SOLARA | 24 | 34 | +10 | stronger now | +12 | +11 | +16 | -14 |
+
+*Stronger now than their long-term record: COHANCE, DCAL, PUNJABCHEM, ANTHEM, ACCPL, INFLUX, 532039, SOTAC, AARTIPHARM, LAURUSLABS, SHILPAMED, VIYASH, HIKAL, INDSWFTLAB, SENORES, SOLARA, BPLPHARMA, SMSPHARMA, 531569, ACUTAAS, AETHER, BIOCON, GLAND, GODREJAGRO, NAVINFLUOR, PPLPHARMA, SYNGENE, KOPRAN, SAKAR, SYMBIOTEC, BAJAJHCARE, JUBLINGREA, DIVISLAB, GUFICBIO, CHEMPLASTS, SUPRIYA, NEOGEN, CONCORDBIO, AUROPHARMA, LUPIN, TIINDIA, KPL, LINCOLN, RALLIS, INDOCO, GLENMARK, IPCALAB, SHIVALIK, MEDICAMEQ, ASTEC, BAFNAPH, EXCELINDUS, BHAGCHEM, UNICHEMLAB, SUMICHEM, 540694, ADVENZYMES, VENUSREM, IPL, MAKERSL, AMANTA, AARTIDRUGS, FERMENTA, NACLIND, 540686, PAUSHAKLTD, 530697, 537536, ATUL, TRANSPEK. Weaker now: ONESOURCE, INNOVACAP, WINDLAS, NEULANDLAB, SAILIFE, ANURAS, AKUMS, PIIND, BLUEJET, FREDUN, ERIS, SGRL, MOREPENLAB, SAIPARENT, ALKEM, BETA, DRREDDY, GRANULES, ALIVUS, ZYDUSLIFE, 533315, TORNTPHARM, SRF, BROOKS, CIPLA, EMCURE, GUJTHEM, COROMANDEL, VIVIMEDLAB, RPGLIFE, KREBSBIO, MANGALAM, LXCHEM, WOCKPHARMA. The last four columns are each pillar's latest-year points minus its long-term points.*
 
 ### 3.3 The numbers
 
@@ -1841,7 +1845,7 @@
 
 ### 3.7 Against the Nifty 50 (StockToIndexPriceEarningsRatio)
 
-| Company | Long view | Last year | Price ÷ index, 5y | PAT ÷ index, 5y | Op. profit ÷ index, 5y | PAT ÷ index, 1y | Op. profit ÷ index, 1y |
+| Company | Long-term view | Latest-year view | Price ÷ index, 5y | PAT ÷ index, 5y | Op. profit ÷ index, 5y | PAT ÷ index, 1y | Op. profit ÷ index, 1y |
 |---|---|---|---:|---:|---:|---:|---:|
 | 533315 | MOVED WITH the index | LAGGED the index badly | +630% | — | — | -406% | -648% |
 | ZYDUSLIFE | GAINED on the index | GAINED on the index | +20% | -14% | +27% | -4% | +18% |

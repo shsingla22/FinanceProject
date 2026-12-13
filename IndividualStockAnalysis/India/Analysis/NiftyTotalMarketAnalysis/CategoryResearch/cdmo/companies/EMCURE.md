@@ -64,14 +64,14 @@ Alongside its own formulations and APIs, Emcure describes a presence in Contract
 
 Long-term view: Strong (74/100). Last one year: Strong (72/100). The last year looks in line with the long-term picture (-2 points) — the company has held steady in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 68 | 72 | +4 |
 | Multibagger fit | 86 | 71 | -15 |
 | Risk safety | 74 | 64 | -10 |
 | Relative to the index | 68 | 92 | +24 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.6 (Good) | +0.6 (Good) | +0.0 |
 | Return on Capital | +0.3 (Neutral) | +0.7 (Good) | +0.3 |

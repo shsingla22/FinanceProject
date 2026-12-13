@@ -68,14 +68,14 @@ Symbiotec sells fermentation-based contract development and manufacturing servic
 
 Long-term view: Decent (59/100). Last one year: Strong (70/100). The last year looks STRONGER than the long-term picture (+11 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 68 | 71 | +3 |
 | Multibagger fit | 41 | 59 | +18 |
 | Risk safety | 66 | 84 | +18 |
 | Relative to the index | 54 | 62 | +8 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.3 (Neutral) | +0.3 (Neutral) | +0.0 |
 | Return on Capital | +0.3 (Neutral) | +0.7 (Good) | +0.3 |

@@ -70,14 +70,14 @@ Through its wholly owned subsidiary Lupin Manufacturing Solutions (LMS), Lupin s
 
 Long-term view: Decent (54/100). Last one year: Strong (68/100). The last year looks STRONGER than the long-term picture (+14 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 62 | 68 | +6 |
 | Multibagger fit | 48 | 63 | +15 |
 | Risk safety | 38 | 64 | +26 |
 | Relative to the index | 75 | 92 | +17 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.2 (Neutral) | +0.4 (Neutral) | +0.2 |
 | Return on Capital | +0.7 (Good) | +1.0 (Good) | +0.3 |

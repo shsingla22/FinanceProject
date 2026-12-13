@@ -68,14 +68,14 @@ Gufic manufactures injectables and lyophilised products on contract for other ph
 
 Long-term view: Decent (61/100). Last one year: Strong (70/100). The last year looks STRONGER than the long-term picture (+9 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 71 | 70 | -1 |
 | Multibagger fit | 38 | 76 | +38 |
 | Risk safety | 68 | 80 | +12 |
 | Relative to the index | 62 | 33 | -29 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.5 (Neutral) | +0.6 (Good) | +0.1 |
 | Return on Capital | +0.0 (Neutral) | +0.0 (Neutral) | +0.0 |

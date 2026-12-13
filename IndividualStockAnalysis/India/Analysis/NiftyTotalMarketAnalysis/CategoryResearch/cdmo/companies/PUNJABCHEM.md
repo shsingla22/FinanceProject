@@ -65,14 +65,14 @@ Punjab Chemicals develops and manufactures molecules to order for other companie
 
 Long-term view: Weak (34/100). Last one year: Mixed (41/100). The last year looks STRONGER than the long-term picture (+7 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 52 | 56 | +4 |
 | Multibagger fit | 10 | 10 | +0 |
 | Risk safety | 24 | 36 | +12 |
 | Relative to the index | 44 | 75 | +31 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | -0.3 (Neutral) | +0.3 (Neutral) | +0.7 |
 | Return on Capital | +0.0 (Neutral) | +0.3 (Neutral) | +0.3 |

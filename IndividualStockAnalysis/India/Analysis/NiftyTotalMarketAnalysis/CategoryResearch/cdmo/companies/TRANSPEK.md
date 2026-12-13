@@ -64,14 +64,14 @@ Transpek offers contract manufacturing and job work at its chemical facility for
 
 Long-term view: Mixed (39/100). Last one year: Mixed (42/100). The last year looks STRONGER than the long-term picture (+3 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 61 | 64 | +3 |
 | Multibagger fit | 10 | 26 | +16 |
 | Risk safety | 44 | 28 | -16 |
 | Relative to the index | 12 | 25 | +13 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | -0.4 (Neutral) | +0.2 (Neutral) | +0.6 |
 | Return on Capital | +0.3 (Neutral) | +0.7 (Good) | +0.3 |

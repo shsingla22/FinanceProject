@@ -69,14 +69,14 @@ Kopran does contract development and contract manufacturing of finished dosage f
 
 Long-term view: Weak (28/100). Last one year: Weak (32/100). The last year looks STRONGER than the long-term picture (+4 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 55 | 55 | +0 |
 | Multibagger fit | 0 | 0 | +0 |
 | Risk safety | 24 | 40 | +16 |
 | Relative to the index | 6 | 8 | +2 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.0 (Neutral) | +0.0 (Neutral) | +0.0 |
 | Return on Capital | +0.0 (Neutral) | +0.0 (Neutral) | +0.0 |

@@ -61,13 +61,13 @@ Contract development and manufacturing services — it develops and manufactures
 
 Long-term view: Mixed (45/100). Last one year: Decent (50/100). The last year looks STRONGER than the long-term picture (+5 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 58 | 59 | +1 |
 | Multibagger fit | 8 | 8 | +0 |
 | Risk safety | 64 | 84 | +20 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +1.0 (Good) | +1.0 (Good) | +0.0 |
 | Return on Capital | -0.5 (Neutral) | -0.5 (Neutral) | +0.0 |

@@ -60,14 +60,14 @@ Contract development and manufacturing services — making molecules to customer
 
 Long-term view: Decent (63/100). Last one year: Decent (57/100). The last year looks WEAKER than the long-term picture (-6 points) — the company has declined in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 68 | 67 | -1 |
 | Multibagger fit | 34 | 29 | -5 |
 | Risk safety | 88 | 72 | -16 |
 | Relative to the index | 62 | 62 | +0 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.5 (Neutral) | +0.5 (Neutral) | +0.0 |
 | Return on Capital | +1.0 (Good) | +0.5 (Neutral) | -0.5 |

@@ -62,14 +62,14 @@ Custom synthesis and custom manufacturing of molecules to order for global innov
 
 Long-term view: Decent (50/100). Last one year: Mixed (40/100). The last year looks WEAKER than the long-term picture (-10 points) — the company has declined in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 71 | 62 | -9 |
 | Multibagger fit | 21 | 21 | +0 |
 | Risk safety | 48 | 12 | -36 |
 | Relative to the index | 52 | 67 | +15 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +1.2 (Good) | +0.5 (Neutral) | -0.8 |
 | Return on Capital | +0.3 (Neutral) | +0.3 (Neutral) | +0.0 |

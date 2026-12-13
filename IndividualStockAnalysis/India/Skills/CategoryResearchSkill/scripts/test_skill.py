@@ -928,7 +928,7 @@ def test_the_report_singles_out_the_members_focused_on_a_highlight(tmp_path):
     assert "*Mention it only in passing (1): DDD.*" in sec and "*Never mention it in any stored document (1): EEE.*" in sec
     assert "*Not settled (1): FFF (the model's quotes could not be found).*" in sec
     glance = md[md.index("**Every member, every skill, one line each.**"):md.index("### The read across")]
-    assert "| Company | Place in the category | Peptides | Rating /100 |" in glance
+    assert "| Company | Place in the category | Peptides | Long-term rating /100 |" in glance
     assert "| **BBB** Bbb Ltd. | core segment | core |" in glance and "| **EEE** Eee Ltd. | offering | — |" in glance
     assert "**Peptides: core focus.** Peptide APIs for innovators." in md[md.index("## 4."):md.index("## 5.")]
     assert not JARGON.search(md), JARGON.search(md)
@@ -939,7 +939,7 @@ def test_the_report_singles_out_the_members_focused_on_a_highlight(tmp_path):
 def test_a_category_without_highlights_has_no_highlight_column(tmp_path):
     md = R.render_report(_run(), tmp_path)
     assert "In focus —" not in md
-    assert "| Company | Place in the category | Rating /100 |" in md
+    assert "| Company | Place in the category | Long-term rating /100 |" in md
 
 
 def test_a_highlight_no_member_focuses_on_says_so(tmp_path):
@@ -1156,6 +1156,30 @@ def test_the_report_tables_are_well_formed(tmp_path):
             block = []
 
 
+def test_the_two_ratings_cannot_be_read_backwards(tmp_path):
+    """AAA: long-term 71, latest year 60 — weaker now. BBB: long-term 52,
+    latest year 58 — stronger now. Beside two rating columns the words
+    'improved' and 'declined' were read the other way round."""
+    run = _run()
+    md = R.render_report(run, tmp_path)
+    glance = md[md.index("**Every member, every skill, one line each.**"):md.index("### The read across")]
+    assert "| Long-term rating /100 | Latest-year rating /100 | Latest year vs long-term |" in glance
+    assert "| 71 — Decent | 60 — Strong | weaker now (-11) |" in glance
+    assert "| 52 — Decent | 58 — Strong | stronger now (+6) |" in glance
+    assert "Latest year ABOVE long-term means the business looks stronger now" in glance
+    sec = md[md.index("### 3.2"):md.index("### 3.3")]
+    assert "| AAA | 71 | 60 | -11 | weaker now |" in sec and "| BBB | 52 | 58 | +6 | stronger now |" in sec
+    assert "Stronger now than their long-term record: BBB. Weaker now: AAA." in sec
+    for word in ("| improved |", "| declined |", "Last year"):
+        assert word not in glance and word not in sec, word
+    assert R.now_word({"delta": 1, "direction": "held steady"}) == "in line (+1)" and R.now_word({"delta": None}) == "—"
+    R.write_all(run, {}, tmp_path)
+    rows = {r["symbol"]: r for r in csv.DictReader(open(tmp_path / "_members.csv"))}
+    assert (rows["AAA"]["long_term_rating"], rows["AAA"]["latest_year_rating"], rows["AAA"]["latest_minus_long_term"],
+            rows["AAA"]["latest_year_vs_long_term"]) == ("71", "60", "-11", "weaker now")
+    assert rows["BBB"]["latest_year_vs_long_term"] == "stronger now"
+
+
 def test_rated_members_are_ranked_highest_first(tmp_path):
     md = R.render_report(_run(), tmp_path)
     sec = md[md.index("### 3.1"):md.index("### 3.2")]
@@ -1244,7 +1268,7 @@ def test_write_all_writes_every_file(tmp_path):
                  "companies/AAA.md", "companies/BBB.md"):
         assert (tmp_path / name).exists(), name
     members = list(csv.DictReader(open(tmp_path / "_members.csv")))
-    assert [m["symbol"] for m in members] == ["AAA", "BBB"] and members[0]["rating"] == "71"
+    assert [m["symbol"] for m in members] == ["AAA", "BBB"] and members[0]["long_term_rating"] == "71"
     screen = list(csv.DictReader(open(tmp_path / "_screen.csv")))
     assert {r["symbol"] for r in screen} == {"AAA", "BBB", "EDGE", "BANK", "MENT"}, "every company with a mention, listed or not"
     assert len(list(csv.DictReader(open(tmp_path / "_evidence.csv")))) == 3

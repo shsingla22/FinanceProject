@@ -62,14 +62,14 @@ Amanta does contract manufacturing of sterile/injectable pharmaceutical products
 
 Long-term view: Decent (62/100). Last one year: Decent (64/100). The last year looks in line with the long-term picture (+2 points) — the company has held steady in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 72 | 69 | -3 |
 | Multibagger fit | 33 | 34 | +1 |
 | Risk safety | 82 | 88 | +6 |
 | Relative to the index | 56 | 75 | +19 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.2 (Neutral) | +0.2 (Neutral) | +0.0 |
 | Return on Capital | +0.7 (Good) | +0.7 (Good) | +0.0 |

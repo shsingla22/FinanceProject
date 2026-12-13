@@ -69,14 +69,14 @@ Contract development and manufacturing of drug substances — complex APIs, inte
 
 Long-term view: Strong (68/100). Last one year: Strong (67/100). The last year looks in line with the long-term picture (-1 points) — the company has held steady in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 71 | 71 | +0 |
 | Multibagger fit | 56 | 59 | +3 |
 | Risk safety | 64 | 64 | +0 |
 | Relative to the index | 94 | 75 | -19 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.0 (Neutral) | +0.3 (Neutral) | +0.3 |
 | Return on Capital | +0.7 (Good) | +0.7 (Good) | +0.0 |

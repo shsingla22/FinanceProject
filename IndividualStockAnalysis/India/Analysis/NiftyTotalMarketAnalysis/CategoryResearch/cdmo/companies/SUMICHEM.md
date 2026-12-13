@@ -63,14 +63,14 @@ Custom synthesis / CRAMS manufacture of crop-science molecules and intermediates
 
 Long-term view: Decent (64/100). Last one year: Strong (67/100). The last year looks STRONGER than the long-term picture (+3 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 69 | 71 | +2 |
 | Multibagger fit | 78 | 63 | -15 |
 | Risk safety | 58 | 80 | +22 |
 | Relative to the index | 17 | 33 | +16 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.3 (Neutral) | +0.0 (Neutral) | -0.3 |
 | Return on Capital | +0.3 (Neutral) | +0.7 (Good) | +0.3 |

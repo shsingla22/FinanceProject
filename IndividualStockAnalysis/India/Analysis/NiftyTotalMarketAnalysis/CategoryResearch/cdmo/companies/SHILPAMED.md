@@ -68,14 +68,14 @@ Shilpa provides contract development and manufacturing to other pharma and biote
 
 Long-term view: Decent (57/100). Last one year: Decent (61/100). The last year looks STRONGER than the long-term picture (+4 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 61 | 63 | +2 |
 | Multibagger fit | 41 | 36 | -5 |
 | Risk safety | 66 | 72 | +6 |
 | Relative to the index | 61 | 100 | +39 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.0 (Neutral) | +0.2 (Neutral) | +0.2 |
 | Return on Capital | +0.0 (Neutral) | +0.3 (Neutral) | +0.3 |

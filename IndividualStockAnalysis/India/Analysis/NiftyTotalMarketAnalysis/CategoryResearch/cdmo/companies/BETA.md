@@ -58,14 +58,14 @@ Beta Drugs does contract development and manufacturing of cytotoxic/oncology for
 
 Long-term view: Strong (72/100). Last one year: Decent (54/100). The last year looks WEAKER than the long-term picture (-18 points) — the company has declined in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 74 | 66 | -8 |
 | Multibagger fit | 63 | 49 | -14 |
 | Risk safety | 84 | 52 | -32 |
 | Relative to the index | 64 | 25 | -39 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.5 (Neutral) | +0.3 (Neutral) | -0.2 |
 | Return on Capital | +0.3 (Neutral) | +0.3 (Neutral) | +0.0 |

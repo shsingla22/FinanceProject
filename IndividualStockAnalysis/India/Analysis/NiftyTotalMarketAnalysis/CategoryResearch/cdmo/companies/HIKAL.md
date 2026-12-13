@@ -71,14 +71,14 @@ Hikal sells contract development and manufacturing — process development throu
 
 Long-term view: Weak (33/100). Last one year: Mixed (36/100). The last year looks STRONGER than the long-term picture (+3 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 49 | 48 | -1 |
 | Multibagger fit | 10 | 21 | +11 |
 | Risk safety | 46 | 48 | +2 |
 | Relative to the index | 0 | 0 | +0 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | -0.2 (Neutral) | -0.5 (Neutral) | -0.2 |
 | Return on Capital | +0.3 (Neutral) | +0.3 (Neutral) | +0.0 |

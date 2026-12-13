@@ -66,14 +66,14 @@ Contract development and manufacturing of formulations for other pharmaceutical 
 
 Long-term view: Strong (70/100). Last one year: Decent (64/100). The last year looks WEAKER than the long-term picture (-6 points) — the company has declined in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 72 | 70 | -2 |
 | Multibagger fit | 54 | 54 | +0 |
 | Risk safety | 88 | 84 | -4 |
 | Relative to the index | 62 | 25 | -37 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.8 (Good) | +0.8 (Good) | +0.0 |
 | Return on Capital | +0.0 (Neutral) | +0.0 (Neutral) | +0.0 |

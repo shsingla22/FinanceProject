@@ -69,14 +69,14 @@ Through its listed subsidiary Syngene, Biocon sells contract research, developme
 
 Long-term view: Mixed (45/100). Last one year: Mixed (47/100). The last year looks in line with the long-term picture (+2 points) — the company has held steady in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 47 | 58 | +11 |
 | Multibagger fit | 41 | 33 | -8 |
 | Risk safety | 46 | 52 | +6 |
 | Relative to the index | 44 | 33 | -11 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | -0.2 (Neutral) | +0.2 (Neutral) | +0.4 |
 | Return on Capital | -0.7 (Weak) | -0.3 (Neutral) | +0.3 |

@@ -69,14 +69,14 @@ Contract development and manufacturing (CDMO/CMO) of small-molecule intermediate
 
 Long-term view: Mixed (43/100). Last one year: Mixed (46/100). The last year looks STRONGER than the long-term picture (+3 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 59 | 56 | -3 |
 | Multibagger fit | 27 | 27 | +0 |
 | Risk safety | 48 | 64 | +16 |
 | Relative to the index | 12 | 12 | +0 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.0 (Neutral) | +0.0 (Neutral) | +0.0 |
 | Return on Capital | +0.3 (Neutral) | +0.3 (Neutral) | +0.0 |

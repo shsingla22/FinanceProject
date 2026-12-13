@@ -70,14 +70,14 @@ Bajaj Healthcare sells contract development and manufacturing to other pharma co
 
 Long-term view: Mixed (44/100). Last one year: Decent (52/100). The last year looks STRONGER than the long-term picture (+8 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 59 | 61 | +2 |
 | Multibagger fit | 18 | 26 | +8 |
 | Risk safety | 58 | 80 | +22 |
 | Relative to the index | 18 | 25 | +7 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.0 (Neutral) | +0.2 (Neutral) | +0.2 |
 | Return on Capital | +0.0 (Neutral) | +0.3 (Neutral) | +0.3 |

@@ -65,14 +65,14 @@ Chemplast Sanmar runs a Custom Manufacturing Chemicals Division (CMCD/CMC) that 
 
 Long-term view: Weak (27/100). Last one year: Weak (31/100). The last year looks STRONGER than the long-term picture (+4 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 49 | 51 | +2 |
 | Multibagger fit | 10 | 10 | +0 |
 | Risk safety | 20 | 32 | +12 |
 | Relative to the index | 4 | 8 | +4 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +1.0 (Good) | +1.0 (Good) | +0.0 |
 | Return on Capital | -1.0 (Weak) | -0.7 (Weak) | +0.3 |

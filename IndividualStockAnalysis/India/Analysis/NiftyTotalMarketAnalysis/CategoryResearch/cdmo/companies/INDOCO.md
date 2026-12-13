@@ -63,14 +63,14 @@ Indoco sells contract research and manufacturing services (CRAMS/CMO) to other p
 
 Long-term view: Weak (33/100). Last one year: Decent (56/100). The last year looks STRONGER than the long-term picture (+23 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 53 | 55 | +2 |
 | Multibagger fit | 10 | 41 | +31 |
 | Risk safety | 32 | 80 | +48 |
 | Relative to the index | 14 | 42 | +28 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | -0.2 (Neutral) | -0.2 (Neutral) | +0.0 |
 | Return on Capital | +0.0 (Neutral) | +0.0 (Neutral) | +0.0 |

@@ -67,14 +67,14 @@ Sakar Healthcare provides contract development and manufacturing (CDMO/CMO) serv
 
 Long-term view: Decent (54/100). Last one year: Decent (59/100). The last year looks STRONGER than the long-term picture (+5 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 59 | 64 | +5 |
 | Multibagger fit | 34 | 29 | -5 |
 | Risk safety | 52 | 68 | +16 |
 | Relative to the index | 94 | 100 | +6 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.5 (Neutral) | +0.5 (Neutral) | +0.0 |
 | Return on Capital | +0.3 (Neutral) | +0.3 (Neutral) | +0.0 |

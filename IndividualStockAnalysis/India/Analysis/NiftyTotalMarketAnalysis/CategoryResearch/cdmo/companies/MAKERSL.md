@@ -60,14 +60,14 @@ Makers Laboratories provides loan licence and contract manufacturing services, i
 
 Long-term view: Mixed (49/100). Last one year: Decent (50/100). The last year looks in line with the long-term picture (+1 points) — the company has held steady in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 43 | 48 | +5 |
 | Multibagger fit | 13 | 19 | +6 |
 | Risk safety | 92 | 92 | +0 |
 | Relative to the index | 70 | 50 | -20 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | -2.0 (Poor) | -2.0 (Poor) | +0.0 |
 | Return on Capital | +0.3 (Neutral) | +0.3 (Neutral) | +0.0 |

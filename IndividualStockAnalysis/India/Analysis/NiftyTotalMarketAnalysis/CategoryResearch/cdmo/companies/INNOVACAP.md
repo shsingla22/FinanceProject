@@ -68,14 +68,14 @@ Innova Captab develops and manufactures finished dosage formulations — tablets
 
 Long-term view: Decent (55/100). Last one year: Decent (54/100). The last year looks in line with the long-term picture (-1 points) — the company has held steady in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 56 | 57 | +1 |
 | Multibagger fit | 26 | 18 | -8 |
 | Risk safety | 78 | 88 | +10 |
 | Relative to the index | 82 | 58 | -24 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.2 (Neutral) | +0.2 (Neutral) | +0.0 |
 | Return on Capital | +0.3 (Neutral) | +0.3 (Neutral) | +0.0 |

@@ -65,14 +65,14 @@ Akums develops and manufactures finished dosage medicines — tablets, capsules,
 
 Long-term view: Decent (62/100). Last one year: Decent (57/100). The last year looks WEAKER than the long-term picture (-5 points) — the company has declined in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 64 | 65 | +1 |
 | Multibagger fit | 48 | 48 | +0 |
 | Risk safety | 72 | 60 | -12 |
 | Relative to the index | 66 | 38 | -28 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.3 (Neutral) | +0.5 (Neutral) | +0.2 |
 | Return on Capital | +0.7 (Good) | +1.0 (Good) | +0.3 |

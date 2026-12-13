@@ -66,14 +66,14 @@ Wockhardt sells contract manufacturing capacity from its own plants to other com
 
 Long-term view: Strong (65/100). Last one year: Decent (56/100). The last year looks WEAKER than the long-term picture (-9 points) — the company has declined in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 70 | 62 | -8 |
 | Multibagger fit | 53 | 41 | -12 |
 | Risk safety | 80 | 60 | -20 |
 | Relative to the index | 47 | 62 | +15 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.2 (Neutral) | -0.2 (Neutral) | -0.4 |
 | Return on Capital | -0.7 (Weak) | -0.7 (Weak) | +0.0 |

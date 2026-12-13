@@ -62,14 +62,14 @@ Custom development and manufacturing of agrochemical/specialty molecules for inn
 
 Long-term view: Strong (69/100). Last one year: Decent (59/100). The last year looks WEAKER than the long-term picture (-10 points) — the company has declined in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 75 | 71 | -4 |
 | Multibagger fit | 67 | 51 | -16 |
 | Risk safety | 64 | 52 | -12 |
 | Relative to the index | 60 | 50 | -10 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +1.6 (Excellent) | +1.4 (Good) | -0.2 |
 | Return on Capital | +0.3 (Neutral) | +0.3 (Neutral) | +0.0 |

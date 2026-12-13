@@ -71,14 +71,14 @@ Dishman Carbogen Amcis sells integrated contract development and manufacturing s
 
 Long-term view: Weak (34/100). Last one year: Decent (51/100). The last year looks STRONGER than the long-term picture (+17 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 44 | 58 | +14 |
 | Multibagger fit | 10 | 13 | +3 |
 | Risk safety | 42 | 80 | +38 |
 | Relative to the index | 44 | 58 | +14 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | -0.7 (Weak) | +0.0 (Neutral) | +0.7 |
 | Return on Capital | -1.0 (Weak) | -0.3 (Neutral) | +0.7 |

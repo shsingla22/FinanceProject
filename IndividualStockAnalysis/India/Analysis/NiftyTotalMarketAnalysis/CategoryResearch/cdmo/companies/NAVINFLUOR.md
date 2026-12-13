@@ -63,14 +63,14 @@ Navin Fluorine sells contract development and manufacturing of drug molecules â€
 
 Long-term view: Strong (67/100). Last one year: Strong (69/100). The last year looks in line with the long-term picture (+2 points) â€” the company has held steady in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 76 | 69 | -7 |
 | Multibagger fit | 56 | 64 | +8 |
 | Risk safety | 54 | 60 | +6 |
 | Relative to the index | 90 | 100 | +10 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +1.2 (Good) | +0.8 (Good) | -0.5 |
 | Return on Capital | +0.7 (Good) | +0.7 (Good) | +0.0 |

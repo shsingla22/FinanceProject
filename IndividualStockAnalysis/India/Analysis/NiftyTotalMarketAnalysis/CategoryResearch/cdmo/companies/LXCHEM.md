@@ -62,14 +62,14 @@ Custom/contract manufacturing of chemical molecules for customers, including flu
 
 Long-term view: Mixed (35/100). Last one year: Weak (33/100). The last year looks in line with the long-term picture (-2 points) — the company has held steady in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 56 | 56 | +0 |
 | Multibagger fit | 10 | 10 | +0 |
 | Risk safety | 40 | 32 | -8 |
 | Relative to the index | 6 | 0 | -6 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.2 (Neutral) | +0.5 (Neutral) | +0.2 |
 | Return on Capital | -0.3 (Neutral) | -0.3 (Neutral) | +0.0 |

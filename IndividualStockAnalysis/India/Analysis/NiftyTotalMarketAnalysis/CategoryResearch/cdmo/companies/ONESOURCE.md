@@ -70,14 +70,14 @@ OneSource Specialty Pharma is a specialty pharmaceutical CDMO that develops and 
 
 Long-term view: Decent (54/100). Last one year: Decent (51/100). The last year looks WEAKER than the long-term picture (-3 points) — the company has declined in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 63 | 58 | -5 |
 | Multibagger fit | 41 | 64 | +23 |
 | Risk safety | 56 | 44 | -12 |
 | Relative to the index | 45 | 8 | -37 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.0 (Neutral) | +0.2 (Neutral) | +0.2 |
 | Return on Capital | -1.3 (Weak) | -1.3 (Weak) | +0.0 |

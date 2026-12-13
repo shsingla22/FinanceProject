@@ -60,14 +60,14 @@ Contract development and manufacturing services to other pharmaceutical companie
 
 Long-term view: Mixed (36/100). Last one year: Mixed (46/100). The last year looks STRONGER than the long-term picture (+10 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 47 | 55 | +8 |
 | Multibagger fit | 0 | 9 | +9 |
 | Risk safety | 64 | 64 | +0 |
 | Relative to the index | 25 | 67 | +42 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | -2.0 (Poor) | -2.0 (Poor) | +0.0 |
 | Return on Capital | -0.7 (Weak) | -0.3 (Neutral) | +0.3 |

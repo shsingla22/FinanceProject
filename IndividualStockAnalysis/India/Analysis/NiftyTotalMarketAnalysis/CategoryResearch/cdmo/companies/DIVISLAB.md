@@ -70,14 +70,14 @@ Divi's develops and manufactures molecules under contract (custom synthesis / CD
 
 Long-term view: Decent (50/100). Last one year: Decent (59/100). The last year looks STRONGER than the long-term picture (+9 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 62 | 67 | +5 |
 | Multibagger fit | 41 | 36 | -5 |
 | Risk safety | 42 | 74 | +32 |
 | Relative to the index | 46 | 58 | +12 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.0 (Neutral) | +0.2 (Neutral) | +0.2 |
 | Return on Capital | +0.7 (Good) | +1.0 (Good) | +0.3 |

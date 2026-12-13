@@ -68,14 +68,14 @@ Concord Biotech sells contract development and manufacturing services to other p
 
 Long-term view: Decent (54/100). Last one year: Decent (58/100). The last year looks STRONGER than the long-term picture (+4 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 64 | 61 | -3 |
 | Multibagger fit | 56 | 64 | +8 |
 | Risk safety | 56 | 72 | +16 |
 | Relative to the index | 4 | 0 | -4 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | -0.2 (Neutral) | +0.0 (Neutral) | +0.2 |
 | Return on Capital | +0.0 (Neutral) | +0.0 (Neutral) | +0.0 |

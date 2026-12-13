@@ -64,14 +64,14 @@ Custom synthesis and contract manufacturing (described by management as its CSM/
 
 Long-term view: Mixed (35/100). Last one year: Mixed (39/100). The last year looks STRONGER than the long-term picture (+4 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 55 | 55 | +0 |
 | Multibagger fit | 26 | 21 | -5 |
 | Risk safety | 8 | 40 | +32 |
 | Relative to the index | 44 | 25 | -19 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.0 (Neutral) | -0.2 (Neutral) | -0.2 |
 | Return on Capital | -0.7 (Weak) | -0.7 (Weak) | +0.0 |

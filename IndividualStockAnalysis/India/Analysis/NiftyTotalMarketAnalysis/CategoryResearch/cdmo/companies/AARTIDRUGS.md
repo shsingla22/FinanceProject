@@ -68,14 +68,14 @@ Aarti Drugs does some contract manufacturing for other companies — a domestic 
 
 Long-term view: Mixed (37/100). Last one year: Mixed (41/100). The last year looks STRONGER than the long-term picture (+4 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 43 | 51 | +8 |
 | Multibagger fit | 25 | 25 | +0 |
 | Risk safety | 48 | 38 | -10 |
 | Relative to the index | 19 | 50 | +31 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | -0.7 (Weak) | -0.3 (Neutral) | +0.3 |
 | Return on Capital | +0.0 (Neutral) | +0.3 (Neutral) | +0.3 |

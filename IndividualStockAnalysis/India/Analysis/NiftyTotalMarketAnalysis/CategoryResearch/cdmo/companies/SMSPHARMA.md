@@ -70,14 +70,14 @@ Alongside its own generic API portfolio, SMS Pharma sells contract research and 
 
 Long-term view: Mixed (47/100). Last one year: Decent (61/100). The last year looks STRONGER than the long-term picture (+14 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 62 | 64 | +2 |
 | Multibagger fit | 26 | 33 | +7 |
 | Risk safety | 40 | 76 | +36 |
 | Relative to the index | 61 | 92 | +31 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.2 (Neutral) | +0.2 (Neutral) | +0.0 |
 | Return on Capital | +0.0 (Neutral) | +0.3 (Neutral) | +0.3 |

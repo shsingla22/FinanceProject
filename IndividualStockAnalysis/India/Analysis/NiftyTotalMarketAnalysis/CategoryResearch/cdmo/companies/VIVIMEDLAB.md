@@ -62,14 +62,14 @@ Alongside its own export and domestic formulations, Vivimed provides contract ma
 
 Long-term view: Weak (30/100). Last one year: Weak (28/100). The last year looks in line with the long-term picture (-2 points) — the company has held steady in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 20 | 20 | +0 |
 | Multibagger fit | 10 | 10 | +0 |
 | Risk safety | 68 | 68 | +0 |
 | Relative to the index | 36 | 17 | -19 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.0 (Neutral) | +0.0 (Neutral) | +0.0 |
 | Return on Capital | -1.7 (Poor) | -1.7 (Poor) | +0.0 |

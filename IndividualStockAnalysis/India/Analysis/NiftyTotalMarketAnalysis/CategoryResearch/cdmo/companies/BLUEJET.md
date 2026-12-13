@@ -68,14 +68,14 @@ Blue Jet develops and manufactures pharmaceutical intermediates and active ingre
 
 Long-term view: Decent (52/100). Last one year: Mixed (48/100). The last year looks WEAKER than the long-term picture (-4 points) — the company has declined in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 70 | 71 | +1 |
 | Multibagger fit | 26 | 11 | -15 |
 | Risk safety | 68 | 64 | -4 |
 | Relative to the index | 17 | 17 | +0 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.0 (Neutral) | +0.0 (Neutral) | +0.0 |
 | Return on Capital | +1.3 (Good) | +1.3 (Good) | +0.0 |

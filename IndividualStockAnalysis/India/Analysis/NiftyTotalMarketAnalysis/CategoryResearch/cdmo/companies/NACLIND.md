@@ -58,14 +58,14 @@ Custom development and manufacturing relationships for crop-protection innovator
 
 Long-term view: Mixed (37/100). Last one year: Mixed (38/100). The last year looks in line with the long-term picture (+1 points) — the company has held steady in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 44 | 36 | -8 |
 | Multibagger fit | 0 | 0 | +0 |
 | Risk safety | 72 | 72 | +0 |
 | Relative to the index | 28 | 75 | +47 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | -1.0 (Weak) | -1.0 (Weak) | +0.0 |
 | Return on Capital | -0.3 (Neutral) | -0.7 (Weak) | -0.3 |

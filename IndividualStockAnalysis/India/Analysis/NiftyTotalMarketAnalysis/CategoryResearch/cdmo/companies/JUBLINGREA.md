@@ -62,14 +62,14 @@ Custom development and manufacturing of intermediates and specialty molecules ma
 
 Long-term view: Decent (50/100). Last one year: Decent (54/100). The last year looks STRONGER than the long-term picture (+4 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 57 | 69 | +12 |
 | Multibagger fit | 33 | 36 | +3 |
 | Risk safety | 56 | 56 | +0 |
 | Relative to the index | 58 | 42 | -16 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.6 (Good) | +1.2 (Good) | +0.6 |
 | Return on Capital | +0.0 (Neutral) | +0.3 (Neutral) | +0.3 |

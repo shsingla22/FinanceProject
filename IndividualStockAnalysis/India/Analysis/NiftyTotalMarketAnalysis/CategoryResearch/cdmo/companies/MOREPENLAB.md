@@ -67,14 +67,14 @@ Morepen sells contract development and manufacturing services — drug substance
 
 Long-term view: Mixed (41/100). Last one year: Mixed (39/100). The last year looks in line with the long-term picture (-2 points) — the company has held steady in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 57 | 58 | +1 |
 | Multibagger fit | 18 | 33 | +15 |
 | Risk safety | 44 | 30 | -14 |
 | Relative to the index | 29 | 0 | -29 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.2 (Neutral) | -0.2 (Neutral) | -0.4 |
 | Return on Capital | -0.7 (Weak) | -0.7 (Weak) | +0.0 |

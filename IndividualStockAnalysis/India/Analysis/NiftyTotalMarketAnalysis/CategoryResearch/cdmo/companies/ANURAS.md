@@ -63,14 +63,14 @@ Anupam Rasayan is a custom synthesis and manufacturing (CSM) company: it makes s
 
 Long-term view: Decent (50/100). Last one year: Mixed (45/100). The last year looks WEAKER than the long-term picture (-5 points) — the company has declined in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 53 | 50 | -3 |
 | Multibagger fit | 29 | 13 | -16 |
 | Risk safety | 58 | 52 | -6 |
 | Relative to the index | 72 | 92 | +20 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | -0.2 (Neutral) | -0.5 (Neutral) | -0.2 |
 | Return on Capital | -0.7 (Weak) | -1.0 (Weak) | -0.3 |

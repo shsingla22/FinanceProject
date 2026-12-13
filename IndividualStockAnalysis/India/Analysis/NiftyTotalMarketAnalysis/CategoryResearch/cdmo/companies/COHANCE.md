@@ -72,14 +72,14 @@ Contract development and manufacturing for other companies' molecules — drug i
 
 Long-term view: Weak (34/100). Last one year: Mixed (43/100). The last year looks STRONGER than the long-term picture (+9 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 47 | 51 | +4 |
 | Multibagger fit | 33 | 33 | +0 |
 | Risk safety | 24 | 48 | +24 |
 | Relative to the index | 8 | 25 | +17 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | -1.2 (Weak) | -0.4 (Neutral) | +0.8 |
 | Return on Capital | -0.3 (Neutral) | -0.3 (Neutral) | +0.0 |

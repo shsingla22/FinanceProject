@@ -68,14 +68,14 @@ Through its subsidiary Enzene Biosciences (and Enzene Inc. in New Jersey), Alkem
 
 Long-term view: Strong (70/100). Last one year: Strong (68/100). The last year looks in line with the long-term picture (-2 points) — the company has held steady in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 66 | 67 | +1 |
 | Multibagger fit | 74 | 71 | -3 |
 | Risk safety | 74 | 68 | -6 |
 | Relative to the index | 65 | 67 | +2 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.0 (Neutral) | +0.2 (Neutral) | +0.2 |
 | Return on Capital | +0.3 (Neutral) | +0.7 (Good) | +0.3 |

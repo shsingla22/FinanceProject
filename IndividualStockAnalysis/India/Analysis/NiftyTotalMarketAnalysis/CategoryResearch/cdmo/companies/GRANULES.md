@@ -66,14 +66,14 @@ Through acquired Senn Chemicals AG / Ascelis Peptides (Switzerland, with an Indi
 
 Long-term view: Strong (69/100). Last one year: Strong (65/100). The last year looks WEAKER than the long-term picture (-4 points) — the company has declined in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 64 | 67 | +3 |
 | Multibagger fit | 71 | 59 | -12 |
 | Risk safety | 80 | 64 | -16 |
 | Relative to the index | 62 | 75 | +13 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.2 (Neutral) | +0.0 (Neutral) | -0.2 |
 | Return on Capital | +0.3 (Neutral) | +0.7 (Good) | +0.3 |

@@ -64,14 +64,14 @@ Aarti sells contract development and manufacturing (CRDMO/CDMO) and custom synth
 
 Long-term view: Mixed (42/100). Last one year: Mixed (42/100). The last year looks in line with the long-term picture (+0 points) — the company has held steady in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 59 | 58 | -1 |
 | Multibagger fit | 25 | 25 | +0 |
 | Risk safety | 40 | 24 | -16 |
 | Relative to the index | 23 | 67 | +44 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.5 (Neutral) | +0.2 (Neutral) | -0.2 |
 | Return on Capital | -0.3 (Neutral) | +0.0 (Neutral) | +0.3 |

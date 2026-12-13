@@ -346,6 +346,20 @@ def _member_groups(run: dict) -> list[tuple[str, list[dict]]]:
 
 
 FOCUS_ORDER = ("core", "significant", "emerging")
+# The ComparisonSkill's words compare the latest-year view WITH the long-term view of the same company.
+# Beside two rating columns "improved" was read the other way round, so the tables say which is stronger.
+NOW_WORDS = {"improved": "stronger now", "declined": "weaker now", "held steady": "in line",
+             "not comparable": "not comparable"}
+LENS_NOTE = ("*Two ratings of the same company: **long-term** uses every year of evidence on file; **latest year** "
+             "uses only the most recent fiscal year and the last four calls. Latest year ABOVE long-term means the "
+             "business looks stronger now than its long-run record (\"stronger now\"); below means weaker now.*")
+
+
+def now_word(f: dict) -> str:
+    """'stronger now (+15)': the latest-year rating against the long-term one."""
+    if f.get("delta") is None:
+        return "—"
+    return f"{NOW_WORDS.get(f.get('direction', ''), f.get('direction', ''))} ({signed(f['delta'])})"
 
 
 def highlight_section(cat: dict, key: str, fs: list[dict], out_dir: Path) -> list[str]:
@@ -382,7 +396,7 @@ def highlight_section(cat: dict, key: str, fs: list[dict], out_dir: Path) -> lis
                              num(f["score"]), short(x.get("what", ""), 300), short(x.get("scale", ""), 220),
                              (f"\"{short(ev.get('quote', ''), 240)}\" — "
                               + (link(src, ev.get("ref", ""), out_dir) if ev.get("ref") else src)) if ev else "—"])
-        L += table(["Company", "Place in the category", f"{title} focus", "Made for", "Rating /100", "What it does",
+        L += table(["Company", "Place in the category", f"{title} focus", "Made for", "Long-term rating /100", "What it does",
                     "Scale, as stated", "In its own words"], body)
     quiet = sorted(f["symbol"] for f, x in rows if x.get("focus") == "none" and x.get("hits"))
     never = sorted(f["symbol"] for f, x in rows if not x.get("hits"))
@@ -496,12 +510,15 @@ def render_report(run: dict, out_dir: Path) -> str:
             x = (f["highlights"].get(key) or {}).get("focus", "")
             return x if x in FOCUS_ORDER else "—"
         L += table(["Company", "Place in the category"] + [m.get("title", k) for k, m in marks.items()]
-                   + ["Rating /100", "Last year /100", "Direction", "Darvas", "Management / ownership", "Restructuring"],
+                   + ["Long-term rating /100", "Latest-year rating /100", "Latest year vs long-term", "Darvas",
+                      "Management / ownership", "Restructuring"],
                    [[f"**{f['symbol']}** {f['company']}", f["tier"]] + [focus_cell(f, k) for k in marks]
                     + [_rating(f), _rating({"score": f["recent_score"], "grade": f["recent_grade"]}),
-                       (f"{f['direction']} ({signed(f['delta'])})" if f["delta"] is not None else "—"),
+                       now_word(f),
                        f["darvas"].get("signal", f["darvas"].get("status", "")), short(f["mgmt"]["summary"], 90),
                        short(f["spin"]["summary"], 80)] for f in fs])
+        A(LENS_NOTE)
+        A("")
         syn = run.get("synthesis") or {}
         A("### The read across the category")
         A("")
@@ -558,7 +575,7 @@ def render_report(run: dict, out_dir: Path) -> str:
         A("*Business quality 40.5% + multibagger fit 27% + risk safety 22.5% + relative to the index 10%; a pillar "
           "that cannot be scored is left out and the rest re-weighted. Highest first.*")
         A("")
-        L += table(["#", "Company", "Rating", "Grade", "Business quality", "Multibagger fit", "Risk safety",
+        L += table(["#", "Company", "Long-term rating", "Grade", "Business quality", "Multibagger fit", "Risk safety",
                     "Relative to index", "Evidence"],
                    [[i, f["symbol"], num(f["score"]), f["grade"] or "—", num(f["quality"]), num(f["fit"]),
                      num(f["safety"]), num(f["index_pts"]),
@@ -573,15 +590,20 @@ def render_report(run: dict, out_dir: Path) -> str:
             A("")
         A("### 3.2 Then against now (ComparisonSkill: full history against the last one year)")
         A("")
-        L += table(["Company", "Long-term", "Last year", "Change", "Direction", "Quality", "Fit", "Safety", "Index"],
-                   [[f["symbol"], num(f["score"]), num(f["recent_score"]), signed(f["delta"]), f["direction"] or "—"]
+        A(LENS_NOTE)
+        A("")
+        L += table(["Company", "Long-term rating", "Latest-year rating", "Latest minus long-term", "Latest year vs long-term",
+                    "Quality", "Fit", "Safety", "Index"],
+                   [[f["symbol"], num(f["score"]), num(f["recent_score"]), signed(f["delta"]),
+                     NOW_WORDS.get(f["direction"], f["direction"]) or "—"]
                     + [signed(next((p.get("delta") for p in f["pillar_moves"] if p.get("pillar") == name), None))
                        for name in ("Business quality", "Multibagger fit", "Risk safety", "Relative to the index")]
                     for f in rated], "lrrrlrrrr")
         up = [f["symbol"] for f in fs if (f["delta"] or 0) > 0]
         down = [f["symbol"] for f in fs if (f["delta"] or 0) < 0]
-        A(f"*Improved over the last year: {', '.join(up) if up else 'none'}. Declined: "
-          f"{', '.join(down) if down else 'none'}. The last four columns are each pillar's move in points.*")
+        A(f"*Stronger now than their long-term record: {', '.join(up) if up else 'none'}. Weaker now: "
+          f"{', '.join(down) if down else 'none'}. The last four columns are each pillar's latest-year points minus "
+          f"its long-term points.*")
         A("")
         A("### 3.3 The numbers")
         A("")
@@ -650,7 +672,7 @@ def render_report(run: dict, out_dir: Path) -> str:
             idx_rows.append([f["symbol"], f["index_verdict"] or "—", f["index_1y_verdict"] or "—",
                              cell("Price ratio", 5), cell("PAT ratio", 5), cell("Operating-profit ratio", 5),
                              cell("PAT ratio", 1), cell("Operating-profit ratio", 1)])
-        L += table(["Company", "Long view", "Last year", "Price ÷ index, 5y", "PAT ÷ index, 5y", "Op. profit ÷ index, 5y",
+        L += table(["Company", "Long-term view", "Latest-year view", "Price ÷ index, 5y", "PAT ÷ index, 5y", "Op. profit ÷ index, 5y",
                     "PAT ÷ index, 1y", "Op. profit ÷ index, 1y"], idx_rows, "lllrrrrr")
         A("*The change in the company-to-index ratio over the window: positive means the company outgrew the "
           "Nifty 50 on that measure. — where the stored history does not reach.*")
@@ -1029,11 +1051,11 @@ def company_block(f: dict, out_dir: Path, brief: bool) -> list[str]:
             A(f"{f['comparison_line']}")
             A("")
             if f["pillar_moves"]:
-                L += table(["Pillar", "Long-term", "Last year", "Change"],
+                L += table(["Pillar", "Long-term", "Latest year", "Latest minus long-term"],
                            [[p.get("pillar", ""), num(p.get("full")), num(p.get("recent")), signed(p.get("delta"))]
                             for p in f["pillar_moves"]], "lrrr")
             if f["areas"]:
-                L += table(["Quality area", "Long-term", "Last year", "Change"],
+                L += table(["Quality area", "Long-term", "Latest year", "Latest minus long-term"],
                            [[a["area"], f"{signed(a.get('full'), 1)} ({a.get('full_word', '')})",
                              f"{signed(a.get('recent'), 1)} ({a.get('recent_word', '')})", signed(a.get("delta"), 1)]
                             for a in f["areas"]], "lllr")
@@ -1171,8 +1193,8 @@ def write_all(run: dict, evidence: dict, out_dir: Path) -> dict:
     with open(out_dir / "_members.csv", "w", newline="") as fh:
         w = csv.writer(fh)
         w.writerow(["symbol", "company", "exchange", "industry", "tier", "basis", "confidence", "what_it_sells", "share_of_business",
-                    "rating", "grade", "business_quality", "multibagger_fit", "risk_safety", "relative_to_index",
-                    "last_year_rating", "change", "direction", "strong_patterns", "likely_patterns", "high_risks",
+                    "long_term_rating", "grade", "business_quality", "multibagger_fit", "risk_safety", "relative_to_index",
+                    "latest_year_rating", "latest_minus_long_term", "latest_year_vs_long_term", "strong_patterns", "likely_patterns", "high_risks",
                     "elevated_risks", "financial_resilience", "vs_index", "darvas_signal", "last_close", "price_as_of",
                     "management_change", "restructuring", "market_cap_cr", "pe"]
                    + [c for k in (run["category"].get("highlights") or {}) for c in (f"focus_{k}", f"focus_{k}_scale")])
@@ -1181,7 +1203,8 @@ def write_all(run: dict, evidence: dict, out_dir: Path) -> dict:
             w.writerow([f["symbol"], f["company"], f["exchange"], f["industry"], f["tier"], f["basis"], f["confidence"],
                         f["what"],
                         f["share"], f["score"], f["grade"], f["quality"], f["fit"], f["safety"], f["index_pts"],
-                        f["recent_score"], f["delta"], f["direction"], "; ".join(f["strong"]), "; ".join(f["likely"]),
+                        f["recent_score"], f["delta"], NOW_WORDS.get(f["direction"], f["direction"]),
+                        "; ".join(f["strong"]), "; ".join(f["likely"]),
                         "; ".join(f["high"]), "; ".join(f["elevated"]), f["fragility"], f["index_verdict"],
                         d.get("signal", d.get("status", "")), d.get("last_close", ""), d.get("as_of", ""),
                         f["mgmt"]["summary"], f["spin"]["summary"], f["mcap_cr"], f["pe"]]

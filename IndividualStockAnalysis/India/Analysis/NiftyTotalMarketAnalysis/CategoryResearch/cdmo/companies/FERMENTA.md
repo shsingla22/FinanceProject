@@ -60,14 +60,14 @@ Within its API & Intermediates line of business, Fermenta offers custom synthesi
 
 Long-term view: Mixed (46/100). Last one year: Mixed (47/100). The last year looks in line with the long-term picture (+1 points) — the company has held steady in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 46 | 52 | +6 |
 | Multibagger fit | 19 | 22 | +3 |
 | Risk safety | 76 | 76 | +0 |
 | Relative to the index | 50 | 25 | -25 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | -2.0 (Poor) | -2.0 (Poor) | +0.0 |
 | Return on Capital | +0.3 (Neutral) | +0.3 (Neutral) | +0.0 |

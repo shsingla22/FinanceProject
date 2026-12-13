@@ -57,14 +57,14 @@ Through its pharmaceutical subsidiary Atul Bioscience Ltd (ABL), the company car
 
 Long-term view: Decent (57/100). Last one year: Strong (66/100). The last year looks STRONGER than the long-term picture (+9 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 64 | 72 | +8 |
 | Multibagger fit | 28 | 34 | +6 |
 | Risk safety | 92 | 92 | +0 |
 | Relative to the index | 33 | 67 | +34 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.0 (Neutral) | +0.0 (Neutral) | +0.0 |
 | Return on Capital | +0.7 (Good) | +1.0 (Good) | +0.3 |

@@ -60,14 +60,14 @@ Contract development and manufacturing (CDMO) plus third-party/loan-licence manu
 
 Long-term view: Mixed (36/100). Last one year: Weak (34/100). The last year looks in line with the long-term picture (-2 points) — the company has held steady in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 31 | 31 | +0 |
 | Multibagger fit | 0 | 0 | +0 |
 | Risk safety | 96 | 96 | +0 |
 | Relative to the index | 20 | 0 | -20 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.0 (Neutral) | +0.0 (Neutral) | +0.0 |
 | Return on Capital | -1.3 (Weak) | -1.3 (Weak) | +0.0 |

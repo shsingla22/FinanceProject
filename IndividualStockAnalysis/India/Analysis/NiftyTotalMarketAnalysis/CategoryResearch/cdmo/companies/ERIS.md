@@ -69,14 +69,14 @@ Through its Swiss Parenterals arm, Eris sells contract development and manufactu
 
 Long-term view: Strong (71/100). Last one year: Strong (69/100). The last year looks in line with the long-term picture (-2 points) — the company has held steady in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 68 | 69 | +1 |
 | Multibagger fit | 82 | 82 | +0 |
 | Risk safety | 60 | 56 | -4 |
 | Relative to the index | 77 | 67 | -10 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.2 (Neutral) | +0.5 (Neutral) | +0.3 |
 | Return on Capital | +0.3 (Neutral) | +0.3 (Neutral) | +0.0 |

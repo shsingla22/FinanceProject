@@ -66,14 +66,14 @@ Biologics contract development and manufacturing services — Zydus acquired Age
 
 Long-term view: Strong (78/100). Last one year: Strong (67/100). The last year looks WEAKER than the long-term picture (-11 points) — the company has declined in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 68 | 63 | -5 |
 | Multibagger fit | 95 | 63 | -32 |
 | Risk safety | 80 | 84 | +4 |
 | Relative to the index | 67 | 58 | -9 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.4 (Neutral) | +0.4 (Neutral) | +0.0 |
 | Return on Capital | +0.3 (Neutral) | +0.3 (Neutral) | +0.0 |

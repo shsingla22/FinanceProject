@@ -69,14 +69,14 @@ Contract development and manufacturing of advanced pharmaceutical intermediates,
 
 Long-term view: Strong (68/100). Last one year: Strong (69/100). The last year looks in line with the long-term picture (+1 points) — the company has held steady in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 73 | 69 | -4 |
 | Multibagger fit | 48 | 51 | +3 |
 | Risk safety | 68 | 76 | +8 |
 | Relative to the index | 100 | 100 | +0 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.8 (Good) | +0.8 (Good) | +0.0 |
 | Return on Capital | +0.7 (Good) | +0.3 (Neutral) | -0.3 |

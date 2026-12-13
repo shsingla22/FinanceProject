@@ -67,14 +67,14 @@ PI develops processes for and manufactures patented molecules to order for globa
 
 Long-term view: Decent (59/100). Last one year: Decent (56/100). The last year looks WEAKER than the long-term picture (-3 points) — the company has declined in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 67 | 70 | +3 |
 | Multibagger fit | 56 | 63 | +7 |
 | Risk safety | 60 | 40 | -20 |
 | Relative to the index | 33 | 17 | -16 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.2 (Neutral) | +0.8 (Good) | +0.6 |
 | Return on Capital | +0.3 (Neutral) | +0.3 (Neutral) | +0.0 |

@@ -58,14 +58,14 @@ Contract manufacturing of chemical products/intermediates for other pharmaceutic
 
 Long-term view: Decent (60/100). Last one year: Decent (60/100). The last year looks in line with the long-term picture (+0 points) — the company has held steady in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 53 | 53 | +0 |
 | Multibagger fit | — | — | — |
 | Risk safety | 100 | 100 | +0 |
 | Relative to the index | 0 | 0 | +0 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.0 (Neutral) | +0.0 (Neutral) | +0.0 |
 | Return on Capital | -0.3 (Neutral) | -0.3 (Neutral) | +0.0 |

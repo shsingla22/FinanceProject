@@ -60,14 +60,14 @@ Venus Remedies manufactures injectable/pharmaceutical formulations on contract f
 
 Long-term view: Decent (53/100). Last one year: Decent (57/100). The last year looks STRONGER than the long-term picture (+4 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 56 | 56 | +0 |
 | Multibagger fit | 13 | 19 | +6 |
 | Risk safety | 84 | 84 | +0 |
 | Relative to the index | 83 | 100 | +17 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.0 (Neutral) | +0.0 (Neutral) | +0.0 |
 | Return on Capital | +0.3 (Neutral) | +0.3 (Neutral) | +0.0 |

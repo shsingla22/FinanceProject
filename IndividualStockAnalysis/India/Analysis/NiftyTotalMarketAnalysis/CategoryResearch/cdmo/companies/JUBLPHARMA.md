@@ -70,14 +70,14 @@ Contract development and manufacturing of sterile injectables — sterile fill-a
 
 Long-term view: Decent (53/100). Last one year: Decent (53/100). The last year looks in line with the long-term picture (+0 points) — the company has held steady in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 70 | 70 | +0 |
 | Multibagger fit | 33 | 29 | -4 |
 | Risk safety | 58 | 60 | +2 |
 | Relative to the index | 30 | 33 | +3 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.2 (Neutral) | +0.5 (Neutral) | +0.2 |
 | Return on Capital | +0.0 (Neutral) | +0.7 (Good) | +0.7 |

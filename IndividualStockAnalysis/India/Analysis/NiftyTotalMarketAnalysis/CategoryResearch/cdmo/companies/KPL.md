@@ -70,14 +70,14 @@ Kwality manufactures and develops pharmaceutical products for other companies un
 
 Long-term view: Decent (51/100). Last one year: Decent (56/100). The last year looks STRONGER than the long-term picture (+5 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 53 | 55 | +2 |
 | Multibagger fit | 26 | 29 | +3 |
 | Risk safety | 56 | 72 | +16 |
 | Relative to the index | 100 | 100 | +0 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.0 (Neutral) | +0.5 (Neutral) | +0.5 |
 | Return on Capital | -0.7 (Weak) | +0.0 (Neutral) | +0.7 |

@@ -63,14 +63,14 @@ Aether sells contract research and manufacturing services (CRAMS) — paid R&D a
 
 Long-term view: Decent (58/100). Last one year: Decent (64/100). The last year looks STRONGER than the long-term picture (+6 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 65 | 71 | +6 |
 | Multibagger fit | 34 | 42 | +8 |
 | Risk safety | 62 | 68 | +6 |
 | Relative to the index | 81 | 88 | +7 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +0.0 (Neutral) | +0.2 (Neutral) | +0.2 |
 | Return on Capital | +0.0 (Neutral) | +0.3 (Neutral) | +0.3 |

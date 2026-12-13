@@ -60,14 +60,14 @@ Contract development and manufacturing services — end-to-end CDMO partnerships
 
 Long-term view: Decent (59/100). Last one year: Decent (60/100). The last year looks in line with the long-term picture (+1 points) — the company has held steady in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 59 | 53 | -6 |
 | Multibagger fit | 26 | 34 | +8 |
 | Risk safety | 84 | 84 | +0 |
 | Relative to the index | 88 | 100 | +12 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | -0.3 (Neutral) | +0.0 (Neutral) | +0.3 |
 | Return on Capital | +0.0 (Neutral) | +0.0 (Neutral) | +0.0 |

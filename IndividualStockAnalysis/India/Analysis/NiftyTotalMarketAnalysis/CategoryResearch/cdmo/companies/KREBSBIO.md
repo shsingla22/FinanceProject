@@ -60,14 +60,14 @@ Loan licence and contract manufacturing services, including conversion of materi
 
 Long-term view: Mixed (42/100). Last one year: Mixed (41/100). The last year looks in line with the long-term picture (-1 points) — the company has held steady in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 36 | 42 | +6 |
 | Multibagger fit | 6 | 9 | +3 |
 | Risk safety | 92 | 92 | +0 |
 | Relative to the index | 48 | 8 | -40 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | +2.0 (Excellent) | +2.0 (Excellent) | +0.0 |
 | Return on Capital | -2.0 (Poor) | -2.0 (Poor) | +0.0 |

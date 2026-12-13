@@ -69,14 +69,14 @@ End-to-end contract development and manufacturing for international pharmaceutic
 
 Long-term view: Decent (57/100). Last one year: Decent (53/100). The last year looks WEAKER than the long-term picture (-4 points) — the company has declined in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 57 | 55 | -2 |
 | Multibagger fit | — | — | — |
 | Risk safety | 52 | 56 | +4 |
 | Relative to the index | 69 | 38 | -31 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | -0.2 (Neutral) | -0.2 (Neutral) | +0.0 |
 | Return on Capital | -0.7 (Weak) | -0.7 (Weak) | +0.0 |

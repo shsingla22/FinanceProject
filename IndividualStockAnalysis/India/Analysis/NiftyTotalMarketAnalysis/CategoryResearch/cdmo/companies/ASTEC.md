@@ -58,14 +58,14 @@ Custom synthesis and contract development/manufacturing of agrochemical active i
 
 Long-term view: Weak (30/100). Last one year: Mixed (36/100). The last year looks STRONGER than the long-term picture (+6 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 22 | 28 | +6 |
 | Multibagger fit | 10 | 10 | +0 |
 | Risk safety | 64 | 64 | +0 |
 | Relative to the index | 42 | 75 | +33 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | -2.0 (Poor) | -2.0 (Poor) | +0.0 |
 | Return on Capital | -1.3 (Weak) | -1.3 (Weak) | +0.0 |

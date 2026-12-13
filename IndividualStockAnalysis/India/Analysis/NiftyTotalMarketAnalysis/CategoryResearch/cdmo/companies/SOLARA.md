@@ -72,14 +72,14 @@ Contract research and manufacturing services (CRAMS/CDMO) — development and ma
 
 Long-term view: Weak (24/100). Last one year: Weak (34/100). The last year looks STRONGER than the long-term picture (+10 points) — the company has improved in the recent period.
 
-| Pillar | Long-term | Last year | Change |
+| Pillar | Long-term | Latest year | Latest minus long-term |
 |---|---:|---:|---:|
 | Business quality | 38 | 50 | +12 |
 | Multibagger fit | 18 | 29 | +11 |
 | Risk safety | 0 | 16 | +16 |
 | Relative to the index | 39 | 25 | -14 |
 
-| Quality area | Long-term | Last year | Change |
+| Quality area | Long-term | Latest year | Latest minus long-term |
 |---|---|---|---:|
 | Capital Allocation | -0.6 (Weak) | -0.4 (Neutral) | +0.2 |
 | Return on Capital | -0.7 (Weak) | +0.0 (Neutral) | +0.7 |
