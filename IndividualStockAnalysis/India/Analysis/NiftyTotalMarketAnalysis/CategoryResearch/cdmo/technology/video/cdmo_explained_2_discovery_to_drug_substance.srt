@@ -1,0 +1,675 @@
+1
+00:00:00,000 --> 00:00:01,491
+Welcome to part two.
+
+2
+00:00:01,491 --> 00:00:09,467
+In part one we saw what a C D M O is, and why the money comes from the few molecules that reach the market.
+
+3
+00:00:09,467 --> 00:00:14,238
+Now we walk through the first three stages of making a medicine.
+
+4
+00:00:14,238 --> 00:00:18,412
+Stage one is discovery, finding a molecule worth making.
+
+5
+00:00:18,412 --> 00:00:25,643
+Stage two is process development and scale up, turning a laboratory recipe into a factory recipe.
+
+6
+00:00:25,643 --> 00:00:32,427
+Stage three is the chemical plant itself, where the active ingredient is made by the tonne.
+
+7
+00:00:32,427 --> 00:00:42,565
+For each stage, we will look at what question it answers, how the work is done, a real example, and which listed Indian companies do it.
+
+8
+00:00:43,865 --> 00:00:45,541
+First, the full map.
+
+9
+00:00:45,541 --> 00:00:47,469
+There are eight layers.
+
+10
+00:00:47,469 --> 00:00:50,318
+The first six follow the medicine.
+
+11
+00:00:50,318 --> 00:00:51,156
+Discovery.
+
+12
+00:00:51,156 --> 00:00:53,922
+Process development and scale up.
+
+13
+00:00:53,922 --> 00:00:59,202
+The small molecule drug substance, which is the chemical plant.
+
+14
+00:00:59,202 --> 00:01:01,716
+Peptides and oligonucleotides.
+
+15
+00:01:01,716 --> 00:01:02,554
+Biologics.
+
+16
+00:01:02,554 --> 00:01:08,589
+And drug product, where the ingredient becomes a tablet or an injection.
+
+17
+00:01:08,589 --> 00:01:11,690
+Two more layers sit over all of them.
+
+18
+00:01:11,690 --> 00:01:15,629
+Quality and regulation, which is the inspector.
+
+19
+00:01:15,629 --> 00:01:20,490
+And contracts, customers and capacity, which is the money.
+
+20
+00:01:20,490 --> 00:01:26,021
+Every company in this sector works in one or more of these layers.
+
+21
+00:01:26,021 --> 00:01:28,619
+Today we cover the first three.
+
+22
+00:01:29,919 --> 00:01:30,680
+Layer one.
+
+23
+00:01:30,680 --> 00:01:31,440
+Discovery.
+
+24
+00:01:31,440 --> 00:01:34,179
+A drug company starts with a target.
+
+25
+00:01:34,179 --> 00:01:38,742
+For example, a protein in the body that helps a cancer grow.
+
+26
+00:01:38,742 --> 00:01:44,751
+The task is to find a chemical that sticks to that protein and switches it off.
+
+27
+00:01:44,751 --> 00:01:47,185
+Nobody can calculate the answer.
+
+28
+00:01:47,185 --> 00:01:54,868
+So chemists make hundreds or thousands of slightly different molecules, and biologists test each one.
+
+29
+00:01:54,868 --> 00:01:58,443
+Think of a locksmith who does not have the key.
+
+30
+00:01:58,443 --> 00:02:04,223
+He cuts a thousand keys, each a little different, and tries them one by one.
+
+31
+00:02:04,223 --> 00:02:11,830
+The few that turn in the lock are then filed and refined, again and again, until one fits perfectly.
+
+32
+00:02:11,830 --> 00:02:14,568
+That one becomes the drug candidate.
+
+33
+00:02:15,868 --> 00:02:17,445
+How is this paid for?
+
+34
+00:02:17,445 --> 00:02:20,676
+Discovery is people work, not factory work.
+
+35
+00:02:20,676 --> 00:02:26,460
+The usual arrangement is called F T E, which stands for full time equivalent.
+
+36
+00:02:26,460 --> 00:02:33,747
+The customer hires a team, say forty chemists, for a year, and pays a fixed amount per scientist.
+
+37
+00:02:33,747 --> 00:02:40,584
+It is like hiring a team of builders by the month, rather than paying for a finished house.
+
+38
+00:02:40,584 --> 00:02:43,664
+The other arrangement is fee for service.
+
+39
+00:02:43,664 --> 00:02:46,819
+A fixed price for a defined piece of work.
+
+40
+00:02:46,819 --> 00:02:55,083
+Before any person can take the candidate, it must also be tested for safety, in the laboratory and in animals.
+
+41
+00:02:55,083 --> 00:02:57,712
+That is called preclinical testing.
+
+42
+00:02:57,712 --> 00:03:06,201
+You will see the words toxicology, and D M P K, which is the study of how the body absorbs and clears a chemical.
+
+43
+00:03:07,501 --> 00:03:09,780
+Discovery earns modest money.
+
+44
+00:03:09,780 --> 00:03:10,802
+So why do it?
+
+45
+00:03:10,802 --> 00:03:13,082
+Because it is the front door.
+
+46
+00:03:13,082 --> 00:03:19,684
+The company that made the very first gram of a molecule knows it better than anyone.
+
+47
+00:03:19,684 --> 00:03:25,894
+It is the natural choice to make the first kilogram, and later the first tonne.
+
+48
+00:03:25,894 --> 00:03:29,431
+That is the logic behind the label C R D M O.
+
+49
+00:03:29,431 --> 00:03:34,147
+Research leads to development, which leads to manufacturing.
+
+50
+00:03:34,147 --> 00:03:37,841
+In India, Syngene is the largest in this layer.
+
+51
+00:03:37,841 --> 00:03:46,016
+Its biggest partner is the American company Bristol Myers Squibb, with a contract that now runs to 2035.
+
+52
+00:03:46,016 --> 00:03:52,697
+Sai Life Sciences earns about thirty five percent of its revenue from discovery work.
+
+53
+00:03:52,697 --> 00:03:56,077
+Anthem Biosciences and Jubilant also do it.
+
+54
+00:03:56,077 --> 00:03:57,020
+One caution.
+
+55
+00:03:57,020 --> 00:04:02,758
+This layer depends on how much money small biotech companies have raised.
+
+56
+00:04:04,058 --> 00:04:04,811
+Layer two.
+
+57
+00:04:04,811 --> 00:04:06,318
+Process development.
+
+58
+00:04:06,318 --> 00:04:11,139
+The discovery chemist's recipe was made for speed, not for cost.
+
+59
+00:04:11,139 --> 00:04:13,173
+It might have twelve steps.
+
+60
+00:04:13,173 --> 00:04:17,994
+It might use a chemical that is too dangerous to handle in bulk.
+
+61
+00:04:17,994 --> 00:04:22,137
+And it might waste ninety five percent of the material.
+
+62
+00:04:22,137 --> 00:04:25,451
+That does not matter when you need one gram.
+
+63
+00:04:25,451 --> 00:04:28,991
+It matters enormously when you need ten tonnes.
+
+64
+00:04:28,991 --> 00:04:33,360
+So a different specialist takes over, the process chemist.
+
+65
+00:04:33,360 --> 00:04:38,784
+Think of the difference between a home cook and a factory food engineer.
+
+66
+00:04:38,784 --> 00:04:40,742
+Both can make the biscuit.
+
+67
+00:04:40,742 --> 00:04:46,693
+But only one can make a million of them a day, identical, at a few rupees each.
+
+68
+00:04:46,693 --> 00:04:51,815
+The process chemist's job is to redesign the recipe for the factory.
+
+69
+00:04:53,115 --> 00:04:55,216
+Why is this work so valuable?
+
+70
+00:04:55,216 --> 00:04:58,113
+Because of a simple piece of arithmetic.
+
+71
+00:04:58,113 --> 00:05:03,618
+A medicine is made in several steps, and at each step some material is lost.
+
+72
+00:05:03,618 --> 00:05:07,312
+The share that survives a step is called the yield.
+
+73
+00:05:07,312 --> 00:05:11,876
+Suppose there are ten steps, and each one keeps eighty percent.
+
+74
+00:05:11,876 --> 00:05:17,380
+After ten steps you have only about eleven percent of what you started with.
+
+75
+00:05:17,380 --> 00:05:20,278
+Now improve each step to ninety percent.
+
+76
+00:05:20,278 --> 00:05:23,972
+After ten steps you have about thirty five percent.
+
+77
+00:05:23,972 --> 00:05:28,028
+Three times as much medicine from the same raw material.
+
+78
+00:05:28,028 --> 00:05:32,157
+And if you can remove two steps altogether, better still.
+
+79
+00:05:32,157 --> 00:05:40,632
+This is how a good process chemist cuts the cost of a medicine, and it is a large part of what a C D M O is paid for.
+
+80
+00:05:41,932 --> 00:05:44,505
+Here is a real and famous example.
+
+81
+00:05:44,505 --> 00:05:48,062
+Sitagliptin is a widely used diabetes medicine.
+
+82
+00:05:48,062 --> 00:05:54,268
+One step in making it needed a rare metal, and hydrogen gas at very high pressure.
+
+83
+00:05:54,268 --> 00:05:59,869
+That is expensive, and it left traces of metal that had to be cleaned out.
+
+84
+00:05:59,869 --> 00:06:04,258
+Scientists designed an enzyme to do the same step instead.
+
+85
+00:06:04,258 --> 00:06:10,691
+An enzyme is a natural catalyst, the kind of thing your own body uses to digest food.
+
+86
+00:06:10,691 --> 00:06:11,524
+The result.
+
+87
+00:06:11,524 --> 00:06:15,535
+The overall yield went up by ten to thirteen percent.
+
+88
+00:06:15,535 --> 00:06:19,925
+The factory's output per day went up by fifty six percent.
+
+89
+00:06:19,925 --> 00:06:22,271
+Waste fell by nineteen percent.
+
+90
+00:06:22,271 --> 00:06:27,569
+And the metal, and the high pressure equipment, were no longer needed.
+
+91
+00:06:27,569 --> 00:06:32,413
+It won an American government award for green chemistry in 2010.
+
+92
+00:06:33,713 --> 00:06:34,868
+Next, scale up.
+
+93
+00:06:34,868 --> 00:06:39,410
+You cannot jump from a glass flask to a giant steel vessel.
+
+94
+00:06:39,410 --> 00:06:40,873
+You climb a ladder.
+
+95
+00:06:40,873 --> 00:06:44,723
+In the laboratory, you make grams in glass flasks.
+
+96
+00:06:44,723 --> 00:06:50,575
+In the kilo lab, you use vessels of ten to fifty litres, and make kilograms.
+
+97
+00:06:50,575 --> 00:06:53,424
+That is enough for a phase one trial.
+
+98
+00:06:53,424 --> 00:06:59,737
+In the pilot plant, the vessels hold a few hundred to a couple of thousand litres.
+
+99
+00:06:59,737 --> 00:07:04,588
+That makes tens or hundreds of kilograms, for the later trials.
+
+100
+00:07:04,588 --> 00:07:11,672
+And in the commercial plant, each vessel holds several thousand litres, and you make tonnes.
+
+101
+00:07:11,672 --> 00:07:16,677
+Indian companies describe the size of their plants in kilolitres.
+
+102
+00:07:16,677 --> 00:07:19,371
+One kilolitre is a thousand litres.
+
+103
+00:07:20,671 --> 00:07:22,290
+Why is scale up hard?
+
+104
+00:07:22,290 --> 00:07:26,454
+Because heat and mixing do not grow in step with size.
+
+105
+00:07:26,454 --> 00:07:27,996
+Think about cooking.
+
+106
+00:07:27,996 --> 00:07:34,163
+A small pan of milk heats evenly, and you can take it off the stove in a second.
+
+107
+00:07:34,163 --> 00:07:38,558
+A giant vat heats unevenly, and cannot be cooled quickly.
+
+108
+00:07:38,558 --> 00:07:46,653
+A chemical reaction that is gentle in a flask can run out of control in a vessel of five thousand litres.
+
+109
+00:07:46,653 --> 00:07:49,891
+So each rung of the ladder must be tested.
+
+110
+00:07:49,891 --> 00:07:53,129
+At the top of the ladder comes validation.
+
+111
+00:07:53,129 --> 00:08:03,768
+The factory makes several full size batches in a row, usually three, to prove to the regulator that it produces the same thing every time.
+
+112
+00:08:03,768 --> 00:08:06,929
+Only after that can the medicine be sold.
+
+113
+00:08:06,929 --> 00:08:12,634
+For a C D M O, validation is the moment just before the big income begins.
+
+114
+00:08:13,934 --> 00:08:14,885
+Layer three.
+
+115
+00:08:14,885 --> 00:08:19,322
+The chemical plant, where the active ingredient is made.
+
+116
+00:08:19,322 --> 00:08:28,118
+Picture rows of large steel vessels, each with a stirrer inside and a jacket around it for heating and cooling.
+
+117
+00:08:28,118 --> 00:08:30,178
+These are called reactors.
+
+118
+00:08:30,178 --> 00:08:33,189
+A batch moves through five operations.
+
+119
+00:08:33,189 --> 00:08:34,615
+One, the reaction.
+
+120
+00:08:34,615 --> 00:08:37,943
+The chemicals are combined in the reactor.
+
+121
+00:08:37,943 --> 00:08:39,290
+Two, the work up.
+
+122
+00:08:39,290 --> 00:08:42,776
+The product is separated from the leftovers.
+
+123
+00:08:42,776 --> 00:08:44,599
+Three, crystallisation.
+
+124
+00:08:44,599 --> 00:08:52,443
+The liquid is cooled until the pure product forms crystals, the way sugar crystals form from syrup.
+
+125
+00:08:52,443 --> 00:08:56,009
+This is the main way the product is purified.
+
+126
+00:08:56,009 --> 00:08:59,178
+Four, filtering and drying the crystals.
+
+127
+00:08:59,178 --> 00:09:01,793
+Five, milling them to a set size.
+
+128
+00:09:01,793 --> 00:09:06,785
+Then the whole sequence is repeated for the next chemical step.
+
+129
+00:09:08,085 --> 00:09:12,885
+Four specialities earn higher prices, because few plants can do them.
+
+130
+00:09:12,885 --> 00:09:14,694
+The first is high potency.
+
+131
+00:09:14,694 --> 00:09:20,955
+Many cancer medicines are so strong that a speck of dust in the air would harm the worker.
+
+132
+00:09:20,955 --> 00:09:26,729
+The trade calls them H P A P I, for highly potent active pharmaceutical ingredient.
+
+133
+00:09:26,729 --> 00:09:37,234
+They are made inside sealed boxes, with the operator working through built in gloves, and the air pressure kept lower inside so that nothing leaks out.
+
+134
+00:09:37,234 --> 00:09:39,529
+Strength is graded in five bands.
+
+135
+00:09:39,529 --> 00:09:45,164
+The higher the band, the more expensive the plant, and the fewer the competitors.
+
+136
+00:09:45,164 --> 00:09:55,113
+This matters for a new kind of cancer medicine we will meet in the next video, which carries one of these very strong chemicals as its warhead.
+
+137
+00:09:56,413 --> 00:09:59,844
+The second speciality is hazardous chemistry.
+
+138
+00:09:59,844 --> 00:10:03,504
+Reactions with hydrogen gas under high pressure.
+
+139
+00:10:03,504 --> 00:10:07,012
+Reactions at seventy eight degrees below zero.
+
+140
+00:10:07,012 --> 00:10:08,918
+Reactions using fluorine.
+
+141
+00:10:08,918 --> 00:10:11,663
+Each needs a specially built vessel.
+
+142
+00:10:11,663 --> 00:10:13,798
+The third is flow chemistry.
+
+143
+00:10:13,798 --> 00:10:20,204
+Instead of one big tank, the chemicals are pumped continuously through narrow tubes.
+
+144
+00:10:20,204 --> 00:10:26,609
+Only a little is reacting at any moment, so a dangerous reaction becomes manageable.
+
+145
+00:10:26,609 --> 00:10:29,430
+Think of a tap, rather than a bucket.
+
+146
+00:10:29,430 --> 00:10:31,489
+The fourth is using nature.
+
+147
+00:10:31,489 --> 00:10:42,241
+Either an enzyme, as in our diabetes example, or fermentation, where microbes in a tank produce the chemical, the way yeast produces alcohol.
+
+148
+00:10:42,241 --> 00:10:50,400
+When a company's presentation lists these, it is telling you why it can charge more than an ordinary plant.
+
+149
+00:10:51,700 --> 00:10:53,456
+Who does this in India?
+
+150
+00:10:53,456 --> 00:10:56,128
+Divi's Laboratories is the largest.
+
+151
+00:10:56,128 --> 00:11:03,229
+More than half its sales now come from making patented ingredients for global drug companies.
+
+152
+00:11:03,229 --> 00:11:08,040
+Laurus Labs grew this business by thirty six percent last year.
+
+153
+00:11:08,040 --> 00:11:14,224
+Sai Life Sciences, Neuland, Cohance, Anthem and Piramal are the other main names.
+
+154
+00:11:14,224 --> 00:11:15,828
+Some are specialists.
+
+155
+00:11:15,828 --> 00:11:20,562
+Blue Jet makes ingredients for the dyes used in medical scans.
+
+156
+00:11:20,562 --> 00:11:23,158
+Concord Biotech uses fermentation.
+
+157
+00:11:23,158 --> 00:11:26,136
+Navin Fluorine does fluorine chemistry.
+
+158
+00:11:26,136 --> 00:11:30,259
+And the same business model exists for farm chemicals.
+
+159
+00:11:30,259 --> 00:11:37,742
+P I Industries makes patented crop protection chemicals for their owners, in exactly the same way.
+
+160
+00:11:39,042 --> 00:11:40,181
+Let us repeat.
+
+161
+00:11:40,181 --> 00:11:41,889
+Layer one, discovery.
+
+162
+00:11:41,889 --> 00:11:45,143
+Many keys are cut to find one that fits.
+
+163
+00:11:45,143 --> 00:11:49,942
+It is paid by the scientist year, and it is the front door.
+
+164
+00:11:49,942 --> 00:11:53,522
+Layer two, process development and scale up.
+
+165
+00:11:53,522 --> 00:11:56,857
+The home recipe becomes a factory recipe.
+
+166
+00:11:56,857 --> 00:12:02,144
+Yield is everything, and you climb a ladder from grams to tonnes.
+
+167
+00:12:02,144 --> 00:12:04,747
+Layer three, the chemical plant.
+
+168
+00:12:04,747 --> 00:12:12,475
+Reactors, crystals and five repeated steps, with better prices for work that few plants can do.
+
+169
+00:12:12,475 --> 00:12:19,715
+In the next video, we look at biologics, at tablets and injections, and at the inspector.

@@ -1,0 +1,711 @@
+1
+00:00:00,000 --> 00:00:01,598
+Welcome to part four.
+
+2
+00:00:01,598 --> 00:00:05,555
+This video and the next are entirely about peptides.
+
+3
+00:00:05,555 --> 00:00:14,001
+This is the family of medicines that includes Ozempic, Wegovy and Mounjaro, the diabetes and weight loss drugs.
+
+4
+00:00:14,001 --> 00:00:21,153
+It is where factory capacity has been scarcest, and where Indian companies are investing most.
+
+5
+00:00:21,153 --> 00:00:35,306
+In this video, we cover what a peptide is, the two problems every peptide drug must solve, why the weight loss drugs changed the industry, and then, step by step, how a peptide is built.
+
+6
+00:00:35,306 --> 00:00:46,415
+In the next video, we cover purification, pens, who has capacity, what happened in India when the patent ended, and the argument about the future.
+
+7
+00:00:47,715 --> 00:00:49,073
+What is a peptide?
+
+8
+00:00:49,073 --> 00:00:56,993
+Your body builds almost everything it uses from twenty kinds of small building block, called amino acids.
+
+9
+00:00:56,993 --> 00:01:01,067
+Join a few of them in a chain, and you have a peptide.
+
+10
+00:01:01,067 --> 00:01:03,782
+Here is the picture to keep in mind.
+
+11
+00:01:03,782 --> 00:01:08,082
+A necklace, threaded from twenty different kinds of bead.
+
+12
+00:01:08,082 --> 00:01:12,683
+The medicine is defined by which bead sits at which position.
+
+13
+00:01:12,683 --> 00:01:18,341
+Change one bead, and it is a different molecule, which may not work at all.
+
+14
+00:01:18,341 --> 00:01:22,490
+A chain of up to about fifty beads is called a peptide.
+
+15
+00:01:22,490 --> 00:01:26,789
+A longer chain, folded into a shape, is called a protein.
+
+16
+00:01:26,789 --> 00:01:32,749
+The active ingredient of Ozempic, called semaglutide, is thirty one beads long.
+
+17
+00:01:32,749 --> 00:01:36,973
+The one in Mounjaro, called tirzepatide, is thirty nine.
+
+18
+00:01:38,273 --> 00:01:42,851
+Peptides sit in the middle of the three families of medicine.
+
+19
+00:01:42,851 --> 00:01:45,328
+Like biologics, they are precise.
+
+20
+00:01:45,328 --> 00:01:52,533
+A peptide fits its target the way a key fits a lock, so it tends to have fewer unwanted effects.
+
+21
+00:01:52,533 --> 00:01:58,012
+But unlike biologics, a peptide is small enough to be built by chemistry.
+
+22
+00:01:58,012 --> 00:01:59,963
+That has two consequences.
+
+23
+00:01:59,963 --> 00:02:06,418
+First, chemistry companies can make them, which is why Indian firms are able to enter.
+
+24
+00:02:06,418 --> 00:02:15,124
+Second, a rule in America says that a peptide of forty beads or fewer counts as an ordinary drug, not as a biologic.
+
+25
+00:02:15,124 --> 00:02:21,954
+So when the patent ends, copies can be approved as ordinary generics, which is much easier.
+
+26
+00:02:21,954 --> 00:02:28,183
+Semaglutide at thirty one and tirzepatide at thirty nine both fall under that line.
+
+27
+00:02:28,183 --> 00:02:32,611
+About a hundred peptide medicines are sold worldwide today.
+
+28
+00:02:33,911 --> 00:02:37,593
+Every peptide medicine has to solve two problems.
+
+29
+00:02:37,593 --> 00:02:38,494
+Problem one.
+
+30
+00:02:38,494 --> 00:02:42,326
+A peptide is, chemically, a small piece of protein.
+
+31
+00:02:42,326 --> 00:02:45,556
+And what does your stomach do with protein?
+
+32
+00:02:45,556 --> 00:02:46,608
+It digests it.
+
+33
+00:02:46,608 --> 00:02:53,820
+If you swallow a peptide, it is broken into its separate beads long before it reaches the blood.
+
+34
+00:02:53,820 --> 00:02:57,877
+That is why almost all peptide medicines are injected.
+
+35
+00:02:57,877 --> 00:03:00,731
+There is one pill form of semaglutide.
+
+36
+00:03:00,731 --> 00:03:08,019
+It is packed with a helper chemical that lets a little of the drug slip through the stomach wall.
+
+37
+00:03:08,019 --> 00:03:10,873
+But only a tiny fraction gets through.
+
+38
+00:03:10,873 --> 00:03:18,386
+So the daily pill needs about seventy times more of the active ingredient than the weekly injection.
+
+39
+00:03:18,386 --> 00:03:19,964
+Remember that number.
+
+40
+00:03:19,964 --> 00:03:24,246
+It matters for how much factory capacity the world needs.
+
+41
+00:03:25,546 --> 00:03:26,475
+Problem two.
+
+42
+00:03:26,475 --> 00:03:30,500
+Even when injected, a natural peptide does not last.
+
+43
+00:03:30,500 --> 00:03:37,543
+The natural hormone that these drugs copy survives in the blood for only about two minutes.
+
+44
+00:03:37,543 --> 00:03:41,026
+An enzyme cuts it, and the kidneys remove it.
+
+45
+00:03:41,026 --> 00:03:44,510
+A medicine that lasts two minutes is useless.
+
+46
+00:03:44,510 --> 00:03:48,689
+The drug designers solved this with two clever tricks.
+
+47
+00:03:48,689 --> 00:03:49,463
+Trick one.
+
+48
+00:03:49,463 --> 00:03:56,739
+They swapped one natural bead for a man made bead, exactly at the place where the enzyme cuts.
+
+49
+00:03:56,739 --> 00:03:58,906
+Now the scissors do not fit.
+
+50
+00:03:58,906 --> 00:03:59,680
+Trick two.
+
+51
+00:03:59,680 --> 00:04:02,699
+They attached a fatty tail to one bead.
+
+52
+00:04:02,699 --> 00:04:11,446
+The tail clings to a common protein in the blood, which carries the peptide around and hides it from the kidneys.
+
+53
+00:04:11,446 --> 00:04:15,238
+With both tricks, semaglutide lasts about a week.
+
+54
+00:04:15,238 --> 00:04:19,495
+One injection a week, instead of one every two minutes.
+
+55
+00:04:20,795 --> 00:04:25,897
+Those two tricks are the reason these drugs are hard to manufacture.
+
+56
+00:04:25,897 --> 00:04:26,797
+Here is why.
+
+57
+00:04:26,797 --> 00:04:29,948
+A natural peptide can be made by microbes.
+
+58
+00:04:29,948 --> 00:04:36,324
+You give yeast the right gene, and it produces the chain for you, cheaply, in a tank.
+
+59
+00:04:36,324 --> 00:04:39,475
+But a microbe cannot make a man made bead.
+
+60
+00:04:39,475 --> 00:04:42,176
+And it cannot attach the fatty tail.
+
+61
+00:04:42,176 --> 00:04:44,201
+Those parts need chemistry.
+
+62
+00:04:44,201 --> 00:04:48,102
+So semaglutide is reported to be made in two stages.
+
+63
+00:04:48,102 --> 00:04:53,429
+Yeast makes the natural part of the chain, and chemistry adds the rest.
+
+64
+00:04:53,429 --> 00:05:01,906
+Tirzepatide has two man made beads, so the yeast route is impractical, and the whole chain is built by chemistry.
+
+65
+00:05:01,906 --> 00:05:12,108
+This is why the special beads and the fatty tail have become a business in themselves, and why chemical capacity for peptides ran short.
+
+66
+00:05:13,408 --> 00:05:15,451
+Now, the drugs themselves.
+
+67
+00:05:15,451 --> 00:05:20,167
+After you eat, your gut releases a hormone called G L P one.
+
+68
+00:05:20,167 --> 00:05:21,817
+It does three things.
+
+69
+00:05:21,817 --> 00:05:27,790
+It tells the pancreas to release insulin, but only when blood sugar is high.
+
+70
+00:05:27,790 --> 00:05:30,698
+It slows the emptying of the stomach.
+
+71
+00:05:30,698 --> 00:05:33,920
+And it tells the brain that you are full.
+
+72
+00:05:33,920 --> 00:05:39,578
+A drug that copies this hormone lowers blood sugar, and lowers appetite.
+
+73
+00:05:39,578 --> 00:05:42,800
+These drugs were first made for diabetes.
+
+74
+00:05:42,800 --> 00:05:48,301
+Then doctors noticed that patients were losing a great deal of weight.
+
+75
+00:05:48,301 --> 00:05:54,824
+That turned a diabetes medicine into the fastest growing class of drugs in history.
+
+76
+00:05:54,824 --> 00:06:00,011
+There are related hormones too, called G I P, glucagon and amylin.
+
+77
+00:06:00,011 --> 00:06:04,412
+Each new generation of drug copies more of them at once.
+
+78
+00:06:05,712 --> 00:06:09,793
+Here are the main drugs, generation by generation.
+
+79
+00:06:09,793 --> 00:06:14,691
+Liraglutide came first, a daily injection from Novo Nordisk.
+
+80
+00:06:14,691 --> 00:06:21,384
+Then semaglutide, weekly, sold as Ozempic for diabetes and Wegovy for weight loss.
+
+81
+00:06:21,384 --> 00:06:26,037
+Patients lose about fifteen percent of their body weight.
+
+82
+00:06:26,037 --> 00:06:31,179
+Then tirzepatide from Eli Lilly, sold as Mounjaro and Zepbound.
+
+83
+00:06:31,179 --> 00:06:36,321
+It copies two hormones, and patients lose about twenty percent.
+
+84
+00:06:36,321 --> 00:06:41,709
+Next is retatrutide, also from Lilly, which copies three hormones.
+
+85
+00:06:41,709 --> 00:06:47,341
+In a trial reported in 2026, patients lost over twenty eight percent.
+
+86
+00:06:47,341 --> 00:06:49,055
+Notice the direction.
+
+87
+00:06:49,055 --> 00:06:53,463
+Each generation is a longer or more complicated chain.
+
+88
+00:06:53,463 --> 00:06:58,197
+For the factories, that means harder work, and more of it.
+
+89
+00:06:59,497 --> 00:07:01,560
+How much money is involved?
+
+90
+00:07:01,560 --> 00:07:07,827
+In 2025, Eli Lilly's two tirzepatide brands sold about thirty six billion dollars.
+
+91
+00:07:07,827 --> 00:07:13,252
+Novo Nordisk's Ozempic and Wegovy together sold roughly thirty billion.
+
+92
+00:07:13,252 --> 00:07:22,193
+Banks expect the whole class to reach about one hundred billion dollars a year by 2030, though estimates vary widely.
+
+93
+00:07:22,193 --> 00:07:28,307
+No family of medicines has ever needed so many kilograms of peptide, so quickly.
+
+94
+00:07:28,307 --> 00:07:34,726
+Before these drugs, a successful peptide medicine might need a few kilograms a year.
+
+95
+00:07:34,726 --> 00:07:36,101
+These need tonnes.
+
+96
+00:07:36,101 --> 00:07:40,534
+The factories that existed were simply not built for that.
+
+97
+00:07:40,534 --> 00:07:47,411
+So from 2023, there was a shortage, and every peptide maker in the world started to build.
+
+98
+00:07:48,711 --> 00:07:51,352
+Now, how is a peptide actually built?
+
+99
+00:07:51,352 --> 00:07:53,064
+We start with the beads.
+
+100
+00:07:53,064 --> 00:08:00,415
+Each amino acid has two ends that can join to other beads, and often a side arm that can react as well.
+
+101
+00:08:00,415 --> 00:08:08,051
+If you simply mixed them together, they would join in every wrong order, like beads with glue on all sides.
+
+102
+00:08:08,051 --> 00:08:15,687
+So each bead is supplied with temporary caps on every reactive point, except the one that should join next.
+
+103
+00:08:15,687 --> 00:08:18,827
+The standard cap on the end is called F moc.
+
+104
+00:08:18,827 --> 00:08:23,608
+You will see the phrase F moc amino acids in company presentations.
+
+105
+00:08:23,608 --> 00:08:29,746
+These capped beads, along with the other chemicals needed, are called building blocks.
+
+106
+00:08:29,746 --> 00:08:32,101
+They are a business of their own.
+
+107
+00:08:32,101 --> 00:08:38,951
+Divi's Laboratories, for example, sells building blocks to the companies that make the peptides.
+
+108
+00:08:40,251 --> 00:08:47,262
+The main method of building a peptide is called solid phase peptide synthesis, or S P P S.
+
+109
+00:08:47,262 --> 00:08:54,817
+It was invented by an American chemist, Bruce Merrifield, who won the Nobel Prize for it in 1984.
+
+110
+00:08:54,817 --> 00:08:56,686
+Here is the clever idea.
+
+111
+00:08:56,686 --> 00:09:01,983
+The first bead is fastened to a tiny grain of plastic, called resin.
+
+112
+00:09:01,983 --> 00:09:06,033
+The whole chain then grows while tied to that grain.
+
+113
+00:09:06,033 --> 00:09:07,513
+Why is that clever?
+
+114
+00:09:07,513 --> 00:09:13,043
+Because after each step, you need to get rid of the leftover chemicals.
+
+115
+00:09:13,043 --> 00:09:22,857
+If your product is tied to solid grains, you simply rinse everything else away through a filter, like washing rice in a sieve.
+
+116
+00:09:22,857 --> 00:09:24,026
+The rice stays.
+
+117
+00:09:24,026 --> 00:09:25,661
+The dirty water goes.
+
+118
+00:09:25,661 --> 00:09:31,971
+Without this trick, you would have to purify the product after every single bead.
+
+119
+00:09:33,271 --> 00:09:34,994
+Now the cycle itself.
+
+120
+00:09:34,994 --> 00:09:35,733
+Step one.
+
+121
+00:09:35,733 --> 00:09:39,508
+Remove the cap from the free end of the chain.
+
+122
+00:09:39,508 --> 00:09:40,247
+Step two.
+
+123
+00:09:40,247 --> 00:09:46,321
+Add the next bead, in generous excess, with a chemical that makes it join.
+
+124
+00:09:46,321 --> 00:09:47,224
+Step three.
+
+125
+00:09:47,224 --> 00:09:50,425
+Wash away everything that did not join.
+
+126
+00:09:50,425 --> 00:09:54,118
+That is one cycle, and it has added one bead.
+
+127
+00:09:54,118 --> 00:09:55,431
+Then you repeat.
+
+128
+00:09:55,431 --> 00:10:00,602
+For the main chain of semaglutide, that is about thirty cycles.
+
+129
+00:10:00,602 --> 00:10:02,983
+For tirzepatide, thirty nine.
+
+130
+00:10:02,983 --> 00:10:06,840
+At the right point, the fatty tail is attached.
+
+131
+00:10:06,840 --> 00:10:15,376
+And at the end, a strong acid cuts the finished chain off the resin, and removes all the remaining caps.
+
+132
+00:10:15,376 --> 00:10:19,152
+What you have now is called the crude peptide.
+
+133
+00:10:19,152 --> 00:10:20,711
+It is not yet pure.
+
+134
+00:10:22,011 --> 00:10:24,626
+Here is the heart of the difficulty.
+
+135
+00:10:24,626 --> 00:10:26,006
+No step is perfect.
+
+136
+00:10:26,006 --> 00:10:30,218
+Suppose each join succeeds ninety nine times in a hundred.
+
+137
+00:10:30,218 --> 00:10:31,816
+That sounds excellent.
+
+138
+00:10:31,816 --> 00:10:38,861
+But with thirty eight joins, only about sixty eight percent of the chains come out fully correct.
+
+139
+00:10:38,861 --> 00:10:44,890
+If each join succeeds ninety eight times in a hundred, fewer than half are correct.
+
+140
+00:10:44,890 --> 00:10:48,231
+And the faulty chains are not obvious rubbish.
+
+141
+00:10:48,231 --> 00:10:53,969
+They are chains with exactly one bead missing, or one bead the wrong way round.
+
+142
+00:10:53,969 --> 00:10:57,745
+They are almost identical twins of the real product.
+
+143
+00:10:57,745 --> 00:11:03,338
+Separating them is extremely hard, and that is the subject of the next video.
+
+144
+00:11:03,338 --> 00:11:09,003
+So the longer the chain, the lower the yield, and the harder the purification.
+
+145
+00:11:09,003 --> 00:11:12,562
+That is why capacity for long peptides is scarce.
+
+146
+00:11:13,862 --> 00:11:15,474
+There is another cost.
+
+147
+00:11:15,474 --> 00:11:21,407
+Every one of those washes uses solvent, a liquid in which the chemicals dissolve.
+
+148
+00:11:21,407 --> 00:11:28,219
+Because there are so many cycles, and each uses excess material, the quantities are enormous.
+
+149
+00:11:28,219 --> 00:11:36,130
+To make one kilogram of peptide can take between one and three tonnes of material, nearly all of it solvent.
+
+150
+00:11:36,130 --> 00:11:40,599
+Compare that with an ordinary medicine, which needs far less.
+
+151
+00:11:40,599 --> 00:11:46,898
+The two main solvents are restricted in Europe, because they can harm unborn children.
+
+152
+00:11:46,898 --> 00:11:52,905
+So makers are under pressure to recover and reuse solvent, and to find safer ones.
+
+153
+00:11:52,905 --> 00:11:58,985
+One study in 2026 cut the amount by about two thirds, by distilling and reusing it.
+
+154
+00:11:58,985 --> 00:12:02,867
+A company that solves this has a real cost advantage.
+
+155
+00:12:04,167 --> 00:12:06,930
+Solid phase is not the only method.
+
+156
+00:12:06,930 --> 00:12:10,482
+In liquid phase synthesis, there is no resin.
+
+157
+00:12:10,482 --> 00:12:14,981
+The chain is built in solution, as in ordinary chemistry.
+
+158
+00:12:14,981 --> 00:12:22,243
+It takes longer to develop, but it scales up like a normal chemical process and wastes less.
+
+159
+00:12:22,243 --> 00:12:23,979
+It suits short chains.
+
+160
+00:12:23,979 --> 00:12:28,005
+The fragment method makes a long peptide in pieces.
+
+161
+00:12:28,005 --> 00:12:31,241
+Say, four short chains of ten beads each.
+
+162
+00:12:31,241 --> 00:12:35,977
+Each piece is purified separately, and then they are joined.
+
+163
+00:12:35,977 --> 00:12:41,344
+Short pieces are much easier to make pure, as our arithmetic showed.
+
+164
+00:12:41,344 --> 00:12:43,870
+And the hybrid method uses both.
+
+165
+00:12:43,870 --> 00:12:49,632
+That is why Indian companies always mention S P P S and L P P S together.
+
+166
+00:12:49,632 --> 00:12:52,395
+A serious peptide maker needs both.
+
+167
+00:12:52,395 --> 00:12:57,210
+The way capacity is counted is in litres of synthesis vessel.
+
+168
+00:12:57,210 --> 00:13:01,077
+A vessel of three thousand litres is a large one.
+
+169
+00:13:02,377 --> 00:13:03,478
+Let us repeat.
+
+170
+00:13:03,478 --> 00:13:07,564
+A peptide is a necklace of beads, in an exact order.
+
+171
+00:13:07,564 --> 00:13:09,921
+Two problems had to be solved.
+
+172
+00:13:09,921 --> 00:13:13,929
+The stomach digests peptides, so they are injected.
+
+173
+00:13:13,929 --> 00:13:20,922
+And the body clears them in minutes, so designers added a man made bead and a fatty tail.
+
+174
+00:13:20,922 --> 00:13:26,659
+Those additions need chemistry, which is why chemical capacity ran short.
+
+175
+00:13:26,659 --> 00:13:31,216
+A peptide is built on grains of resin, one bead per cycle.
+
+176
+00:13:31,216 --> 00:13:32,631
+Uncap, join, wash.
+
+177
+00:13:32,631 --> 00:13:40,882
+And because no join is perfect, long chains come out as a mixture of the real product and its near twins.
+
+178
+00:13:40,882 --> 00:13:53,140
+In the next video, we see how the twins are separated, how the drug gets into a pen, who has the capacity, and what happened in India when the patent ended.
