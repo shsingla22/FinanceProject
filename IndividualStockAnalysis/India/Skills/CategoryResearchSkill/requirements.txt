@@ -5,3 +5,4 @@ reportlab>=4.0   # the conference-call store writes its merged transcript PDF wi
 # poppler-utils (pdftotext) on the PATH makes the transcript sweep fast; PyPDF2 is the fallback
 # test-only:
 pytest>=7.0
+piper-tts        # the explainer video's voice (optional: --no-voice renders without it)

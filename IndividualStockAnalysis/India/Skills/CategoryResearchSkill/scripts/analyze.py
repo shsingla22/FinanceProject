@@ -203,6 +203,24 @@ def cmd_render(args) -> None:
     print(f"re-rendered {out_dir / 'CATEGORY_REPORT.md'} ({res['report_lines']} lines), {res['companies']} company files")
 
 
+def cmd_explain(args) -> None:
+    import technology as T
+    out_dir = Path(args.out) if args.out else R.OUT_ROOT / CAT.slug(args.category)
+    try:
+        res = T.explain(args.category, out_dir, resweep=not args.no_sweep, video=args.video, voice=not args.no_voice,
+                        note=lambda m: print(m, file=sys.stderr))
+    except FileNotFoundError as e:
+        sys.exit(str(e))
+    if res["video"]:
+        print(f"video: {res['video']['video']} — {res['video']['minutes']} minutes, {res['video']['scenes']} scenes")
+    if res["owed"]:
+        print(f"{res['folder']} still owes:")
+        for o in res["owed"]:
+            print(f"  - {o}")
+        sys.exit(1)
+    print(f"{res['folder']} is complete: chapters, concept files and video all present and in keeping with the contract")
+
+
 def cmd_list(_args) -> None:
     for key, d in CAT._curated().items():
         print(f"{key}  (curated; {len((d or {}).get('strong') or [])} strong terms)")
@@ -232,9 +250,16 @@ def main() -> None:
     r = sub.add_parser("render")
     r.add_argument("category")
     r.add_argument("--out", default=None)
+    e = sub.add_parser("explain", help="the category's technology folder: concept sweep, contract check, video")
+    e.add_argument("category")
+    e.add_argument("--out", default=None)
+    e.add_argument("--no-sweep", action="store_true", help="keep the stored concept files; only check (and render)")
+    e.add_argument("--video", action="store_true", help="render video/storyboard.json into the narrated video")
+    e.add_argument("--no-voice", action="store_true", help="captions only")
     sub.add_parser("list")
     args = ap.parse_args()
-    {"run": cmd_run, "identify": cmd_identify, "render": cmd_render, "list": cmd_list}[args.cmd](args)
+    {"run": cmd_run, "identify": cmd_identify, "render": cmd_render, "list": cmd_list,
+     "explain": cmd_explain}[args.cmd](args)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,154 @@
+# The concept map of a category's technology: its LAYERS, the CONCEPTS in
+# each layer in plain words, and the terms by which company documents name
+# them. technology.py sweeps the members' documents with it — which
+# concepts do the companies of this category actually talk about, who
+# talks about which, in what words — so the explainer is anchored to what
+# the listed companies really do, not to a textbook.
+#
+# Terms follow the same matching rule as the category's own terms: whole
+# words, flexible spacing and hyphens, an optional plural.
+
+category: cyber security
+layers:
+  - key: identity
+    title: Identity and access
+    question: Who are you, and what are you allowed to touch?
+    concepts:
+      - name: Identity and access management (IAM)
+        plain: The system that knows every user and machine account and decides what each may open.
+        terms: [identity and access management, IAM, identity governance, identity management, access management]
+      - name: Multi-factor authentication (MFA)
+        plain: Asking for a second proof — a phone prompt, a hardware key, a fingerprint — besides the password.
+        terms: [multi factor authentication, MFA, two factor authentication, 2FA, passwordless, passkey]
+      - name: Privileged access management (PAM)
+        plain: A vault and gatekeeper for the administrator accounts that can change everything.
+        terms: [privileged access management, PAM, privileged access, privileged identity]
+      - name: Single sign-on
+        plain: One login that opens every application the user is entitled to.
+        terms: [single sign on, SSO]
+  - key: trust
+    title: Digital trust and cryptography
+    question: Can this document, website or device prove it is genuine?
+    concepts:
+      - name: Public key infrastructure (PKI)
+        plain: The system of certificate authorities that issue digital identity cards for websites, people and devices.
+        terms: [public key infrastructure, PKI, certificate authority, certifying authority, certificate lifecycle management]
+      - name: Digital signatures and eSign
+        plain: A mathematical seal proving who signed a document and that it has not been altered since.
+        terms: [digital signature, digital signature certificate, eSign, e-signature, electronic signature, paperless]
+      - name: Encryption and key management
+        plain: Scrambling data so only the holder of the key can read it, and keeping those keys safe.
+        terms: [encryption, key management, hardware security module, HSM, tokenization, tokenisation]
+      - name: Post-quantum cryptography
+        plain: New encryption methods that a future quantum computer cannot break.
+        terms: [post quantum, quantum safe, quantum resistant, quantum key distribution, PQC, QKD]
+  - key: endpoint
+    title: Endpoint security
+    question: Is this laptop, phone or server behaving like it should?
+    concepts:
+      - name: Antivirus and endpoint protection
+        plain: Software on each device that blocks known malicious programs.
+        terms: [antivirus, anti virus, endpoint protection, endpoint security, EPP, anti malware]
+      - name: Endpoint detection and response (EDR / XDR)
+        plain: A sensor on every device that records behaviour, spots an intrusion in progress and can isolate the machine.
+        terms: [endpoint detection and response, EDR, XDR, extended detection and response]
+      - name: Mobile and device management
+        plain: Central control over what company phones and laptops may install and connect to.
+        terms: [mobile device management, MDM, unified endpoint management, UEM, enterprise mobility management]
+  - key: network
+    title: Network security
+    question: What is allowed to travel between machines, and from the internet to us?
+    concepts:
+      - name: Firewalls
+        plain: The checkpoint that inspects traffic entering and leaving a network and blocks what breaks the rules.
+        terms: [firewall, next generation firewall, NGFW, unified threat management, UTM]
+      - name: Zero trust and secure access (ZTNA / SASE)
+        plain: Never trust a connection because of where it comes from; verify every request, every time, and deliver that check from the cloud.
+        terms: [zero trust, ZTNA, SASE, secure access service edge, SSE, secure web gateway, software defined perimeter]
+      - name: Intrusion detection and DDoS protection
+        plain: Watching traffic for attack patterns and absorbing floods meant to knock a service offline.
+        terms: [intrusion detection, intrusion prevention, IDS, IPS, DDoS, distributed denial of service, network detection and response, NDR]
+      - name: Telecom signalling and messaging firewalls
+        plain: Filters inside a telecom network that stop fraudulent SMS, spam calls and signalling attacks.
+        terms: [SMS firewall, A2P firewall, voice firewall, signalling firewall, signaling firewall, anti phishing, anti spam, spam protection, fraud management]
+  - key: application
+    title: Application, email and data security
+    question: Are the programs we run, the mail we get and the data we hold safe from misuse?
+    concepts:
+      - name: Email and phishing protection
+        plain: Filtering the fake emails that trick staff into giving away passwords or paying fraudsters.
+        terms: [email security, phishing, phishing simulation, security awareness, business email compromise]
+      - name: Application security and secure coding
+        plain: Finding the flaws in software before attackers do, while it is being written and after.
+        terms: [application security, web application firewall, WAF, DevSecOps, secure code review, SAST, DAST, API security, software supply chain, SBOM]
+      - name: Data loss prevention and data privacy
+        plain: Knowing where sensitive data sits and stopping it from leaving.
+        terms: [data loss prevention, DLP, data leak prevention, data privacy, data protection, data classification, DPDP]
+  - key: cloud
+    title: Cloud security
+    question: Is what we run in someone else's data centre configured safely?
+    concepts:
+      - name: Cloud security posture and workload protection
+        plain: Continuously checking cloud accounts for dangerous settings and protecting the servers and containers running there.
+        terms: [cloud security, CSPM, CNAPP, CWPP, cloud security posture, cloud workload protection, container security]
+      - name: Sovereign and secure cloud
+        plain: Cloud capacity kept inside a country's borders and under its law, sold with security built in.
+        terms: [sovereign cloud, government community cloud, data localisation, data localization, data sovereignty]
+  - key: operations
+    title: Security operations — detect and respond
+    question: Would we notice an intruder, and how fast could we throw them out?
+    concepts:
+      - name: Security operations centre (SOC)
+        plain: The control room, staffed around the clock, that watches every alert and investigates the real ones.
+        terms: [security operations centre, security operations center, SOC, cyber defence centre, cyber defense center, cyber fusion center, cyber fusion centre]
+      - name: SIEM and SOAR
+        plain: The software that gathers every log into one place, finds the suspicious pattern, and automates the first response.
+        terms: [SIEM, security information and event management, SOAR, security orchestration, log management, security analytics]
+      - name: Managed security services (MSSP / MDR)
+        plain: Renting the control room and its analysts from a specialist instead of building your own.
+        terms: [managed security service, MSSP, managed detection and response, MDR, SOC as a service, managed SOC]
+      - name: Threat intelligence and threat hunting
+        plain: Knowing who is attacking organisations like yours and how, and searching for their traces before an alarm rings.
+        terms: [threat intelligence, threat hunting, threat detection, dark web monitoring, attack surface management, brand monitoring]
+      - name: Incident response and digital forensics
+        plain: The emergency team that contains a breach, works out what happened and gathers the evidence.
+        terms: [incident response, digital forensics, forensic, breach response, cyber crisis]
+  - key: assurance
+    title: Testing, audit and compliance
+    question: Have we checked our defences the way an attacker would, and can we prove it to the regulator?
+    concepts:
+      - name: Vulnerability assessment and penetration testing (VAPT)
+        plain: Paying friendly hackers to find the holes first, and scanning continuously for known weaknesses.
+        terms: [vulnerability assessment, penetration testing, VAPT, vulnerability management, red team, red teaming, ethical hacking, bug bounty]
+      - name: Security audit and compliance
+        plain: Independent checking that an organisation meets the security rules its regulator or customers demand.
+        terms: [security audit, information security audit, IS audit, CERT-In empanelled, CERT In empanelled, ISO 27001, SOC 2, PCI DSS, compliance audit, GRC, governance risk and compliance]
+      - name: Regulation that creates demand
+        plain: Laws and regulator circulars that force organisations to buy security and report incidents.
+        terms: [CERT-In, CERT In, CSCRF, DPDP Act, Digital Personal Data Protection, RBI guidelines, SEBI circular, NIS2, GDPR, STQC]
+  - key: ot
+    title: Industrial, telecom and vehicle systems
+    question: Can someone reach the machines that move physical things?
+    concepts:
+      - name: OT / ICS / IoT security
+        plain: Protecting factory controllers, power grids and connected devices, where a breach stops production or endangers people.
+        terms: [OT security, operational technology, ICS security, industrial cyber security, industrial cybersecurity, IoT security, SCADA security, IT OT]
+      - name: Automotive and product cyber security
+        plain: Building security into cars and connected products, now a legal condition for selling vehicles in many markets.
+        terms: [automotive cyber security, automotive cybersecurity, ISO 21434, UNECE R155, vehicle cybersecurity, product security, embedded security]
+      - name: Defence and government cyber systems
+        plain: Secure networks, encryption devices and cyber-defence centres built for armed forces and governments.
+        terms: [cyber defence, cyber defense, cyber warfare, secure communication, defence cyber, homeland security, critical information infrastructure]
+  - key: ai
+    title: AI and what comes next
+    question: What changes when both attacker and defender use AI?
+    concepts:
+      - name: AI in security operations
+        plain: Using machine learning and AI agents to sort alerts, investigate and respond faster than people can.
+        terms: [AI driven security, AI powered security, AI SOC, agentic SOC, autonomous SOC, machine learning based detection, AI based threat]
+      - name: Securing AI itself
+        plain: Protecting AI models and agents from being tricked, poisoned or leaked.
+        terms: [AI security, LLM security, prompt injection, model security, AI governance, secure AI, AI guardrail]
+      - name: Deepfakes and AI-enabled fraud
+        plain: Fake voices, faces and messages generated by AI to defraud people and bypass identity checks.
+        terms: [deepfake, deep fake, AI generated fraud, synthetic identity, voice cloning]

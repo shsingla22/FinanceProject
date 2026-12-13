@@ -211,6 +211,69 @@ caches — about nine seconds a company.
 | `_evidence.csv` | every passage of every company that was read: document, page, role, text |
 | `category_latest.json`, `category_run.json.gz` | the run, machine-readable; the second re-renders the report |
 
+## The technology, explained — `technology/` inside each category folder
+
+A category report says who sells in a category and how good each company
+is. It does not say what the thing they sell *is*. `analyze.py explain`
+builds and checks a folder that does, for a reader who is an investor and
+not an engineer:
+
+| In `CategoryResearch/<category>/technology/` | What it is | Made by |
+|---|---|---|
+| `00_START_HERE.md` … `09_sources.md` | Ten chapters: the basics · every layer and how it works inside · one working system followed end to end · stakeholders and how the money flows · recent developments · risks · opportunities · glossary · sources | Written, from research |
+| `concepts_in_company_documents.md`, `where_each_company_sits.md`, `_concepts.csv` | Which concepts the members speak about in their own calls, presentations, filings and reports; each company against the layers | The engine (counting only) |
+| `video/<title>.mp4` with `.srt`, `narration.md`, `cover.png`, `storyboard.json` | A narrated video covering the basics and the depth | `make_video.py` from the storyboard |
+
+**How one is made for a new category.**
+
+1. Run the category first (`analyze.py run`), so its members are known.
+2. Write the concept map `reference/technology/<category>.yaml`: the
+   layers of the technology, the concepts in each in plain words, and the
+   terms company documents use for them.
+3. Research before writing — standards bodies and academic work for how
+   the technology works, the technology leaders' own documentation and
+   results for the state of the art, industry reports for size and
+   direction, regulators for the rules, and the members' documents for
+   what is sold here. Keep every source and how sure it is.
+4. Write the ten chapters and `video/storyboard.json` (scenes of a title,
+   the narration spoken over it, and one visual: `title`, `bullets`,
+   `cards`, `layers`, `flow`, `attack`, `table`).
+5. `python3 scripts/analyze.py explain "<category>" --video` sweeps the
+   members' documents with the map, writes the generated files, renders
+   the video, and lists anything the folder still owes.
+
+**The contract `explain` holds the folder to** (`technology.check`): every
+chapter present and substantial; the layers chapter names every layer of
+the map; the working-system chapter walks through at least five dated or
+numbered stages; recent developments are dated; the glossary defines the
+fifteen concepts the companies speak of most; the sources chapter lists at
+least fifteen links; the storyboard is rendered.
+
+**How the sweep decides a company "speaks of" a concept:** its best passage
+on it is in a seller's voice, or the concept appears at least three times
+in its business description, calls or presentations. A company that holds
+no calls or presentations is read from its annual reports and filings
+instead, and asked for more (five mentions). Short capital-letter terms
+(SOC, PAM) match only as written.
+
+**The video** is made on this machine: each step of each scene is an HTML
+page photographed at 1920×1080 by Playwright's Chromium, the narration is
+spoken by Piper (a local text-to-speech engine — nothing is sent anywhere;
+`pip install piper-tts`, voice fetched once from the Piper voices
+repository, `PIPER_VOICE` / `PIPER_PACE` to change it), and ffmpeg joins
+them. `--no-voice` renders captions only.
+
+```
+python3 scripts/analyze.py explain "Cyber security"            # sweep + check
+python3 scripts/analyze.py explain "Cyber security" --video    # … and render the video
+python3 scripts/analyze.py explain "Cyber security" --no-sweep # check only
+```
+
+Limits: the chapters are written prose and date — the research date is on
+the first line of `00_START_HERE.md`; re-research when the category is
+re-run after a long gap. The concept counts are counts of words in
+documents, not of revenue. The voice is synthetic.
+
 ## Explainability
 
 - A member's place stands on a quote, and the quote is checked against
@@ -225,7 +288,7 @@ caches — about nine seconds a company.
 - Section 5 lists every company read and not listed, with its reason,
   and what the second route agreed and disagreed with.
 
-## Tests — `scripts/test_skill.py`, `evals/`
+## Tests — `scripts/test_skill.py`, `scripts/test_technology.py`, `evals/`
 
 Offline: wherever the skill would ask the model, a test answers in its
 place. Covered: the definition (spellings, aliases, learned and name-only
@@ -255,6 +318,17 @@ category only in annual-report risk sections. Three tests hold the sweep
 and the stored run to it: every labelled member reaches the model on the
 documents alone; no labelled bystander is shortlisted; the stored run
 lists every labelled member and no labelled non-member.
+
+`scripts/test_technology.py` covers the technology explainer: the concept
+map (faults named, short capital terms matched only as written), the sweep
+and the "speaks of it" rule (including companies with annual reports
+only), the generated files, the folder contract (a complete folder owes
+nothing; each gap is named when one thing is broken), the storyboard
+checks, build-up of a scene step by step, narration made speakable,
+subtitle timing, sound padding, and a real render of a small storyboard.
+Every committed technology folder is then held to the contract: chapters
+complete, video in step with its storyboard, only member companies named
+by code, sources given as links.
 
 ## Limits, stated
 
