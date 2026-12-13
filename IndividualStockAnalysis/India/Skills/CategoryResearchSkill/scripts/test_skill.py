@@ -1280,6 +1280,15 @@ def test_write_all_writes_every_file(tmp_path):
     assert not (tmp_path / "companies" / "GONE.md").exists()
 
 
+def test_a_run_saved_before_a_field_existed_still_renders(tmp_path):
+    run = _run()
+    for f in run["facts"]:
+        for k in ("highlights", "exchange", "outside_constituents"):
+            f.pop(k, None)
+    assert R.write_all(run, {}, tmp_path)["companies"] == 2
+    assert "weaker now" in (tmp_path / "CATEGORY_REPORT.md").read_text()
+
+
 def test_links_are_relative_to_where_the_file_sits(tmp_path):
     out = C.INDIA / "Analysis" / "NiftyTotalMarketAnalysis" / "CategoryResearch" / "x"
     assert R.link("r", "Analysis/NiftyTotalMarketAnalysis/QualityAnalysis/TCS_analysis.md", out) == \

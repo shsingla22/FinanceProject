@@ -14,89 +14,91 @@
 
 **Every member, every skill, one line each.**
 
-| Company | Place in the category | Rating /100 | Last year /100 | Direction | Darvas | Management / ownership | Restructuring |
+| Company | Place in the category | Long-term rating /100 | Latest-year rating /100 | Latest year vs long-term | Darvas | Management / ownership | Restructuring |
 |---|---|---|---|---|---|---|---|
-| **TECHD** TechD Cybersecurity Limited | pure play | 53 — Decent | 55 — Decent | held steady (+2) | too few daily bars to read | outside the skill's universe | nothing on file |
-| **EMUDHRA** eMudhra Limited | pure play | 63 — Decent | 63 — Decent | held steady (+0) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **QUICKHEAL** Quick Heal Technologies Limited | pure play | 19 — Weak | 26 — Weak | improved (+7) | no signal (2 of 3 gates) | outside the skill's universe | nothing on file |
-| **TAC** TAC Infosec Limited | pure play | 55 — Decent | 44 — Mixed | declined (-11) | no signal (2 of 3 gates) | outside the skill's universe | nothing on file |
-| **544441** Meta Infotech Limited | pure play | 46 — Mixed | 34 — Weak | declined (-12) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **IVALUE** Ivalue Infosolutions Limited | pure play | 45 — Mixed | 49 — Mixed | improved (+4) | no signal (2 of 3 gates) | outside the skill's universe | nothing on file |
-| **544189** Sattrix Information Security L | pure play | 50 — Decent | 54 — Decent | improved (+4) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **AAATECH** AAA Technologies Limited | pure play | 39 — Mixed | 40 — Mixed | held steady (+1) | no signal (2 of 3 gates) | outside the skill's universe | nothing on file |
-| **GSTL** Globesecure Technologies Limited | pure play | 46 — Mixed | 51 — Decent | improved (+5) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **544811** Kratikal Tech Limited | pure play | 63 — Decent | 82 — Outstanding | improved (+19) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **530175** Odyssey Technologies Ltd. | pure play | 39 — Mixed | 40 — Mixed | held steady (+1) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **ADSL** Allied Digital Services Limited | core segment | 29 — Weak | 36 — Mixed | improved (+7) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **DCI** Dc Infotech And Communication Limited | core segment | 53 — Decent | 41 — Mixed | declined (-12) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **DSSL** Dynacons Systems & Solutions Limited | core segment | 41 — Mixed | 41 — Mixed | held steady (+0) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **ESCONET** Esconet Technologies Limited | core segment | 46 — Mixed | 32 — Weak | declined (-14) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **HAPPSTMNDS** Happiest Minds Technologies Ltd. | core segment | 49 — Mixed | 49 — Mixed | held steady (+0) | no signal (1 of 3 gates) | nothing in the window | no spin-off; 2 other scheme or capital filings |
-| **ORIENTTECH** Orient Technologies Limited | core segment | 36 — Mixed | 46 — Mixed | improved (+10) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **ROXHITECH** Rox Hi Tech Limited | core segment | 35 — Mixed | 43 — Mixed | improved (+8) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **3IINFOLTD** 3i Infotech Limited | core segment | 19 — Weak | 28 — Weak | improved (+9) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **TATACOMM** Tata Communications Ltd. | core segment | 51 — Decent | 42 — Mixed | declined (-9) | no signal (1 of 3 gates) | MD & CEO: A. S. Lakshminarayanan → Ganapathi S. Lakshminarayanan (effective); 1 CFO change | no spin-off; 3 other scheme or capital filings |
-| **TECHLABS** Trident Techlabs Limited | core segment | 38 — Mixed | 36 — Mixed | held steady (-2) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **544471** Takyon Networks Limited | core segment | 36 — Mixed | 32 — Weak | declined (-4) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **WIPRO** Wipro Ltd. | core segment | 41 — Mixed | 44 — Mixed | improved (+3) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 4 other scheme or capital filings |
-| **BBOX** Black Box Ltd. | core segment | 44 — Mixed | 44 — Mixed | held steady (+0) | no signal (2 of 3 gates) | nothing in the window | no spin-off; 3 other scheme or capital filings |
-| **HCLTECH** HCL Technologies Ltd. | core segment | 56 — Decent | 62 — Decent | improved (+6) | no signal (2 of 3 gates) | nothing in the window | no spin-off; 1 other scheme or capital filing |
-| **PERSISTENT** Persistent Systems Ltd. | core segment | 70 — Strong | 63 — Decent | declined (-7) | no signal (1 of 3 gates) | nothing in the window | no spin-off; 3 other scheme or capital filings |
-| **STLTECH** Sterlite Technologies Ltd. | core segment | 37 — Mixed | 50 — Decent | improved (+13) | no signal (0 of 3 gates) | nothing in the window | demerger — confirmed, record date; 2 other scheme or capital filings |
-| **HEXT** Hexaware Technologies Ltd. | core segment | 57 — Decent | 53 — Decent | declined (-4) | no signal (0 of 3 gates) | CEO: Srikrishna Ramakarthikeyan → Vivek Jetley (effective); dilution only (completed) | no spin-off; 4 other scheme or capital filings |
-| **BLUECLOUDS** Blue Cloud Softech Solutions Limited | core segment | 39 — Mixed | 42 — Mixed | improved (+3) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **BHARTIARTL** Bharti Airtel Ltd. | core segment | 70 — Strong | 76 — Strong | improved (+6) | no signal (0 of 3 gates) | MD & CEO: Gopal Vittal → Shashwat Sharma (effective); 1 CFO change | no spin-off; 3 other scheme or capital filings; 3 forward-looking mentions on… |
-| **TCS** Tata Consultancy Services Ltd. | core segment | 63 — Decent | 64 — Decent | held steady (+1) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 2 other scheme or capital filings |
-| **LTM** LTM Ltd. | core segment | 53 — Decent | 50 — Decent | declined (-3) | no signal (1 of 3 gates) | nothing in the window | nothing on file |
-| **ESDS** ESDS Software Solution Limited | core segment | 37 — Mixed | 40 — Mixed | improved (+3) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **COFORGE** Coforge Ltd. | core segment | 73 — Strong | 65 — Strong | declined (-8) | no signal (2 of 3 gates) | nothing in the window | no spin-off; 4 other scheme or capital filings |
-| **INFY** Infosys Ltd. | core segment | 54 — Decent | 50 — Decent | declined (-4) | no signal (1 of 3 gates) | MD & CEO: Salil Parekh → Ashiss Kumar Dash (announced, not yet effective) | no spin-off; 5 other scheme or capital filings |
-| **MPHASIS** MphasiS Ltd. | core segment | 59 — Decent | 58 — Decent | held steady (-1) | no signal (1 of 3 gates) | promoter stake change, control unchanged (completed) | nothing on file |
-| **REDINGTON** Redington Ltd. | core segment | 54 — Decent | 49 — Mixed | declined (-5) | no signal (0 of 3 gates) | nothing in the window | nothing on file |
-| **BEL** Bharat Electronics Ltd. | core segment | 65 — Strong | 58 — Decent | declined (-7) | no signal (1 of 3 gates) | nothing in the window | nothing on file |
-| **BHARTIHEXA** Bharti Hexacom Ltd. | core segment | 77 — Strong | 65 — Strong | declined (-12) | no signal (0 of 3 gates) | CEO: Marut Dilawari → Amit Wadhwa (effective); 1 CFO change | nothing on file |
-| **LTTS** L&T Technology Services Ltd. | core segment | 53 — Decent | 60 — Decent | improved (+7) | no signal (1 of 3 gates) | nothing in the window | no spin-off; 2 other scheme or capital filings |
-| **SILVERTUC** Silver Touch Technologies Limited | core segment | 56 — Decent | 57 — Decent | held steady (+1) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **526775** Valiant Communications Ltd. | core segment | 49 — Mixed | 56 — Decent | improved (+7) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **SECURKLOUD** Securekloud Technologies Limited | core segment | 31 — Weak | 33 — Weak | held steady (+2) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **TECHM** Tech Mahindra Ltd. | core segment | 46 — Mixed | 56 — Decent | improved (+10) | no signal (2 of 3 gates) | nothing in the window | no spin-off; 5 other scheme or capital filings |
-| **PROTEAN** Protean eGov Technologies Limited | core segment | 45 — Mixed | 56 — Decent | improved (+11) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **SUBEXLTD** Subex Limited | core segment | 36 — Mixed | 40 — Mixed | improved (+4) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **RSYSTEMS** R Systems International Limited | core segment | 59 — Decent | 50 — Decent | declined (-9) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **544406** Unified Data Tech Solutions Li | core segment | 52 — Decent | 49 — Mixed | declined (-3) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **ITI** ITI Ltd. | core segment | 33 — Weak | 38 — Mixed | improved (+5) | no signal (1 of 3 gates) | 2 CFO changes | no spin-off; 1 other scheme or capital filing |
-| **QUESS** Quess Corp Ltd. | core segment | 41 — Mixed | 52 — Decent | improved (+11) | no signal (0 of 3 gates) | CEO: Guruprasad Srinivasan → Lohit Bhatia (effective); 1 CFO change | demerger — confirmed, record date |
-| **ZENTEC** Zen Technologies Ltd. | core segment | 54 — Decent | 44 — Mixed | declined (-10) | no signal (2 of 3 gates) | 1 CFO change | nothing on file |
-| **KPITTECH** KPIT Technologies Ltd. | core segment | 62 — Decent | 52 — Decent | declined (-10) | no signal (1 of 3 gates) | promoter exit (completed) | no spin-off; 2 other scheme or capital filings |
-| **TTML** Tata Teleservices (Maharashtra) Ltd. | core segment | 44 — Mixed | 39 — Mixed | declined (-5) | no signal (0 of 3 gates) | nothing in the window | nothing on file |
-| **IDEA** Vodafone Idea Ltd. | core segment | 30 — Weak | 39 — Mixed | improved (+9) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 3 other scheme or capital filings |
-| **ROUTE** Route Mobile Ltd. | core segment | 33 — Weak | 36 — Mixed | improved (+3) | no signal (0 of 3 gates) | CEO: Rajdipkumar Gupta → Tushar Agnihotri (effective) | no spin-off; 3 other scheme or capital filings |
-| **TANLA** Tanla Platforms Ltd. | core segment | 44 — Mixed | 43 — Mixed | held steady (-1) | no signal (1 of 3 gates) | nothing in the window | no spin-off; 3 other scheme or capital filings |
-| **LT** Larsen & Toubro Ltd. | core segment | 52 — Decent | 52 — Decent | held steady (+0) | no signal (0 of 3 gates) | 1 CFO change | no spin-off; 5 other scheme or capital filings |
-| **M&M** Mahindra & Mahindra Ltd. | core segment | 70 — Strong | 63 — Decent | declined (-7) | no signal (1 of 3 gates) | nothing in the window | no spin-off; 6 other scheme or capital filings |
-| **DLINKINDIA** D-Link (India) Limited | core segment | 52 — Decent | 52 — Decent | held steady (+0) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **SONATSOFTW** Sonata Software Ltd. | core segment | 55 — Decent | 50 — Decent | declined (-5) | no signal (0 of 3 gates) | CEO: Samir Dhir → Rajsekhar Datta Roy (effective) | no spin-off; 2 other scheme or capital filings |
-| **SAKSOFT** Saksoft Limited | offering | 50 — Decent | 49 — Mixed | held steady (-1) | no signal (2 of 3 gates) | outside the skill's universe | nothing on file |
-| **AXISCADES** AXISCADES Technologies Ltd. | offering | 34 — Weak | 42 — Mixed | improved (+8) | no signal (0 of 3 gates) | 1 CFO change; promoter stake change, control unchanged (completed) | no spin-off; 5 other scheme or capital filings; 10 forward-looking mentions on… |
-| **TATATECH** Tata Technologies Ltd. | offering | 48 — Mixed | 45 — Mixed | declined (-3) | no signal (0 of 3 gates) | 1 CFO change | no spin-off; 1 other scheme or capital filing |
-| **SIEMENS** Siemens Ltd. | offering | 52 — Decent | 49 — Mixed | declined (-3) | no signal (1 of 3 gates) | promoter exit (in progress) | demerger — confirmed, record date; 3 other scheme or capital filings |
-| **XTRANET** Xtranet Technologies Limited | offering | 62 — Decent | 70 — Strong | improved (+8) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **ABB** ABB India Ltd. | offering | 64 — Decent | 61 — Decent | declined (-3) | no signal (0 of 3 gates) | MD: Sanjeev Sharma → TK Sridhar (announced, not yet effective); 1 CFO change | capital reduction — indicated, rumoured; 3 other scheme or capital filings |
-| **CYIENT** Cyient Ltd. | offering | 43 — Mixed | 48 — Mixed | improved (+5) | no signal (1 of 3 gates) | 1 CFO change | no spin-off; 3 other scheme or capital filings; 15 forward-looking mentions on… |
-| **FSL** Firstsource Solutions Ltd. | offering | 53 — Decent | 54 — Decent | held steady (+1) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 2 other scheme or capital filings |
-| **RAILTEL** Railtel Corporation Of India Ltd. | offering | 34 — Weak | 37 — Mixed | improved (+3) | no signal (0 of 3 gates) | nothing in the window | nothing on file |
-| **MASTEK** Mastek Ltd. | offering | 47 — Mixed | 47 — Mixed | held steady (+0) | no signal (1 of 3 gates) | nothing in the window | no spin-off; 3 other scheme or capital filings |
-| **TRIGYN** Trigyn Technologies Limited | offering | 42 — Mixed | 46 — Mixed | improved (+4) | no signal (2 of 3 gates) | outside the skill's universe | nothing on file |
-| **EXPLEOSOL** Expleo Solutions Limited | offering | 43 — Mixed | 42 — Mixed | held steady (-1) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
-| **INSPIRISYS** Inspirisys Solutions Limited | offering | 59 — Decent | 68 — Strong | improved (+9) | WATCH — all three gates passed | outside the skill's universe | nothing on file |
-| **TATAELXSI** Tata Elxsi Ltd. | offering | 56 — Decent | 51 — Decent | declined (-5) | no signal (2 of 3 gates) | 1 CFO change | nothing on file |
-| **ZENSARTECH** Zensar Technolgies Ltd. | offering | 46 — Mixed | 45 — Mixed | held steady (-1) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 1 other scheme or capital filing |
-| **HONAUT** Honeywell Automation India Ltd. | offering | 40 — Mixed | 51 — Decent | improved (+11) | no signal (0 of 3 gates) | 1 CFO change | nothing on file |
-| **544494** Globtier Infotech limited | offering | 49 — Mixed | 50 — Decent | held steady (+1) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **GSS** GSS Infotech Limited | offering | 32 — Weak | 34 — Weak | held steady (+2) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
-| **BSOFT** Birlasoft Ltd. | offering | 36 — Mixed | 38 — Mixed | held steady (+2) | no signal (0 of 3 gates) | MD & CEO: Angan Guha → Madhavan Hariharan (announced, not yet effective) | nothing on file |
-| **APOLLO** Apollo Micro Systems Ltd. | offering | 61 — Decent | 56 — Decent | declined (-5) | no signal (1 of 3 gates) | dilution only (completed) | no spin-off; 2 other scheme or capital filings |
-| **531533** Accedere Limited | offering | 50 — Decent | 49 — Mixed | held steady (-1) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **TECHD** TechD Cybersecurity Limited | pure play | 53 — Decent | 55 — Decent | in line (+2) | too few daily bars to read | outside the skill's universe | nothing on file |
+| **EMUDHRA** eMudhra Limited | pure play | 63 — Decent | 63 — Decent | in line (+0) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **QUICKHEAL** Quick Heal Technologies Limited | pure play | 19 — Weak | 26 — Weak | stronger now (+7) | no signal (2 of 3 gates) | outside the skill's universe | nothing on file |
+| **TAC** TAC Infosec Limited | pure play | 55 — Decent | 44 — Mixed | weaker now (-11) | no signal (2 of 3 gates) | outside the skill's universe | nothing on file |
+| **544441** Meta Infotech Limited | pure play | 46 — Mixed | 34 — Weak | weaker now (-12) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **IVALUE** Ivalue Infosolutions Limited | pure play | 45 — Mixed | 49 — Mixed | stronger now (+4) | no signal (2 of 3 gates) | outside the skill's universe | nothing on file |
+| **544189** Sattrix Information Security L | pure play | 50 — Decent | 54 — Decent | stronger now (+4) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **AAATECH** AAA Technologies Limited | pure play | 39 — Mixed | 40 — Mixed | in line (+1) | no signal (2 of 3 gates) | outside the skill's universe | nothing on file |
+| **GSTL** Globesecure Technologies Limited | pure play | 46 — Mixed | 51 — Decent | stronger now (+5) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **544811** Kratikal Tech Limited | pure play | 63 — Decent | 82 — Outstanding | stronger now (+19) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **530175** Odyssey Technologies Ltd. | pure play | 39 — Mixed | 40 — Mixed | in line (+1) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **ADSL** Allied Digital Services Limited | core segment | 29 — Weak | 36 — Mixed | stronger now (+7) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **DCI** Dc Infotech And Communication Limited | core segment | 53 — Decent | 41 — Mixed | weaker now (-12) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **DSSL** Dynacons Systems & Solutions Limited | core segment | 41 — Mixed | 41 — Mixed | in line (+0) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **ESCONET** Esconet Technologies Limited | core segment | 46 — Mixed | 32 — Weak | weaker now (-14) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **HAPPSTMNDS** Happiest Minds Technologies Ltd. | core segment | 49 — Mixed | 49 — Mixed | in line (+0) | no signal (1 of 3 gates) | nothing in the window | no spin-off; 2 other scheme or capital filings |
+| **ORIENTTECH** Orient Technologies Limited | core segment | 36 — Mixed | 46 — Mixed | stronger now (+10) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **ROXHITECH** Rox Hi Tech Limited | core segment | 35 — Mixed | 43 — Mixed | stronger now (+8) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **3IINFOLTD** 3i Infotech Limited | core segment | 19 — Weak | 28 — Weak | stronger now (+9) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **TATACOMM** Tata Communications Ltd. | core segment | 51 — Decent | 42 — Mixed | weaker now (-9) | no signal (1 of 3 gates) | MD & CEO: A. S. Lakshminarayanan → Ganapathi S. Lakshminarayanan (effective); 1 CFO change | no spin-off; 3 other scheme or capital filings |
+| **TECHLABS** Trident Techlabs Limited | core segment | 38 — Mixed | 36 — Mixed | in line (-2) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **544471** Takyon Networks Limited | core segment | 36 — Mixed | 32 — Weak | weaker now (-4) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **WIPRO** Wipro Ltd. | core segment | 41 — Mixed | 44 — Mixed | stronger now (+3) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 4 other scheme or capital filings |
+| **BBOX** Black Box Ltd. | core segment | 44 — Mixed | 44 — Mixed | in line (+0) | no signal (2 of 3 gates) | nothing in the window | no spin-off; 3 other scheme or capital filings |
+| **HCLTECH** HCL Technologies Ltd. | core segment | 56 — Decent | 62 — Decent | stronger now (+6) | no signal (2 of 3 gates) | nothing in the window | no spin-off; 1 other scheme or capital filing |
+| **PERSISTENT** Persistent Systems Ltd. | core segment | 70 — Strong | 63 — Decent | weaker now (-7) | no signal (1 of 3 gates) | nothing in the window | no spin-off; 3 other scheme or capital filings |
+| **STLTECH** Sterlite Technologies Ltd. | core segment | 37 — Mixed | 50 — Decent | stronger now (+13) | no signal (0 of 3 gates) | nothing in the window | demerger — confirmed, record date; 2 other scheme or capital filings |
+| **HEXT** Hexaware Technologies Ltd. | core segment | 57 — Decent | 53 — Decent | weaker now (-4) | no signal (0 of 3 gates) | CEO: Srikrishna Ramakarthikeyan → Vivek Jetley (effective); dilution only (completed) | no spin-off; 4 other scheme or capital filings |
+| **BLUECLOUDS** Blue Cloud Softech Solutions Limited | core segment | 39 — Mixed | 42 — Mixed | stronger now (+3) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **BHARTIARTL** Bharti Airtel Ltd. | core segment | 70 — Strong | 76 — Strong | stronger now (+6) | no signal (0 of 3 gates) | MD & CEO: Gopal Vittal → Shashwat Sharma (effective); 1 CFO change | no spin-off; 3 other scheme or capital filings; 3 forward-looking mentions on… |
+| **TCS** Tata Consultancy Services Ltd. | core segment | 63 — Decent | 64 — Decent | in line (+1) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 2 other scheme or capital filings |
+| **LTM** LTM Ltd. | core segment | 53 — Decent | 50 — Decent | weaker now (-3) | no signal (1 of 3 gates) | nothing in the window | nothing on file |
+| **ESDS** ESDS Software Solution Limited | core segment | 37 — Mixed | 40 — Mixed | stronger now (+3) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **COFORGE** Coforge Ltd. | core segment | 73 — Strong | 65 — Strong | weaker now (-8) | no signal (2 of 3 gates) | nothing in the window | no spin-off; 4 other scheme or capital filings |
+| **INFY** Infosys Ltd. | core segment | 54 — Decent | 50 — Decent | weaker now (-4) | no signal (1 of 3 gates) | MD & CEO: Salil Parekh → Ashiss Kumar Dash (announced, not yet effective) | no spin-off; 5 other scheme or capital filings |
+| **MPHASIS** MphasiS Ltd. | core segment | 59 — Decent | 58 — Decent | in line (-1) | no signal (1 of 3 gates) | promoter stake change, control unchanged (completed) | nothing on file |
+| **REDINGTON** Redington Ltd. | core segment | 54 — Decent | 49 — Mixed | weaker now (-5) | no signal (0 of 3 gates) | nothing in the window | nothing on file |
+| **BEL** Bharat Electronics Ltd. | core segment | 65 — Strong | 58 — Decent | weaker now (-7) | no signal (1 of 3 gates) | nothing in the window | nothing on file |
+| **BHARTIHEXA** Bharti Hexacom Ltd. | core segment | 77 — Strong | 65 — Strong | weaker now (-12) | no signal (0 of 3 gates) | CEO: Marut Dilawari → Amit Wadhwa (effective); 1 CFO change | nothing on file |
+| **LTTS** L&T Technology Services Ltd. | core segment | 53 — Decent | 60 — Decent | stronger now (+7) | no signal (1 of 3 gates) | nothing in the window | no spin-off; 2 other scheme or capital filings |
+| **SILVERTUC** Silver Touch Technologies Limited | core segment | 56 — Decent | 57 — Decent | in line (+1) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **526775** Valiant Communications Ltd. | core segment | 49 — Mixed | 56 — Decent | stronger now (+7) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **SECURKLOUD** Securekloud Technologies Limited | core segment | 31 — Weak | 33 — Weak | in line (+2) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **TECHM** Tech Mahindra Ltd. | core segment | 46 — Mixed | 56 — Decent | stronger now (+10) | no signal (2 of 3 gates) | nothing in the window | no spin-off; 5 other scheme or capital filings |
+| **PROTEAN** Protean eGov Technologies Limited | core segment | 45 — Mixed | 56 — Decent | stronger now (+11) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **SUBEXLTD** Subex Limited | core segment | 36 — Mixed | 40 — Mixed | stronger now (+4) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **RSYSTEMS** R Systems International Limited | core segment | 59 — Decent | 50 — Decent | weaker now (-9) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **544406** Unified Data Tech Solutions Li | core segment | 52 — Decent | 49 — Mixed | weaker now (-3) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **ITI** ITI Ltd. | core segment | 33 — Weak | 38 — Mixed | stronger now (+5) | no signal (1 of 3 gates) | 2 CFO changes | no spin-off; 1 other scheme or capital filing |
+| **QUESS** Quess Corp Ltd. | core segment | 41 — Mixed | 52 — Decent | stronger now (+11) | no signal (0 of 3 gates) | CEO: Guruprasad Srinivasan → Lohit Bhatia (effective); 1 CFO change | demerger — confirmed, record date |
+| **ZENTEC** Zen Technologies Ltd. | core segment | 54 — Decent | 44 — Mixed | weaker now (-10) | no signal (2 of 3 gates) | 1 CFO change | nothing on file |
+| **KPITTECH** KPIT Technologies Ltd. | core segment | 62 — Decent | 52 — Decent | weaker now (-10) | no signal (1 of 3 gates) | promoter exit (completed) | no spin-off; 2 other scheme or capital filings |
+| **TTML** Tata Teleservices (Maharashtra) Ltd. | core segment | 44 — Mixed | 39 — Mixed | weaker now (-5) | no signal (0 of 3 gates) | nothing in the window | nothing on file |
+| **IDEA** Vodafone Idea Ltd. | core segment | 30 — Weak | 39 — Mixed | stronger now (+9) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 3 other scheme or capital filings |
+| **ROUTE** Route Mobile Ltd. | core segment | 33 — Weak | 36 — Mixed | stronger now (+3) | no signal (0 of 3 gates) | CEO: Rajdipkumar Gupta → Tushar Agnihotri (effective) | no spin-off; 3 other scheme or capital filings |
+| **TANLA** Tanla Platforms Ltd. | core segment | 44 — Mixed | 43 — Mixed | in line (-1) | no signal (1 of 3 gates) | nothing in the window | no spin-off; 3 other scheme or capital filings |
+| **LT** Larsen & Toubro Ltd. | core segment | 52 — Decent | 52 — Decent | in line (+0) | no signal (0 of 3 gates) | 1 CFO change | no spin-off; 5 other scheme or capital filings |
+| **M&M** Mahindra & Mahindra Ltd. | core segment | 70 — Strong | 63 — Decent | weaker now (-7) | no signal (1 of 3 gates) | nothing in the window | no spin-off; 6 other scheme or capital filings |
+| **DLINKINDIA** D-Link (India) Limited | core segment | 52 — Decent | 52 — Decent | in line (+0) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **SONATSOFTW** Sonata Software Ltd. | core segment | 55 — Decent | 50 — Decent | weaker now (-5) | no signal (0 of 3 gates) | CEO: Samir Dhir → Rajsekhar Datta Roy (effective) | no spin-off; 2 other scheme or capital filings |
+| **SAKSOFT** Saksoft Limited | offering | 50 — Decent | 49 — Mixed | in line (-1) | no signal (2 of 3 gates) | outside the skill's universe | nothing on file |
+| **AXISCADES** AXISCADES Technologies Ltd. | offering | 34 — Weak | 42 — Mixed | stronger now (+8) | no signal (0 of 3 gates) | 1 CFO change; promoter stake change, control unchanged (completed) | no spin-off; 5 other scheme or capital filings; 10 forward-looking mentions on… |
+| **TATATECH** Tata Technologies Ltd. | offering | 48 — Mixed | 45 — Mixed | weaker now (-3) | no signal (0 of 3 gates) | 1 CFO change | no spin-off; 1 other scheme or capital filing |
+| **SIEMENS** Siemens Ltd. | offering | 52 — Decent | 49 — Mixed | weaker now (-3) | no signal (1 of 3 gates) | promoter exit (in progress) | demerger — confirmed, record date; 3 other scheme or capital filings |
+| **XTRANET** Xtranet Technologies Limited | offering | 62 — Decent | 70 — Strong | stronger now (+8) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **ABB** ABB India Ltd. | offering | 64 — Decent | 61 — Decent | weaker now (-3) | no signal (0 of 3 gates) | MD: Sanjeev Sharma → TK Sridhar (announced, not yet effective); 1 CFO change | capital reduction — indicated, rumoured; 3 other scheme or capital filings |
+| **CYIENT** Cyient Ltd. | offering | 43 — Mixed | 48 — Mixed | stronger now (+5) | no signal (1 of 3 gates) | 1 CFO change | no spin-off; 3 other scheme or capital filings; 15 forward-looking mentions on… |
+| **FSL** Firstsource Solutions Ltd. | offering | 53 — Decent | 54 — Decent | in line (+1) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 2 other scheme or capital filings |
+| **RAILTEL** Railtel Corporation Of India Ltd. | offering | 34 — Weak | 37 — Mixed | stronger now (+3) | no signal (0 of 3 gates) | nothing in the window | nothing on file |
+| **MASTEK** Mastek Ltd. | offering | 47 — Mixed | 47 — Mixed | in line (+0) | no signal (1 of 3 gates) | nothing in the window | no spin-off; 3 other scheme or capital filings |
+| **TRIGYN** Trigyn Technologies Limited | offering | 42 — Mixed | 46 — Mixed | stronger now (+4) | no signal (2 of 3 gates) | outside the skill's universe | nothing on file |
+| **EXPLEOSOL** Expleo Solutions Limited | offering | 43 — Mixed | 42 — Mixed | in line (-1) | no signal (1 of 3 gates) | outside the skill's universe | nothing on file |
+| **INSPIRISYS** Inspirisys Solutions Limited | offering | 59 — Decent | 68 — Strong | stronger now (+9) | WATCH — all three gates passed | outside the skill's universe | nothing on file |
+| **TATAELXSI** Tata Elxsi Ltd. | offering | 56 — Decent | 51 — Decent | weaker now (-5) | no signal (2 of 3 gates) | 1 CFO change | nothing on file |
+| **ZENSARTECH** Zensar Technolgies Ltd. | offering | 46 — Mixed | 45 — Mixed | in line (-1) | no signal (0 of 3 gates) | nothing in the window | no spin-off; 1 other scheme or capital filing |
+| **HONAUT** Honeywell Automation India Ltd. | offering | 40 — Mixed | 51 — Decent | stronger now (+11) | no signal (0 of 3 gates) | 1 CFO change | nothing on file |
+| **544494** Globtier Infotech limited | offering | 49 — Mixed | 50 — Decent | in line (+1) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **GSS** GSS Infotech Limited | offering | 32 — Weak | 34 — Weak | in line (+2) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+| **BSOFT** Birlasoft Ltd. | offering | 36 — Mixed | 38 — Mixed | in line (+2) | no signal (0 of 3 gates) | MD & CEO: Angan Guha → Madhavan Hariharan (announced, not yet effective) | nothing on file |
+| **APOLLO** Apollo Micro Systems Ltd. | offering | 61 — Decent | 56 — Decent | weaker now (-5) | no signal (1 of 3 gates) | dilution only (completed) | no spin-off; 2 other scheme or capital filings |
+| **531533** Accedere Limited | offering | 50 — Decent | 49 — Mixed | in line (-1) | no signal (0 of 3 gates) | outside the skill's universe | nothing on file |
+
+*Two ratings of the same company: **long-term** uses every year of evidence on file; **latest year** uses only the most recent fiscal year and the last four calls. Latest year ABOVE long-term means the business looks stronger now than its long-run record ("stronger now"); below means weaker now.*
 
 ### The read across the category
 
@@ -811,7 +813,7 @@
 
 *Business quality 40.5% + multibagger fit 27% + risk safety 22.5% + relative to the index 10%; a pillar that cannot be scored is left out and the rest re-weighted. Highest first.*
 
-| # | Company | Rating | Grade | Business quality | Multibagger fit | Risk safety | Relative to index | Evidence |
+| # | Company | Long-term rating | Grade | Business quality | Multibagger fit | Risk safety | Relative to index | Evidence |
 |---:|---|---:|---|---:|---:|---:|---:|---|
 | 1 | BHARTIHEXA | 77 | Strong | 80 | 86 | 60 | 79 | numbers + calls |
 | 2 | COFORGE | 73 | Strong | 67 | 78 | 70 | 88 | numbers + calls |
@@ -899,91 +901,93 @@
 
 ### 3.2 Then against now (ComparisonSkill: full history against the last one year)
 
-| Company | Long-term | Last year | Change | Direction | Quality | Fit | Safety | Index |
-|---|---:|---:|---:|---|---:|---:|---:|---:|
-| BHARTIHEXA | 77 | 65 | -12 | declined | -5 | -31 | +4 | -21 |
-| COFORGE | 73 | 65 | -8 | declined | -5 | -4 | -10 | -21 |
-| BHARTIARTL | 70 | 76 | +6 | improved | +0 | +31 | +0 | -28 |
-| M&M | 70 | 63 | -7 | declined | -3 | -5 | -14 | -13 |
-| PERSISTENT | 70 | 63 | -7 | declined | -3 | -8 | -6 | -25 |
-| BEL | 65 | 58 | -7 | declined | +0 | -12 | -10 | -15 |
-| ABB | 64 | 61 | -3 | declined | +3 | +0 | -6 | -34 |
-| 544811 | 63 | 82 | +19 | improved | +33 | — | +0 | +0 |
-| EMUDHRA | 63 | 63 | +0 | held steady | +4 | +3 | +0 | -23 |
-| TCS | 63 | 64 | +1 | held steady | +1 | +8 | -10 | +10 |
-| KPITTECH | 62 | 52 | -10 | declined | +2 | -27 | -4 | -22 |
-| XTRANET | 62 | 70 | +8 | improved | +3 | — | +22 | -6 |
-| APOLLO | 61 | 56 | -5 | declined | +7 | -23 | -10 | +0 |
-| INSPIRISYS | 59 | 68 | +9 | improved | +13 | +9 | +0 | +9 |
-| MPHASIS | 59 | 58 | -1 | held steady | -1 | -4 | -4 | +12 |
-| RSYSTEMS | 59 | 50 | -9 | declined | +1 | -23 | -10 | -8 |
-| HEXT | 57 | 53 | -4 | declined | -1 | +0 | -10 | -17 |
-| HCLTECH | 56 | 62 | +6 | improved | +2 | +14 | +2 | +11 |
-| SILVERTUC | 56 | 57 | +1 | held steady | +0 | +8 | +0 | -15 |
-| TATAELXSI | 56 | 51 | -5 | declined | -3 | +3 | -10 | -19 |
-| SONATSOFTW | 55 | 50 | -5 | declined | -2 | +0 | -18 | -2 |
-| TAC | 55 | 44 | -11 | declined | -2 | -46 | +8 | +0 |
-| INFY | 54 | 50 | -4 | declined | +0 | -23 | -2 | +21 |
-| REDINGTON | 54 | 49 | -5 | declined | +2 | -7 | -16 | -10 |
-| ZENTEC | 54 | 44 | -10 | declined | +6 | -13 | -10 | -69 |
-| DCI | 53 | 41 | -12 | declined | -1 | — | +0 | -10 |
-| FSL | 53 | 54 | +1 | held steady | -1 | +7 | +0 | -6 |
-| LTM | 53 | 50 | -3 | declined | +4 | -8 | -10 | +6 |
-| LTTS | 53 | 60 | +7 | improved | +4 | -1 | +26 | -2 |
-| TECHD | 53 | 55 | +2 | held steady | +5 | +0 | +0 | — |
-| 544406 | 52 | 49 | -3 | declined | +0 | +0 | +0 | -25 |
-| DLINKINDIA | 52 | 52 | +0 | held steady | +6 | +0 | +0 | -20 |
-| LT | 52 | 52 | +0 | held steady | -1 | +8 | -6 | -4 |
-| SIEMENS | 52 | 49 | -3 | declined | +1 | +0 | -10 | -11 |
-| TATACOMM | 51 | 42 | -9 | declined | +0 | -8 | -26 | -6 |
-| 531533 | 50 | 49 | -1 | held steady | -5 | +6 | +0 | -8 |
-| 544189 | 50 | 54 | +4 | improved | +7 | +3 | +0 | +0 |
-| SAKSOFT | 50 | 49 | -1 | held steady | +2 | +15 | -20 | -15 |
-| 526775 | 49 | 56 | +7 | improved | +14 | +3 | +0 | +0 |
-| 544494 | 49 | 50 | +1 | held steady | +0 | +6 | +0 | -6 |
-| HAPPSTMNDS | 49 | 49 | +0 | held steady | +6 | -8 | -10 | +24 |
-| TATATECH | 48 | 45 | -3 | declined | -4 | +8 | -14 | -8 |
-| MASTEK | 47 | 47 | +0 | held steady | +8 | -8 | -4 | +0 |
-| 544441 | 46 | 34 | -12 | declined | +2 | +0 | -30 | -58 |
-| ESCONET | 46 | 32 | -14 | declined | +2 | — | -42 | -32 |
-| GSTL | 46 | 51 | +5 | improved | -8 | +9 | +0 | +60 |
-| TECHM | 46 | 56 | +10 | improved | +6 | +15 | +0 | +36 |
-| ZENSARTECH | 46 | 45 | -1 | held steady | +8 | -7 | -8 | -8 |
-| IVALUE | 45 | 49 | +4 | improved | +0 | +8 | +10 | -9 |
-| PROTEAN | 45 | 56 | +11 | improved | +5 | +22 | +2 | +25 |
-| BBOX | 44 | 44 | +0 | held steady | +1 | -8 | +16 | -18 |
-| TANLA | 44 | 43 | -1 | held steady | +3 | +0 | -10 | -6 |
-| TTML | 44 | 39 | -5 | declined | +0 | +3 | +0 | -50 |
-| CYIENT | 43 | 48 | +5 | improved | +14 | +11 | -14 | +2 |
-| EXPLEOSOL | 43 | 42 | -1 | held steady | -4 | +0 | -4 | +11 |
-| TRIGYN | 42 | 46 | +4 | improved | +6 | +9 | +0 | +0 |
-| DSSL | 41 | 41 | +0 | held steady | +8 | -16 | +16 | -30 |
-| QUESS | 41 | 52 | +11 | improved | +3 | +16 | +16 | +18 |
-| WIPRO | 41 | 44 | +3 | improved | +7 | +8 | -14 | +15 |
-| HONAUT | 40 | 51 | +11 | improved | +10 | +15 | +10 | +4 |
-| 530175 | 39 | 40 | +1 | held steady | +0 | +3 | +0 | +0 |
-| AAATECH | 39 | 40 | +1 | held steady | +7 | +0 | +0 | -18 |
-| BLUECLOUDS | 39 | 42 | +3 | improved | +0 | +11 | +0 | +0 |
-| TECHLABS | 38 | 36 | -2 | held steady | +0 | -5 | +12 | -36 |
-| ESDS | 37 | 40 | +3 | improved | +4 | +0 | +6 | +0 |
-| STLTECH | 37 | 50 | +13 | improved | +0 | +16 | +2 | +86 |
-| 544471 | 36 | 32 | -4 | declined | +3 | — | -14 | -12 |
-| BSOFT | 36 | 38 | +2 | held steady | +3 | +8 | -8 | +4 |
-| ORIENTTECH | 36 | 46 | +10 | improved | +5 | — | +22 | +0 |
-| SUBEXLTD | 36 | 40 | +4 | improved | +6 | -8 | +18 | +0 |
-| ROXHITECH | 35 | 43 | +8 | improved | +14 | — | +0 | +0 |
-| AXISCADES | 34 | 42 | +8 | improved | +7 | +6 | +16 | -4 |
-| RAILTEL | 34 | 37 | +3 | improved | +3 | +0 | +6 | -3 |
-| ITI | 33 | 38 | +5 | improved | +16 | +3 | +0 | -25 |
-| ROUTE | 33 | 36 | +3 | improved | +14 | -8 | +10 | -22 |
-| GSS | 32 | 34 | +2 | held steady | +0 | +0 | +0 | +22 |
-| SECURKLOUD | 31 | 33 | +2 | held steady | +7 | +0 | +0 | -4 |
-| IDEA | 30 | 39 | +9 | improved | +7 | +16 | -10 | +33 |
-| ADSL | 29 | 36 | +7 | improved | +1 | +0 | +32 | -6 |
-| 3IINFOLTD | 19 | 28 | +9 | improved | +3 | +8 | +30 | -10 |
-| QUICKHEAL | 19 | 26 | +7 | improved | +7 | +16 | +0 | +0 |
+*Two ratings of the same company: **long-term** uses every year of evidence on file; **latest year** uses only the most recent fiscal year and the last four calls. Latest year ABOVE long-term means the business looks stronger now than its long-run record ("stronger now"); below means weaker now.*
 
-*Improved over the last year: TECHD, QUICKHEAL, IVALUE, 544189, AAATECH, GSTL, 544811, 530175, ADSL, ORIENTTECH, ROXHITECH, 3IINFOLTD, WIPRO, HCLTECH, STLTECH, BLUECLOUDS, BHARTIARTL, TCS, ESDS, LTTS, SILVERTUC, 526775, SECURKLOUD, TECHM, PROTEAN, SUBEXLTD, ITI, QUESS, IDEA, ROUTE, AXISCADES, XTRANET, CYIENT, FSL, RAILTEL, TRIGYN, INSPIRISYS, HONAUT, 544494, GSS, BSOFT. Declined: TAC, 544441, DCI, ESCONET, TATACOMM, TECHLABS, 544471, PERSISTENT, HEXT, LTM, COFORGE, INFY, MPHASIS, REDINGTON, BEL, BHARTIHEXA, RSYSTEMS, 544406, ZENTEC, KPITTECH, TTML, TANLA, M&M, SONATSOFTW, SAKSOFT, TATATECH, SIEMENS, ABB, EXPLEOSOL, TATAELXSI, ZENSARTECH, APOLLO, 531533. The last four columns are each pillar's move in points.*
+| Company | Long-term rating | Latest-year rating | Latest minus long-term | Latest year vs long-term | Quality | Fit | Safety | Index |
+|---|---:|---:|---:|---|---:|---:|---:|---:|
+| BHARTIHEXA | 77 | 65 | -12 | weaker now | -5 | -31 | +4 | -21 |
+| COFORGE | 73 | 65 | -8 | weaker now | -5 | -4 | -10 | -21 |
+| BHARTIARTL | 70 | 76 | +6 | stronger now | +0 | +31 | +0 | -28 |
+| M&M | 70 | 63 | -7 | weaker now | -3 | -5 | -14 | -13 |
+| PERSISTENT | 70 | 63 | -7 | weaker now | -3 | -8 | -6 | -25 |
+| BEL | 65 | 58 | -7 | weaker now | +0 | -12 | -10 | -15 |
+| ABB | 64 | 61 | -3 | weaker now | +3 | +0 | -6 | -34 |
+| 544811 | 63 | 82 | +19 | stronger now | +33 | — | +0 | +0 |
+| EMUDHRA | 63 | 63 | +0 | in line | +4 | +3 | +0 | -23 |
+| TCS | 63 | 64 | +1 | in line | +1 | +8 | -10 | +10 |
+| KPITTECH | 62 | 52 | -10 | weaker now | +2 | -27 | -4 | -22 |
+| XTRANET | 62 | 70 | +8 | stronger now | +3 | — | +22 | -6 |
+| APOLLO | 61 | 56 | -5 | weaker now | +7 | -23 | -10 | +0 |
+| INSPIRISYS | 59 | 68 | +9 | stronger now | +13 | +9 | +0 | +9 |
+| MPHASIS | 59 | 58 | -1 | in line | -1 | -4 | -4 | +12 |
+| RSYSTEMS | 59 | 50 | -9 | weaker now | +1 | -23 | -10 | -8 |
+| HEXT | 57 | 53 | -4 | weaker now | -1 | +0 | -10 | -17 |
+| HCLTECH | 56 | 62 | +6 | stronger now | +2 | +14 | +2 | +11 |
+| SILVERTUC | 56 | 57 | +1 | in line | +0 | +8 | +0 | -15 |
+| TATAELXSI | 56 | 51 | -5 | weaker now | -3 | +3 | -10 | -19 |
+| SONATSOFTW | 55 | 50 | -5 | weaker now | -2 | +0 | -18 | -2 |
+| TAC | 55 | 44 | -11 | weaker now | -2 | -46 | +8 | +0 |
+| INFY | 54 | 50 | -4 | weaker now | +0 | -23 | -2 | +21 |
+| REDINGTON | 54 | 49 | -5 | weaker now | +2 | -7 | -16 | -10 |
+| ZENTEC | 54 | 44 | -10 | weaker now | +6 | -13 | -10 | -69 |
+| DCI | 53 | 41 | -12 | weaker now | -1 | — | +0 | -10 |
+| FSL | 53 | 54 | +1 | in line | -1 | +7 | +0 | -6 |
+| LTM | 53 | 50 | -3 | weaker now | +4 | -8 | -10 | +6 |
+| LTTS | 53 | 60 | +7 | stronger now | +4 | -1 | +26 | -2 |
+| TECHD | 53 | 55 | +2 | in line | +5 | +0 | +0 | — |
+| 544406 | 52 | 49 | -3 | weaker now | +0 | +0 | +0 | -25 |
+| DLINKINDIA | 52 | 52 | +0 | in line | +6 | +0 | +0 | -20 |
+| LT | 52 | 52 | +0 | in line | -1 | +8 | -6 | -4 |
+| SIEMENS | 52 | 49 | -3 | weaker now | +1 | +0 | -10 | -11 |
+| TATACOMM | 51 | 42 | -9 | weaker now | +0 | -8 | -26 | -6 |
+| 531533 | 50 | 49 | -1 | in line | -5 | +6 | +0 | -8 |
+| 544189 | 50 | 54 | +4 | stronger now | +7 | +3 | +0 | +0 |
+| SAKSOFT | 50 | 49 | -1 | in line | +2 | +15 | -20 | -15 |
+| 526775 | 49 | 56 | +7 | stronger now | +14 | +3 | +0 | +0 |
+| 544494 | 49 | 50 | +1 | in line | +0 | +6 | +0 | -6 |
+| HAPPSTMNDS | 49 | 49 | +0 | in line | +6 | -8 | -10 | +24 |
+| TATATECH | 48 | 45 | -3 | weaker now | -4 | +8 | -14 | -8 |
+| MASTEK | 47 | 47 | +0 | in line | +8 | -8 | -4 | +0 |
+| 544441 | 46 | 34 | -12 | weaker now | +2 | +0 | -30 | -58 |
+| ESCONET | 46 | 32 | -14 | weaker now | +2 | — | -42 | -32 |
+| GSTL | 46 | 51 | +5 | stronger now | -8 | +9 | +0 | +60 |
+| TECHM | 46 | 56 | +10 | stronger now | +6 | +15 | +0 | +36 |
+| ZENSARTECH | 46 | 45 | -1 | in line | +8 | -7 | -8 | -8 |
+| IVALUE | 45 | 49 | +4 | stronger now | +0 | +8 | +10 | -9 |
+| PROTEAN | 45 | 56 | +11 | stronger now | +5 | +22 | +2 | +25 |
+| BBOX | 44 | 44 | +0 | in line | +1 | -8 | +16 | -18 |
+| TANLA | 44 | 43 | -1 | in line | +3 | +0 | -10 | -6 |
+| TTML | 44 | 39 | -5 | weaker now | +0 | +3 | +0 | -50 |
+| CYIENT | 43 | 48 | +5 | stronger now | +14 | +11 | -14 | +2 |
+| EXPLEOSOL | 43 | 42 | -1 | in line | -4 | +0 | -4 | +11 |
+| TRIGYN | 42 | 46 | +4 | stronger now | +6 | +9 | +0 | +0 |
+| DSSL | 41 | 41 | +0 | in line | +8 | -16 | +16 | -30 |
+| QUESS | 41 | 52 | +11 | stronger now | +3 | +16 | +16 | +18 |
+| WIPRO | 41 | 44 | +3 | stronger now | +7 | +8 | -14 | +15 |
+| HONAUT | 40 | 51 | +11 | stronger now | +10 | +15 | +10 | +4 |
+| 530175 | 39 | 40 | +1 | in line | +0 | +3 | +0 | +0 |
+| AAATECH | 39 | 40 | +1 | in line | +7 | +0 | +0 | -18 |
+| BLUECLOUDS | 39 | 42 | +3 | stronger now | +0 | +11 | +0 | +0 |
+| TECHLABS | 38 | 36 | -2 | in line | +0 | -5 | +12 | -36 |
+| ESDS | 37 | 40 | +3 | stronger now | +4 | +0 | +6 | +0 |
+| STLTECH | 37 | 50 | +13 | stronger now | +0 | +16 | +2 | +86 |
+| 544471 | 36 | 32 | -4 | weaker now | +3 | — | -14 | -12 |
+| BSOFT | 36 | 38 | +2 | in line | +3 | +8 | -8 | +4 |
+| ORIENTTECH | 36 | 46 | +10 | stronger now | +5 | — | +22 | +0 |
+| SUBEXLTD | 36 | 40 | +4 | stronger now | +6 | -8 | +18 | +0 |
+| ROXHITECH | 35 | 43 | +8 | stronger now | +14 | — | +0 | +0 |
+| AXISCADES | 34 | 42 | +8 | stronger now | +7 | +6 | +16 | -4 |
+| RAILTEL | 34 | 37 | +3 | stronger now | +3 | +0 | +6 | -3 |
+| ITI | 33 | 38 | +5 | stronger now | +16 | +3 | +0 | -25 |
+| ROUTE | 33 | 36 | +3 | stronger now | +14 | -8 | +10 | -22 |
+| GSS | 32 | 34 | +2 | in line | +0 | +0 | +0 | +22 |
+| SECURKLOUD | 31 | 33 | +2 | in line | +7 | +0 | +0 | -4 |
+| IDEA | 30 | 39 | +9 | stronger now | +7 | +16 | -10 | +33 |
+| ADSL | 29 | 36 | +7 | stronger now | +1 | +0 | +32 | -6 |
+| 3IINFOLTD | 19 | 28 | +9 | stronger now | +3 | +8 | +30 | -10 |
+| QUICKHEAL | 19 | 26 | +7 | stronger now | +7 | +16 | +0 | +0 |
+
+*Stronger now than their long-term record: TECHD, QUICKHEAL, IVALUE, 544189, AAATECH, GSTL, 544811, 530175, ADSL, ORIENTTECH, ROXHITECH, 3IINFOLTD, WIPRO, HCLTECH, STLTECH, BLUECLOUDS, BHARTIARTL, TCS, ESDS, LTTS, SILVERTUC, 526775, SECURKLOUD, TECHM, PROTEAN, SUBEXLTD, ITI, QUESS, IDEA, ROUTE, AXISCADES, XTRANET, CYIENT, FSL, RAILTEL, TRIGYN, INSPIRISYS, HONAUT, 544494, GSS, BSOFT. Weaker now: TAC, 544441, DCI, ESCONET, TATACOMM, TECHLABS, 544471, PERSISTENT, HEXT, LTM, COFORGE, INFY, MPHASIS, REDINGTON, BEL, BHARTIHEXA, RSYSTEMS, 544406, ZENTEC, KPITTECH, TTML, TANLA, M&M, SONATSOFTW, SAKSOFT, TATATECH, SIEMENS, ABB, EXPLEOSOL, TATAELXSI, ZENSARTECH, APOLLO, 531533. The last four columns are each pillar's latest-year points minus its long-term points.*
 
 ### 3.3 The numbers
 
@@ -1347,7 +1351,7 @@
 
 ### 3.7 Against the Nifty 50 (StockToIndexPriceEarningsRatio)
 
-| Company | Long view | Last year | Price ÷ index, 5y | PAT ÷ index, 5y | Op. profit ÷ index, 5y | PAT ÷ index, 1y | Op. profit ÷ index, 1y |
+| Company | Long-term view | Latest-year view | Price ÷ index, 5y | PAT ÷ index, 5y | Op. profit ÷ index, 5y | PAT ÷ index, 1y | Op. profit ÷ index, 1y |
 |---|---|---|---:|---:|---:|---:|---:|
 | BHARTIHEXA | GAINED STRONGLY on the index | GAINED on the index | — | — | +132% | +2% | +15% |
 | COFORGE | GAINED STRONGLY on the index | GAINED on the index | +16% | +37% | +88% | +64% | +71% |

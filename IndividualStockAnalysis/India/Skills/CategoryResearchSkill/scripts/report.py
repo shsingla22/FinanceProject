@@ -1179,6 +1179,10 @@ def render_company(f: dict, run: dict, out_dir: Path) -> str:
 # ------------------------------------------------------------------ writing
 
 def write_all(run: dict, evidence: dict, out_dir: Path) -> dict:
+    for f in run["facts"]:                         # a run saved before a field existed still renders
+        f.setdefault("highlights", {})
+        f.setdefault("exchange", "NSE")
+        f.setdefault("outside_constituents", False)
     out_dir.mkdir(parents=True, exist_ok=True)
     comp = out_dir / "companies"
     comp.mkdir(exist_ok=True)
