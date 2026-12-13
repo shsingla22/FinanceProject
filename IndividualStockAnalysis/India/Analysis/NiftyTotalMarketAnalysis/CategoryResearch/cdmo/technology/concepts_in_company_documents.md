@@ -12,35 +12,35 @@
 | 2 | Good manufacturing practice and inspections | The rulebook for making medicines, and the regulator's visits that decide whether a plant may keep shipping. | 91 | Quality and regulation |
 | 3 | Scale-up and technology transfer | Taking a recipe from grams in a lab to kilograms in a pilot plant to tonnes in a factory, and handing it over without losing quality. | 91 | Process development and scale-up |
 | 4 | Custom synthesis of active ingredients (API) | Making the active ingredient of a patented medicine to order for the company that owns it. | 90 | Small-molecule drug substance |
-| 5 | Domestic contract manufacturing | Making branded tablets, syrups and injections for Indian marketing companies that own no factory. | 88 | Drug product and fill-finish |
-| 6 | Regulatory filings | The documents that let a factory's product be used in an approved medicine. | 78 | Quality and regulation |
-| 7 | Innovator and biotech customers | The patent-owning drug companies, large and small, that hire a CDMO. | 78 | Contracts, customers and capacity |
-| 8 | Contract structures | How the work is paid for — by the scientist-year, by the project, or by guaranteed long-term supply. | 77 | Contracts, customers and capacity |
-| 9 | The molecule pipeline by phase | How many customer molecules a company is working on at each stage — early trials, late trials, on the market. | 73 | Contracts, customers and capacity |
-| 10 | China plus one and the Biosecure Act | Western drug companies adding suppliers outside China, pushed by a US law restricting certain Chinese biotech contractors. | 67 | Contracts, customers and capacity |
-| 11 | Biologics manufacturing | Growing living cells in steel or plastic tanks so that they produce a protein medicine, then purifying it. | 56 | Biologics and new modalities |
-| 12 | Intermediates and key starting materials | The chemical building blocks, made in several steps, from which the active ingredient is finally assembled. | 54 | Small-molecule drug substance |
-| 13 | Process development and route scouting | Finding the shortest, safest, cheapest recipe to make a molecule, and proving it works every time. | 52 | Process development and scale-up |
-| 14 | Process validation | Making several full-size batches in a row to prove to the regulator that the factory makes the same thing every time. | 52 | Process development and scale-up |
-| 15 | Custom synthesis for agrochemicals and speciality chemicals | The same contract-making model applied to crop-protection and speciality chemical innovators. | 48 | Small-molecule drug substance |
-| 16 | Oral solid dosage | Tablets and capsules, made by blending, granulating, pressing and coating powders. | 47 | Drug product and fill-finish |
-| 17 | GLP-1 medicines | The diabetes and weight-loss peptides — semaglutide, liraglutide, tirzepatide — behind the current capacity race. | 43 | Peptides and oligonucleotides |
-| 18 | Peptide synthesis | Building a chain of amino acids link by link — on resin beads (solid phase) or in solution — then cutting it free and purifying it. | 43 | Peptides and oligonucleotides |
-| 19 | Soft gelatin capsules and complex products | Hard-to-make forms — liquid-filled soft capsules, long-acting injections, liposomes, microspheres. | 40 | Drug product and fill-finish |
-| 20 | Special chemistries | Difficult or dangerous reactions — very cold, very high pressure, explosive gases, continuous flow — that few plants can run. | 40 | Small-molecule drug substance |
-| 21 | Biosimilars | Close copies of biologic medicines whose patents have ended. | 37 | Biologics and new modalities |
-| 22 | Sterile injectables and fill-finish | Filling germ-free medicine into vials, syringes and cartridges inside sealed clean rooms — the scarcest capacity in the industry. | 35 | Drug product and fill-finish |
-| 23 | Purification and freeze-drying | Separating the right molecule from near-identical wrong ones on large chromatography columns, then drying it gently into a powder. | 35 | Peptides and oligonucleotides |
-| 24 | High-potency ingredients (HPAPI) | Substances so strong that a speck harms the worker, made inside sealed, negative-pressure enclosures. | 34 | Small-molecule drug substance |
-| 25 | Formulation development | Designing the tablet, capsule or injection — what else goes in besides the active ingredient so it survives, dissolves and works. | 33 | Drug product and fill-finish |
-| 26 | Preclinical testing (DMPK and toxicology) | Testing in the lab and in animals how a candidate is absorbed, where it goes and whether it is poisonous, before any human takes it. | 32 | Discovery and research services |
-| 27 | Biocatalysis and fermentation | Using enzymes or microbes as tiny factories to do a chemical step more cleanly than chemistry can. | 31 | Small-molecule drug substance |
-| 28 | Drug-device combinations | Medicine and its injector sold as one product — the pre-filled pen, syringe or auto-injector. | 31 | Drug product and fill-finish |
-| 29 | Analytical development | Building the tests that prove what is in the vessel — how pure, which impurities, how stable. | 28 | Process development and scale-up |
-| 30 | Clinical-stage supply | Making the small, carefully documented batches that are given to volunteers and patients in trials. | 27 | Discovery and research services |
-| 31 | Microbial and recombinant production | Getting bacteria or yeast to make a protein or peptide by giving them the gene for it. | 25 | Biologics and new modalities |
-| 32 | Antibody-drug conjugates (ADC) | A guided missile — an antibody that finds the cancer cell, chemically tied to a poison that kills it. | 23 | Biologics and new modalities |
-| 33 | Data integrity and impurities | Proving the test results are genuine and that no harmful trace chemicals are present. | 22 | Quality and regulation |
+| 5 | Regulatory filings | The documents that let a factory's product be used in an approved medicine. | 78 | Quality and regulation |
+| 6 | Innovator and biotech customers | The patent-owning drug companies, large and small, that hire a CDMO. | 78 | Contracts, customers and capacity |
+| 7 | Contract structures | How the work is paid for — by the scientist-year, by the project, or by guaranteed long-term supply. | 77 | Contracts, customers and capacity |
+| 8 | The molecule pipeline by phase | How many customer molecules a company is working on at each stage — early trials, late trials, on the market. | 73 | Contracts, customers and capacity |
+| 9 | China plus one and the Biosecure Act | Western drug companies adding suppliers outside China, pushed by a US law restricting certain Chinese biotech contractors. | 67 | Contracts, customers and capacity |
+| 10 | Biologics manufacturing | Growing living cells in steel or plastic tanks so that they produce a protein medicine, then purifying it. | 56 | Biologics and new modalities |
+| 11 | Intermediates and key starting materials | The chemical building blocks, made in several steps, from which the active ingredient is finally assembled. | 54 | Small-molecule drug substance |
+| 12 | Process development and route scouting | Finding the shortest, safest, cheapest recipe to make a molecule, and proving it works every time. | 52 | Process development and scale-up |
+| 13 | Process validation | Making several full-size batches in a row to prove to the regulator that the factory makes the same thing every time. | 52 | Process development and scale-up |
+| 14 | Custom synthesis for agrochemicals and speciality chemicals | The same contract-making model applied to crop-protection and speciality chemical innovators. | 48 | Small-molecule drug substance |
+| 15 | Oral solid dosage | Tablets and capsules, made by blending, granulating, pressing and coating powders. | 47 | Drug product and fill-finish |
+| 16 | GLP-1 medicines | The diabetes and weight-loss peptides — semaglutide, liraglutide, tirzepatide — behind the current capacity race. | 43 | Peptides and oligonucleotides |
+| 17 | Peptide synthesis | Building a chain of amino acids link by link — on resin beads (solid phase) or in solution — then cutting it free and purifying it. | 43 | Peptides and oligonucleotides |
+| 18 | Soft gelatin capsules and complex products | Hard-to-make forms — liquid-filled soft capsules, long-acting injections, liposomes, microspheres. | 40 | Drug product and fill-finish |
+| 19 | Special chemistries | Difficult or dangerous reactions — very cold, very high pressure, explosive gases, continuous flow — that few plants can run. | 40 | Small-molecule drug substance |
+| 20 | Biosimilars | Close copies of biologic medicines whose patents have ended. | 37 | Biologics and new modalities |
+| 21 | Sterile injectables and fill-finish | Filling germ-free medicine into vials, syringes and cartridges inside sealed clean rooms — the scarcest capacity in the industry. | 35 | Drug product and fill-finish |
+| 22 | Purification and freeze-drying | Separating the right molecule from near-identical wrong ones on large chromatography columns, then drying it gently into a powder. | 35 | Peptides and oligonucleotides |
+| 23 | High-potency ingredients (HPAPI) | Substances so strong that a speck harms the worker, made inside sealed, negative-pressure enclosures. | 34 | Small-molecule drug substance |
+| 24 | Formulation development | Designing the tablet, capsule or injection — what else goes in besides the active ingredient so it survives, dissolves and works. | 33 | Drug product and fill-finish |
+| 25 | Preclinical testing (DMPK and toxicology) | Testing in the lab and in animals how a candidate is absorbed, where it goes and whether it is poisonous, before any human takes it. | 32 | Discovery and research services |
+| 26 | Biocatalysis and fermentation | Using enzymes or microbes as tiny factories to do a chemical step more cleanly than chemistry can. | 31 | Small-molecule drug substance |
+| 27 | Drug-device combinations | Medicine and its injector sold as one product — the pre-filled pen, syringe or auto-injector. | 31 | Drug product and fill-finish |
+| 28 | Analytical development | Building the tests that prove what is in the vessel — how pure, which impurities, how stable. | 28 | Process development and scale-up |
+| 29 | Clinical-stage supply | Making the small, carefully documented batches that are given to volunteers and patients in trials. | 27 | Discovery and research services |
+| 30 | Microbial and recombinant production | Getting bacteria or yeast to make a protein or peptide by giving them the gene for it. | 25 | Biologics and new modalities |
+| 31 | Antibody-drug conjugates (ADC) | A guided missile — an antibody that finds the cancer cell, chemically tied to a poison that kills it. | 23 | Biologics and new modalities |
+| 32 | Data integrity and impurities | Proving the test results are genuine and that no harmful trace chemicals are present. | 22 | Quality and regulation |
+| 33 | Domestic contract manufacturing | Making branded tablets, syrups and injections for Indian marketing companies that own no factory. | 20 | Drug product and fill-finish |
 | 34 | Cell, gene and mRNA therapies | Medicines made of genes, engineered cells or messenger RNA rather than of a chemical or a protein. | 17 | Biologics and new modalities |
 | 35 | Oligonucleotides | Short strands of DNA- or RNA-like material, built link by link like peptides, that switch a gene's message off. | 17 | Peptides and oligonucleotides |
 | 36 | Drug discovery services | Scientists for hire who design and make thousands of candidate molecules and test them against a disease target. | 17 | Discovery and research services |
@@ -355,11 +355,11 @@
 
 **In plain words:** Making branded tablets, syrups and injections for Indian marketing companies that own no factory.
 
-**Who:** 88 member companies speak of it as their business; 97 mention it at all (1,435 mentions). Most: EXCELINDUS, AETHER, INDSWFTLAB, RALLIS, JUBLPHARMA, AUROPHARMA, KREBSBIO, ACCPL, GODREJAGRO, PUNJABCHEM, VIVIMEDLAB, GUFICBIO.
+**Who:** 20 member companies speak of it as their business; 35 mention it at all (206 mentions). Most: INNOVACAP, ACCPL, KREBSBIO, MAKERSL, SOTAC, AKUMS, COHANCE, BROOKS, BETA, WINDLAS, FREDUN, PUNJABCHEM.
 
-- **Excel Industries Limited (EXCELINDUS)**, About the business (AnalystSkill): "icals in bulk to other manufacturers rather than to consumers: agrochemical companies that turn its intermediates into crop-protection products, industrial customers buying water-treatment and biocide chemicals, polymer makers, and pharmaceutical companies buying intermediates and finished APIs; it also does dedicated contract manufacturing for multinational customers under…"
-- **Aether Industries Ltd. (AETHER)**, Call, May 2026: "We continue to develop and deepen our relationship with existing customers by entering into new CRAMS projects with them, which fills up the pipeline of the CRAMS , which will further on lead into exclusive manufacturing, contract manufacturing. In the last fiscal year, as Rohan mentioned, we have commercialized the Site 3++, increased our revenue from Site 4 and also…"
-- **Ind-Swift Laboratories Limited (INDSWFTLAB)**, About the business (AnalystSkill): "- Contract manufacturing / CDMO (exports): Making finished products for global generic majors — Viatris (Ibuprofen and Clarithromycin granules, technology transferred in), Arrotex (Macrogol, developed by Ind-Swift) and Tiefenbacher (Atorvastatin+Ezetimibe, with profit sharing) — at roughly 27% of sales (about ₹65 crore in Q2 FY27), expected t"
+- **Innova Captab Limited (INNOVACAP)**, Call, Nov 2024: "If you see our domestic CDMO business, you will find there are only few companies who have crossed the thousand crores marks, right? So, now as you see that the regulator also has imposed a lot of things like the revised Schedule M and now the pharma plant is like a big investment."
+- **Accretion Pharmaceuticals Limited (ACCPL)**, About the business (AnalystSkill): "- CDMO / contract development and manufacturing (including private label and third-party manufacturing): The core and essentially the whole business: it develops and manufactures formulations to customers' specifications, who then market them under their own brands — management says domestic sales are 'contract manufacturing only as of now', so this covers almost all of…"
+- **Krebs Biochemicals and Industries Limited (KREBSBIO)**, Annual Report 2026: "ng materials; b) receiving advances; c) lease and licenses arrangement d) accepting loans/inter-corporate deposits accordance with the provisions of Companies Act; e) transfer of any resources, services or obligations to meet company’s business objectives/ requirements; f) conversion of materials on job work basis, loan license manufacturing arrangement, contract…"
 
 ## Quality and regulation
 

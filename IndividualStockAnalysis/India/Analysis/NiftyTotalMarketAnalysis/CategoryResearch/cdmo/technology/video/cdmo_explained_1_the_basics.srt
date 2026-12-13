@@ -1,0 +1,719 @@
+1
+00:00:00,000 --> 00:00:00,595
+Welcome.
+
+2
+00:00:00,595 --> 00:00:06,097
+This series explains the business of making medicines for other companies.
+
+3
+00:00:06,097 --> 00:00:08,626
+It is called the C D M O business.
+
+4
+00:00:08,626 --> 00:00:16,061
+We will go slowly, with everyday comparisons and real examples, and no science background is needed.
+
+5
+00:00:16,061 --> 00:00:17,623
+There are six videos.
+
+6
+00:00:17,623 --> 00:00:20,077
+This first one covers the basics.
+
+7
+00:00:20,077 --> 00:00:24,836
+The second and third go through each stage of making a medicine.
+
+8
+00:00:24,836 --> 00:00:31,900
+The fourth and fifth are about peptides, the family that includes the famous weight loss drugs.
+
+9
+00:00:31,900 --> 00:00:37,848
+And the sixth follows one medicine for twelve years, and then follows the money.
+
+10
+00:00:39,148 --> 00:00:43,719
+Let us start with a comparison we will use all the way through.
+
+11
+00:00:43,719 --> 00:00:47,781
+Imagine a famous chef who has invented a wonderful dish.
+
+12
+00:00:47,781 --> 00:00:49,232
+She owns the recipe.
+
+13
+00:00:49,232 --> 00:00:54,964
+But she does not want to build a huge kitchen for a dish that might never sell.
+
+14
+00:00:54,964 --> 00:00:57,430
+So she hires a commercial kitchen.
+
+15
+00:00:57,430 --> 00:01:04,105
+That kitchen first works out how to cook her recipe for ten thousand people instead of four.
+
+16
+00:01:04,105 --> 00:01:08,458
+Safely, at a sensible cost, and tasting the same every time.
+
+17
+00:01:08,458 --> 00:01:13,101
+Then it cooks the dish for her, year after year, under her name.
+
+18
+00:01:13,101 --> 00:01:17,962
+In our industry, the chef is the drug company that owns the patent.
+
+19
+00:01:17,962 --> 00:01:20,718
+The commercial kitchen is the C D M O.
+
+20
+00:01:20,718 --> 00:01:26,885
+And the health inspector, who can close the kitchen overnight, is the drug regulator.
+
+21
+00:01:28,185 --> 00:01:30,693
+What do the letters stand for?
+
+22
+00:01:30,693 --> 00:01:36,209
+C D M O means contract development and manufacturing organisation.
+
+23
+00:01:36,209 --> 00:01:39,887
+Contract, because it works for someone else.
+
+24
+00:01:39,887 --> 00:01:44,819
+Development, because it works out how to make the medicine.
+
+25
+00:01:44,819 --> 00:01:48,162
+Manufacturing, because it then makes it.
+
+26
+00:01:48,162 --> 00:01:50,669
+You will see other labels too.
+
+27
+00:01:50,669 --> 00:01:54,347
+A C R O is a contract research organisation.
+
+28
+00:01:54,347 --> 00:01:58,861
+It sells research work, such as testing new molecules.
+
+29
+00:01:58,861 --> 00:02:02,873
+A C M O only manufactures, to a finished recipe.
+
+30
+00:02:02,873 --> 00:02:10,228
+And a C R D M O does all three, research, development and manufacturing, under one roof.
+
+31
+00:02:10,228 --> 00:02:16,414
+Indian companies also use older names, such as CRAMS and custom synthesis.
+
+32
+00:02:16,414 --> 00:02:19,506
+They all mean roughly the same thing.
+
+33
+00:02:19,506 --> 00:02:22,516
+What really matters is one question.
+
+34
+00:02:22,516 --> 00:02:24,271
+Whose medicine is it?
+
+35
+00:02:25,571 --> 00:02:28,347
+Here is why that question matters.
+
+36
+00:02:28,347 --> 00:02:32,755
+The same factory can do three different kinds of work.
+
+37
+00:02:32,755 --> 00:02:33,082
+One.
+
+38
+00:02:33,082 --> 00:02:38,470
+It makes a patented medicine for the company that owns the patent.
+
+39
+00:02:38,470 --> 00:02:40,593
+That is true C D M O work.
+
+40
+00:02:40,593 --> 00:02:45,410
+The customer cannot easily leave, and the margins are high.
+
+41
+00:02:45,410 --> 00:02:45,736
+Two.
+
+42
+00:02:45,736 --> 00:02:50,961
+It makes its own copy of an old medicine and sells it to anyone.
+
+43
+00:02:50,961 --> 00:02:55,941
+That is a generic business, and prices are set by the market.
+
+44
+00:02:55,941 --> 00:02:56,431
+Three.
+
+45
+00:02:56,431 --> 00:03:02,146
+It makes ordinary tablets for Indian brand owners who have no factory.
+
+46
+00:03:02,146 --> 00:03:05,412
+That is domestic contract manufacturing.
+
+47
+00:03:05,412 --> 00:03:09,984
+The customer can leave next month, and margins are thin.
+
+48
+00:03:09,984 --> 00:03:11,943
+Many companies do a mix.
+
+49
+00:03:11,943 --> 00:03:14,556
+So always ask, how much of each?
+
+50
+00:03:15,856 --> 00:03:18,326
+Now, what is a medicine made of?
+
+51
+00:03:18,326 --> 00:03:20,642
+Take a simple headache tablet.
+
+52
+00:03:20,642 --> 00:03:25,969
+Only a small part of it is the chemical that actually stops the pain.
+
+53
+00:03:25,969 --> 00:03:32,067
+That working chemical is called the active pharmaceutical ingredient, or A P I.
+
+54
+00:03:32,067 --> 00:03:35,387
+The trade also calls it the drug substance.
+
+55
+00:03:35,387 --> 00:03:42,258
+The rest of the tablet is inactive material that holds it together and helps it dissolve.
+
+56
+00:03:42,258 --> 00:03:47,430
+The finished tablet is called the drug product, or the formulation.
+
+57
+00:03:47,430 --> 00:03:51,444
+In our kitchen, the A P I is the cooked dish itself.
+
+58
+00:03:51,444 --> 00:03:55,150
+The drug product is the dish, plated and packed.
+
+59
+00:03:55,150 --> 00:03:57,852
+Some companies make only the A P I.
+
+60
+00:03:57,852 --> 00:04:00,631
+Some make only the finished product.
+
+61
+00:04:00,631 --> 00:04:01,635
+Some do both.
+
+62
+00:04:02,935 --> 00:04:05,473
+An A P I is not made in one step.
+
+63
+00:04:05,473 --> 00:04:12,550
+It is built up in stages, like a dish made from stock, then a sauce, then the final cooking.
+
+64
+00:04:12,550 --> 00:04:15,781
+The chain begins with basic raw chemicals.
+
+65
+00:04:15,781 --> 00:04:21,782
+From these come the key starting materials, which the trade shortens to K S M.
+
+66
+00:04:21,782 --> 00:04:25,782
+Then come the intermediates, each one a step closer.
+
+67
+00:04:25,782 --> 00:04:26,936
+Then the A P I.
+
+68
+00:04:26,936 --> 00:04:29,166
+And finally the drug product.
+
+69
+00:04:29,166 --> 00:04:37,321
+India imports about a third of its A P I needs, and about three quarters of those imports come from China.
+
+70
+00:04:37,321 --> 00:04:44,475
+So even an Indian factory often depends on Chinese chemicals at the very start of this chain.
+
+71
+00:04:45,775 --> 00:04:52,209
+Medicines come in three families, and they are made in completely different ways.
+
+72
+00:04:52,209 --> 00:04:55,069
+The first family is small molecules.
+
+73
+00:04:55,069 --> 00:05:01,503
+These are tiny, simple chemicals made by chemistry, and usually taken as tablets.
+
+74
+00:05:01,503 --> 00:05:03,012
+Paracetamol is one.
+
+75
+00:05:03,012 --> 00:05:05,395
+The third family is biologics.
+
+76
+00:05:05,395 --> 00:05:12,942
+These are huge, complicated proteins, made by living cells grown in tanks, and always injected.
+
+77
+00:05:12,942 --> 00:05:16,516
+Most modern antibody medicines are biologics.
+
+78
+00:05:16,516 --> 00:05:19,853
+In between is the second family, peptides.
+
+79
+00:05:19,853 --> 00:05:24,142
+A peptide is a medium sized chain, built link by link.
+
+80
+00:05:24,142 --> 00:05:27,478
+The famous weight loss drugs are peptides.
+
+81
+00:05:27,478 --> 00:05:34,469
+Peptides are precise like biologics, but can be built by chemistry like small molecules.
+
+82
+00:05:34,469 --> 00:05:40,029
+That is why Indian chemistry companies can enter the peptide business.
+
+83
+00:05:41,329 --> 00:05:48,063
+A new medicine takes about ten and a half years from the first human test to approval.
+
+84
+00:05:48,063 --> 00:05:52,918
+First comes discovery, where thousands of molecules are tried.
+
+85
+00:05:52,918 --> 00:05:58,477
+Then preclinical testing, for safety, in the laboratory and in animals.
+
+86
+00:05:58,477 --> 00:06:01,531
+Then three phases of testing in people.
+
+87
+00:06:01,531 --> 00:06:03,645
+Phase one asks, is it safe?
+
+88
+00:06:03,645 --> 00:06:07,012
+It involves twenty to a hundred volunteers.
+
+89
+00:06:07,012 --> 00:06:09,283
+Phase two asks, does it work?
+
+90
+00:06:09,283 --> 00:06:11,084
+A few hundred patients.
+
+91
+00:06:11,084 --> 00:06:15,860
+Phase three confirms it in hundreds or thousands of patients.
+
+92
+00:06:15,860 --> 00:06:20,636
+Then the regulator reviews everything, including the factory.
+
+93
+00:06:20,636 --> 00:06:22,594
+Only then can it be sold.
+
+94
+00:06:22,594 --> 00:06:27,135
+Each stage needs more of the medicine than the one before.
+
+95
+00:06:27,135 --> 00:06:29,876
+Grams, then kilograms, then tonnes.
+
+96
+00:06:31,176 --> 00:06:34,979
+Here is the fact that shapes this whole business.
+
+97
+00:06:34,979 --> 00:06:36,532
+Most medicines fail.
+
+98
+00:06:36,532 --> 00:06:42,509
+Out of every hundred that start phase one, about fifty two move to phase two.
+
+99
+00:06:42,509 --> 00:06:46,857
+Of those, only about twenty nine percent pass phase two.
+
+100
+00:06:46,857 --> 00:06:48,797
+That is the great filter.
+
+101
+00:06:48,797 --> 00:06:55,628
+Then fifty eight percent pass phase three, and ninety one percent of those are approved.
+
+102
+00:06:55,628 --> 00:07:03,935
+Multiply it out, and only about one in thirteen medicines that enter human testing ever reaches the market.
+
+103
+00:07:03,935 --> 00:07:05,720
+Think of a film studio.
+
+104
+00:07:05,720 --> 00:07:10,300
+It funds many scripts, knowing only a few will become hits.
+
+105
+00:07:10,300 --> 00:07:12,939
+A C D M O is in the same position.
+
+106
+00:07:12,939 --> 00:07:17,519
+It works on many molecules, knowing most will be abandoned.
+
+107
+00:07:18,819 --> 00:07:22,988
+This leads to the most important phrase in the industry.
+
+108
+00:07:22,988 --> 00:07:24,476
+Follow the molecule.
+
+109
+00:07:24,476 --> 00:07:28,719
+A C D M O earns small fees while a molecule is in trials.
+
+110
+00:07:28,719 --> 00:07:38,693
+But if that molecule reaches the market, the quantities jump from kilograms to tonnes, and the income jumps with them, for many years.
+
+111
+00:07:38,693 --> 00:07:42,787
+So the value comes from the few molecules that survive.
+
+112
+00:07:42,787 --> 00:07:44,499
+Here is a real example.
+
+113
+00:07:44,499 --> 00:07:55,142
+The largest company in this field, WuXi AppTec of China, was working on three thousand four hundred and fifty two molecules at the end of 2025.
+
+114
+00:07:55,142 --> 00:07:58,492
+Only eighty three of them were on the market.
+
+115
+00:07:58,492 --> 00:08:01,246
+That is about two and a half percent.
+
+116
+00:08:01,246 --> 00:08:04,149
+But those few carry most of the volume.
+
+117
+00:08:05,449 --> 00:08:10,166
+Why would a drug company hire someone else to make its medicine?
+
+118
+00:08:10,166 --> 00:08:11,124
+Four reasons.
+
+119
+00:08:11,124 --> 00:08:15,547
+First, to avoid building a factory for a drug that may fail.
+
+120
+00:08:15,547 --> 00:08:22,475
+A modern plant can cost hundreds of millions of dollars and take three to five years to build.
+
+121
+00:08:22,475 --> 00:08:25,645
+Second, many drug companies today are tiny.
+
+122
+00:08:25,645 --> 00:08:30,509
+They are a dozen scientists with a patent and some investor money.
+
+123
+00:08:30,509 --> 00:08:34,416
+They have no factory at all, so they hire everything.
+
+124
+00:08:34,416 --> 00:08:35,374
+Third, speed.
+
+125
+00:08:35,374 --> 00:08:40,828
+A company that has scaled up a hundred medicines does the next one faster.
+
+126
+00:08:40,828 --> 00:08:42,818
+And fourth, special skills.
+
+127
+00:08:42,818 --> 00:08:51,147
+Some chemistry is so dangerous, or some medicines so strong, that only a few plants in the world can handle them.
+
+128
+00:08:51,147 --> 00:08:57,265
+About thirty percent of this work is now hired out, and the share rises every year.
+
+129
+00:08:58,565 --> 00:08:59,987
+Now the other side.
+
+130
+00:08:59,987 --> 00:09:01,633
+Why do customers stay?
+
+131
+00:09:01,633 --> 00:09:07,621
+When a medicine is approved, the factory that makes it is named in the approval.
+
+132
+00:09:07,621 --> 00:09:20,044
+To move to another factory, the drug company must transfer all the knowledge, make fresh test batches to prove the new plant works, and file with the regulator again.
+
+133
+00:09:20,044 --> 00:09:28,052
+That takes one to two years, costs millions of dollars, and risks the new product being slightly different.
+
+134
+00:09:28,052 --> 00:09:30,522
+So nobody moves unless they must.
+
+135
+00:09:30,522 --> 00:09:36,434
+This means a C D M O has real pricing power on medicines already on the market.
+
+136
+00:09:36,434 --> 00:09:39,877
+But on early stage work there is no such lock.
+
+137
+00:09:39,877 --> 00:09:41,523
+Customers shop around.
+
+138
+00:09:41,523 --> 00:09:43,095
+Sticky once approved.
+
+139
+00:09:43,095 --> 00:09:44,142
+Fickle before.
+
+140
+00:09:45,442 --> 00:09:47,019
+One more basic idea.
+
+141
+00:09:47,019 --> 00:09:49,856
+Most of a C D M O's costs are fixed.
+
+142
+00:09:49,856 --> 00:09:57,975
+The buildings, the equipment and the trained people must be paid for whether the plant is busy or idle.
+
+143
+00:09:57,975 --> 00:09:59,315
+Think of a hotel.
+
+144
+00:09:59,315 --> 00:10:05,227
+The cost of running it is almost the same whether it is half empty or full.
+
+145
+00:10:05,227 --> 00:10:08,379
+So the profit depends on how full it is.
+
+146
+00:10:08,379 --> 00:10:09,956
+The same holds here.
+
+147
+00:10:09,956 --> 00:10:11,138
+A real example.
+
+148
+00:10:11,138 --> 00:10:18,153
+The Swiss peptide maker PolyPeptide earned a margin of under three percent in early 2025.
+
+149
+00:10:18,153 --> 00:10:24,932
+A year later, with sales forty two percent higher, its margin was over twenty percent.
+
+150
+00:10:24,932 --> 00:10:26,508
+Same plants, fuller.
+
+151
+00:10:26,508 --> 00:10:30,765
+And plants must be built before the demand is certain.
+
+152
+00:10:30,765 --> 00:10:32,735
+That is the central risk.
+
+153
+00:10:34,035 --> 00:10:36,061
+And finally, the inspector.
+
+154
+00:10:36,061 --> 00:10:44,465
+A factory that sells medicine to America must satisfy the United States Food and Drug Administration, the F D A.
+
+155
+00:10:44,465 --> 00:10:49,342
+Its inspectors visit, often without warning, and read everything.
+
+156
+00:10:49,342 --> 00:10:57,671
+If they find serious problems, they can stop the approval of every new product from that factory, not just one.
+
+157
+00:10:57,671 --> 00:11:08,176
+In 2025 and 2026, one troubled filling plant in the American town of Bloomington held up medicines belonging to several different companies.
+
+158
+00:11:08,176 --> 00:11:13,053
+So one factory's quality problem becomes many customers' problem.
+
+159
+00:11:13,053 --> 00:11:21,232
+That is why customers audit their C D M Os constantly, and why a clean inspection record is worth real money.
+
+160
+00:11:22,532 --> 00:11:24,262
+Where does India stand?
+
+161
+00:11:24,262 --> 00:11:30,203
+The world market for this work is about one hundred and thirty billion dollars.
+
+162
+00:11:30,203 --> 00:11:33,362
+India has only two to three percent of it.
+
+163
+00:11:33,362 --> 00:11:35,693
+China has about twenty percent.
+
+164
+00:11:35,693 --> 00:11:46,297
+One Chinese company alone, WuXi AppTec, is about twice the size of all of India's contract research and manufacturing companies put together.
+
+165
+00:11:46,297 --> 00:11:47,651
+So India is small.
+
+166
+00:11:47,651 --> 00:11:51,186
+But it is growing about fifteen percent a year.
+
+167
+00:11:51,186 --> 00:11:57,278
+It has more American inspected plants than any country outside the United States.
+
+168
+00:11:57,278 --> 00:12:00,286
+Its plants and its scientists cost less.
+
+169
+00:12:00,286 --> 00:12:05,851
+And Western companies are now looking for a second supplier outside China.
+
+170
+00:12:05,851 --> 00:12:14,124
+One study expects the Indian industry to grow from about three billion dollars to over twenty billion by 2035.
+
+171
+00:12:15,424 --> 00:12:17,641
+Let us repeat the main points.
+
+172
+00:12:17,641 --> 00:12:20,006
+A C D M O is a kitchen for hire.
+
+173
+00:12:20,006 --> 00:12:22,149
+It does not own the medicine.
+
+174
+00:12:22,149 --> 00:12:27,100
+A medicine is an active ingredient, turned into a finished product.
+
+175
+00:12:27,100 --> 00:12:32,938
+Most new medicines fail, so the value comes from the few that reach the market.
+
+176
+00:12:32,938 --> 00:12:35,081
+That is, follow the molecule.
+
+177
+00:12:35,081 --> 00:12:38,702
+Customers are sticky once a medicine is approved.
+
+178
+00:12:38,702 --> 00:12:41,806
+Profit depends on how full the plants are.
+
+179
+00:12:41,806 --> 00:12:44,615
+And the inspector can stop everything.
+
+180
+00:12:44,615 --> 00:12:54,739
+In the next video, we walk into the laboratory and the chemical plant, and see how a medicine is actually discovered, scaled up and made.
