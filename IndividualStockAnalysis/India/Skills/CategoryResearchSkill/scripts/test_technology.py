@@ -145,7 +145,7 @@ def _folder(tmp_path, cmap):
     found = {"AAA": T.sweep_company("AAA", cmap, [doc("calls", "Our SOC. Our SOC. Our SOC. firewall firewall firewall")])}
     T.write_generated(tmp_path, "Widgets", {"AAA": {"company": "AAA", "tier": "pure play"}}, found, cmap)
     (tmp_path / "video").mkdir()
-    (tmp_path / "video" / "storyboard.json").write_text("{}")
+    (tmp_path / "video" / "storyboard.json").write_text(json.dumps({"title": "x"}))
     (tmp_path / "video" / "x.mp4").write_bytes(b"0")
     return found
 
@@ -270,9 +270,9 @@ def test_a_storyboard_renders_into_a_video(tmp_path):
                             "-of", "default=nw=1", str(mp4)], capture_output=True, text=True).stdout
     assert "codec_name=h264" in probe and "width=1920" in probe and "height=1080" in probe and "codec_name=aac" in probe
     assert float(re.search(r"duration=([\d.]+)", probe).group(1)) == pytest.approx(res["minutes"] * 60, abs=1.5)
-    assert "## 0:00 — A title" in (tmp_path / "video" / "narration.md").read_text()
+    assert "## 0:00 — A title" in (tmp_path / "video" / "test_film.narration.md").read_text()
     assert (tmp_path / "video" / "test_film.srt").read_text().startswith("1\n00:00:00,000")
-    assert (tmp_path / "video" / "cover.png").stat().st_size > 1000
+    assert (tmp_path / "video" / "test_film.cover.png").stat().st_size > 1000
 
 
 def test_a_broken_storyboard_is_refused_before_anything_is_made(tmp_path):
@@ -299,17 +299,39 @@ def test_the_committed_folder_keeps_the_contract(slug):
 
 
 @pytest.mark.parametrize("slug", EXPLAINED)
-def test_the_committed_video_matches_its_storyboard(slug):
+def test_the_committed_videos_match_their_storyboards(slug):
     video = R.OUT_ROOT / slug / T.FOLDER / "video"
-    sb = json.loads((video / "storyboard.json").read_text())
-    assert V.validate(sb) == []
-    name = re.sub(r"[^a-z0-9]+", "_", sb["title"].lower()).strip("_")
-    assert (video / f"{name}.mp4").stat().st_size > 1_000_000
-    narration = (video / "narration.md").read_text()
-    assert len(re.findall(r"^## \d+:\d\d — ", narration, re.M)) == len(sb["scenes"])
-    assert all(s["narration"] in narration for s in sb["scenes"]), "the video was not re-rendered after the storyboard changed"
-    words = sum(len(re.findall(r"\w+", s["narration"])) for s in sb["scenes"])
-    assert 900 <= words <= 3500, "a video of roughly 6 to 20 minutes"
+    boards = V.storyboards(R.OUT_ROOT / slug / T.FOLDER)
+    assert boards
+    words = 0
+    for b in boards:
+        sb = json.loads(b.read_text())
+        assert V.validate(sb) == [], b.name
+        name = V.name_of(sb)
+        assert (video / f"{name}.mp4").stat().st_size > 1_000_000
+        assert (video / f"{name}.srt").exists() and (video / f"{name}.cover.png").exists()
+        narration = (video / f"{name}.narration.md").read_text()
+        assert len(re.findall(r"^## \d+:\d\d — ", narration, re.M)) == len(sb["scenes"])
+        assert all(s["narration"] in narration for s in sb["scenes"]), f"{b.name} was not re-rendered after it changed"
+        words += sum(len(re.findall(r"\w+", s["narration"])) for s in sb["scenes"])
+    assert len({V.name_of(json.loads(b.read_text())) for b in boards}) == len(boards), "two storyboards share a title"
+    assert words >= 900, "too short to cover both the basics and the depth"
+
+
+def test_a_series_of_storyboards_is_rendered_one_video_each(tmp_path, monkeypatch):
+    (tmp_path / "video").mkdir()
+    for i, title in ((1, "Part one"), (2, "Part two")):
+        (tmp_path / "video" / f"storyboard_{i}.json").write_text(json.dumps(dict(_board(1), title=title)))
+    (tmp_path / "video" / "notes.json").write_text("{}")
+    seen = []
+    monkeypatch.setattr(V, "build_one", lambda d, b, voice, note: seen.append(b.name) or
+                        {"video": d / "video" / (b.stem + ".mp4"), "minutes": 1.0, "scenes": 1, "pictures": 1})
+    res = V.build(tmp_path, voice=False)
+    assert seen == ["storyboard_1.json", "storyboard_2.json"] and res["minutes"] == 2.0 and len(res["videos"]) == 2
+    cmap = T.parse_map(RAW)
+    assert sum("has not been rendered" in o for o in T.check(tmp_path, cmap)) == 2
+    (tmp_path / "video" / "part_one.mp4").write_bytes(b"0")
+    assert sum("has not been rendered" in o for o in T.check(tmp_path, cmap)) == 1
 
 
 @pytest.mark.parametrize("slug", EXPLAINED)

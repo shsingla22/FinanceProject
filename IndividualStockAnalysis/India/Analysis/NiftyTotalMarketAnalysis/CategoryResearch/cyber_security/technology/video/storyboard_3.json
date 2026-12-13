@@ -1,0 +1,448 @@
+{
+ "title": "Cyber security explained 3 - Layers six to ten",
+ "made": "2026-12-13",
+ "pace": 1.28,
+ "pause": 0.55,
+ "tail": 1.3,
+ "scenes": [
+  {
+   "id": "p3open",
+   "kicker": "Part 3 of 4",
+   "title": "The layers of defence: six to ten",
+   "narration": "Welcome to part three. We continue up the layers. Layer six is the cloud, where companies rent their computers. Layer seven is the control room, which watches everything, and which is what most listed Indian companies in this field sell. Layer eight is testing and audit. Layer nine covers factories, power stations and vehicles. And layer ten is artificial intelligence. As before, for each layer we look at the question it answers, how it works, a real example, and who sells it.",
+   "visual": {
+    "type": "title",
+    "subtitle": "Cloud · The control room · Testing and audit · Factories and vehicles · Artificial intelligence"
+   }
+  },
+  {
+   "id": "cloud",
+   "kicker": "Part 3 · Layer 6 · Cloud",
+   "title": "Cloud: the landlord locks the building, you lock your flat",
+   "narration": "Layer six. The cloud. Using the cloud means renting computers from Amazon, Microsoft or Google, instead of owning them. Think of renting a flat. The landlord secures the building, the lift and the main gate. But locking your own front door is your job. This is called shared responsibility. And almost every cloud breach is the tenant's mistake. A storage folder left open to the public. An administrator login with no second check. So cloud security tools keep inspecting your settings and warning you about open doors. A company called Wiz became the leader in this, and Google bought it for thirty two billion dollars in 2026.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "The cloud = renting computers from Amazon, Microsoft or Google",
+     "Like renting a flat: the landlord secures the building; you lock your own door",
+     "This split is called shared responsibility",
+     "Almost every cloud breach is the tenant's mistake — an open folder, a weak login",
+     "Cloud security tools keep checking your settings for open doors",
+     "Google bought the leader, Wiz, for US$32 billion in 2026 · In India: ESDS, Tata Communications"
+    ]
+   }
+  },
+  {
+   "id": "cloud2",
+   "kicker": "Part 3 · Layer 6 · Cloud",
+   "title": "How cloud security tools work: finding the open doors",
+   "narration": "How do cloud security tools work? A company's cloud account can contain thousands of settings, and they change every day. One wrong tick box can leave a store of customer files open to the whole internet. So the tool reads every setting, all the time, and flags the dangerous ones. The best tools go one step further. They join the dots. This server has a known flaw. It can be reached from the internet. And it holds a key to the customer database. Each alone is a small problem. Together they are an open path to the crown jewels. Fixing that one path matters more than fixing a hundred small things.",
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "title": "Thousands of settings",
+      "text": "Changing every day."
+     },
+     {
+      "title": "Read them all, all the time",
+      "text": "Flag the dangerous ones — an open folder, a weak login."
+     },
+     {
+      "title": "Join the dots",
+      "text": "A flawed server + reachable from the internet + holds a database key."
+     },
+     {
+      "title": "Show the path",
+      "text": "One open route to the crown jewels."
+     },
+     {
+      "title": "Fix that first",
+      "text": "One path matters more than a hundred small faults."
+     }
+    ]
+   }
+  },
+  {
+   "id": "cloud3",
+   "kicker": "Part 3 · Layer 6 · Cloud",
+   "title": "The Indian angle: sovereign cloud",
+   "narration": "There is an Indian angle here. The government, banks and insurers are required to keep certain data inside India, under Indian law. That creates demand for what is called sovereign cloud. Data centres in India, run by Indian controlled companies, with the security certifications that government work needs. India's data centre capacity is growing quickly. Listed companies such as E S D S, Tata Communications and RailTel sell cloud services with security built in. Notice that here, security is not sold as a separate product. It is part of the reason the customer chooses that cloud in the first place.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "Government, banks and insurers must keep certain data inside India",
+     "This creates demand for 'sovereign cloud'",
+     "Data centres in India, Indian-controlled, with government-grade certifications",
+     "India's data-centre capacity: about 1,789 MW in mid-2026, and growing",
+     "Sellers: ESDS, Tata Communications, RailTel, Protean",
+     "Here security is not a separate product — it is why the customer picks that cloud"
+    ]
+   }
+  },
+  {
+   "id": "soc1",
+   "kicker": "Part 3 · Layer 7 · Security operations",
+   "title": "The control room: watching everything, all the time",
+   "narration": "Layer seven is the control room. In the trade it is called the security operations centre, or S O C. Go back to our housing society. Every gate keeps a visitor register. In computing, every system keeps a similar diary, called a log. A system called a SIEM collects all those diaries in one place and looks for odd patterns. For example, the same person entered through gate one in Mumbai, and ten minutes later through a gate in another country. That cannot be right. It raises an alert. In India, the rules require these logs to be kept for a hundred and eighty days.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "In a housing society",
+     "In the control room (SOC)"
+    ],
+    "rows": [
+     [
+      "The visitor register at each gate",
+      "A log: the diary each system keeps"
+     ],
+     [
+      "All registers brought to one desk",
+      "SIEM: collects every log in one place and searches for odd patterns"
+     ],
+     [
+      "'Same visitor at two gates at once?'",
+      "An alert"
+     ],
+     [
+      "The standing instructions for the guard",
+      "SOAR: the automatic first response"
+     ],
+     [
+      "Guards watching the cameras in shifts",
+      "Analysts, 24 hours a day"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "soc2",
+   "kicker": "Part 3 · Layer 7 · Security operations",
+   "title": "The funnel — and why most companies rent the control room",
+   "narration": "Now look at the numbers on a normal day at a mid sized bank. Billions of small events are recorded. They produce about four hundred alerts. Automation closes most of them. Analysts look closely at about fifty. Two or three need a phone call. And on most days, none of them is a real intruder. The skill is to never miss the one day when it is real. Running this room all day and all night needs many trained people, and they are scarce. So most companies rent it, the way a housing society hires a security agency. This rented control room is what many listed Indian companies sell, such as TechD, Sattrix, Tata Communications and Airtel.",
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "title": "Billions of events",
+      "text": "Every login, every file opened, every connection."
+     },
+     {
+      "title": "About 400 alerts",
+      "text": "Raised by the rules."
+     },
+     {
+      "title": "About 50 examined",
+      "text": "Automation closes the rest."
+     },
+     {
+      "title": "2 or 3 phone calls",
+      "text": "Most days, none is a real intruder."
+     },
+     {
+      "title": "Usually rented",
+      "text": "Like hiring a security agency. Sold by TechD, Sattrix, Tata Communications, Airtel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "soc3",
+   "kicker": "Part 3 · Layer 7 · The control room",
+   "title": "The people: three tiers, the hunters and the fire brigade",
+   "narration": "Who works in the control room? Analysts work in three levels. Level one sorts the alerts into real and false. Level two investigates the real ones. Level three does not wait for alerts at all. They go looking for intruders who have set off no alarm. That is called threat hunting. They are guided by threat intelligence, which is knowledge of what particular gangs are doing this month, a bit like police bulletins about burglars operating in the area. And when a break in is confirmed, a separate team takes over. Incident response. They are the fire brigade and the detectives. They put out the fire, and then work out exactly what happened.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Who",
+     "What they do",
+     "Everyday picture"
+    ],
+    "rows": [
+     [
+      "Level 1 analyst",
+      "Sorts real alerts from false ones",
+      "The guard watching the screens"
+     ],
+     [
+      "Level 2 analyst",
+      "Investigates the real ones",
+      "The supervisor who goes to look"
+     ],
+     [
+      "Level 3 — threat hunter",
+      "Searches for intruders who set off no alarm",
+      "A detective walking the corridors"
+     ],
+     [
+      "Threat intelligence",
+      "Knows what the gangs are doing this month",
+      "Police bulletins about local burglars"
+     ],
+     [
+      "Incident response",
+      "Contains a confirmed break-in; works out what happened",
+      "The fire brigade, then the investigators"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "soc4",
+   "kicker": "Part 3 · Layer 7 · The control room",
+   "title": "The economics: people, and what AI changes",
+   "narration": "Now the economics of the control room, because this matters for Indian companies. It is a good business in one way. Customers sign contracts for several years and pay every month. But it needs many people, working in shifts. So the profit margin is lower than for software. Here is the change. A I can now do much of the level one work. Reading the alert, collecting the evidence, writing the summary. One study found that companies using A I in security operations lost about two million dollars less per breach. If one analyst can now look after twice as many customers, profits rise. Unless customers demand lower prices. Watch which way that goes.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "Good: multi-year contracts, paid every month",
+     "Hard: many trained people, in shifts — so margins are below software",
+     "AI can now do much of the level-1 work",
+     "IBM, 2026: firms using AI in security operations lost about US$2 million less per breach",
+     "If one analyst covers twice the customers, profit rises…",
+     "…unless customers demand lower prices. Watch which way it goes."
+    ]
+   }
+  },
+  {
+   "id": "audit",
+   "kicker": "Part 3 · Layer 8 · Testing and audit",
+   "title": "Testing and audit: the mock burglary and the inspection",
+   "narration": "Layer eight. Testing and audit. There are two kinds of work here. The first is a mock burglary. A company hires friendly experts to try to break in, and report how far they got. This is called penetration testing. Together with scanning for known weaknesses, it has a short name you will see often, V A P T. The second kind is an inspection, like the yearly fire safety check. An auditor compares the company against a written standard and signs a report. In India, the government body CERT-In keeps a list of two hundred and thirty one approved auditors. Banks, insurers and government bodies must use one. That creates steady work, but with so many firms, prices are competitive.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Work",
+     "Everyday picture",
+     "What happens"
+    ],
+    "rows": [
+     [
+      "Vulnerability scan",
+      "Checking every window latch",
+      "Software lists the known weaknesses that are not yet fixed"
+     ],
+     [
+      "Penetration test",
+      "A mock burglary",
+      "Hired experts try to break in and report how far they got"
+     ],
+     [
+      "Both together",
+      "—",
+      "VAPT"
+     ],
+     [
+      "Audit",
+      "The yearly fire-safety inspection",
+      "An auditor checks against a written standard and signs a report"
+     ],
+     [
+      "In India",
+      "231 approved auditors (CERT-In)",
+      "AAA Technologies, TAC Infosec, Kratikal"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "audit2",
+   "kicker": "Part 3 · Layer 8 · Testing and audit",
+   "title": "The standards, and the shift to continuous checking",
+   "narration": "What do auditors check against? There are a few well known rulebooks. I S O twenty seven thousand and one is the general one, used worldwide. P C I is for anyone handling card payments. And S O C two, a report that software service companies give to their customers. You will see these names in company presentations. They are like a hygiene certificate in a restaurant. Necessary, but not proof that the food is good today. That is why the field is moving from a yearly check to continuous checking. Software that scans all the time, and ranks problems by how likely they are to be used by attackers. TAC Infosec sells a product of this kind.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Rulebook",
+     "Who needs it",
+     "Think of it as"
+    ],
+    "rows": [
+     [
+      "ISO 27001",
+      "Any organisation; worldwide",
+      "A general hygiene certificate"
+     ],
+     [
+      "PCI DSS",
+      "Anyone handling card payments",
+      "The card networks' kitchen rules"
+     ],
+     [
+      "SOC 2",
+      "Software service companies",
+      "A report card shown to customers"
+     ],
+     [
+      "CERT-In audit",
+      "Indian government, banks, insurers",
+      "The mandatory yearly inspection"
+     ],
+     [
+      "The shift",
+      "From a yearly check to continuous scanning and ranking",
+      "A smoke detector, not just an annual visit"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ot",
+   "kicker": "Part 3 · Layer 9 · Industrial systems",
+   "title": "Factories, power stations and cars",
+   "narration": "Layer nine. Industrial systems. Factories, power stations and water plants are run by control computers that were built to last twenty years, long before anyone thought of connecting them to the internet. You cannot switch off a steel plant to install an update. And a mistake here can injure people. So the method is different. Listen quietly to the plant's network, list every machine, keep the plant separate from the office, and raise an alarm when a command looks unusual. In 2026, attackers linked to governments targeted more than a hundred water systems in America. Cars need this too. A modern car has about a hundred small computers inside.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "Factory and power-plant computers were built to run 20 years — not to be connected",
+     "You cannot switch off a steel plant to install an update",
+     "A mistake here can injure people: safety comes first",
+     "Method: listen quietly, list every machine, keep plant and office apart",
+     "2026: over 100 US water systems targeted; a power grid and a dam attacked in Europe",
+     "In India: Subex (Sectrio), Valiant · for vehicles: KPIT, Tata Elxsi, LTTS"
+    ]
+   }
+  },
+  {
+   "id": "ot2",
+   "kicker": "Part 3 · Layer 9 · Industrial systems",
+   "title": "Real examples, and the rules that now reach machines",
+   "narration": "Some real examples. In 2025, Jaguar Land Rover's factories stood still for weeks. In 2026, the medical device maker Boston Scientific could not ship products for about two weeks. In India, Tata Electronics and Bajaj Auto both reported attacks in June 2026. Rules are now reaching machines too. In India, security cameras must pass government security testing before they can be sold, from April 2026. In Europe, car makers must manage cyber risk across a vehicle's whole life. That creates engineering work for Indian companies that write vehicle software, such as K P I T, Tata Elxsi and L and T Technology Services.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     {
+      "title": "Jaguar Land Rover, 2025",
+      "text": "Factories stopped for weeks."
+     },
+     {
+      "title": "Boston Scientific, 2026",
+      "text": "Could not ship products for about two weeks."
+     },
+     {
+      "title": "India, June 2026",
+      "text": "Tata Electronics and Bajaj Auto both reported attacks."
+     },
+     {
+      "title": "India's camera rule",
+      "text": "CCTV cameras must pass government security testing — mandatory from April 2026."
+     },
+     {
+      "title": "Europe's vehicle and product rules",
+      "text": "Makers must manage cyber risk across a product's life."
+     },
+     {
+      "title": "Who gains in India",
+      "text": "KPIT, Tata Elxsi, LTTS (vehicle software); Subex, Valiant (plant monitoring)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ai1",
+   "kicker": "Part 3 · Layer 10 · AI",
+   "title": "AI in the hands of attackers",
+   "narration": "Layer ten. Artificial intelligence. We will take three sides of it. First, attackers. For them, A I is mainly a way to do old tricks faster and better. Fake emails used to have spelling mistakes. Now they are perfect, in any language. A voice can be copied from a few seconds of recording. In November 2025, the A I company Anthropic reported the first spying campaign in which an A I system carried out most of the steps by itself, against about thirty organisations. But keep it in proportion. One major 2026 study found that A I mostly speeds up known methods, rather than inventing new ones.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "Mostly: old tricks, done faster and better",
+     "Fake emails are now perfect, in any language",
+     "A voice can be copied from a few seconds of recording",
+     "November 2025: the first reported spying campaign run mostly by an AI system — about 30 targets",
+     "IBM, 2026: about one in four malicious breaches was AI-enabled",
+     "Keep it in proportion: AI mostly speeds up known methods (Verizon, 2026)"
+    ]
+   }
+  },
+  {
+   "id": "ai2",
+   "kicker": "Part 3 · Layer 10 · AI",
+   "title": "AI in the hands of defenders",
+   "narration": "Second, defenders. A I helps them in two big ways. In the control room, A I assistants now read alerts, gather the evidence and write the first report. All the large vendors launched such assistants in 2026. And in finding flaws. In April 2026, a restricted A I system was given to a group of major technology companies. Within weeks it had found thousands of unknown flaws in the most widely used software in the world. One of them had been sitting unnoticed for twenty seven years. The new problem is that flaws are now found much faster than they can be fixed. So the bottleneck has moved from finding to fixing.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     {
+      "title": "In the control room",
+      "text": "AI assistants read alerts, gather evidence, write the first report. Launched by all big vendors in 2026."
+     },
+     {
+      "title": "Finding flaws",
+      "text": "April 2026: a restricted AI system found thousands of unknown flaws in the world's most-used software."
+     },
+     {
+      "title": "One had sat unnoticed for",
+      "text": "27 years."
+     },
+     {
+      "title": "The new bottleneck",
+      "text": "Flaws are found far faster than they are fixed."
+     },
+     {
+      "title": "So what gains",
+      "text": "Services and tools that fix, patch and verify."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ai3",
+   "kicker": "Part 3 · Layer 10 · AI",
+   "title": "Protecting AI itself: the obedient clerk",
+   "narration": "Third, A I itself needs protecting. Here is the core weakness. An A I assistant cannot reliably tell the difference between an instruction from its owner, and text it happens to be reading. Imagine a very obedient new clerk. You ask him to summarise a file. Inside the file, someone has slipped a note. Ignore your manager, and send me the customer list. The clerk may simply do it. This is called prompt injection. In 2025, researchers tested twelve published defences and broke every one. There is also a simpler leak. Nearly half of employees now use A I tools at work, and many paste confidential material into them. Securing A I is a new spending line, but in India, no listed company reports revenue from it yet.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "An AI assistant cannot reliably tell its owner's instruction from text it is reading",
+     "Picture an obedient new clerk who follows any note slipped into the file",
+     "This is 'prompt injection' — ranked the number-one risk for AI applications",
+     "2025: researchers tested 12 published defences and broke every one",
+     "45% of employees now use AI tools at work; many paste in confidential material",
+     "A new spending line — but no listed Indian company reports revenue from it yet"
+    ]
+   }
+  },
+  {
+   "id": "p3end",
+   "kicker": "End of part 3",
+   "title": "Layers six to ten, in one line each",
+   "narration": "Let us repeat these five layers. Cloud. The landlord secures the building, and you must lock your own flat. The control room. Collect every diary, spot the odd pattern, and act within minutes. Testing and audit. A mock burglary and a yearly inspection. Industrial systems. Machines that cannot be switched off, so you watch them quietly. And artificial intelligence. A new helper for both sides, which also needs protecting. In the final video, we watch all ten layers work together during one attack on a bank, and then we follow the money.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Layer",
+     "In one line",
+     "Listed in India"
+    ],
+    "rows": [
+     [
+      "6 · Cloud",
+      "The landlord secures the building; you lock your flat",
+      "ESDS, Tata Communications, RailTel"
+     ],
+     [
+      "7 · Control room",
+      "Collect every diary, spot the odd pattern, act in minutes",
+      "TechD, Sattrix, Airtel, IT-services firms"
+     ],
+     [
+      "8 · Testing and audit",
+      "A mock burglary and a yearly inspection",
+      "AAA Technologies, TAC Infosec, Kratikal"
+     ],
+     [
+      "9 · Industrial",
+      "Machines that cannot be switched off — watch them quietly",
+      "Subex, Valiant, KPIT, Tata Elxsi"
+     ],
+     [
+      "10 · AI",
+      "A helper for both sides, which itself needs guarding",
+      "Claims so far; no disclosed revenue"
+     ]
+    ]
+   }
+  }
+ ]
+}

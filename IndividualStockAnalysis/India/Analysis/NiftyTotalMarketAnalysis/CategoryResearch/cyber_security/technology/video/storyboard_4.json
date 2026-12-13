@@ -1,0 +1,539 @@
+{
+ "title": "Cyber security explained 4 - An attack, the money and what is changing",
+ "made": "2026-12-13",
+ "pace": 1.28,
+ "pause": 0.55,
+ "tail": 1.3,
+ "scenes": [
+  {
+   "id": "p4open",
+   "kicker": "Part 4 of 4",
+   "title": "One attack, the money, and what is changing",
+   "narration": "Welcome to the final part. We have now met all ten layers. In this video, we do three things. First, we watch the layers work together, during one attack on a bank, minute by minute. Second, we follow the money. Who sells what, what margin each kind of company earns, and why India's rules matter so much. And third, we look at what is changing, the risks and the opportunities, and the questions to ask of any company in this sector.",
+   "visual": {
+    "type": "title",
+    "subtitle": "A bank under attack, minute by minute · Who earns the money · What is changing · Seven questions for any company"
+   }
+  },
+  {
+   "id": "bank",
+   "kicker": "Part 4 · A working system",
+   "title": "Now watch it all work together: meet Sahyadri Bank",
+   "narration": "Let us watch all the layers working together. Sahyadri Bank is an invented, mid sized Indian bank. But everything inside it is real. Four thousand staff. Three hundred branches. Its help desk is run by an outside I T company. The bank has bought every layer. Staff log in with two proofs. Every laptop has an E D R agent. Master passwords are in a vault. A rented control room watches all day and all night. And the regulators have set the clocks. Any incident must be reported to the Reserve Bank and to CERT-In within six hours.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     {
+      "title": "The bank",
+      "text": "4,000 staff · 300 branches · help desk run by an outside IT company"
+     },
+     {
+      "title": "Identity",
+      "text": "Two proofs to log in. Master passwords in a vault."
+     },
+     {
+      "title": "Devices and network",
+      "text": "EDR on every laptop and server. Firewalls. Zero-trust access from home."
+     },
+     {
+      "title": "Control room",
+      "text": "Rented, 24 hours a day."
+     },
+     {
+      "title": "Proof",
+      "text": "Tested every quarter. Audited every year."
+     },
+     {
+      "title": "The regulators' clocks",
+      "text": "Report within 6 hours · keep logs 180 days"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ordinary",
+   "kicker": "Part 4 · A working system",
+   "title": "First, an ordinary Tuesday",
+   "narration": "Before the attack, look at an ordinary day, because this is what the bank is paying for. The mail filter stops a few thousand junk and fake messages. The firewalls turn away millions of automatic probes from the internet. The agents on the laptops send in hundreds of millions of small records. The control room raises about four hundred alerts. Automation closes three hundred and fifty. Analysts study fifty. Two or three need a phone call. And on most days, none is a real intruder. It is quiet, repetitive work. Like a night guard, the value is not in the thousand quiet nights. It is in the one night that is not quiet.",
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "title": "Mail filter",
+      "text": "Stops a few thousand junk and fake messages."
+     },
+     {
+      "title": "Firewalls",
+      "text": "Turn away millions of automatic probes."
+     },
+     {
+      "title": "Agents on devices",
+      "text": "Send in hundreds of millions of small records."
+     },
+     {
+      "title": "Control room",
+      "text": "400 alerts → 50 studied → 2 or 3 phone calls."
+     },
+     {
+      "title": "Most days",
+      "text": "No real intruder. The value is in the one day there is."
+     }
+    ]
+   }
+  },
+  {
+   "id": "atk1",
+   "kicker": "Part 4 · The attack, minute by minute",
+   "title": "9:10 in the morning — a phone call",
+   "narration": "It is ten past nine in the morning. The help desk gets a call. The caller says, I am the regional manager. I have a new phone, and I cannot log in. Please reset my second proof. He knows the manager's name, staff number and boss, all found on the internet. The rule says, call the manager back on his registered number. But the queue is long, and the agent skips it. The reset is done. The first layer, identity, has failed. Not because the technology was weak, but because a person was persuaded. At twenty five past nine, the attacker logs in as the manager.",
+   "visual": {
+    "type": "attack",
+    "items": [
+     {
+      "time": "09:10",
+      "attacker": "Phones the help desk: 'I'm the regional manager, new phone, please reset my login'",
+      "defence": "The call-back rule is skipped. The reset is done.",
+      "caught": false
+     },
+     {
+      "time": "09:25",
+      "attacker": "Logs in as the manager, from his own computer",
+      "defence": "Zero-trust access notices an unknown device: it allows web mail only — not core banking",
+      "caught": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "atk2",
+   "kicker": "Part 4 · The attack, minute by minute",
+   "title": "9:25 to 10:41 — one layer holds, one fails, one catches him",
+   "narration": "Now the layers begin to matter. The access system notices that this is not a bank laptop. So it allows only web mail, and nothing else. With an old style V P N, he would now be inside the whole bank. Next, from the manager's real mailbox, he sends a spreadsheet to a colleague in the I T team. The mail filter trusts mail from inside the bank. So that layer fails. The colleague opens the file, and a hidden program starts. But the E D R agent sees a spreadsheet running commands. It stops the program within forty seconds. That was just long enough for the attacker to steal one login token.",
+   "visual": {
+    "type": "attack",
+    "items": [
+     {
+      "time": "09:25",
+      "attacker": "Tries to reach the bank's systems",
+      "defence": "Unknown device: web mail only. An old VPN would have let him in everywhere.",
+      "caught": true
+     },
+     {
+      "time": "10:40",
+      "attacker": "Emails a booby-trapped spreadsheet from the manager's real mailbox",
+      "defence": "The mail filter trusts internal mail",
+      "caught": false
+     },
+     {
+      "time": "10:41",
+      "attacker": "A hidden program starts on an IT engineer's laptop",
+      "defence": "EDR sees a spreadsheet running commands and stops it — 40 seconds late; one login token is stolen",
+      "caught": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "atk3",
+   "kicker": "Part 4 · The attack, minute by minute",
+   "title": "10:44 — the control room joins the dots",
+   "narration": "Now the control room earns its fee. It has two separate alerts. One, an unusual login just after a reset. Two, a harmful file sent from that very same account. Each alone looks minor, and might have waited for hours. But the system links them, marks the case as critical, and calls the analyst on duty. Meanwhile, the attacker uses the stolen token to search for master passwords. He finds none, because they are in the vault. He starts copying files out. The exit guard, the data loss tool, blocks him after two hundred megabytes.",
+   "visual": {
+    "type": "attack",
+    "items": [
+     {
+      "time": "10:44",
+      "attacker": "—",
+      "defence": "The control room links two small alerts into one critical case and calls the analyst",
+      "caught": true
+     },
+     {
+      "time": "10:52",
+      "attacker": "Searches for master passwords with the stolen token",
+      "defence": "They are in the vault. The network is divided into locked sections.",
+      "caught": true
+     },
+     {
+      "time": "10:58",
+      "attacker": "Starts copying 2 GB of files out",
+      "defence": "The 'exit guard' (data loss prevention) blocks it after 200 MB",
+      "caught": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "atk4",
+   "kicker": "Part 4 · The attack, minute by minute",
+   "title": "11:05 — locked out, and the regulators' clock",
+   "narration": "At five past eleven, the analyst acts. She switches off both accounts. She cuts the engineer's laptop off from the network. She blocks the attacker's address at the gate. Then she searches six months of logs, to see whether any other computer ever contacted that address. From the first phone call to this moment, one hour and fifty five minutes. Remember, the typical company takes fourteen days just to notice. By five in the evening, reports have gone to the Reserve Bank and to CERT-In, inside the six hour limit. Over the next days, the affected computers are rebuilt, and an approved auditor tests everything again.",
+   "visual": {
+    "type": "attack",
+    "items": [
+     {
+      "time": "11:05",
+      "attacker": "Locked out",
+      "defence": "Both accounts switched off. Laptop cut off. Attacker's address blocked.",
+      "caught": true
+     },
+     {
+      "time": "11:20",
+      "attacker": "—",
+      "defence": "Six months of logs searched for any other contact with that address"
+     },
+     {
+      "time": "by 17:00",
+      "attacker": "—",
+      "defence": "Reports filed with RBI and CERT-In inside the 6-hour limit"
+     },
+     {
+      "time": "Days 2–10",
+      "attacker": "—",
+      "defence": "Computers rebuilt. Passwords changed. Re-tested by an approved auditor."
+     }
+    ]
+   }
+  },
+  {
+   "id": "score",
+   "kicker": "Part 4 · The lesson",
+   "title": "Three defences failed. The bank survived.",
+   "narration": "Now look at the two columns. With the layers, three defences failed or half failed, and the bank still lost only a few old files. Now imagine the same morning at a company with just antivirus and a firewall. By evening, the attacker is an administrator. Within a week, he has copied the databases. On Saturday night, every server is locked, and the backups too. That is roughly what happened at AIIMS, at Change Healthcare and at Jaguar Land Rover. So remember this. The industry does not sell perfect safety. It sells a much smaller bad day. And the gap between these two columns is the market.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "",
+     "With the layers",
+     "With antivirus and a firewall only"
+    ],
+    "rows": [
+     [
+      "Getting in",
+      "Web mail only",
+      "The whole network"
+     ],
+     [
+      "The harmful program",
+      "Stopped in 40 seconds",
+      "Runs unnoticed"
+     ],
+     [
+      "Master passwords",
+      "Locked in a vault",
+      "Found saved in a file"
+     ],
+     [
+      "Noticed after",
+      "About an hour and a half",
+      "Not noticed at all"
+     ],
+     [
+      "Outcome",
+      "200 MB of old files lost",
+      "Everything locked, data stolen, weeks offline"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sellers",
+   "kicker": "Part 4 · The business",
+   "title": "Six kinds of seller — think of the car business",
+   "narration": "Now, who makes money? The words cyber security cover six very different businesses. Think of the car business. There is the manufacturer who designs the car. The distributor who imports it. The dealer who sells it and fits it. The driver you hire by the month. And the pollution check centre that certifies it. Security is the same. Product makers write the software. Distributors import it. Integrators install it. Managed providers run the control room for a monthly fee. And auditors test and certify. Their profit margins are completely different. So the first question for any company is, which of these is it?",
+   "visual": {
+    "type": "table",
+    "head": [
+     "In the car business",
+     "In cyber security",
+     "How it earns",
+     "Listed examples"
+    ],
+    "rows": [
+     [
+      "Manufacturer",
+      "Product maker",
+      "Yearly subscriptions; high margin at scale",
+      "Quick Heal, eMudhra, TAC Infosec"
+     ],
+     [
+      "Importer / distributor",
+      "Distributor",
+      "A small cut of each sale: 1–3% net",
+      "Redington, iValue"
+     ],
+     [
+      "Dealer and workshop",
+      "Integrator",
+      "Project fees and resale; low margin",
+      "Black Box, Orient, Dynacons"
+     ],
+     [
+      "Driver hired by the month",
+      "Managed control room",
+      "Monthly fee; many people needed",
+      "TechD, Sattrix, Tata Communications"
+     ],
+     [
+      "Pollution-check centre",
+      "Auditor / tester",
+      "Fee per job; many competitors",
+      "AAA Technologies, Kratikal"
+     ],
+     [
+      "A large group doing it all",
+      "IT-services security practice",
+      "Global contracts",
+      "TCS, Infosys, Wipro, HCLTech"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rupee",
+   "kicker": "Part 4 · The business",
+   "title": "How a hundred rupees travels — and why it repeats",
+   "narration": "Follow the money. Suppose a bank pays one hundred rupees for a security product from a global company. The integrator who installed it keeps roughly eight to fifteen rupees. The distributor who imported it keeps two to five. The rest, about eighty rupees, goes abroad to the company that wrote the software. That is why most listed Indian companies in this field are distributors, installers and operators. The big product margin is earned overseas. But notice one more thing. Security is sold like a mobile plan. The bank pays again every year. That repeating income is what investors value most.",
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "title": "The bank pays ₹100",
+      "text": "For a global security product."
+     },
+     {
+      "title": "Integrator keeps ₹8–15",
+      "text": "For designing and installing. Indicative range."
+     },
+     {
+      "title": "Distributor keeps ₹2–5",
+      "text": "For importing, credit and training."
+     },
+     {
+      "title": "About ₹80 goes abroad",
+      "text": "To the company that wrote the software."
+     },
+     {
+      "title": "And next year, again",
+      "text": "Sold like a mobile plan: it renews every year."
+     }
+    ]
+   }
+  },
+  {
+   "id": "india",
+   "kicker": "Part 4 · The business",
+   "title": "How big is the market — and why India's rules matter",
+   "narration": "How big is it? The world spends about two hundred and forty billion dollars a year, growing about twelve percent. India's home market is about three and a half billion dollars. That is small. So the Indian companies growing fastest, like eMudhra, earn most of their money abroad. Inside India, demand is created by rules. CERT-In says, report within six hours and keep logs for a hundred and eighty days. The Reserve Bank now requires every bank to have a control room running all day and night. And the data protection law takes full effect around May 2027, with penalties of up to two hundred and fifty crore rupees.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "World: about US$240 billion a year, growing about 12% (Gartner)",
+     "India's home market: about US$3.4 billion — small, and crowded",
+     "The fastest-growing Indian names earn most of their money abroad",
+     "CERT-In (2022): report in 6 hours; keep logs 180 days",
+     "RBI (July 2026): every bank must run a 24-hour control room",
+     "Data protection law: full effect about May 2027 · penalties up to ₹250 crore"
+    ]
+   }
+  },
+  {
+   "id": "change1",
+   "kicker": "Part 4 · What is changing",
+   "title": "Change one and two: faster attacks, and AI",
+   "narration": "Now, what is changing. First, attacks are getting faster, while repairs are getting slower. The hand over between criminal groups now takes twenty two seconds. The typical repair of a dangerous flaw takes forty three days. Second, artificial intelligence. It can now find flaws far faster than people can fix them. So the valuable work is shifting, from finding problems to fixing them. This worries investors in companies that only do scanning. In the spring of 2026, security shares around the world fell on exactly this fear. For service companies that charge by the number of people, A I is both a threat and a chance to earn more per person.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     {
+      "title": "Attacks are faster",
+      "text": "Hand-over between gangs: 22 seconds."
+     },
+     {
+      "title": "Repairs are slower",
+      "text": "Typical fix of a dangerous flaw: 43 days, up from 32."
+     },
+     {
+      "title": "AI finds flaws in bulk",
+      "text": "10,000+ serious flaws found in about two months of 2026."
+     },
+     {
+      "title": "So value shifts",
+      "text": "From finding problems to fixing them. Pure scanning is at risk."
+     },
+     {
+      "title": "The market noticed",
+      "text": "Security shares fell in spring 2026 on this fear."
+     },
+     {
+      "title": "For service firms",
+      "text": "A threat to charging per person — and a chance to serve more clients per person."
+     }
+    ]
+   }
+  },
+  {
+   "id": "change2",
+   "kicker": "Part 4 · What is changing",
+   "title": "Change three: a few giants are buying everything",
+   "narration": "Third, the industry is consolidating. Customers are tired of managing fifty different security products. So the big vendors are buying their way into every layer. Cisco bought Splunk, which makes the control room software. Palo Alto Networks bought CyberArk, the vault company. Google bought Wiz, the cloud security leader. And in November 2026, CrowdStrike agreed to buy Zscaler for about forty four billion dollars. That deal is not yet complete. For Indian distributors and installers, this matters. When there are fewer and bigger suppliers, those suppliers have more power to set the terms.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Buyer",
+     "Bought",
+     "Layer",
+     "Price"
+    ],
+    "rows": [
+     [
+      "Cisco",
+      "Splunk",
+      "Control-room software",
+      "About US$28 bn (2024)"
+     ],
+     [
+      "Palo Alto Networks",
+      "CyberArk",
+      "Identity: the vault",
+      "About US$25 bn (2026)"
+     ],
+     [
+      "Google",
+      "Wiz",
+      "Cloud security",
+      "US$32 bn (2026)"
+     ],
+     [
+      "ServiceNow",
+      "Armis",
+      "Devices and factories",
+      "About US$7.75 bn (2026)"
+     ],
+     [
+      "CrowdStrike",
+      "Zscaler",
+      "Zero-trust network",
+      "About US$43.9 bn — agreed, not yet complete"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "risks",
+   "kicker": "Part 4 · For the investor",
+   "title": "Six things that can go wrong",
+   "narration": "Now the risks for an investor. One. Older products, such as antivirus and firewall boxes, are becoming ordinary and cheap. Two. Microsoft includes security in its office software package at almost no extra cost. It is hard to compete with free. Three. A I may do work that testers and junior analysts are paid for today. Four. India's home market is small and crowded. Five. Government customers place large, irregular orders and pay slowly. Quick Heal, for example, was owed a hundred and thirty eight crore rupees in overdue payments, against yearly sales of two hundred and sixty one crore. Six. Many companies use the cyber label while earning only a small part of their revenue from it.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "1 · Older products — antivirus, firewall boxes — are becoming cheap and ordinary",
+     "2 · Microsoft bundles security into its office package: hard to compete with 'free'",
+     "3 · AI may do the work testers and junior analysts are paid for",
+     "4 · A small, crowded home market: 400+ product firms, 231 auditors",
+     "5 · Government orders are irregular and paid slowly (Quick Heal: ₹138 crore overdue on ₹261 crore sales)",
+     "6 · The 'cyber' label: check how much of revenue is really security"
+    ]
+   }
+  },
+  {
+   "id": "opps",
+   "kicker": "Part 4 · For the investor",
+   "title": "Six places where demand is growing",
+   "narration": "And the opportunities. One. Rules with a date. Above all, the data protection law in 2027. Two. The rented control room, which is the fastest growing line in India. Three. Identity and certificates, with the ten year quantum replacement ahead. Four. Factories, power plants and vehicles. Five. Tools and services that fix problems, not just find them. Six. The government's preference for products made in India. The strongest companies have three things together. A product of their own. Income that repeats every year. And a reason the global giants cannot simply give the same thing away.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     {
+      "title": "1 · Rules with a date",
+      "text": "RBI, SEBI, IRDAI — and the data protection law in May 2027."
+     },
+     {
+      "title": "2 · The rented control room",
+      "text": "Fastest-growing line in India: about +15% a year."
+     },
+     {
+      "title": "3 · Identity and certificates",
+      "text": "Ten years of quantum replacement ahead."
+     },
+     {
+      "title": "4 · Factories and vehicles",
+      "text": "Industrial security is going mainstream."
+     },
+     {
+      "title": "5 · Fixing, not just finding",
+      "text": "As AI floods the list of flaws."
+     },
+     {
+      "title": "6 · Made in India",
+      "text": "Preference in government buying."
+     }
+    ]
+   }
+  },
+  {
+   "id": "three",
+   "kicker": "Part 4 · For the investor",
+   "title": "Three listed companies, seen through this lens",
+   "narration": "Let us apply this to three listed companies. Quick Heal builds its own product in the endpoint layer. That is the high margin kind of business. But its sales fell in the last financial year, it made a loss, and it leans on government orders. eMudhra works in digital trust, a licensed activity, and about sixty two percent of its revenue now comes from outside India, partly through acquisitions. TAC Infosec sells its own testing software. Its revenue almost doubled, with unusually high margins, from a small base of fifty seven crore rupees. Three companies, three layers, three very different stories. The category report beside this video rates all eighty one.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "",
+     "Quick Heal",
+     "eMudhra",
+     "TAC Infosec"
+    ],
+    "rows": [
+     [
+      "Layer",
+      "Endpoint (Seqrite)",
+      "Digital trust: certificates, eSign",
+      "Testing and exposure"
+     ],
+     [
+      "Kind of seller",
+      "Product maker",
+      "Product maker + licensed trust service",
+      "Product maker"
+     ],
+     [
+      "FY26 revenue",
+      "₹261 crore (down from ₹280 crore); a loss",
+      "About ₹700 crore",
+      "₹57 crore (from ₹30 crore)"
+     ],
+     [
+      "Strength",
+      "India's own endpoint product; government orders",
+      "Licensed; about 62% of revenue from abroad",
+      "Very high margins; own platform"
+     ],
+     [
+      "Watch",
+      "Slow payments; scale against global giants",
+      "Growth by acquisition",
+      "Small base; read the filings closely"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "close",
+   "kicker": "To finish",
+   "title": "Seven questions to ask of any company in this sector",
+   "narration": "To finish, here are seven questions to ask whenever a company says it is in cyber security. Which layer is it in? Does it make the product, resell it, operate it, or audit it? How much of its revenue is really from security? How much of that revenue repeats every year? How long does it take to get paid? Is its layer growing, or is it being given away free by the giants? And what happens to its prices if A I does half the work? The written chapters beside this video go deeper on every point, and list every source. Thank you for watching.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "1 · Which layer is it in?",
+     "2 · Does it make, resell, operate or audit?",
+     "3 · How much of its revenue is really security?",
+     "4 · How much repeats every year?",
+     "5 · How long does it take to get paid?",
+     "6 · Is its layer growing — or being given away by the giants?",
+     "7 · What happens to its prices if AI does half the work?"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,634 @@
+{
+ "title": "Cyber security explained 2 - Layers one to five",
+ "made": "2026-12-13",
+ "pace": 1.28,
+ "pause": 0.55,
+ "tail": 1.3,
+ "scenes": [
+  {
+   "id": "p2open",
+   "kicker": "Part 2 of 4",
+   "title": "The layers of defence: one to five",
+   "narration": "Welcome to part two. In part one, we saw why defences are stacked in layers. Now we go through the layers one at a time. For each layer, we will ask four things. What question does it answer? How does it actually work? What happened in real life when it was missing? And who sells it, around the world and in India? This video covers the first five layers. Identity. Digital trust. The endpoint. The network. And email, software and data.",
+   "visual": {
+    "type": "title",
+    "subtitle": "Identity · Digital trust · Endpoint · Network · Email, software and data — for each: the question, how it works, a real example, who sells it"
+   }
+  },
+  {
+   "id": "id0",
+   "kicker": "Part 2 · Layer 1 · Identity",
+   "title": "Identity: why it comes first",
+   "narration": "Layer one is identity, and it comes first for a reason. Most attackers today do not break in. They log in. Think of our housing society. The strongest gate is useless if the guard lets in anyone who says, I live in flat forty two. Identity is the system that keeps the list of every person, and every piece of software, that is allowed in, and decides what each one may open. It does three jobs. It checks who you are when you arrive. It decides which doors your card opens. And it removes your access the day you leave. That last job is forgotten surprisingly often.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "Most attackers today do not break in — they log in",
+     "A strong gate is useless if the guard believes anyone who says 'I live here'",
+     "Job 1 · Check who you are when you arrive (authentication)",
+     "Job 2 · Decide which doors your card opens (authorisation)",
+     "Job 3 · Remove your access the day you leave",
+     "Give each person only the doors they need — 'least privilege'"
+    ]
+   }
+  },
+  {
+   "id": "id1",
+   "kicker": "Part 2 · Layer 1 · Identity",
+   "title": "Identity: proving who you are",
+   "narration": "Layer one. Identity. Think of an A T M. To take out money you need two things. Your card, which is something you have. And your P I N, which is something you know. A thief with only one of them gets nothing. Computer logins work the same way. A password alone is one proof. Multi factor authentication adds a second proof, usually a code or a prompt on your phone. This one step would have stopped several of the biggest attacks of recent years. The attack on Change Healthcare in America, which cost over eight hundred million dollars in a single quarter, came through one login that had no second proof.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Proof",
+     "What it is",
+     "Everyday example"
+    ],
+    "rows": [
+     [
+      "Something you know",
+      "A password or PIN",
+      "Your ATM PIN"
+     ],
+     [
+      "Something you have",
+      "Your phone, or a small hardware key",
+      "Your ATM card"
+     ],
+     [
+      "Something you are",
+      "Fingerprint or face",
+      "Unlocking your phone"
+     ],
+     [
+      "Two together",
+      "Multi-factor authentication (MFA)",
+      "Card + PIN at the ATM"
+     ],
+     [
+      "Without it",
+      "Change Healthcare, 2024",
+      "One login with no second proof: over US$870 million in a quarter"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "id2",
+   "kicker": "Part 2 · Layer 1 · Identity",
+   "title": "Passkeys, single sign-on and the vault for master keys",
+   "narration": "Three more ideas in identity. First, the passkey. A code sent by text message can still be stolen, because a fake website can ask you to type it. A passkey fixes this. Your phone holds a secret that it will only show to the genuine website. There is nothing for you to type, so nothing to steal. Second, single sign on. You log in once, and that opens all your work applications. Like one identity card for the whole society. Third, the vault. Administrator passwords are master keys. They are locked in a cabinet, signed out for a few minutes, and changed after every use. This vault business is so valuable that its leader, CyberArk, was bought for twenty five billion dollars in 2026.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     {
+      "title": "Passkey",
+      "text": "Your phone answers only the genuine website. Nothing to type, nothing to steal. About 5 billion in use."
+     },
+     {
+      "title": "Single sign-on",
+      "text": "Log in once; all work applications open. One identity card for the whole society."
+     },
+     {
+      "title": "The vault (privileged access)",
+      "text": "Master keys locked away, signed out for minutes, changed after every use."
+     },
+     {
+      "title": "Why it matters",
+      "text": "Palo Alto Networks paid about US$25 billion for CyberArk, the vault leader, in 2026."
+     },
+     {
+      "title": "In India",
+      "text": "eMudhra and Odyssey make identity products; IT-services firms install the global ones."
+     }
+    ]
+   }
+  },
+  {
+   "id": "id3",
+   "kicker": "Part 2 · Layer 1 · Identity",
+   "title": "Identity in real life: four attacks that began with a login",
+   "narration": "Here are four real cases. Snowflake's customers, in 2024. Passwords stolen from staff computers, and no second proof. A hundred and sixty five companies were robbed. Change Healthcare, 2024. One remote login without a second proof. Hospitals across America could not be paid for weeks. A software company called Klue, in 2026. One forgotten account from 2022, never switched off, led to about two hundred customer companies being exposed. And Binance, in October 2026. An engineer's login was stolen, and about six billion dollars in crypto currency was taken. Four different industries, and the same weak layer.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Who and when",
+     "What went wrong",
+     "Result"
+    ],
+    "rows": [
+     [
+      "Snowflake's customers, 2024",
+      "Stolen passwords; no second proof",
+      "About 165 companies robbed of data"
+     ],
+     [
+      "Change Healthcare, 2024",
+      "One remote login with no second proof",
+      "US hospital payments stalled for weeks"
+     ],
+     [
+      "Klue, 2026",
+      "A forgotten 2022 account never switched off",
+      "About 200 customer companies exposed"
+     ],
+     [
+      "Binance, October 2026",
+      "An engineer's login was stolen",
+      "About US$6.3 billion of crypto taken"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "id4",
+   "kicker": "Part 2 · Layer 1 · Identity",
+   "title": "The next problem: identities for machines and AI",
+   "narration": "There is a newer problem in identity. Not every login belongs to a person. When one computer program talks to another, it also uses a kind of password, called a key. These machine identities now far outnumber human ones. And they are often badly kept. Written into files, never changed, never switched off. Now add A I assistants, which are being given permission to read email, book payments and change settings. Each one needs an identity, and limits. Think of giving a new temporary worker a master key on the first day. This is the fastest growing worry in the layer, and a growing budget.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "Not every login belongs to a person",
+     "Programs log in to other programs using keys — 'machine identities'",
+     "They now far outnumber human logins",
+     "Often badly kept: written into files, never changed, never switched off",
+     "AI assistants are now being given real permissions",
+     "Like handing a temporary worker a master key on day one"
+    ]
+   }
+  },
+  {
+   "id": "trust0",
+   "kicker": "Part 2 · Layer 2 · Digital trust",
+   "title": "Encryption: scrambling, at rest and on the move",
+   "narration": "Layer two starts with encryption. Encryption means scrambling information so that only someone with the right key can read it. You use it every day. When you see the small padlock in your web browser, the traffic between you and the bank is scrambled. That is encryption on the move. When your phone is locked, the files on it are scrambled. That is encryption at rest. If a thief steals a scrambled laptop, he gets a useless brick. But encryption is only as safe as the key. So companies keep their most important keys inside sealed, tamper proof boxes, called hardware security modules. Think of them as a safe for keys.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     {
+      "title": "Encryption",
+      "text": "Scrambling information so only the key-holder can read it."
+     },
+     {
+      "title": "On the move",
+      "text": "The padlock in your browser. WhatsApp messages."
+     },
+     {
+      "title": "At rest",
+      "text": "The files on your locked phone or laptop."
+     },
+     {
+      "title": "If stolen while scrambled",
+      "text": "The thief gets a useless brick."
+     },
+     {
+      "title": "The weak point is the key",
+      "text": "Lose the key, lose everything."
+     },
+     {
+      "title": "Hardware security module",
+      "text": "A sealed, tamper-proof safe for the most important keys."
+     }
+    ]
+   }
+  },
+  {
+   "id": "trust1",
+   "kicker": "Part 2 · Layer 2 · Digital trust",
+   "title": "Digital trust: a lock anyone can close, and only you can open",
+   "narration": "Layer two. Digital trust. This rests on one clever idea. Imagine you hand out open padlocks to everyone. Anyone can put a letter in a box and snap your padlock shut. But only you have the key to open it. In computing, the padlock is called your public key, and the key you keep is your private key. Now turn it around. If you lock something with your private key, anyone can check it using your public key. That proves it came from you, and that nobody changed it. That is a digital signature. It is the modern version of a wax seal on an envelope.",
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "title": "Two linked keys",
+      "text": "A public one you give to everyone. A private one you never share."
+     },
+     {
+      "title": "To keep a secret",
+      "text": "Anyone locks the message with your public key. Only your private key opens it."
+     },
+     {
+      "title": "To sign",
+      "text": "You seal the document with your private key."
+     },
+     {
+      "title": "To check",
+      "text": "Anyone tests the seal with your public key: it is from you, and unchanged."
+     }
+    ]
+   }
+  },
+  {
+   "id": "trust2",
+   "kicker": "Part 2 · Layer 2 · Digital trust",
+   "title": "Who vouches for the key? The certificate authority",
+   "narration": "But there is a gap. How do I know that a public key really belongs to my bank, and not to a fraudster? Somebody trusted must vouch for it. Think of the passport office. It checks who you are, and then issues a passport that everyone accepts. In the digital world, that body is called a certificate authority, and the passport is called a digital certificate. In India, the government licenses about twenty such authorities. Only they can issue the digital signature that a company director uses to file documents with the government. eMudhra is the largest. There is also e Sign, where your identity is confirmed through Aadhaar, and you can sign a loan agreement on your phone.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Everyday world",
+     "Digital world",
+     "In India"
+    ],
+    "rows": [
+     [
+      "Passport office",
+      "Certificate authority (CA)",
+      "About 20, licensed by the government (the CCA)"
+     ],
+     [
+      "Passport",
+      "Digital certificate",
+      "The padlock in your web browser"
+     ],
+     [
+      "Your signature on paper",
+      "Digital signature certificate",
+      "The USB token directors use for MCA and GST filings"
+     ],
+     [
+      "Signing at a counter with ID",
+      "eSign",
+      "Identity confirmed through Aadhaar; sign on your phone"
+     ],
+     [
+      "Who does this",
+      "Listed companies",
+      "eMudhra (the largest), Protean"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "trust3",
+   "kicker": "Part 2 · Layer 2 · Digital trust",
+   "title": "The quantum deadline: every lock must be replaced by 2035",
+   "narration": "One big change is coming in this layer. The locks used today are safe because ordinary computers would need thousands of years to break them. But a new kind of machine, the quantum computer, could one day do it quickly. Attackers know this. Some are already copying scrambled data today, hoping to read it later. Harvest now, decrypt later. So the American standards body has published new, stronger methods, and set a timetable. The old methods are discouraged after 2030, and not allowed after 2035. Every certificate and every security device must be replaced. That is about ten years of steady work for companies in this layer.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "Today's locks are safe only because computers are too slow to break them",
+     "A quantum computer could one day break them quickly",
+     "Attackers copy scrambled data now, to read later: 'harvest now, decrypt later'",
+     "New standards were published in August 2024 (NIST)",
+     "Old methods: discouraged after 2030, not allowed after 2035",
+     "Ten years of replacement work — relevant to eMudhra, Odyssey, BEL, ITI"
+    ]
+   }
+  },
+  {
+   "id": "end0",
+   "kicker": "Part 2 · Layer 3 · Endpoint",
+   "title": "Endpoint: what it is, and why attackers want it",
+   "narration": "Layer three is the endpoint. That is simply the trade's word for a device where work happens. A laptop, a phone, a server in the data centre, even a cash machine. A mid sized bank has several thousand of them. Why do attackers care? Because the endpoint is where the passwords are typed, where the files sit, and where their harmful program must actually run. In our housing society, it is the individual flat. Even with a guard at the gate, each flat needs its own lock, because sooner or later, someone gets past the gate.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "An endpoint = any device where work happens",
+     "Laptops, phones, servers — even ATMs",
+     "A mid-sized bank has several thousand",
+     "It is where passwords are typed and files sit",
+     "It is where the attacker's program must actually run",
+     "Like each flat: even with a gate guard, every flat needs its own lock"
+    ]
+   }
+  },
+  {
+   "id": "end1",
+   "kicker": "Part 2 · Layer 3 · Endpoint",
+   "title": "Endpoint: from a wanted list to a watchful guard",
+   "narration": "Layer three. The endpoint, meaning each laptop, phone and server. The old protection is antivirus. Think of a guard holding a book of wanted photographs. If a face matches, he stops the person. But a new criminal, whose photo is not in the book, walks straight past. The modern protection is called E D R, endpoint detection and response. This guard does not look at faces. He watches behaviour. Why is this visitor trying every door handle? Why is he carrying files out at midnight? He does not need to have seen this person before. He recognises what a burglary looks like.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "",
+     "Antivirus (older)",
+     "EDR (modern)"
+    ],
+    "rows": [
+     [
+      "Everyday picture",
+      "A guard with a book of wanted photos",
+      "A guard who watches how people behave"
+     ],
+     [
+      "How it works",
+      "Compares each file with a list of known bad files",
+      "Records what every program does; looks for the pattern of an attack"
+     ],
+     [
+      "A brand-new attack",
+      "Walks straight past",
+      "Is caught by its behaviour"
+     ],
+     [
+      "When it finds something",
+      "Blocks the file",
+      "Stops the program and cuts the device off the network in seconds"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "end2",
+   "kicker": "Part 2 · Layer 3 · Endpoint",
+   "title": "How EDR works — and its one big danger",
+   "narration": "Here is how it works in practice. A small program, called an agent, sits on every device. It records what each program does and sends that to a central service. Suppose a spreadsheet suddenly starts running hidden commands, or thousands of files are rewritten in one minute. The service recognises an attack, stops the program, and cuts that device off from the network. But there is a danger. This agent is very powerful. In July 2024, one faulty update from the leading vendor, CrowdStrike, crashed about eight and a half million computers worldwide. Airlines and banks stopped. In India, the listed company that builds this layer is Quick Heal, through its business brand Seqrite.",
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "title": "Agent on every device",
+      "text": "A small program that records what each program does."
+     },
+     {
+      "title": "Sent to a central service",
+      "text": "Hundreds of millions of small records a day."
+     },
+     {
+      "title": "Pattern recognised",
+      "text": "A spreadsheet running hidden commands. Thousands of files rewritten in a minute."
+     },
+     {
+      "title": "Action in seconds",
+      "text": "Stop the program. Cut the device off."
+     },
+     {
+      "title": "The danger",
+      "text": "July 2024: one faulty CrowdStrike update crashed about 8.5 million computers."
+     }
+    ]
+   }
+  },
+  {
+   "id": "end3",
+   "kicker": "Part 2 · Layer 3 · Endpoint",
+   "title": "Beyond the laptop: XDR, phones, and who sells this layer",
+   "narration": "Two more terms in this layer. X D R takes the same idea as E D R, and adds signals from email, logins and the network, so one screen shows the whole story. And device management lets a company set rules on every phone and laptop, and wipe one that is lost. Who sells this layer? The global leader is CrowdStrike, with over six billion dollars of yearly subscriptions, growing twenty seven percent. Its biggest rival is Microsoft, which includes endpoint protection inside its office package. In India, Quick Heal is the one listed company that builds this itself. More than half its revenue now comes from businesses rather than home users.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "",
+     "What it means"
+    ],
+    "rows": [
+     [
+      "XDR",
+      "EDR plus signals from email, logins and the network — one screen, the whole story"
+     ],
+     [
+      "Device management",
+      "Set rules on every phone and laptop; wipe a lost one"
+     ],
+     [
+      "Global leader",
+      "CrowdStrike: US$6.26 billion of yearly subscriptions, growing 27%"
+     ],
+     [
+      "The bundler",
+      "Microsoft: includes endpoint protection in its office package"
+     ],
+     [
+      "In India",
+      "Quick Heal builds it (brand: Seqrite). Over half its revenue is now from businesses."
+     ],
+     [
+      "Others",
+      "Redington and iValue distribute the global brands; integrators install them"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "net0",
+   "kicker": "Part 2 · Layer 4 · Network",
+   "title": "Network: the roads between the buildings",
+   "narration": "Layer four is the network. If devices are the flats, the network is the roads and corridors that connect them. Everything an attacker does, he does by travelling along these roads. He comes in from the internet. He moves from one computer to another. He sends stolen data out. So network security is about controlling the roads. Where are the gates? Who may pass? Which wings of the building are locked off from each other? And is anyone carrying something out that they should not?",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "If devices are the flats, the network is the roads and corridors",
+     "Every attacker move travels along it: coming in, moving around, sending data out",
+     "Where are the gates?",
+     "Who may pass?",
+     "Which wings are locked off from each other?",
+     "Is anyone carrying something out that they should not?"
+    ]
+   }
+  },
+  {
+   "id": "net",
+   "kicker": "Part 2 · Layer 4 · Network",
+   "title": "Network: the gate, the guard and the escort",
+   "narration": "Layer four. The network. The basic tool is the firewall. This is the guard at the gate with a rulebook. This vehicle may enter. That one may not. Next, think about staff working from home. The older tool is called a V P N. It is like giving a visitor a key to the entire building. If a thief steals that key, he can go everywhere. The newer approach is called zero trust access. Here the visitor is escorted to one room only, and checked again each time. There is also protection against flooding, where attackers send so much junk traffic that a website collapses. Like a crowd deliberately blocking the gate. Telecom companies such as Tata Communications and Airtel sell that protection.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Tool",
+     "Everyday picture",
+     "What it does"
+    ],
+    "rows": [
+     [
+      "Firewall",
+      "The gate guard with a rulebook",
+      "Decides which traffic may pass"
+     ],
+     [
+      "VPN (older)",
+      "A key to the whole building",
+      "Lets a remote worker — or a thief with his password — into everything"
+     ],
+     [
+      "Zero trust access (newer)",
+      "An escort to one room only",
+      "Connects a person to one application, checked every time"
+     ],
+     [
+      "Flood (DDoS) protection",
+      "Clearing a crowd that blocks the gate",
+      "Absorbs junk traffic meant to knock a site over"
+     ],
+     [
+      "Segmentation",
+      "Locked doors between wings",
+      "An intruder in one part cannot walk into the rest"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "net2",
+   "kicker": "Part 2 · Layer 4 · Network",
+   "title": "A real example: why the VPN is being replaced",
+   "narration": "Here is why this layer is changing. Many of the worst break ins of the last few years came through the remote access box itself. In the 2026 studies, the most common door was a software flaw, and very often that flaw was in the company's own V P N or firewall, sitting on the edge of the internet. So companies are moving to a service in the cloud that checks each person and connects them to one application only. The trade name is S A S E, pronounced sassy. The leader, Zscaler, is being bought by CrowdStrike for about forty four billion dollars. The old firewall boxes are still sold, but that market is flat. The cloud version grows about twenty percent a year.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     {
+      "title": "The weak spot",
+      "text": "The top door in 2026 was a software flaw — very often in the VPN or firewall box itself."
+     },
+     {
+      "title": "The replacement",
+      "text": "A cloud service checks each person and connects them to one application only."
+     },
+     {
+      "title": "Its trade name",
+      "text": "SASE (say 'sassy'), or SSE."
+     },
+     {
+      "title": "How big",
+      "text": "Firewall boxes: flat. Cloud-delivered security: growing about 20% a year (Dell'Oro)."
+     },
+     {
+      "title": "The leaders",
+      "text": "Palo Alto Networks, Fortinet, Zscaler — being bought by CrowdStrike for about US$43.9 billion."
+     },
+     {
+      "title": "In India",
+      "text": "Sold as a service by Tata Communications, Airtel, Vodafone Idea; installed by Black Box, Orient, Dynacons."
+     }
+    ]
+   }
+  },
+  {
+   "id": "net3",
+   "kicker": "Part 2 · Layer 4 · Network",
+   "title": "An Indian speciality: stopping fraud inside the phone network",
+   "narration": "One corner of this layer is especially Indian. You know the fraud messages that say, your electricity will be cut tonight, click here. Mobile operators fight these inside their own networks, with filters called messaging firewalls. They check each message against rules and known fraud patterns, and block the bad ones before they reach your phone. Two listed Indian companies, Tanla and Route Mobile, sell this to mobile operators. Indians reported losses of over twenty two thousand crore rupees to cyber fraud in 2025. So this is a real and growing need, though it is paid for by telecom companies, not by the public.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "Fraud texts: 'your electricity will be cut tonight — click here'",
+     "Mobile operators filter these inside their own networks",
+     "The filter is called a messaging or SMS firewall",
+     "It blocks bad messages before they reach your phone",
+     "Listed sellers: Tanla and Route Mobile",
+     "Indians reported about ₹22,500 crore lost to cyber fraud in 2025"
+    ]
+   }
+  },
+  {
+   "id": "email",
+   "kicker": "Part 2 · Layer 5 · Email",
+   "title": "Email: checking every parcel at the gate",
+   "narration": "Layer five has three parts, and we will take them one at a time. First, email. Email is still the easiest way to reach an employee. So every incoming message is checked, like parcels at the society gate. The filter asks three questions. Is the sender who he claims to be, or is the address forged? Does the link lead somewhere dangerous? And what does the attachment do when opened? To answer the last one, it opens the attachment inside a sealed test room, called a sandbox, and watches. The most expensive email fraud needs no harmful file at all. It is simply a convincing message from the boss, asking accounts to pay a new supplier today.",
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "title": "1 · Who really sent it?",
+      "text": "Checks whether the sender's address is forged."
+     },
+     {
+      "title": "2 · Where does the link go?",
+      "text": "Checked again at the moment you click."
+     },
+     {
+      "title": "3 · What does the attachment do?",
+      "text": "Opened first in a sealed test room — a 'sandbox'."
+     },
+     {
+      "title": "The costliest trick",
+      "text": "No file at all: 'the boss' asks accounts to pay a new supplier today."
+     }
+    ]
+   }
+  },
+  {
+   "id": "appsec",
+   "kicker": "Part 2 · Layer 5 · Software",
+   "title": "Software: inspect the building work before moving in",
+   "narration": "Second, the software a company writes for itself, such as a bank's mobile app. Mistakes in that software become doors. So the code is checked before release, the way building work is inspected before you move in. There is another risk. Modern software is assembled from hundreds of ready made parts written by strangers. If one part is poisoned, everyone who used it is affected. In early 2026, exactly this happened. Several widely used free components were tampered with, and companies including OpenAI were affected. So buyers now ask for an ingredient list for software, just like the label on packaged food. It is called a software bill of materials.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "Mistakes in a company's own software become doors",
+     "So the code is checked before release — like a building inspection",
+     "Modern software is assembled from hundreds of ready-made parts",
+     "If one part is poisoned, every user is affected",
+     "Early 2026: several widely used free components were tampered with",
+     "Buyers now ask for an ingredient list — a 'software bill of materials'"
+    ]
+   }
+  },
+  {
+   "id": "data",
+   "kicker": "Part 2 · Layer 5 · Data",
+   "title": "Data: guard the exit, and keep a spare copy in the locker",
+   "narration": "Third, the data itself. Two tools matter most. The first is called data loss prevention. Think of a guard at the exit who checks bags. This tool recognises card numbers, Aadhaar numbers or confidential files, and stops them from being emailed out, copied to a pen drive, or pasted into an A I chat window. The second is backup. A spare copy of everything, kept where the attacker cannot reach or change it. Like copies of your property papers in a bank locker. With a good backup, a company can refuse to pay a ransom. And India's data protection law, from 2027, will require companies to know where personal data is kept. Quick Heal is selling tools for exactly this.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     {
+      "title": "Data loss prevention",
+      "text": "A guard at the exit checking bags: recognises card and Aadhaar numbers and stops them leaving."
+     },
+     {
+      "title": "Also stops",
+      "text": "Confidential files being pasted into public AI chat tools."
+     },
+     {
+      "title": "Backup that cannot be altered",
+      "text": "Like property papers in a bank locker. Lets a company refuse to pay a ransom."
+     },
+     {
+      "title": "Encryption",
+      "text": "If the data is taken anyway, it is unreadable."
+     },
+     {
+      "title": "India's data protection law (2027)",
+      "text": "Companies must know where personal data sits, and report leaks."
+     },
+     {
+      "title": "In India",
+      "text": "Quick Heal (Seqrite) sells data-privacy tools for this."
+     }
+    ]
+   }
+  },
+  {
+   "id": "p2end",
+   "kicker": "End of part 2",
+   "title": "Layers one to five, in one line each",
+   "narration": "Let us repeat the five layers in one line each. Identity. Prove who you are, with two proofs, and lock away the master keys. Digital trust. Seals and certificates that prove a document is genuine. Endpoint. A watchful guard on every device. Network. A gate, and an escort to one room only. And email, software and data. Check the parcels, inspect the building work, guard the exit, and keep a spare copy in the locker. In the next video, we climb to the cloud, the control room, testing, factories, and artificial intelligence.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "Layer",
+     "In one line",
+     "Listed in India"
+    ],
+    "rows": [
+     [
+      "1 · Identity",
+      "Two proofs to log in; master keys in a vault",
+      "eMudhra, Odyssey; IT-services firms"
+     ],
+     [
+      "2 · Digital trust",
+      "Seals and certificates that prove a thing is genuine",
+      "eMudhra, Protean"
+     ],
+     [
+      "3 · Endpoint",
+      "A watchful guard on every device",
+      "Quick Heal (Seqrite)"
+     ],
+     [
+      "4 · Network",
+      "A gate, and an escort to one room only",
+      "Tata Communications, Airtel, Black Box, Tanla"
+     ],
+     [
+      "5 · Email, software, data",
+      "Check parcels, inspect the work, guard the exit, keep a spare copy",
+      "Quick Heal, TAC Infosec, Kratikal"
+     ]
+    ]
+   }
+  }
+ ]
+}

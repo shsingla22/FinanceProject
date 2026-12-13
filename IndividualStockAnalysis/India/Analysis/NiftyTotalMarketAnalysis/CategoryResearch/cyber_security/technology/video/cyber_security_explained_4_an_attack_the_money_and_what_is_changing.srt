@@ -1,0 +1,771 @@
+1
+00:00:00,000 --> 00:00:01,972
+Welcome to the final part.
+
+2
+00:00:01,972 --> 00:00:04,323
+We have now met all ten layers.
+
+3
+00:00:04,323 --> 00:00:06,902
+In this video, we do three things.
+
+4
+00:00:06,902 --> 00:00:13,577
+First, we watch the layers work together, during one attack on a bank, minute by minute.
+
+5
+00:00:13,577 --> 00:00:15,701
+Second, we follow the money.
+
+6
+00:00:15,701 --> 00:00:22,755
+Who sells what, what margin each kind of company earns, and why India's rules matter so much.
+
+7
+00:00:22,755 --> 00:00:32,464
+And third, we look at what is changing, the risks and the opportunities, and the questions to ask of any company in this sector.
+
+8
+00:00:33,764 --> 00:00:37,449
+Let us watch all the layers working together.
+
+9
+00:00:37,449 --> 00:00:41,707
+Sahyadri Bank is an invented, mid sized Indian bank.
+
+10
+00:00:41,707 --> 00:00:44,409
+But everything inside it is real.
+
+11
+00:00:44,409 --> 00:00:46,047
+Four thousand staff.
+
+12
+00:00:46,047 --> 00:00:47,930
+Three hundred branches.
+
+13
+00:00:47,930 --> 00:00:51,779
+Its help desk is run by an outside I T company.
+
+14
+00:00:51,779 --> 00:00:54,399
+The bank has bought every layer.
+
+15
+00:00:54,399 --> 00:00:56,774
+Staff log in with two proofs.
+
+16
+00:00:56,774 --> 00:00:59,394
+Every laptop has an E D R agent.
+
+17
+00:00:59,394 --> 00:01:02,015
+Master passwords are in a vault.
+
+18
+00:01:02,015 --> 00:01:06,273
+A rented control room watches all day and all night.
+
+19
+00:01:06,273 --> 00:01:09,466
+And the regulators have set the clocks.
+
+20
+00:01:09,466 --> 00:01:16,181
+Any incident must be reported to the Reserve Bank and to CERT-In within six hours.
+
+21
+00:01:17,481 --> 00:01:24,164
+Before the attack, look at an ordinary day, because this is what the bank is paying for.
+
+22
+00:01:24,164 --> 00:01:28,721
+The mail filter stops a few thousand junk and fake messages.
+
+23
+00:01:28,721 --> 00:01:34,114
+The firewalls turn away millions of automatic probes from the internet.
+
+24
+00:01:34,114 --> 00:01:39,582
+The agents on the laptops send in hundreds of millions of small records.
+
+25
+00:01:39,582 --> 00:01:43,379
+The control room raises about four hundred alerts.
+
+26
+00:01:43,379 --> 00:01:46,569
+Automation closes three hundred and fifty.
+
+27
+00:01:46,569 --> 00:01:48,164
+Analysts study fifty.
+
+28
+00:01:48,164 --> 00:01:50,519
+Two or three need a phone call.
+
+29
+00:01:50,519 --> 00:01:53,708
+And on most days, none is a real intruder.
+
+30
+00:01:53,708 --> 00:01:55,911
+It is quiet, repetitive work.
+
+31
+00:01:55,911 --> 00:02:00,924
+Like a night guard, the value is not in the thousand quiet nights.
+
+32
+00:02:00,924 --> 00:02:04,038
+It is in the one night that is not quiet.
+
+33
+00:02:05,338 --> 00:02:08,172
+It is ten past nine in the morning.
+
+34
+00:02:08,172 --> 00:02:10,277
+The help desk gets a call.
+
+35
+00:02:10,277 --> 00:02:13,759
+The caller says, I am the regional manager.
+
+36
+00:02:13,759 --> 00:02:16,998
+I have a new phone, and I cannot log in.
+
+37
+00:02:16,998 --> 00:02:19,346
+Please reset my second proof.
+
+38
+00:02:19,346 --> 00:02:25,662
+He knows the manager's name, staff number and boss, all found on the internet.
+
+39
+00:02:25,662 --> 00:02:30,683
+The rule says, call the manager back on his registered number.
+
+40
+00:02:30,683 --> 00:02:34,408
+But the queue is long, and the agent skips it.
+
+41
+00:02:34,408 --> 00:02:35,865
+The reset is done.
+
+42
+00:02:35,865 --> 00:02:38,942
+The first layer, identity, has failed.
+
+43
+00:02:38,942 --> 00:02:44,773
+Not because the technology was weak, but because a person was persuaded.
+
+44
+00:02:44,773 --> 00:02:49,793
+At twenty five past nine, the attacker logs in as the manager.
+
+45
+00:02:51,093 --> 00:02:53,468
+Now the layers begin to matter.
+
+46
+00:02:53,468 --> 00:02:57,834
+The access system notices that this is not a bank laptop.
+
+47
+00:02:57,834 --> 00:03:01,280
+So it allows only web mail, and nothing else.
+
+48
+00:03:01,280 --> 00:03:06,106
+With an old style V P N, he would now be inside the whole bank.
+
+49
+00:03:06,106 --> 00:03:13,229
+Next, from the manager's real mailbox, he sends a spreadsheet to a colleague in the I T team.
+
+50
+00:03:13,229 --> 00:03:16,983
+The mail filter trusts mail from inside the bank.
+
+51
+00:03:16,983 --> 00:03:18,515
+So that layer fails.
+
+52
+00:03:18,515 --> 00:03:22,957
+The colleague opens the file, and a hidden program starts.
+
+53
+00:03:22,957 --> 00:03:27,247
+But the E D R agent sees a spreadsheet running commands.
+
+54
+00:03:27,247 --> 00:03:30,464
+It stops the program within forty seconds.
+
+55
+00:03:30,464 --> 00:03:35,672
+That was just long enough for the attacker to steal one login token.
+
+56
+00:03:36,972 --> 00:03:39,713
+Now the control room earns its fee.
+
+57
+00:03:39,713 --> 00:03:41,827
+It has two separate alerts.
+
+58
+00:03:41,827 --> 00:03:45,037
+One, an unusual login just after a reset.
+
+59
+00:03:45,037 --> 00:03:49,186
+Two, a harmful file sent from that very same account.
+
+60
+00:03:49,186 --> 00:03:53,571
+Each alone looks minor, and might have waited for hours.
+
+61
+00:03:53,571 --> 00:04:00,226
+But the system links them, marks the case as critical, and calls the analyst on duty.
+
+62
+00:04:00,226 --> 00:04:06,255
+Meanwhile, the attacker uses the stolen token to search for master passwords.
+
+63
+00:04:06,255 --> 00:04:09,779
+He finds none, because they are in the vault.
+
+64
+00:04:09,779 --> 00:04:11,971
+He starts copying files out.
+
+65
+00:04:11,971 --> 00:04:17,843
+The exit guard, the data loss tool, blocks him after two hundred megabytes.
+
+66
+00:04:19,143 --> 00:04:21,892
+At five past eleven, the analyst acts.
+
+67
+00:04:21,892 --> 00:04:24,135
+She switches off both accounts.
+
+68
+00:04:24,135 --> 00:04:27,897
+She cuts the engineer's laptop off from the network.
+
+69
+00:04:27,897 --> 00:04:31,225
+She blocks the attacker's address at the gate.
+
+70
+00:04:31,225 --> 00:04:38,460
+Then she searches six months of logs, to see whether any other computer ever contacted that address.
+
+71
+00:04:38,460 --> 00:04:43,814
+From the first phone call to this moment, one hour and fifty five minutes.
+
+72
+00:04:43,814 --> 00:04:48,517
+Remember, the typical company takes fourteen days just to notice.
+
+73
+00:04:48,517 --> 00:04:56,041
+By five in the evening, reports have gone to the Reserve Bank and to CERT-In, inside the six hour limit.
+
+74
+00:04:56,041 --> 00:05:03,493
+Over the next days, the affected computers are rebuilt, and an approved auditor tests everything again.
+
+75
+00:05:04,793 --> 00:05:06,977
+Now look at the two columns.
+
+76
+00:05:06,977 --> 00:05:14,776
+With the layers, three defences failed or half failed, and the bank still lost only a few old files.
+
+77
+00:05:14,776 --> 00:05:20,781
+Now imagine the same morning at a company with just antivirus and a firewall.
+
+78
+00:05:20,781 --> 00:05:24,290
+By evening, the attacker is an administrator.
+
+79
+00:05:24,290 --> 00:05:27,644
+Within a week, he has copied the databases.
+
+80
+00:05:27,644 --> 00:05:32,557
+On Saturday night, every server is locked, and the backups too.
+
+81
+00:05:32,557 --> 00:05:39,264
+That is roughly what happened at AIIMS, at Change Healthcare and at Jaguar Land Rover.
+
+82
+00:05:39,264 --> 00:05:40,590
+So remember this.
+
+83
+00:05:40,590 --> 00:05:43,866
+The industry does not sell perfect safety.
+
+84
+00:05:43,866 --> 00:05:46,361
+It sells a much smaller bad day.
+
+85
+00:05:46,361 --> 00:05:50,417
+And the gap between these two columns is the market.
+
+86
+00:05:51,717 --> 00:05:53,411
+Now, who makes money?
+
+87
+00:05:53,411 --> 00:05:58,331
+The words cyber security cover six very different businesses.
+
+88
+00:05:58,331 --> 00:06:00,428
+Think of the car business.
+
+89
+00:06:00,428 --> 00:06:04,139
+There is the manufacturer who designs the car.
+
+90
+00:06:04,139 --> 00:06:06,639
+The distributor who imports it.
+
+91
+00:06:06,639 --> 00:06:09,543
+The dealer who sells it and fits it.
+
+92
+00:06:09,543 --> 00:06:12,205
+The driver you hire by the month.
+
+93
+00:06:12,205 --> 00:06:16,157
+And the pollution check centre that certifies it.
+
+94
+00:06:16,157 --> 00:06:17,851
+Security is the same.
+
+95
+00:06:17,851 --> 00:06:20,594
+Product makers write the software.
+
+96
+00:06:20,594 --> 00:06:22,449
+Distributors import it.
+
+97
+00:06:22,449 --> 00:06:24,304
+Integrators install it.
+
+98
+00:06:24,304 --> 00:06:28,902
+Managed providers run the control room for a monthly fee.
+
+99
+00:06:28,902 --> 00:06:31,322
+And auditors test and certify.
+
+100
+00:06:31,322 --> 00:06:35,032
+Their profit margins are completely different.
+
+101
+00:06:35,032 --> 00:06:40,114
+So the first question for any company is, which of these is it?
+
+102
+00:06:41,414 --> 00:06:42,713
+Follow the money.
+
+103
+00:06:42,713 --> 00:06:49,132
+Suppose a bank pays one hundred rupees for a security product from a global company.
+
+104
+00:06:49,132 --> 00:06:54,481
+The integrator who installed it keeps roughly eight to fifteen rupees.
+
+105
+00:06:54,481 --> 00:06:58,302
+The distributor who imported it keeps two to five.
+
+106
+00:06:58,302 --> 00:07:04,569
+The rest, about eighty rupees, goes abroad to the company that wrote the software.
+
+107
+00:07:04,569 --> 00:07:12,058
+That is why most listed Indian companies in this field are distributors, installers and operators.
+
+108
+00:07:12,058 --> 00:07:15,267
+The big product margin is earned overseas.
+
+109
+00:07:15,267 --> 00:07:17,254
+But notice one more thing.
+
+110
+00:07:17,254 --> 00:07:20,005
+Security is sold like a mobile plan.
+
+111
+00:07:20,005 --> 00:07:22,374
+The bank pays again every year.
+
+112
+00:07:22,374 --> 00:07:26,271
+That repeating income is what investors value most.
+
+113
+00:07:27,571 --> 00:07:28,607
+How big is it?
+
+114
+00:07:28,607 --> 00:07:35,855
+The world spends about two hundred and forty billion dollars a year, growing about twelve percent.
+
+115
+00:07:35,855 --> 00:07:40,440
+India's home market is about three and a half billion dollars.
+
+116
+00:07:40,440 --> 00:07:41,476
+That is small.
+
+117
+00:07:41,476 --> 00:07:47,911
+So the Indian companies growing fastest, like eMudhra, earn most of their money abroad.
+
+118
+00:07:47,911 --> 00:07:50,943
+Inside India, demand is created by rules.
+
+119
+00:07:50,943 --> 00:07:57,008
+CERT-In says, report within six hours and keep logs for a hundred and eighty days.
+
+120
+00:07:57,008 --> 00:08:03,664
+The Reserve Bank now requires every bank to have a control room running all day and night.
+
+121
+00:08:03,664 --> 00:08:12,687
+And the data protection law takes full effect around May 2027, with penalties of up to two hundred and fifty crore rupees.
+
+122
+00:08:13,987 --> 00:08:15,655
+Now, what is changing.
+
+123
+00:08:15,655 --> 00:08:20,810
+First, attacks are getting faster, while repairs are getting slower.
+
+124
+00:08:20,810 --> 00:08:25,889
+The hand over between criminal groups now takes twenty two seconds.
+
+125
+00:08:25,889 --> 00:08:30,589
+The typical repair of a dangerous flaw takes forty three days.
+
+126
+00:08:30,589 --> 00:08:33,015
+Second, artificial intelligence.
+
+127
+00:08:33,015 --> 00:08:37,412
+It can now find flaws far faster than people can fix them.
+
+128
+00:08:37,412 --> 00:08:42,794
+So the valuable work is shifting, from finding problems to fixing them.
+
+129
+00:08:42,794 --> 00:08:47,191
+This worries investors in companies that only do scanning.
+
+130
+00:08:47,191 --> 00:08:53,408
+In the spring of 2026, security shares around the world fell on exactly this fear.
+
+131
+00:08:53,408 --> 00:09:02,277
+For service companies that charge by the number of people, A I is both a threat and a chance to earn more per person.
+
+132
+00:09:03,577 --> 00:09:06,450
+Third, the industry is consolidating.
+
+133
+00:09:06,450 --> 00:09:11,573
+Customers are tired of managing fifty different security products.
+
+134
+00:09:11,573 --> 00:09:15,998
+So the big vendors are buying their way into every layer.
+
+135
+00:09:15,998 --> 00:09:20,578
+Cisco bought Splunk, which makes the control room software.
+
+136
+00:09:20,578 --> 00:09:24,770
+Palo Alto Networks bought CyberArk, the vault company.
+
+137
+00:09:24,770 --> 00:09:28,264
+Google bought Wiz, the cloud security leader.
+
+138
+00:09:28,264 --> 00:09:35,484
+And in November 2026, CrowdStrike agreed to buy Zscaler for about forty four billion dollars.
+
+139
+00:09:35,484 --> 00:09:37,813
+That deal is not yet complete.
+
+140
+00:09:37,813 --> 00:09:41,927
+For Indian distributors and installers, this matters.
+
+141
+00:09:41,927 --> 00:09:49,069
+When there are fewer and bigger suppliers, those suppliers have more power to set the terms.
+
+142
+00:09:50,369 --> 00:09:52,818
+Now the risks for an investor.
+
+143
+00:09:52,818 --> 00:09:53,145
+One.
+
+144
+00:09:53,145 --> 00:10:00,165
+Older products, such as antivirus and firewall boxes, are becoming ordinary and cheap.
+
+145
+00:10:00,165 --> 00:10:00,492
+Two.
+
+146
+00:10:00,492 --> 00:10:07,267
+Microsoft includes security in its office software package at almost no extra cost.
+
+147
+00:10:07,267 --> 00:10:09,879
+It is hard to compete with free.
+
+148
+00:10:09,879 --> 00:10:10,369
+Three.
+
+149
+00:10:10,369 --> 00:10:15,920
+A I may do work that testers and junior analysts are paid for today.
+
+150
+00:10:15,920 --> 00:10:16,328
+Four.
+
+151
+00:10:16,328 --> 00:10:19,675
+India's home market is small and crowded.
+
+152
+00:10:19,675 --> 00:10:20,084
+Five.
+
+153
+00:10:20,084 --> 00:10:25,471
+Government customers place large, irregular orders and pay slowly.
+
+154
+00:10:25,471 --> 00:10:37,798
+Quick Heal, for example, was owed a hundred and thirty eight crore rupees in overdue payments, against yearly sales of two hundred and sixty one crore.
+
+155
+00:10:37,798 --> 00:10:38,125
+Six.
+
+156
+00:10:38,125 --> 00:10:45,635
+Many companies use the cyber label while earning only a small part of their revenue from it.
+
+157
+00:10:46,935 --> 00:10:48,904
+And the opportunities.
+
+158
+00:10:48,904 --> 00:10:49,261
+One.
+
+159
+00:10:49,261 --> 00:10:50,872
+Rules with a date.
+
+160
+00:10:50,872 --> 00:10:54,720
+Above all, the data protection law in 2027.
+
+161
+00:10:54,720 --> 00:10:55,078
+Two.
+
+162
+00:10:55,078 --> 00:11:01,163
+The rented control room, which is the fastest growing line in India.
+
+163
+00:11:01,163 --> 00:11:01,700
+Three.
+
+164
+00:11:01,700 --> 00:11:08,054
+Identity and certificates, with the ten year quantum replacement ahead.
+
+165
+00:11:08,054 --> 00:11:08,501
+Four.
+
+166
+00:11:08,501 --> 00:11:11,812
+Factories, power plants and vehicles.
+
+167
+00:11:11,812 --> 00:11:12,260
+Five.
+
+168
+00:11:12,260 --> 00:11:17,361
+Tools and services that fix problems, not just find them.
+
+169
+00:11:17,361 --> 00:11:17,719
+Six.
+
+170
+00:11:17,719 --> 00:11:22,641
+The government's preference for products made in India.
+
+171
+00:11:22,641 --> 00:11:27,204
+The strongest companies have three things together.
+
+172
+00:11:27,204 --> 00:11:29,263
+A product of their own.
+
+173
+00:11:29,263 --> 00:11:32,037
+Income that repeats every year.
+
+174
+00:11:32,037 --> 00:11:38,301
+And a reason the global giants cannot simply give the same thing away.
+
+175
+00:11:39,601 --> 00:11:42,839
+Let us apply this to three listed companies.
+
+176
+00:11:42,839 --> 00:11:46,960
+Quick Heal builds its own product in the endpoint layer.
+
+177
+00:11:46,960 --> 00:11:49,978
+That is the high margin kind of business.
+
+178
+00:11:49,978 --> 00:11:57,116
+But its sales fell in the last financial year, it made a loss, and it leans on government orders.
+
+179
+00:11:57,116 --> 00:12:08,450
+eMudhra works in digital trust, a licensed activity, and about sixty two percent of its revenue now comes from outside India, partly through acquisitions.
+
+180
+00:12:08,450 --> 00:12:11,614
+TAC Infosec sells its own testing software.
+
+181
+00:12:11,614 --> 00:12:19,194
+Its revenue almost doubled, with unusually high margins, from a small base of fifty seven crore rupees.
+
+182
+00:12:19,194 --> 00:12:23,610
+Three companies, three layers, three very different stories.
+
+183
+00:12:23,610 --> 00:12:27,952
+The category report beside this video rates all eighty one.
+
+184
+00:12:29,252 --> 00:12:36,129
+To finish, here are seven questions to ask whenever a company says it is in cyber security.
+
+185
+00:12:36,129 --> 00:12:37,716
+Which layer is it in?
+
+186
+00:12:37,716 --> 00:12:42,325
+Does it make the product, resell it, operate it, or audit it?
+
+187
+00:12:42,325 --> 00:12:45,953
+How much of its revenue is really from security?
+
+188
+00:12:45,953 --> 00:12:49,278
+How much of that revenue repeats every year?
+
+189
+00:12:49,278 --> 00:12:51,847
+How long does it take to get paid?
+
+190
+00:12:51,847 --> 00:12:56,911
+Is its layer growing, or is it being given away free by the giants?
+
+191
+00:12:56,911 --> 00:13:01,218
+And what happens to its prices if A I does half the work?
+
+192
+00:13:01,218 --> 00:13:07,793
+The written chapters beside this video go deeper on every point, and list every source.
+
+193
+00:13:07,793 --> 00:13:09,531
+Thank you for watching.

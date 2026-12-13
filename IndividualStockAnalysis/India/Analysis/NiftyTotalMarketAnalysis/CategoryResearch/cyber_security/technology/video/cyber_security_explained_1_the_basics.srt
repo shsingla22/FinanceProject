@@ -1,0 +1,775 @@
+1
+00:00:00,000 --> 00:00:00,616
+Welcome.
+
+2
+00:00:00,616 --> 00:00:09,239
+This video explains cyber security from the very beginning, slowly, with everyday comparisons and real examples.
+
+3
+00:00:09,239 --> 00:00:12,396
+You do not need any technical background.
+
+4
+00:00:12,396 --> 00:00:14,089
+There are four videos.
+
+5
+00:00:14,089 --> 00:00:16,630
+This first one covers the basics.
+
+6
+00:00:16,630 --> 00:00:22,251
+The second and third go through the ten layers of defence, one at a time.
+
+7
+00:00:22,251 --> 00:00:32,336
+The fourth follows a real style attack on a bank, minute by minute, then shows who makes money from all this, and what is changing.
+
+8
+00:00:33,636 --> 00:00:36,428
+Let us begin with why this matters.
+
+9
+00:00:36,428 --> 00:00:44,084
+In 2022, the hospital AIIMS in Delhi was hit by an attack, and doctors worked on paper for days.
+
+10
+00:00:44,084 --> 00:00:50,226
+In 2024, the records of thirty one million Star Health customers were leaked.
+
+11
+00:00:50,226 --> 00:01:02,747
+In 2025, the car maker Jaguar Land Rover had to stop its factories for weeks, and the cost to the British economy was estimated at almost two billion pounds.
+
+12
+00:01:02,747 --> 00:01:08,729
+And in June 2026, Bajaj Auto told the stock exchanges it had been attacked.
+
+13
+00:01:08,729 --> 00:01:11,281
+These are not computer problems.
+
+14
+00:01:11,281 --> 00:01:13,434
+They are business problems.
+
+15
+00:01:13,434 --> 00:01:19,735
+That is why companies spend more on security every year, in good times and bad.
+
+16
+00:01:21,035 --> 00:01:26,044
+To make this easy, we will use one comparison all the way through.
+
+17
+00:01:26,044 --> 00:01:29,004
+Think of a large gated housing society.
+
+18
+00:01:29,004 --> 00:01:31,053
+It has a gate with a guard.
+
+19
+00:01:31,053 --> 00:01:33,406
+Residents carry identity cards.
+
+20
+00:01:33,406 --> 00:01:35,531
+Every flat has its own lock.
+
+21
+00:01:35,531 --> 00:01:38,643
+Couriers are checked before they come in.
+
+22
+00:01:38,643 --> 00:01:42,437
+There is a room where someone watches the cameras.
+
+23
+00:01:42,437 --> 00:01:45,397
+Once a year there is a fire inspection.
+
+24
+00:01:45,397 --> 00:01:50,482
+A company's computer systems are protected in exactly the same way.
+
+25
+00:01:50,482 --> 00:01:57,541
+Each of these everyday things has a twin in cyber security, and we will meet them one by one.
+
+26
+00:01:58,841 --> 00:02:01,427
+What exactly is being protected?
+
+27
+00:02:01,427 --> 00:02:02,639
+Three promises.
+
+28
+00:02:02,639 --> 00:02:04,983
+The first is confidentiality.
+
+29
+00:02:04,983 --> 00:02:08,701
+Only the right people can see the information.
+
+30
+00:02:08,701 --> 00:02:10,722
+Like your bank statement.
+
+31
+00:02:10,722 --> 00:02:12,662
+The second is integrity.
+
+32
+00:02:12,662 --> 00:02:17,026
+Nobody has changed the information without permission.
+
+33
+00:02:17,026 --> 00:02:21,714
+Imagine if someone quietly altered the amount on a cheque.
+
+34
+00:02:21,714 --> 00:02:23,816
+The third is availability.
+
+35
+00:02:23,816 --> 00:02:26,564
+The system works when you need it.
+
+36
+00:02:26,564 --> 00:02:29,716
+Like an A T M that actually gives cash.
+
+37
+00:02:29,716 --> 00:02:36,586
+Every security product you will ever hear about protects one of these three promises.
+
+38
+00:02:36,586 --> 00:02:42,244
+When you read about an attack, ask yourself, which promise was broken?
+
+39
+00:02:43,544 --> 00:02:45,474
+Here is an important idea.
+
+40
+00:02:45,474 --> 00:02:48,220
+No system can be made perfectly safe.
+
+41
+00:02:48,220 --> 00:02:51,709
+Just as no house can be made impossible to rob.
+
+42
+00:02:51,709 --> 00:02:54,827
+So security people think in terms of risk.
+
+43
+00:02:54,827 --> 00:02:59,800
+Risk is how likely something is, multiplied by how bad it would be.
+
+44
+00:02:59,800 --> 00:03:05,590
+You put a stronger lock on the room with the jewellery than on the store room.
+
+45
+00:03:05,590 --> 00:03:07,223
+Companies do the same.
+
+46
+00:03:07,223 --> 00:03:12,197
+They spend the most on protecting what would hurt the most to lose.
+
+47
+00:03:12,197 --> 00:03:20,881
+So when a company says it is secure, the right question is, secure against what, and how much did it choose to spend?
+
+48
+00:03:22,181 --> 00:03:23,912
+Who are the attackers?
+
+49
+00:03:23,912 --> 00:03:25,565
+There are four kinds.
+
+50
+00:03:25,565 --> 00:03:27,296
+First, criminal gangs.
+
+51
+00:03:27,296 --> 00:03:31,624
+They want money, and they are by far the largest group.
+
+52
+00:03:31,624 --> 00:03:33,197
+Second, governments.
+
+53
+00:03:33,197 --> 00:03:38,469
+They want secrets, or the power to switch things off in a conflict.
+
+54
+00:03:38,469 --> 00:03:39,728
+Third, insiders.
+
+55
+00:03:39,728 --> 00:03:44,843
+An employee or a contractor who misuses access they already have.
+
+56
+00:03:44,843 --> 00:03:49,878
+Like a staff member who copies the customer list before leaving.
+
+57
+00:03:49,878 --> 00:03:51,846
+And fourth, opportunists.
+
+58
+00:03:51,846 --> 00:04:01,366
+They run programs that test millions of internet addresses, the way a thief walks down a street trying every door handle.
+
+59
+00:04:01,366 --> 00:04:09,156
+India counted twenty nine lakh incidents in 2025, and most of them were this kind of door rattling.
+
+60
+00:04:10,456 --> 00:04:14,444
+The criminals' main business is called ransomware.
+
+61
+00:04:14,444 --> 00:04:16,119
+Here is how it works.
+
+62
+00:04:16,119 --> 00:04:20,585
+Imagine a thief gets into your house while you are away.
+
+63
+00:04:20,585 --> 00:04:24,413
+First he quietly photocopies all your documents.
+
+64
+00:04:24,413 --> 00:04:28,320
+Then he changes every lock, so you cannot get in.
+
+65
+00:04:28,320 --> 00:04:30,075
+Then he leaves a note.
+
+66
+00:04:30,075 --> 00:04:33,345
+Pay me, and I will give you the new keys.
+
+67
+00:04:33,345 --> 00:04:37,412
+And pay me again, or I will publish your documents.
+
+68
+00:04:37,412 --> 00:04:38,927
+That is ransomware.
+
+69
+00:04:38,927 --> 00:04:47,381
+The attackers copy the company's data, then scramble every file so nothing works, then demand money twice.
+
+70
+00:04:47,381 --> 00:04:53,282
+Ransomware was present in almost half of all the breaches studied in 2026.
+
+71
+00:04:54,582 --> 00:04:58,508
+These gangs are organised like a franchise business.
+
+72
+00:04:58,508 --> 00:05:01,603
+One group writes the ransomware software.
+
+73
+00:05:01,603 --> 00:05:08,322
+They rent it to others, called affiliates, who carry out the attacks and share the money.
+
+74
+00:05:08,322 --> 00:05:14,965
+A third group, called access brokers, do nothing but break in, and then sell the way in.
+
+75
+00:05:14,965 --> 00:05:16,324
+And they are fast.
+
+76
+00:05:16,324 --> 00:05:23,420
+The time taken to hand a break in from one group to the next has fallen to twenty two seconds.
+
+77
+00:05:23,420 --> 00:05:25,836
+There is one piece of good news.
+
+78
+00:05:25,836 --> 00:05:28,177
+More victims now refuse to pay.
+
+79
+00:05:28,177 --> 00:05:32,027
+Sixty nine percent did not pay in the latest study.
+
+80
+00:05:32,027 --> 00:05:36,254
+So the gangs have responded by attacking more companies.
+
+81
+00:05:37,554 --> 00:05:39,399
+How do attackers get in?
+
+82
+00:05:39,399 --> 00:05:44,317
+There is a lot of jargon, but there are really only three doors.
+
+83
+00:05:44,317 --> 00:05:46,546
+Door one, a flaw in software.
+
+84
+00:05:46,546 --> 00:05:48,698
+Door two, tricking a person.
+
+85
+00:05:48,698 --> 00:05:51,003
+Door three, a stolen password.
+
+86
+00:05:51,003 --> 00:05:59,611
+In 2026, for the first time in nineteen years of one major study, the software flaw became the most common door.
+
+87
+00:05:59,611 --> 00:06:03,607
+And there is a fourth route that is growing quickly.
+
+88
+00:06:03,607 --> 00:06:05,836
+Coming in through a supplier.
+
+89
+00:06:05,836 --> 00:06:14,520
+Almost half of all breaches now involve an outside company, such as a software vendor or an outsourced help desk.
+
+90
+00:06:14,520 --> 00:06:17,671
+Let us look at each door with an example.
+
+91
+00:06:18,971 --> 00:06:19,642
+Door one.
+
+92
+00:06:19,642 --> 00:06:23,817
+Software is written by people, and people make mistakes.
+
+93
+00:06:23,817 --> 00:06:28,366
+A mistake that lets an outsider in is called a vulnerability.
+
+94
+00:06:28,366 --> 00:06:33,585
+Think of a popular model of door lock that turns out to have a defect.
+
+95
+00:06:33,585 --> 00:06:36,493
+The maker issues a fix, called a patch.
+
+96
+00:06:36,493 --> 00:06:42,458
+But until every owner fits the new part, every one of those doors can be opened.
+
+97
+00:06:42,458 --> 00:06:50,064
+In 2025, Google counted ninety flaws that attackers were using before the makers even knew about them.
+
+98
+00:06:50,064 --> 00:06:52,077
+These are called zero days.
+
+99
+00:06:52,077 --> 00:06:54,538
+And companies are slow to repair.
+
+100
+00:06:54,538 --> 00:07:03,336
+Only about a quarter of the most dangerous known flaws were fully fixed, and the typical repair took forty three days.
+
+101
+00:07:04,636 --> 00:07:06,789
+Door two is tricking a person.
+
+102
+00:07:06,789 --> 00:07:08,798
+The common form is phishing.
+
+103
+00:07:08,798 --> 00:07:14,682
+A fake email that looks real, and asks you to click a link or enter your password.
+
+104
+00:07:14,682 --> 00:07:16,978
+But the phone works even better.
+
+105
+00:07:16,978 --> 00:07:23,364
+In 2025, attackers called a help desk that served the British retailer Marks and Spencer.
+
+106
+00:07:23,364 --> 00:07:27,957
+They pretended to be an employee and asked for a password reset.
+
+107
+00:07:27,957 --> 00:07:33,840
+That one phone call cost the company about three hundred million pounds in profit.
+
+108
+00:07:33,840 --> 00:07:35,850
+And now there are deepfakes.
+
+109
+00:07:35,850 --> 00:07:47,976
+The engineering firm Arup reportedly lost about twenty five million dollars after an employee joined a video call where every other person was a computer generated fake.
+
+110
+00:07:49,276 --> 00:07:51,348
+Door three is the simplest.
+
+111
+00:07:51,348 --> 00:07:54,648
+The attacker just types in a real password.
+
+112
+00:07:54,648 --> 00:07:56,260
+Where do they get it?
+
+113
+00:07:56,260 --> 00:08:04,318
+Often from a harmful program on an employee's home computer, which quietly collects every saved password.
+
+114
+00:08:04,318 --> 00:08:07,235
+These are then sold in online markets.
+
+115
+00:08:07,235 --> 00:08:15,907
+In 2024, about a hundred and sixty five companies that used a data service called Snowflake were robbed this way.
+
+116
+00:08:15,907 --> 00:08:18,900
+Snowflake itself was never broken into.
+
+117
+00:08:18,900 --> 00:08:25,730
+The customers' own passwords had been stolen, and there was no second check on the login.
+
+118
+00:08:25,730 --> 00:08:28,647
+It is like a thief using a copied key.
+
+119
+00:08:28,647 --> 00:08:31,947
+No alarm rings, because the key is genuine.
+
+120
+00:08:33,247 --> 00:08:36,049
+Getting in is only the first step.
+
+121
+00:08:36,049 --> 00:08:37,862
+Think about a burglar.
+
+122
+00:08:37,862 --> 00:08:39,593
+He studies the house.
+
+123
+00:08:39,593 --> 00:08:40,500
+He gets in.
+
+124
+00:08:40,500 --> 00:08:41,242
+He hides.
+
+125
+00:08:41,242 --> 00:08:43,962
+He looks for the key to the safe.
+
+126
+00:08:43,962 --> 00:08:46,187
+He moves from room to room.
+
+127
+00:08:46,187 --> 00:08:48,001
+He carries things out.
+
+128
+00:08:48,001 --> 00:08:51,792
+Only at the end does the owner see the damage.
+
+129
+00:08:51,792 --> 00:08:54,924
+A cyber attack follows the same steps.
+
+130
+00:08:54,924 --> 00:08:56,737
+Here is the key point.
+
+131
+00:08:56,737 --> 00:09:00,859
+There is time between the break in and the damage.
+
+132
+00:09:00,859 --> 00:09:04,568
+Every step is a chance to catch the intruder.
+
+133
+00:09:04,568 --> 00:09:09,348
+Today, companies take a median of fourteen days to notice.
+
+134
+00:09:09,348 --> 00:09:14,046
+The whole security industry exists to shrink that number.
+
+135
+00:09:15,346 --> 00:09:19,844
+For years, companies protected themselves like a castle.
+
+136
+00:09:19,844 --> 00:09:25,707
+A strong wall around the office network, and everyone inside was trusted.
+
+137
+00:09:25,707 --> 00:09:33,658
+But today, employees work from home, and the company's software runs in someone else's data centre.
+
+138
+00:09:33,658 --> 00:09:35,907
+There is no inside any more.
+
+139
+00:09:35,907 --> 00:09:38,958
+The new approach is called zero trust.
+
+140
+00:09:38,958 --> 00:09:40,886
+Think of a modern hotel.
+
+141
+00:09:40,886 --> 00:09:50,363
+Your key card opens only your room, only for the days you have booked, and the lock checks the card every single time.
+
+142
+00:09:50,363 --> 00:09:52,210
+Zero trust is the same.
+
+143
+00:09:52,210 --> 00:09:54,218
+Every request is checked.
+
+144
+00:09:54,218 --> 00:09:55,342
+Who is asking?
+
+145
+00:09:55,342 --> 00:09:56,788
+From which device?
+
+146
+00:09:56,788 --> 00:09:58,153
+For exactly what?
+
+147
+00:09:58,153 --> 00:10:01,687
+Being inside the building earns you nothing.
+
+148
+00:10:02,987 --> 00:10:07,677
+One more basic idea, and it is the most important one.
+
+149
+00:10:07,677 --> 00:10:09,761
+Every defence has holes.
+
+150
+00:10:09,761 --> 00:10:12,454
+Picture slices of Swiss cheese.
+
+151
+00:10:12,454 --> 00:10:22,615
+Each slice has holes, but if you stack several slices, the holes rarely line up, and nothing passes straight through.
+
+152
+00:10:22,615 --> 00:10:25,307
+Security is built the same way.
+
+153
+00:10:25,307 --> 00:10:27,826
+One layer checks who you are.
+
+154
+00:10:27,826 --> 00:10:30,258
+Another watches your laptop.
+
+155
+00:10:30,258 --> 00:10:32,603
+Another guards the network.
+
+156
+00:10:32,603 --> 00:10:36,685
+Another watches everything from a control room.
+
+157
+00:10:36,685 --> 00:10:39,811
+Any one of them will sometimes fail.
+
+158
+00:10:39,811 --> 00:10:43,025
+So never ask, is this company secure?
+
+159
+00:10:43,025 --> 00:10:49,625
+Ask, how many things must fail, one after another, before the attacker wins?
+
+160
+00:10:50,925 --> 00:10:56,645
+Here is the map of the layers, which the next two videos explore.
+
+161
+00:10:56,645 --> 00:11:01,397
+There are ten, and each one answers a simple question.
+
+162
+00:11:01,397 --> 00:11:03,157
+Layer one, identity.
+
+163
+00:11:03,157 --> 00:11:04,213
+Who are you?
+
+164
+00:11:04,213 --> 00:11:06,413
+Layer two, digital trust.
+
+165
+00:11:06,413 --> 00:11:08,613
+Is this document genuine?
+
+166
+00:11:08,613 --> 00:11:10,901
+Layer three, the endpoint.
+
+167
+00:11:10,901 --> 00:11:15,917
+That simply means a device, such as a laptop or a server.
+
+168
+00:11:15,917 --> 00:11:18,029
+Is it behaving normally?
+
+169
+00:11:18,029 --> 00:11:20,141
+Layer four, the network.
+
+170
+00:11:20,141 --> 00:11:23,837
+What is allowed to travel between devices?
+
+171
+00:11:23,837 --> 00:11:27,445
+Layer five, applications, email and data.
+
+172
+00:11:27,445 --> 00:11:33,957
+Is the software safe, is the mail genuine, and is the data itself guarded?
+
+173
+00:11:35,257 --> 00:11:36,932
+Layer six, the cloud.
+
+174
+00:11:36,932 --> 00:11:41,955
+Is what we rent from Amazon, Microsoft or Google set up safely?
+
+175
+00:11:41,955 --> 00:11:44,587
+Layer seven, security operations.
+
+176
+00:11:44,587 --> 00:11:49,291
+This is the control room that watches all the other layers.
+
+177
+00:11:49,291 --> 00:11:52,640
+Would we notice an intruder, and how fast?
+
+178
+00:11:52,640 --> 00:11:55,112
+Layer eight, testing and audit.
+
+179
+00:11:55,112 --> 00:11:59,099
+Does all of this really work, and can we prove it?
+
+180
+00:11:59,099 --> 00:12:01,571
+Layer nine, industrial systems.
+
+181
+00:12:01,571 --> 00:12:04,681
+Factories, power stations and vehicles.
+
+182
+00:12:04,681 --> 00:12:12,973
+And layer ten, artificial intelligence, which is changing things for both the attacker and the defender.
+
+183
+00:12:12,973 --> 00:12:14,807
+Keep this list in mind.
+
+184
+00:12:14,807 --> 00:12:20,549
+Every company in this sector sells into one or more of these ten layers.
+
+185
+00:12:21,849 --> 00:12:24,087
+That is the end of part one.
+
+186
+00:12:24,087 --> 00:12:26,485
+Let us repeat the main points.
+
+187
+00:12:26,485 --> 00:12:29,122
+Security protects three promises.
+
+188
+00:12:29,122 --> 00:12:32,479
+Secrecy, correctness, and being available.
+
+189
+00:12:32,479 --> 00:12:36,156
+Attackers are mostly criminals who want money.
+
+190
+00:12:36,156 --> 00:12:38,794
+They come in through three doors.
+
+191
+00:12:38,794 --> 00:12:43,270
+A software flaw, a tricked person, or a stolen password.
+
+192
+00:12:43,270 --> 00:12:47,826
+Once inside, they need time, and that time is our chance.
+
+193
+00:12:47,826 --> 00:12:53,022
+And because every defence has holes, we stack defences in layers.
+
+194
+00:12:53,022 --> 00:12:59,736
+In the next video, we take the layers one at a time, slowly, starting with identity.

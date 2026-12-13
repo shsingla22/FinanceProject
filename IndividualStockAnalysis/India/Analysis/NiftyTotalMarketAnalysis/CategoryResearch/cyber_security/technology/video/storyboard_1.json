@@ -1,0 +1,496 @@
+{
+ "title": "Cyber security explained 1 - The basics",
+ "made": "2026-12-13",
+ "pace": 1.28,
+ "pause": 0.55,
+ "tail": 1.3,
+ "scenes": [
+  {
+   "id": "open",
+   "kicker": "Part 1 of 4",
+   "title": "Cyber security explained: the basics",
+   "narration": "Welcome. This video explains cyber security from the very beginning, slowly, with everyday comparisons and real examples. You do not need any technical background. There are four videos. This first one covers the basics. The second and third go through the ten layers of defence, one at a time. The fourth follows a real style attack on a bank, minute by minute, then shows who makes money from all this, and what is changing.",
+   "visual": {
+    "type": "title",
+    "subtitle": "Video 1 The basics · 2 Layers one to five · 3 Layers six to ten · 4 An attack, the money and what is changing"
+   }
+  },
+  {
+   "id": "why",
+   "kicker": "Why this matters",
+   "title": "A cyber attack is now a business event, not an I.T. event",
+   "narration": "Let us begin with why this matters. In 2022, the hospital AIIMS in Delhi was hit by an attack, and doctors worked on paper for days. In 2024, the records of thirty one million Star Health customers were leaked. In 2025, the car maker Jaguar Land Rover had to stop its factories for weeks, and the cost to the British economy was estimated at almost two billion pounds. And in June 2026, Bajaj Auto told the stock exchanges it had been attacked. These are not computer problems. They are business problems. That is why companies spend more on security every year, in good times and bad.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     {
+      "title": "AIIMS Delhi, 2022",
+      "text": "Hospital systems down. Doctors on paper for days."
+     },
+     {
+      "title": "Star Health, 2024",
+      "text": "Records of 31 million customers leaked."
+     },
+     {
+      "title": "Jaguar Land Rover, 2025",
+      "text": "Factories stopped for weeks. About £1.9 billion cost to the UK economy."
+     },
+     {
+      "title": "Bajaj Auto, 2026",
+      "text": "Ransomware attack disclosed to the stock exchanges."
+     },
+     {
+      "title": "Average cost of a breach in India",
+      "text": "₹25.5 crore in 2026 — a record (IBM)."
+     },
+     {
+      "title": "So spending keeps rising",
+      "text": "About 12% a year worldwide, in good years and bad."
+     }
+    ]
+   }
+  },
+  {
+   "id": "society",
+   "kicker": "Part 1 · The basics",
+   "title": "One comparison we will use throughout: a gated housing society",
+   "narration": "To make this easy, we will use one comparison all the way through. Think of a large gated housing society. It has a gate with a guard. Residents carry identity cards. Every flat has its own lock. Couriers are checked before they come in. There is a room where someone watches the cameras. Once a year there is a fire inspection. A company's computer systems are protected in exactly the same way. Each of these everyday things has a twin in cyber security, and we will meet them one by one.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "In a housing society",
+     "In cyber security",
+     "The question it answers"
+    ],
+    "rows": [
+     [
+      "Resident identity card",
+      "Identity and access",
+      "Who are you?"
+     ],
+     [
+      "Lock on each flat",
+      "Endpoint security",
+      "Is this one home safe?"
+     ],
+     [
+      "Gate and guard",
+      "Network security, the firewall",
+      "What may come in and go out?"
+     ],
+     [
+      "Checking couriers and parcels",
+      "Email and application security",
+      "Is this delivery genuine?"
+     ],
+     [
+      "Camera control room",
+      "Security operations centre",
+      "Would we notice a thief?"
+     ],
+     [
+      "Yearly fire inspection",
+      "Testing and audit",
+      "Does it all really work?"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "promises",
+   "kicker": "Part 1 · The basics",
+   "title": "Three promises to keep",
+   "narration": "What exactly is being protected? Three promises. The first is confidentiality. Only the right people can see the information. Like your bank statement. The second is integrity. Nobody has changed the information without permission. Imagine if someone quietly altered the amount on a cheque. The third is availability. The system works when you need it. Like an A T M that actually gives cash. Every security product you will ever hear about protects one of these three promises. When you read about an attack, ask yourself, which promise was broken?",
+   "visual": {
+    "type": "cards",
+    "items": [
+     {
+      "title": "1 · Confidentiality",
+      "text": "Only the right people can see it. Everyday example: your bank statement. Broken at Star Health in 2024."
+     },
+     {
+      "title": "2 · Integrity",
+      "text": "Nobody changed it without permission. Everyday example: the amount on a cheque."
+     },
+     {
+      "title": "3 · Availability",
+      "text": "It works when needed. Everyday example: an ATM that gives cash. Broken at AIIMS in 2022."
+     }
+    ]
+   }
+  },
+  {
+   "id": "risk",
+   "kicker": "Part 1 · The basics",
+   "title": "Security is about risk, not perfection",
+   "narration": "Here is an important idea. No system can be made perfectly safe. Just as no house can be made impossible to rob. So security people think in terms of risk. Risk is how likely something is, multiplied by how bad it would be. You put a stronger lock on the room with the jewellery than on the store room. Companies do the same. They spend the most on protecting what would hurt the most to lose. So when a company says it is secure, the right question is, secure against what, and how much did it choose to spend?",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "No system is perfectly safe — just as no house is impossible to rob",
+     "Risk = how likely it is × how bad it would be",
+     "You put the best lock on the room with the jewellery",
+     "Companies spend most where a loss would hurt most",
+     "Ask: secure against what — and at what cost?"
+    ]
+   }
+  },
+  {
+   "id": "attackers",
+   "kicker": "Part 1 · The basics",
+   "title": "Who attacks, and why",
+   "narration": "Who are the attackers? There are four kinds. First, criminal gangs. They want money, and they are by far the largest group. Second, governments. They want secrets, or the power to switch things off in a conflict. Third, insiders. An employee or a contractor who misuses access they already have. Like a staff member who copies the customer list before leaving. And fourth, opportunists. They run programs that test millions of internet addresses, the way a thief walks down a street trying every door handle. India counted twenty nine lakh incidents in 2025, and most of them were this kind of door rattling.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     {
+      "title": "Criminal gangs",
+      "text": "For money. The largest group by far."
+     },
+     {
+      "title": "Governments",
+      "text": "For secrets, or the power to sabotage. Patient and well funded."
+     },
+     {
+      "title": "Insiders",
+      "text": "Staff or contractors misusing access they already have."
+     },
+     {
+      "title": "Opportunists",
+      "text": "Programs trying every door handle on the internet. Most of India's 29 lakh incidents in 2025."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ransom",
+   "kicker": "Part 1 · The basics",
+   "title": "Ransomware: the criminals' main business",
+   "narration": "The criminals' main business is called ransomware. Here is how it works. Imagine a thief gets into your house while you are away. First he quietly photocopies all your documents. Then he changes every lock, so you cannot get in. Then he leaves a note. Pay me, and I will give you the new keys. And pay me again, or I will publish your documents. That is ransomware. The attackers copy the company's data, then scramble every file so nothing works, then demand money twice. Ransomware was present in almost half of all the breaches studied in 2026.",
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "title": "1 · Break in",
+      "text": "Through a flaw, a trick or a stolen password."
+     },
+     {
+      "title": "2 · Spread quietly",
+      "text": "Move from one computer to many. Become administrator."
+     },
+     {
+      "title": "3 · Copy the data",
+      "text": "Send the valuable files out."
+     },
+     {
+      "title": "4 · Lock everything",
+      "text": "Scramble every file so nothing works."
+     },
+     {
+      "title": "5 · Demand money twice",
+      "text": "Once for the key. Once not to publish."
+     }
+    ]
+   }
+  },
+  {
+   "id": "franchise",
+   "kicker": "Part 1 · The basics",
+   "title": "Crime is organised like a franchise",
+   "narration": "These gangs are organised like a franchise business. One group writes the ransomware software. They rent it to others, called affiliates, who carry out the attacks and share the money. A third group, called access brokers, do nothing but break in, and then sell the way in. And they are fast. The time taken to hand a break in from one group to the next has fallen to twenty two seconds. There is one piece of good news. More victims now refuse to pay. Sixty nine percent did not pay in the latest study. So the gangs have responded by attacking more companies.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     {
+      "title": "The developer",
+      "text": "Writes the ransomware and rents it out."
+     },
+     {
+      "title": "The affiliate",
+      "text": "Carries out the attack. Shares the money."
+     },
+     {
+      "title": "The access broker",
+      "text": "Only breaks in — then sells the way in."
+     },
+     {
+      "title": "Hand-off time",
+      "text": "A median of 22 seconds between groups (Mandiant, 2026)."
+     },
+     {
+      "title": "Total paid in 2025",
+      "text": "About US$820 million, down 8% (Chainalysis)."
+     },
+     {
+      "title": "Victims who refused to pay",
+      "text": "69% — so the gangs attack more companies."
+     }
+    ]
+   }
+  },
+  {
+   "id": "doors",
+   "kicker": "Part 1 · The basics",
+   "title": "There are only three ways in",
+   "narration": "How do attackers get in? There is a lot of jargon, but there are really only three doors. Door one, a flaw in software. Door two, tricking a person. Door three, a stolen password. In 2026, for the first time in nineteen years of one major study, the software flaw became the most common door. And there is a fourth route that is growing quickly. Coming in through a supplier. Almost half of all breaches now involve an outside company, such as a software vendor or an outsourced help desk. Let us look at each door with an example.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "The door",
+     "Share of breaches",
+     "In everyday terms"
+    ],
+    "rows": [
+     [
+      "1 · A flaw in software",
+      "31%",
+      "A faulty lock that the maker has not yet fixed"
+     ],
+     [
+      "2 · Tricking a person",
+      "16%",
+      "A stranger in a courier uniform talks his way past the guard"
+     ],
+     [
+      "3 · A stolen password",
+      "13%",
+      "A copied key"
+     ],
+     [
+      "Through a supplier",
+      "Involved in 48%",
+      "The thief comes in with the plumber"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "door1",
+   "kicker": "Part 1 · The three doors",
+   "title": "Door one: a flaw in the software",
+   "narration": "Door one. Software is written by people, and people make mistakes. A mistake that lets an outsider in is called a vulnerability. Think of a popular model of door lock that turns out to have a defect. The maker issues a fix, called a patch. But until every owner fits the new part, every one of those doors can be opened. In 2025, Google counted ninety flaws that attackers were using before the makers even knew about them. These are called zero days. And companies are slow to repair. Only about a quarter of the most dangerous known flaws were fully fixed, and the typical repair took forty three days.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "A vulnerability = a mistake in software that lets an outsider in",
+     "Like a lock model with a defect: every door using it is at risk",
+     "A patch = the maker's fix. It only helps once it is installed",
+     "A zero-day = a flaw used before the maker knows. 90 seen in 2025 (Google)",
+     "Only 26% of the most dangerous known flaws were fully fixed",
+     "Typical time to fix: 43 days — attackers need far less"
+    ]
+   }
+  },
+  {
+   "id": "door2",
+   "kicker": "Part 1 · The three doors",
+   "title": "Door two: tricking a person",
+   "narration": "Door two is tricking a person. The common form is phishing. A fake email that looks real, and asks you to click a link or enter your password. But the phone works even better. In 2025, attackers called a help desk that served the British retailer Marks and Spencer. They pretended to be an employee and asked for a password reset. That one phone call cost the company about three hundred million pounds in profit. And now there are deepfakes. The engineering firm Arup reportedly lost about twenty five million dollars after an employee joined a video call where every other person was a computer generated fake.",
+   "visual": {
+    "type": "cards",
+    "items": [
+     {
+      "title": "Phishing",
+      "text": "A fake email or text that asks you to click or type your password."
+     },
+     {
+      "title": "Voice calls work better",
+      "text": "Voice and text lures get 40% more success than email (Verizon, 2026)."
+     },
+     {
+      "title": "Marks & Spencer, 2025",
+      "text": "A call to an outsourced help desk. About £300 million of profit lost."
+     },
+     {
+      "title": "Deepfakes",
+      "text": "A video call where the 'colleagues' were computer-made fakes. About US$25 million reportedly lost at Arup."
+     }
+    ]
+   }
+  },
+  {
+   "id": "door3",
+   "kicker": "Part 1 · The three doors",
+   "title": "Door three: a stolen password",
+   "narration": "Door three is the simplest. The attacker just types in a real password. Where do they get it? Often from a harmful program on an employee's home computer, which quietly collects every saved password. These are then sold in online markets. In 2024, about a hundred and sixty five companies that used a data service called Snowflake were robbed this way. Snowflake itself was never broken into. The customers' own passwords had been stolen, and there was no second check on the login. It is like a thief using a copied key. No alarm rings, because the key is genuine.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "The attacker simply logs in with a real password",
+     "Passwords are harvested by harmful programs on home computers — then sold",
+     "Snowflake's customers, 2024: about 165 companies robbed with stolen passwords",
+     "The service itself was never broken into",
+     "There was no second check on the login",
+     "Like a copied key: no alarm rings, because the key is genuine"
+    ]
+   }
+  },
+  {
+   "id": "inside",
+   "kicker": "Part 1 · The basics",
+   "title": "After getting in: there is still time to catch them",
+   "narration": "Getting in is only the first step. Think about a burglar. He studies the house. He gets in. He hides. He looks for the key to the safe. He moves from room to room. He carries things out. Only at the end does the owner see the damage. A cyber attack follows the same steps. Here is the key point. There is time between the break in and the damage. Every step is a chance to catch the intruder. Today, companies take a median of fourteen days to notice. The whole security industry exists to shrink that number.",
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "title": "1 · Study the target",
+      "text": "Find staff names, systems, suppliers."
+     },
+     {
+      "title": "2 · Get in",
+      "text": "One of the three doors."
+     },
+     {
+      "title": "3 · Hide and stay",
+      "text": "Set up a hidden way back in."
+     },
+     {
+      "title": "4 · Find the keys",
+      "text": "Steal administrator passwords."
+     },
+     {
+      "title": "5 · Move room to room",
+      "text": "Spread to more computers."
+     },
+     {
+      "title": "6 · Take and damage",
+      "text": "Copy data out. Then lock everything."
+     }
+    ]
+   }
+  },
+  {
+   "id": "castle",
+   "kicker": "Part 1 · The basics",
+   "title": "From a castle wall to zero trust",
+   "narration": "For years, companies protected themselves like a castle. A strong wall around the office network, and everyone inside was trusted. But today, employees work from home, and the company's software runs in someone else's data centre. There is no inside any more. The new approach is called zero trust. Think of a modern hotel. Your key card opens only your room, only for the days you have booked, and the lock checks the card every single time. Zero trust is the same. Every request is checked. Who is asking? From which device? For exactly what? Being inside the building earns you nothing.",
+   "visual": {
+    "type": "table",
+    "head": [
+     "",
+     "The castle (old way)",
+     "Zero trust (new way)"
+    ],
+    "rows": [
+     [
+      "Everyday picture",
+      "A wall and one gate; inside, every door is open",
+      "A hotel: your card opens only your room, checked every time"
+     ],
+     [
+      "Who is trusted",
+      "Anyone inside the network",
+      "Nobody, until checked"
+     ],
+     [
+      "If a thief gets in",
+      "He can walk everywhere",
+      "He is stuck at the next door"
+     ],
+     [
+      "Fits today's world?",
+      "No — staff and software are outside the wall",
+      "Yes"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cheese",
+   "kicker": "Part 1 · The basics",
+   "title": "Why defences are stacked in layers",
+   "narration": "One more basic idea, and it is the most important one. Every defence has holes. Picture slices of Swiss cheese. Each slice has holes, but if you stack several slices, the holes rarely line up, and nothing passes straight through. Security is built the same way. One layer checks who you are. Another watches your laptop. Another guards the network. Another watches everything from a control room. Any one of them will sometimes fail. So never ask, is this company secure? Ask, how many things must fail, one after another, before the attacker wins?",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "Every single defence has holes",
+     "Stack the slices — like Swiss cheese — and the holes rarely line up",
+     "This is called defence in depth",
+     "Any one layer will sometimes fail. That is expected",
+     "Wrong question: is it secure?",
+     "Right question: how many things must fail before the attacker wins?"
+    ]
+   }
+  },
+  {
+   "id": "layersA",
+   "kicker": "Part 1 · The layers",
+   "title": "The ten layers: one to five",
+   "narration": "Here is the map of the layers, which the next two videos explore. There are ten, and each one answers a simple question. Layer one, identity. Who are you? Layer two, digital trust. Is this document genuine? Layer three, the endpoint. That simply means a device, such as a laptop or a server. Is it behaving normally? Layer four, the network. What is allowed to travel between devices? Layer five, applications, email and data. Is the software safe, is the mail genuine, and is the data itself guarded?",
+   "visual": {
+    "type": "layers",
+    "items": [
+     {
+      "title": "1 · Identity and access",
+      "text": "Who are you? What may you open?"
+     },
+     {
+      "title": "2 · Digital trust and cryptography",
+      "text": "Is this document genuine? Is it kept secret?"
+     },
+     {
+      "title": "3 · Endpoint security",
+      "text": "Is this laptop or server behaving normally?"
+     },
+     {
+      "title": "4 · Network security",
+      "text": "What may travel between devices?"
+     },
+     {
+      "title": "5 · Application, email and data",
+      "text": "Is the software, the mail and the data safe?"
+     }
+    ]
+   }
+  },
+  {
+   "id": "layersB",
+   "kicker": "Part 1 · The layers",
+   "title": "The ten layers: six to ten",
+   "narration": "Layer six, the cloud. Is what we rent from Amazon, Microsoft or Google set up safely? Layer seven, security operations. This is the control room that watches all the other layers. Would we notice an intruder, and how fast? Layer eight, testing and audit. Does all of this really work, and can we prove it? Layer nine, industrial systems. Factories, power stations and vehicles. And layer ten, artificial intelligence, which is changing things for both the attacker and the defender. Keep this list in mind. Every company in this sector sells into one or more of these ten layers.",
+   "visual": {
+    "type": "layers",
+    "items": [
+     {
+      "title": "6 · Cloud security",
+      "text": "Is what we rent set up safely?"
+     },
+     {
+      "title": "7 · Security operations",
+      "text": "The control room. Would we notice? How fast?"
+     },
+     {
+      "title": "8 · Testing, audit and compliance",
+      "text": "Does it really work? Can we prove it?"
+     },
+     {
+      "title": "9 · Industrial, telecom, vehicles",
+      "text": "Factories, power stations, cars"
+     },
+     {
+      "title": "10 · AI and what comes next",
+      "text": "New tools for both sides"
+     }
+    ]
+   }
+  },
+  {
+   "id": "p1end",
+   "kicker": "End of part 1",
+   "title": "What we have covered so far",
+   "narration": "That is the end of part one. Let us repeat the main points. Security protects three promises. Secrecy, correctness, and being available. Attackers are mostly criminals who want money. They come in through three doors. A software flaw, a tricked person, or a stolen password. Once inside, they need time, and that time is our chance. And because every defence has holes, we stack defences in layers. In the next video, we take the layers one at a time, slowly, starting with identity.",
+   "visual": {
+    "type": "bullets",
+    "items": [
+     "Three promises: secrecy, correctness, availability",
+     "Attackers are mostly criminals after money — ransomware",
+     "Three doors: a software flaw, a tricked person, a stolen password",
+     "After the break-in there is time — and every step is a chance to catch them",
+     "Every defence has holes, so defences are stacked in layers",
+     "Next: the layers, one at a time"
+    ]
+   }
+  }
+ ]
+}

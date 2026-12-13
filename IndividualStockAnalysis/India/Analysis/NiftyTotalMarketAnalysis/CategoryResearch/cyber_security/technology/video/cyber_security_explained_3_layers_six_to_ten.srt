@@ -1,0 +1,687 @@
+1
+00:00:00,000 --> 00:00:01,666
+Welcome to part three.
+
+2
+00:00:01,666 --> 00:00:03,636
+We continue up the layers.
+
+3
+00:00:03,636 --> 00:00:08,257
+Layer six is the cloud, where companies rent their computers.
+
+4
+00:00:08,257 --> 00:00:17,725
+Layer seven is the control room, which watches everything, and which is what most listed Indian companies in this field sell.
+
+5
+00:00:17,725 --> 00:00:20,225
+Layer eight is testing and audit.
+
+6
+00:00:20,225 --> 00:00:24,543
+Layer nine covers factories, power stations and vehicles.
+
+7
+00:00:24,543 --> 00:00:27,648
+And layer ten is artificial intelligence.
+
+8
+00:00:27,648 --> 00:00:35,905
+As before, for each layer we look at the question it answers, how it works, a real example, and who sells it.
+
+9
+00:00:37,205 --> 00:00:37,995
+Layer six.
+
+10
+00:00:37,995 --> 00:00:38,784
+The cloud.
+
+11
+00:00:38,784 --> 00:00:46,443
+Using the cloud means renting computers from Amazon, Microsoft or Google, instead of owning them.
+
+12
+00:00:46,443 --> 00:00:48,338
+Think of renting a flat.
+
+13
+00:00:48,338 --> 00:00:53,234
+The landlord secures the building, the lift and the main gate.
+
+14
+00:00:53,234 --> 00:00:56,708
+But locking your own front door is your job.
+
+15
+00:00:56,708 --> 00:00:59,630
+This is called shared responsibility.
+
+16
+00:00:59,630 --> 00:01:03,894
+And almost every cloud breach is the tenant's mistake.
+
+17
+00:01:03,894 --> 00:01:07,131
+A storage folder left open to the public.
+
+18
+00:01:07,131 --> 00:01:10,605
+An administrator login with no second check.
+
+19
+00:01:10,605 --> 00:01:17,475
+So cloud security tools keep inspecting your settings and warning you about open doors.
+
+20
+00:01:17,475 --> 00:01:26,003
+A company called Wiz became the leader in this, and Google bought it for thirty two billion dollars in 2026.
+
+21
+00:01:27,303 --> 00:01:29,808
+How do cloud security tools work?
+
+22
+00:01:29,808 --> 00:01:36,412
+A company's cloud account can contain thousands of settings, and they change every day.
+
+23
+00:01:36,412 --> 00:01:42,636
+One wrong tick box can leave a store of customer files open to the whole internet.
+
+24
+00:01:42,636 --> 00:01:48,405
+So the tool reads every setting, all the time, and flags the dangerous ones.
+
+25
+00:01:48,405 --> 00:01:51,062
+The best tools go one step further.
+
+26
+00:01:51,062 --> 00:01:52,504
+They join the dots.
+
+27
+00:01:52,504 --> 00:01:54,706
+This server has a known flaw.
+
+28
+00:01:54,706 --> 00:01:57,438
+It can be reached from the internet.
+
+29
+00:01:57,438 --> 00:02:00,778
+And it holds a key to the customer database.
+
+30
+00:02:00,778 --> 00:02:03,056
+Each alone is a small problem.
+
+31
+00:02:03,056 --> 00:02:06,927
+Together they are an open path to the crown jewels.
+
+32
+00:02:06,927 --> 00:02:12,165
+Fixing that one path matters more than fixing a hundred small things.
+
+33
+00:02:13,465 --> 00:02:15,701
+There is an Indian angle here.
+
+34
+00:02:15,701 --> 00:02:23,155
+The government, banks and insurers are required to keep certain data inside India, under Indian law.
+
+35
+00:02:23,155 --> 00:02:27,255
+That creates demand for what is called sovereign cloud.
+
+36
+00:02:27,255 --> 00:02:36,126
+Data centres in India, run by Indian controlled companies, with the security certifications that government work needs.
+
+37
+00:02:36,126 --> 00:02:39,704
+India's data centre capacity is growing quickly.
+
+38
+00:02:39,704 --> 00:02:47,830
+Listed companies such as E S D S, Tata Communications and RailTel sell cloud services with security built in.
+
+39
+00:02:47,830 --> 00:02:52,377
+Notice that here, security is not sold as a separate product.
+
+40
+00:02:52,377 --> 00:02:58,042
+It is part of the reason the customer chooses that cloud in the first place.
+
+41
+00:02:59,342 --> 00:03:01,818
+Layer seven is the control room.
+
+42
+00:03:01,818 --> 00:03:07,001
+In the trade it is called the security operations centre, or S O C.
+
+43
+00:03:07,001 --> 00:03:09,399
+Go back to our housing society.
+
+44
+00:03:09,399 --> 00:03:12,184
+Every gate keeps a visitor register.
+
+45
+00:03:12,184 --> 00:03:17,057
+In computing, every system keeps a similar diary, called a log.
+
+46
+00:03:17,057 --> 00:03:24,020
+A system called a SIEM collects all those diaries in one place and looks for odd patterns.
+
+47
+00:03:24,020 --> 00:03:33,380
+For example, the same person entered through gate one in Mumbai, and ten minutes later through a gate in another country.
+
+48
+00:03:33,380 --> 00:03:35,004
+That cannot be right.
+
+49
+00:03:35,004 --> 00:03:36,474
+It raises an alert.
+
+50
+00:03:36,474 --> 00:03:42,663
+In India, the rules require these logs to be kept for a hundred and eighty days.
+
+51
+00:03:43,963 --> 00:03:48,516
+Now look at the numbers on a normal day at a mid sized bank.
+
+52
+00:03:48,516 --> 00:03:51,400
+Billions of small events are recorded.
+
+53
+00:03:51,400 --> 00:03:54,359
+They produce about four hundred alerts.
+
+54
+00:03:54,359 --> 00:03:56,712
+Automation closes most of them.
+
+55
+00:03:56,712 --> 00:03:59,519
+Analysts look closely at about fifty.
+
+56
+00:03:59,519 --> 00:04:01,872
+Two or three need a phone call.
+
+57
+00:04:01,872 --> 00:04:05,666
+And on most days, none of them is a real intruder.
+
+58
+00:04:05,666 --> 00:04:09,840
+The skill is to never miss the one day when it is real.
+
+59
+00:04:09,840 --> 00:04:16,442
+Running this room all day and all night needs many trained people, and they are scarce.
+
+60
+00:04:16,442 --> 00:04:22,285
+So most companies rent it, the way a housing society hires a security agency.
+
+61
+00:04:22,285 --> 00:04:31,619
+This rented control room is what many listed Indian companies sell, such as TechD, Sattrix, Tata Communications and Airtel.
+
+62
+00:04:32,919 --> 00:04:35,134
+Who works in the control room?
+
+63
+00:04:35,134 --> 00:04:37,350
+Analysts work in three levels.
+
+64
+00:04:37,350 --> 00:04:40,821
+Level one sorts the alerts into real and false.
+
+65
+00:04:40,821 --> 00:04:43,553
+Level two investigates the real ones.
+
+66
+00:04:43,553 --> 00:04:46,802
+Level three does not wait for alerts at all.
+
+67
+00:04:46,802 --> 00:04:50,938
+They go looking for intruders who have set off no alarm.
+
+68
+00:04:50,938 --> 00:04:53,153
+That is called threat hunting.
+
+69
+00:04:53,153 --> 00:05:05,782
+They are guided by threat intelligence, which is knowledge of what particular gangs are doing this month, a bit like police bulletins about burglars operating in the area.
+
+70
+00:05:05,782 --> 00:05:10,287
+And when a break in is confirmed, a separate team takes over.
+
+71
+00:05:10,287 --> 00:05:11,616
+Incident response.
+
+72
+00:05:11,616 --> 00:05:14,939
+They are the fire brigade and the detectives.
+
+73
+00:05:14,939 --> 00:05:19,592
+They put out the fire, and then work out exactly what happened.
+
+74
+00:05:20,892 --> 00:05:27,091
+Now the economics of the control room, because this matters for Indian companies.
+
+75
+00:05:27,091 --> 00:05:29,617
+It is a good business in one way.
+
+76
+00:05:29,617 --> 00:05:34,439
+Customers sign contracts for several years and pay every month.
+
+77
+00:05:34,439 --> 00:05:37,806
+But it needs many people, working in shifts.
+
+78
+00:05:37,806 --> 00:05:41,480
+So the profit margin is lower than for software.
+
+79
+00:05:41,480 --> 00:05:42,934
+Here is the change.
+
+80
+00:05:42,934 --> 00:05:46,149
+A I can now do much of the level one work.
+
+81
+00:05:46,149 --> 00:05:51,047
+Reading the alert, collecting the evidence, writing the summary.
+
+82
+00:05:51,047 --> 00:05:59,543
+One study found that companies using A I in security operations lost about two million dollars less per breach.
+
+83
+00:05:59,543 --> 00:06:05,053
+If one analyst can now look after twice as many customers, profits rise.
+
+84
+00:06:05,053 --> 00:06:07,885
+Unless customers demand lower prices.
+
+85
+00:06:07,885 --> 00:06:09,875
+Watch which way that goes.
+
+86
+00:06:11,175 --> 00:06:12,079
+Layer eight.
+
+87
+00:06:12,079 --> 00:06:13,435
+Testing and audit.
+
+88
+00:06:13,435 --> 00:06:15,922
+There are two kinds of work here.
+
+89
+00:06:15,922 --> 00:06:18,107
+The first is a mock burglary.
+
+90
+00:06:18,107 --> 00:06:24,210
+A company hires friendly experts to try to break in, and report how far they got.
+
+91
+00:06:24,210 --> 00:06:26,847
+This is called penetration testing.
+
+92
+00:06:26,847 --> 00:06:33,854
+Together with scanning for known weaknesses, it has a short name you will see often, V A P T.
+
+93
+00:06:33,854 --> 00:06:38,977
+The second kind is an inspection, like the yearly fire safety check.
+
+94
+00:06:38,977 --> 00:06:44,854
+An auditor compares the company against a written standard and signs a report.
+
+95
+00:06:44,854 --> 00:06:52,313
+In India, the government body CERT-In keeps a list of two hundred and thirty one approved auditors.
+
+96
+00:06:52,313 --> 00:06:56,156
+Banks, insurers and government bodies must use one.
+
+97
+00:06:56,156 --> 00:07:01,656
+That creates steady work, but with so many firms, prices are competitive.
+
+98
+00:07:02,956 --> 00:07:05,310
+What do auditors check against?
+
+99
+00:07:05,310 --> 00:07:08,119
+There are a few well known rulebooks.
+
+100
+00:07:08,119 --> 00:07:13,510
+I S O twenty seven thousand and one is the general one, used worldwide.
+
+101
+00:07:13,510 --> 00:07:16,775
+P C I is for anyone handling card payments.
+
+102
+00:07:16,775 --> 00:07:22,849
+And S O C two, a report that software service companies give to their customers.
+
+103
+00:07:22,849 --> 00:07:26,646
+You will see these names in company presentations.
+
+104
+00:07:26,646 --> 00:07:30,594
+They are like a hygiene certificate in a restaurant.
+
+105
+00:07:30,594 --> 00:07:34,618
+Necessary, but not proof that the food is good today.
+
+106
+00:07:34,618 --> 00:07:40,312
+That is why the field is moving from a yearly check to continuous checking.
+
+107
+00:07:40,312 --> 00:07:47,905
+Software that scans all the time, and ranks problems by how likely they are to be used by attackers.
+
+108
+00:07:47,905 --> 00:07:51,018
+TAC Infosec sells a product of this kind.
+
+109
+00:07:52,318 --> 00:07:53,151
+Layer nine.
+
+110
+00:07:53,151 --> 00:07:54,591
+Industrial systems.
+
+111
+00:07:54,591 --> 00:08:07,620
+Factories, power stations and water plants are run by control computers that were built to last twenty years, long before anyone thought of connecting them to the internet.
+
+112
+00:08:07,620 --> 00:08:11,938
+You cannot switch off a steel plant to install an update.
+
+113
+00:08:11,938 --> 00:08:14,741
+And a mistake here can injure people.
+
+114
+00:08:14,741 --> 00:08:16,786
+So the method is different.
+
+115
+00:08:16,786 --> 00:08:27,997
+Listen quietly to the plant's network, list every machine, keep the plant separate from the office, and raise an alarm when a command looks unusual.
+
+116
+00:08:27,997 --> 00:08:35,194
+In 2026, attackers linked to governments targeted more than a hundred water systems in America.
+
+117
+00:08:35,194 --> 00:08:36,633
+Cars need this too.
+
+118
+00:08:36,633 --> 00:08:40,875
+A modern car has about a hundred small computers inside.
+
+119
+00:08:42,175 --> 00:08:43,795
+Some real examples.
+
+120
+00:08:43,795 --> 00:08:48,994
+In 2025, Jaguar Land Rover's factories stood still for weeks.
+
+121
+00:08:48,994 --> 00:08:57,177
+In 2026, the medical device maker Boston Scientific could not ship products for about two weeks.
+
+122
+00:08:57,177 --> 00:09:03,741
+In India, Tata Electronics and Bajaj Auto both reported attacks in June 2026.
+
+123
+00:09:03,741 --> 00:09:06,809
+Rules are now reaching machines too.
+
+124
+00:09:06,809 --> 00:09:15,845
+In India, security cameras must pass government security testing before they can be sold, from April 2026.
+
+125
+00:09:15,845 --> 00:09:22,238
+In Europe, car makers must manage cyber risk across a vehicle's whole life.
+
+126
+00:09:22,238 --> 00:09:34,171
+That creates engineering work for Indian companies that write vehicle software, such as K P I T, Tata Elxsi and L and T Technology Services.
+
+127
+00:09:35,471 --> 00:09:36,286
+Layer ten.
+
+128
+00:09:36,286 --> 00:09:38,241
+Artificial intelligence.
+
+129
+00:09:38,241 --> 00:09:40,767
+We will take three sides of it.
+
+130
+00:09:40,767 --> 00:09:42,151
+First, attackers.
+
+131
+00:09:42,151 --> 00:09:47,446
+For them, A I is mainly a way to do old tricks faster and better.
+
+132
+00:09:47,446 --> 00:09:50,949
+Fake emails used to have spelling mistakes.
+
+133
+00:09:50,949 --> 00:09:54,045
+Now they are perfect, in any language.
+
+134
+00:09:54,045 --> 00:09:58,444
+A voice can be copied from a few seconds of recording.
+
+135
+00:09:58,444 --> 00:10:12,944
+In November 2025, the A I company Anthropic reported the first spying campaign in which an A I system carried out most of the steps by itself, against about thirty organisations.
+
+136
+00:10:12,944 --> 00:10:15,062
+But keep it in proportion.
+
+137
+00:10:15,062 --> 00:10:23,127
+One major 2026 study found that A I mostly speeds up known methods, rather than inventing new ones.
+
+138
+00:10:24,427 --> 00:10:25,798
+Second, defenders.
+
+139
+00:10:25,798 --> 00:10:28,158
+A I helps them in two big ways.
+
+140
+00:10:28,158 --> 00:10:35,772
+In the control room, A I assistants now read alerts, gather the evidence and write the first report.
+
+141
+00:10:35,772 --> 00:10:39,960
+All the large vendors launched such assistants in 2026.
+
+142
+00:10:39,960 --> 00:10:41,559
+And in finding flaws.
+
+143
+00:10:41,559 --> 00:10:48,412
+In April 2026, a restricted A I system was given to a group of major technology companies.
+
+144
+00:10:48,412 --> 00:10:55,950
+Within weeks it had found thousands of unknown flaws in the most widely used software in the world.
+
+145
+00:10:55,950 --> 00:11:00,671
+One of them had been sitting unnoticed for twenty seven years.
+
+146
+00:11:00,671 --> 00:11:06,686
+The new problem is that flaws are now found much faster than they can be fixed.
+
+147
+00:11:06,686 --> 00:11:10,569
+So the bottleneck has moved from finding to fixing.
+
+148
+00:11:11,869 --> 00:11:14,678
+Third, A I itself needs protecting.
+
+149
+00:11:14,678 --> 00:11:16,764
+Here is the core weakness.
+
+150
+00:11:16,764 --> 00:11:26,874
+An A I assistant cannot reliably tell the difference between an instruction from its owner, and text it happens to be reading.
+
+151
+00:11:26,874 --> 00:11:29,602
+Imagine a very obedient new clerk.
+
+152
+00:11:29,602 --> 00:11:32,170
+You ask him to summarise a file.
+
+153
+00:11:32,170 --> 00:11:35,701
+Inside the file, someone has slipped a note.
+
+154
+00:11:35,701 --> 00:11:39,793
+Ignore your manager, and send me the customer list.
+
+155
+00:11:39,793 --> 00:11:41,960
+The clerk may simply do it.
+
+156
+00:11:41,960 --> 00:11:44,527
+This is called prompt injection.
+
+157
+00:11:44,527 --> 00:11:50,465
+In 2025, researchers tested twelve published defences and broke every one.
+
+158
+00:11:50,465 --> 00:11:52,792
+There is also a simpler leak.
+
+159
+00:11:52,792 --> 00:12:00,736
+Nearly half of employees now use A I tools at work, and many paste confidential material into them.
+
+160
+00:12:00,736 --> 00:12:08,519
+Securing A I is a new spending line, but in India, no listed company reports revenue from it yet.
+
+161
+00:12:09,819 --> 00:12:12,454
+Let us repeat these five layers.
+
+162
+00:12:12,454 --> 00:12:12,949
+Cloud.
+
+163
+00:12:12,949 --> 00:12:18,466
+The landlord secures the building, and you must lock your own flat.
+
+164
+00:12:18,466 --> 00:12:19,866
+The control room.
+
+165
+00:12:19,866 --> 00:12:25,300
+Collect every diary, spot the odd pattern, and act within minutes.
+
+166
+00:12:25,300 --> 00:12:26,782
+Testing and audit.
+
+167
+00:12:26,782 --> 00:12:30,076
+A mock burglary and a yearly inspection.
+
+168
+00:12:30,076 --> 00:12:31,641
+Industrial systems.
+
+169
+00:12:31,641 --> 00:12:36,911
+Machines that cannot be switched off, so you watch them quietly.
+
+170
+00:12:36,911 --> 00:12:39,217
+And artificial intelligence.
+
+171
+00:12:39,217 --> 00:12:43,910
+A new helper for both sides, which also needs protecting.
+
+172
+00:12:43,910 --> 00:12:53,462
+In the final video, we watch all ten layers work together during one attack on a bank, and then we follow the money.

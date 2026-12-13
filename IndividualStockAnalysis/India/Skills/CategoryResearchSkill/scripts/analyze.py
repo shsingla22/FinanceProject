@@ -211,8 +211,8 @@ def cmd_explain(args) -> None:
                         note=lambda m: print(m, file=sys.stderr))
     except FileNotFoundError as e:
         sys.exit(str(e))
-    if res["video"]:
-        print(f"video: {res['video']['video']} — {res['video']['minutes']} minutes, {res['video']['scenes']} scenes")
+    for v in (res["video"] or {}).get("videos", []):
+        print(f"video: {v['video']} — {v['minutes']} minutes, {v['scenes']} scenes")
     if res["owed"]:
         print(f"{res['folder']} still owes:")
         for o in res["owed"]:
@@ -254,7 +254,7 @@ def main() -> None:
     e.add_argument("category")
     e.add_argument("--out", default=None)
     e.add_argument("--no-sweep", action="store_true", help="keep the stored concept files; only check (and render)")
-    e.add_argument("--video", action="store_true", help="render video/storyboard.json into the narrated video")
+    e.add_argument("--video", action="store_true", help="render video/storyboard*.json into narrated video(s)")
     e.add_argument("--no-voice", action="store_true", help="captions only")
     sub.add_parser("list")
     args = ap.parse_args()

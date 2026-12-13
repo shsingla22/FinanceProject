@@ -1,7 +1,7 @@
 """
 make_video.py — a narrated explainer video from a storyboard.
 
-  python3 make_video.py <technology folder>            # reads video/storyboard.json, writes video/<name>.mp4
+  python3 make_video.py <technology folder>            # renders video/storyboard*.json into video/<title>.mp4
   python3 make_video.py <technology folder> --no-voice # captions only, no narration
 
 A storyboard is a list of scenes. Each scene has a title, the narration
@@ -15,6 +15,10 @@ narration runs:
   flow     a chain of boxes with arrows     {"type": "flow", "items": [{"title", "text"}]}
   attack   an attack against the defences   {"type": "attack", "items": [{"time", "attacker", "defence", "caught"}]}
   table    a small table, row by row        {"type": "table", "head": […], "rows": [[…]]}
+
+The storyboard may also set how it is spoken: "pace" (1 is the voice's
+own speed, 1.25 a quarter slower), "pause" (seconds of quiet after each
+sentence) and "tail" (seconds of quiet after each scene).
 
 How it is made: every step of every scene is an HTML page, photographed
 at 1920×1080 by the Chromium that Playwright ships; the narration is
@@ -49,7 +53,8 @@ VOICE_NAME = "en_US-lessac-medium"
 VOICE_URL = "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/lessac/medium/"
 VOICE_DIR = Path(os.environ.get("XDG_CACHE_HOME") or Path.home() / ".cache") / "category_research" / "voices"
 TAIL = 0.7                    # seconds of quiet after each scene
-PACE = os.environ.get("PIPER_PACE", "1.1")   # above 1 the voice speaks more slowly
+PACE = os.environ.get("PIPER_PACE", "1.1")   # above 1 the voice speaks more slowly; a storyboard's "pace" overrides
+PAUSE = os.environ.get("PIPER_PAUSE", "0.3")  # seconds of quiet after each sentence; a storyboard's "pause" overrides
 WORDS_PER_SECOND = 2.5        # reading pace when there is no voice
 ACCENTS = ["#5eead4", "#7dd3fc", "#a5b4fc", "#f0abfc", "#fda4af", "#fdba74", "#fde047", "#86efac", "#67e8f9", "#c4b5fd"]
 
@@ -127,6 +132,9 @@ def validate(sb: dict) -> list[str]:
     bad = []
     if not str(sb.get("title", "")).strip():
         bad.append("the storyboard has no title")
+    for knob, low, high in (("pace", 0.7, 1.6), ("pause", 0.0, 2.0), ("tail", 0.0, 5.0)):
+        if knob in sb and not (isinstance(sb[knob], (int, float)) and low <= sb[knob] <= high):
+            bad.append(f"'{knob}' must be a number between {low} and {high}")
     scenes = sb.get("scenes") or []
     if not scenes:
         bad.append("the storyboard has no scenes")
@@ -288,9 +296,10 @@ def voice_model() -> Path:
     return model
 
 
-def speak(text: str, wav: Path, model: Path) -> float:
+def speak(text: str, wav: Path, model: Path, pace: str = PACE, pause: str = PAUSE) -> float:
     """Speak `text` into `wav`; its length in seconds."""
-    proc = subprocess.run([sys.executable, "-m", "piper", "-m", str(model), "-f", str(wav), "--length-scale", PACE],
+    proc = subprocess.run([sys.executable, "-m", "piper", "-m", str(model), "-f", str(wav), "--length-scale", str(pace),
+                           "--sentence-silence", str(pause)],
                           input=text,
                           capture_output=True, text=True, timeout=900)
     if proc.returncode != 0 or not wav.exists():
@@ -349,27 +358,48 @@ def subtitles(timed: list[tuple[str, float, float]]) -> str:
 
 # ------------------------------------------------------------------------ build
 
+def storyboards(tech_dir: Path) -> list[Path]:
+    """The storyboards of a technology folder, in order: `video/storyboard.json`
+    or, for a series of shorter videos, `video/storyboard_1_….json`, `_2_…`."""
+    return sorted((tech_dir / "video").glob("storyboard*.json"))
+
+
 def build(tech_dir: Path, voice: bool = True, note=print) -> dict:
-    """Render the storyboard in <tech_dir>/video. Returns what was made."""
+    """Render every storyboard in <tech_dir>/video. Returns what was made."""
+    boards = storyboards(tech_dir)
+    if not boards:
+        raise FileNotFoundError(f"no storyboard in {tech_dir / 'video'}")
+    made = [build_one(tech_dir, b, voice, note) for b in boards]
+    return {"video": made[0]["video"], "videos": made, "minutes": round(sum(m["minutes"] for m in made), 2),
+            "scenes": sum(m["scenes"] for m in made), "pictures": sum(m["pictures"] for m in made), "voice": bool(voice)}
+
+
+def name_of(sb: dict) -> str:
+    return re.sub(r"[^a-z0-9]+", "_", sb["title"].lower()).strip("_")
+
+
+def build_one(tech_dir: Path, board: Path, voice: bool = True, note=print) -> dict:
+    """Render one storyboard: <title>.mp4, .srt, .narration.md, .cover.png."""
     vdir = tech_dir / "video"
-    sb = json.loads((vdir / "storyboard.json").read_text())
+    sb = json.loads(board.read_text())
     bad = validate(sb)
     if bad:
-        raise ValueError("the storyboard cannot be rendered:\n- " + "\n- ".join(bad))
+        raise ValueError(f"the storyboard {board.name} cannot be rendered:\n- " + "\n- ".join(bad))
     for tool in ("ffmpeg", "node"):
         if not shutil.which(tool):
             raise RuntimeError(f"{tool} is not installed")
-    name = re.sub(r"[^a-z0-9]+", "_", sb["title"].lower()).strip("_")
+    name = name_of(sb)
     work = Path(tempfile.mkdtemp(prefix="category_video_"))
     try:
         model = voice_model() if voice else None
         jobs, shots, audio, timed, clock = [], [], [], [], 0.0
+        tail = float(sb.get("tail", TAIL))
         for i, scene in enumerate(sb["scenes"]):
             if voice:
                 wav = work / f"s{i:03d}.wav"
-                length = speak(spoken_text(scene["narration"]), wav, model) + TAIL
+                length = speak(spoken_text(scene["narration"]), wav, model, sb.get("pace", PACE), sb.get("pause", PAUSE)) + tail
             else:
-                wav, length = None, max(4.0, len(re.findall(r"\w+", scene["narration"])) / WORDS_PER_SECOND) + TAIL
+                wav, length = None, max(4.0, len(re.findall(r"\w+", scene["narration"])) / WORDS_PER_SECOND) + tail
             n = steps_of(scene)
             # the first picture gets a little less, the last holds through the tail
             lead = min(1.2, length / (n + 1)) if n > 1 else length
@@ -380,7 +410,7 @@ def build(tech_dir: Path, voice: bool = True, note=print) -> dict:
                 jobs.append({"html": str(h), "png": str(p)})
                 shots.append((p, lead if step == 0 else each))
             audio.append((wav, length))
-            timed.append((scene["narration"], clock, length - TAIL))
+            timed.append((scene["narration"], clock, length - tail))
             clock += length
             note(f"[video] scene {i + 1}/{len(sb['scenes'])}: {scene['title']} — {length:.1f}s, {n} picture(s)")
         shoot(jobs, work)
@@ -395,22 +425,22 @@ def build(tech_dir: Path, voice: bool = True, note=print) -> dict:
         out = vdir / f"{name}.mp4"
         proc = subprocess.run(
             ["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(listing), "-i", str(track),
-             "-vf", f"fps={FPS},format=yuv420p", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
-             "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", str(out)],
+             "-vf", f"fps={FPS},format=yuv420p", "-c:v", "libx264", "-preset", "medium", "-tune", "stillimage", "-crf", "24",
+             "-c:a", "aac", "-b:a", "96k", "-shortest", "-movflags", "+faststart", str(out)],
             capture_output=True, text=True, timeout=3600)
         if proc.returncode != 0:
             raise RuntimeError("ffmpeg failed: " + proc.stderr[-400:])
         (vdir / f"{name}.srt").write_text(subtitles(timed), encoding="utf-8")
         script = [f"# {sb['title']} — the narration", "",
                   f"*{len(sb['scenes'])} scenes, {clock / 60:.1f} minutes. Spoken by a text-to-speech voice running on "
-                  f"this machine; the pictures are built from `storyboard.json`.*" if voice else
+                  f"this machine; the pictures are built from `{board.name}`.*" if voice else
                   f"*{len(sb['scenes'])} scenes, {clock / 60:.1f} minutes, captions only.*", ""]
         t = 0.0
         for scene, (_w, length) in zip(sb["scenes"], audio):
             script += [f"## {int(t // 60)}:{int(t % 60):02d} — {scene['title']}", "", scene["narration"].strip(), ""]
             t += length
-        (vdir / "narration.md").write_text("\n".join(script), encoding="utf-8")
-        shutil.copy(shots[0][0], vdir / "cover.png")
+        (vdir / f"{name}.narration.md").write_text("\n".join(script), encoding="utf-8")
+        shutil.copy(shots[0][0], vdir / f"{name}.cover.png")
         return {"video": out, "minutes": round(clock / 60, 2), "scenes": len(sb["scenes"]), "pictures": len(shots),
                 "voice": bool(voice)}
     finally:
@@ -423,7 +453,8 @@ def main() -> None:
     ap.add_argument("--no-voice", action="store_true")
     a = ap.parse_args()
     res = build(Path(a.technology_dir), voice=not a.no_voice, note=lambda m: print(m, file=sys.stderr))
-    print(f"wrote {res['video']} — {res['minutes']} minutes, {res['scenes']} scenes, {res['pictures']} pictures")
+    for v in res["videos"]:
+        print(f"wrote {v['video']} — {v['minutes']} minutes, {v['scenes']} scenes, {v['pictures']} pictures")
 
 
 if __name__ == "__main__":

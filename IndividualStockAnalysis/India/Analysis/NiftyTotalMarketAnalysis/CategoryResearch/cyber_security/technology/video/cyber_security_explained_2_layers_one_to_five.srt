@@ -1,0 +1,955 @@
+1
+00:00:00,000 --> 00:00:01,737
+Welcome to part two.
+
+2
+00:00:01,737 --> 00:00:06,515
+In part one, we saw why defences are stacked in layers.
+
+3
+00:00:06,515 --> 00:00:10,250
+Now we go through the layers one at a time.
+
+4
+00:00:10,250 --> 00:00:13,725
+For each layer, we will ask four things.
+
+5
+00:00:13,725 --> 00:00:16,244
+What question does it answer?
+
+6
+00:00:16,244 --> 00:00:18,502
+How does it actually work?
+
+7
+00:00:18,502 --> 00:00:22,585
+What happened in real life when it was missing?
+
+8
+00:00:22,585 --> 00:00:26,754
+And who sells it, around the world and in India?
+
+9
+00:00:26,754 --> 00:00:30,229
+This video covers the first five layers.
+
+10
+00:00:30,229 --> 00:00:31,011
+Identity.
+
+11
+00:00:31,011 --> 00:00:32,227
+Digital trust.
+
+12
+00:00:32,227 --> 00:00:33,356
+The endpoint.
+
+13
+00:00:33,356 --> 00:00:34,399
+The network.
+
+14
+00:00:34,399 --> 00:00:36,918
+And email, software and data.
+
+15
+00:00:38,218 --> 00:00:42,637
+Layer one is identity, and it comes first for a reason.
+
+16
+00:00:42,637 --> 00:00:45,610
+Most attackers today do not break in.
+
+17
+00:00:45,610 --> 00:00:46,574
+They log in.
+
+18
+00:00:46,574 --> 00:00:48,904
+Think of our housing society.
+
+19
+00:00:48,904 --> 00:00:56,376
+The strongest gate is useless if the guard lets in anyone who says, I live in flat forty two.
+
+20
+00:00:56,376 --> 00:01:07,946
+Identity is the system that keeps the list of every person, and every piece of software, that is allowed in, and decides what each one may open.
+
+21
+00:01:07,946 --> 00:01:09,473
+It does three jobs.
+
+22
+00:01:09,473 --> 00:01:12,526
+It checks who you are when you arrive.
+
+23
+00:01:12,526 --> 00:01:15,659
+It decides which doors your card opens.
+
+24
+00:01:15,659 --> 00:01:19,275
+And it removes your access the day you leave.
+
+25
+00:01:19,275 --> 00:01:22,971
+That last job is forgotten surprisingly often.
+
+26
+00:01:24,271 --> 00:01:25,044
+Layer one.
+
+27
+00:01:25,044 --> 00:01:25,740
+Identity.
+
+28
+00:01:25,740 --> 00:01:27,131
+Think of an A T M.
+
+29
+00:01:27,131 --> 00:01:30,069
+To take out money you need two things.
+
+30
+00:01:30,069 --> 00:01:33,083
+Your card, which is something you have.
+
+31
+00:01:33,083 --> 00:01:36,485
+And your P I N, which is something you know.
+
+32
+00:01:36,485 --> 00:01:39,809
+A thief with only one of them gets nothing.
+
+33
+00:01:39,809 --> 00:01:42,437
+Computer logins work the same way.
+
+34
+00:01:42,437 --> 00:01:44,756
+A password alone is one proof.
+
+35
+00:01:44,756 --> 00:01:51,714
+Multi factor authentication adds a second proof, usually a code or a prompt on your phone.
+
+36
+00:01:51,714 --> 00:01:57,898
+This one step would have stopped several of the biggest attacks of recent years.
+
+37
+00:01:57,898 --> 00:02:10,189
+The attack on Change Healthcare in America, which cost over eight hundred million dollars in a single quarter, came through one login that had no second proof.
+
+38
+00:02:11,489 --> 00:02:13,766
+Three more ideas in identity.
+
+39
+00:02:13,766 --> 00:02:15,258
+First, the passkey.
+
+40
+00:02:15,258 --> 00:02:22,716
+A code sent by text message can still be stolen, because a fake website can ask you to type it.
+
+41
+00:02:22,716 --> 00:02:24,365
+A passkey fixes this.
+
+42
+00:02:24,365 --> 00:02:30,017
+Your phone holds a secret that it will only show to the genuine website.
+
+43
+00:02:30,017 --> 00:02:34,257
+There is nothing for you to type, so nothing to steal.
+
+44
+00:02:34,257 --> 00:02:36,062
+Second, single sign on.
+
+45
+00:02:36,062 --> 00:02:40,694
+You log in once, and that opens all your work applications.
+
+46
+00:02:40,694 --> 00:02:44,227
+Like one identity card for the whole society.
+
+47
+00:02:44,227 --> 00:02:45,562
+Third, the vault.
+
+48
+00:02:45,562 --> 00:02:48,702
+Administrator passwords are master keys.
+
+49
+00:02:48,702 --> 00:02:55,611
+They are locked in a cabinet, signed out for a few minutes, and changed after every use.
+
+50
+00:02:55,611 --> 00:03:04,482
+This vault business is so valuable that its leader, CyberArk, was bought for twenty five billion dollars in 2026.
+
+51
+00:03:05,782 --> 00:03:08,063
+Here are four real cases.
+
+52
+00:03:08,063 --> 00:03:10,892
+Snowflake's customers, in 2024.
+
+53
+00:03:10,892 --> 00:03:16,275
+Passwords stolen from staff computers, and no second proof.
+
+54
+00:03:16,275 --> 00:03:20,563
+A hundred and sixty five companies were robbed.
+
+55
+00:03:20,563 --> 00:03:22,753
+Change Healthcare, 2024.
+
+56
+00:03:22,753 --> 00:03:26,403
+One remote login without a second proof.
+
+57
+00:03:26,403 --> 00:03:31,238
+Hospitals across America could not be paid for weeks.
+
+58
+00:03:31,238 --> 00:03:34,888
+A software company called Klue, in 2026.
+
+59
+00:03:34,888 --> 00:03:45,015
+One forgotten account from 2022, never switched off, led to about two hundred customer companies being exposed.
+
+60
+00:03:45,015 --> 00:03:47,661
+And Binance, in October 2026.
+
+61
+00:03:47,661 --> 00:03:55,964
+An engineer's login was stolen, and about six billion dollars in crypto currency was taken.
+
+62
+00:03:55,964 --> 00:04:00,617
+Four different industries, and the same weak layer.
+
+63
+00:04:01,917 --> 00:04:04,770
+There is a newer problem in identity.
+
+64
+00:04:04,770 --> 00:04:07,546
+Not every login belongs to a person.
+
+65
+00:04:07,546 --> 00:04:14,485
+When one computer program talks to another, it also uses a kind of password, called a key.
+
+66
+00:04:14,485 --> 00:04:18,648
+These machine identities now far outnumber human ones.
+
+67
+00:04:18,648 --> 00:04:20,961
+And they are often badly kept.
+
+68
+00:04:20,961 --> 00:04:25,125
+Written into files, never changed, never switched off.
+
+69
+00:04:25,125 --> 00:04:33,298
+Now add A I assistants, which are being given permission to read email, book payments and change settings.
+
+70
+00:04:33,298 --> 00:04:36,305
+Each one needs an identity, and limits.
+
+71
+00:04:36,305 --> 00:04:41,625
+Think of giving a new temporary worker a master key on the first day.
+
+72
+00:04:41,625 --> 00:04:46,945
+This is the fastest growing worry in the layer, and a growing budget.
+
+73
+00:04:48,245 --> 00:04:50,691
+Layer two starts with encryption.
+
+74
+00:04:50,691 --> 00:04:57,511
+Encryption means scrambling information so that only someone with the right key can read it.
+
+75
+00:04:57,511 --> 00:04:59,068
+You use it every day.
+
+76
+00:04:59,068 --> 00:05:06,629
+When you see the small padlock in your web browser, the traffic between you and the bank is scrambled.
+
+77
+00:05:06,629 --> 00:05:08,927
+That is encryption on the move.
+
+78
+00:05:08,927 --> 00:05:13,153
+When your phone is locked, the files on it are scrambled.
+
+79
+00:05:13,153 --> 00:05:15,154
+That is encryption at rest.
+
+80
+00:05:15,154 --> 00:05:19,751
+If a thief steals a scrambled laptop, he gets a useless brick.
+
+81
+00:05:19,751 --> 00:05:22,864
+But encryption is only as safe as the key.
+
+82
+00:05:22,864 --> 00:05:31,167
+So companies keep their most important keys inside sealed, tamper proof boxes, called hardware security modules.
+
+83
+00:05:31,167 --> 00:05:33,613
+Think of them as a safe for keys.
+
+84
+00:05:34,913 --> 00:05:35,679
+Layer two.
+
+85
+00:05:35,679 --> 00:05:36,751
+Digital trust.
+
+86
+00:05:36,751 --> 00:05:39,048
+This rests on one clever idea.
+
+87
+00:05:39,048 --> 00:05:42,648
+Imagine you hand out open padlocks to everyone.
+
+88
+00:05:42,648 --> 00:05:47,243
+Anyone can put a letter in a box and snap your padlock shut.
+
+89
+00:05:47,243 --> 00:05:50,076
+But only you have the key to open it.
+
+90
+00:05:50,076 --> 00:05:57,275
+In computing, the padlock is called your public key, and the key you keep is your private key.
+
+91
+00:05:57,275 --> 00:05:58,730
+Now turn it around.
+
+92
+00:05:58,730 --> 00:06:05,392
+If you lock something with your private key, anyone can check it using your public key.
+
+93
+00:06:05,392 --> 00:06:09,757
+That proves it came from you, and that nobody changed it.
+
+94
+00:06:09,757 --> 00:06:11,901
+That is a digital signature.
+
+95
+00:06:11,901 --> 00:06:16,037
+It is the modern version of a wax seal on an envelope.
+
+96
+00:06:17,337 --> 00:06:18,687
+But there is a gap.
+
+97
+00:06:18,687 --> 00:06:24,514
+How do I know that a public key really belongs to my bank, and not to a fraudster?
+
+98
+00:06:24,514 --> 00:06:27,001
+Somebody trusted must vouch for it.
+
+99
+00:06:27,001 --> 00:06:29,062
+Think of the passport office.
+
+100
+00:06:29,062 --> 00:06:34,179
+It checks who you are, and then issues a passport that everyone accepts.
+
+101
+00:06:34,179 --> 00:06:42,423
+In the digital world, that body is called a certificate authority, and the passport is called a digital certificate.
+
+102
+00:06:42,423 --> 00:06:46,971
+In India, the government licenses about twenty such authorities.
+
+103
+00:06:46,971 --> 00:06:54,717
+Only they can issue the digital signature that a company director uses to file documents with the government.
+
+104
+00:06:54,717 --> 00:06:56,351
+eMudhra is the largest.
+
+105
+00:06:56,351 --> 00:07:04,879
+There is also e Sign, where your identity is confirmed through Aadhaar, and you can sign a loan agreement on your phone.
+
+106
+00:07:06,179 --> 00:07:09,241
+One big change is coming in this layer.
+
+107
+00:07:09,241 --> 00:07:17,171
+The locks used today are safe because ordinary computers would need thousands of years to break them.
+
+108
+00:07:17,171 --> 00:07:23,217
+But a new kind of machine, the quantum computer, could one day do it quickly.
+
+109
+00:07:23,217 --> 00:07:24,787
+Attackers know this.
+
+110
+00:07:24,787 --> 00:07:30,361
+Some are already copying scrambled data today, hoping to read it later.
+
+111
+00:07:30,361 --> 00:07:32,481
+Harvest now, decrypt later.
+
+112
+00:07:32,481 --> 00:07:39,390
+So the American standards body has published new, stronger methods, and set a timetable.
+
+113
+00:07:39,390 --> 00:07:44,965
+The old methods are discouraged after 2030, and not allowed after 2035.
+
+114
+00:07:44,965 --> 00:07:49,754
+Every certificate and every security device must be replaced.
+
+115
+00:07:49,754 --> 00:07:55,015
+That is about ten years of steady work for companies in this layer.
+
+116
+00:07:56,315 --> 00:07:58,454
+Layer three is the endpoint.
+
+117
+00:07:58,454 --> 00:08:03,342
+That is simply the trade's word for a device where work happens.
+
+118
+00:08:03,342 --> 00:08:08,537
+A laptop, a phone, a server in the data centre, even a cash machine.
+
+119
+00:08:08,537 --> 00:08:12,051
+A mid sized bank has several thousand of them.
+
+120
+00:08:12,051 --> 00:08:13,731
+Why do attackers care?
+
+121
+00:08:13,731 --> 00:08:23,356
+Because the endpoint is where the passwords are typed, where the files sit, and where their harmful program must actually run.
+
+122
+00:08:23,356 --> 00:08:27,175
+In our housing society, it is the individual flat.
+
+123
+00:08:27,175 --> 00:08:35,807
+Even with a guard at the gate, each flat needs its own lock, because sooner or later, someone gets past the gate.
+
+124
+00:08:37,107 --> 00:08:38,077
+Layer three.
+
+125
+00:08:38,077 --> 00:08:42,279
+The endpoint, meaning each laptop, phone and server.
+
+126
+00:08:42,279 --> 00:08:44,864
+The old protection is antivirus.
+
+127
+00:08:44,864 --> 00:08:49,228
+Think of a guard holding a book of wanted photographs.
+
+128
+00:08:49,228 --> 00:08:52,379
+If a face matches, he stops the person.
+
+129
+00:08:52,379 --> 00:08:58,197
+But a new criminal, whose photo is not in the book, walks straight past.
+
+130
+00:08:58,197 --> 00:09:03,934
+The modern protection is called E D R, endpoint detection and response.
+
+131
+00:09:03,934 --> 00:09:06,682
+This guard does not look at faces.
+
+132
+00:09:06,682 --> 00:09:08,379
+He watches behaviour.
+
+133
+00:09:08,379 --> 00:09:12,015
+Why is this visitor trying every door handle?
+
+134
+00:09:12,015 --> 00:09:15,328
+Why is he carrying files out at midnight?
+
+135
+00:09:15,328 --> 00:09:19,287
+He does not need to have seen this person before.
+
+136
+00:09:19,287 --> 00:09:22,600
+He recognises what a burglary looks like.
+
+137
+00:09:23,900 --> 00:09:26,373
+Here is how it works in practice.
+
+138
+00:09:26,373 --> 00:09:30,493
+A small program, called an agent, sits on every device.
+
+139
+00:09:30,493 --> 00:09:35,738
+It records what each program does and sends that to a central service.
+
+140
+00:09:35,738 --> 00:09:44,203
+Suppose a spreadsheet suddenly starts running hidden commands, or thousands of files are rewritten in one minute.
+
+141
+00:09:44,203 --> 00:09:51,321
+The service recognises an attack, stops the program, and cuts that device off from the network.
+
+142
+00:09:51,321 --> 00:09:52,969
+But there is a danger.
+
+143
+00:09:52,969 --> 00:09:55,067
+This agent is very powerful.
+
+144
+00:09:55,067 --> 00:10:04,731
+In July 2024, one faulty update from the leading vendor, CrowdStrike, crashed about eight and a half million computers worldwide.
+
+145
+00:10:04,731 --> 00:10:06,754
+Airlines and banks stopped.
+
+146
+00:10:06,754 --> 00:10:14,396
+In India, the listed company that builds this layer is Quick Heal, through its business brand Seqrite.
+
+147
+00:10:15,696 --> 00:10:17,884
+Two more terms in this layer.
+
+148
+00:10:17,884 --> 00:10:27,315
+X D R takes the same idea as E D R, and adds signals from email, logins and the network, so one screen shows the whole story.
+
+149
+00:10:27,315 --> 00:10:34,860
+And device management lets a company set rules on every phone and laptop, and wipe one that is lost.
+
+150
+00:10:34,860 --> 00:10:36,444
+Who sells this layer?
+
+151
+00:10:36,444 --> 00:10:45,347
+The global leader is CrowdStrike, with over six billion dollars of yearly subscriptions, growing twenty seven percent.
+
+152
+00:10:45,347 --> 00:10:52,364
+Its biggest rival is Microsoft, which includes endpoint protection inside its office package.
+
+153
+00:10:52,364 --> 00:10:57,721
+In India, Quick Heal is the one listed company that builds this itself.
+
+154
+00:10:57,721 --> 00:11:03,455
+More than half its revenue now comes from businesses rather than home users.
+
+155
+00:11:04,755 --> 00:11:06,666
+Layer four is the network.
+
+156
+00:11:06,666 --> 00:11:12,768
+If devices are the flats, the network is the roads and corridors that connect them.
+
+157
+00:11:12,768 --> 00:11:17,840
+Everything an attacker does, he does by travelling along these roads.
+
+158
+00:11:17,840 --> 00:11:20,046
+He comes in from the internet.
+
+159
+00:11:20,046 --> 00:11:22,839
+He moves from one computer to another.
+
+160
+00:11:22,839 --> 00:11:24,677
+He sends stolen data out.
+
+161
+00:11:24,677 --> 00:11:28,426
+So network security is about controlling the roads.
+
+162
+00:11:28,426 --> 00:11:29,897
+Where are the gates?
+
+163
+00:11:29,897 --> 00:11:30,852
+Who may pass?
+
+164
+00:11:30,852 --> 00:11:35,190
+Which wings of the building are locked off from each other?
+
+165
+00:11:35,190 --> 00:11:39,454
+And is anyone carrying something out that they should not?
+
+166
+00:11:40,754 --> 00:11:41,607
+Layer four.
+
+167
+00:11:41,607 --> 00:11:42,539
+The network.
+
+168
+00:11:42,539 --> 00:11:44,945
+The basic tool is the firewall.
+
+169
+00:11:44,945 --> 00:11:48,515
+This is the guard at the gate with a rulebook.
+
+170
+00:11:48,515 --> 00:11:50,300
+This vehicle may enter.
+
+171
+00:11:50,300 --> 00:11:51,619
+That one may not.
+
+172
+00:11:51,619 --> 00:11:54,879
+Next, think about staff working from home.
+
+173
+00:11:54,879 --> 00:11:57,440
+The older tool is called a V P N.
+
+174
+00:11:57,440 --> 00:12:01,863
+It is like giving a visitor a key to the entire building.
+
+175
+00:12:01,863 --> 00:12:05,666
+If a thief steals that key, he can go everywhere.
+
+176
+00:12:05,666 --> 00:12:09,314
+The newer approach is called zero trust access.
+
+177
+00:12:09,314 --> 00:12:15,135
+Here the visitor is escorted to one room only, and checked again each time.
+
+178
+00:12:15,135 --> 00:12:23,672
+There is also protection against flooding, where attackers send so much junk traffic that a website collapses.
+
+179
+00:12:23,672 --> 00:12:27,087
+Like a crowd deliberately blocking the gate.
+
+180
+00:12:27,087 --> 00:12:33,140
+Telecom companies such as Tata Communications and Airtel sell that protection.
+
+181
+00:12:34,440 --> 00:12:36,961
+Here is why this layer is changing.
+
+182
+00:12:36,961 --> 00:12:43,588
+Many of the worst break ins of the last few years came through the remote access box itself.
+
+183
+00:12:43,588 --> 00:12:55,689
+In the 2026 studies, the most common door was a software flaw, and very often that flaw was in the company's own V P N or firewall, sitting on the edge of the internet.
+
+184
+00:12:55,689 --> 00:13:04,045
+So companies are moving to a service in the cloud that checks each person and connects them to one application only.
+
+185
+00:13:04,045 --> 00:13:07,214
+The trade name is S A S E, pronounced sassy.
+
+186
+00:13:07,214 --> 00:13:13,625
+The leader, Zscaler, is being bought by CrowdStrike for about forty four billion dollars.
+
+187
+00:13:13,625 --> 00:13:18,163
+The old firewall boxes are still sold, but that market is flat.
+
+188
+00:13:18,163 --> 00:13:21,909
+The cloud version grows about twenty percent a year.
+
+189
+00:13:23,209 --> 00:13:26,539
+One corner of this layer is especially Indian.
+
+190
+00:13:26,539 --> 00:13:32,839
+You know the fraud messages that say, your electricity will be cut tonight, click here.
+
+191
+00:13:32,839 --> 00:13:39,790
+Mobile operators fight these inside their own networks, with filters called messaging firewalls.
+
+192
+00:13:39,790 --> 00:13:48,189
+They check each message against rules and known fraud patterns, and block the bad ones before they reach your phone.
+
+193
+00:13:48,189 --> 00:13:54,198
+Two listed Indian companies, Tanla and Route Mobile, sell this to mobile operators.
+
+194
+00:13:54,198 --> 00:14:00,570
+Indians reported losses of over twenty two thousand crore rupees to cyber fraud in 2025.
+
+195
+00:14:00,570 --> 00:14:07,666
+So this is a real and growing need, though it is paid for by telecom companies, not by the public.
+
+196
+00:14:08,966 --> 00:14:13,998
+Layer five has three parts, and we will take them one at a time.
+
+197
+00:14:13,998 --> 00:14:15,020
+First, email.
+
+198
+00:14:15,020 --> 00:14:19,108
+Email is still the easiest way to reach an employee.
+
+199
+00:14:19,108 --> 00:14:24,691
+So every incoming message is checked, like parcels at the society gate.
+
+200
+00:14:24,691 --> 00:14:27,207
+The filter asks three questions.
+
+201
+00:14:27,207 --> 00:14:31,924
+Is the sender who he claims to be, or is the address forged?
+
+202
+00:14:31,924 --> 00:14:34,990
+Does the link lead somewhere dangerous?
+
+203
+00:14:34,990 --> 00:14:38,450
+And what does the attachment do when opened?
+
+204
+00:14:38,450 --> 00:14:46,705
+To answer the last one, it opens the attachment inside a sealed test room, called a sandbox, and watches.
+
+205
+00:14:46,705 --> 00:14:51,423
+The most expensive email fraud needs no harmful file at all.
+
+206
+00:14:51,423 --> 00:14:58,735
+It is simply a convincing message from the boss, asking accounts to pay a new supplier today.
+
+207
+00:15:00,035 --> 00:15:05,997
+Second, the software a company writes for itself, such as a bank's mobile app.
+
+208
+00:15:05,997 --> 00:15:08,978
+Mistakes in that software become doors.
+
+209
+00:15:08,978 --> 00:15:16,087
+So the code is checked before release, the way building work is inspected before you move in.
+
+210
+00:15:16,087 --> 00:15:17,769
+There is another risk.
+
+211
+00:15:17,769 --> 00:15:24,190
+Modern software is assembled from hundreds of ready made parts written by strangers.
+
+212
+00:15:24,190 --> 00:15:28,624
+If one part is poisoned, everyone who used it is affected.
+
+213
+00:15:28,624 --> 00:15:31,452
+In early 2026, exactly this happened.
+
+214
+00:15:31,452 --> 00:15:39,173
+Several widely used free components were tampered with, and companies including OpenAI were affected.
+
+215
+00:15:39,173 --> 00:15:46,205
+So buyers now ask for an ingredient list for software, just like the label on packaged food.
+
+216
+00:15:46,205 --> 00:15:49,416
+It is called a software bill of materials.
+
+217
+00:15:50,716 --> 00:15:52,525
+Third, the data itself.
+
+218
+00:15:52,525 --> 00:15:54,256
+Two tools matter most.
+
+219
+00:15:54,256 --> 00:15:57,481
+The first is called data loss prevention.
+
+220
+00:15:57,481 --> 00:16:01,022
+Think of a guard at the exit who checks bags.
+
+221
+00:16:01,022 --> 00:16:14,396
+This tool recognises card numbers, Aadhaar numbers or confidential files, and stops them from being emailed out, copied to a pen drive, or pasted into an A I chat window.
+
+222
+00:16:14,396 --> 00:16:16,048
+The second is backup.
+
+223
+00:16:16,048 --> 00:16:22,184
+A spare copy of everything, kept where the attacker cannot reach or change it.
+
+224
+00:16:22,184 --> 00:16:26,354
+Like copies of your property papers in a bank locker.
+
+225
+00:16:26,354 --> 00:16:30,838
+With a good backup, a company can refuse to pay a ransom.
+
+226
+00:16:30,838 --> 00:16:38,941
+And India's data protection law, from 2027, will require companies to know where personal data is kept.
+
+227
+00:16:38,941 --> 00:16:42,481
+Quick Heal is selling tools for exactly this.
+
+228
+00:16:43,781 --> 00:16:47,763
+Let us repeat the five layers in one line each.
+
+229
+00:16:47,763 --> 00:16:48,525
+Identity.
+
+230
+00:16:48,525 --> 00:16:54,116
+Prove who you are, with two proofs, and lock away the master keys.
+
+231
+00:16:54,116 --> 00:16:55,302
+Digital trust.
+
+232
+00:16:55,302 --> 00:17:00,046
+Seals and certificates that prove a document is genuine.
+
+233
+00:17:00,046 --> 00:17:00,809
+Endpoint.
+
+234
+00:17:00,809 --> 00:17:03,604
+A watchful guard on every device.
+
+235
+00:17:03,604 --> 00:17:04,282
+Network.
+
+236
+00:17:04,282 --> 00:17:07,586
+A gate, and an escort to one room only.
+
+237
+00:17:07,586 --> 00:17:10,043
+And email, software and data.
+
+238
+00:17:10,043 --> 00:17:18,345
+Check the parcels, inspect the building work, guard the exit, and keep a spare copy in the locker.
+
+239
+00:17:18,345 --> 00:17:27,494
+In the next video, we climb to the cloud, the control room, testing, factories, and artificial intelligence.

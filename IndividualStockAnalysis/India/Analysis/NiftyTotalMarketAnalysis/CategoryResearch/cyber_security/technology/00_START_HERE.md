@@ -12,7 +12,7 @@ Every organisation now runs on computers that are connected to everyone else's. 
 
 | If you have | Read |
 |---|---|
-| 12 minutes | Watch `video/cyber_security_explained.mp4` (the script is in `video/narration.md`) |
+| About an hour, at an easy pace | Watch the four videos in `video/`, in order (each has its script beside it as `….narration.md` and subtitles as `….srt`) |
 | 30 minutes | `01_the_basics.md`, then `03_a_working_system_end_to_end.md` |
 | An hour or two | All chapters in order |
 | A company's concall open in front of you | `08_glossary.md` and `where_each_company_sits.md` |
@@ -30,6 +30,17 @@ Every organisation now runs on computers that are connected to everyone else's. 
 | `09_sources.md` | Where each fact came from, and how sure it is |
 | `concepts_in_company_documents.md` | Made by the engine: which concepts the 81 listed companies talk about most in their own calls, presentations and filings |
 | `where_each_company_sits.md` | Made by the engine: each company against the ten layers |
+
+## The four videos
+
+Spoken slowly, with one everyday comparison used throughout (a gated housing society) and real examples for every layer.
+
+| Video | What it covers |
+|---|---|
+| 1 — The basics | The three promises, who attacks, ransomware, the three ways in, zero trust, why defences are layered |
+| 2 — Layers one to five | Identity · digital trust · endpoint · network · email, software and data — each with how it works, a real example and who sells it |
+| 3 — Layers six to ten | Cloud · the control room · testing and audit · factories and vehicles · artificial intelligence |
+| 4 — An attack, the money and what is changing | A bank attacked minute by minute · the six kinds of seller · India's rules · risks, opportunities, three companies through this lens |
 
 ## Five ideas to hold on to
 

@@ -222,7 +222,7 @@ not an engineer:
 |---|---|---|
 | `00_START_HERE.md` … `09_sources.md` | Ten chapters: the basics · every layer and how it works inside · one working system followed end to end · stakeholders and how the money flows · recent developments · risks · opportunities · glossary · sources | Written, from research |
 | `concepts_in_company_documents.md`, `where_each_company_sits.md`, `_concepts.csv` | Which concepts the members speak about in their own calls, presentations, filings and reports; each company against the layers | The engine (counting only) |
-| `video/<title>.mp4` with `.srt`, `narration.md`, `cover.png`, `storyboard.json` | A narrated video covering the basics and the depth | `make_video.py` from the storyboard |
+| `video/<title>.mp4` with `.srt`, `.narration.md`, `.cover.png`, from `storyboard.json` or a series `storyboard_1.json`, `storyboard_2.json` … | Narrated video(s) covering the basics and the depth | `make_video.py` from the storyboard(s) |
 
 **How one is made for a new category.**
 
@@ -238,6 +238,13 @@ not an engineer:
 4. Write the ten chapters and `video/storyboard.json` (scenes of a title,
    the narration spoken over it, and one visual: `title`, `bullets`,
    `cards`, `layers`, `flow`, `attack`, `table`).
+   Write the video for a listener who is new to the subject and must not
+   feel rushed: one idea per scene; one everyday comparison carried all
+   the way through; for every layer its question, how it works, a real
+   example and who sells it; a recap at the end of each part. Split a long
+   subject into a series (`storyboard_1.json` …) of 15–20 minutes each,
+   and slow the voice with the storyboard's `pace` (about 1.3), `pause`
+   and `tail`.
 5. `python3 scripts/analyze.py explain "<category>" --video` sweeps the
    members' documents with the map, writes the generated files, renders
    the video, and lists anything the folder still owes.

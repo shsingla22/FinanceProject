@@ -26,7 +26,7 @@ builds and checks the folder that does —
      system present, sources listed with links, the terms the companies
      use most all defined in the glossary.
 
-  3. THE VIDEO (make_video.py) from `video/storyboard.json`.
+  3. THE VIDEO (make_video.py) from `video/storyboard*.json` (one video, or a series).
 
 Nothing here asks the reading model anything: the sweep is counting, the
 check is a contract.
@@ -351,10 +351,17 @@ def check(out_dir: Path, cmap: dict, found: dict[str, dict] | None = None, top: 
             if short_name not in glossary and not any(a and re.search(rf"\b{re.escape(a)}\b", glossary) for a in abbreviations):
                 owed.append(f"the glossary does not define '{concept}', one of the {top} concepts the companies use most")
     video = out_dir / "video"
-    if not (video / "storyboard.json").exists():
+    boards = sorted(video.glob("storyboard*.json"))
+    if not boards:
         owed.append("video/storyboard.json is missing")
-    elif not list(video.glob("*.mp4")):
-        owed.append("the video has not been rendered — run make_video.py")
+    for b in boards:
+        try:
+            title = json.loads(b.read_text()).get("title", "")
+        except ValueError:
+            title = ""
+        name = re.sub(r"[^a-z0-9]+", "_", title.lower()).strip("_")
+        if name and not (video / f"{name}.mp4").exists() or not name and not list(video.glob("*.mp4")):
+            owed.append(f"the video for {b.name} has not been rendered — run make_video.py")
     return owed
 
 
