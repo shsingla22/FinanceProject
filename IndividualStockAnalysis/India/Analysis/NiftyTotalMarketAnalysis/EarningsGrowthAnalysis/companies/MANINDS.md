@@ -1,6 +1,6 @@
 # MANINDS — MAN INDUSTRIES (I) LTD.
 
-*Earnings-growth skill · results to Sep 2026 (consolidated figures) · as of 2026-12-12*
+*Earnings-growth skill · results to Sep 2026 (consolidated figures) · as of 2026-12-14*
 
 **Sep 2026: EPS +121.7%, sales +45.1% on the same quarter a year earlier; EPS +26.8% a year over 3 years; return on equity 9.2%.** Does not qualify — fails eps each year, roe, growth slowing.
 
@@ -51,7 +51,7 @@ Core rules must all pass for the company to qualify; the others strengthen it. W
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 75 days before 2026-12-14 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹10.93 against ₹4.93 in Sep 2025 — +121.7% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +121.7% — over 70%, like three of four of the best performers | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -35.6%; Jun 2026 +99.3%; Sep 2026 +121.7% | ❌ **fail** |

@@ -1,6 +1,6 @@
-# Technical analysis — evaluation (2026-12-12)
+# Technical analysis — evaluation (2026-12-14)
 
-Checks of the run of 2026-12-12 (prices to 2026-12-11) against things its own code did not decide: the two skills' own scans, the filings, and the arithmetic worked a second time by separate code. A hard check that fails ends with exit code 1.
+Checks of the run of 2026-12-14 (prices to 2026-12-11) against things its own code did not decide: the two skills' own scans, the filings, and the arithmetic worked a second time by separate code. A hard check that fails ends with exit code 1.
 
 | Check | What | Result |
 |---|---|---|

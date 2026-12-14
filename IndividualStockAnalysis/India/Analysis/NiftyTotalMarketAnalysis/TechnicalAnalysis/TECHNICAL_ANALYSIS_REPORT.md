@@ -2741,7 +2741,7 @@ Of the 83 companies with a qualifying pattern in the year:
 
 *Earnings growth*: "Most bull markets last 2-4 years and are followed by a bear market. Growth companies lead the initial phase of bull market … Cyclical stocks like steel, chemicals, paper, rubber, autos and machinery usually lack in initial bull market … Three of the 4 big market winners were growth stocks, one in four was a cyclical or turnaround. Rallies in cyclical stocks tend to be more short lived and falter on the first hint of recession or earnings slowdown."
 
-The Nifty 500's closes on file run from 2020-01-01 to 2026-12-11 (6.9 years). A *bear market* is read as a fall of 20% or more from a high (Skill: the usual convention; the document gives no number).
+The Nifty 500's closes on file run from 2020-01-01 to 2026-12-11 (7.0 years). A *bear market* is read as a fall of 20% or more from a high (Skill: the usual convention; the document gives no number).
 
 **Bear markets on file:** 2020-01-17 → 2020-03-23, down 38.3%. **The present advance began at the low of 2020-03-23: 6.7 years ago** — longer than the 2–4 years the document gives for most bull markets. The index stands 1.1% below its high of 2024-09-26.
 

@@ -1,6 +1,6 @@
 # MTARTECH — MTAR Technologies Ltd.
 
-*Earnings-growth skill · results to Jun 2026 (consolidated figures) · as of 2026-12-12*
+*Earnings-growth skill · results to Jun 2026 (consolidated figures) · as of 2026-12-14*
 
 **Jun 2026: EPS +365.2%, sales +129.9% on the same quarter a year earlier; EPS -3.1% a year over 3 years; return on equity 12.1%.** Does not qualify — fails eps each year, annual growth, roe.
 
@@ -51,7 +51,7 @@ Core rules must all pass for the company to qualify; the others strengthen it. W
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Jun 2026, ended 165 days before 2026-12-12 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Jun 2026, ended 167 days before 2026-12-14 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Jun 2026: EPS ₹16.33 against ₹3.51 in Jun 2025 — +365.2% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Jun 2026: +365.2% — over 70%, like three of four of the best performers | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Dec 2025 +117.3%; Mar 2026 +222.9%; Jun 2026 +365.2% | ✅ pass |

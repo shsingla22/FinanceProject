@@ -1,6 +1,6 @@
 # PITTIENG — PITTI ENGINEERING LIMITED
 
-*Earnings-growth skill · results to Jun 2026 (consolidated figures) · as of 2026-12-12*
+*Earnings-growth skill · results to Jun 2026 (consolidated figures) · as of 2026-12-14*
 
 **Jun 2026: EPS +28.8%, sales +15.8% on the same quarter a year earlier; EPS +19.4% a year over 3 years; return on equity 12.5%.** Does not qualify — fails sales growth, eps each year, annual growth, roe, growth slowing.
 
@@ -49,7 +49,7 @@ Core rules must all pass for the company to qualify; the others strengthen it. W
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Jun 2026, ended 165 days before 2026-12-12 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Jun 2026, ended 167 days before 2026-12-14 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Jun 2026: EPS ₹7.83 against ₹6.08 in Jun 2025 — +28.8% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Jun 2026: +28.8% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Dec 2025 -2.0%; Mar 2026 -26.4%; Jun 2026 +28.8% | ❌ **fail** |

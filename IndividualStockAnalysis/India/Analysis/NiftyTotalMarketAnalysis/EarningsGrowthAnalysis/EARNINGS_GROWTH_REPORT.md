@@ -2,7 +2,7 @@
 
 The Nifty Total Market's members and the rest of the 1,250 largest listed companies by market value (the *size list*), judged by the document *Earnings growth*: §1 big or accelerating quarterly earnings per share and sales, §2 big annual earnings growth and return on equity. **NTM** marks an index member, **Size** the size list.
 
-*As of 2026-12-12 · 1254 companies · 1254 with quarterly results to judge · the latest quarter on file: Sep 2026 for 1247, Jun 2026 for 7 · consolidated figures where the company reports them · every growth figure is against the same quarter (or year) a year earlier, as the document asks.*
+*As of 2026-12-14 · 1254 companies · 1254 with quarterly results to judge · the latest quarter on file: Sep 2026 for 1247, Jun 2026 for 7 · consolidated figures where the company reports them · every growth figure is against the same quarter (or year) a year earlier, as the document asks.*
 
 **A company qualifies** when every core rule passes: EPS up 25%+ in the latest quarter, also without one-offs; operating profit up; the operating margin not deteriorating; profit up at least as much as sales; sales up 20%+; no two quarters of major deceleration; at least one other strong company in its industry; EPS up in each of the last 3 years, compounding 25%+ a year, and the latest year's growth not dropped to half an earlier rate of 25%+; return on equity of 17%+; results not out of date — and the annual rules can be judged (four consecutive years of EPS, a balance sheet). Each company is also marked a growth stock, a cyclical or a turnaround, and its P/E is shown — never judged.
 
@@ -371,7 +371,7 @@ Industries by how many of their companies are strong now (EPS up 25%+ on sales u
 
 "Most bull markets last 2-4 years and are followed by a bear market. Growth companies lead the initial phase of bull market … Cyclical stocks like steel, chemicals, paper, rubber, autos and machinery usually lack in initial bull market … Three of the 4 big market winners were growth stocks, one in four was a cyclical or turnaround."
 
-The Nifty 500's closes on file run from 2020-01-01 to 2026-12-11 (6.9 years). A *bear market* is read as a fall of 20% or more from a high (Skill: the usual convention; the document gives no number).
+The Nifty 500's closes on file run from 2020-01-01 to 2026-12-11 (7.0 years). A *bear market* is read as a fall of 20% or more from a high (Skill: the usual convention; the document gives no number).
 
 **Bear markets on file:** 2020-01-17 → 2020-03-23, down 38.3%. **The present advance began at the low of 2020-03-23: 6.7 years ago** — longer than the 2–4 years the document gives for most bull markets. The index stands 1.1% below its high of 2024-09-26.
 

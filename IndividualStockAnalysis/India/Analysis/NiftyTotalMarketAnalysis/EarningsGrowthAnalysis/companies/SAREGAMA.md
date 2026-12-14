@@ -1,6 +1,6 @@
 # SAREGAMA — Saregama India Ltd
 
-*Earnings-growth skill · results to Sep 2026 (consolidated figures) · as of 2026-12-12*
+*Earnings-growth skill · results to Sep 2026 (consolidated figures) · as of 2026-12-14*
 
 **Sep 2026: EPS +47.6%, sales +36.5% on the same quarter a year earlier; EPS +3.8% a year over 3 years; return on equity 12.6%.** Does not qualify — fails annual growth, roe.
 
@@ -49,7 +49,7 @@ Core rules must all pass for the company to qualify; the others strengthen it. W
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 73 days before 2026-12-12 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 75 days before 2026-12-14 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹3.35 against ₹2.27 in Sep 2025 — +47.6% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +47.6% | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +25.3%; Jun 2026 +40.5%; Sep 2026 +47.6% | ✅ pass |

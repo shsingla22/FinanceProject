@@ -887,3 +887,5 @@ date,nse,bse,index,actions,companies,read_at
 2026-12-10,ok,ok,ok,ok,1254,2026-12-12T06:16:13
 2026-12-11,ok,ok,ok,ok,1254,2026-12-12T06:16:13
 2026-12-12,holiday,holiday,holiday,holiday,0,2026-12-12T06:16:11
+2026-12-13,holiday,holiday,holiday,holiday,0,2026-12-14T03:12:04
+2026-12-14,pending,pending,pending,pending,0,2026-12-14T03:12:05
