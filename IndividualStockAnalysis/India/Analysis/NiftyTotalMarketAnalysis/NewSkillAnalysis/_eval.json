@@ -1,0 +1,102 @@
+{
+ "as_of": "2026-12-15",
+ "N1": {
+  "companies": 1254,
+  "pages": 1254,
+  "faults": [],
+  "ok": true
+ },
+ "N2": {
+  "checked": 1254,
+  "faults": [],
+  "n_faults": 0,
+  "ok": true
+ },
+ "N3": {
+  "launches": 1135,
+  "faults": [],
+  "ok": true
+ },
+ "N4": {
+  "sentences": 48617,
+  "documents": 8818,
+  "not_in_document": [],
+  "n_missing": 0,
+  "no_document": [],
+  "ok": true
+ },
+ "N5": {
+  "documents": 21245,
+  "count_faults": [],
+  "talk_faults": [],
+  "ok": true
+ },
+ "N6": {
+  "moves": 3140,
+  "quote_faults": [],
+  "n_quote_faults": 0,
+  "new_chiefs": 214,
+  "unsupported": [],
+  "ok": true
+ },
+ "N7": {
+  "with_listing_date": 1254,
+  "counted_from_an_earlier_first_day": 14,
+  "older_than_the_price_history": 55,
+  "faults": [],
+  "ok": true
+ },
+ "N8": {
+  "checked": 1254,
+  "faults": [],
+  "n_faults": 0,
+  "ok": true
+ },
+ "N9": {
+  "as_of": "2026-12-15",
+  "chart_scan": "2026-12-15",
+  "earnings_scan_price_day": "2026-12-15",
+  "filings_to": "2026-12-16",
+  "ok": true
+ },
+ "N10": {
+  "listed_by_them": 157,
+  "found_as_new_chief": 81,
+  "found_as_appointment": 23,
+  "found_other_person": 26,
+  "not_found": 27
+ },
+ "N11": {
+  "product": {
+   "labelled": 30,
+   "still_kept": 29,
+   "right": 22,
+   "precision": 0.759
+  },
+  "price": {
+   "labelled": 30,
+   "still_kept": 30,
+   "right": 22,
+   "precision": 0.733
+  },
+  "shortage": {
+   "labelled": 30,
+   "still_kept": 30,
+   "right": 21,
+   "precision": 0.7
+  },
+  "share": {
+   "labelled": 20,
+   "still_kept": 20,
+   "right": 16,
+   "precision": 0.8
+  },
+  "technology": {
+   "labelled": 20,
+   "still_kept": 20,
+   "right": 14,
+   "precision": 0.7
+  }
+ },
+ "hard_failures": []
+}

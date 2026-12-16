@@ -1,5 +1,5 @@
 """
-run_all.py — bring the data up to date, then run the three technical skills on every company.
+run_all.py — bring the data up to date, then run the technical skills on every company.
 
 An analysis is only as current as the files it reads, so the refresh comes first, every time:
 
@@ -10,11 +10,16 @@ An analysis is only as current as the files it reads, so the refresh comes first
                   those with a results filing since the last read, those whose latest quarter is behind the latest
                   on file, and those with a split or bonus after their latest quarter (--financials all reads every
                   company again, about 2 hours; --financials none reads none)
-  4. ChartPattern scan + evaluate, EarningsGrowth scan + evaluate, TechnicalAnalysis analyse + verify
+  4. filings      ExchangeFilings/fetch_filings.py — every filing with NSE since the last read, and the documents
+                  filed since: call transcripts, investor presentations, annual reports, and the first pages of
+                  filings on launches and on who runs the company (--no-filings skips it and the NewSkill)
+  5. ChartPattern scan + evaluate, EarningsGrowth scan + evaluate, TechnicalAnalysis analyse + verify,
+     NewSkill scan + evaluate (it reads the ChartPattern and EarningsGrowth scans of the same run)
 
-  python3 run_all.py                     # refresh, then all three skills
+  python3 run_all.py                     # refresh, then all four skills
   python3 run_all.py --no-refresh        # the skills only, on the data as it is
   python3 run_all.py --financials all    # refresh every company's financials too
+  python3 run_all.py --no-filings        # leave the filings and the NewSkill out (the first three skills only)
 
 It stops at the first step that fails. The last line says how old the prices are: a run whose prices end before the
 last trading day says so.
@@ -31,7 +36,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 INDIA = HERE.parents[1]
-PV, QR = INDIA / "PriceVolume", INDIA / "QuarterlyResults"
+PV, QR, EF = INDIA / "PriceVolume", INDIA / "QuarterlyResults", INDIA / "ExchangeFilings"
 
 
 def step(name: str, cwd: Path, *cmd: str) -> None:
@@ -71,6 +76,7 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--no-refresh", action="store_true")
     ap.add_argument("--financials", choices=("changed", "all", "none"), default="changed")
+    ap.add_argument("--no-filings", action="store_true")
     ap.add_argument("--workers", type=int, default=4)
     args = ap.parse_args()
     if not args.no_refresh:
@@ -84,6 +90,8 @@ def main() -> None:
             syms = changed_financials(since)
             if syms:
                 step(f"financials of {len(syms)} companies that can have changed", QR, "fetch_financials.py", "--only", ",".join(syms))
+        if not args.no_filings:
+            step("exchange filings and the documents filed", EF, "fetch_filings.py", "--workers", str(2 * args.workers))
     w = str(args.workers)
     step("chart patterns", HERE / "ChartPattern" / "scripts", "scan.py", "--workers", w)
     step("chart patterns, evaluation", HERE / "ChartPattern" / "scripts", "evaluate.py")
@@ -91,6 +99,9 @@ def main() -> None:
     step("earnings growth, evaluation", HERE / "EarningsGrowth" / "scripts", "evaluate.py")
     step("technical analysis", HERE / "TechnicalAnalysis" / "scripts", "analyse.py", "--workers", w)
     step("technical analysis, evaluation", HERE / "TechnicalAnalysis" / "scripts", "verify.py")
+    if not args.no_filings:
+        step("what is new", HERE / "NewSkill" / "scripts", "scan.py", "--workers", w)
+        step("what is new, evaluation", HERE / "NewSkill" / "scripts", "evaluate.py")
     day, today = last_price_day(), dt.date.today()
     age = (today - dt.date.fromisoformat(day)).days if day else None
     print(f"[run-all] done. Prices on file to {day or '—'}" + (f" ({age} day{'s' if age != 1 else ''} before today, {today})" if age is not None else "")
