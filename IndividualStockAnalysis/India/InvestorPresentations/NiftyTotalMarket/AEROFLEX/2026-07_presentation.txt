@@ -1,0 +1,687 @@
+
+=== page 1 ===
+ 
+ 
+ 
+July 27, 2026 
+ 
+To, 
+The General Manager, 
+Department of Corporate Services, 
+BSE Limited, 
+P.J. Towers, Dalal Street, 
+Mumbai – 400001 
+Scrip Code: 543972 To, 
+The Listing Department. 
+National Stock Exchange of India Limited 
+Exchange Plaza, C-1, Block G 
+Bandra Kurla Complex 
+Bandra (E), Mumbai – 400 051 
+Trading Symbol: AEROFLEX 
+ 
+Sub: Investor Presentation for the Quarter ended June 30, 2026. 
+ 
+Dear Sir/Madam, 
+ 
+Pursuant to Regulation 30 of Securities and Exchange Board of India (Listing Obligation and Disclosure 
+Requirements) Regulations, 2015, we enclosed herewith the Investor Presentation for the quarter ended 
+June 30, 2026.  
+ 
+Kindly take the same on your record. 
+ 
+Thanking you, 
+ 
+Yours faithfully, 
+ 
+FOR AEROFLEX INDUSTRIES LIMITED 
+ 
+ 
+Ruthu Parampogi 
+Company Secretary & Compliance Officer 
+Mem No: A60982 
+ 
+Encl: As above  
+=== page 2 ===
+Aeroflex Industries Limited
+Investor Presentation – July 2026Engineering the next intelligence
+
+=== page 3 ===
+2
+Safe Harbor
+This presentation  and the accompanying  slides  (the  “Presentation”),  which  have  been  prepared  by Aeroflex  Industries  Limited  (the  “Company”),  have  
+been  prepared  solely  for information  purposes  and do not constitute  any offer,  recommendation  or invitation  to purchase  or subscribe  to any securities,  
+and shall  not form  the basis  or be relied  on in connection  with  any contract  or binding  commitment  whatsoever . No offering  of securities  of the Company  
+will be made  except  by means  of a statutory  offering  document  containing  detailed  information  about  the Company .
+This Presentation  has been  prepared  by the Company  based  on information  and data  which  the Company  considers  reliable,  but the Company  makes  
+no representation  or warranty,  express  or implied,  whatsoever,  and  no reliance  shall  be placed  on the truth,  accuracy,  completeness,  fairness  and 
+reasonableness  of the contents  of this Presentation . This Presentation  may  not be all inclusive  and may  not contain  all of the information  that  you may  
+consider  material . Any liability  in respect  of the contents  of, or any omission  from,  this Presentation  is expressly  excluded .
+This presentation  contains  certain  forward  looking  statements  concerning  the Company’s  future  business  prospects  and business  profitability,  which  are 
+subject  to a number  of risks  and uncertainties  and the actual  results  could  materially  differ  from  those  in such  forward  looking  statements . The risks  and  
+uncertainties  relating  to these  statements  include,  but are not limited  to, risks  and uncertainties  regarding  fluctuations  in earnings,  our ability  to manage  
+growth,  competition  (both  domestic  and  international),  economic  growth  in India  and abroad,  ability  to attract  and retain  highly  skilled  professionals,  
+time  and cost  over -runs  on contracts,  our ability  to manage  our international  operations,  government  policies  and actions,  regulations,  interest  and other  
+fiscal  costs  generally  prevailing  in the economy . The Company  does  not undertake  to make  any announcement  in case  any of these  forward  looking  
+statements  become  materially  incorrect  in future  or update  any forward  looking  statements  made  from  time  to time  by or on behalf  of the Company .
+=== page 4 ===
+3
+Q1 FY27 
+Performance Highlights
+=== page 5 ===
+4
+Key Financial Highlights - Consolidated
+Highest Ever Quarterly Performance
+Particulars (Rs. In Crs ) Q1FY27 Q1FY26 YoY (%)
+Total Income 145.97 84.67 72.41%
+EBITDA 33.49 15.48 116.38%
+EBITDA Margin  (%) 23.04% 18.35% 468 bps
+Profit After Tax 18.79 7.17 162.22%
+PAT Margin (%) 12.87% 8.46% 441 bps
+Cash Profit 26.64 13.09 103.42%
+Cash Profit Margin (%) 18.25% 15.47% 278 bps
+
+=== page 6 ===
+5
+MD’s Commentary
+Commenting  on the performance,  Managing  Director  Mr. Asad  Daud  stated,
+“We are pleased  to report  yet another  highest -ever quarterly  performance  with revenue  of Rs. 145.97 crore,  
+YoY growth  of 72.41% , reflecting  strong  execution,  broad -based  growth  across  all product  segments,  and 
+sustained  demand  from  both  domestic  and international  markets . The quarter  marked  a significant  
+acceleration  in our liquid  cooling  solutions  business,  with SFN skid assemblies  generating  revenue  of Rs. 32.4 
+crore  in Q1FY27. 
+Our core  business  also delivered  strong  results : stainless -steel  flexible  hoses  grew  40.53% YoY, while  
+assemblies  and other  value -added  products  grew  36.96% YoY.
+The rapid  growth  of AI workloads  is driving  higher  rack densities  and significantly  greater  heat  generation,  
+accelerating  the industry -wide  shift from  conventional  air cooling  to advanced  liquid  cooling  systems . 
+Globally,  hyperscalers  and technology  companies  continue  to announce  large -scale  data  center  
+investments,  creating  sustained  demand  for reliable,  leak-proof,  and precision -engineered  cooling  
+infrastructure . 
+India  is emerging  as a key data  center  market,  supported  by rising  cloud  adoption,  data  localisation , 
+growing  digital  consumption,  and increasing  investment  from  both  domestic  and global  operators . To meet  
+this growing  demand  pipeline,  we have  expanded  our skid assembly  capacity  from  6,000 skids  to 9,000 skids  
+per annum,  and remain  on track  to scale  further  to 15,000 skids  per annum . 
+With an established  core  business,  growing  expertise  in value -added  assemblies,  and a rapidly  scaling  
+presence  in liquid  cooling  solutions,  the Company  is strategically  positioned  at a critical  point  in the data  
+center  cooling  value  chain . We remain  confident  in sustaining  our growth  momentum  and capturing  the 
+multi -decade  opportunity  arising  from  the global  transition  to liquid -cooled  AI infrastructure .”
+=== page 7 ===
+6
+Key Operational Highlights - Consolidated
+Product Segment Domestic : Export Mix
+Geographical Split : Exports
+*Others include fittings, metal bellows41%
+34%
+Q1FY2623%
+37%
+41%
+Q1FY2772%
+28%
+Q1FY2658%
+42%
+Q1FY27
+Exports Domestic
+59%
+23%
+12%5%
+Q1FY2657%
+33%
+7% 2% 1%
+Q1FY27
+Americas (North + South) Europe Asia Africa Others34%
+50%
+16%
+Q4FY2639%
+61%
+0%
+Q4FY2543%
+52%
+5%
+FY2649%
+51%
+FY25
+SS Flexible Hoses with & without Braiding
+Assemblies & Others*
+SFN Skid Assemblies+ 33.60% YoY
+Absolute Revenue Growth+ 40.52% YoY
+Absolute Revenue Growth
++ 162.98% YoY
+Absolute Growth+ 42.52% YoY
+Absolute Growth
++ 108.27% YoY
+Absolute Growth+ 35.91% YoY
+Absolute Growth
+- 10.09% YoY
+Absolute Growth
+=== page 8 ===
+7
+Standalone Profit & Loss Statement
+Profit & Loss  (Rs. Crs ) Q1FY27 Q1FY26 YoY Q4FY26 QoQ FY26
+Revenue from Operations 139.01 79.19 75.55% 118.82 17.0% 412.47 
+Other Income 0.76 0.33 0.72 1.55 
+Total Income 139.78 79.52 75.78% 119.54 16.93% 414.02 
+Cost of Material Consumed 80.15 50.95 70.68 242.55 
+Changes in Inventories (3.24) (5.21) (4.21) (12.42)
+Employee Benefit Expenses 13.30 8.32 9.64 38.02 
+Other Expenses 15.76 9.60 13.41 46.83 
+EBITDA#33.03 15.53 112.60% 29.30 12.72% 97.49 
+EBITDA Margin#23.76% 19.62% 414 bps 24.66% (90 bps) 23.64%
+Depreciation* 7.28 5.48 7.22 24.13 
+Finance Cost 0.35 0.18 0.28 0.94 
+Profit before Tax 26.16 10.21 22.52 73.98 
+Tax 7.10 2.58 4.84 18.69 
+Profit After Tax 19.06 7.62 150.02% 17.69 7.76% 55.28 
+PAT Margin 13.64% 9.59% 405 bps 14.8 0% (116 bps) 13.35%
+Cash Profit 26.34 13.11 100.96% 24.90 5.77% 79.41 
+Cash Profit Margin 18.84% 16.48% 236 bps 20.83% (199  bps) 19.18%
+EPS (in Rs.) 1.44 0.59 1.36 4.26
+Figures for the previous periods have been re -grouped / re -classified to conform to the figures of the current periods
+*Depreciation increased due to higher capital expenditure undertaken compared to the previous year
+#EBITDA and EBITDA margin are calculated based on revenue from operationsQuarterly Y -o-Y Performance Q-o-Q Performance
+=== page 9 ===
+8
+Consolidated Profit & Loss Statement
+Profit & Loss  (Rs. Crs ) Q1FY27 Q1FY26 YoY Q4FY26 QoQ FY26
+Revenue from Operations 145.38 84.33 72.38% 125.84 15.5% 441.94 
+Other Income 0.60 0.33 0.62 1.36 
+Total Income 145.97 84.67 72.41% 126.46 15.43% 443.29 
+Cost of Material Consumed 84.23 53.38 72.15 259.60 
+Changes in Inventories (3.53) (3.94) (0.26) (8.67) 
+Employee Benefit Expenses 13.94 9.06 10.11 41.31 
+Other Expenses 17.25 10.35 13.81 49.96 
+EBITDA#33.49 15.48 116.38% 30.03 11.54% 99.74 
+EBITDA Margin#23.04% 18.35% 468 bps 23.86% (82 bps) 22.57%
+Depreciation* 7.84 5.93 7.79 26.08 
+Finance Cost 0.35 0.18 0.28 0.94 
+Profit before Tax 25.89 9.71 22.58 74.08 
+Tax 7.10 2.54 4.94 18.56 
+Profit After Tax 18.79 7.17 162.22% 17.64 6.57% 55.53 
+PAT Margin 12.87% 8.46% 441 bps 13.95 % (107 bps) 12.53%
+Cash Profit 26.64 13.09 103.42% 25.42 4.77% 81.60 
+Cash Profit Margin 18.25% 15.47% 278 bps 20.11% (186 bps) 18.41%
+EPS (in Rs.) 1.42 0.55 1.36 4.28
+Figures for the previous periods have been re -grouped / re -classified to conform to the figures of the current periods
+*Depreciation increased due to higher capital expenditure undertaken compared to the previous year
+#EBITDA and EBITDA margin are calculated based on revenue from operationsQuarterly Y -o-Y Performance Q-o-Q Performance
+=== page 10 ===
+9
+Track Record of Consistent and Profitable Growth 
+Total Income (Rs. Cr) EBITDA (Rs. Cr) & Margins# PAT (Rs. Cr) & Margins
+ROCE (%) ROE (%)
+#EBITDA and EBITDA margin are calculated based on revenue from operations
+Financials are on Consolidated Basis15% 19% 20% 19% 21% 4% 11% 11% 13% 14%
+22.346.752.961.879.199.7
+FY21 FY22 FY23 FY24 FY25 FY26+35%23%
+Cash Profit (Rs. Cr) & Margins5.927.330.141.752.555.5
+FY21 FY22 FY23 FY24 FY25 FY26+56%13%
+9.831.735.448.063.881.6
+FY21 FY22 FY23 FY24 FY25 FY26+53%7% 13% 13% 15% 17% 18%
+10.8%38.0%
+30.1%
+20.5%
+16.5%14.1%
+FY21 FY22 FY23 FY24 FY25* FY26*18.8%43.1%
+37.0%
+31.3%
+23.6%20.4%
+FY21 FY22 FY23 FY24 FY25 FY26*144.8241.0269.5321.8378.8443.3
+FY21 FY22 FY23 FY24 FY25 FY26+25%
+Planned Capacity Expansion Planned Capacity Expansion
+=== page 11 ===
+10
+Data Centers : Liquid 
+Cooling Segment
+=== page 12 ===
+11
+Hyperscale Data Centers : Multi -Decade Opportunity Globally
+INDIA  – ANNOUNCED DATA CENTER PIPELINE IN NEXT 5 YEARS GLOBAL ANNOUNCED AI DATA CENTER PROJECTS
+9+ GW 
+Announced Development 
+Pipeline led by Reliance Jio, 
+Adani, TCS, Capital Land, Nxtra , 
+STT GDC India, CtrlS , Yotta  and 
+other major players
+India is emerging as one of the world’s fastest growing data center markets,  creating significant 
+long term demand for power, cooling and mission -critical infrastructure
+Map not to scale. All data, information and maps are provided “as is” without warranty or any representation of accuracy, tim eliness or completeness. 
+=== page 13 ===
+12
+Shift to Liquid Cooling Through Critical Fluid Transfer Solutions
+MEGATREND INDUSTRY SHIFT MARKET OPPORTUNITY COMPANY’S ROLE VALUE CREATION
+AI & High -Density
+Computing
+Advanced workloads 
+driving unprecedented 
+rack densities and heat 
+generationShift to
+Liquid Cooling
+Liquid cooling adoption 
+accelerating as air cooling 
+reaches its limitsHigh Growth Market
+Global Liquid
+Cooling Market
+33.2%
+CAGR
+(CY25 –CY32e)Direct -to-Chip
+Cooling Market
+35.0%
+CAGR
+(CY25 –CY32e)Critical Fluid Transfer
+Solutions
+End-to-end SFN flow solutions, 
+combining stainless steel 
+piping systems, precision -
+engineered metal hoses, and 
+metallic expansion joints 
+centre  environments.Sustainable
+Growth
+•New product categories
+•Higher content per rack
+•Strong domestic & 
+export potential
+•Long -term customer 
+partnerships
+Strategic Customer Partnership
+Approved supplier to a leading global provider of 
+digital infrastructure and thermal management 
+solutions,  enabling participation in global data 
+center projects.Access to Domestic
+Data Center
+DeploymentsTrusted Supplier
+Meeting Stringent
+Quality StandardsCollaborative
+Engineering &
+Product DevelopmentLong -term
+Relationship with
+Growth Potential
+Well Positioned To Capitalise  Global Data Center Opportunities
+
+=== page 14 ===
+13
+Aeroflex’s Liquid Cooling Skid Business 
+PeriodVolume
+(Skid)Average Price 
+per skid*Value 
+(Rs. Crs )
+Q1FY27 1,040 3,11,459 32.4
+Q4FY26 571 3,31,763 18.9
+Q3FY26 46 4,98,861 2.3Liquid Cooling Skid Assemblies Sales
+*Selling price of a skid typically ranges between Rs. 1,10,000 and Rs. 5,50,000 per 
+skid, depending on specifications and requirements.
+Compact,  plug -and -play  design : Installed  quickly  inside  data  center  white  space
+High precision engineering : Designed for zero leakage, high reliability, and continuous operation
+Thermal Efficiency : Ensures uniform cooling and effective heat dissipation for high -density computing loads
+Space -efficient footprint: Optimised  layout to maximize utilisation  within high -value data center white space
+The images is generated for illustrative purposes only; the actual product/appearance may vary
+=== page 15 ===
+14
+Participated in World Data Center Exhibition, USA – April ’26
+Presented a comprehensive portfolio of advanced flexible flow solutions for liquid cooling systems at Data 
+Center World Exhibition, USA for global markets
+
+=== page 16 ===
+15
+Diversified Product 
+Portfolio
+=== page 17 ===
+16
+Diversified Product Portfolio
+▪Seam -welded stainless -
+steel tubes with hydro -
+formed or mechanically 
+formed corrugations
+▪Available in annular and 
+helical types▪Plug and Play hose units 
+with welded/soldered end 
+fittings for secure 
+connections across 
+applications.▪End to end Secondary 
+Fluid Network (SFN) 
+solutions for high -density, 
+AI-driven workloads
+▪Combines stainless steel 
+piping, precision hoses 
+and metallic expansion 
+joints for safe, efficient, 
+leak -free coolant 
+distribution in data center 
+environmentsMade from stainless steel, 
+nickel alloys, and Inconel, in 
+sizes 10mm to 3,000mm of 
+diameter, to absorb 
+vibrations, heat and 
+misalignment▪Composite Hose: Multi -
+layered construction of 
+thermoplastic enclosed 
+by metal wire helixes; 
+high flexibility and 
+lightweight design.
+▪Interlock Hose: Helically 
+coiled metal strips with 
+interlocked edges; ideal 
+for medium pressure and 
+protective jacketing.
+Stainless -Steel 
+Corrugated Flexible 
+HosesAssemblies &
+FittingsMetal Bellows Composite Hoses, 
+Interlock HosesLiquid Cooling 
+Solutions
+Current Capacities:
+17.5 Mn Meters p.a.46 Assembly Stations
+& 
+2 Robotic Welding Lines Metal Bellows: 
+1,20,000 pieces p.a.6 operational lines 
+upto  20 inches 9,000 skids p.a.
+
+=== page 18 ===
+17
+Strategic Capacity Expansion to Support Future Growth
+ONGOING CAPACITY EXPANSIONS
+SS FLEXIBLE HOSES
+Current (Q1FY27)  
+17.5 Mn Meters
+Target (Q3FY27)  
+20.0 Mn Meters
+▲ 1.1x
+LIQUID COOLING SKID ASSEMBLY
+Current (Q1FY27)  
+9,000 Skids
+Target (Q3FY27)  
+15,000 Skids
+▲ 1.7x
+11.013.516.517.5
+FY23 FY24 FY25 FY26Capacity Addition for Hoses (Mn Meters)
+01Supported Strong Demand 
+Capacity expansion enabled the 
+company to cater to rising 
+demand02Entry into High Growth 
+Segments
+Additional capacity supported the 
+expansion into emerging applications03Strengthen Market Position
+Expanded capabilities reinforced 
+company’s position as a preferred 
+partner04Product Diversification
+New value -added products 
+added like metal bellow, skid 
+assemblies SS Flexible HosesDec -25 April -26 July -26 Q3FY27
++2.5 Mn Meters +2.5 Mn Meters
+Liquid Cooling Skid Assembly+6,000 Skids +2,000 Skids +4,000 Skids +3,000 SkidsCapacity 
+Expansion 
+Timeline
+=== page 19 ===
+18
+Company Overview
+=== page 20 ===
+19
+Leading Manufacturer of Flexible Flow Solutions
+Customised
+Solution provider for 
+high end applications28 years
+Of industry 
+leadership3,300  +
+SKUs760 +
+Workforce
+14
+R&D Team 
+Members
+90+ Countries
+Export presence 
+across Asia Europe
+and Africa58 Products 
+At various stage 
+of R&DNABL -
+accredited
+R&D Lab
+17.5  million
+                meters
+Annual hose 
+production 
+capacity
+16 products
+In R&D related to data 
+centre 
+(liquid cooling) 
+applications
+Great Place to Work
+Awarded by Great Place 
+to work Institute
+Leading manufacturer of metallic flexible flow 
+solutions with a growing presence in high -value liquid 
+cooling systems for next -generation AI data centers
+•Established in 1998. Acquired by Aeroflex Enterprises 
+Limited (formerly Sat Industries Limited) in 2018
+•Leading manufacturer of metallic flexible flow 
+solutions
+•Trusted partner for mission -critical  liquid cooling 
+solutions in data centers
+•Used for controlled flow of all forms of substances 
+including Liquid and Gas and Semi -Solid
+Key Distinctive Capabilities
+Engineering -intensive
+products & solutionsHigh entry barriers with
+strong technical expertiseLong -standing customer
+relationshipsStrong in -house R&D and
+product customisationIncreasing share of
+value -added solutions
+=== page 21 ===
+20
+State of Art Infrastructure
+Taloja –
+Navi MumbaiLodha –
+Palava, Thane
+MIDC –
+Chakan, Pune
+3
+Manufacturing 
+plants17.5 met res
+Hosesmillion 9,000
+Liquid Cooling
+Skid Assemblies
+In-house
+Design and R&D
+LaboratoryCritical flow 
+applications
+Across Diverse IndustriesStrategically 
+located
+Near JNPT Port
+ISO 9001:2015
+(Quality Management Systems)
+ISO 14001:2015
+Environmental Management 
+Systems
+ISO 45001:2018
+Occupational Health and Safety 
+Management Systems•Flexible Hoses
+•Composite & Interlock Hoses
+•Assemblies & Fittings
+•Metal Bellows
+•Miniature Metal Bellows
+•Hydraulic Fittings
+•Fluid Connectors
+•Liquid Cooling Skid AssemblyKey Certifications Key Product ManufacturedWorld -class facilities that leverage precision 
+engineering and advanced technology to deliver 
+durable, high -quality flow solutions. 
+Map not to scale. All data, information and maps are provided “as is” without warranty or any representation of accuracy, tim eliness or completeness.
+=== page 22 ===
+21
+Wherever There's Critical Flow, Aeroflex Leads the Way
+Presence across industries for critical application for controlled flow of all forms of substances including Solid, Liquid an d GasSteel and Metal
+PetrochemicalsData Centers
+Solar
+Bulk Terminal Handling
+Chemicals, Food & 
+Pharmaceuticals
+Paper & Pulp
+Robotics & Automation
+ Semi Conductors
+Hydrogen
+ Electric Mobility
+ HVAC
+Fire Sprinklers & 
+Firefighting Solutions
+Aerospace & DefenceTraditional Sectors New Emerging Sectors
+Oil & Gas
+
+=== page 23 ===
+22
+Innovation & Strong R&D led Business
+58+
+Product at 
+various stages 
+of R&D14
+Qualified R&D 
+professionals16
+Products in R&D 
+related to data centre 
+(liquid cooling)NABL -
+accredited
+R&D laboratory
+✓Dedicated in -house R&D laboratory drives sustainable, 
+high -quality innovation
+✓Continuous testing and process improvements to meet 
+latest industry standards while maintaining environmental 
+responsibility
+✓Hyd-Air has seen major infrastructure enhancements, 
+including upgrades to its quality lab and R&D centre
+IIT Bombay
+ IIT Indore
+ IIT Guwahati
+ IIT RoparCollaborated with Institutes to develop new products
+Key  Products  Under  R&D
+Product Applications
+Monel HoseMarine & Offshore application, Chemical Processing Plant, 
+Aerospace & Defence , Hydrogen application, Nuclear Industry, Oil & 
+Gas, Automotive, Pharmaceuticals
+Hastelloy HoseMarine & Offshore application, Chemical Processing Plant, Aerospace 
+& Defence , Hydrogen application, Nuclear Industry, Oil & Gas, 
+Automotive, Pharmaceuticals
+High pressure Braided 
+hose assembly (Burst 
+@1600 Bar)Aerospace application - Space Vehicles/ Hydraullic  System
+Hoses with customised  
+Bend pipesCompressor Application
+Hoses with customised  
+ProfileSolar Applications 
+(Industrial Solar Plants, Residential Rooftop Solar Systems, Solar 
+Water Heaters, Solar Thermal Systems, Solar Tracking Systems)
+Gas Meter Hose AssemblyDomestic Gas Metering, Commercial Buildings, Industrial Gas 
+Distribution Systems, City Gas Distribution (CGD), LPG & PNG 
+Networks, Utility Meter Installations
+=== page 24 ===
+23
+Digital Transformation Initiatives
+Aeroflex is building a connected digital backbone across its operations — integrating SAP ERP and Salesforce CRM to unify produc tion, sales 
+and customer data into a single source of truth.
+ERP Transformation
+•Integrated SAP ERP unifying finance, inventory and production planning 
+across the group
+•Production lines connected via dedicated tablets for real -time 
+machine efficiency data
+•Single source of truth enabling faster, data -driven decisions across 
+plants
+CRM Transformation
+•Salesforce CRM implemented to manage the full commercial lifecycle
+•End-to-end tracking from lead generation through order fulfillment
+•Improved pipeline visibility and faster, more consistent customer 
+response
+ONE CONNECTED VALUE CHAIN
+Lead Capture
+CRM
+Order Processing
+CRM
+Production 
+Planning
+ERP
+Fulfillment
+ERP
+Customer Delivery
+Key Benefits
+Faster, data -driven
+decision -making
+Greater visibility across
+production & sales
+Consistent, connected
+customer experience
+Scalable digital foundation
+for future growth
+=== page 25 ===
+24
+Awards & Certifications
+Great Place to Work® 
+Certification –2025 –26 
+awarded .
+EEPC India Export Awards 
+(Western Region) - 
+Awards for Export 
+Excellence: 2023 -24
+16th CII National HR 
+Excellence Award 2025 -
+2026
+EEPC India Export Awards
+(Western Region) – 
+Awards for Export 
+Excellence: 2022 -23
+=== page 26 ===
+25
+Responsible Corporate
+Sustainability Integrated across the operations• Green process with negligible use of fossil fuels
+• 100% recycling of water  with an In-house water 
+treatment plant
+•Active use of electric vehicles  for movement of 
+goods and materials within the premises
+1
+Strong Corporate Governance• Led by team of professionals along with oversight 
+of independent directors hailing from 
+organisations  like Tata Group, Ashok Leyland, 
+Senior India
+3
+Solar Energy•Commissioned 750 Kilowatts (KW) rooftop solar 
+project which is expected to significantly reduce 
+our dependence on non -renewable energy 
+sources, reduce our electricity costs, and our 
+carbon footprint
+5Use of Non -emitting Technology & Recycled Consumables•The production technologies are zero emission
+•Use of packaging materials made out of 
+reprocessed materials to the extent of 35% -40%
+• Planning to shift to use of 100% recycled packaging  
+materials in next 3 years
+2
+Adherence to Global Standards•ISO 9001:2015, ISO 45001:2018 and ISO 14001:2015 
+certified; NABL certified R&D lab
+•Awarded as Great Place to Work by the Great Place 
+to Work Institute
+4
+CSR Initiatives•Deployed our CSR funds through SAT Foundation 
+(formerly Taha Charitable Trust) and Other 
+Foundation, towards eradicating hunger, improving 
+healthcare and sanitation, and promoting education 
+in underserved communities.
+6
+=== page 27 ===
+26
+CSR Activities – Reconstruction of Ashadham
+Company undertakes its CSR initiatives through the SAT Foundation, which serves as the dedicated implementation arm for plann ing , executing, and 
+monitoring the Company’s social responsibility programs.
+Reconstructed Ashadham , a dedicated facility for the care and support 
+of elderly individuals and mentally affected adults requiring assistance.
+The proposed infrastructure included:
+•21 residential rooms for beneficiaries
+•3 rooms for staff accommodation
+•large common halls, comprising a kitchen, assembly area, and 
+dormitory
+This initiative aims to create a safe, dignified, and supportive living 
+environment that promotes comfort, care, and community well -being.
+Video of Newly built Ashadham  Ashram: Link
+
+=== page 28 ===
+Company Details:
+Aeroflex  Industries Limited
+CIN - L27509MH1993PLC074576
+Email: investor.relations@aeroflexindia.com
+Investor Relations Advisors:
+Strategic Growth Advisors Pvt. Ltd.
+CIN - U74140MH2010PTC204285
+Ms. Shaily Patwa / Mr. Shrikant Sangani
+shaily.p@sgapl.net /  shrikant.sangani@sgapl.net
++91 9819494608 / +91 9619595686
+THANK YOU!

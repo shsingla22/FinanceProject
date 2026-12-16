@@ -1,0 +1,3383 @@
+{
+ "360ONE": {
+  "basis": "too little data to rate",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": "1686:1796959131"
+ },
+ "3MINDIA": {
+  "basis": "too little data to rate",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": "1338:1796959131"
+ },
+ "63MOONS": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Weak",
+  "score": 33,
+  "stamp": "2186:1797394456"
+ },
+ "ADFFOODS": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 56,
+  "stamp": "1952:1797394089"
+ },
+ "ADOR": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 60,
+  "stamp": "1904:1797394482"
+ },
+ "ADVAIT": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 60,
+  "stamp": "1463:1797394514"
+ },
+ "AEROFLEX": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 59,
+  "stamp": "1252:1797394224"
+ },
+ "AEROPLANE": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 55,
+  "stamp": "1148:1797394543"
+ },
+ "AGI": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 53,
+  "stamp": "1982:1797394321"
+ },
+ "AGIIL": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 48,
+  "stamp": "1763:1797394569"
+ },
+ "AHCL": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Strong",
+  "score": 71,
+  "stamp": "709:1797394596"
+ },
+ "AJAXENGG": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 61,
+  "stamp": "1294:1797394626"
+ },
+ "AJMERA": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 46,
+  "stamp": "1957:1797394662"
+ },
+ "ALEMBICLTD": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 40,
+  "stamp": "2011:1797394700"
+ },
+ "ALGOQUANT": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 62,
+  "stamp": "789:1797394726"
+ },
+ "AMAGI": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 43,
+  "stamp": "1202:1797394753"
+ },
+ "ANTELOPUS": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 49,
+  "stamp": "1856:1797394784"
+ },
+ "APCOTEXIND": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Strong",
+  "score": 70,
+  "stamp": "673:1797394818"
+ },
+ "APOLLOPIPE": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 45,
+  "stamp": "1184:1797394853"
+ },
+ "ARCIL": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 39,
+  "stamp": "1395:1797394888"
+ },
+ "ARE&M": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 61,
+  "stamp": "1504:1797394916"
+ },
+ "ARKADE": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 43,
+  "stamp": "1196:1797394954"
+ },
+ "ARMANFIN": {
+  "basis": "too little data to rate",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": "1788:1797394984"
+ },
+ "ARSSBL": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Strong",
+  "score": 68,
+  "stamp": "904:1797395021"
+ },
+ "ARTEMISMED": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 64,
+  "stamp": "1454:1797395052"
+ },
+ "ARVSMART": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 48,
+  "stamp": "1966:1797395098"
+ },
+ "ASHIANA": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 46,
+  "stamp": "1985:1797395135"
+ },
+ "ASIANENE": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Weak",
+  "score": 32,
+  "stamp": "1966:1797395173"
+ },
+ "ASIANHOTNR": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 41,
+  "stamp": "2149:1797395209"
+ },
+ "ASTRAZEN": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 50,
+  "stamp": "1926:1797395239"
+ },
+ "AUGMONT": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 60,
+  "stamp": "1218:1797395271"
+ },
+ "AURUM": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 35,
+  "stamp": "1906:1797395297"
+ },
+ "AUTOAXLES": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 58,
+  "stamp": "1803:1797395336"
+ },
+ "AVANTEL": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 38,
+  "stamp": "1370:1797395381"
+ },
+ "AYE": {
+  "basis": "too little data to rate",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": "1168:1797395412"
+ },
+ "AYMSYNTEX": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 56,
+  "stamp": "1178:1797395444"
+ },
+ "BAJAJCON": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 54,
+  "stamp": "1992:1797395471"
+ },
+ "BAJAJHIND": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 47,
+  "stamp": "2212:1797395507"
+ },
+ "BAJEL": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Strong",
+  "score": 74,
+  "stamp": "815:1797395534"
+ },
+ "BALMLAWRIE": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 58,
+  "stamp": "2184:1797395563"
+ },
+ "BANARISUG": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 44,
+  "stamp": "1955:1797395592"
+ },
+ "BANSALWIRE": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 57,
+  "stamp": "1097:1797395621"
+ },
+ "BASF": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 44,
+  "stamp": "1546:1797395656"
+ },
+ "BBL": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 54,
+  "stamp": "1932:1797395690"
+ },
+ "BCG": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 51,
+  "stamp": "1785:1797395720"
+ },
+ "BEPL": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 42,
+  "stamp": "1897:1797395748"
+ },
+ "BFINVEST": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 41,
+  "stamp": "1860:1797395774"
+ },
+ "BFUTILITIE": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 51,
+  "stamp": "1919:1797395802"
+ },
+ "BGRENERGY": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Weak",
+  "score": 30,
+  "stamp": "2114:1797395828"
+ },
+ "BHAGERIA": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 45,
+  "stamp": "1322:1797395855"
+ },
+ "BHARATCOAL": {
+  "basis": "too little data to rate",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": "1263:1796959131"
+ },
+ "BHARATRAS": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 43,
+  "stamp": "1454:1797054830"
+ },
+ "BLEL": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 55,
+  "stamp": "907:1797395884"
+ },
+ "BLISSGVS": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 45,
+  "stamp": "2042:1797054878"
+ },
+ "BLSE": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 59,
+  "stamp": "1169:1797395914"
+ },
+ "BLUSPRING": {
+  "basis": "too little data to rate",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": "606:1796959131"
+ },
+ "BODALCHEM": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 39,
+  "stamp": "2153:1797395941"
+ },
+ "BOMDYEING": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Weak",
+  "score": 26,
+  "stamp": "2255:1797395973"
+ },
+ "BOROLTD": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 46,
+  "stamp": "1493:1797396000"
+ },
+ "BOSCH-HCIL": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 50,
+  "stamp": "1945:1797396037"
+ },
+ "BRIGHOTEL": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Strong",
+  "score": 74,
+  "stamp": "981:1797396066"
+ },
+ "BUILDPRO": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Strong",
+  "score": 65,
+  "stamp": "970:1797396098"
+ },
+ "CAMLINFINE": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 45,
+  "stamp": "2112:1797396131"
+ },
+ "CANTABIL": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 58,
+  "stamp": "1898:1797396166"
+ },
+ "CARERATING": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 44,
+  "stamp": "1937:1797396205"
+ },
+ "CARRARO": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Strong",
+  "score": 67,
+  "stamp": "1109:1797396236"
+ },
+ "CARYSIL": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 60,
+  "stamp": "1980:1797396270"
+ },
+ "CEIGALL": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 62,
+  "stamp": "1256:1797396305"
+ },
+ "CENTUM": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 39,
+  "stamp": "1982:1797396342"
+ },
+ "CLEANMAX": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 54,
+  "stamp": "1313:1797396378"
+ },
+ "CMLL": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 58,
+  "stamp": "1285:1797396412"
+ },
+ "CMPDI": {
+  "basis": "too little data to rate",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": "823:1796959131"
+ },
+ "CMRGREEN": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 45,
+  "stamp": "1280:1797396439"
+ },
+ "CONFIPET": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 50,
+  "stamp": "2037:1797396468"
+ },
+ "CORDELIA": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 38,
+  "stamp": "777:1797396496"
+ },
+ "COSMOFIRST": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 48,
+  "stamp": "1953:1797396522"
+ },
+ "CYIENTDLM": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Strong",
+  "score": 70,
+  "stamp": "923:1797396558"
+ },
+ "DALMIASUG": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 43,
+  "stamp": "2032:1797396595"
+ },
+ "DBCORP": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 50,
+  "stamp": "2031:1797396623"
+ },
+ "DCXINDIA": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Weak",
+  "score": 29,
+  "stamp": "1145:1797396656"
+ },
+ "DDEVPLSTIK": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 54,
+  "stamp": "1148:1797396689"
+ },
+ "DEEDEV": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 49,
+  "stamp": "1431:1797396727"
+ },
+ "DEEPA": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 57,
+  "stamp": "911:1797396760"
+ },
+ "DEEPINDS": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 50,
+  "stamp": "1612:1797396789"
+ },
+ "DELTACORP": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 40,
+  "stamp": "2147:1797396825"
+ },
+ "DHANUKA": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 56,
+  "stamp": "1963:1797396855"
+ },
+ "DHOOTTRANS": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 54,
+  "stamp": "1173:1797396891"
+ },
+ "DIAMONDYD": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 54,
+  "stamp": "1913:1797396918"
+ },
+ "DIVGIITTS": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 50,
+  "stamp": "566:1797396948"
+ },
+ "DODLA": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Strong",
+  "score": 69,
+  "stamp": "1621:1797396984"
+ },
+ "DOLPHIN": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 36,
+  "stamp": "1851:1797397021"
+ },
+ "DPABHUSHAN": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 52,
+  "stamp": "798:1797397048"
+ },
+ "DREDGECORP": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 44,
+  "stamp": "1839:1797397083"
+ },
+ "DYCL": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 56,
+  "stamp": "1806:1797397115"
+ },
+ "E2E": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 56,
+  "stamp": "574:1797397152"
+ },
+ "EASEMYTRIP": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Weak",
+  "score": 29,
+  "stamp": "1344:1797397187"
+ },
+ "EBGNG": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 52,
+  "stamp": "1171:1797397217"
+ },
+ "EFCIL": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 61,
+  "stamp": "963:1797397247"
+ },
+ "EIHAHOTELS": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Strong",
+  "score": 66,
+  "stamp": "1194:1797397283"
+ },
+ "EMSLIMITED": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 39,
+  "stamp": "1323:1797397309"
+ },
+ "EPACK": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 46,
+  "stamp": "1145:1797397342"
+ },
+ "EPACKPEB": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Strong",
+  "score": 65,
+  "stamp": "1267:1797397378"
+ },
+ "EPIGRAL": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 51,
+  "stamp": "1202:1797397410"
+ },
+ "ESABINDIA": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Strong",
+  "score": 70,
+  "stamp": "833:1797397446"
+ },
+ "ESAFSFB": {
+  "basis": "too little data to rate",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": "1664:1797397473"
+ },
+ "EUROPRATIK": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 58,
+  "stamp": "825:1797397508"
+ },
+ "EVEREADY": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 56,
+  "stamp": "1954:1797397536"
+ },
+ "EXICOM": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Weak",
+  "score": 32,
+  "stamp": "1235:1797397572"
+ },
+ "FCL": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 48,
+  "stamp": "1942:1797397606"
+ },
+ "FDC": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 56,
+  "stamp": "2066:1797057000"
+ },
+ "FILATEX": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Strong",
+  "score": 65,
+  "stamp": "1293:1797397644"
+ },
+ "FINEORG": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "FISCHER": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "FLAIR": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "FMGOETZE": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "FOSECOIND": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "FRACTAL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "FUSION": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GAJA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GALAXYSURF": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GANDHAR": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GANECOS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GANESHHOU": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GARFIBRES": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GATEWAY": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GENESYS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GENUSPOWER": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GEOJITFSL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GIPCL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GKENERGY": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GLASSWALL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GLOBUSSPR": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GMBREW": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GMRP&UI": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GNA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GOCLCORP": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GOCOLORS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GOLDIAM": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GOODLUCK": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GOPAL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GREENLAM": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GREENPANEL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GREENPLY": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GRINDWELL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GRINFRA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GRMOVER": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GSPCROP": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GUJALKALI": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GUJENERGY": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GULFOILLUB": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GVPIL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "GVT&D": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "HAPPYFORGE": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "HARSHA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "HATHWAY": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "HATSUN": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "HEGAM": {
+  "basis": "too little data to rate",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": "2188:1796959131"
+ },
+ "HEIDELBERG": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "HEROMOTORS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "HESTERBIO": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 55,
+  "stamp": "1997:1797057087"
+ },
+ "HGS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "HINDOILEXP": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "HIRECT": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "HLEGLAS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "HNDFDS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "HONDAPOWER": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "HORIZONIND": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "HPL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "HUBTOWN": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "HUHTAMAKI": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "IBULLSLTD": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "ICRA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "IDEAFORGE": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "IGPL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "IMAGICAA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "INA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "INDIANHUME": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "INDIQUBE": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "INDNIPPON": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "INDOMIM": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "INDORAMA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "INDOSTAR": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "INDOTECH": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "INDRAMEDCO": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "INGERRAND": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "INSECTICID": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "INTERARCH": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "ISGEC": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "ITDC": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "J&KBANK": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "JAICORPLTD": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "JASH": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "JAYKAY": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "JGCHEM": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "JINDALPOLY": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "JINDRILL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "JINDWORLD": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "JISLJALEQS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "JKIL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "JNKINDIA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "JNPR": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "JSWHL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "JTEKTINDIA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "JTLIND": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "JUBLCPL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "JUNIPER": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "KABRAEXTRU": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "KALPATARU": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "KANOHAR": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "KARAMTARA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "KCP": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "KDDL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "KERNEX": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "KICL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "KINGFA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "KIOCL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "KIRIINDUS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "KIRLOSIND": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "KISSHT": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "KKCL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "KMEW": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "KNACK": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "KOLTEPATIL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "KRISHANA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "KROSS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "KRSNAA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "KSHINTL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "KSL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "KUSUMGAR": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "KWIL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "LALITHAA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "LANDMARK": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "LAOPALA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "LASERPOWER": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "LCCPROJECT": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "LCL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "LEAPIND": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "LGBBROSLTD": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "LMW": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "LUMAXIND": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "LUMINO": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "LUXIND": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "M&MFIN": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MACPOWER": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MAHASTEEL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MAHLIFE": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MAHLOG": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MAITHANALL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MANGLMCEM": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MANINDS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MANINFRA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MANIPALHOS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MARATHON": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MARINE": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MARSONS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MASFIN": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MAXESTATES": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MAYURUNIQ": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MBAPL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MEDIASSIST": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MENONBE": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "METROBRAND": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MHRIL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MIDWESTLTD": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MILKYMIST": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MMFL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MOLBIO": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MOLDTKPAC": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MONARCH": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MOSCHIP": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MOTISONS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MPIMANIPAL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MPSLTD": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MSPL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MUFIN": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MUKANDLTD": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MUTHOOTMF": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "MVELECTRO": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "NAVNETEDUL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "NDRAUTO": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "NELCO": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "NEPHROPLUS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "NGLFINE": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "NIBE": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "NIITMTS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "NILKAMAL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "NITCO": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "NITINSPIN": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "NOCIL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "NORTHARC": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "NPST": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "NRBBEARING": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "NSIL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "NUCLEUS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "OAL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "OMAXE": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "OMNI": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "ONEPOINT": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "ORCHPHARMA": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 41,
+  "stamp": "2033:1797059998"
+ },
+ "ORIENTELEC": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "ORIENTHOT": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "ORISSAMINE": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "PACEDIGITK": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "PAISALO": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "PANACEABIO": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 38,
+  "stamp": "2203:1797055945"
+ },
+ "PANAMAPET": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "PARACABLES": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "PARAGMILK": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "PARKHOTELS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "PATELENG": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "PDSL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "PENIND": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "PERNIASPOP": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "PFS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "PGHH": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "PGHL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "PILANIINVS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "PITTIENG": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "PIXTRANS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "PNGSREVA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "POCL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "POKARNA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "POLYPLEX": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "POWERICA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "PRABHA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "PRAKASH": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "PRASOLCHEM": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 60,
+  "stamp": "795:1797060105"
+ },
+ "PRECWIRE": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "PREMEXPLN": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "PRINCEPIPE": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "PSB": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "PSPPROJECT": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "QUADFUTURE": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "RACLGEAR": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "RAJRATAN": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "RAMCOIND": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "RAMCOSYS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "RAMKY": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "RAMRAT": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "RANEHOLDIN": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "RATNAVEER": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "RAYMOND": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "RAYMONDREL": {
+  "basis": "too little data to rate",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": "804:1796959131"
+ },
+ "RELINFRA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "RELTD": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "RENTOMOJO": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "REPCOHOME": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "RESPONIND": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "RGL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "RICOAUTO": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "RISHABH": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "RML": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "ROLEXRINGS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "ROSSARI": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "ROSSTECH": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "RPEL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "RPSGVENT": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "RPTECH": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "RUSTOMJEE": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SAGCEM": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SAMBHV": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SANATHAN": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SANDHAR": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SANGAMIND": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SANGHVIMOV": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SANOFI": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SANSTAR": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SASKEN": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SATIN": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SBC": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SBCL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SBIFUNDS": {
+  "basis": "too little data to rate",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": "1844:1796959131"
+ },
+ "SCILAL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SEAMECLTD": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SEDEMAC": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SETL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SGFIN": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SGMART": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SHADOWFAX": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SHANTIGEAR": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SHANTIGOLD": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SHARDAMOTR": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SHILCTECH": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SHIPROCKET": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SHK": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SHOPERSTOP": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SHREEJISPG": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SHRINGARMS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SHUKRAPHAR": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SIGMAADV": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SIMPLEXINF": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SINDHUTRAD": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SIRCA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SIS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SIYSIL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SJS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SKYWAYS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SMCGLOBAL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SOMANYCERA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SOTL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SPAL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SPECTRUM": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SPORTKING": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SSRETAIL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SSWL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "STALLION": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "STEAMHOUSE": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "STEELCAS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "STLNETWORK": {
+  "basis": "too little data to rate",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": "865:1796959131"
+ },
+ "STOVEKRAFT": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "STYLAMIND": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "STYLEBAAZA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SUNCLAY": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SUNDRMFAST": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SUNDROP": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SUNFLAG": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SUPRAJIT": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SURAKSHA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SUVEN": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Weak",
+  "score": 32,
+  "stamp": "1987:1797057685"
+ },
+ "SWANDEF": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SWARAJENG": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SYMPHONY": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "SYNCOMF": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Decent",
+  "score": 59,
+  "stamp": "1844:1797061836"
+ },
+ "TAJGVK": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "TALBROAUTO": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "TARSONS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "TASTYBITE": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "TATVA": {
+  "basis": "numbers only",
+  "direction": "",
+  "grade": "Mixed",
+  "score": 42,
+  "stamp": "1533:1797056495"
+ },
+ "TBZ": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "TCI": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "TCIEXP": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "TCPLPACK": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "TEAMLEASE": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "TECHNOCRAF": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "TEMPSENS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "TFCILTD": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "THEJO": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "TIIL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "TIL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "TINNARUBR": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "TIRUMALCHM": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "TRUALT": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "TTKPRESTIG": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "TURTLEMINT": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "TVSHLTD": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "TVSSRICHAK": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "UEL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "UFBL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "UFLEX": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "UNIMECH": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "UNIPARTS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "UNIVCABLES": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "UTKARSHBNK": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "VADILALIND": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "VAML": {
+  "basis": "too little data to rate",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": "601:1796959131"
+ },
+ "VEDPOWER": {
+  "basis": "too little data to rate",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": "530:1796959131"
+ },
+ "VEEDOL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "VENKEYS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "VENTIVE": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "VENUSPIPES": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "VERANDA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "VESUVIUS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "VIDHIING": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "VIDYAWIRES": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "VIMTALABS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "VINATIORGA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "VINCOFE": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "VINDHYATEL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "VISHNU": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "VISL": {
+  "basis": "too little data to rate",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": "597:1796959131"
+ },
+ "VOGL": {
+  "basis": "too little data to rate",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": "588:1796959131"
+ },
+ "VRLLOG": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "VSSL": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "VSTIND": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "VSTTILLERS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "WENDT": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "WHEELS": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "WINDMACHIN": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "WONDERLA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "WSTCSTPAPR": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "XPROINDIA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "YASHO": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ },
+ "ZOTA": {
+  "basis": "no statements on file",
+  "direction": "",
+  "grade": "Not rated",
+  "score": null,
+  "stamp": ""
+ }
+}

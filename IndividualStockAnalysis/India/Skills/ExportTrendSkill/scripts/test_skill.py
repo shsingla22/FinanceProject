@@ -202,7 +202,7 @@ def test_a_company_serving_india_is_cleared_of_export_fields():
 def test_memory_gives_a_range_and_never_a_figure_or_a_quotation():
     rec = read_with(answer(), how="memory")
     assert rec["route"] == "memory" and rec["export_share_pct"] is None and rec["export_share_band"] == "over 50%"
-    assert rec["trade"] == [] and rec["trend_quote"] == "" and rec["confidence"] == "low"
+    assert rec["trade"] == [] and rec["trend_quote"] == "" and rec["confidence"] == "low" and rec["trend"] == "unknown"
     assert any("memory" in n for n in rec["notes"])
 
 
@@ -303,7 +303,7 @@ def tiny_run():
                        "export_share_band": "none", "destinations": None, "trend": "unknown", "trade_action": "none",
                        "import_risk": "none", "trade": [], "notes": []},
                "CCC": {**record(sector="it_services", exports="services", export_share_pct=None, destinations=None,
-                                trade_action="none", trend="steady", route="memory"), "symbol": "CCC",
+                                trade_action="none", trend="unknown", route="memory"), "symbol": "CCC",
                        "what_it_exports": "software services", "trade": [], "notes": [], "tariff_hurt": "US visa fees rose"},
                "DDD": {"status": "judge failed: timeout", "route": "documents"}}
     ev = {s: {"documents": 3, "stores": ["calls"]} for s in uni}
@@ -348,7 +348,7 @@ def test_the_report_lists_every_company_with_well_formed_tables(tmp_path):
 def test_who_gains_from_a_market_is_ranked_by_points():
     run = tiny_run()
     aaa = next(r for r in run["rows"] if r["symbol"] == "AAA")
-    assert RP.market_points(aaa, "uk") == pytest.approx(90.0) and RP.market_points(aaa, "eu") == 0
+    assert RP.market_points(aaa, "uk") == pytest.approx(45.0) and RP.market_points(aaa, "eu") == 0
     md = RP.render(run, TMAP)
     assert md.index("### United Kingdom") < md.index("### European Union")
 

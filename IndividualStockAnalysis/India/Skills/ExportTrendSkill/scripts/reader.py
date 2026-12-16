@@ -150,7 +150,7 @@ def tidy(ans: dict, tmap: dict, haystack: str | None) -> dict:
     basis = str(ans.get("destinations_basis", "unknown")).strip().lower()
     rec["destinations_basis"] = basis if rec["destinations"] and basis in ("stated", "inferred") else "unknown"
     trend = str(ans.get("trend", "unknown")).strip().lower()
-    rec["trend"] = trend if trend in ("growing", "steady", "falling") else "unknown"
+    rec["trend"] = trend if trend in ("growing", "steady", "falling") and haystack is not None else "unknown"   # memory cannot know this year's trend
     tq = ans.get("trend_quote")
     rec["trend_quote"] = tq.strip() if haystack is not None and grounded(tq, haystack) else ""
     if rec["trend"] != "unknown" and haystack is not None and not rec["trend_quote"]:

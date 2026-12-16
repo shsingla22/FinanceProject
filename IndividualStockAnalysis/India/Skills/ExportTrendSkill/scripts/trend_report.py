@@ -105,14 +105,14 @@ def market_points(r: dict, market: str) -> float:
     row = next((m for m in adv.get("by_market", []) if m["market"] == market), None)
     if not row:
         return 0.0
-    return S.ADVANTAGE * min(1.0, e / S.FULL_EXPOSURE) * row["counts"] / 0.5
+    return min(float(S.ADVANTAGE), S.ADVANTAGE * min(1.0, e / S.FULL_EXPOSURE) * row["counts"] / 0.5)
 
 
 def render(run: dict, tmap: dict) -> str:
     rows = run["rows"]
     exp = exporters(run)
     read = [r for r in rows if r["record"].get("status") == "read"]
-    by_route = {k: sum(1 for r in rows if r["record"].get("route") == k) for k in ("documents", "memory", "no evidence")}
+    by_route = {k: sum(1 for r in read if r["record"].get("route") == k) for k in ("documents", "memory", "no evidence")}
     unread = len(rows) - len(read)
     focused = [r for r in exp if r["export"]["share"] >= FOCUSED]
     stated = [r for r in exp if r["export"]["share_basis"] == "stated by the company"]
@@ -143,7 +143,7 @@ def render(run: dict, tmap: dict) -> str:
     A(f"- How each company was read: {by_route['documents']} from its own documents; {by_route['no evidence']} have "
       f"documents that barely mention exports and are read as serving India; {by_route['memory']} have nothing on "
       f"file and were read from the model's memory (marked ᵐ)"
-      + (f"; {unread} could not be read and are unrated." if unread else "."))
+      + (f". {unread} are not read yet and are unrated." if unread else "."))
     A("")
     A("**The top 25**")
     A("")
@@ -289,7 +289,7 @@ def render(run: dict, tmap: dict) -> str:
     A("## 8. Already benefiting")
     A("")
     if concrete:
-        A("**A gain management itself ties to an agreement or a duty cut:**")
+        A("**A gain, or a step already taken — orders, customers, capacity, a new office — that management ties to an agreement or a duty cut:**")
         A("")
         A("| Company | Market | What management says | In its own words | Rating |")
         A("|---|---|---|---|---:|")
