@@ -1,0 +1,394 @@
+{
+ "symbol": "SYNCOMF",
+ "stamp": "14a3ca80bc4cc9e0fb5202ca174dde16",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:42:35",
+ "usage": {
+  "input": 95343,
+  "output": 7072,
+  "seconds": 63
+ },
+ "cost_usd": 1.045624,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 518.0,
+   "sales_prev_ttm_cr": 516.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 142.0,
+   "sales_growth_latest_quarter": 0.16393442622950816,
+   "opm_pct": 22.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 1199
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Syncom Formulations (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439657",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106452557",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106486658",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Syncom Formulations (India) Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532003",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106580824",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Disclosure of material issue — Syncom Formulations (India) Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106608455",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Syncom Formulations (India) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106636752",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Disclosure of material issue — Intimation for resignation of Mr. Kedarmal Shankarlal Bankda Whole-Time Director- under Regulation 30 of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106732966",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Disclosure of material issue — Intimation for resignation of Mr. Rahul Vijay Bankda Chief Financial Officer (CFO)- under Regulation 30 of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106733023",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Disclosure of material issue — Intimation for resignation of Mr. Vijay Shankarlal Bankda Managing Director- Disclosure under Regulation 30 of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106733049",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Outcome of the 2/2026-27 Meeting of the Board of Directors of the Company held on Tuesday, 11th August 2026 pursuant to Regulation 30 read with Schedule III(A)(IV) of the SEBI(LODR) Regulations, 2015.",
+    "doc_id": "106737204",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Regulation 33(3) of SEBI (LODR) Regulations, 2015- Submission of the Un-Audited Standalone and Consolidated Financial Results along with Limited Review Report thereon for the Quarter ended 30th June, 2026.",
+    "doc_id": "106737478",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106737603",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106737622",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106737644",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Disclosure of material issue — Syncom Formulations (India) Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106741979",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Disclosure of material issue — Syncom Formulations (India) Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106742001",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106742243",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106773459",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106773462",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106795504",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106803120",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106805582",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106805588",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106805599",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Syncom Formulations (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106859072",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Syncom Formulations makes and sells pharmaceutical formulations (tablets, capsules, injectables, sprays, ointments, creams and liquids) from one WHO-GMP plant at Pithampur, Madhya Pradesh. It sells in India through a field force of more than 1,000 medical representatives and in more than 15 countries abroad. It reports three segments: pharmaceutical drugs and formulations, trading of commodities, and renting of properties; the segment split sits in a note that was not in the documents supplied. For FY2025-26 standalone net sales were Rs 486.57 crore and foreign exchange earned was Rs 383.75 crore, so exports are the bulk of the business.",
+  "new": [
+   {
+    "name": "Purchase of two commercial floors in Trade Star, Andheri (Mumbai), alongside a new real-estate object clause",
+    "kind": "business_line",
+    "what": "The company bought the entire 3rd floor (November 2025) and the entire 7th floor (May 2026) of Trade Star, Andheri-Kurla Road, Mumbai, from HDFC Bank and called both purchases material. Shareholders had approved adding 'Real Estate Business' to the company's objects in September 2025, and renting of properties is already one of its three segments. The filings do not say whether the floors will be let out, resold or used by the company itself, and they give no rental income.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Real-estate object clause approved at the 37th AGM on 29 September 2025; first purchase disclosed 22 November 2025, second on 4 May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 108.96,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capex is the sum of the two stated payments: Rs 51.70 crore (3rd floor) and Rs 57.26 crore (7th floor). The 7th-floor amount is garbled in the filing text ('P(s. 57,26,00,000/') and is read as Rs 57,26,00,000.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no rent, yield or intended use for the floors, so nothing sizes the revenue. The Rs 108.96 crore paid equals about 21% of the last four quarters' sales of Rs 518 crore, but that is capital deployed, not sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F002",
+      "quote": "In this regard, the company has made a total payment of ₹51,70,00,000 (Rupees Fifty-One Crore and Seventy Lakhs Only) to HDFC Bank Ltd towards the full and final consideration"
+     },
+     {
+      "doc": "F006",
+      "quote": "Further, the company has successfully completed the purchase of the entire 7th Floor, Trade"
+     },
+     {
+      "doc": "R1",
+      "quote": "Syncom has the following three business segments during the year 2025-26."
+     }
+    ],
+    "watch": "About Rs 109 crore of a drug maker's cash has gone into office property with no stated use or return, which may dilute return on capital rather than add to earnings."
+   },
+   {
+    "name": "Nutraceuticals, dietary supplements and wellness products (object clause only)",
+    "kind": "business_line",
+    "what": "At the September 2025 AGM shareholders approved widening the company's objects to cover making and trading nutraceuticals, dietary and health supplements, functional foods, herbal and ayurvedic preparations and wellness products. The documents report no product, launch, capacity or revenue under this clause. It is a permission, not yet a business.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Approved by members at the 37th AGM on 29 September 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no revenue, capacity, target or market size for this line, so there is nothing to size it against sales of Rs 518 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "the company has obtained approval from the members of the company at their 37th Annual General Meeting held on 29th September, 2025 to carry on the business related to manufacturing and trading of nutraceuticals, dietary supplements, health supplements, functional foods, herbal and ayurvedic preparations"
+     }
+    ],
+    "watch": "No step beyond the shareholder approval is reported, so this may never become a selling business."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-04",
+    "kind": "acquisition",
+    "with": "HDFC Bank Ltd (seller)",
+    "what": "Purchase of the entire 7th floor, Trade Star, Andheri-Kurla Road, Andheri (E), Mumbai, through an accepted bid.",
+    "opens": "Adds commercial property after 'Real Estate Business' was added to the company's objects; the intended use is not stated.",
+    "value_cr": 57.26,
+    "doc": "F006",
+    "quote": "Further, the company has successfully completed the purchase of the entire 7th Floor, Trade"
+   },
+   {
+    "date": "2025-11-22",
+    "kind": "acquisition",
+    "with": "HDFC Bank Ltd (seller)",
+    "what": "Purchase of the entire 3rd floor, Trade Star, Andheri-Kurla Road, Andheri (E), Mumbai, through an accepted bid.",
+    "opens": "Adds commercial property after 'Real Estate Business' was added to the company's objects; the intended use is not stated.",
+    "value_cr": 51.7,
+    "doc": "F002",
+    "quote": "company's bid for the acquisition of a commercial property has been accepted by HDFC"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Government price caps on drugs in the National List of Essential Medicines limit revenue and margins on large-volume products.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Pharmaceutical industry continues to face challenges from pricing regulations on drugs brought under the National List of Essential Medicines (NLEM)"
+   },
+   {
+    "condition": "Heavy dependence on China for active ingredients and raw materials, with high energy prices and geopolitical tension, keeps input costs and supply unstable.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Elevated global energy prices, continuing geopolitical tensions and India's continued 70-74% dependence on China for APIs and key raw materials have kept supply chains under pressure"
+   },
+   {
+    "condition": "More and cheaper generic drugs, driven by patent expiries and biosimilars, increase competition.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The industry faces growing threats from the increased availability and affordability of generic drugs, driven by patent expirations, the rise of biosimilars, and India's own strong position as a major exporter of generic drugs."
+   },
+   {
+    "condition": "Growth of online pharmacies in India, which the company sees as a way to reach under-served markets.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The rapidly growing e-pharmacy market in India, aided by CDSCO e-pharmacy rules and rising integration with the Ayushman Bharat Digital Mission, presents a compelling opportunity to enhance accessibility and reach in previously under served markets."
+   },
+   {
+    "condition": "The Indian pharmaceutical market is large and still growing at mid-to-high single digits.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "India's pharmaceutical market is estimated at approximately US$ 60 Billion in calendar year 2026"
+   }
+  ],
+  "summary": "Very little at Syncom is new in the sense of a product or business that could lift sales sharply. No call transcripts or presentations were supplied, and the annual report and the year's filings mention no new product, order win, plant, geography or partnership. The one concrete new step is about Rs 109 crore spent on two office floors in Mumbai bought from HDFC Bank in November 2025 and May 2026, after shareholders added real estate to the company's objects. The documents give no use or rental income for the floors, so their contribution to sales and profit cannot be sized. Shareholders also approved a nutraceuticals and wellness object clause in September 2025, but nothing has been built or sold under it. The core formulations business barely grew over the last four quarters (Rs 518 crore against Rs 516 crore), although the latest quarter was up 16.4% at a 22% operating margin. FY2025-26 standalone profit before tax rose to Rs 100.53 crore from Rs 64.66 crore, on sales up about 5%, with other income rising to Rs 30.97 crore from Rs 17.19 crore. Unproven are whether the property purchases earn a return and whether the recent quarter's growth lasts.",
+  "nothing_new_because": null
+ }
+}

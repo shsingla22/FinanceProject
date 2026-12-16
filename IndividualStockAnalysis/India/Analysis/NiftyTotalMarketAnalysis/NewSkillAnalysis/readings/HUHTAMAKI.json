@@ -1,0 +1,500 @@
+{
+ "symbol": "HUHTAMAKI",
+ "stamp": "441c4ee8a707928e781bdbec700efad0",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:39:29",
+ "usage": {
+  "input": 80618,
+  "output": 6933,
+  "seconds": 63
+ },
+ "cost_usd": 0.922264,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2755.0,
+   "sales_prev_ttm_cr": 2466.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 769.0,
+   "sales_growth_latest_quarter": 0.23039999999999994,
+   "opm_pct": 8.0,
+   "industry": "Packaging",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 1210
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106840091",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106719362",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106627854",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537838",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106835870",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-27",
+    "title": "Investor presentation",
+    "doc_id": "106711445",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Appointment — Appointment of Mr Nitin Mittal as Other of the company w.e.f. November 10, 2025.",
+    "doc_id": "106436881",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Appointment — Appointment of Mr.Thomas Geust as Non- Executive Non-Independent Director of the company w.e.f. November 14, 2025.",
+    "doc_id": "106445257",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Change in Management — change in Management- Mr. Ruturaj Kamthekar being designated as Vice President, Sales & Marketing w.e.f. November 18, 2025.",
+    "doc_id": "106449106",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — copy of Resignation letter - Mr. Jagdish Agarwal, Executive Director & CFO",
+    "doc_id": "106463900",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Resignation — resignation of Saurabh Kothari as Head of Sales, GKA of the company w.e.f. December 24, 2025.",
+    "doc_id": "106476880",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — copy of resignation letter of Mr. Dhananjay Salunkhe, Managing Director",
+    "doc_id": "106498386",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Resignation — Resignation of Mr. Sami Pauni as Non-Executive Non-Independent Director of the company w.e.f. January 24, 2026.",
+    "doc_id": "106505080",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Huhtamaki India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528971",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Press Release for Q4 results\".",
+    "doc_id": "106528981",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106529001",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Action(s) taken or orders passed — Demand Notice dated February 20, 2026 issued by Chief Officer, Town Municipal Council, Jigani for alleged delay in payment of property tax",
+    "doc_id": "106542602",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Appointment — Appointment of Mr Anil Kaul as Chief Financial Officer of the company w.e.f. February 27, 2026.",
+    "doc_id": "106546493",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Appointment — Appointment of Ms Ramya Mohan as Executive Director of the company w.e.f. March 18, 2026.",
+    "doc_id": "106560565",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Appointment — Appointment of Mr Vinit Mahadevan as Executive Director of the company w.e.f. March 18, 2026.",
+    "doc_id": "106560567",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — AGM date",
+    "doc_id": "106560571",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "General Updates — Letter providing weblink for accessing the Annual Report for the Financial Year ended December 31, 2025",
+    "doc_id": "106587084",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting",
+    "doc_id": "106601775",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Change in Management — change of Chief Financial Officer",
+    "doc_id": "106601811",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106601824",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Resignation — Resignation of Mr Himanshu Desai as Head of Operations of the company w.e.f. May 08, 2026.",
+    "doc_id": "106615217",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106615695",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Huhtamaki India Limited has submitted to the Exchange, the unaudited financial results for the period ended March 31, 2026.",
+    "doc_id": "106619407",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release — a press release dated May 12, 2026, titled \"Press Release for Q1 results\".",
+    "doc_id": "106619418",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Resignation — Resignation of Mr Abhijaat Sinha as Company Secretary & Compliance Officer of the company w.e.f. Jun 10, 2026.",
+    "doc_id": "106625196",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106625206",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — Key Managerial Personnel for determining Material Events under Regulation 30 (5) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106631315",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Huhtamaki India Limited has submitted to the Exchange, the unaudited financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106704941",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — a press release dated July 21, 2026, titled \"Press Release for Q2 Results\".",
+    "doc_id": "106704959",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Appointment — Appointment of Ms Akanksha Kandoi as Company Secretary & Compliance Officer of the company w.e.f. August 24, 2026.",
+    "doc_id": "106749699",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Closure of operations — Closure of operations of PS labels factory at Baddi.",
+    "doc_id": "106763642",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Action(s) taken or orders passed — Demand Notice issued by Assistant Engineer, Dadra and Nagar Haveli Planning and Development Authority approving grant of Occupancy Certificate subject to payment of penalty of Rs. 17,54,823/- in respect of part of the factory premises of the Company situated at Silvassa.",
+    "doc_id": "106778690",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Huhtamaki India Limited has submitted to the Exchange, the unaudited financial results for the third quarter and nine months ended September 30, 2026.",
+    "doc_id": "106830082",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Press Release for Q3 results\".",
+    "doc_id": "106830089",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Appointment — Appointment of Mr Leyton Bright as Vice President Operations and Supply Chain of the company w.e.f. November 10, 2026.",
+    "doc_id": "106854374",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Change in Management — Appointment of Mr.Leyton Bright as Vice President Operations and Supply Chain of the company w.e.f .November 10, 2026",
+    "doc_id": "106854378",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Huhtamaki India makes flexible packaging (laminates, pouches, sachets) and pressure-sensitive labels, mainly for FMCG customers in food, beverages, home care and liquids, with some pharma. Customers range from large multinationals to regional Indian brands, and management says about 30% of sales volume is exported to Southeast Asia, Africa, Europe and the Americas, with the US only about 1% of sales. The documents give no segment split of sales. Labels are made at Ambernath and Bangalore after the small, loss-making Baddi labels plant was closed in the September 2026 quarter.",
+  "new": [
+   {
+    "name": "blueloop recyclable mono-material packaging (including the OmniLock Smart PE pouch)",
+    "kind": "product",
+    "what": "blueloop is the company's range of recyclable, mono-material flexible packaging, made on dedicated assets in which it invested heavily. It is not new, but adoption has been slow: blueloop products use under 30% of those assets, and the rest of the capacity makes other products that would otherwise be outsourced. Management says adoption grew in 2026, and a blueloop stand-up pouch for beverage powder won an industry award in October 2026. Management calls sustainability the main tailwind it hopes for, but says it depends on stricter regulation and customers' willingness to pay more.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated; in February 2026 management said it had been talking about blueloop 'for a very long time' and that growth had disappointed over 'the last couple of years'.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 'below 30%' figure is adoption or utilisation of the blueloop assets by blueloop products (25-30% in February 2026), not a share of company sales. No revenue, capex or target is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no blueloop revenue, capacity in value terms or target. The only figure is that blueloop products take up under 30% of the dedicated assets, which cannot be converted into a share of the ₹2,755 crore of trailing sales.",
+    "earnings_effect": "Management says blueloop costs more to make and is priced higher so that margins are similar, and that it is not sacrificing margin on it. Because the assets are over 70% used for other products, management says it is not worried about return on the investment. No separate profit figure is given.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We did have some increase this quarter versus last quarter. I think we are still looking at below 30% adoptation of blueloop material."
+     },
+     {
+      "doc": "T1",
+      "quote": "I just hope that we have more and more adoption of that. We actually made some strides this year. So far, we are seeing growth there."
+     },
+     {
+      "doc": "T4",
+      "quote": "Unfortunately, what's happened over the last couple of years is that the expectation we had in terms of growth has not come through."
+     }
+    ],
+    "watch": "Adoption has lagged expectations for years and management itself says it needs stronger regulatory enforcement and customers willing to pay more, neither of which is in its control."
+   },
+   {
+    "name": "blueLite foil-free high-barrier laminate and premium metallic label",
+    "kind": "product",
+    "what": "blueLite is a two-layer laminate for tomato ketchup sachets that removes the aluminium foil and replaces three or four plastic layers, made for an export customer. Management says it saves the customer significant cost as well as material. The company also made a premium metallic tactile label for a UK customer. Both won IFCA Star awards in October 2026; they are extensions of the existing laminate and label business rather than a new line.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated; the awards were won in the month before the 30 October 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue, volume or customer names are disclosed for these products.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents describe one export customer for the sachet laminate and one UK customer for the label and give no revenue or volume, so there is nothing to size them against total sales.",
+    "earnings_effect": "Not stated for these products specifically. Management says generally that higher-value, more complex products carry better margins and that mix was roughly one-third of 2026 revenue growth.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So instead of three or four barriers -- three or four layers of plastic, we went to duplex structure, and we totally eliminated the aluminum foil. So very good product sustainability wise, but also cost wise, significant saving for the customer."
+     },
+     {
+      "doc": "P1",
+      "quote": "Recognized for a foil-free high barrier laminate for tomato ketchup sachets, helping reduce material complexity while maintaining product protection and operational efficiency."
+     }
+    ],
+    "watch": "These are award-winning single-customer developments with no disclosed sales, so wider adoption is unproven."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-10",
+    "kind": "partnership",
+    "with": "AMPIN Energy C&I Twenty-Five Private Limited (special purpose vehicle for captive solar power)",
+    "what": "The board approved subscribing to 28% of the equity of a solar power SPV so that the company qualifies as a captive user. Generation for the Khopoli plant started in August 2026 and lifted the renewable share of electricity to about 22-23%.",
+    "opens": "Captive solar electricity for the Khopoli plant (management expected it to cover almost 50% of that plant's power); it is a cost and sustainability measure, not a new source of sales.",
+    "value_cr": 2.76,
+    "doc": "F010",
+    "quote": "approved the subscription to 28% of the equity share capital equivalent to Rs. 2,75,50,000/- (Indian Rupees Two Crore Seventy-Five Lakhs and Fifty Thousand) in a Special Purpose Vehicle"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Raw material prices rose sharply and remain volatile because of the Middle East crisis. The company passes them through under its contracts, which inflates revenue, but a sudden rise in September 2026 could not be passed on in the same month and pulled the quarter's margin down from about 10% to about 8%.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So we experienced some of that in September because the raw material cost actually went up significantly and more aggressively in September and more sudden, which we were unable to pass-through in the same month."
+   },
+   {
+    "condition": "During the supply disruption, customers are leaning on large, reliable suppliers. The company's volumes grew about 7% in the September 2026 quarter and 4% in the nine months while customers report flat or falling volumes, which management reads as market share gains.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Although our customers are reporting, like I said, flat let's say, volumes or not so growing volume, but we are growing, which actually shows that we are perhaps gaining market share."
+   },
+   {
+    "condition": "Government rules require a rising percentage of recycled plastic in laminates, which favours the company's recycled-content and mono-material products, but management says enforcement is weak.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So the government actually specifies how much of recycled plastic should be used in our laminate."
+   },
+   {
+    "condition": "Customers built up packaging inventory in the June 2026 quarter for fear of shortages and price rises, which lifted sales then; management said part of this would even out.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "some kind of a tailwind that we are getting because of the inventory buildup at the customers' end due to the Middle East and Asia crisis, some of which is going to sustain and some of which is going to, kind of, even out over the period of time."
+   },
+   {
+    "condition": "Home care packaging demand in India is growing faster than food and beverages, and management says its products are well suited to that category.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Like I said, in India, the home care market is growing faster than the others, for example, food and beverages."
+   }
+  ],
+  "summary": "Very little at Huhtamaki India is new in the sense of a new business; the documents give no figure by which any new product can be sized against the ₹2,755 crore of trailing sales. The two product items are the blueloop recyclable mono-material range, still using under 30% of its dedicated assets after years of slow uptake but growing in 2026, and newly awarded packs such as the foil-free blueLite sachet laminate. The bigger change in 2026 is in conditions and execution rather than products. After several years of flat sales around ₹2,400-2,500 crore, revenue grew about 23% in each of the last two quarters, split roughly equally between raw-material price pass-through, better mix and volume. Nine-month EBITDA margin rose to about 10% from 9.2%, though the September quarter slipped to about 8% because a late cost spike had not yet been passed on. Management also closed the unprofitable Baddi labels plant (a one-time ₹9.6 crore charge) and started captive solar power at Khopoli, both of which are cost measures. Still unproven are whether volume growth holds once customers' inventory build-up unwinds and raw-material prices settle, and whether regulation ever pushes customers to adopt blueloop at scale; management gives no guidance and says it sees no real tailwinds.",
+  "nothing_new_because": null
+ }
+}

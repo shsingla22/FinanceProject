@@ -1,0 +1,406 @@
+{
+ "symbol": "BLEL",
+ "stamp": "6a0c93236b01a5c44a378264717f6c6a",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:45:19",
+ "usage": {
+  "input": 47686,
+  "output": 12688,
+  "seconds": 111
+ },
+ "cost_usd": 0.889008,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 564.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 154.0,
+   "sales_growth_latest_quarter": 0.21259842519685046,
+   "opm_pct": 16.0,
+   "industry": "Iron & Steel Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 1192
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106866338",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-09-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106778779",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-17",
+    "title": "Investor presentation",
+    "doc_id": "106863585",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106753353",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Outcome of Board Meeting — Outcome of the Board of Directors Meeting held today i.e. Monday, September 07, 2026, pursuant to Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106772805",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Appointment — Appointment of M/s REECHA GOEL & ASSOCIATES as Other of the company w.e.f. September 07, 2026.",
+    "doc_id": "106773397",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106774562",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Updates — 'Intimation under Regulation 7 (1) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements Regulations), 2015 ( Listing Regulations ) '.",
+    "doc_id": "106783274",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106791420",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — outcome",
+    "doc_id": "106861077",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Behari Lal Engineering makes metal rolls for steel rolling mills, heavy engineering castings, specialty alloy steel bars and forging ingots from two plants in Mandi Gobindgarh, Punjab, all fed by one scrap-based melt shop. In Q2 FY27 the product mix (excluding job work) was alloy steel products 49.9%, metal rolls 26.6%, engineering castings 20.7%, forging ingots and forged shafts 1.8% and others 1.0%. It serves 1,902 customers, led by automotive (38.8% of revenue), infrastructure (22.6%), industrial equipment (18.6%) and aggregate crusher makers (14.2%); 94.9% of revenue is domestic and 5.1% is exports to 24 countries. It listed in August 2026, raising ₹93 crore of fresh capital, and is essentially debt-free.",
+  "new": [
+   {
+    "name": "Unit 3 foundry for ICDP and HSS rolls (centrifugal casting)",
+    "kind": "capacity",
+    "what": "A third plant is under construction to make centrifugally cast ICDP (indefinite chilled double poured) and high-speed steel rolls, grades the company says India almost entirely imports today. Machinery has been ordered and the shed is being built, but nothing has been produced or sold yet. It matters because the same steel mills that already buy the company's ordinary rolls buy these imported grades, and metal rolls are already about a quarter of sales.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Reported as under construction at the first call in September 2026; start is expected in the next financial year (FY28).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management gave no revenue target; it said \"We will be getting the trial orders very easily\" and expects repeat orders within one or two months of the first trial lots.",
+     "market": "India's roll imports rose from 39k units (FY20) to about 3.49 lakh units (FY26), with foreign rolls priced up to 4x domestic rates; domestic roll demand is seen growing 8%-10% a year to 132–160 KT by FY30 (P1)."
+    },
+    "numbers_note": "Management declined to disclose Unit 3's capex or capacity. The only figure is a company-wide capex target of about ₹80 crore for FY27 (IPO projects, Unit 3 and ground-mounted solar together), of which ₹12.1 crore plus ₹4.1 crore of advances was spent in the first half.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity, capex or revenue figure for Unit 3, so it cannot be sized against trailing sales of ₹564 crore. The only anchors are that existing metal rolls are 26.6% of revenue and that imports of these grades are large.",
+    "earnings_effect": "Management expects higher margins than on existing products, citing imported rolls priced up to 4x domestic rates and the freight importers bear. Until it starts it is an investment phase funded from internal accruals.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Particularly, if you talk about metal rolls, we are coming up with a plant where we will be manufacturing ICDP rolls, which is Indefinite Chilled Double Poured roll."
+     },
+     {
+      "doc": "T1",
+      "quote": "New facility work is going on full swing and we are expecting it to start by next financial year."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we are looking at a considerable increase in our margins with these upcoming products."
+     }
+    ],
+    "watch": "No rolls have been made or trialled, the technology is new to the company, and the timing has softened from the first quarter of next financial year (September call) to \"first-half of next year maybe\" (November call)."
+   },
+   {
+    "name": "Defence and aerospace supply",
+    "kind": "customer_class",
+    "what": "The company is qualifying its steels and castings for defence and aerospace customers, which it calls a new vertical. It has received first orders from government undertakings such as Bharat Dynamics and Nuclear Power Corporation of India, and has a small amount of prototype revenue. Its in-house laboratory won NABL accreditation in the previous quarter, which many government tenders require.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Worked on for the past few years; first orders and prototype revenue were reported in September 2026, and NABL accreditation came in the quarter before the November 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"definitely by next year, we will see a considerable amount in our product mix\"; the CFO declined to give a percentage of revenue.",
+     "market": null
+    },
+    "numbers_note": "No revenue, order value or target share is stated. In Q2 FY27 aerospace and defence sat inside an 'Others' end-user bucket of 5.9% of revenue, together with cement and thermal power.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management refused to give a target share when asked whether it might be 5%. Today it is part of an 'Others' bucket that is 5.9% of revenue in total.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "A small portion of revenue has already started in the prototyping stage, but that is more of the prototyping and getting our approvals in the defense sector."
+     },
+     {
+      "doc": "T1",
+      "quote": "We got a major breakthrough by having our in-house NABL accredited lab."
+     },
+     {
+      "doc": "T1",
+      "quote": "This is not a very, very fast process, but definitely by next year, we will see a considerable amount in our product mix."
+     }
+    ],
+    "watch": "Approval cycles are long and stage-wise, orders come through tenders, and no order value or revenue has been disclosed."
+   },
+   {
+    "name": "Valve steel, tool steel and die steel (specialty alloy grades)",
+    "kind": "product",
+    "what": "Within alloy steel bars, the company recently introduced valve steel, tool steel and die steel, and is deliberately replacing commodity alloy bars sold to forging customers with these grades. Together with rolls and castings they make up its 'high-value products', which rose from 57.8% of revenue in FY26 to 62.9% in Q2 FY27. Management calls this mix shift its single biggest lever on profitability.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Described in September 2026 as \"introduced recently\"; no date is given.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"in the near future, we'll be able to reach to around 70% of high-value products\"",
+     "market": "Valve steel exports from India are shown rising from 0.3 KT in FY22 to about 8 KT in FY25-FY26, while imports fell to 0.2 KT (P1, citing CRISIL)."
+    },
+    "numbers_note": "The specialty grades are not reported separately. The 57.8%, 60.4% and 62.9% figures are for all high-value products (rolls, castings and specialty grades) together.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "High-value products were 62.9% of Q2 revenue while rolls and castings were 47.3% of product revenue, which implies specialty grades of roughly 15%, though the two percentages are on slightly different bases. A 70% high-value target leaves room for these grades to grow further.",
+    "earnings_effect": "Higher margin than standard alloy bars: valve steel is said to carry more than 2.5x the price and tool and die steel about a 2x premium. Management credits the mix shift for holding margins while input costs rose.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Alloy steel products, bars ranging from 6 mm to 230 mm, including valve steel, tool steel, die steel, which we introduced recently."
+     },
+     {
+      "doc": "T1",
+      "quote": "High-value products were 62.9% of the revenue in the second-quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "What we are targeting is that in the near future, we'll be able to reach to around 70% of high-value products."
+     }
+    ],
+    "watch": "Revenue from these grades is never disclosed on its own, so their contribution cannot be separated from rolls and castings."
+   },
+   {
+    "name": "In-house forging line at Unit 2",
+    "kind": "capacity",
+    "what": "The company is installing its own forging press and line at the rolling-mill unit so that its valve, tool and die steels are forged in-house instead of by outside job workers. The presentation describes a +15,000 MTPA forging expansion as underway. It also opens forged rolls and die blocks, which the company could not make itself before.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Named as a growth lever in September 2026 and shown as a project under process in November 2026; no commissioning date is given.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The presentation gives +15,000 MTPA of rolling/forging capacity at Unit 2 against installed capacity of 1,19,690 MTPA; no rupee figure is given for this project alone. About ₹56 crore of IPO money goes into equipment and civil work across both existing plants.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only a tonnage figure (+15,000 MTPA against 1,19,690 MTPA installed) is stated, with no price or revenue for forged products. Forging ingots and forged shafts were only 1.8% of Q2 product revenue.",
+    "earnings_effect": "Management says it lowers cost by ending job-work outsourcing and lets the company scale its highest-margin grades; no figure is given.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Third, forging: a forging line, so our valve, die steel, tool steel is forged. That lowers the cost and lets us scale the highest margin grades we make."
+     },
+     {
+      "doc": "P1",
+      "quote": "eliminates job-work outsourcing and unlocks forged rolls & die blocks."
+     },
+     {
+      "doc": "P1",
+      "quote": "forging expansion underway at Unit 2."
+     }
+    ],
+    "watch": "No commissioning date, cost or revenue expectation is stated, and the November call did not discuss it."
+   },
+   {
+    "name": "Heavy castings for thermal power plants",
+    "kind": "customer_class",
+    "what": "Thermal power has emerged as a separately reported end market for the company's heavy castings. It recently poured a 22 to 23 tonne single-piece casting for a thermal power customer, having raised its single-piece limit from 20 to 25 tonnes. Management says customers have shown order visibility to 2035.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Reported as a separate end-user category for the first time in Q1 FY27 (quarter to June 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "Q1 FY27",
+     "share_of_sales_pct": 10.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management says India is going to double its thermal power capacity; no figure is given."
+    },
+    "numbers_note": "The 10.5% share is for Q1 FY27. In Q2 FY27 thermal power was not shown separately and sat inside 'Others' at 5.9% of revenue along with aerospace, defence and cement, so its share fell sharply quarter on quarter.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "It was 10.5% of Q1 FY27 revenue but part of a 5.9% 'Others' bucket in Q2 FY27. The stated visibility to 2035 supports a continuing but lumpy contribution in that range.",
+    "earnings_effect": "Management counts thermal power among its high-value, higher-earning end markets; no margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "aggregate crusher was 13.5%, and thermal power, which now reported separately, was 10.5%."
+     },
+     {
+      "doc": "T2",
+      "quote": "Our customers have shown us visibility till 2035 for their orders of the thermal power sector, and we are very, very confident about the products that we're making."
+     }
+    ],
+    "watch": "The share swung from 10.5% in Q1 to under 5.9% in Q2 with no explanation, so revenue from this market looks lumpy."
+   },
+   {
+    "name": "Captive solar expansion (rooftop and ground-mounted)",
+    "kind": "capacity",
+    "what": "The company is adding rooftop solar at its plants by the end of FY27 and a ground-mounted plant in the first half of FY28, using net metering in Punjab. The presentation shows an addition of 3.0 MWp, taking the total to 3.86 MWp. It is a cost project and adds no sales.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Rooftop solar has existed since 2017; the expansion was set out in the September and November 2026 calls.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"by the end-of-the next financial year, we think that the savings will come\"",
+     "market": null
+    },
+    "numbers_note": "The capex is not cleanly stated; the September call mentions about ₹7 crore of IPO money for rooftop solar together with a small debt repayment, and the ground-mounted plant is funded from internal accruals.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This reduces cost and generates no revenue. Power is stated at almost 7% of total expenditure, which is the base the saving works on.",
+    "earnings_effect": "Lower power cost should lift EBITDA and profit margins; the size of the saving is not quantified.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So basically, power is one of our major raw materials, and it accounts for almost 7% of our total expenditure."
+     },
+     {
+      "doc": "T1",
+      "quote": "So basically, by the end-of-the next financial year, we think that the savings will come."
+     }
+    ],
+    "watch": "The saving is unquantified and will not show until the end of FY28 on management's own timing."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "First orders from government undertakings, and from private companies supplying defence customers, for defence-related products; no value was disclosed.",
+    "customer": "Bharat Dynamics Limited and Nuclear Power Corporation of India",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "In that line, we have been working from past few years, and now we are lucky enough to start getting orders from major government PSUs like Bharat Dynamics Limited, Nuclear Power Corporation of India."
+   },
+   {
+    "date": null,
+    "what": "A single-piece casting of about 22 to 23 tonnes made for a thermal power customer; no value was disclosed.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "Recently, we made approximately 22 tons to 23 tons of single-piece casting for one of our very prestigious thermal power sector customer in our casting."
+   }
+  ],
+  "order_book": {
+   "value_cr": 179.4,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "Our order book at the end of September was INR179.4 crores."
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "India imports most of its ICDP and high-speed steel rolls, imports have risen sharply since FY20, and imported rolls cost up to four times domestic ones, which leaves room for a domestic supplier.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "India's roll imports rose from 39k units (FY20) to ~3.49 lakh units (FY26), with foreign rolls priced up to 4x domestic rates."
+   },
+   {
+    "condition": "Indian steel capacity is expanding, which raises demand for mill rolls, a consumable replaced every few weeks.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "As India is moving from 150 million tons to 300 million tons by 2030, the maximum demand of rolls that is going to come is from this sector."
+   },
+   {
+    "condition": "Scrap, alloy, fuel and power costs rose during Q2 FY27 while selling prices reset with a lag of two to three months, pulling the EBITDA margin down to 17.9% from 19.6% in Q1.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Raw material prices and fuel and power cost, which has been largely range-bound in the first-quarter firmed up as this quarter progressed."
+   },
+   {
+    "condition": "Government policy is pushing defence purchases towards local industry, which supports the company's new defence effort.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "You must have heard in the news yesterday also, there was a big statement from the Defense Minister regarding the huge investment that is going into the defense, and 98% purchase has to be done from the local industries in India."
+   },
+   {
+    "condition": "Thermal power capacity additions are creating long-dated demand for heavy castings.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Our customers have shown us visibility till 2035 for their orders of the thermal power sector, and we are very, very confident about the products that we're making."
+   }
+  ],
+  "summary": "The main new thing is Unit 3, a foundry under construction to make centrifugally cast ICDP and high-speed steel rolls that India largely imports; it has no production or sales yet and is expected to start in FY28. Its size cannot be judged because management has not disclosed its capacity or cost, though existing rolls are already about 27% of sales and management expects better margins on the new grades. The second is defence and aerospace, where the company has first orders from Bharat Dynamics and Nuclear Power Corporation of India, a newly NABL-accredited lab and only prototype revenue. What is already visible in the numbers is a mix shift: recently introduced valve, tool and die steels, with rolls and castings, lifted high-value products from 57.8% of revenue in FY26 to 62.9% in Q2 FY27, against a target of about 70%. That shift is why Q2 profit after tax grew 27.7% on revenue growth of 21.7%, even as input costs rose and the margin slipped from Q1. An in-house forging line and more captive solar are cost and capability projects still being built, and thermal power castings appeared as a 10.5% end market in Q1 but fell back into a 5.9% 'Others' bucket in Q2. Still unproven are whether the new rolls pass customer trials, when Unit 3 actually starts (the timing has slipped slightly between the two calls), and how much defence revenue materialises; the company gives no revenue guidance, and the ₹179.4 crore order book covers only three to four months.",
+  "nothing_new_because": null
+ }
+}

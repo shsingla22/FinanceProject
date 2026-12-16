@@ -1,0 +1,24 @@
+--- CIM_1203_WebXMLFile_20261211_181351743_2.xml (the exchange's structured disclosure) ---
+NSESymbol: GREAVESCOT ; Name Of The Company: GREAVES COTTON LIMITED ; Scrip Code: 501455 ; MSEISymbol: NOTLISTED ; ISIN: INE224A01026 ; Whether Disclosure Filed For Listed Entity: true ; Relationship With The Listed Entity: Listed Entity (self) ; Whether Event Or Information Is An Outcome Of Board Meeting: false ; Date Of Occurrence Of Event Or Information: 2026-12-11 ; Time Of Occurrence Of Event Or Information: 18:00:00 ; Number Of Persons Or Entities For Whom Change Is Being Reported: 1 ; Date Of Report: 2026-12-11 ; Type Of Change: Cessation ; Category Of Cessation: Resignation ; Category For Change: Senior Management Personnel ; Designation Of Designated Person: Chief Strategy and AI Officer ; Salutation Of Designated Person: Mr. ; Name Of Designated Person: Santosh Singh ; Effective Date Of Reason Of Change: 2026-12-11 ; Salutation: Mr. ; Name Of The Person: Santosh Singh ; Designation Of Person: Chief Strategy and AI Officer ; Date On Which The Resignation Letter Was Received: 2026-12-07 ; Effective Date Of Resignation: 2026-12-11 ; Reason Of Resignation In Brief: To take up a new role with another organisation
+
+--- 1038413_Santosh_Singh_Resignation_Letter_1.pdf ---
+7th December 2026
+
+To,
+Parag Satpute
+Managing Director & Group CEO
+Greaves Cotton Limited
+Subject: Resignation from my positions at Greaves Cotton Limited and Greaves
+Technologies
+Dear Parag,
+Reference our discussion, I have decided to move on from my roles within the
+Greaves Group and take up a new role with another organisation. Please treat
+this letter as my formal resignation from the position of Chief Strategy & AI
+Officer at Greaves Cotton Limited and from my directorship at Greaves
+Technologies. I request that my last working day with Greaves Cotton Limited be
+11 December 2026.
+I am grateful for the opportunity to contribute to the Group's work across
+Strategy, AI and Greaves Technologies. I wish Greaves Cotton and its teams
+continued success.
+
+

@@ -1,0 +1,37 @@
+IDAL/2026-27/SE/123
+
+December 8, 2026
+
+National Stock Exchange of India Ltd.
+
+Scrip Symbol - INTELLECT
+
+BSE Ltd.
+
+Scrip Code
+
+- 538835
+
+Dear Sir/Madam,
+Sub: Cybersecurity Update: Unauthorized Access to Internal IT Assets
+This is to inform you that the Company has become aware of a cyber incident that has affected a
+few of our Internal IT Assets.
+We isolated the affected Internal IT Assets and blocked the unauthorized access.
+It has not impacted our cloud services or any critical data. Further detailed investigation is underway
+in consultation with experts to assess the root cause and take remedial action as and if necessary.
+This intimation will be made available on the Company's website, www.intellectdesign.com.
+Kindly take the above on record.
+Yours Truly,
+For Intellect Design Arena Limited
+Digitally signed by
+
+PRAKASH
+PRAKASH BHARADWAJ
+2026.12.08
+BHARADWAJ Date:
+12:40:23 +05'30'
+Prakash Bharadwaj
+Company Secretary and Compliance Officer
+ACS-37214
+
+

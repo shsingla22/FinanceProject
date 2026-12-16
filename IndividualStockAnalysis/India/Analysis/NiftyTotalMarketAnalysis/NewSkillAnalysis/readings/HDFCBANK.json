@@ -1,0 +1,889 @@
+{
+ "symbol": "HDFCBANK",
+ "stamp": "b79ace6d4877235cc2fdc31cceb29444",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:18:59",
+ "usage": {
+  "input": 114025,
+  "output": 9167,
+  "seconds": 85
+ },
+ "cost_usd": 1.27888,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 359956.0,
+   "sales_prev_ttm_cr": 346185.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 95132.0,
+   "sales_growth_latest_quarter": 0.09354668138032518,
+   "opm_pct": -6.0,
+   "industry": "Private Sector Bank",
+   "broad_industry": "Banks",
+   "market_value_rank": 2
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106827180",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106709751",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106599476",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-03-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106561752",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-01-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106506286",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-17",
+    "title": "Investor presentation",
+    "doc_id": "106821121",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-18",
+    "title": "Investor presentation",
+    "doc_id": "106702560",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "News Verification — The Exchange has sought clarification from HDFC Bank Limited with respect to recent news item captioned RBI imposes monetary penalty on HDFC Bank for lapses in KYC, interest rate and outsourcing compliance. The response from the Company is awaited.",
+    "doc_id": "106456999",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Appointment — Appointment of Mr Vibhash Naik as Chief Human Resource Officer of the Bank w.e.f. February 01, 2026.",
+    "doc_id": "106457053",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "News Verification — The Exchange has sought clarification from HDFC Bank Limited with respect to recent news item captioned RBI imposes monetary penalty on HDFC Bank for lapses in KYC, interest rate and outsourcing compliance. The response from the Company is attached.",
+    "doc_id": "106457120",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )",
+    "doc_id": "106457122",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — ESG Ratings",
+    "doc_id": "106464224",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106466617",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106468837",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — 'Intimation under SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106487071",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Outcome of Board Meeting — HDFC Bank Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106499882",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Retirement — Retirement",
+    "doc_id": "106499902",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Press Release — a press release dated January 17, 2026, titled FINANCIAL RESULTS (INDIAN GAAP) FOR THE QUARTER AND NINE MONTHS ENDED DECEMBER 31, 2025 .",
+    "doc_id": "106499909",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "General Updates — intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Approval from the Reserve Bank of India for re-appointment of Mr. Kaizad Bharucha as the Deputy Managing Director of HDFC Bank Limited",
+    "doc_id": "106502641",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — 'Allotment of 12,19,698 equity shares under ESOP/RSU'.",
+    "doc_id": "106512754",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Outcome of the Board Meeting held on February 3, 2026",
+    "doc_id": "106517910",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Updates — Intimation under Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106530888",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106541096",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Updates — 'Allotment of 16,30,554 equity shares under ESOP/RSU'.",
+    "doc_id": "106558336",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Resignation — Resignation of Mr Atanu Chakraborty as Chairman of the company w.e.f. March 18, 2026.",
+    "doc_id": "106560747",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106560977",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106561414",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "News Verification — The Exchange has sought clarification from HDFC Bank Limited with respect to recent news item captioned HDFC Bank shares in focus after report of lender firing three senior executives. The response from the Company is awaited.",
+    "doc_id": "106564035",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "News Verification — The Exchange has sought clarification from HDFC Bank Limited with respect to recent news item captioned HDFC Bank shares in focus after report of lender firing three senior executives. The response from the Company is attached.",
+    "doc_id": "106564655",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — 'Appointment of external law firms '.",
+    "doc_id": "106564765",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106569656",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — 'Intimation of ESG rating pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106578630",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "Updates — 'Intimation under SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106579500",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Updates — 'Investment in the equity shares of HDFC Life Insurance Company Limited'.",
+    "doc_id": "106591667",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Outcome of Board Meeting — HDFC Bank Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106593451",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 18, 2026.",
+    "doc_id": "106593462",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Retirement — Retirement of Mr. Bhavesh Zaveri",
+    "doc_id": "106593607",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — Receipt of approval from the Reserve Bank of India to HDFC Bank Limited for making investment in ICICI Bank Limited and Kotak Mahindra Bank Limited",
+    "doc_id": "106611949",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "News Verification — The Exchange has sought clarification from HDFC Bank Limited with respect to recent news item captioned HDFC Bank shares fall 2.5% after report on internal probe into Rs 45 crore interest payments. The response from the Company is awaited.",
+    "doc_id": "106644173",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "News Verification — The Exchange has sought clarification from HDFC Bank Limited with respect to recent news item captioned HDFC Bank shares fall 2.5% after report on internal probe into Rs 45 crore interest payments. The response from the Company is attached.",
+    "doc_id": "106646184",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106664942",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Updates — 'Updates: (a) Receipt of approval from the Reserve Bank of India for extension of tenure of Mr. Keki Mistry as an interim Part-time Chairman of the Bank; and (b) Outcome of the Board Meeting of HDFC Bank Limited held on June 18, 2026'.",
+    "doc_id": "106666835",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Updates — 'Conclusion of Previously Announced Legal Review'.",
+    "doc_id": "106678068",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Appointment — Appointment of Mr. Rajiv Kumar as a Part-time Chairman and Additional (Independent) Director of HDFC Bank Limited w.e.f. Jun 30, 2026.",
+    "doc_id": "106680236",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Appointment — Appointment of Mr Puneet Sharma as Chief Financial Officer (Designate) w.e.f. September 01, 2026.",
+    "doc_id": "106680338",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Appointment — Appointment of Mr Jigar Shah as General Counsel (Designate) w.e.f. August 20, 2026.",
+    "doc_id": "106680339",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Updates — 'Intimation under SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106686539",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Appointment — receipt of approval from the Reserve Bank of India for appointment of Mr. Rajiv Kumar as Part-time Chairman of the Bank",
+    "doc_id": "106698807",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Outcome of Board Meeting — HDFC Bank Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106702522",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Exercise of call option on US$ 1,000,000,000 3.7% Additional Tier 1 Notes issued by HDFC Bank Limited",
+    "doc_id": "106710326",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Updates — conclusion of internal review pertaining to Maharashtra State Road Development Corporation arrangement",
+    "doc_id": "106711895",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Intimation under Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )'.",
+    "doc_id": "106750293",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106751730",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106754927",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "General Updates — Disclosure under Regulation 30 and other applicable regulations of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106761495",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "General Updates — Disclosure under Regulation 30 and other applicable regulations of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106761665",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106764194",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106765144",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-06",
+    "title": "Updates — 'Grant of stock options under Employees Stock Option Scheme 2024 and Grant of Restricted Stock Units under Employees Stock Incentive Master Scheme 2022'.",
+    "doc_id": "106772150",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106779545",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-12",
+    "title": "Disclosure of material issue — HDFC Bank Limited has informed regarding Disclosure of material information",
+    "doc_id": "106779727",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — Newspaper publication regarding special window for transfer and dematerialization of physical shares of HDFC Bank Limited.",
+    "doc_id": "106799738",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106803288",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106803805",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106805308",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-04",
+    "title": "General Updates — intimation under SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106806485",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106810912",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Outcome of Board Meeting — HDFC Bank Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106821066",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "General Updates — disclosure under Regulation 30 and other applicable regulations of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106821168",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "General Updates — disclosure under Regulation 30 and other applicable regulations of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Change in Managing Director and Chief Executive Officer of the Bank",
+    "doc_id": "106829496",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106838688",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106850382",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — Approval from the Reserve Bank of India for re-appointment of Mr. V. Srinivasa Rangan asthe Whole-time Director (designated as Executive Director) of HDFC Bank Limited",
+    "doc_id": "106857049",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106858944",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Updates — 'Grant of stock options under Employee Stock Option Scheme (ESOS Plan H-2024) and Grant of Restricted Stock Units under Employees Stock Incentive Master Scheme 2022'.",
+    "doc_id": "106863688",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106870715",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106874671",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106880793",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "General Updates — Grant Of Stock Options And Restricted Stock Units Under ESOP/RSU Scheme",
+    "doc_id": "106886652",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106886667",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106887661",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "HDFC Bank is a large Indian private sector bank that takes deposits and lends to retail, MSME and corporate customers, and owns insurance, asset management and securities subsidiaries. Management says it has about 100 million customers and about 9,700 branches, a retail loan mix of 52% (July 2026 call), and that about 80% of deposits come through branches. It describes itself as the leader in vehicle loans, MSME lending, cash management and credit cards, and among the top two in mortgages. Gross advances were about ₹32,195 billion at 30 September 2026, up about 16.3% on the year.",
+  "new": [
+   {
+    "name": "Special FCNR(B) swap-window deposits",
+    "kind": "product",
+    "what": "The RBI opened a special FCNR(B) swap window in 2026 that lets banks raise foreign-currency deposits from non-residents. HDFC Bank spent June 2026 on documentation and raised the money in the September 2026 quarter, which added about 4 percentage points to its 18.8% deposit growth. It matters because it funded faster loan growth, but it is costlier time-deposit money and stopped the cost of funds from falling.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Policy window announced by mid-2026; the bank completed documentation in June 2026 and flows came in the July-September 2026 quarter.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management says the window generated record inflows of about $133 billion for the system."
+    },
+    "numbers_note": "The bank does not state the rupee amount it raised. It states only a 4 percentage point lift to deposit growth, and quarterly deposit growth of Rs 1,57,000 crore, of which almost 1.3 trillion was time deposits. The $133 billion is the system figure, about ₹11.3 lakh crore at 85 per US$ (rate assumed).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These are deposits, which are funding and not income, and the documents give no revenue or spread earned on them. The only sizing is the 4 percentage point lift to deposit growth.",
+    "earnings_effect": "Negative for margin in the near term. The cost of funds stayed flat at about 4.4% instead of falling because of the FCNR mix, and the CFO calls the full-quarter FCNR impact a headwind in the December quarter. Against that, the deposits funded loan growth of Rs 1,58,000 crore in the quarter.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Deposits increased 18.8% year-on-year on a reported basis, including a 4 percentage point lift from special FCNR (B) window."
+     },
+     {
+      "doc": "T1",
+      "quote": "It didn't because of the mix of the FCNR deposits that came in."
+     },
+     {
+      "doc": "T1",
+      "quote": "The full-quarter impact of the FCNR will be a headwind that will offset."
+     }
+    ],
+    "watch": "This is a one-time, policy-driven inflow of costlier wholesale-type deposits; the liquidity coverage ratio still fell to about 113% and the deposits will mature."
+   },
+   {
+    "name": "ECLGS 5.0 guaranteed MSME lending",
+    "kind": "product",
+    "what": "ECLGS 5.0 is a credit guarantee scheme for MSMEs launched in 2026. HDFC Bank disbursed close to INR 14,000 crore under it by 30 June 2026 and Rs 41,000 crore by 26 August 2026, which management says was the highest of any bank. It lifted MSME and mid-market loan growth to 23.5% from 17% to 18%.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Scheme launched in the April-June 2026 quarter; it reached its targeted level by 26 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 23.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Disbursals of Rs 41,000 crore are loans, not revenue. The 23.5% is year-on-year growth of the MSME and mid-market loan book at September 2026, not of the scheme alone. Management also cites 28% growth in business banking.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Rs 41,000 crore of disbursals is about 1.3% of period-end gross advances of about ₹32,195 billion (₹32.2 lakh crore), so the interest earned on it is a similarly small share of income. The scheme has already reached its targeted level, so it will not keep adding at this pace.",
+    "earnings_effect": "Not stated for the scheme itself. Management says more retail and MSME loans in the mix should help margins over time.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our ECLGS disbursals of Rs 41,000 crores were highest across all banks as of August 26, when the scheme achieved targeted levels."
+     },
+     {
+      "doc": "T2",
+      "quote": "we have already as of 30th of June had a disbursement in that scheme of close to INR14,000 crores under the ECLGS scheme."
+     },
+     {
+      "doc": "T1",
+      "quote": "September'26 EOP loan growth has grown 23.5% year-on-year compared to 17% to 18% year-on-year growth levels seen in the last few quarters."
+     }
+    ],
+    "watch": "The scheme has hit its target, so the boost to MSME growth is one-off and the growth rate may fall back once it is in the base."
+   },
+   {
+    "name": "In-house AI platform and digital security products",
+    "kind": "technology",
+    "what": "The bank has built an in-house unified AI platform to deploy AI agents across its operations, on top of new net-banking and mobile-banking platforms. In April 2026 it had 5 AI use cases in production and 14 in development. In the September 2026 quarter it launched Edge Security, Kavach, Secure Lock, AI conversational banking and an AI collections bot. Management presents this as a cost and productivity lever, not as a revenue line.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "New net-banking and mobile platforms launched in FY26; AI use cases in production by April 2026; customer-facing AI and security features introduced in the July-September 2026 quarter.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management says it will be a key driver to enhance return on assets over the next 1, 2, 3 years.",
+     "market": null
+    },
+    "numbers_note": "Management says total technology investments are around $1 billion (about ₹8,500 crore at 85 per US$, rate assumed); the documents do not split out the AI platform. No revenue is attributed to it.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue for the AI platform or the security products; the stated benefit is efficiency and return on assets, not sales.",
+    "earnings_effect": "Management expects lower turnaround times, back-office capacity moved to the front line, a flat staff count for some years, and a better cost-to-income ratio and return on assets. Turnaround times on product delivery are stated to be down 10% to 15%, and service delivery times down 30% in the quarter.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We already have 5 use cases in production and 14 more in development, improving turnaround times, first-time right outcomes, and freeing mid-office and back-office capacity for customer-facing roles."
+     },
+     {
+      "doc": "T1",
+      "quote": "In the area of digital safety for customers, we've introduced Edge Security."
+     },
+     {
+      "doc": "T3",
+      "quote": "The above leadership position will enable us to harness efficiencies across the organization and will be a key driver to enhance return on asset over the next 1, 2, 3 years."
+     }
+    ],
+    "watch": "The efficiency gains are management's expectation, with no rupee figure, and the new MD and CEO has not yet set out his own priorities."
+   },
+   {
+    "name": "Gold loans and dukandar (small shopkeeper) micro loans",
+    "kind": "product",
+    "what": "The bank launched a gold loan business in about FY26 and has started micro loans to shopkeepers, which it calls dukandar lending. Management says both are growing well and adding to retail loan growth, but they remain a small part of the retail book.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Gold loans were described in April 2026 as launched over the last year; dukandar lending was described in July 2026 as started.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no book size, disbursal or revenue figure for gold loans or dukandar lending.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says only that gold loans are a smaller part of the retail basket and growing very well; there is no figure to size them against sales of ₹359,956 crore.",
+    "earnings_effect": "Not stated for these products. Management says in general that some consumer products carry a higher yield and that it will take a calibrated approach to a larger share in them.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We also see ourselves doing well in a product that we have launched over the last year and has come up very well, has been our gold loan business."
+     },
+     {
+      "doc": "T2",
+      "quote": "Yes, right now it's a little more smaller part of the whole retail basket, but growing very well."
+     },
+     {
+      "doc": "T2",
+      "quote": "We've also got other micro loans that we've started in terms of our dukandar lending, which is bringing up the core retail."
+     }
+    ],
+    "watch": "With no disclosed size, these may stay too small to matter against a loan book of about ₹32 lakh crore."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "The interest rate cycle has turned up. Management cites a 25 basis point rate change in October 2026, which reprices the roughly 70% of loans that are floating rate; it says margins are at the bottom and will rise from the December quarter.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the 25 basis points change that has happened in October should largely be factored in by December."
+   },
+   {
+    "condition": "The RBI's special FCNR(B) swap window brought large foreign-currency deposit inflows into the banking system, giving banks funding for loan growth at a higher cost than savings and current accounts.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "RBI's proactive response through measures like the special FCNR (B) swap window generated record inflows, about $133 billion and helped stabilize the currency."
+   },
+   {
+    "condition": "Households are shifting savings away from low-cost bank current and savings accounts, so banks rely more on costlier time and wholesale deposits. The bank's CASA ratio is about 34% (as an analyst put it) against about 38% at the merger.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "the incremental accretion to low-cost current and savings accounts in the system is becoming smaller and smaller due to the fact that there is a structural shift that is happening in the household savings"
+   },
+   {
+    "condition": "Draft insurance rules would cut the commissions banks earn for selling insurance. The CFO calls the impact, in the draft's current form, pretty strong; comments were due in November 2026.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But one thing, yes, indeed, the cut down in the commission rates is quite high."
+   },
+   {
+    "condition": "Expected credit loss provisioning starts on 1 April 2027, with minimum provision floors on standard loans. Management says existing provisions are adequate for the transition and the ongoing effect is small.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "So because of the floor there will be enhancement, but then the way we look today and look forward from here, it would be some impact but nothing material in terms of the impact."
+   }
+  ],
+  "summary": "Little at HDFC Bank is new in the sense of a new business; what is new is mostly policy-driven or internal. The two things visibly in the numbers are the special FCNR(B) deposit window, which added about 4 percentage points to 18.8% deposit growth, and the ECLGS 5.0 guarantee scheme, under which the bank disbursed Rs 41,000 crore and lifted MSME and mid-market loan growth to 23.5%. Both are one-off: ECLGS is about 1.3% of the loan book and has reached its target, and the FCNR money kept the cost of funds flat at about 4.4% instead of letting it fall. Gold loans and shopkeeper micro loans are new products with no disclosed size. The in-house AI platform and new security features are aimed at cost and productivity, with no revenue attached. The larger swing factor for earnings is the turn in the rate cycle, which management says puts margins at the bottom and rising from the December quarter. Still unproven are whether core retail deposits can fund growth as CASA weakens, how hard the draft insurance commission cuts will hit fees, and what the new MD and CEO will change, since he has not yet presented his strategy.",
+  "nothing_new_because": null
+ }
+}

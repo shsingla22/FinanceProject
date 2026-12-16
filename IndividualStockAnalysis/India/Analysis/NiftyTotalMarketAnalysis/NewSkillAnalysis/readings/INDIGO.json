@@ -1,0 +1,1288 @@
+{
+ "symbol": "INDIGO",
+ "stamp": "d9455cf05095ddfe3733ad50f7f2b9c5",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:33:18",
+ "usage": {
+  "input": 125845,
+  "output": 16560,
+  "seconds": 149
+ },
+ "cost_usd": 1.66916,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 93858.0,
+   "sales_prev_ttm_cr": 83314.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 23364.0,
+   "sales_growth_latest_quarter": 0.2591754244139046,
+   "opm_pct": 8.0,
+   "industry": "Airline",
+   "broad_industry": "Transport Services",
+   "market_value_rank": 47
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106844936",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106715252",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106654810",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106510228",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106434849",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106834416",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-23",
+    "title": "Investor presentation",
+    "doc_id": "106708053",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106448690",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "General Updates — Investment in WOS",
+    "doc_id": "106451593",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Press Release — a press release dated November 21, 2025, titled \"IndiGo allocates USD 820 million towards purchase of aviation assets\".",
+    "doc_id": "106451594",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106458791",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106460382",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — allotment of ESOPs",
+    "doc_id": "106460771",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "News Verification — The Exchange has sought clarification from InterGlobe Aviation Limited with respect to recent news item captioned IndiGo shares fall 3% as DGCA launches probe into airline's massive flight cancellations. The response from the Company is awaited.",
+    "doc_id": "106460832",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "News Verification — The Exchange has sought clarification from InterGlobe Aviation Limited with respect to recent news item captioned IndiGo shares fall 3% as DGCA launches probe into airline's massive flight cancellations. The response from the Company is attached.",
+    "doc_id": "106460951",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "News Verification — The Exchange has sought clarification from InterGlobe Aviation Limited with respect to recent news item captioned IndiGo to cut flights from December 8; targets full restoration by February 2026. The response from the Company is awaited.",
+    "doc_id": "106461745",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "News Verification — The Exchange has sought clarification from InterGlobe Aviation Limited with respect to recent news item captioned IndiGo to cut flights from December 8; targets full restoration by February 2026. The response from the Company is attached.",
+    "doc_id": "106462200",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106462554",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106462678",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106462702",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106462712",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "News Verification — The Exchange has sought clarification from InterGlobe Aviation Limited with respect to recent news item captioned DGCA extends deadline for IndiGo CEO Pieter Elber s reply to show-cause notice; warns of action upon failure. The response from the Company is awaited.",
+    "doc_id": "106463164",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Press Release — a press release dated December 08, 2025, titled \"IndiGo set to operate over 1800 flights today, reconnecting its entire network\".",
+    "doc_id": "106463417",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "News Verification — The Exchange has sought clarification from InterGlobe Aviation Limited with respect to recent news item captioned DGCA extends deadline for IndiGo CEO Pieter Elber s reply to show-cause notice; warns of action upon failure. The response from the Company is attached.",
+    "doc_id": "106463493",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106464161",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106464268",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "News Verification — The Exchange has sought clarification from InterGlobe Aviation Limited with respect to recent news item captioned Government cuts 5% of IndiGo flights and reassigns them to other airlines. The response from the Company is awaited.",
+    "doc_id": "106464376",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106464493",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "News Verification — The Exchange has sought clarification from InterGlobe Aviation Limited with respect to recent news item captioned Government cuts 5% of IndiGo flights and reassigns them to other airlines. The response from the Company is attached.",
+    "doc_id": "106464865",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "News Verification — The Exchange has sought clarification from InterGlobe Aviation Limited with respect to recent news item captioned IndiGo Meltdown: India's aviation watchdog summons CEO Pieter Elbers, senior officials on Dec 11. The response from the Company is awaited.",
+    "doc_id": "106465202",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Press Release — a press release dated December 10, 2025, titled \"IndiGo updates guidance for Q3 FY 2025-26\".",
+    "doc_id": "106465456",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "News Verification — The Exchange has sought clarification from InterGlobe Aviation Limited with respect to recent news item captioned IndiGo Meltdown: India's aviation watchdog summons CEO Pieter Elbers, senior officials on Dec 11. The response from the Company is attached.",
+    "doc_id": "106465925",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106465940",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106466031",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106466086",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "News Verification — The Exchange has sought clarification from InterGlobe Aviation Limited with respect to recent news item captioned SEBI examining whether IndiGo s parent failed in disclosures; board s role also under scrutiny. The response from the Company is awaited.",
+    "doc_id": "106466140",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106466275",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106466335",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106466824",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "News Verification — The Exchange has sought clarification from InterGlobe Aviation Limited with respect to recent news item captioned SEBI examining whether IndiGo s parent failed in disclosures; board s role also under scrutiny. The response from the Company is attached.",
+    "doc_id": "106466977",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106467078",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106467195",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106467538",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2025-12-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106467738",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106468246",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106471398",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106476945",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106477308",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106482720",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106482986",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106484146",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — 'Allotment of ESOPs'.",
+    "doc_id": "106487282",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106490548",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106492949",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106500184",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-01-18",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106500287",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — InterGlobe Aviation Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106504868",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \"Unaudited Results\".",
+    "doc_id": "106504872",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Appointment — Appointment of Firm as Other of the company w.e.f. April 01, 2026.",
+    "doc_id": "106504882",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "News Verification — The Exchange has sought clarification from InterGlobe Aviation Limited with respect to recent news item captioned Did IndiGo create an artificial shortage of seats? CCI orders probe after December flight chaos. The response from the Company is awaited.",
+    "doc_id": "106520914",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106521385",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106521427",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "News Verification — The Exchange has sought clarification from InterGlobe Aviation Limited with respect to recent news item captioned Did IndiGo create an artificial shortage of seats? CCI orders probe after December flight chaos. The response from the Company is attached.",
+    "doc_id": "106521683",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — allotment of ESOPs",
+    "doc_id": "106522980",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106533813",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106549278",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "General Updates — allotment of ESOPs",
+    "doc_id": "106550179",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 10, 2026.",
+    "doc_id": "106553989",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Press Release — a press release dated March 10, 2026, titled \"Organisational Announcement\".",
+    "doc_id": "106554108",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Press Release — a press release dated March 13, 2026, titled \"IndiGo Introduces 'Fuel Charge' from 14 March 2026\".",
+    "doc_id": "106557210",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Press Release — a press release dated March 14, 2026, titled \"Update on IndiGo's Middle East Operations\".",
+    "doc_id": "106557641",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106560607",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 23, 2026.",
+    "doc_id": "106564405",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Press Release — a press release dated March 23, 2026, titled \"IndiGo appoints Chief Strategy Officer\".",
+    "doc_id": "106564413",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106570300",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 31, 2026.",
+    "doc_id": "106575705",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Press Release — a press release dated March 31, 2026, titled \"Press Release regarding appointment of CEO\".",
+    "doc_id": "106575732",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — a press release dated April 01, 2026, titled \"Rising ATF (Air Turbine Fuel) Costs Force IndiGo to Revise Fuel Charges \".",
+    "doc_id": "106577621",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "General Updates — allotment of ESOPs",
+    "doc_id": "106583175",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106598392",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106608075",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106609274",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — InterGlobe Aviation Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106647197",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Press Release — a press release dated May 29, 2026, titled \"Press Release on financial results for the quarter and financial year ended March 31, 2026\".",
+    "doc_id": "106647223",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — InterGlobe Aviation Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106647260",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — General Updates - Submission of copy of notice for attention of the Equity Shareholders of the Company",
+    "doc_id": "106651494",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Press Release — a press release dated Jun 02, 2026, titled \"Amidst unfavorable cost and operational environment, IndiGo temporarilydiscontinues &#64258;ights to / from Manchester starting 31 August 2026\".",
+    "doc_id": "106652896",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — allotment of ESOPs",
+    "doc_id": "106654545",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Press Release — a press release dated Jun 04, 2026, titled \"IndiGo temporarily suspends operations to six international destinations as part of network optimization; Retains 1,800+ weekly international flights despite adjustments\".",
+    "doc_id": "106655254",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106681678",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106681969",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106682058",
+    "opened": false
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — allotment of ESOPs",
+    "doc_id": "106688602",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106693722",
+    "opened": false
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Press Release — a press release dated July 20, 2026, titled \"IndiGo and CFM sign MoU paving the way to a record agreement for 1,000+ LEAP-1A engines.\".",
+    "doc_id": "106704059",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — InterGlobe Aviation Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106708046",
+    "opened": false
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — a press release dated July 23, 2026, titled \"Press Release on financial results for the quarter ended June 30, 2026\".",
+    "doc_id": "106708054",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106709316",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106712671",
+    "opened": false
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106712676",
+    "opened": false
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — InterGlobe Aviation Limited submitted to the Exchange Business Responsibility and Sustainability Report for FY26",
+    "doc_id": "106713436",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — InterGlobe Aviation Limited has informed about the physical letters being sent to the shareholders who have not registered their email address",
+    "doc_id": "106713442",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a Press Release.",
+    "doc_id": "106720162",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026.",
+    "doc_id": "106721683",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106748822",
+    "opened": false
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106816211",
+    "opened": false
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — InterGlobe Aviation Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834360",
+    "opened": false
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Press Release on financial results for the quarter and Half Year ended September 30, 2026\".",
+    "doc_id": "106834429",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — allotment of ESOPs",
+    "doc_id": "106843535",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106876967",
+    "opened": false
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106886189",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "IndiGo is India's largest low-cost airline, selling passenger seats on domestic and short-haul international routes, plus ancillary services and cargo. At 30 September 2026 it flew 442 aircraft to 97 domestic and 42 international destinations, and sales for the last four quarters were ₹93,858 crore. Management has described the capacity mix as about 70% domestic and 30% international, with international touching close to 33%. The latest quarter (July-September 2026) had total income of ₹24,312 crore, up 24%, and a net loss of ₹1,879 crore, with fares sharply higher and fuel cost up 67%.",
+  "new": [
+   {
+    "name": "A321 XLR long-range narrowbody flying",
+    "kind": "product",
+    "what": "The A321 XLR extends IndiGo's range from about 5-6 hours to 7-8 hours, so it can fly non-stop to Europe and deeper into Asia with a single-aisle aircraft. The first one arrived in January 2026 and four were in the fleet at 30 September 2026, each with 12 Stretch and 183 economy seats. It has flown to Athens and Istanbul and now holds the Amsterdam slot after the wide-body lease ended. Management calls it a central pillar of the international strategy.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First aircraft received in early January 2026; first flight Mumbai-Athens on 23 January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "International share of capacity to reach 40% by 2030, from close to 33%; total capacity of 300 billion ASK by FY30.",
+     "market": "Management states India had 78 million international passengers last year against 79 million at Heathrow airport alone."
+    },
+    "numbers_note": "The documents give no revenue for XLR routes. The fleet count of four is from the September 2026 presentation.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Four XLRs in a fleet of 442 is under 1% of aircraft today, and the documents state neither how many XLRs will be delivered nor their revenue. The only sizing is for international as a whole, guided to rise from about 33% to 40% of capacity by 2030.",
+    "earnings_effect": "Not stated for the XLR itself. Management says long-haul will be built off the existing low cost base without compromising the short-haul model, and that international revenue gives a natural hedge against rupee depreciation.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "During the financial year, we inducted India’s first A321 XLR. The A321 XLR is a central pillar of our international strategy."
+     },
+     {
+      "doc": "T1",
+      "quote": "And fourth, to build our international footprint in a measured way, taking advantage of the capabilities of the XLRs and A350s while preserving the strengths of our low-cost model."
+     },
+     {
+      "doc": "T2",
+      "quote": "We have said 40% that we'll be there by 2030."
+     }
+    ],
+    "watch": "Very high jet fuel prices and airspace restrictions have already forced international cuts in 2026, and route-level profitability of XLR flying is not disclosed."
+   },
+   {
+    "name": "Wide-body long-haul (A350 order; leased Boeing 787 operation now ended)",
+    "kind": "business_line",
+    "what": "IndiGo doubled its Airbus A350 order from 30 to 60 aircraft, with first deliveries expected in 2028; this is its first owned wide-body fleet. As a bridge it flew up to six damp-leased Boeing 787s from Norse Atlantic to Amsterdam, Manchester, Copenhagen and London from July 2025. That bridge has been reversed: Manchester was dropped from 31 August 2026 and the whole lease was concluded from about 1 November 2026 because of fuel cost, rupee weakness and airspace problems. Until the A350s arrive IndiGo has no wide-body passenger operation.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Leased wide-body flights to Europe began on 1 July 2025 and ended around 1 November 2026; own A350 deliveries are expected from 2028.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Take delivery of the A350 in 2028; international to be 40% of capacity by 2030.",
+     "market": "More than 90% of cargo out of India flies on non-Indian operators, and foreign carriers hold the larger share of international seats, as management states."
+    },
+    "numbers_note": "No revenue or order value is given. The exchange filing dates the end of the Norse lease as 25 October 2026, while the latest call says 1 November 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Sixty A350s are on order but the documents do not say how many will be flying three years out, nor the revenue per aircraft. With deliveries only starting in 2028, the contribution by late 2029 cannot be sized from what is stated.",
+    "earnings_effect": "The leased wide-body operation was described as an investment case, and management expects its removal to be accretive to spreads, so it was diluting margins. It will also reduce long-haul cargo carried. The economics of the owned A350s are not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In this volatile environment, we considered it economically prudent to conclude our widebody damp-lease operations with effect from 1st November."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes. On the wide-body removal, we expect it to be accretive to spreads."
+     },
+     {
+      "doc": "T5",
+      "quote": "To position ourselves for this growth, we have doubled our order of A350 widebodies from 30 to 60, securing the capability to serve new international destinations and connect India to key global markets."
+     }
+    ],
+    "watch": "The trial was stopped after about 16 months because it did not pay at current fuel prices, so the profitability of long-haul wide-body flying is unproven and Airbus delivery delays are acknowledged."
+   },
+   {
+    "name": "IndiGo Stretch (business-class cabin)",
+    "kind": "product",
+    "what": "Stretch is IndiGo's first premium cabin, a row of 12 business seats on dual-class A321s and on the XLR. It started on Delhi-Mumbai in November 2024, was on 8 domestic and 9 international routes by January 2026, and is being extended to 65 aircraft. Management says international loads are better than domestic and ran an advertising campaign for it in October 2026.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in mid-November 2024.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expanding it to a total of 65 aircraft.",
+     "market": null
+    },
+    "numbers_note": "No revenue is disclosed for Stretch.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "At 12 seats on 65 aircraft, Stretch is about 780 seats on a fleet of 442 aircraft, and the CEO said its contribution to the yield increase in the latest quarter was not meaningful. The fare premium is not stated, so this band rests on the seat count and that comment.",
+    "earnings_effect": "Management says an aircraft with Stretch earns better unit revenue than one without, but the contribution is small today.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Building on the positive response received for our Stretch product, we are expanding it to a total of 65 aircraft enabling wider network options for business and premium customers."
+     },
+     {
+      "doc": "T1",
+      "quote": "We see opportunities to generate additional revenues through the premium product that we've introduced. Now in the second quarter, it's small."
+     }
+    ],
+    "watch": "An analyst on the latest call said the product has not done well on some routes, and no figures are disclosed to test management's optimism."
+   },
+   {
+    "name": "IndiGo BluChip loyalty programme",
+    "kind": "product",
+    "what": "BluChip is IndiGo's first loyalty programme. Membership has grown from about 7 million in November 2025 to about 10 million in January 2026, 11 million in May 2026 and close to 20 million in October 2026, with more than 30 partners including co-branded bank cards and Accor hotels. The new CEO intends to follow the Avios model he ran at IAG and has brought in new leadership for it.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Launched around October 2024; it completed two years in October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Only member counts are disclosed; management declined to give revenue or booking-share figures.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give about 20 million members but no revenue, no share of bookings and no target. The CEO said it is too early to give meaningful figures.",
+    "earnings_effect": "Not stated. Management says it can be a very significant contributor to revenue over the longer term and describes the programme as asset-light.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The programme completed two years in October and is approaching 20 million members, with more than 30 partners."
+     },
+     {
+      "doc": "T1",
+      "quote": "So I think it will be too early for me to give you any figures that would be meaningful."
+     }
+    ],
+    "watch": "Most members are not yet active earners and redeemers, and turning sign-ups into paying engagement is unproven."
+   },
+   {
+    "name": "Captive MRO in Bengaluru and engine MRO with CFM",
+    "kind": "capacity",
+    "what": "IndiGo broke ground in the September 2025 quarter on a 12-bay maintenance facility in Bengaluru for narrow-body and wide-body aircraft. Today 90-95% of its heavy maintenance goes to third parties, mostly abroad. The July 2026 MoU with CFM for over 1,000 LEAP-1A engines also supports developing an engine MRO. This is a cost and turnaround project, not a revenue line.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Ground was broken in the July-September 2025 quarter; it is expected to be operational in three to four years.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1000,
+     "target": "Around 1,000 crore rupees over the next 3-4 years for a 12-bay MRO.",
+     "market": null
+    },
+    "numbers_note": "The capex figure is as stated in November 2025; no savings figure is given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The facility is captive, intended to service IndiGo's own aircraft in place of third-party shops, and no third-party revenue is mentioned. Its effect is on cost, not sales.",
+    "earnings_effect": "Management expects lower maintenance cost and shorter turnaround times from doing the work in India; no amount is stated.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Aligned with this approach, as Pieter mentioned we are also deploying around 1,000 crore rupees of cash over the next 3-4 years towards building a world class 12 Bay MRO for both our narrowbodies and widebodies in Bengaluru."
+     },
+     {
+      "doc": "T5",
+      "quote": "First, it will help us to reduce the cost by bringing it into India with a lower cost base."
+     },
+     {
+      "doc": "T2",
+      "quote": "This MoU also supports the development of our engine MRO and long-term material services."
+     }
+    ],
+    "watch": "It is years from operation and the engine MRO rests on an MoU, not a final agreement."
+   },
+   {
+    "name": "Shift to owning aircraft through the GIFT City leasing unit",
+    "kind": "capacity",
+    "what": "IndiGo historically leased nearly all its fleet on operating leases. It is now using its cash to own aircraft and engines through a captive leasing subsidiary in GIFT City. Owned aircraft rose from 14 at September 2025 to 41 at September 2026, with another 66 on finance lease. The board approved a USD 820 million investment in the unit in November 2025 and a further USD 450 million prepayment in May 2026.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The USD 820 million allocation was approved on 21 November 2025; owned aircraft went from 14 to 41 over the year to September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 6970,
+     "target": "By 2030, 30-40% of the fleet held on balance sheet, either owned or on finance lease.",
+     "market": null
+    },
+    "numbers_note": "USD 820 million is converted at ₹85 per US$ because the filing gives no rate. The company separately states the later USD 450 million as 43.4 billion rupees (₹4,340 crore).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is a financing change, not a revenue line. Owned plus finance-leased aircraft are 107 of 442 (about 24%) against a 30-40% goal for 2030.",
+    "earnings_effect": "Management says cash in the bank earns 6.5-7.5% while lease financing costs more, so owning aircraft saves financing cost and reduces the dollar lease liabilities that cause mark-to-market losses when the rupee falls. No amount is stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "With this, we now have 36 aircraft as unencumbered assets in our books aggregating more than 95 billion rupees of book value."
+     },
+     {
+      "doc": "T5",
+      "quote": "By 2030, our goal is to have 30 – 40% of our total fleet held on our balance sheet either in the form of owned or finance leased structures."
+     }
+    ],
+    "watch": "It uses cash at a time of quarterly losses, although free cash was still about ₹39,900 crore at September 2026."
+   },
+   {
+    "name": "First-mover positions at Navi Mumbai and Jewar (Noida) airports",
+    "kind": "capacity",
+    "what": "IndiGo was the first airline to operate from Navi Mumbai airport on 25 December 2025 and the first from Jewar airport in the April-June 2026 quarter. These are new airports in India's two largest catchments, where the existing airports are constrained. It is more of the same business, but it adds room to grow where growth was capped.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Navi Mumbai from 25 December 2025; Jewar from the April-June 2026 quarter.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "IndiGo started Navi Mumbai with around 15 daily flights; no revenue is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only the opening schedule of about 15 daily flights at Navi Mumbai against more than 2,000 daily flights overall. No capacity plan for either airport is stated.",
+    "earnings_effect": "The CEO says some charges at the new airports are slightly higher and treats this as an investment in long-term growth.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We also became the first airline to commence operations from Jewar airport in Noida, further deepening our presence in the NCR airport system and positioning us well for long-term growth in one of India’s most important catchment areas."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, very pleased to have the opportunity to move some of our operations to Navi Mumbai."
+     }
+    ],
+    "watch": "Airport charges are higher, and total capacity is guided to grow only in early single digits in FY27."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-20",
+    "kind": "mou",
+    "with": "CFM International",
+    "what": "MoU for over 1,000 LEAP-1A engines for future aircraft deliveries, with support for an engine MRO and long-term material services.",
+    "opens": "Engine supply for the future A320-family fleet and the start of an in-house engine maintenance capability.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "As we build IndiGo for the long term, we have signed a MoU with CFM International for over 1,000 LEAP-1A engines for future aircraft deliveries."
+   },
+   {
+    "date": "2026-07-31",
+    "kind": "partnership",
+    "with": "Norse Atlantic Airways",
+    "what": "The damp lease of Boeing 787 wide-bodies used for IndiGo's Europe flights was ended.",
+    "opens": "Nothing new; it closes the interim wide-body operation until IndiGo's own A350s arrive in 2028.",
+    "value_cr": null,
+    "doc": "F096",
+    "quote": "IndiGo to conclude wide-body damp lease operations with Norse Atlantic Airways effective 25 October 2026; Reaffirms long-term long-haul growth strategy"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Accor (ALL loyalty platform)",
+    "what": "Loyalty tie-up that went live around the April-June 2026 quarter, letting BluChip members earn and redeem across travel and hotels.",
+    "opens": "Hospitality earning and redemption for the BluChip programme.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "Our collaboration with Accor's ALL loyalty platform, which recently went live, extends meaningful earning and redemption opportunities across travel and hospitality, enhancing customer engagement and reinforcing IndiGo BluChip's long-term proposition."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Kotak Mahindra Bank, IDFC First Bank and SBI Cards",
+    "what": "Three co-branded credit cards linked to BluChip, launched in the July-September 2025 quarter.",
+    "opens": "A card-spend channel for the loyalty programme.",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "This quarter, we accelerated the program’s momentum with the launch of three co-branded credit cards in partnership with Kotak Mahindra Bank, IDFC First Bank, and SBI Cards."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Aegean Airlines",
+    "what": "MoU for a codeshare partnership, announced alongside the launch of XLR flights to Athens.",
+    "opens": "Onward connections in Greece and Europe beyond IndiGo's own network.",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "To complement our fleet expansion and accelerate international connectivity, we have also announced MoU for codeshare partnership with Aegean Airlines in Greece."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "SITA",
+    "what": "Test of the OptiClimb AI flight-optimisation tool in the April-June 2026 quarter.",
+    "opens": "Possible fuel savings; only a test so far.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "Further, during the quarter, we also tested SITA’s OptiClimb, an AI-powered flight optimization solution aimed at improving fuel efficiency."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Jet fuel prices far above normal since the Middle East conflict began in March 2026, driven by refining crack spreads; IndiGo's fuel cost per unit of capacity rose 69% in the latest quarter.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The benchmark Singapore jet fuel index was 60 percent higher than Q2 last year."
+   },
+   {
+    "condition": "Industry-wide capacity cuts and fare increases: yield rose 34% and passenger unit revenue 31% in the latest quarter, with more than 25% growth guided for October-December 2026. The CEO expects fares to fall again when fuel falls.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Our pricing actions and disciplined capacity deployment, together with a 5 percent reduction in industry seats, supported stronger revenue performance."
+   },
+   {
+    "condition": "Sharp rupee depreciation raises dollar-denominated costs and causes mark-to-market losses on lease liabilities; non-fuel unit cost rose about 15% in the latest quarter.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The 9 percent depreciation of the Indian rupee over the past 12 months, which increased the rupee cost of our US dollar-denominated expenses"
+   },
+   {
+    "condition": "Geopolitical conflict and airspace restrictions in the Middle East disrupted flights to the Gulf and Europe and led to route suspensions and lower aircraft utilisation.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Together, these markets represent around 18 percent of our total capacity and approximately 160 daily flights, and this weighed on utilization and revenues towards the end of the quarter."
+   },
+   {
+    "condition": "Reported proposal to let airport operators own airlines, which could bring new competitors with a say over slots; nothing formal yet.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "No, I think the issue there is there's a clear conflict of interest in terms of an airport that owns an airline and slot distribution."
+   }
+  ],
+  "summary": "The biggest new thing at IndiGo is an industry condition, not a product: jet fuel has spiked since March 2026, and airlines have cut capacity and raised fares, lifting IndiGo's yield 34% and sales 26% in the latest quarter while it still lost ₹1,879 crore. The company's own new ventures are all small or early. The long-range A321 XLR is flying with four aircraft; the first owned wide-bodies (60 A350s on order) arrive only in 2028; and the leased Boeing 787 operation to Europe was shut around 1 November 2026 because it did not pay at current fuel prices. The Stretch business cabin and the BluChip loyalty programme (about 20 million members) are selling, but management says their contribution is not yet meaningful and gives no revenue figures, and newer ancillary moves such as the Lite Fare are likewise unsized. The Bengaluru MRO (about ₹1,000 crore) and the move to own aircraft through GIFT City are cost and balance-sheet projects, not sales. The only stated sizing is that international should rise from about 33% to 40% of capacity by 2030 within a retained target of 300 billion ASK by FY30, which implies roughly 18-19% annual growth from a year guided at early single digits. Unproven are whether fares hold when fuel falls (the CEO expects them to track fuel down), whether long-haul can earn a return, and whether loyalty and premium ever become material.",
+  "nothing_new_because": null
+ }
+}

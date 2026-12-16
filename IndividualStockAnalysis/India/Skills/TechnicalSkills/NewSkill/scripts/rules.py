@@ -127,7 +127,7 @@ def orders(co: Co) -> dict:
         v = o.get("value_cr")
         v = float(v) if isinstance(v, (int, float)) and o.get("figure_found", True) else None
         total += v or 0.0
-        rows.append({**o, "value_cr": v,
+        rows.append({**o, "value_cr": v, "unmatched_cr": o.get("value_cr") if v is None and isinstance(o.get("value_cr"), (int, float)) else None,
                      "of_sales": v / co.sales_ttm if v is not None and co.sales_ttm else None,
                      "of_book": v / book if v is not None and book else None,
                      "large": bool(v is not None and co.sales_ttm and v / co.sales_ttm >= K.BIG_ORDER)})

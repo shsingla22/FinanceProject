@@ -1,0 +1,183 @@
+--- ROID_17660_WebXMLFile_20261202_135455978_1.xml (the exchange's structured disclosure) ---
+NSESymbol: EQUITASBNK ; Name Of The Company: EQUITAS SMALL FINANCE BANK LIMITED ; Scrip Code: 543243 ; MSEISymbol: NOTLISTED ; ISIN: INE063P01018 ; Whether Disclosure Filed For Listed Entity: true ; Relationship With The Listed Entity: Listed Entity (self) ; Date Of Occurrence Of Event Or Information: 2026-12-02 ; Time Of Occurrence Of Event Or Information: 10:25:00 ; Date Of Filing Of Announcement For Resignation Of Person: 2026-12-02 ; Number Of Acknowledgment Or Application Of Filing Of Announcement For Resignation Of Person: 15039562 1503956 15039560 15039559,2026/Dec/544530/886 ; Number Of Persons Or Entities For Whom Change Is Being Reported: 1 ; Remarks For Website Dissemination: Mr. Murali Vaidyanathan shall cease to be a member of the Senior Management Personnel of the Bank with effect from such date as may be approved by the competent authority. ; Date Of Report: 2026-12-02 ; Salutation: Mr. ; Name Of The Person: Murali Vaidyanathan, Country Head - Branch Banking & Liabilities ; Designation Of Person: Senior Management Personnel ; Date On Which The Resignation Letter Was Received: 2026-12-02 ; Effective Date Of Resignation: 2026-12-02 ; Reason Of Resignation In Brief: To pursue personal career aspirations and explore opportunities outside the organization
+
+--- Resignation_of_SMP_2.pdf ---
+|Equitas Small Finance Bank
+
+December 02, 2026
+National Stock Exchange of India Limited
+Exchange Plaza
+Bandra Kurla Complex (BKC)
+Bandra (east)
+Mumbai – 400051
+
+BSE Limited
+Phiroze Jeejeeboy Towers
+Dalal Street
+Mumbai – 400001
+
+Symbol: EQUITASBNK
+
+Scrip Code No.: 543243, 976218, 976979 & 978223
+
+Dear Sir
+Sub: Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure
+Requirements) Regulations, 2015- Resignation of Senior Management Personnel
+Pursuant to Regulation 30 and other applicable provisions, if any, of the SEBI (Listing Obligations
+and Disclosure Requirements) Regulations, 2015, we would like to inform you that Mr. Murali
+Vaidyanathan, Country Head - Branch Banking & Liabilities and a Senior Management Personnel
+of the Bank, has tendered his resignation vide letter dated December 02, 2026, to pursue personal
+career aspirations and explore opportunities outside the organization. Mr. Murali Vaidyanathan
+shall cease to be a member of the Senior Management Personnel of the Bank with effect from such
+date as may be approved by the competent authority.
+A copy of his resignation letter as required under Schedule III, Part A, Para A (7C) of the SEBI
+(Listing Obligations and Disclosure Requirements) Regulations, 2015 is enclosed.
+The Disclosures pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure
+Requirements), Regulations 2015 read with SEBI Master Circular No. HO/49/14/14(7)2025-CFDPOD2/I/3762/2026 dated January 30, 2026 are as follows:
+Resignation of Senior Management Personnel
+S.
+No.
+1
+
+Particulars
+
+Details
+
+Name of the Senior Management Personnel
+
+Mr. Murali Vaidyanathan, Country
+Head - Branch Banking & Liabilities
+(Senior Management Personnel)
+
+2
+
+Reason for change viz. appointment, re- His resignation is from the position of
+appointment, resignation, removal, death or Country Head - Branch Banking &
+Liabilities to pursue personal career
+otherwise
+aspirations and explore opportunities
+outside the organization
+
+3
+
+Date of appointment/re-appointment/ cessation As may be approved by the competent
+(as applicable) & term of appointment/re- authority in accordance with the Bank's
+policy.
+appointment
+
+BEYOND BANKING
+
+When you bank with us, you contribute towards a better society.
+
+Equitas Small Finance Bank Limited
+Regd. & Corp. Office: Equitas Towers, Old Door Nos. 190/1, 190/A and 190/B (originaly Old Door No. 190), New Door Nos. 8, 10 and 12, Mount Road, Little Mount, Saidapet, Chennai - 600015
+
+T: +91 44 4299 5000 I corporate@equitas.banldn I www.equitas.bank.in I Toll Free No : 1800 103 1222 (Branch Banking) / 1800 103 2977 (Loans & Credit Cards) I CIN No: L65191TN1993PLC025280
+
+
+|Equitas Small Finance Bank
+
+S.
+No.
+
+Particulars
+
+Details
+
+4
+
+Brief profile (in case of appointment)
+
+Not Applicable
+
+5
+
+Disclosure of relationship between Directors (in
+case of appointment of a Director)
+
+Not Applicable
+
+Kindly take the above information on record.
+Thanking you,
+Yours faithfully,
+
+For Equitas Small Finance Bank Limited
+NATARAJAN
+RAMANATHAN
+
+Digitally signed by NATARAJAN RAMANATHAN
+DN: c=IN, o=PERSONAL, title=1681,
+2.5.4.20=cde9f54461150b01e63979e8f6b446ec8
+e7ae7cb142ea4a134d52bdb3296ac03,
+postalCode=600075, st=Tamil Nadu,
+serialNumber=311be2c6d6a94657abc0c5f6d414
+49126b6b956de629c31b0c1fb590e068c9e3,
+cn=NATARAJAN RAMANATHAN
+Date: 2026.12.02 12:00:11 +05'30'
+
+N Ramanathan
+Company Secretary
+
+BEYOND BANKING
+
+When you bank with us, you contribute towards a better society.
+
+Equitas Small Finance Bank Limited
+Regd. & Corp. Office: Equitas Towers, Old Door Nos. 190/1, 190/A and 190/B (originaly Old Door No. 190), New Door Nos. 8, 10 and 12, Mount Road, Little Mount, Saidapet, Chennai - 600015
+
+T: +91 44 4299 5000 I corporate@equitas.banldn I www.equitas.bank.in I Toll Free No : 1800 103 1222 (Branch Banking) / 1800 103 2977 (Loans & Credit Cards) I CIN No: L65191TN1993PLC025280
+
+
+Date: 02-Dec-2026
+
+To,
+
+Interim MD & CEO / CPO
+Equitas Small Finance Bank
+
+Head
+With a deep sense of gratitude and respect, I hereby resign from the position of Country
+— Branch Banking & Liabilities at Equitas Small Finance Bank.
+This is an entirely voluntary and considered decision, guided solely by my personal career
+aspirations and desire to explore new professional opportunities.
+My journey with Equitas has been immensely fulfilling, both professionally and personally.
+
+Over the last seven years, I have had the privilege of working with my team to scale the Branch
+
+Banking and Liabilities franchise nearly sixfold, drive productivity and digital adoption,
+
+establish and grow Gold Loans, and expand segmented products and cross-sell capabilities.
+We have also built a technology-enabled TPP ecosystem, including Insurtech interventions,
+creating meaningful fee income opportunities through TPP, AD-I and asset cross-sell, while
+contributing to capital-raising mandates. These initiatives have strengthened the Bank's
+franchise, enhanced its social capital and positioned Equitas for future growth.
+I firmly believe that Equitas' most promising years lie ahead. With its strong foundation,
+expanding capabilities and committed workforce, the Bank is well positioned to scale further
+and create sustainable stakeholder value.
+I remain deeply grateful to Mr. P. N. Vasudevan for his unwavering trust, guidance and support.
+My sincere gratitude also goes to the Chairman and Members of the Board fortheir invaluable
+
+guidance, particularly through challenging business situations, and to my senior management
+
+colleagues for their continued partnership and support.
+Above all, Branch Banking and Liabilities is fundamentally a people-driven business. The
+dedication and ownership of our employees across the country have been the true strength
+behind our achievements. I take immense pride in what we have collectively built and will
+always cherish my association with this exceptional team.
+As I move towards the next chapter of my professional journey, I do so with deep fulfilment
+
+and unwavering confidence in Equitas' future. While my professional path may take me
+beyond Equitas, my respect, goodwill and belief in the institution will always remain.
+I remain committed to ensuring a smooth transition of responsibilities as required. Thank you
+
+once again for the trust, opportunities and support throughout this memorable journey.
+
+With warm regards and deep gratitude,
+
+Murali Vaidyanathan
+
+\
+
+J
+
+

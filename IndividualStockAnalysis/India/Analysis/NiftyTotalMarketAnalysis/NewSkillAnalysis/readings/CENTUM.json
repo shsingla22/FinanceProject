@@ -1,0 +1,900 @@
+{
+ "symbol": "CENTUM",
+ "stamp": "21e8a1ecfa5c50db3670a7702a97cd54",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:17:30",
+ "usage": {
+  "input": 115534,
+  "output": 19158,
+  "seconds": 165
+ },
+ "cost_usd": 1.690592,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1093.0,
+   "sales_prev_ttm_cr": 996.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 312.0,
+   "sales_growth_latest_quarter": 0.12635379061371843,
+   "opm_pct": 13.0,
+   "industry": "Aerospace & Defense",
+   "broad_industry": "Aerospace & Defense",
+   "market_value_rank": 700
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854398",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106634502",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-02-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106541359",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449104",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-18",
+    "title": "Investor presentation",
+    "doc_id": "106864842",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-01",
+    "title": "Investor presentation",
+    "doc_id": "106764685",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Centum Electronics Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437801",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 for Allotment of Equity Shares pursuant to exercise of stock options under Centum - Restricted Stock Unit Plan 2021'.",
+    "doc_id": "106437959",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — entering into a Strategic Teaming Agreement with Indra Air Traffic Inc",
+    "doc_id": "106465990",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Discontinuation of operations of Centum E&S (Centum Équipment et Systémes) and Centum T&S (Centum Technologies et Solutions), the Company s fourth-level subsidiary entities in Canada",
+    "doc_id": "106472635",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — Intimation of Reconstitution of various committees of the Board under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106472644",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — Appointment of Mr. Apurva Chandra (DIN: 02531655) as an Additional Director in the capacity of Non-Executive Independent Director",
+    "doc_id": "106472682",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Updates — 'Intimation of Cessation of Independent Director, Mr. Thiruvengadam Parthasarathi (00016375) pursuant to Completion of Tenure'.",
+    "doc_id": "106477836",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — Change in designation in SeniorManagement Personnel.",
+    "doc_id": "106492063",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106499893",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts - securing a prestigious order from Garden Reach Shipbuilders & Engineers Limited (\"GRSE\") for Advanced Naval Navigation Systems",
+    "doc_id": "106502730",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Outcome of Board Meeting — Centum Electronics Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106535996",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106536023",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "General Updates — Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Updates relating to Material Subsidiaries",
+    "doc_id": "106536037",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "General Updates — Allotment of ESOP / ESPS",
+    "doc_id": "106536039",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Press Release — a press release dated February 14, 2026, titled \"Centum Electronics Sharpens Strategic Focus and Realigns GlobalPortfolio; Discontinues Operations in Canada, and PlansRestructuring of French Subsidiaries\".",
+    "doc_id": "106536061",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-15",
+    "title": "Press Release — a press release dated February 14, 2026, titled \"Centum Electronics Sharpens Strategic Focus and Realigns Global Portfolio; Discontinues Operations in Canada, and Plans Restructuring of French Subsidiaries.\".",
+    "doc_id": "106536192",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106543420",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Press Release — a press release dated February 24, 2026, titled \"Centum Electronics Limited Secures Prestigious Order from Hindustan Aeronautics Limited for AESA Radar System\".",
+    "doc_id": "106543432",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106544675",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — Board Meeting under Regulation 29(1)(a) & (e) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and the invitation for earnings call",
+    "doc_id": "106617364",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Centum Electronics Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106623798",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Centum Electronics Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106623856",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — 'Dividend'.",
+    "doc_id": "106623868",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — 'Allotment of RSUs'.",
+    "doc_id": "106623871",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Other Restructuring — Centum Electronics Limited has informed the Exchange of an update on the Court-Supervised Restructuring Proceedings (Redressement Judiciaire) of Centum T&S Group S.A., France and Centum T&S (Centum Technologies et Solutions), France.",
+    "doc_id": "106661091",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — Update on the Court-Supervised Restructuring Proceedings (Redressement Judiciaire) of Centum T&S Group S.A., France and Centum T&S (Centum Technologies et Solutions), France.",
+    "doc_id": "106705641",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Updates — 'Business Responsibility and Sustainability Reporting for FY 25-26'.",
+    "doc_id": "106706581",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106733851",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Centum Electronics Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106742222",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — 'Allotment of Shares - RSU'.",
+    "doc_id": "106742292",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — 'ESG Rating'.",
+    "doc_id": "106748814",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — 'Approval received under Electronics Component Manufacturing Scheme (ECMS)'.",
+    "doc_id": "106749012",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106765149",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Centum Electronics Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844752",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Board Approval - Increase in Borrowing Limits, RSU Allotment and Audit Committee Reconstitution'.",
+    "doc_id": "106844832",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Press Release — a press release dated November 24, 2026, titled \"Centum Electronics and Pixxel Sign MoU to Advance Indigenous Satellite Payload Technologies\".",
+    "doc_id": "106869892",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Agreements — Execution of a Joint Venture Agreement with Rafael Advanced Defense Systems Ltd., Israel.",
+    "doc_id": "106880555",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Press Release — a press release dated December 07, 2026, titled \"Rafael and Centum Electronics to Establish Joint Venture for Advanced Defence Systems\".",
+    "doc_id": "106880579",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Centum Electronics designs and makes high-reliability electronics for defence, space, aerospace, industrial, transportation, medical and semiconductor-equipment customers in India and abroad. It has two segments: Electronic Manufacturing Services (EMS, contract manufacturing to customers' designs), which was 70% of H1 FY27 revenue, and Build-to-Specification (BTS, its own designs for defence and space), which was 30%. Exports are about 54% of revenue. After exiting its loss-making Canadian and French subsidiaries in FY26-FY27, the consolidated numbers are in effect the Indian standalone business.",
+  "new": [
+   {
+    "name": "Semiconductor-equipment EMS for an anchor global customer",
+    "kind": "customer_class",
+    "what": "Centum makes box builds and printed circuit board assemblies for one of the top global suppliers of capital equipment to semiconductor fabs. The customer was won at the start of FY26, about 65 part numbers were qualified, and serial deliveries began in Q3 FY26. The work was transferred from an incumbent in Southeast Asia, and management says demand is rising almost every quarter, driven by AI data-centre build-out.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Customer won at the beginning of FY26; serial production deliveries began in Q3 FY26 (October-December 2025).",
+    "numbers": {
+     "revenue_cr": 85,
+     "revenue_period": "H1 FY27 (about ₹85-90 crore, an analyst's figure put to management on the November 2026 call and not contradicted)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Visibility to get to about a $45 million-$50 million annual range in the next two years or so, up from an earlier estimate of $25-30 million.",
+     "market": null
+    },
+    "numbers_note": "The H1 FY27 figure and the roughly ₹100 crore for FY26 come from an analyst's question, not from management; management's own FY26 figure was 'at least $10 million'. The target of $45-50 million converts to about ₹380-425 crore at ₹85 per US$ (the documents give no rate).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The $45-50 million target is about ₹380-425 crore a year. Against trailing sales of ₹1,093 crore growing at management's 25-30% medium-term rate (about ₹2,100-2,400 crore in three years), that is roughly 16-20% of sales.",
+    "earnings_effect": "It sits in EMS, which is a cost-plus business; management says about 10-11% EBITDA is the sustainable margin regardless of end-market, so it adds profit but pulls the mix towards the lower-margin segment (BTS earns 20-22%).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I think we will definitely surpass that, and I think we have a visibility to get to about a $45 million-$50 million kind of range also in a relatively, in the next, I would say, two years or so."
+     },
+     {
+      "doc": "T3",
+      "quote": "We expect, as I mentioned earlier, that on -- in this financial year, we expect to do at least $10 million of business, if not more, which was practically zero in the past year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, so the AI data center piece is clearly the main driver of the demand in the semiconductor piece."
+     }
+    ],
+    "watch": "Almost all of the momentum is with one anchor customer and is tied to AI data-centre spending; talks with other semiconductor-equipment customers are only preliminary."
+   },
+   {
+    "name": "Three new marquee EMS customers (rail tier-1, German industrial OEM, Middle East drone maker)",
+    "kind": "customer_class",
+    "what": "In Q2 FY27 Centum won three new EMS customers. One is a large global tier-1 rail-equipment maker localising electronics for braking systems and platform-door controllers. One is a German industrial metrology OEM setting up a plant in India. One is a Middle East defence customer for drone electronics, partly design-led, where serial production orders have started. Centum says it is the first Indian EMS partner for the first two.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Announced as won in the quarter ended September 2026; prototyping and qualification are the focus of the next quarters.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Each expected to be at least a $10 million per year engagement once ramped up in the next two to three years.",
+     "market": null
+    },
+    "numbers_note": "$10 million a year each is about ₹85 crore each, or about ₹255 crore for the three, at ₹85 per US$ (the documents give no rate).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Three customers at $10 million or more each is about ₹255 crore a year. Against about ₹2,100-2,400 crore of sales three years out at the guided 25-30% growth, that is roughly 11-12%, at the low end of the band and only if all three ramp fully.",
+    "earnings_effect": "These are EMS programmes, so about 9-11% EBITDA margin as the documents describe EMS; management notes margins are tighter in the initial quarters of a new customer ramp.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We also secured three new marquee customer wins across defense, transportation, and industrial segments."
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect basically each of these to be at least a $10 million per year kind of engagement once it gets ramped up in the next two to three years."
+     }
+    ],
+    "watch": "All three still have to pass prototyping, qualification and initial builds, and long component lead times could delay the ramp."
+   },
+   {
+    "name": "Complete radar systems (HAL AESA radar for Utility Helicopter-Maritime; space-debris tracking radar)",
+    "kind": "product",
+    "what": "Centum has moved from supplying radar subsystems to delivering whole radars. In February 2026 it won the Phase 1 design-and-development order from HAL for a full turnkey AESA radar for the Utility Helicopter-Maritime, with a larger production phase to follow if development succeeds. It also won a second complete radar order, a long-range radar for satellite and space-debris tracking.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Declared lowest bidder in Q3 FY26; HAL order received 24 February 2026; development phase runs two years from the order.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 66,
+     "capex_cr": null,
+     "target": "Programme opportunity exceeds ₹570 crore over its life: about ₹66-67 crore for development, the remaining ₹500-plus crore of production to be executed out to FY30-FY31.",
+     "market": null
+    },
+    "numbers_note": "The order value shown is HAL Phase 1 only (₹660 million in the November 2026 presentation). The earlier February 2026 call put the whole programme at about ₹700 crore; the May 2026 call says ₹570 crore excluding tax. The space-debris radar is a separate order of about ₹30 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About ₹500 crore of production is to be executed after the two-year development phase and out to FY30-FY31, which is roughly ₹165 crore a year over three years, or about 7% of sales of ₹2,100-2,400 crore. It is contingent on the development being successfully demonstrated.",
+    "earnings_effect": "BTS work, which management guides at 20-22% EBITDA margin against 12.5-13% for the company; system-level programmes were described as in line with a 20-25% profile.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The overall opportunity size for this program exceeds INR 570 crores over the life cycle of the project."
+     },
+     {
+      "doc": "T2",
+      "quote": "So the INR 570 crores order is basically divided into 2 phases. This is -- the first phase is the development phase that accounts for about INR 66 crores -- INR 67 crores or so."
+     },
+     {
+      "doc": "T2",
+      "quote": "Our scope of work in the UHM is, again, a full turnkey radar system."
+     }
+    ],
+    "watch": "Only the development phase is ordered; the ₹500-plus crore production phase depends on successful demonstration and airborne certification."
+   },
+   {
+    "name": "Tactical air navigation systems for warships (with GRSE and Indra)",
+    "kind": "product",
+    "what": "This is a system on board ships that lets aircraft land on and take off from them; management says only one Indian ship has it today and many more will need it. Centum signed a teaming agreement with Indra Air Traffic for the technology, received a first order from the shipbuilder GRSE in January 2026 and a second, larger order in Q2 FY27. It is the company's first complete system for the naval domain.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "MoU with GRSE in October 2025; Indra teaming agreement December 2025; first order January 2026; second order in the quarter ended September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 80.4,
+     "capex_cr": null,
+     "target": "Total opportunity of about ₹500 crore in order booking over a 3-5 year horizon, with orders expected from other shipyards as well.",
+     "market": "About ₹500 crore over 3-5 years (management's estimate)."
+    },
+    "numbers_note": "The order value is the sum of the first order (₹294 million, or ₹29.4 crore, per the presentation) and the second order of about ₹51 crore. An earlier call put the opportunity at ₹500-600 crore over five years.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹500 crore of orders over 3-5 years is roughly ₹100-165 crore a year if fully won, against about ₹2,100-2,400 crore of sales three years out. That is about 4-7%, taken at the lower band because BTS orders execute over 2-2.5 years.",
+    "earnings_effect": "BTS system-level programme; management put these at 20-25% EBITDA margin, above the company average.",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "This significant win marks a major milestone for the company, as it adds a completely new system tailored for deployment on frontline warships, to Centum's suite of offerings."
+     },
+     {
+      "doc": "T1",
+      "quote": "We also secured our second order for tactical air navigation systems, valued at approximately INR51 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "We estimate that, again, the total opportunity is again to the tune of about INR500 crores or so, again, in 3- to 5-year kind of time horizon of order booking."
+     }
+    ],
+    "watch": "The technology comes from a European partner and the ₹500 crore is an estimate of the opportunity, not booked orders; only about ₹80 crore has been ordered so far."
+   },
+   {
+    "name": "BTS exports: electronic warfare subsystem for a global OEM",
+    "kind": "geography",
+    "what": "Centum won its first sizeable export order for its own-design (BTS) business: design, development and supply of a core subsystem for a naval electronic-intelligence system for a global OEM. Until now BTS was almost entirely domestic defence and space. Management calls it a landmark, expects repeat orders, and is in advanced talks with a European customer on a similar model.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Order announced 1 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 30,
+     "capex_cr": null,
+     "target": "Management wants BTS exports to be a meaningful percentage of the overall BTS business in coming years, but gives no number.",
+     "market": "India's overall defence exports are targeted at about ₹50,000 crore against about ₹38,000 crore now (national figure, not specific to Centum)."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only figure is one order of about ₹30 crore; management said it cannot yet say how large BTS exports can become.",
+    "earnings_effect": "Not stated specifically; it is BTS work, which the company guides at 20-22% EBITDA margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Among the key wins, we secured a prestigious export order of approximately INR30 crores for the design, development, and supply of advanced electronic warfare subsystem."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have not done BTS exports in a big way so far. This is, I would say, that way, a landmark kind of program, because it puts us on the map to start doing this also."
+     }
+    ],
+    "watch": "Foreign defence customers usually keep subsystem IP in-country, so one ₹30 crore order does not yet prove a repeatable export business."
+   },
+   {
+    "name": "Space-Based Surveillance (SBS) satellite payload programmes",
+    "kind": "order",
+    "what": "Centum already supplies space electronics, including an electronic-warfare payload order for a three-satellite constellation worth roughly ₹300-350 crore. The new element is the military Space-Based Surveillance programme, where management sees about ₹1,000 crore of addressable opportunity. Orders began arriving in the first half of FY27 and more are expected in the second half.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Opportunity first sized on the November 2025 call; first SBS orders came in H1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Addressable opportunity of about ₹1,000 crore; management said it will not book all of it. It expects order booking over the next two to three years to split roughly 60/40 between defence and space.",
+     "market": "About ₹1,000 crore addressable for Centum in the SBS programme."
+    },
+    "numbers_note": "The existing three-satellite constellation order is given as close to ₹300 crore on the November 2025 call and about ₹3,500 million (₹350 crore) in the November 2026 presentation.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give a ₹1,000 crore addressable figure but not how much Centum has booked or expects to win, nor over what period.",
+    "earnings_effect": "BTS work at the 20-22% EBITDA margin range the company guides for the segment; BTS also carries much longer working-capital cycles (225-350 days against 85-110 for EMS).",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "As I said, total opportunity size is there in the range of about INR1,000 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "We also have a fairly strong visibility that the second half should also be quite good in terms of order intake for SBS programs."
+     }
+    ],
+    "watch": "Order timing depends on government customers, and a PSLV launch carrying Centum's main payload failed in early 2026 with no confirmed repeat mission at that time."
+   },
+   {
+    "name": "New BTS systems-integration plant with full-satellite assembly, integration and test",
+    "kind": "capacity",
+    "what": "Centum broke ground on a dedicated BTS facility at KIADB Aerospace Park, Bengaluru, for system-level integration, in-house test infrastructure and space for larger systems. Management has decided to include an assembly, integration and test facility for full satellites, positioning the company to integrate whole payloads or satellites rather than only subsystems. Management says there is no near-term production capacity constraint; the plant is for capability.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Groundbreaking completed in Q3 FY26 (October-December 2025).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management says the full-satellite opportunity goes into thousands of crores, with unclear timelines."
+    },
+    "numbers_note": "The company gives no capex figure for this plant. Media reports cited in an August 2026 filing speak of a ₹500 crore investment in Karnataka over four years, but the company's filing confirms only that a meeting with the state minister took place. FY27 capex overall was guided at ₹40-45 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capacity or order figure is attached to the plant; management calls the timelines for full-satellite work hazy.",
+    "earnings_effect": "Investment phase; not stated beyond bringing in-house some testing that currently goes to third parties.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "On the capacity expansion front, we also completed the groundbreaking at KIADB Aerospace Park in Bengaluru, where we will be setting up a dedicated facility for systems integration and capability enhancements in critical technology areas."
+     },
+     {
+      "doc": "T1",
+      "quote": "Having said that, we have taken a decision that we will be establishing assembly integration test facility for full satellites in this new plant that we are setting up."
+     }
+    ],
+    "watch": "The company is committing infrastructure ahead of any full-satellite order, and it has just asked shareholders to raise the borrowing limit from ₹500 crore to ₹1,000 crore."
+   },
+   {
+    "name": "Joint venture with Rafael Advanced Defense Systems (Centum 30%)",
+    "kind": "partnership",
+    "what": "On 7 December 2026 the board approved a joint venture agreement with Israel's Rafael to set up a company to manufacture, assemble, integrate and sell defence products in India. Rafael will own 70% and Centum 30%. The press release says it aims to serve Indian defence requirements and Rafael's global supply chain.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval on 7 December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no investment, product, revenue or order figure for the venture; Centum will hold a 30% minority stake.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F037",
+      "quote": "Rafael will hold 70% of the paid-up share capital in the proposed Joint Venture Company and 30% of the paid-up share capital will be held by Centum."
+     }
+    ],
+    "watch": "Nothing is built or sold yet, and with a 30% stake the venture's sales may not appear in Centum's revenue at all."
+   },
+   {
+    "name": "Electronic component manufacturing (transducers and filters) under the ECMS scheme",
+    "kind": "business_line",
+    "what": "In August 2026 Centum received government approval under the Electronics Components Manufacturing Scheme for a proposed investment of about ₹106 crore over five years to make transducers and filters. The documents say nothing more about products, customers or timing.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Approval received 17 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 106,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹106 crore is a proposed investment over five years, not committed spend.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the proposed investment is stated; there is no revenue, capacity or incentive figure.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F032",
+      "quote": "the Company has received approval under the Electronics Components Manufacturing Scheme (ECMS) on August 17, 2026 for a proposed investment of approximately Rs. 106 crores over a period of five years for manufacturing products in the Transducers and Filters categories."
+     }
+    ],
+    "watch": "This is an approval for a proposed investment; management did not discuss it on the November 2026 call."
+   },
+   {
+    "name": "Design-led manufacturing (DLM) within EMS",
+    "kind": "business_line",
+    "what": "Centum is offering to design products for existing EMS customers, not only build to their designs, as a way to lift EMS margins. It has won one such programme on the railway side and is pursuing others in defence, aerospace and semiconductor equipment. The Middle East drone customer is described as partly design-led.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "A railway programme win was mentioned around the prior quarter (Q1 FY27); strategy restated in November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or target figure is given for design-led manufacturing.",
+    "earnings_effect": "Management describes it as an opportunity to expand EMS margins, which otherwise sit around 9-11%; no figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are also advancing our design-led manufacturing strategy with some of our strategic customers."
+     },
+     {
+      "doc": "T1",
+      "quote": "But yes, it is more a part of the EMS business and an opportunity for us to look at how to expand margins of our EMS business."
+     }
+    ],
+    "watch": "It is an exploratory strategy with one named programme still in design and no numbers attached."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-02-24",
+    "what": "Phase 1 design and development of a complete AESA radar system for the Utility Helicopter-Maritime; the production phase of ₹500-plus crore would follow successful development.",
+    "customer": "Hindustan Aeronautics Limited (HAL)",
+    "value_cr": 66,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "So the INR 570 crores order is basically divided into 2 phases. This is -- the first phase is the development phase that accounts for about INR 66 crores -- INR 67 crores or so."
+   },
+   {
+    "date": null,
+    "what": "Second order for tactical air navigation systems for warships, received in the quarter ended September 2026.",
+    "customer": "Garden Reach Shipbuilders & Engineers (GRSE)",
+    "value_cr": 51,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "We also secured our second order for tactical air navigation systems, valued at approximately INR51 crores."
+   },
+   {
+    "date": "2026-09-01",
+    "what": "Export order for design, development and supply of an advanced electronic warfare subsystem for a naval application; the first sizeable BTS export.",
+    "customer": "A global OEM (not named)",
+    "value_cr": 30,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "Among the key wins, we secured a prestigious export order of approximately INR30 crores for the design, development, and supply of advanced electronic warfare subsystem."
+   },
+   {
+    "date": null,
+    "what": "Second complete radar system order: a long-range, high-power radar for satellite and space-debris tracking (one system), won in FY26.",
+    "customer": null,
+    "value_cr": 30,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "This is about INR 30-odd crores order and it's essentially for one system."
+   },
+   {
+    "date": "2026-01-20",
+    "what": "First order for Advanced Naval Navigation Systems for frontline warships.",
+    "customer": "Garden Reach Shipbuilders & Engineers (GRSE)",
+    "value_cr": 29.4,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "Supplying INR 294 Mn worth of Advanced Naval Navigation Systems for frontline warships, expanding our presence in the maritime defence electronics segment."
+   },
+   {
+    "date": null,
+    "what": "Development order for two subsystems (antenna array and exciter-receiver) of the Virupaksha radar; small now, with production potentially much larger.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "And it's, I would say relatively small development contract less than INR 10 crores."
+   },
+   {
+    "date": null,
+    "what": "Three new EMS customer awards in the quarter ended September 2026: a global rail tier-1, a German industrial OEM and a Middle East defence customer for drones; no order values stated.",
+    "customer": "Not named",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We also secured three new marquee customer wins across defense, transportation, and industrial segments."
+   }
+  ],
+  "order_book": {
+   "value_cr": 2000,
+   "as_of": "30 September 2026",
+   "doc": "T1",
+   "quote": "Our order book stood at approximately INR2,000 crores as of September 2026, representing growth of about 38% year-on-year."
+  },
+  "partnerships": [
+   {
+    "date": "2026-12-07",
+    "kind": "joint_venture",
+    "with": "Rafael Advanced Defense Systems Ltd., Israel",
+    "what": "Joint venture company to manufacture, assemble, integrate and sell defence products in India; Rafael 70%, Centum 30%.",
+    "opens": "Access to Rafael's defence technologies for the Indian market and a possible place in Rafael's global supply chain.",
+    "value_cr": null,
+    "doc": "F037",
+    "quote": "Rafael will hold 70% of the paid-up share capital in the proposed Joint Venture Company and 30% of the paid-up share capital will be held by Centum."
+   },
+   {
+    "date": "2025-12-11",
+    "kind": "technology_tie_up",
+    "with": "Indra Air Traffic Inc",
+    "what": "Teaming agreement to jointly develop and manufacture advanced air navigation systems for the Indian Navy.",
+    "opens": "The technology behind the new ship-borne tactical air navigation system, which has since produced two GRSE orders.",
+    "value_cr": null,
+    "doc": "F003",
+    "quote": "has entered into a teaming agreement with Indra Air Traffic Inc, a global leader in defence, air traffic and space technologies, to jointly develop and manufacture advanced air navigation systems for the Indian naval forces."
+   },
+   {
+    "date": "2025-10-08",
+    "kind": "mou",
+    "with": "Garden Reach Shipbuilders & Engineers Limited (GRSE)",
+    "what": "MoU for development of Advanced Naval Navigation Systems, followed by orders in January 2026 and Q2 FY27.",
+    "opens": "Entry into naval and shipbuilding electronics at the system level.",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "This is in continuation to our intimation dated October 8, 2025, regarding the Memorandum of Understanding (MoU) signed between the Company and Garden Reach Shipbuilders & Engineers Limited (“GRSE”) for the development of Advanced Naval Navigation Systems."
+   },
+   {
+    "date": "2026-11-24",
+    "kind": "mou",
+    "with": "SpacePixxel Technologies Private Limited (Pixxel)",
+    "what": "MoU to explore joint development of advanced satellite payloads, including miniaturised synthetic aperture radar electronics, and related subsystems.",
+    "opens": "A private-sector satellite customer and SAR payload electronics, beyond Centum's government space work.",
+    "value_cr": null,
+    "doc": "F036",
+    "quote": "Under the MoU, the parties will explore the joint development of advanced payload, including miniaturised Synthetic Aperture Radar (SAR) electronics, and related satellite subsystems."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Bharat Electronics Limited (BEL)",
+    "what": "MoU to jointly develop and manufacture electronic warfare, radar and secure military communication systems; signed in H1 FY26.",
+    "opens": "Collaboration with the main defence electronics PSU on system-level programmes.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Partnering with BEL to jointly develop and manufacture Electronic Warfare, Radar and Secure Military Communication systems for the Indian Armed Forces under a strategic collaboration."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "AI and data-centre build-out is driving demand for semiconductor capital equipment and power and grid products that Centum builds.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Yes, so the AI data center piece is clearly the main driver of the demand in the semiconductor piece."
+   },
+   {
+    "condition": "Shortages of memories, controllers, MLCCs and bare PCBs; PCB lead times have gone from about 8-12 weeks to 40-50 weeks, raising component prices, inventory and working capital.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Shortages in selected memories, controllers, MLCCs, and PCBs are extending lead times and increasing component prices, inventory requirements, and working capital."
+   },
+   {
+    "condition": "Global OEMs are localising electronics production in India and diversifying supply chains, choosing Indian EMS partners for the first time.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "We continue to see attractive opportunities in the industrial, automotive, and medical, particularly as global customers pursue localization in India and diversify their supply chains."
+   },
+   {
+    "condition": "Higher Indian defence capital budget with continued emphasis on indigenous design and manufacturing.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "Clearly, the increase of the defense capex budget has been important and significant"
+   },
+   {
+    "condition": "Higher defence spending in Europe and the Middle East, with capacity constraints there, is lifting export defence orders in Centum's EMS business.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "So we clearly are seeing the increased spending on defense hardware coming in over there."
+   }
+  ],
+  "summary": "The largest new thing at Centum is semiconductor-equipment manufacturing for one global anchor customer: it went from practically zero before FY26 to roughly ₹85-90 crore in H1 FY27 by an analyst's count, and management sees $45-50 million a year (about ₹380-425 crore) within two years, perhaps 16-20% of sales. Three new EMS customers in rail, industrial metrology and drones are each targeted at $10 million or more a year in two to three years but are still in qualification. In defence and space the company is moving from subsystems to complete systems: the HAL helicopter radar (₹66 crore development, ₹500-plus crore production to follow if it succeeds), ship-borne air navigation systems (about ₹80 crore ordered, ₹500 crore opportunity), a first ₹30 crore BTS export order, and a new systems plant with full-satellite integration. The order book is about ₹2,000 crore (₹959 crore BTS) and management guides 25-30% medium-term growth. On earnings, the fast-growing semiconductor and new-customer work is EMS at about 10% EBITDA, while the system programmes are BTS at 20-22% but mostly still in development; management now guides company margin at 12.5-13% near term and 14-15% in three to four years, lower than the 13-15% it gave in May 2026. The exit from the loss-making Canadian and French subsidiaries has removed a drag, so reported results now reflect the Indian business. Still unproven are the dependence on one semiconductor customer and AI data-centre spending, conversion of development orders into production, the Rafael joint venture and component-making plans (announcements only), and component shortages that are raising inventory and borrowing needs.",
+  "nothing_new_because": null
+ }
+}

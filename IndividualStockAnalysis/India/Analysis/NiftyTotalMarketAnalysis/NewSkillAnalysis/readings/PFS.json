@@ -1,0 +1,535 @@
+{
+ "symbol": "PFS",
+ "stamp": "b831612dbb7b1062c65da1ecf6153a7b",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:29:31",
+ "usage": {
+  "input": 64739,
+  "output": 10845,
+  "seconds": 101
+ },
+ "cost_usd": 0.9517120000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 454.0,
+   "sales_prev_ttm_cr": 585.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 110.0,
+   "sales_growth_latest_quarter": -0.16666666666666663,
+   "opm_pct": 14.0,
+   "industry": "Non Banking Financial Company (NBFC)",
+   "broad_industry": "Finance",
+   "market_value_rank": 1243
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106836491",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106721537",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106614194",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106830964",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-05-05",
+    "title": "Investor presentation",
+    "doc_id": "106609882",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 24, 2025.",
+    "doc_id": "106453069",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Appointment — Appointment of Mrs Rashmi Verma as Non- Executive Independent Director of the company w.e.f. November 24, 2025.",
+    "doc_id": "106453070",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 19, 2025.",
+    "doc_id": "106472519",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Appointment — Appointment of Mr Pikkili Ramana Murthy as Non- Executive Independent Director of the company w.e.f. December 19, 2025.",
+    "doc_id": "106472521",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — PTC India Financial Services Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106502522",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — seeking of shareholders approval through Postal Ballot for appointment of Mr. Pikkili Ramana Murthy as Independent Director held on January 20, 2026.",
+    "doc_id": "106502573",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Press Release — a press release dated January 20, 2026, titled \"Press Release for the quarter and nine months ended 31st December 2025\".",
+    "doc_id": "106502650",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "General Updates — the investor presentation for the quarter and nine months ended 31st December 2025",
+    "doc_id": "106502662",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "General Updates — the Sustainability Report for the FY 2024-2025",
+    "doc_id": "106503559",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Appointment — Appointment of Ms Richa Goyal as Head of Internal Audit of the company w.e.f. February 17, 2026.",
+    "doc_id": "106537907",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 17, 2026.",
+    "doc_id": "106537913",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Resignation — Resignation of Mr R Balaji as Managing Director & CEO of the company w.e.f. Jun 30, 2026.",
+    "doc_id": "106573957",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Resignation — Resignation of Mr Avijit Kishore as Other of the company w.e.f. May 06, 2026.",
+    "doc_id": "106582384",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Appointment — Appointment of Mr Rajiv Malhotra as Non- Executive Nominee Director of the company w.e.f. April 08, 2026.",
+    "doc_id": "106584149",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — PTC India Financial Services Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106609784",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated May 05, 2026, titled \"Press Release for the financial performance for the quarter and year ended 31st March 2026\".",
+    "doc_id": "106609841",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Approval of the Board for conduct of Postal Ballot seeking approval of shareholders'.",
+    "doc_id": "106643700",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 04, 2026.",
+    "doc_id": "106655033",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106655039",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Change in Management — change in Management i.e. extension of tenure of Shri Devesh Singh as Chief Risk Officer for a further term of two years with effect from 26th June 2026",
+    "doc_id": "106669376",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Change of Directors Reference our communications dated 30th March 2026 and 4th June 2026'.",
+    "doc_id": "106683209",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — PTC India Financial Services Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106714173",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — a press release dated July 28, 2026, titled \"Press Release- Financial Performance for the quarter ended June 30, 2026\".",
+    "doc_id": "106714233",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — Investors Presentation on the Financial Results for the quarter ended June 30, 2026",
+    "doc_id": "106714256",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Updates — 'Intimation of 20th Annual General Meeting of PTC India Financial Services Limited scheduled to be held on Thursday, 24th September 2026 at 12:00 P.M. (IST)'.",
+    "doc_id": "106750948",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Change in Management — extension of term of MD&CEO (Addl. Charge) and extension of term of Company Secretary",
+    "doc_id": "106814990",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106814991",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — PTC India Financial Services Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106830508",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Press Release - Financial Performance for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106830973",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'Intimation regarding change in the Corporate Office Address of the Registrar and Share Transfer Agent (RTA) of the Company'.",
+    "doc_id": "106841756",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "PTC India Financial Services is an RBI-classified Infrastructure Finance Company, 64.99% owned by PTC India Limited, that earns interest by lending to infrastructure projects and state power utilities. Loan assets were ₹3,684 crore at 30 September 2026: renewable energy ₹1,649.61 crore (about 45%), conventional power and transmission ₹778.59 crore, utilities ₹628.18 crore, others ₹230.48 crore, digital infrastructure ₹167.89 crore, transportation ₹124.19 crore, and wastewater and emerging infrastructure ₹105.06 crore. Total income was ₹114 crore in Q2 FY27 against ₹132 crore a year earlier, because the loan book shrank from ₹4,735 crore in March 2025 as bad loans were resolved and borrowers prepaid. The documents give no split of income by sector, only of the loan book.",
+  "new": [
+   {
+    "name": "Restart of infrastructure lending at scale",
+    "kind": "business_line",
+    "what": "After ten quarters of a shrinking loan book, the company sanctioned ₹3,098 crore and disbursed ₹1,595 crore of loans in Q2 FY27, against ₹117 crore disbursed the quarter before. Loan assets rose about 25% in one quarter to ₹3,684 crore, and management says about ₹2,500 crore of sanctioned loans are still waiting to be disbursed. It also won its first fresh bank funding in a long time, a ₹200 crore sanction from Central Bank of India, a new lender. This is the same business as before, but the change in volume is what will drive income.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Q2 FY27 (July to September 2026); sanctions had already picked up in FY26 at ₹3,448 crore",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 25,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Loan book of approximately ₹5,000 crore net of repayments by end of FY27; loan growth of at least 25% in coming years; budgeted full-year return on assets of 4.16%; spread not below 2% in future; leverage of around 4 to 4.5 times after 3 to 4 years",
+     "market": null
+    },
+    "numbers_note": "The 25% is sequential growth in loan assets (₹2,946 crore to ₹3,684 crore), not revenue; against a year earlier the book is flat (₹3,697 crore). Sanctions, disbursements and the ₹2,500 crore undisbursed pipeline are loan principal, not sales. The documents give no income figure for the new loans.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The ₹1,595 crore disbursed in Q2 FY27 alone is about 43% of the ₹3,684 crore loan book, with ₹2,500 crore more sanctioned and a ₹5,000 crore book targeted by March 2027. Loans made from this quarter onward would therefore earn well over a quarter of interest income.",
+    "earnings_effect": "Management says spreads will tighten for a couple of quarters while the portfolio is built, and that net interest margin will fall as borrowing replaces equity. The Q2 FY27 spread was 1.18% (yield 10.45%, cost of borrowing 9.27%), and return on assets was 3.49% for H1 FY27 against a full-year budget of 4.16%. Q2 FY27 profit after tax of ₹44.04 crore rested on a tax credit of ₹27.02 crore; profit before tax was ₹17.02 crore against ₹117.63 crore a year earlier.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Sanctions during the quarter were at the 36 quarters high at INR3,098 crores, while disbursements were at 19 quarters high of INR1,595 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "And the overall loan book, I think we are expecting that it should be up to -- net amount, it should be approximate INR5,000 crores by end of this year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Give us a couple of quarters when you will find spread metrics tightening for a bit because we are in the portfolio building phase."
+     }
+    ],
+    "watch": "Earlier disbursement targets were missed (₹1,000 crore expected in Q1 FY27, ₹117 crore delivered), prepayments cannot be predicted, and the 9.27% cost of borrowing leaves a thin spread on new loans."
+   },
+   {
+    "name": "Digital infrastructure and data centre lending",
+    "kind": "business_line",
+    "what": "The company began lending to the data centre value chain in FY26 and calls it a strategic entry into a sunshine segment. Digital infrastructure loans stood at ₹167.89 crore at 30 September 2026, about 4.6% of the loan book, and the sector was among those in the Q2 FY27 sanctions. Management says it may have been one of the early lenders to the sector.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The only figure is loans outstanding of ₹167.89 crore (about 4.6% of ₹3,684 crore loan assets) from the Q2 FY27 presentation; this is loan principal, not income.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Digital infrastructure is ₹167.89 crore of the ₹3,684 crore loan book, about 4.6%, and interest income should follow the book roughly in proportion. The documents give no target for the segment, so this band assumes its share holds as the book grows.",
+    "earnings_effect": "Not stated for this segment; management says in general that sunshine sectors are meant to improve risk-adjusted returns and net interest margin.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Our foray into the data center ecosystem, CBG ecosystem and CBG marks a strategic entry into high-growth sunshine infrastructure segments aligned with the Indian digital infrastructure expansion."
+     },
+     {
+      "doc": "T1",
+      "quote": "So INR3,000 crores during the quarter is across renewable energy, roads, digital infrastructure"
+     }
+    ],
+    "watch": "The company has little lending history in this sector, and the documents give no yield, borrower or sanction figure for it."
+   },
+   {
+    "name": "Compressed biogas, oil and gas and other emerging infrastructure loans",
+    "kind": "business_line",
+    "what": "In FY26 the company sanctioned loans in compressed biogas (CBG) and oil and gas, and it lists electric mobility, water treatment, energy storage and biofuels among its focus areas. CBG was again among the sectors in the Q2 FY27 sanctions. Some of the gas and oil loans were not disbursed on time because the borrowers' construction ran late.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The Q2 FY27 presentation shows 'Wastewater & Emerging Infra' loans of ₹105.06 crore (about 2.9% of the book); it does not say how much of this, or of any other category, is CBG or oil and gas.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no loan, sanction or income figure for CBG or oil and gas specifically, and no target. The nearest disclosed category is ₹105.06 crore of a ₹3,684 crore book.",
+    "earnings_effect": "Not stated for these sectors; management says select sunshine sectors are intended to improve overall risk-adjusted returns and the net interest margin.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "From a sectoral perspective, FY '26 saw diversification across renewable, DISCOMs, oil and gas, roads, compressed biogas and emerging data center value chain."
+     },
+     {
+      "doc": "T2",
+      "quote": "like say, some gas or some oil-producing companies, we have sanctioned a few loans, which were expected to be disbursed, but they have not done their constructions as per their schedule."
+     }
+    ],
+    "watch": "These are construction-stage loans that have already slipped on disbursement, and management itself says electric mobility has had varying degrees of success."
+   },
+   {
+    "name": "Renewable energy and energy transition share of the book rising to 45%",
+    "kind": "business_line",
+    "what": "Renewable energy has long been the company's main lending area; management says it has been seen as a niche renewables lender since about 2014. The share of renewable loans rose to about 45% of the book (₹1,649.61 crore) in Q2 FY27, and management now also cites the energy transition ecosystem as a newer area. This is growth in the existing core, not a new business.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Long-standing; share reached about 45% in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 45% is a share of loan assets (₹1,649.61 crore of ₹3,684 crore), not of income; no income by sector is given.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Renewable loans are already ₹1,649.61 crore, about 45% of the ₹3,684 crore loan book, and renewables were among the sectors in the ₹3,098 crore of Q2 FY27 sanctions.",
+    "earnings_effect": "Not stated; management declined to give the yield on incremental renewable lending.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our renewable energy portfolio has increased to approximately 45% during this quarter, reflecting our continued focus on sustainable infrastructure and our ability to identify and execute opportunities in this segment."
+     },
+     {
+      "doc": "T1",
+      "quote": "This includes opportunities across renewable energy as well as newer area of energy transition ecosystem."
+     }
+    ],
+    "watch": "The yield on new renewable loans was not disclosed, so it is unproven that they earn an adequate spread over a 9.27% cost of borrowing."
+   },
+   {
+    "name": "Structured finance portfolio",
+    "kind": "product",
+    "what": "In FY26 the company said it was building a structured finance portfolio of tailored loans for existing relationships, expecting it to lift portfolio yield over the medium term. The FY27 plan still lists deepening structured financing capabilities. No size is given.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no loan amount, income or target for structured finance.",
+    "earnings_effect": "Management expects it to strengthen portfolio yield over the medium term; no figure is given.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We also made steady progress in building our structured finance portfolio, leveraging our strong relationship base to create tailored financing solutions."
+     },
+     {
+      "doc": "T3",
+      "quote": "This diversification into the value chain segment is expected to further strengthen portfolio yield over the medium term."
+     }
+    ],
+    "watch": "It was not mentioned on the latest call, and the new management has paused the financial-institution and SME book to refocus on core infrastructure, so its priority is uncertain."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Management expects Indian infrastructure investment to keep growing for a decade or more, giving a lender of its type plenty of projects to finance.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "We believe that the India infrastructure story is good for at least the next decade, if not the next 2 decades."
+   },
+   {
+    "condition": "Borrowers, chiefly state utilities and DISCOMs, have been prepaying and refinancing loans; prepayments were ₹1,105 crore in FY26 and shrank the loan book.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "At the same time, prepayments during the year led to a moderation in AUM."
+   },
+   {
+    "condition": "The company's cost of borrowing is high for its A-level credit rating, leaving a spread of only 1.18% in Q2 FY27; management hopes a rating upgrade and new bank lines will bring it down.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Average yield for the period is 10.45% against the average cost of borrowing of 9.27%."
+   },
+   {
+    "condition": "Lending rates that DISCOMs will accept are too low for the company, limiting how much it can relend to its traditional state-utility customers.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Obviously, we're not going to lend at the rates that you seem to be referring to, lending not for the sake of lending to DISCOMs."
+   }
+  ],
+  "summary": "The main new thing at PTC India Financial Services is not a new business but a restart of its old one. After ten quarters of a shrinking book, it sanctioned ₹3,098 crore and disbursed ₹1,595 crore in Q2 FY27, lifting loan assets 25% in a quarter to ₹3,684 crore, with ₹2,500 crore more sanctioned and a ₹5,000 crore target for March 2027. Genuinely new areas are small: digital infrastructure and data centre loans are ₹167.89 crore (about 4.6% of the book), and compressed biogas, oil and gas and structured finance have no stated size. Sales have not yet responded: trailing four-quarter sales are ₹454 crore against ₹585 crore before, and Q2 FY27 total income was ₹114 crore against ₹132 crore. Earnings are weaker than the headline suggests, since Q2 profit after tax of ₹44 crore rested on a ₹27 crore tax credit, the spread is 1.18%, and management says spreads will tighten further while the book is built. Asset quality also slipped: a ₹124 crore road loan (Kundli Manesar) turned bad and net Stage 3 assets rose from ₹47 crore to ₹105 crore. Still unproven are whether disbursements continue after earlier missed targets, whether borrowing costs fall, and what comes of the parent's divestment process, on which management would not comment.",
+  "nothing_new_because": null
+ }
+}

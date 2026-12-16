@@ -1,0 +1,1002 @@
+{
+ "symbol": "NESTLEIND",
+ "stamp": "91bbc3b55eb6d3dbb2bf5e8aafec0f98",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:28:24",
+ "usage": {
+  "input": 59421,
+  "output": 12187,
+  "seconds": 108
+ },
+ "cost_usd": 0.962848,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 25581.0,
+   "sales_prev_ttm_cr": 21024.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 6788.0,
+   "sales_growth_latest_quarter": 0.20269312544294826,
+   "opm_pct": 24.0,
+   "industry": "Packaged Foods",
+   "broad_industry": "Food Products",
+   "market_value_rank": 32
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106731596",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106723666",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Resignation — Resignation of Mr Anurag Patnaik as Other of the company w.e.f. December 31, 2025.",
+    "doc_id": "106435286",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — update on a one-on-one meet with an institutional investor held on 12th November 2025",
+    "doc_id": "106439007",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — 'Re-lodgement of Transfer Requests of Physical Shares: RTA Report for the month ended 31.10.2025'.",
+    "doc_id": "106439784",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "General Updates — intimation of one-on-one meet(s) with analyst(s) / institutional investor(s) scheduled on 24th November 2025 and 25th November 2025.",
+    "doc_id": "106449945",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Appointment — Appointment of Mr Mandeep Chhatwal as an Additional Director (Non- Executive Director) of the Company w.e.f. January 01, 2026.",
+    "doc_id": "106451434",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "General Updates — Update on a one-on-one meet with an analyst held on 24th November 2025",
+    "doc_id": "106453062",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106454332",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "General Updates — intimation of a meet with group of institutional investors and analysts scheduled on 2nd December 2025 in Mumbai, India",
+    "doc_id": "106455109",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — intimation of one-on-one meet(s) with analyst(s) scheduled on 4th December 2025 and 5th December 2025",
+    "doc_id": "106456794",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — update on Analyst/ Institutional Investor Meet - Virtual participation in a investor conference held on 28th November 2025",
+    "doc_id": "106456976",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Action(s) taken or orders passed — Intimation regarding receipt of an Order from Office of the Commissioner of GST and Central Excise, Chennai for the tax period 2018-23",
+    "doc_id": "106459224",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "General Updates — update on a meet with group of institutional investors and analysts held on 2nd December 2025",
+    "doc_id": "106459573",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — Update on one-on-one meet(s) with analyst(s) held on 4th December 2025",
+    "doc_id": "106461141",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — Intimation of one-on-one meet(s) with institutional investor(s) scheduled on 10th December 2025",
+    "doc_id": "106461164",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — update on a one-on-one meet with an analyst held on 5th December 2025",
+    "doc_id": "106461794",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Updates — 'Re-lodgement of Transfer Requests of Physical Shares for the month ended 30th November 2025'.",
+    "doc_id": "106464168",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Change in Management — changes in the Directors and Senior Management of the Company",
+    "doc_id": "106465211",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — Update on one-on-one meet(s) with institutional investor(s) held on 10th December 2025",
+    "doc_id": "106465334",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106467190",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "General Updates — intimation under Regulation 30 and Schedule III of the SEBI Listing Regulations 2015: Submission of copy of resignation email of Senior Management Personnel",
+    "doc_id": "106489343",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — nomination of Mr. Edouard Mac Nab as Executive Director Finance & Control and CFO (KMP) w.e.f. 1st March 2026, subject to approvals",
+    "doc_id": "106499428",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Update on material litigations (Income Tax related matters)",
+    "doc_id": "106504029",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — 'Re-Lodgement of transfer requests of physical shares for the period 1st December 2025 to 6th January 2026'.",
+    "doc_id": "106508117",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Nestle India Limited has submitted to the Exchange, the unaudited financial results (standalone and consolidated) for third quarter and nine months ended 31st December 2025.",
+    "doc_id": "106512908",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Appointment — Appointment of Mr Edouard Dominique Jean Mac Nab as Executive Director of the company w.e.f. March 01, 2026.",
+    "doc_id": "106512929",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Appointment — Appointment of Mr Edouard Dominique Jean Mac Nab as Chief Financial Officer of the company w.e.f. March 01, 2026.",
+    "doc_id": "106512930",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Change in Management — : a) appointment of Mr. Edouard Dominique Jean Mac Nab as an Additional Director and Whole-time Director (KMP); b) recommended to the members the appointment of Mr. Jagdeep Singh Marahar, as a Whole-time Director (KMP) w.e.f. 1st June 2026, and appointment of Mr. Jagdeep Singh Marahar as Head of Technical (KMP) w.e.f. 1st May 2026; and c) recommended to the members the appointment of Mr. Mandeep S",
+    "doc_id": "106512949",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — Nestle India Limited has informed the Exchange that Board of Directors approved (in-principle) investments in two special purpose vehicles (SPVs), subject to customary closing conditions, for establishing captive renewable energy power plants",
+    "doc_id": "106512968",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Strong Double-Digit Sales Growth and Record Turnover Mark SuccessfulQuarter for Nestlé India\".",
+    "doc_id": "106512973",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — Newspaper advertisement regarding dispatch of Notice of Postal Ballot electronically",
+    "doc_id": "106532625",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Change in Management — disclosure of changes in the Senior Management of the Company",
+    "doc_id": "106551480",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "General Updates — Intimation of one-on-one meet(s) with institutional investor(s)",
+    "doc_id": "106553084",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "General Updates — update on a one-on-one meet (virtual) with an institutional investor",
+    "doc_id": "106558430",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — Update on a one-on-one meet (virtual) with an institutional investor held on 17th March 2026",
+    "doc_id": "106559566",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Capacity addition — the addition of a new Munch production line at the Sanand Factory, Gujarat",
+    "doc_id": "106561432",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — Update on a one-on-one meet (virtual) with an institutional investor held on 23rd March 2026",
+    "doc_id": "106564112",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Capacity addition — intimation regarding an addition of a new Maggi Noodles production line at the Sanand Factory, Gujarat",
+    "doc_id": "106577518",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Updates — 'Newspaper advertisement Public Notice regarding Intimation to the shareholders about opening of Special Window by SEBI for Transfer and Dematerialisation of Physical Securities'.",
+    "doc_id": "106589628",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Outcome of Board Meeting — Nestle India Limited has submitted to the Exchange, the financial results for the fourth quarter and financial year ended 31st March 2026.",
+    "doc_id": "106595477",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Press Release — a press release dated April 21, 2026, titled \"Consumer First. Brand Strong. Future Ready\".",
+    "doc_id": "106595484",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — convening of 67th Annual General Meeting (\"AGM\") on Friday, 3rd July 2026 through Video Conferencing/ OtherAudio-Visual Means (VC/ OAVM).",
+    "doc_id": "106595485",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — Disclosure under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106596001",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — 'Newspaper advertisement dated 24.04.2026 Public Notice regarding loss of share certificate(s)'.",
+    "doc_id": "106599704",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — Intimation of a one-on-one meet with an analyst scheduled to be held on 12th May 2026",
+    "doc_id": "106613151",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Updates — 'Newspaper advertisement Public Notice regarding intimation to the shareholders about 100-Days Campaign by IEPFA - Saksham Niveshak '.",
+    "doc_id": "106614565",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — Update on a one-on-one meet with an analyst held on 12th May 2026",
+    "doc_id": "106618854",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Updates — 'Newspaper advertisement dated 19th May 2026 Public Notice regarding loss of share certificate(s)'.",
+    "doc_id": "106629968",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — Intimation of participation in investor conference(s) scheduled for 2nd June 2026 and 3rd June 2026",
+    "doc_id": "106641876",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — Update on participation in the investor conference held on 2nd June 2026",
+    "doc_id": "106652794",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — Update on participation in the investor conference held on 3rd June 2026",
+    "doc_id": "106654078",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "General Updates — Business Responsibility and Sustainability Report for the financial year ended 31st March 2026",
+    "doc_id": "106656428",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "News Verification — The Exchange has sought clarification from Nestle India Limited with respect to recent news item captioned Nestle India declines 3% after FSSAI issues notice over alleged insect detection in Maggi. The response from the Company is awaited.",
+    "doc_id": "106662018",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "News Verification — The Exchange has sought clarification from Nestle India Limited with respect to recent news item captioned Nestle India declines 3% after FSSAI issues notice over alleged insect detection in Maggi. The response from the Company is attached.",
+    "doc_id": "106662200",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Updates — 'Newspaper advertisement Public Notice regarding intimation to the shareholders about opening of Special Window by SEBI for Transfer and Dematerialisation of Physical Securities'.",
+    "doc_id": "106665691",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Updates — 'Newspaper advertisement published on 18th June 2026 Public Notice regarding loss of share certificate(s)'.",
+    "doc_id": "106667008",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Action(s) taken or orders passed — Nestle India Limited has informed the Exchange Intimation regarding receipt of an Order from Superintendent of Taxes Charge-IV, Agartala Kar Bhavan, Palace Compound, West Tripura District, Tripura",
+    "doc_id": "106698830",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Nestle India Limited has submitted to the Exchange, the Unaudited Financial Results (standalone and consolidated) for the first quarter ended 30th June 2026",
+    "doc_id": "106706181",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — a press release dated July 22, 2026, titled \"Nestlé India delivered robust 25.4% sales growth led by strong volume growth - All four product groups recorded strong double-digit growth\".",
+    "doc_id": "106706184",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — 'Newspaper advertisement Public Notice regarding loss of share certificate(s)'.",
+    "doc_id": "106710115",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Updates — 'Newspaper advertisement Public Notice regarding intimation to the shareholders aboutopening of another Special Window by SEBI for Transfer and Dematerialisation of PhysicalSecurities'.",
+    "doc_id": "106739379",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — Intimation of a one-on-one meet with an institutional investor schedule for 31st August 2026",
+    "doc_id": "106754537",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Action(s) taken or orders passed — intimation regarding receipt of an Order from the Office of the Principal Commissioner of Customs Air Cargo Complex (Import), New Customs House, Near IGI Airport, New Delhi 110 037",
+    "doc_id": "106756971",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Action(s) taken or orders passed — Intimation regarding receipt of an Order from the Office of the Principal Commissioner of Customs, Mundra Port, Kutch, Gujarat 370 421",
+    "doc_id": "106757760",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Acquisition — Execution of Share Subscription and Shareholders Agreement on 27th August 2026",
+    "doc_id": "106759855",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Update on a one-on-one meet with an institutional investor held on 31st August 2026",
+    "doc_id": "106762934",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Action(s) taken or orders passed — Intimation regarding receipt of an Order-in-Appeal from GST Department, Tamil Nadu for the tax period 2017-2020",
+    "doc_id": "106776891",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — Intimation of participation in investor conference scheduled for 21st September 2026",
+    "doc_id": "106780655",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "News Verification — The Exchange has sought clarification from Nestle India Limited with respect to recent news item captioned FSSAI initiates legal action against Nestle India on baby formula, shares fall 2%. The response from the Company is awaited.",
+    "doc_id": "106784488",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "News Verification — The Exchange has sought clarification from Nestle India Limited with respect to recent news item captioned FSSAI initiates legal action against Nestle India on baby formula, shares fall 2%. The response from the Company is attached.",
+    "doc_id": "106784836",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — Update on participation in the investor conference held on 21st September 2026",
+    "doc_id": "106786558",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — Nestle India Limited has submitted to the Exchange, the Unaudited Financial Results (standalone and consolidated) for the second quarter and half year ended 30th September 2026",
+    "doc_id": "106818387",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — a press release dated October 15, 2026 on unaudited financial results, titled \"Nestlé India Delivers Strong Volume-Led Growth across Product Groups\".",
+    "doc_id": "106818424",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Change in Management — Disclosure of nominations/ changes in the Senior Management of the Company effective from 1st January 2027, subject to necessary approvals",
+    "doc_id": "106823888",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Action(s) taken or orders passed — the Intimation regarding receipt of an Order from the Regional Office of Employees Provident Fund Organisation, Mysuru-19",
+    "doc_id": "106872635",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Updates — 'Intimation of participation in investor conference scheduled for 10th December 2026'.",
+    "doc_id": "106879045",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — 'Update on participation in the investor conference held on 10th December 2026'.",
+    "doc_id": "106883845",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Nestlé India makes and sells branded packaged food and beverages to Indian households and to out-of-home customers: MAGGI noodles and culinary, NESCAFÉ coffee, KITKAT and Munch confectionery, MILKMAID, and infant and dairy nutrition (CERELAC, LACTOGEN, NAN, EVERYDAY). It reports four product groups, but the documents give no split of sales between them. Management says its products reach two out of three Indian households through about 6.2 million outlets, and that 96% of ingredients are sourced in India. Sales of the last four quarters were ₹25,581 crore, up about 22% on the four quarters before, with a 24% operating margin in the latest quarter.",
+  "new": [
+   {
+    "name": "Premium portfolio (KITKAT Delight, NESCAFÉ Roastery and cans, Pro Plan, NESPRESSO)",
+    "kind": "product",
+    "what": "Management groups its higher-priced products into a 'premium portfolio' and calls it a future growth engine. Its share of sales has risen from 11% in 2021 to 14% in FY 2025-26, and it is growing about 5 percentage points faster than the company as a whole. E-commerce and quick commerce are used as the launch pad for these products.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Share of sales measured from 2021 (11%) to FY 2025-26 (14%)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 14,
+     "growth_pct": 17,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 14% share and the roughly 17% growth (a compound annual rate since 2021) come from the presentation slide, on a standalone basis and described as internal best estimates. No rupee revenue is stated for the premium portfolio.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "It is already 14% of sales and growing about 500 basis points faster than the total. If that gap holds for three years, the share would move into the mid-to-high teens.",
+    "earnings_effect": "Margin of the premium portfolio is not stated. Management says premium products need different, heavier media and on-ground support as a percentage of sales, while saying volume and premiumisation together are supporting profitability.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "If you look at our premium portfolio, the contribution has grown rapidly from 11% to 14%."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, the premium part is growing by close to 500 bps ahead of overall growth."
+     }
+    ],
+    "watch": "The portfolio is a management grouping with no disclosed revenue or margin, and management itself flags a possible short-term slowdown in consumption."
+   },
+   {
+    "name": "E-commerce and quick-commerce channel",
+    "kind": "customer_class",
+    "what": "Sales through online marketplaces and quick-commerce platforms (Blinkit, Instamart, Zepto and others) have become a major route for new launches and premium products. The presentation says the contribution of e-commerce has doubled since 2021. Management says it is gaining share on most brands on these platforms and has among the best fill rates across about 6,000 dark stores.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Contribution has doubled since 2021, per the presentation",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "When an analyst asked for the current e-commerce contribution, management did not give a figure; only the '2x since 2021' statement is available.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no share of sales or revenue for the channel, only that its contribution has doubled since 2021 and that the company is growing ahead of the market there.",
+    "earnings_effect": "Not stated; management says the channel helps premiumise the portfolio and launch innovations faster.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And then q-commerce has come in, and now it is playing a pivotal role in some of our culinary, nutritional portfolio, new products, confectionery."
+     },
+     {
+      "doc": "T1",
+      "quote": "And I am happy to report on most of our brands, we are growing ahead of the market wherever players share that data."
+     }
+    ],
+    "watch": "Management itself says channel growth can mislead because platforms are adding dark stores and cities, and no share-of-sales figure is disclosed."
+   },
+   {
+    "name": "Rural reach through direct distribution",
+    "kind": "customer_class",
+    "what": "The company has expanded its distributor and re-distributor points from about 13,500 in 2021 to about 45,300, and the presentation shows village coverage rising from about 110,200 to about 219,700. Management says rural still contributes about half of what it does at peer companies, and that rural is growing faster than urban. This is a customer class the company was thin in, now being opened with ₹5 and ₹10 packs.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Expansion measured from 2021 to FY 2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The call says distribution points rose 'close to four times', while the slide figures (13,500 to 45,300) are about 3.4 times. The call says 500,000 outlets were added over five years; the slide says since 2023 (5.7 million to 6.2 million). No rural share of sales is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No rural revenue or share is stated; the only sizing is management's remark that the rural contribution is half that of some peers.",
+    "earnings_effect": "Not stated; rural growth rests on low price-point packs, which management says must be delivered while maintaining profitability.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But our distribution points have gone up by close to four times."
+     },
+     {
+      "doc": "T1",
+      "quote": "We still have half of what some of our peer group companies are."
+     },
+     {
+      "doc": "T1",
+      "quote": "What we are eager is rural grows faster than urban. And that is what is more important. And right now it is doing."
+     }
+    ],
+    "watch": "This is wider reach for existing brands rather than a new business, and the documents give no rural sales figure to show how much it adds."
+   },
+   {
+    "name": "Pet nutrition (Purina: Pro Plan, Felix, Friskies)",
+    "kind": "business_line",
+    "what": "Nestlé India has entered dog and cat food using its parent's Purina brands, sold through vets, specialty stores and breeders. Pro Plan for cats was recently launched and the Friskies launch is being accelerated. Management says it is gaining share in cat food and growing strongly, but describes the business as one of its acorns next to the big trees of MAGGI, NESCAFÉ and KITKAT.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Described as entered 'in the recent past'; no date given",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The presentation shows '13 Million packs' beside what appears to be the pet-care brand for April 2025 to March 2026, but the slide text does not label it clearly, so it is not used as a figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, growth rate or target is stated; management's own framing as an acorn beside the core brands implies it is small against ₹25,581 crore of sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are one of the leading players in terms of pet nutrition across the world, and very proud to share that Nestlé India is very active both in the dog and the cat nutrition space."
+     },
+     {
+      "doc": "T1",
+      "quote": "No, just maybe I will add just on pet food, the cat food is we gain market share in that category and it is a category that is growing now, and where we are growing actually, also very strongly."
+     },
+     {
+      "doc": "T1",
+      "quote": "I call them Acons, so while we have the big trees of MAGGI and NESCAFÉ, KITKAT, these are the Acons which will build and will give us a chance to address more consumers and consumption occasions."
+     }
+    ],
+    "watch": "No sales figure is disclosed, so a contribution visible against total sales is unproven."
+   },
+   {
+    "name": "NESPRESSO capsules, machines and boutiques",
+    "kind": "product",
+    "what": "The company has officially introduced NESPRESSO in India, selling online and through four boutique stores in three cities, with machines and service support. Management says traction has positively surprised it. Pods sell at about ₹100 each, the top of the coffee price ladder.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Recently introduced; boutiques expanded 'in the last one year'",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is stated; four boutiques in three cities and management's acorn description indicate it is small against total sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "If you look at one of our most premium entries NESPRESSO in the last one year we have expanded, we now have four boutique stores in three cities, and we are seeing great traction on NESPRESSO across the country."
+     },
+     {
+      "doc": "T1",
+      "quote": "I keep on saying that given the booming affluent population, I think NESPRESSO has a long, long runway to sort of work on."
+     }
+    ],
+    "watch": "It serves a narrow affluent base and no sales number is given."
+   },
+   {
+    "name": "Cold and ready-to-drink coffee (NESCAFÉ Ready to Drink, Duo Gusto machine)",
+    "kind": "product",
+    "what": "NESCAFÉ is being extended into cold coffee: ready-to-drink cans with new Vietnamese Latte and iced cappuccino variants, Ice Roast for home use, and a Duo Gusto machine that dispenses both hot and cold drinks out of home. Management cites cold coffee as one in four cups in summer.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not dated; the variants were 'just launched' as of August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Cold coffee is 26% of India's coffee cups in summer and 19% in winter (presentation)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is stated for ready-to-drink or cold formats; the only sizing is the share of coffee cups consumed cold.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The NESCAFÉ Ready to Drink, it has been one of our most successful launches and we are further strengthening it."
+     },
+     {
+      "doc": "T1",
+      "quote": "One out of four coffee cups in summers is cold."
+     }
+    ],
+    "watch": "Its contribution to coffee sales is not disclosed."
+   },
+   {
+    "name": "Breakfast cereals under the Munch brand",
+    "kind": "product",
+    "what": "The company has taken its Munch confectionery brand into breakfast cereals, making Munch a master brand across both categories. Management reports 'great success' but gives no figures.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated; an analyst called it one of three new businesses",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or target for cereals.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I think let me start with the cereals part of the business. We have seen some great success on the Munch portfolio."
+     }
+    ],
+    "watch": "There is no number to show cereals are more than a small extension."
+   },
+   {
+    "name": "New Munch and MAGGI lines at Sanand, Gujarat",
+    "kind": "capacity",
+    "what": "The company added a Munch line of about 8,300 tonnes a year at Sanand in FY 2025-26, and a MAGGI noodles line of about 20,500 tonnes a year in FY 2026-27. The MAGGI line sits on top of existing Sanand capacity of about 141,600 tonnes running at about 80% utilisation. Management also says KITKAT ran out of capacity and more is being added.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Munch line disclosed 19 March 2026; MAGGI line disclosed 1 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 315,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹315 crore is the sum of the two filings: about ₹225 crore for Munch and about ₹90 crore for MAGGI. On the call management said the new MAGGI line cost 'close to Rs.170 Crores plus', which differs from the ₹90 crore in the filing; the documents do not reconcile the two. Total capital spending since 2020 is stated as more than ₹6,400 crore (INR 64 billion).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The MAGGI line adds about 14% to Sanand's noodle capacity (20,500 on 141,600 tonnes), but the company makes both products at other factories too and gives no revenue per tonne.",
+    "earnings_effect": "Not stated; both lines are funded from internal accruals.",
+    "evidence": [
+     {
+      "doc": "F035",
+      "quote": "we hereby submit that a new Munch production line has been added at the Sanand Factory, Gujarat"
+     },
+     {
+      "doc": "F037",
+      "quote": "we wish to inform you of the addition of a new Maggi Noodles production line at the Sanand Factory, Gujarat."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, we did run out of capacity, we are putting in more capacity, but the growth we are seeing is equally strong."
+     }
+    ],
+    "watch": "This is more capacity for existing products, and it pays off only if double-digit volume growth continues once the GST benefit is in the base."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-27",
+    "kind": "acquisition",
+    "with": "Radiance KA Sunshine Seven Private Limited",
+    "what": "Agreement to acquire a 26% equity stake in a special-purpose company that will set up a captive renewable energy power plant for one of the company's factories. The board had approved in principle investments in two such vehicles on 30 January 2026.",
+    "opens": "Captive renewable power for a manufacturing facility; it does not open a new line of sales.",
+    "value_cr": null,
+    "doc": "F064",
+    "quote": "the Company has entered into a Share Subscription and Shareholders’ Agreement for the acquisition of a 26% equity stake, on a fully diluted basis, in Radiance KA Sunshine Seven Private Limited"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The GST change in the second half of calendar 2025 lifted demand; management says it saw an upside rather than a disruption, and analysts count it among the reasons for the growth step-up. It now enters the base for comparison.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "So, if you recollect, we did not have a GST downside in Q3 of the calendar year last year nor did we have a downside in Q4 of the calendar year we actually saw an upside and I think that is a proof of how well the team has executed it."
+   },
+   {
+    "condition": "Indian consumers are shifting from tea towards coffee, including cold coffee; NESCAFÉ has had 20 consecutive quarters of double-digit growth.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, if you move to coffee, a few decades back, minus south we would say India is a tea market that is shifting, that is shifting rapidly, and I am sure all of you encounter it."
+   },
+   {
+    "condition": "Market growth in packaged food is slowing and food inflation is rising; the presentation calls consumption a short-term watch-out.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The fact is, we are seeing a little bit of slowdown in market growth, as reported by Nielsen, also there is a little bit of impact on food inflation"
+   },
+   {
+    "condition": "Geopolitical disruption is raising energy, packaging, edible oil and freight costs and making the currency volatile.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "There are some costs which are going up of things like energy, packaging, oil, shipping disruptions, there is volatility in the currency, does it concern us?"
+   },
+   {
+    "condition": "The food regulator was reported to have started legal action over baby formula in September 2026, after a reported notice on MAGGI in June 2026. The company's replies to the exchange are not reproduced in the documents, so the substance and outcome are unknown.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F068",
+    "quote": "The Exchange has sought clarification from Nestle India Limited with respect to recent news item captioned FSSAI initiates legal action against Nestle India on baby formula, shares fall 2%. The response from the Company is awaited."
+   }
+  ],
+  "summary": "Little at Nestlé India is truly new at a scale that matters against ₹25,581 crore of sales. The roughly 22% rise in trailing sales comes mainly from the existing brands (MAGGI, NESCAFÉ, KITKAT, Munch) selling more volume, helped by the GST change, advertising up about 40% year on year for several quarters, wider rural distribution and quick commerce. The genuinely new businesses are pet food, NESPRESSO, breakfast cereals and ready-to-drink coffee; management gives no revenue for any of them and itself calls them acorns beside the big trees. The one new-ish element with a number is the premium portfolio, at 14% of sales (11% in 2021) and growing about 5 points faster than the company, which could reach the mid-to-high teens in three years. On earnings, the finance chief says margins will be held in line with the past record, with a savings programme of 2.6% of sales in 2025 funding the advertising; in FY 2025-26 EBITDA grew 11.2% against revenue growth of 14.9%. Still unproven are whether double-digit volume growth survives the GST base (latest quarter growth was 20.3%, against 25.4% the quarter before), how large the new businesses really are, and the effect of cost inflation and the reported food-regulator actions.",
+  "nothing_new_because": null
+ }
+}

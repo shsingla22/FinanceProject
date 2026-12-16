@@ -1,0 +1,858 @@
+{
+ "symbol": "INDHOTEL",
+ "stamp": "2063c5aaf7e22ebcf5b7418a6952c909",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:51:15",
+ "usage": {
+  "input": 109624,
+  "output": 18631,
+  "seconds": 161
+ },
+ "cost_usd": 1.6222320000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 10430.0,
+   "sales_prev_ttm_cr": 9040.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2484.0,
+   "sales_growth_latest_quarter": 0.2170504654581087,
+   "opm_pct": 28.0,
+   "industry": "Hotels & Resorts",
+   "broad_industry": "Leisure Services",
+   "market_value_rank": 109
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106832135",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106711384",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106622832",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540042",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106434198",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-21",
+    "title": "Investor presentation",
+    "doc_id": "106823662",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-24",
+    "title": "Investor presentation",
+    "doc_id": "106753843",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106444560",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106458404",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106472648",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Press Release — a press release dated December 19, 2025, titled \"IHCL, GVK-BHUPAL FAMILY REDEFINE ALLIANCE; TRANSITIONS FROM JOINT VENTURE TO A LONG-TERM MANAGEMENT ARRANGEMENT\".",
+    "doc_id": "106472667",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106483067",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Rescission/termination(s) — Rescission/termination(s)",
+    "doc_id": "106483069",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106498267",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106499334",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"IHCL on Sustained Growth Momentum; reaches portfolio of 615 hotels with 360 in operations and a pipeline of 255 hotels\".",
+    "doc_id": "106521934",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — The Indian Hotels Company Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532000",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — a press release dated February 12, 2026, titled \"IHCL ANNOUNCES FINANCIAL RESULTS FOR Q3 FY 2025-26\".",
+    "doc_id": "106532047",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106534195",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Press Release — a press release dated April 07, 2026, titled \"IHCL ACCELERATES PORTFOLIO EXPANSION; REACHES 628 HOTELS MARKS A YEAR OF INORGANIC & SUSTAINED ORGANIC GROWTH WITH 373 IN OPERATIONS AND A PIPELINE OF 255 HOTELS\".",
+    "doc_id": "106582664",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106596064",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Outcome of Board Meeting — The Indian Hotels Company Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106617094",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Press Release — a press release dated May 11, 2026, titled \" IHCL announces Financial Results for Q4 and full year FY 2025-26 \".",
+    "doc_id": "106617146",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106617281",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — 'Communication to Shareholders - Intimation on Tax Deduction on Dividend'.",
+    "doc_id": "106629408",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Updates — 'Business Responsibility and Sustainability Reporting for FY 2025-26'.",
+    "doc_id": "106655272",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — 'letters to the Shareholders whose e-mail addresses are not registered with Company/RTA/DPs'.",
+    "doc_id": "106656090",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Press Release — a press release dated July 07, 2026, titled \"IHCL CLOCKS 20 SIGNINGS AND 11 HOTEL OPENINGS IN Q1 FY2027 REACHES A PORTFOLIO OF 645 HOTELS WITH OVER 66,000 KEYS\".",
+    "doc_id": "106688743",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — The Indian Hotels Company Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106705322",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — a press release dated July 21, 2026, titled \"The Indian Hotels Company Limited has informed the Exchange regarding a press release dated July 21, 2026, titled \"IHCL ANNOUNCES FINANCIAL RESULTS FOR Q1 FY 2026-27\".\".",
+    "doc_id": "106705339",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - ESG Rating",
+    "doc_id": "106713552",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106739909",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Amalgamation/Merger — Scheme of Arrangement between Oriental Hotels Limited and The Indian Hotels Company Limited and their respective shareholders",
+    "doc_id": "106753714",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Press Release — a press release dated August 24, 2026, titled IHCL and Oriental Hotels Limited announce Merger\".",
+    "doc_id": "106753741",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Press Release — a press release dated October 12, 2026, titled \"DIVERSIFIED BRANDSCAPE POWERS IHCL TO A 670-HOTEL PORTFOLIO CLOCKS 47 SIGNINGS AND 20 HOTEL OPENINGS IN H1 FY2027.\"",
+    "doc_id": "106814663",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106820545",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Outcome of Board Meeting — The Indian Hotels Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106823530",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Press Release — a press release dated October 21, 2026, titled \"IHCL ANNOUNCES FINANCIAL RESULTS FOR Q2 FY2027\".",
+    "doc_id": "106823566",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106874416",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Updates — 'Intimation to the holders of physical shares to furnish KYC details'.",
+    "doc_id": "106877808",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Updates — Specimen copy of the Intimation letter sent to the shareholders of the Company to claim their unclaimed dividend(s).",
+    "doc_id": "106882591",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Indian Hotels Company (IHCL) owns, leases and manages hotels under Taj (luxury), Vivanta, SeleQtions and Gateway (upper upscale), and Ginger, Tree of Life, amã and Qmin (select service), plus the TajSATS airline-catering business. In Q2 FY27 the hotel segment made ₹2,204 crore of the ₹2,484 crore consolidated operating revenue and air catering ₹283 crore. On the February 2026 call management said Taj brings 69% of operating revenue, TajSATS 13%, upper-upscale brands 10% and the new-business brands 8%. About 23% of hotel revenue is international (London, New York, San Francisco, Cape Town, Frankfurt), and 390 hotels were operating with 280 more in the pipeline at September 2026.",
+  "new": [
+   {
+    "name": "Merger of Oriental Hotels Limited (OHL) into IHCL",
+    "kind": "acquisition",
+    "what": "IHCL's board approved an all-stock scheme on 24 August 2026 to merge its 37.1%-owned associate OHL into itself. This brings 7 hotels and 825 keys in southern India, including Taj Coromandel and Taj Fisherman's Cove, onto IHCL's own books. IHCL plans to spend on renovation and expansion that OHL had deferred while it was reducing debt.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Board approval 24 August 2026; appointed date 1 April 2027; completion targeted in FY28",
+    "numbers": {
+     "revenue_cr": 494,
+     "revenue_period": "FY26 (OHL operating revenue)",
+     "share_of_sales_pct": null,
+     "growth_pct": 7,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "To drive 6-7% Operating Revenue & EBITDA increase in standalone financials for FY28",
+     "market": null
+    },
+    "numbers_note": "OHL's ₹494 crore revenue and ₹132 crore EBITDA for FY26 are read from a chart in the merger presentation (P2); growth is OHL's FY23-26 revenue CAGR. Swap ratio is 25 IHCL shares per 117 OHL shares, with about 1.6% dilution. The FY27 guidance excludes OHL.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "OHL's FY26 operating revenue of about ₹494 crore is roughly 4.7% of IHCL's ₹10,430 crore trailing sales. Management guides to a 6-7% uplift on standalone operating revenue (₹5,640 crore in FY26) in FY28, before any upgrade-led gains.",
+    "earnings_effect": "The merger presentation calls it EPS accretive from year 1 and shows OHL's EBITDA margin of about 26.8% rising to 30%+ after the merger through synergies and upgrades. OHL's margin is below IHCL's standalone margin today.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The all-stock transaction with a share exchange ratio of 25 IHCL shares for every 117 OHL shares is expected to drive 6% to 7% upside in our stand-alone operating revenue in FY28."
+     },
+     {
+      "doc": "T1",
+      "quote": "So the guidance that we are providing of 300 basis point increase in the total revenue for the year does not include revenues from OHL."
+     },
+     {
+      "doc": "P1",
+      "quote": "To drive 6-7% Operating Revenue & EBITDA increase in standalone financials for FY28"
+     }
+    ],
+    "watch": "The scheme still needs NCLT, shareholder, stock-exchange and SEBI approvals, and the margin uplift depends on renovation spending that has not started."
+   },
+   {
+    "name": "Ginger mid-scale scale-up through ANK and Pride",
+    "kind": "acquisition",
+    "what": "IHCL's subsidiary Roots Corporation bought 51% of ANK Hotels and Pride Hospitality in December 2025 and is converting their hotels to the Ginger brand. Ginger became the first Indian hotel brand with 100 operating hotels and is aiming for 150 by March 2027, within a combined portfolio of 250+ hotels. About 75 conversion contracts are signed and 30 hotels have come on board as Ginger.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Agreement August 2025; acquisition completed 1 December 2025; conversions under way through FY27",
+    "numbers": {
+     "revenue_cr": 193,
+     "revenue_period": "Q2 FY27 (Ginger consolidated)",
+     "share_of_sales_pct": null,
+     "growth_pct": 25,
+     "order_book_cr": null,
+     "order_value_cr": 190.5,
+     "capex_cr": null,
+     "target": "on track to reach 150 by March 31, FY27",
+     "market": "Combined Ginger and ANK plus Pride has over 10,000 mid-scale operating keys, approximately 24% of branded mid-scale inventory (T4)"
+    },
+    "numbers_note": "Order value is the stated investment of ₹109.3 crore in ANK plus ₹81.2 crore in Pride. Ginger consolidated revenue for FY26 was stated as about ₹709 crore. Many converted hotels are management contracts, which bring fees, not full hotel revenue.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Ginger's roughly ₹709 crore in FY26 was about 7% of consolidated revenue of ₹9,971 crore. It is growing 25% against company guidance of 15-17%, so its share edges up but stays under 10% on the stated figures.",
+    "earnings_effect": "Ginger reports an EBITDA margin of about 40%, above the consolidated operating margin of 28.4%. Management says the margin and RevPAR benefit of integration will show in the next financial year.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Consolidated revenue of Ginger stood at INR193 crores, delivering 25% growth year-on-year with an EBITDA margin of 40%."
+     },
+     {
+      "doc": "F002",
+      "quote": "RCL has acquired 51% (fifty one percent) of the share capital (on a fully diluted basis) in each of ANK Hotels Private Limited (ANK) and Pride Hospitality Private Limited (Pride)"
+     },
+     {
+      "doc": "T4",
+      "quote": "Post the migration and integration of ANK plus Pride hotels, the combined portfolio will comprise of 250 plus hotels in this segment"
+     }
+    ],
+    "watch": "Conversions need owners to sign amendments and fix fire, safety and product standards, and the earnings lift from them is promised for next year, not yet shown."
+   },
+   {
+    "name": "Atmantan integrated wellness",
+    "kind": "acquisition",
+    "what": "IHCL bought about 51% of Sparsh Infratech, owner of the Atmantan wellness resort at Mulshi, Maharashtra, for about ₹232 crore, completing in January 2026. This is its first entry into integrated wellness. It has since signed a managed wellness resort in Hyderabad and plans three to five more Atmantan resorts by 2030, some owned and some managed.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Agreement 14 November 2025; completed 16 January 2026",
+    "numbers": {
+     "revenue_cr": 19,
+     "revenue_period": "Q1 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": 19,
+     "order_book_cr": null,
+     "order_value_cr": 232,
+     "capex_cr": null,
+     "target": "Projected revenue of approximately INR 100 crores in FY27 (T4)",
+     "market": null
+    },
+    "numbers_note": "The target company's FY2024-25 turnover was ₹76.7 crore with EBITDA of ₹37.2 crore (F001). Order value is the acquisition consideration.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹100 crore expected in FY27 is roughly 1% of ₹10,430 crore trailing sales. Even several more resorts by 2030, half of them managed, would not take it past 2% on the stated figures.",
+    "earnings_effect": "Higher margin than the group: management says margins are comfortably above 40% and in the high 40s for the full year.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "this marks IHCL's foray into the niche but fast-growing segment of integrated wellness in luxury hospitality"
+     },
+     {
+      "doc": "T2",
+      "quote": "Atmantan also continued its strong performance, delivered consolidated revenue of INR19 crores in the quarter, up 19% year-on-year."
+     },
+     {
+      "doc": "F008",
+      "quote": "The Company has completed the acquisition of equity shares representing around 51% of the issued and paid-up share capital of the Target Company for a total consideration of around ₹ 232 Crores (Rupees Two Hundred and Thirty-two Crore)."
+     }
+    ],
+    "watch": "It is one operating resort today, and new owned resorts need 25-35 acre sites and capital that management has not yet quantified."
+   },
+   {
+    "name": "Brij boutique experiential leisure hotels",
+    "kind": "acquisition",
+    "what": "IHCL and its step-down subsidiaries bought 51% of Brij Hospitality for up to ₹222 crore, completing in April 2026. Brij runs small boutique heritage and leisure hotels: 10 were operating and 10 were in the pipeline at September 2026. It gives IHCL a boutique leisure brand it did not have.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Agreement 15 January 2026; completed 21 April 2026",
+    "numbers": {
+     "revenue_cr": 11,
+     "revenue_period": "Q1 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": 42,
+     "order_book_cr": null,
+     "order_value_cr": 222,
+     "capex_cr": null,
+     "target": "Approximately INR 100 crores contribution in FY27 (T4, February 2026)",
+     "market": null
+    },
+    "numbers_note": "The ₹100 crore FY27 figure was given before completion. Q1 FY27 revenue of ₹11 crore is running well below that pace.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The ₹11 crore in Q1 FY27, and even the earlier ₹100 crore annual expectation, are 1% or less of ₹10,430 crore trailing sales. The hotels are very small, with 119 keys across 10 operating hotels.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Following the completion of the Brij acquisition in April this year, the portfolio of 11 operational hotels delivered revenue of INR11 crores in the quarter"
+     },
+     {
+      "doc": "F014",
+      "quote": "has completed the acquisition of 51% (fifty one percent) of the share capital (on a fully diluted basis) in Brij Hospital Private Limited (Brij), for a total investment of up to ₹222 crores."
+     },
+     {
+      "doc": "T4",
+      "quote": "Second Brij, this represents a penetration into the boutique pleasure space a high growth segment driven by experiential travel and curated stays."
+     }
+    ],
+    "watch": "Actual revenue so far is far below the ₹100 crore a year management indicated before the deal closed."
+   },
+   {
+    "name": "Management-fee income, including new brand fees from branded residences",
+    "kind": "business_line",
+    "what": "Fees from managing hotels for other owners grew 25% to ₹156 crore in Q2 FY27 as managed rooms rose 25%. The newer part is brand fees from Taj-branded residences and villas (Ras Al Khaimah, Lonavala, Chennai, Noida). Of the 34,800-key pipeline, 81% is under management contracts.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Management contracts are long-standing; brand fees from branded residences are described as a new revenue stream in the October 2026 call",
+    "numbers": {
+     "revenue_cr": 156,
+     "revenue_period": "Q2 FY27 (consolidated management fee)",
+     "share_of_sales_pct": null,
+     "growth_pct": 25,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "I think we'll be disappointed if we don't cross INR1,000 crores in 2 years from today.",
+     "market": null
+    },
+    "numbers_note": "Q1 FY27 management fee was ₹168 crore, so the first half was ₹324 crore. The documents do not split out branded-residence fees, and those from Ras Al Khaimah stopped during the West Asia crisis.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The ₹1,000 crore fee target two years out compares with ₹10,430 crore trailing sales growing at the guided 15-17%, which puts fees at roughly 7% of sales. The branded-residence part alone cannot be sized from the documents.",
+    "earnings_effect": "Management calls it a very high flow-through business. All fees are booked in the standalone entity and helped lift its operating margin by 400 basis points to 38.9%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This growth was driven by 25% increase in managed room inventory, higher RevPAR, technical fees and new revenue streams like brand fees from various branded residential and villas projects."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think we'll be disappointed if we don't cross INR1,000 crores in 2 years from today."
+     }
+    ],
+    "watch": "Fee growth depends on about 5,000 keys opening a year on schedule, and brand fees from Gulf projects have already been interrupted once."
+   },
+   {
+    "name": "Tree of Life resorts and amã bungalows",
+    "kind": "product",
+    "what": "Tree of Life is a boutique resort brand IHCL has run since FY25, now with 32 resorts operating and 23 in the pipeline. amã Stays & Trails is its homestay brand, with 400 bungalows of which 195 are operating. Both grow mostly without IHCL's capital.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "amã from March 2020; Tree of Life from FY25 (P1)",
+    "numbers": {
+     "revenue_cr": 60,
+     "revenue_period": "H1 FY27 (enterprise revenue)",
+     "share_of_sales_pct": null,
+     "growth_pct": 67,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About ₹150 crore expected enterprise revenue for FY27 (P1)",
+     "market": null
+    },
+    "numbers_note": "The ₹60 crore, 67% growth and ₹150 crore figures come from a slide graphic covering amã and Tree of Life. They are enterprise revenue, which includes hotels IHCL only manages, so IHCL's own reported revenue from them is smaller.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹150 crore of enterprise revenue expected for FY27 is under 1.5% of ₹10,430 crore trailing sales, and only part of it is IHCL's own revenue.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Ama Stays & Trails has crossed 400 villas and bungalows and Tree of Life has grown to a portfolio of over 50 resorts."
+     }
+    ],
+    "watch": "The units are very small, so many openings are needed to move group numbers."
+   },
+   {
+    "name": "TajSATS non-aviation (institutional) catering",
+    "kind": "business_line",
+    "what": "TajSATS, the airline caterer consolidated since August 2024, is pushing into institutional catering outside aviation. It is doing this to use its flight kitchens while airlines cut schedules. That side grew in the mid-20s percent and kept TajSATS revenue roughly flat when flight catering stalled.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described as a new vertical on the February and July 2026 calls",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "It's maybe 3 or 6 months away from getting into a double-digit number on that segment. (T2)",
+     "market": null
+    },
+    "numbers_note": "The documents give no rupee revenue for non-aviation catering. Total air-catering segment revenue was ₹285 crore in Q2 FY27, down 1%, with EBITDA down 23%.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management talks of the non-aviation share of TajSATS moving to double digits and then 15-20%. TajSATS is about ₹285 crore a quarter, so that is roughly 1-2% of company sales.",
+    "earnings_effect": "Lower margin than flight catering. Segment EBITDA margin fell to 18.4% in Q2 FY27 as the mix shifted and airline volumes dropped.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The non-flight catering side of the business grew actually almost like mid-20s, but that's a little bit of a lower-margin business as it's not a concession -- it's not some kind of a concession business."
+     },
+     {
+      "doc": "T1",
+      "quote": "Good thing is that they've been able to preserve the top line growth by diversifying into non-flight catering business"
+     }
+    ],
+    "watch": "It dilutes TajSATS margins, and the core flight business recovers only when Air India and IndiGo restore capacity."
+   },
+   {
+    "name": "Taj Frankfurt (Taj Hessischer Hof), first hotel in Germany",
+    "kind": "geography",
+    "what": "IHCL opened a leased hotel in Frankfurt around mid-2026, its first in Germany, with full revenue consolidated. The opening was delayed and came with pre-opening and start-up costs. Management expected a good contribution from September 2026.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Opened around June 2026 after a delay",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue figure is given. About ₹15 crore of Q1 FY27 cost was attributed jointly to the Frankfurt ramp-up and the new TajSATS Noida kitchen.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, key count or target for the Frankfurt hotel.",
+    "earnings_effect": "Loss-making in the start-up phase; management expects it to swing from negative to positive.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "This was achieved despite an additional impact of approximately INR15 crores relating to the ramp-up of our new asset in Frankfurt, which obviously includes preopening costs also and commissioning of the new TajSATS kitchen in Noida outside of Delhi or Delhi-NCR."
+     },
+     {
+      "doc": "T1",
+      "quote": "And Frankfurt will be ramping up quite well after the 6 months of, let's say, start-up challenges, which we have had, and we mentioned those in the last call also."
+     }
+    ],
+    "watch": "It is a leased asset in a new market with six months of start-up trouble and no disclosed revenue."
+   },
+   {
+    "name": "Renovated and expanded flagship hotels back in service",
+    "kind": "capacity",
+    "what": "Major upgrades finished last year at Taj Palace New Delhi, President Mumbai, Taj West End Bengaluru, Taj Fort Aguada Goa and Taj Lake Palace Udaipur, plus a new 100-room wing at Taj Ganges Varanasi. These are now earning much higher rates. Taj Palace crossed ₹100 crore of revenue in a single month for the first time in September 2026.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Renovations completed during FY26; Taj Ganges wing commissioned March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 132,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1000,
+     "target": "We expect this momentum to continue through the second half of FY27.",
+     "market": null
+    },
+    "numbers_note": "Growth is Taj Palace New Delhi room revenue in Q2 FY27, which included the BRICS Summit. Capex is total group spend of over ₹1,000 crore in FY26, of which about ₹650 crore went to renovation, maintenance and digital; management plans ₹1,000-1,200 crore a year.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give growth rates for individual hotels but not their combined revenue. They are part of why standalone RevPAR grew 28% in Q2 FY27.",
+    "earnings_effect": "Positive: management cites a very high gross operating profit margin at Taj Palace and a short payback, and standalone operating EBITDA margin rose 400 basis points.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "A strong example is Taj Palace, New Delhi, where room revenue grew 132% in Q2 FY27 versus last year."
+     },
+     {
+      "doc": "T1",
+      "quote": "In September, the hotel crossed INR100 crores in monthly revenue for the first time while delivering a very high CGOP margin."
+     }
+    ],
+    "watch": "Part of the jump is a one-time comparison against rooms that were closed last year and a quarter helped by the BRICS Summit."
+   },
+   {
+    "name": "Taj Bandstand, Mumbai (new owned flagship)",
+    "kind": "capacity",
+    "what": "IHCL is building a roughly 450-key seafront Taj hotel at Bandstand, Mumbai, on its own balance sheet. Excavation is complete and the building work is starting. It is the largest of more than 2,000 owned keys in the pipeline.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Excavation began in 2025; commissioning indicated for 2030 or 2031",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "it should start immediately with INR1,000 crores in revenue, 450 keys is the right number to assume",
+     "market": null
+    },
+    "numbers_note": "The project cost is not stated in these documents.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It will not be open within three years, so it adds nothing in that window. Once open in 2030-31, the stated ₹1,000 crore plus would be close to a tenth of today's ₹10,430 crore sales.",
+    "earnings_effect": "Management expects EBITDA margins close to 50% on stabilisation, well above the group. Until then it only absorbs capital.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "2030, 2031, once commissioned, it should -- unless there is some war going on or something like this circumstances, which we cannot dream of, it should start immediately with INR1,000 crores in revenue, 450 keys is the right number to assume."
+     },
+     {
+      "doc": "T4",
+      "quote": "From a financial standpoint upon stabilization Taj Bandstand is expected to contribute INR 1,000 plus crores to IHCL's topline with EBITDA margins close to 50%."
+     }
+    ],
+    "watch": "It is four or more years from opening, part of the construction is in water, and management itself will not commit to a completion year."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-04-07",
+    "what": "Record 250 hotel signings in FY26, counting acquired portfolios and organic management and lease contracts. No rupee value is stated.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F013",
+    "quote": "This fiscal year marked a record of 250 signings through inorganic and sustained organic growth delivering an expanded brandscape and scaling our presence in the midscale segment."
+   },
+   {
+    "date": "2026-10-12",
+    "what": "47 hotel signings in H1 FY27, taking the portfolio to 670 hotels with a 280-hotel pipeline. No rupee value is stated.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F028",
+    "quote": "With a strong momentum of 47 signings and 20 openings in H1 FY2027, IHCL is on track to achieve its guidance under Accelerate 2030 of a 700-hotel portfolio ahead of time."
+   },
+   {
+    "date": null,
+    "what": "Catering contract at Jagmandir, Udaipur, now run alongside Taj Lake Palace and Fateh Prakash.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We took over also the catering at Jagmandir, that contract is also with us now."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-24",
+    "kind": "acquisition",
+    "with": "Oriental Hotels Limited",
+    "what": "All-stock merger of the 37.1%-owned associate into IHCL at 25 IHCL shares for every 117 OHL shares.",
+    "opens": "Direct ownership of 7 hotels and 825 keys in southern India, three of them freehold, and higher stakes in group companies.",
+    "value_cr": null,
+    "doc": "F027",
+    "quote": "today announces that Oriental Hotels Limited (OHL) will be merged with IHCL through a Scheme of Arrangement."
+   },
+   {
+    "date": "2026-01-16",
+    "kind": "acquisition",
+    "with": "Sparsh Infratech Private Limited (Atmantan)",
+    "what": "Purchase of about 51% of the owner of the Atmantan wellness resort at Mulshi.",
+    "opens": "Entry into integrated wellness hospitality.",
+    "value_cr": 232,
+    "doc": "F008",
+    "quote": "The Company has completed the acquisition of equity shares representing around 51% of the issued and paid-up share capital of the Target Company for a total consideration of around ₹ 232 Crores (Rupees Two Hundred and Thirty-two Crore)."
+   },
+   {
+    "date": "2026-04-21",
+    "kind": "acquisition",
+    "with": "Brij Hospitality Private Limited",
+    "what": "Purchase of 51% of the Brij boutique hotel company, held directly and through ANK and Pride.",
+    "opens": "A boutique heritage and experiential leisure brand with 20 hotels operating or in the pipeline.",
+    "value_cr": 222,
+    "doc": "F014",
+    "quote": "has completed the acquisition of 51% (fifty one percent) of the share capital (on a fully diluted basis) in Brij Hospital Private Limited (Brij), for a total investment of up to ₹222 crores."
+   },
+   {
+    "date": "2025-12-01",
+    "kind": "acquisition",
+    "with": "ANK Hotels Private Limited and Pride Hospitality Private Limited",
+    "what": "Roots Corporation, the Ginger subsidiary, bought 51% of each company for ₹109.3 crore and ₹81.2 crore.",
+    "opens": "Scale in mid-market hotels: a combined Ginger portfolio of 250+ hotels, mostly capital-light.",
+    "value_cr": 190.5,
+    "doc": "F002",
+    "quote": "RCL has acquired 51% (fifty one percent) of the share capital (on a fully diluted basis) in each of ANK Hotels Private Limited (ANK) and Pride Hospitality Private Limited (Pride)"
+   },
+   {
+    "date": "2025-12-19",
+    "kind": "partnership",
+    "with": "GVK-Bhupal family (Taj GVK Hotels & Resorts)",
+    "what": "IHCL sold its 25.52% stake in Taj GVK at ₹370 a share, about ₹592 crore, and kept the hotels under long-term management contracts.",
+    "opens": "Cash released from a joint venture while the management fees continue.",
+    "value_cr": 592,
+    "doc": "F004",
+    "quote": "IHCL has entered into a binding Sale & Purchase Agreement to sell its entire shareholding of 25.52% in TAJ GVK to the GVK-Bhupal family."
+   },
+   {
+    "date": "2026-04-07",
+    "kind": "partnership",
+    "with": "Claridges Collection",
+    "what": "The Claridges Collection boutique luxury hotels were brought into IHCL's portfolio; 3 are operating and 1 is in the pipeline.",
+    "opens": "An additional boutique luxury label alongside Taj.",
+    "value_cr": null,
+    "doc": "F013",
+    "quote": "the on boarding of Claridges Collection, a boutique luxury offering"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Strong domestic travel and events demand, with large MICE events lifting occupancy and rates in the big cities.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Despite these challenges, domestic demand remained resilient, supported by multiple large MICE events such as the BRICS Summit."
+   },
+   {
+    "condition": "West Asia conflict has raised fuel prices, cut airline capacity and hurt international hotels (Dubai, London, the US) and airline catering.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Ongoing geopolitical tensions in West Asia resulted in elevated fuel prices, leading to reductions in airline capacity and higher airfares, which moderated travel demand, particularly in certain international and long-haul corridors."
+   },
+   {
+    "condition": "Limited new hotel supply in the main cities where IHCL's owned hotels sit; the presentation shows Tier 1 supply growing 5.2% a year to FY31.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "So fundamentally, I think demand supply balance continues to be in favor and that plays to our strength of consolidated hotel locations in the domestic market"
+   },
+   {
+    "condition": "An unusually full wedding calendar next year supports banquet and food-and-beverage revenue.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Yes. See, you're right, the wedding calendar for next year is actually more of 95 wedding nights as opposed to normal 65-odd 60, 65 wedding nights."
+   },
+   {
+    "condition": "New labour rules (wage code and provident fund changes) have raised payroll costs, which management says are absorbed.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "There was code of wages which got implemented. All of that is sort of has been absorbed in the numbers."
+   }
+  ],
+  "summary": "Little at IHCL is new in kind; what is new is mostly more hotels, bought or signed faster than before. The largest new item is the announced all-stock merger of Oriental Hotels, which would add about ₹494 crore of revenue (roughly 5% of sales) from April 2027 if approved, and which management calls EPS accretive from year one. The Ginger mid-scale brand, enlarged by the ANK and Pride purchase, is about 7% of sales, growing 25% at a 40% EBITDA margin. Management-fee income grew 25% and management targets more than ₹1,000 crore within two years. The businesses that are new to the company are small: Atmantan wellness and Brij boutique hotels are each around ₹100 crore a year or less, under 2% of sales, and Brij is running below what was indicated. Management raised FY27 revenue growth guidance from 12-14% to 15-17% in October 2026, but that rests mainly on domestic demand, tight supply and renovated flagships, not on new businesses. Still unproven are the OHL approvals and margin uplift, the Ginger conversions, the Frankfurt ramp-up, the recovery in TajSATS, and Taj Bandstand, which will not earn before 2030-31.",
+  "nothing_new_because": null
+ }
+}

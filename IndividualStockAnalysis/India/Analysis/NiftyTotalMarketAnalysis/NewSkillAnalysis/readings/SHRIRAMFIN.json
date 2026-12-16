@@ -1,0 +1,895 @@
+{
+ "symbol": "SHRIRAMFIN",
+ "stamp": "89a710d0b407b365057d8c969401ff73",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:30:49",
+ "usage": {
+  "input": 155388,
+  "output": 12421,
+  "seconds": 111
+ },
+ "cost_usd": 1.739944,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 51876.0,
+   "sales_prev_ttm_cr": 45600.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 13792.0,
+   "sales_growth_latest_quarter": 0.15782404298186692,
+   "opm_pct": 37.0,
+   "industry": "Non Banking Financial Company (NBFC)",
+   "broad_industry": "Finance",
+   "market_value_rank": 40
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "the end of P1 (it runs to 133,868 characters)",
+   "the end of P2 (it runs to 115,574 characters)",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106829936",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106711960",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106608250",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106509904",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-01-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106485207",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-23",
+    "title": "Investor presentation",
+    "doc_id": "106826485",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-24",
+    "title": "Investor presentation",
+    "doc_id": "106709593",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — Report on Special Window for re-lodgement of transfer requests of physical shares of the Company from Integrated Registry Management Services Private Limited, Registrar & Share Transfer Agent of the Company for the month ended October 31, 2025",
+    "doc_id": "106439231",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed by Superintendent of Central GST & Excise Range-I, Durgapur-I Division levying penalties of Rs.14,90,328/- and Rs.1,632/- in respect of show cause cum demand notices against erstwhile Shriram City Union Finance Limited (which was amalgamated with Shriram Finance Limited w.e.f. April 1, 2022).",
+    "doc_id": "106445079",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "General Updates — Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) Interim Dividend payout date",
+    "doc_id": "106447511",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Cessation — Cessation of Mr. Y. S. Chakravarti as Managing Director & CEO of the company w.e.f. December 05, 2025.",
+    "doc_id": "106461864",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Updates — 'Disclosure under Regulation 30(5) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106461881",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "News Verification — The Exchange has sought clarification from Shriram Finance Limited with respect to recent news item captioned Japan's MUFG to invest up to $5 billion in Shriram Finance for 20% stake in major India bet Company Business News. The response from the Company is awaited.",
+    "doc_id": "106470407",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Updates — 'Report on Special Window for re-lodgement of transfer requests of physical shares of the Company from Integrated Registry Management Services Private Limited, Registrar and Share Transfer Agent of the Company, for the month ended November 30, 2025'.",
+    "doc_id": "106470549",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106470678",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "News Verification — The Exchange has sought clarification from Shriram Finance Limited with respect to recent news item captioned Japan's MUFG to invest up to $5 billion in Shriram Finance for 20% stake in major India bet Company Business News. The response from the Company is attached.",
+    "doc_id": "106471143",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106471153",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Outcome of Board Meeting — Board meeting held on December 19, 2025.",
+    "doc_id": "106472242",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Press Release — a press release dated December 19, 2025, titled \"Press Release - MUFG Bank to Invest INR 39,618 crore in Shriram Finance through Preferential Issuance of equity shares\".",
+    "doc_id": "106472249",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed by the Office of the Commercial Tax Officer, Chennai South, Tamil Nadu, levying penalty of Rs.13,03,53,551/- for FY 2018-2019.",
+    "doc_id": "106484309",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — Summary Report on Special Window for re-lodgment of transfer requests of physical shares of Shriram Finance Limited from Integrated Registry Management Services Private Limited, Registrar to an Issue & Share Transfer Agent of the Company for the period July 07, 2025 till January 06, 2026.",
+    "doc_id": "106492844",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106497627",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Board meeting held on January 23, 2026.",
+    "doc_id": "106506088",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting",
+    "doc_id": "106506092",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Shriram Finance Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106506103",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a press release dated January 23, 2026, titled \"Press Release\".",
+    "doc_id": "106506108",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'In furtherance to our letter dated January 23, 2026 regarding the outcome of Board meeting, We hereby informed you that intimation of Committee meetings of the Company for raising funds as per attached letter.'",
+    "doc_id": "106506226",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106506787",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106509458",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106515142",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — in-principle approval from BSE Limited and the National Stock Exchange of India Limited for issue of 47,11,21,055 Equity Shares of face value of Rs.2/- each for Issue price of Rs. 840.93/- per Equity Share by way of Preferential Issue on a Private Placement Basis.",
+    "doc_id": "106518467",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106533126",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106533661",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Action(s) taken or orders passed — Imposition of Penalty order received by GST authority",
+    "doc_id": "106546998",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Diversification/Disinvestment — Shriram Finance Limited has informed the Exchange that Shriram Overseas Investments Limited, wholly owned subsidiary of the Company has divested its entire stake of 81.63% comprising of 7,55,146 ordinary shares having a face value of SGD 1 each in Bharath Investments Pte. Limited, Singapore, subsidiary.In view of the above, Bharath has ceased to be a subsidiary of Shriram Overseas and step-down su",
+    "doc_id": "106555071",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — Shriram Finance Limited has informed the Exchange that Shriram Overseas Investments Limited, wholly owned subsidiary of the Company has submitted today i.e. 12th March 2026 an application seeking approval for license for Primary Dealer business to Reserve Bank of India",
+    "doc_id": "106556138",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — Approval received by MUFG Bank Ltd from the Competition Commission of India in relation to its proposed investment in Shriram Finance Limited",
+    "doc_id": "106568552",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Action(s) taken or orders passed — Reduction in penalty imposed by By Office of the Commercial Tax Officer, Chennai South",
+    "doc_id": "106577676",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 08, 2026 for allotment of Equity Shares of the Company to MUFG Bank Ltd. on a preferential basis by way of a private placement.",
+    "doc_id": "106583044",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Press Release — a press release dated April 08, 2026, titled \"Press Release - MUFG Bank Ltd. subscribes to 47,11,21,055 Equity Shares of Shriram Finance Limited\".",
+    "doc_id": "106583485",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "General Updates — Intimation of receipt of Listing & Trading Approval for 47,11,21,055 equity shares issued to MUFG Bank Ltd. on a preferential basis by the Company from the Stock Exchanges",
+    "doc_id": "106586710",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "General Updates — Shriram Finance Limited has informed the Exchange Update with respect to Subsidiary - Shriram Overseas Investments Limited, wholly owned subsidiary of the Company has received today i.e. April 15, 2026 an in-principal approval to commence Primary Dealer (PD) business from Reserve Bank of India",
+    "doc_id": "106590173",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "General Updates — Update with respect to Subsidiary - Shriram Overseas Investments Limited, wholly owned subsidiary of the Company has received today i.e. April 15, 2026 an in-principal approval to commence Primary Dealer (PD) business from Reserve Bank of India, subject to compliance with the conditions specified therein.",
+    "doc_id": "106590218",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Outcome of Board Meeting — Shriram Finance Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106599414",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Appointment — Appointment of Mr. Morihiko Fuji and Mr. Shinichi Fujinami as Non- Executive Non Independent Directors of the company w.e.f. April 24, 2026. (Nominees of MUFG Bank, Ltd.)",
+    "doc_id": "106599428",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Press Release — a press release dated April 24, 2026, titled \"Press Release\".",
+    "doc_id": "106599493",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106599518",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Cessation — Cessation of Mr. R. Chandrasekar as Key Managerial Person of the company w.e.f. April 24, 2026.",
+    "doc_id": "106599527",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — 'Intimation of Committee meeting for raising fund May 01, 2026 to July 31, 2026'.",
+    "doc_id": "106599762",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — The Company has informed the Record Date for the purpose of payment of Final Dividend for the Financial Year 2025-26, subject to deduction of tax at source, is Friday, July 03, 2026. The Register of Members and the Share Transfer Books will remain closed from Saturday, July 04, 2026 to Friday, July 10, 2026 (both days inclusive) for the purpose of 47th Annual General Meeting (AGM) and payment of F",
+    "doc_id": "106599870",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Updates — 'Business Responsibility and Sustainability Report of the Company for the Financial Year 2025-26 including Reasonable Assurance Report on the BRSR Core Indicators, provided by FAP Solutions Private Limited which also forms part of the 47th Annual Report of the Company for the Financial Year 2025-26.'.",
+    "doc_id": "106665854",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "General Updates — letter to Members with respect to Regulation 36(1)(b) of the SEBI (LODR) Regulations, 2015 regarding the 47th Annual Report for the Financial Year 2025-26",
+    "doc_id": "106666029",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Updates — the payment of Final Dividend for F.Y. 2025-26 on Tuesday, July 21, 2026",
+    "doc_id": "106704858",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Shriram Finance Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106709565",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"Financial Results - June quarter 2026\".",
+    "doc_id": "106709592",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — 'Intimation of Committee meeting for raising fund - August 01, 2026 to October 31, 2026'.",
+    "doc_id": "106709742",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Revision in ESG Rating by ICRA ESG Ratings Limited",
+    "doc_id": "106720145",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — ESG Rating by NSE Sustainability Ratings & Analytics Limited",
+    "doc_id": "106744443",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — a meeting of Banking & Finance Committee of the Company is scheduled to be held on or after Monday, September 21, 2026, inter-alia, to consider and if thought fit, approve the proposal to buyback of its debt securities.",
+    "doc_id": "106782386",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106785963",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — General Updates Tender Offer for purchase of certain Notes issued under the USD 3500000000 Global Medium Term Note Programme Launch Announcement",
+    "doc_id": "106785982",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106789593",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Updates — Shriram Finance Limited has intimated the Exchange under SEBI Circular No. SEBI/HO/MIRSD/DOS3/CIR/P/2018/139/2018 dated November 06, 2018",
+    "doc_id": "106798142",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — General Updates regarding Tender Offer for purchase of certain Senior Secured Notes issued under the USD 3,500,000,000 Global Medium Term Note Programme ( GMTN Programme )",
+    "doc_id": "106800507",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed by Office of Assessment Unit of Income Tax Department",
+    "doc_id": "106803608",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — General Updates regarding tender Offer for purchase of certain Senior Secured Notes issued under the USD 3,500,000,000 Global Medium Term Note Programme (GMTN Programme) - Senior Secured Notes purchased and Settlement announcement",
+    "doc_id": "106804620",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106817271",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — Shriram Finance Limited has informed the Exchange that the name of wholly owned subsidiary of the Company has been changed from Shriram Overseas Investments Limited to Shriram Gilts Limited",
+    "doc_id": "106819762",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Approved and taken on record the unaudited standalone and consolidated financial results of the Company for the second quarter and half-year ended September 30, 2026, prepared pursuant to Regulation 33 and 52 of the Listing Regulations.",
+    "doc_id": "106826252",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Press Release — a press release dated October 23, 2026, titled \"Press Release\".",
+    "doc_id": "106826348",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106826350",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Change in Management — appointment of Mr. Panakala Raju M, as a Chief Software Officer of the Company (SMP)",
+    "doc_id": "106826486",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Updates — 'Intimation of Committee Meeting for Raising Fund - November 01, 2026 to January 31, 2027'.",
+    "doc_id": "106826621",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "Updates — 'Payment of Interim Dividend for FY 2026-27'.",
+    "doc_id": "106853444",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Shriram Finance is a retail non-banking lender with assets under management of about ₹3,29,022 crore at 30 September 2026. It finances commercial vehicles, passenger vehicles, construction and farm equipment and two-wheelers, mostly used vehicles for small operators in rural and semi-urban India. Management describes the book as roughly 80% vehicle-related (about 70% excluding two-wheelers), about 15% MSME loans and about 5% gold and personal loans. It funds itself through public deposits (31% of liabilities), bank and institutional borrowing (21%), offshore loans and bonds (16.5%), domestic debentures (15.7%) and securitisation (14%).",
+  "new": [
+   {
+    "name": "MUFG Bank 20% stake and ₹39,618 crore of fresh equity",
+    "kind": "partnership",
+    "what": "MUFG Bank of Japan subscribed to 47.11 crore new shares at ₹840.93 each on 8 April 2026, putting ₹39,617.98 crore into the company for a 20% stake and two board seats. The money was used first to repay borrowings and then to fund loan growth; debt-to-equity fell from 3.82 times to 2.16 times and capital adequacy rose from 20.4% to about 33-34%. It also brought rating upgrades (CARE to AAA), which management expects to lower borrowing costs and let it keep better customers who used to leave for banks.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Agreed 19 December 2025; shares allotted and money received 8 April 2026",
+    "numbers": {
+     "revenue_cr": 500,
+     "revenue_period": "Q1 FY27 (net interest income management attributed to the fresh capital)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Net interest margin of around 9% in the medium term and around 8.5% in the long term; return on assets rising from 2.8% to around 3.6% over five years; borrowing cost about 100 basis points lower over two to three years if rates do not rise",
+     "market": null
+    },
+    "numbers_note": "The ₹500 crore is net interest income for one quarter, not a separate sales line; management said this benefit will gradually subside as the capital is deployed. The equity raised was ₹39,617.98 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹500 crore a quarter of extra net interest income is roughly 3.7% of quarterly income of about ₹13,400 crore. Management says this fades as the capital is used, so the lasting effect is through lower borrowing cost and faster loan growth rather than a new sales line.",
+    "earnings_effect": "Strongly positive now: net interest margin rose to 9.52% in Q2 FY27 from 8.19% a year earlier and profit after tax rose 59% to ₹3,677 crore. Management calls the margin gain temporary, and said return on equity would dip to around 13.5% in the first year and take about five years to return to the earlier level.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "This landmark transaction totalling INR396.18 billion resulted in MUFG Bank holding 20% stake in Shriram Finance on a fully diluted basis, which significantly bolsters our capital adequacy and provides a robust foundation for long-term strategic expansion."
+     },
+     {
+      "doc": "T1",
+      "quote": "The net interest margin is because of the capital infusion, there is a temporary increase in the NIM."
+     },
+     {
+      "doc": "T2",
+      "quote": "Around INR500 crores of the NII, which is being reflected is out of the past funds."
+     }
+    ],
+    "watch": "The promised 100 basis point fall in borrowing cost is now in doubt because the RBI has started raising rates, and management in October 2026 said it may only be able to hold cost of funds at the current level."
+   },
+   {
+    "name": "New-vehicle financing to retain upgrading customers",
+    "kind": "customer_class",
+    "what": "The company has historically financed used vehicles and lost about 30% of its customers to banks and captive financiers when they upgraded to new vehicles. With cheaper funds after the MUFG deal it now matches those rates and finances new commercial and passenger vehicles, mainly for existing customers. New vehicles were about 10% of disbursements in January 2026 and about 16-17% by July 2026.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Stepped up from early 2026, after the MUFG deal was announced in December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "New vehicles to rise to around 20% to 25% of disbursement volume and around 30% plus of the book in the medium term (two to three years); new-vehicle market share of about 3% to be doubled in three years",
+     "market": null
+    },
+    "numbers_note": "The documents give shares of disbursement and of the loan book, not revenue; the company did not disclose the new-versus-used split of the book on the calls.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management targets a new-vehicle book of around 30% plus of total loans in two to three years. Yields on new vehicles are 200 to 400 basis points lower than on used, so the share of interest income would be somewhat below the 30% share of the book.",
+    "earnings_effect": "Lower margin than the existing used-vehicle business: management says yields are 200 to 400 basis points lower and that this will compress net interest margin, partly offset by lower borrowing cost and an expected 10 to 20 basis point improvement in credit cost on the total book.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Right now, on the disbursement basis, it is around 16% of the disbursement is new vehicle."
+     },
+     {
+      "doc": "T2",
+      "quote": "So definitely, new vehicle book will be around 30% of our book, 30% plus in our book maybe in the medium term."
+     },
+     {
+      "doc": "T1",
+      "quote": "And also, as we lend to more new vehicles, where the yields are a little lower, definitely there will be some NIM compression."
+     }
+    ],
+    "watch": "This is a lower-yield business competing with banks, and it only pays off if borrowing costs actually fall, which a rising-rate cycle now threatens."
+   },
+   {
+    "name": "MSME lending rolled out across India",
+    "kind": "geography",
+    "what": "MSME loans came from the merged Shriram City Union book and were concentrated in the south. The company has rolled the product out in the west and is now building it in the north, centre and east, and is raising ticket sizes where it is comfortable. Quarterly MSME disbursements jumped from ₹6,184 crore in Q1 FY27 to almost ₹10,000 crore in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Expansion beyond the south followed the 2022 merger; the sharp step-up came in Q2 FY27 (July-September 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "MSME to rise from around 15% of the portfolio to around 20% of the book, growing faster than the overall book",
+     "market": null
+    },
+    "numbers_note": "Figures are disbursements and share of loan book, not revenue. The Q2 FY27 figure of almost ₹10,000 crore was stated by an analyst on the call and not disputed by management. 28% of the MSME book is unsecured.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management says MSME will move from around 15% of the portfolio to around 20% of the book, which puts it in the 10-25% band of income on any reasonable yield.",
+    "earnings_effect": "Not stated as a margin figure. Analysts pointed out that Stage 2 and Stage 3 loans in MSME rose in Q2 FY27 faster than its share of disbursements; management attributed this to drought-hit geographies and called it temporary.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So the MSME growth is mainly because of larger geography we are reaching out."
+     },
+     {
+      "doc": "T2",
+      "quote": "So from around 15% of the portfolio, the MSME will become around 20% of the book."
+     },
+     {
+      "doc": "T1",
+      "quote": "28% is unsecured and 72% is secured."
+     }
+    ],
+    "watch": "A 50% jump in disbursements in new geographies during a drought year, with bad loans in the segment already rising, is an unproven credit bet."
+   },
+   {
+    "name": "Gold loans through the existing branch network",
+    "kind": "product",
+    "what": "Gold lending also came from the City Union side and is being switched on in the company's ordinary branches, with about 2,200 branches made ready by July 2026. The company has also introduced gold loans with monthly interest or EMI servicing instead of the usual bullet repayment. The gold book is about ₹9,000 crore and quarterly disbursements were ₹5,443 crore in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Branch roll-out stated in the July 2026 call; the product itself is older",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 68,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Gold book to double in three years from around 2.5% of the overall book to around 5%",
+     "market": null
+    },
+    "numbers_note": "The 68% growth and the ₹9,000 crore book are figures put by analysts on the Q2 FY27 call and not contradicted by management; they are loan figures, not revenue. Gold disbursement was ₹5,153 crore in Q1 FY27 and ₹5,443 crore in Q2 FY27.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management targets gold at around 5% of the loan book in three years, up from around 2.5%; this sits at the top of the 2-5% band.",
+    "earnings_effect": "Management says gold carries no credit cost because the gold can be sold. Stage 2 and Stage 3 gold loans have nonetheless risen for three quarters, which management blames on customers unused to paying interest monthly.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So we expect the portfolio to grow double in the next 3 years from around 2.5% of the overall book to around 5% because we feel that there's a very big opportunity for us to grow in the gold."
+     },
+     {
+      "doc": "T2",
+      "quote": "And currently, around 2,200 branches are made ready for gold loan activity."
+     },
+     {
+      "doc": "T1",
+      "quote": "No, no, it's basically because we had introduced EMI and interest servicing gold loans."
+     }
+    ],
+    "watch": "Overdue gold loans keep rising and an analyst flagged industry-wide stress in gold lending; the claim of no losses rests on gold prices and valuation holding."
+   },
+   {
+    "name": "Primary dealer business (Shriram Gilts Limited)",
+    "kind": "business_line",
+    "what": "The wholly owned subsidiary Shriram Overseas Investments applied to the RBI on 12 March 2026 for a primary dealer licence, which would let it deal in government securities. It received in-principle approval on 15 April 2026 and was renamed Shriram Gilts Limited from 15 October 2026. This is a business the company has not been in before; the documents give no plan, capital or revenue target for it.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Application filed 12 March 2026; in-principle RBI approval 15 April 2026",
+    "numbers": {
+     "revenue_cr": 12.66,
+     "revenue_period": "Half-year to 30 September 2026 (subsidiary's total income, before any primary dealer business is confirmed as started)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The subsidiary had total assets of ₹359.42 crore and half-year net profit of ₹3.01 crore at 30 September 2026; the documents do not say that primary dealer operations have begun.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The subsidiary's half-year income of ₹12.66 crore is a negligible fraction of the group's ₹51,876 crore of annual sales, and the documents give no target, capital plan or guidance to size the primary dealer business.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F036",
+      "quote": "Shriram Overseas Investments Limited, wholly owned subsidiary of the Company has received today i.e. April 15, 2026 an in-principle approval to commence Primary Dealer (PD) business from Reserve Bank of India, subject to compliance with the conditions specified therein."
+     },
+     {
+      "doc": "F061",
+      "quote": "Shriram Finance Limited has informed the Exchange that the name of wholly owned subsidiary of the Company has been changed from Shriram Overseas Investments Limited to Shriram Gilts Limited"
+     },
+     {
+      "doc": "P1",
+      "quote": "whose interim consolidated financial results shows total assets of ₹ 359.42 crores as on September 30, 2026, total income of ₹ 6.27 crores and ₹ 12.66 crores"
+     }
+    ],
+    "watch": "Approval is only in-principle and conditional, and management has never discussed the business on a call, so its scale and purpose are unknown."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-08",
+    "kind": "partnership",
+    "with": "MUFG Bank Ltd (Japan)",
+    "what": "Preferential allotment of 47,11,21,055 shares at ₹840.93 each for ₹39,617.98 crore, giving MUFG a 20% stake as a non-promoter public shareholder with two nominee directors.",
+    "opens": "A much larger capital base, rating upgrades and cheaper funding, which let the company finance new vehicles and larger-ticket loans; management also expects funding, capital-market, treasury and digital-platform support.",
+    "value_cr": 39617.98,
+    "doc": "P1",
+    "quote": "Pursuant to the allotment of equity shares, MUFG has become a minority public shareholder of the Company representing 20% equity stake on a fully diluted basis."
+   },
+   {
+    "date": "2026-04-15",
+    "kind": "licence",
+    "with": "Reserve Bank of India",
+    "what": "In-principle approval for the wholly owned subsidiary (now Shriram Gilts Limited) to commence primary dealer business, subject to conditions.",
+    "opens": "Entry into dealing in government securities, a business the group was not in.",
+    "value_cr": null,
+    "doc": "F036",
+    "quote": "Shriram Overseas Investments Limited, wholly owned subsidiary of the Company has received today i.e. April 15, 2026 an in-principle approval to commence Primary Dealer (PD) business from Reserve Bank of India, subject to compliance with the conditions specified therein."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The GST rate cut has lifted vehicle sales for a year; in Q2 FY27 commercial vehicle sales rose 28.7% and passenger vehicles 30.7%, which feeds loan demand.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "And OEM sales side, there has been a positive impact throughout the last 1 year post the GST rate cut."
+   },
+   {
+    "condition": "A weak El Niño monsoon (87% of the long-period average) has cut rural incomes in Maharashtra, Karnataka and Telangana, raising overdue loans and pushing credit cost to 2.03% of assets; growth guidance was cut from 18% to 15-17%.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "India received its lowest rainfall in the more than decade, owing to El Niño effect."
+   },
+   {
+    "condition": "The RBI raised the repo rate by 25 basis points and moved to a tightening stance; the company lends at fixed rates, so higher borrowing costs squeeze margins on the existing book.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "policy stance shifted from neutral to calibrated tightening"
+   },
+   {
+    "condition": "The West Asia war has raised fuel, food and raw material prices; retail inflation reached 5.54% and wholesale inflation 11.39% in September 2026.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "This increase is mainly due to higher fuel and food prices, which rose amid West Asia war-driven supply disruption and delay in seasonal rains."
+   },
+   {
+    "condition": "Draft insurance regulator guidelines on distributor commissions could halve insurance distribution income; management puts the hit at around ₹100 crore on about ₹350 crore a year and calls it immaterial.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "However, given current state of affair, the income may come down by 50% of what it is now."
+   }
+  ],
+  "summary": "The one genuinely large new thing is MUFG Bank's ₹39,618 crore investment for a 20% stake, completed in April 2026, which halved leverage, brought rating upgrades and lifted net interest margin to 9.52% and quarterly profit by 59%. Management says that margin gain is temporary, guiding to around 9% in the medium term and 8.5% in the long term. On the back of this capital the company is pushing three extensions of what it already does: new-vehicle loans (about 16-17% of disbursements, targeted at 30% plus of the book), MSME loans across India (15% of the book, targeted at 20%) and gold loans through 2,200 existing branches (2.5% of the book, targeted at 5%). These can together reshape a large part of the book within three years, but new-vehicle loans earn 200 to 400 basis points less than used-vehicle loans. The only business new to the company is a primary dealer subsidiary with in-principle RBI approval, which is tiny today and unsized in the documents. Since the October 2026 call the picture has become more cautious: loan growth guidance was cut from 18% to 15-17%, credit cost is expected to run 30-40 basis points above the 2% guidance for a quarter or two because of drought, and the hoped-for 100 basis point fall in borrowing cost is in doubt as rates rise. Still unproven are whether the fast-grown MSME and gold books hold their credit quality and whether margins settle where management says once the capital is fully deployed.",
+  "nothing_new_because": null
+ }
+}

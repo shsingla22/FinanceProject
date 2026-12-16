@@ -1,0 +1,1661 @@
+{
+ "symbol": "TATASTEEL",
+ "stamp": "b15e6fc38b7b83832a96e3f2fd1eca32",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:32:27",
+ "usage": {
+  "input": 194999,
+  "output": 27398,
+  "seconds": 243
+ },
+ "cost_usd": 2.655912,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 246502.0,
+   "sales_prev_ttm_cr": 221733.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 65436.0,
+   "sales_growth_latest_quarter": 0.11496191790625154,
+   "opm_pct": 16.0,
+   "industry": "Iron & Steel",
+   "broad_industry": "Ferrous Metals",
+   "market_value_rank": 38
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106857828",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106728737",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106632498",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106533073",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450205",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-23",
+    "title": "Investor presentation",
+    "doc_id": "106868415",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106717890",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Tata Steel Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439864",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Press Release\".",
+    "doc_id": "106439929",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106440004",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106440051",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106445903",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106452648",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Material Litigation",
+    "doc_id": "106454823",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106461248",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "News Verification — The Exchange has sought clarification from Tata Steel Limited with respect to recent news item captioned Tata Steel acquires majority stake in Thriveni Pellets to boost raw material supply chain. The response from the Company is awaited.",
+    "doc_id": "106465243",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Acquisition — Acquisition of 50.01% equity stake in Thriveni Pellets Private Limited from Thriveni Earthmovers Private Limited by Tata Steel Limited",
+    "doc_id": "106465321",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Press Release — a press release dated December 10, 2025",
+    "doc_id": "106465357",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "News Verification — The Exchange has sought clarification from Tata Steel Limited with respect to recent news item captioned Tata Steel acquires majority stake in Thriveni Pellets to boost raw material supply chain. The response from the Company is attached.",
+    "doc_id": "106466028",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106467420",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Acquisition — Acquisition of equity stake in T Steel Holdings Pte. Ltd",
+    "doc_id": "106472561",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106472680",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106474446",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106475376",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106477532",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-28",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106480077",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Acquisition — Acquisition of equity stake in Tata BlueScope Steel Private Limited",
+    "doc_id": "106484446",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — 'Intimation in terms of SEBI Circular No. SEBI/HO/MIRSD/DOS3/CIR/P/2018/139 dated November 6, 2018 and SEBI Circular no. SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/97 dated July 2, 2025'.",
+    "doc_id": "106490032",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Press Release — a press release dated January 07, 2026, titled Tata Steel: 3QFY2026 Production and Delivery Volumes (Provisional) .",
+    "doc_id": "106490569",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — the Disclosure under Regulations 30 and 51 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106495167",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — the Disclosure under Regulations 30 and 51 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106503816",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — disclosure under Regulations 30 and 51 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106512086",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Acquisition — acquisition of equity stake in Thriveni Pellets Private Limited",
+    "doc_id": "106513594",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Acquisition — acquisition of equity stake in T Steel Holdings Pte. Ltd",
+    "doc_id": "106516488",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Tata Steel Limited has informed the Stock Exchange about Disclosure under Regulations 30 and 51 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106519926",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Tata Steel Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106523761",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"Tata Steel reports ConsolidatedEBITDA of Rs 8,309 crores for the quarter and Rs 24,894 crores for the nine months endedDecember 31, 2025\".",
+    "doc_id": "106523837",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Acquisition — acquisition of equity stake in T Steel Holdings Pte. Ltd",
+    "doc_id": "106545894",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — sale of Ferro Alloy Plant at Jajpur to Indian Metals & Ferro Alloys Ltd.",
+    "doc_id": "106546907",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106547483",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106547490",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "News Verification — The Exchange has sought clarification from Tata Steel Limited with respect to recent news item captioned Tata Steel to invest &#8377;11,000 crore in Jharkhand for developing advanced grade steel. The response from the Company is awaited.",
+    "doc_id": "106549277",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "News Verification — The Exchange has sought clarification from Tata Steel Limited with respect to recent news item captioned Tata Steel to invest &#8377;11,000 crore in Jharkhand for developing advanced grade steel. The response from the Company is attached.",
+    "doc_id": "106550035",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106556146",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held on March 17, 2026",
+    "doc_id": "106559549",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Amalgamation/Merger — Scheme of Amalgamation amongst Neelachal Ispat Nigam Limited and Tata Steel Limited and their respective shareholders",
+    "doc_id": "106559551",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Acquisition — investment through subscription to equity shares of T Steel Holdings Pte. Ltd., wholly owned subsidiary company of Tata Steel Limited",
+    "doc_id": "106559555",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Acquisition — acquisition of stake in Medica TS Hospital Private Limited, subsidiary company of Tata Steel Limited",
+    "doc_id": "106559560",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Press Release — a press release dated March 20, 2026, titled \"Tata Steel Inaugurates its first Scrap-based Electric Arc Furnace in India\".",
+    "doc_id": "106562176",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "News Verification — The Exchange has sought clarification from Tata Steel Limited with respect to recent news item captioned Hindustan Zinc partners with Tata Steel to integrate low carbon zinc into sustainable steel manufacturing. The response from the Company is awaited.",
+    "doc_id": "106564018",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "News Verification — The Exchange has sought clarification from Tata Steel Limited with respect to recent news item captioned Hindustan Zinc partners with Tata Steel to integrate low carbon zinc into sustainable steel manufacturing. The response from the Company is attached.",
+    "doc_id": "106565151",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Acquisition — acquisition of equity stake in T Steel Holdings Pte. Ltd",
+    "doc_id": "106565867",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106568556",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — disclosure under Regulation 30 read with Regulation 51 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106572846",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Acquisition — acquisition of entire stake in Medica TS Hospital Private Limited",
+    "doc_id": "106574994",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Management — change(s) in Senior Management Personnel",
+    "doc_id": "106577160",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106579578",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Press Release — a press release dated April 07, 2026, titled \"Tata Steel: 4QFY2026 and FY2026 Production and Delivery Volumes (Provisional)\".",
+    "doc_id": "106581895",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Acquisition — acquisition of equity stake in Tata Steel Colors Private Limited (Formerly Tata BlueScope Steel Private Limited)",
+    "doc_id": "106585433",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Press Release — a press release dated April 21, 2026, titled \"Tata Steel Partners SMS Group to Deploy World-First EASyMelt Decarbonisation Technology\".",
+    "doc_id": "106595313",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Acquisition — acquisition of 26% equity stake in TP Adarsh Limited",
+    "doc_id": "106596009",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106600036",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106602051",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Tata Steel Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106625136",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — a press release dated May 15, 2026, titled \"Submission of Press Release titled - Tata Steel reports Consolidated EBITDA of Rs 34,848 crores and Profit after Tax of Rs 10,886 crores for the twelve months ended March 31, 2026\".",
+    "doc_id": "106625151",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Acquisition — acquisition of equity stake in TM International Logistics Limited",
+    "doc_id": "106625228",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — 'Outcome of Board Meeting'.",
+    "doc_id": "106625258",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106633831",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Communication to Shareholders - Intimation on Tax Deduction on Dividend",
+    "doc_id": "106637120",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Updates — 'Intimation in terms of SEBI Circular No. SEBI/HO/MIRSD/DOS3/CIR/P/2018/139 dated November 6, 2018 and SEBI Circular no. SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/97 dated July 2, 2025'.",
+    "doc_id": "106651658",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — Business Responsibility and Sustainability Report for FY 2025-26",
+    "doc_id": "106654120",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — physical letter to shareholders and debenture holders of Tata Steel Limited",
+    "doc_id": "106654535",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "News Verification — The Exchange has sought clarification from Tata Steel Limited with respect to recent news item captioned Fire causes substantial damage at Tata Steel UKs plant in Wales. The response from the Company is awaited.",
+    "doc_id": "106655945",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "News Verification — The Exchange has sought clarification from Tata Steel Limited with respect to recent news item captioned Fire causes substantial damage at Tata Steel UKs plant in Wales. The response from the Company is attached.",
+    "doc_id": "106656166",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "General Updates — Intimation to the holders of physical shares to furnish KYC details.",
+    "doc_id": "106657456",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Acquisition — acquisition of equity stake in T Steel Holdings Pte. Ltd",
+    "doc_id": "106673351",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106678060",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'Proceedings of Annual General Meeting held on July 02, 2026. Further, the Company has submitted the Exchange a copy of Srutinizer's report along with voting results.'.",
+    "doc_id": "106684938",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Press Release — a press release dated July 08, 2026, titled \"Tata Steel: 1QFY2027 Production and Delivery Volumes (Provisional)\".",
+    "doc_id": "106691076",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — disclosure under Regulations 30 and 51 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106694123",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106710117",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Tata Steel Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106717820",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — approval of Board for core project of steelmaking capacity expansion by 4.8 MTPA in NINL at an estimated capex of Rs. 33,873 crore",
+    "doc_id": "106717872",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled 'Tata Steel reports Consolidated EBITDA of Rs 9,370 crores for the quarter ended June 30, 2026'",
+    "doc_id": "106717882",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Press Release — a press release dated August 14, 2026, titled \"Tata Steel transfers ownership of Jamshedpur Football & Sporting Pvt. Ltd. to Churchill Brothers FC\".",
+    "doc_id": "106743820",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Diversification/Disinvestment — divestment of entire stake held in Jamshedpur Football and Sporting Private Limited, wholly owned subsidiary",
+    "doc_id": "106743829",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Acquisition — acquisition of equity stake in TM International Logistics Limited",
+    "doc_id": "106751509",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — disclosure under Regulation 30 and 51 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106755266",
+    "opened": false
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — disclosure under Regulations 30 and 51 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106757257",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — disclosure under Regulation 30 read with Regulation 51 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended",
+    "doc_id": "106757281",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Change in Management — Changes in Senior Management Personnel of Tata Steel Limited",
+    "doc_id": "106759602",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Acquisition — acquisition of equity stake in T Steel Holdings Pte. Ltd",
+    "doc_id": "106759765",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Diversification/Disinvestment — divestment of entire stake held in Jamshedpur Football and Sporting Private Limited, wholly owned subsidiary",
+    "doc_id": "106763309",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — disclosure under Regulations 30 and 51 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106784091",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — disclosure under Regulations 30 read with 51 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106784946",
+    "opened": false
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — disclosure under Regulation(s) 30 read with 51 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106800329",
+    "opened": false
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Acquisition — acquisition of equity shares in T Steel Holdings Pte. Ltd",
+    "doc_id": "106800696",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Amalgamation/Merger — Pronouncement of Order by the Hon ble National Company Law Tribunal, Mumbai Bench, approving and sanctioning the Scheme of Amalgamation amongst Tata Steel Limited and Rujuvalika Investments Limited and their respective shareholders",
+    "doc_id": "106805654",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Scheme of Arrangement — Pronouncement of Order by the Hon ble National Company Law Tribunal, Mumbai Bench, approving and sanctioning the Scheme of Amalgamation amongst Tata Steel Limited and Rujuvalika Investments Limited and their respective shareholders",
+    "doc_id": "106805657",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Press Release — a press release dated October 07, 2026, titled \"Tata Steel: 2QFY2027 Production and Delivery Volumes (Provisional)\".",
+    "doc_id": "106810367",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Amalgamation/Merger — receipt of certified true copy of the Order of the Hon ble National Company Law Tribunal, Mumbai Bench in the matter of the Scheme of Amalgamation of Rujuvalika Investments Limited and Tata Steel Limited and their respective shareholder",
+    "doc_id": "106819194",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Scheme of Arrangement — Effective Date of the Scheme of Amalgamation amongst Tata Steel Limited and Rujuvalika Investments Limited, wholly owned subsidiary, and their respective shareholders",
+    "doc_id": "106841469",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Amalgamation/Merger — Effective Date of the Scheme of Amalgamation amongst Tata Steel Limited and Rujuvalika Investments Limited, wholly owned subsidiary, and their respective shareholders",
+    "doc_id": "106841480",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Outcome of Board Meeting — Tata Steel Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106852180",
+    "opened": false
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Retirement — Retirement of Mr. Noel Naval Tata as the Non-Executive, Non-Independent Director and Vice Chairman of the Board",
+    "doc_id": "106852199",
+    "opened": false
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Press Release — a press release dated November 07, 2026, titled 'Tata Steel reports Consolidated EBITDA of Rs 10,665 crores for the quarter and Rs 20,035 crores for the half year ended September 30, 2026'.",
+    "doc_id": "106852205",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "General Updates — Outcome of Board meeting of Tata Steel Limited for the quarter and half year ended September 30, 2026",
+    "doc_id": "106852244",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Outcome of Board Meeting — retirement of Mr. Noel Naval Tata as the Non-Executive, Non-Independent Director and Vice Chairman of the Board",
+    "doc_id": "106852254",
+    "opened": false
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Acquisition — acquisition of 38,222 equity shares of face value &#8377;10/- each in Creative Port Development Private Limited ( CPDPL ) due to conversion of 25,10,830 Optionally Convertible Redeemable Preference Shares of CPDPL, as per terms of issue",
+    "doc_id": "106852468",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-11-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 22, 2026.",
+    "doc_id": "106868385",
+    "opened": false
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-11-22",
+    "title": "Diversification/Disinvestment — Divestment of entire equity stake in Tata Steel Colors Private Limited",
+    "doc_id": "106868386",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-11-22",
+    "title": "Sale or disposal — transfer of Tubes Business of the Company and entering into Business Transfer Agreement between the Company and APL Apollo Tubes Limited",
+    "doc_id": "106868387",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-11-22",
+    "title": "General Updates — outcome of Board Meeting of Tata Steel Limited",
+    "doc_id": "106868388",
+    "opened": true
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 23, 2026.",
+    "doc_id": "106868405",
+    "opened": false
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Acquisition — acquisition of equity stake in APL Apollo Tubes Limited",
+    "doc_id": "106868406",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "General Updates — approval of Open Offer",
+    "doc_id": "106868407",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Press Release — a press release dated November 23, 2026, titled \"Tata Steel and Promoters of APL Apollo Enter into a Comprehensive Agreement to Build an Indian Steel Tubes and Colour Coated Products Powerhouse Targeting 15.5 Million Tonnes of Capacity\".",
+    "doc_id": "106868413",
+    "opened": true
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Acquisition — Acquisition of equity stake in APL Apollo Tubes Limited",
+    "doc_id": "106869293",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Updates — Tata Steel Limited has Submitted to the Exchange a copy of Disclosure under Regulation 18 (6) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.",
+    "doc_id": "106870229",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-11-29",
+    "title": "General Updates — Board Meeting and update on Open Offer for APL Apollo Tubes Limited",
+    "doc_id": "106873665",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 01, 2026.",
+    "doc_id": "106875696",
+    "opened": false
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Acquisition — Amendment to SPA entered on November 23, 2026 executed between Tata Steel Limited, S Gupta Holding Private Limited and APL Apollo Tubes Limited",
+    "doc_id": "106875708",
+    "opened": true
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Termination of Business Transfer Agreement entered on November 22, 2026 between Tata Steel Limited and APL Apollo Tubes Limited",
+    "doc_id": "106875752",
+    "opened": true
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Press Release — a press release dated December 01, 2026, titled \"Tata Steel Revises Transaction Terms for APL Apollo Tubes while Remaining Committed to Building an Indian Downstream Powerhouse\".",
+    "doc_id": "106875760",
+    "opened": true
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Termination of SPA entered on November 22, 2026 for sale of stake of Tata Steel Colors Private Limited to APL Apollo Tubes Limited",
+    "doc_id": "106875779",
+    "opened": true
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Update to Open Offer",
+    "doc_id": "106875782",
+    "opened": true
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106877062",
+    "opened": false
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106877101",
+    "opened": false
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106877134",
+    "opened": false
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Acquisition — disclosure under Regulations 30, 51, Schedule III and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106878114",
+    "opened": true
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Scheme of Arrangement — Pronouncement of Order by the Hon ble National Company Law Tribunal, Cuttack Bench, approving and sanctioning the Scheme of Amalgamation amongst Tata Steel Limited and Neelachal Ispat Nigam Limited and their respective shareholders.",
+    "doc_id": "106886699",
+    "opened": true
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Amalgamation/Merger — Pronouncement of Order by the Hon ble National Company Law Tribunal, Cuttack Bench, approving and sanctioning the Scheme of Amalgamation amongst Tata Steel Limited and Neelachal Ispat Nigam Limited and their respective shareholders.",
+    "doc_id": "106886700",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Tata Steel makes and sells steel: flat and long products for automotive, retail house-builders (Tata Tiscon), construction and infrastructure, engineering, packaging and consumer durables, plus downstream tubes, wires, tinplate and colour-coated steel. India is the core and accounts for nearly three-fourths of crude steel production; it also runs an integrated plant in the Netherlands, a UK business that currently rolls purchased slab, and a Thailand unit. In the April-June 2026 quarter India revenue was Rs 36,989 crore of Rs 60,794 crore consolidated (about 61%), with the Netherlands at Rs 15,803 crore and the UK at Rs 6,115 crore before eliminations. First-half FY27 consolidated revenue was Rs 1,26,231 crore and EBITDA Rs 20,035 crore, a margin of about 16%.",
+  "new": [
+   {
+    "name": "Stake in APL Apollo Tubes (tubes and colour-coated downstream platform)",
+    "kind": "acquisition",
+    "what": "On 22-23 November 2026 Tata Steel agreed to buy the 26.6% promoter stake in APL Apollo Tubes, make an open offer for a further 26%, and sell its own tubes and colour-coated businesses to APL Apollo for Rs 28,000 crore. It bought about 9.91% through a block deal on 23 November for about Rs 5,825 crore. After stakeholder feedback, the board on 1 December 2026 terminated both sale agreements (tubes business and Tata Steel Colors), amended the share purchase agreement and updated the open offer. The revised terms are not set out in the documents provided.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Agreements signed 22-23 November 2026; terms revised 1 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Original plan: build up to 15.5 MTPA capacity by 2035, including ~9 MTPA of steel tubes and ~6.5 MTPA of colour-coated products; ambition at scale of EBITDA of Rs 10,000 crores, high ROCE and debt free",
+     "market": null
+    },
+    "numbers_note": "Original terms: Rs 15,510 crore for the 26.6% promoter stake at Rs 2,100 per share and Rs 16,756 crore for the 26% open offer at Rs 2,301.40 per share; about Rs 5,825 crore has actually been spent on a 9.91% block. Tata Steel's own tubes and coated business had revenue of Rs 11,088 crore in FY2026 (Rs 13,989 crore estimated for FY2027). APL Apollo's own revenue is not stated. All targets predate the 1 December revision.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "APL Apollo's revenue is not given and the revised terms (final stake, whether it will be consolidated) are not in the documents. The only sizing figure is Tata Steel's own tubes and coated revenue of Rs 13,989 crore estimated for FY2027, about 5.7% of trailing sales of Rs 246,502 crore, which now stays inside Tata Steel.",
+    "earnings_effect": "Management described APL Apollo as very profitable with robust EBITDA margins and expected synergies; the purchase is a large cash outlay against net debt of Rs 91,423 crore. The effect under the revised terms is not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "This morning, Tata Steel has executed agreements to acquire the 26.6% promoter stake in APL Apollo Tubes Ltd. at a price of Rs.2,100 per share for a consideration of Rs.15,510 crores."
+     },
+     {
+      "doc": "F116",
+      "quote": "Termination of Business Transfer Agreement entered on November 22, 2026 between Tata Steel Limited and APL Apollo Tubes Limited"
+     },
+     {
+      "doc": "F117",
+      "quote": "Tata Steel Revises Transaction Terms for APL Apollo Tubes while Remaining Committed to Building an Indian Downstream Powerhouse"
+     }
+    ],
+    "watch": "The deal was reworked within eight days of announcement, the final structure, price and leverage effect are not disclosed here, and regulatory approvals and the open offer are still pending."
+   },
+   {
+    "name": "NINL 4.8 MTPA long-products expansion",
+    "kind": "capacity",
+    "what": "The board gave final approval on 30 July 2026 for a 4.8 MTPA steelmaking expansion at Neelachal Ispat Nigam Limited (NINL), taking the site to 6.2 MTPA, with four long-product rolling mills for rebar and wire rod. Site grading and equipment ordering are under way, and one rebar mill is expected to start before the steelmaking complex. It is the next large volume step in India, aimed at the branded retail business (Tata Tiscon).",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval 30 July 2026; project zero date 1 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 33873,
+     "target": "On track for commissioning in FY2030; site to reach 6.2 MTPA at the end of the first phase, as part of a plan to build 10 MTPA at the site",
+     "market": null
+    },
+    "numbers_note": "Capex excludes the separate expansion of the NINL iron ore mines. NINL's existing operation earned EBITDA of Rs 318 crore at a 21% margin in the July-September 2026 quarter.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Commissioning is targeted for FY2030 (management committed to 48 months from 1 August 2026), so within about three years only the early rebar mill could contribute. At full ramp, 4.8 MTPA compares with existing India steelmaking capacity of 27.4 MTPA, roughly a sixth more India volume.",
+    "earnings_effect": "Investment phase until about FY2030. Management expects annual capex of around Rs 20,000 crore to keep net debt to EBITDA in the 2.3x to 3x zone; NINL's current margin was 21-29% in recent quarters.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "NINL recorded an EBITDA of Rs 318 crores at a margin of 21%. The 4.8 MTPA expansion project has entered the execution phase and remains on track for commissioning in FY2030."
+     },
+     {
+      "doc": "P2",
+      "quote": "The Board has approved the core project of steelmaking capacity expansion by 4.8 MTPA in Neelachal Ispat Nigam Limited at an estimated capex of Rs 33,873 crores."
+     }
+    ],
+    "watch": "It is a greenfield-like build costing well above the last Kalinganagar phase, and India has little new steel volume until it arrives."
+   },
+   {
+    "name": "Merchant iron ore sales",
+    "kind": "business_line",
+    "what": "Tata Steel is selling much more of its captive iron ore in the domestic market instead of only feeding its own furnaces. Management put this year's sales at about 10 million tons against about 2 million tons last year, and plans 14 to 15 million tons in FY28. It declined to give the profit per ton.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Scaled up in FY2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We should ramp up to about 14 to 15 million tons (in FY28)",
+     "market": null
+    },
+    "numbers_note": "The prior-year volume is stated inconsistently: about 2 million tons on the November 2026 call, about 4 million tons on the May 2026 call. No price or revenue is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only volumes are stated (about 10 million tons in FY27, 14-15 million tons in FY28); the documents give no price or revenue for ore sales, so the share of sales cannot be worked out.",
+    "earnings_effect": "Not stated; management said it does not want to give the contribution separately and that the ore is sold at domestic market prices.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Yes, about 10 million tons of iron ore sales, and last year I think we did about 2 million tons or something."
+     },
+     {
+      "doc": "T1",
+      "quote": "We should ramp up to about 14 to 15 million tons."
+     }
+    ],
+    "watch": "The old mining leases come up for re-auction in 2030, and logistics for moving the ore out are a stated constraint."
+   },
+   {
+    "name": "Ludhiana scrap-based electric arc furnace and low-carbon steel",
+    "kind": "capacity",
+    "what": "Tata Steel inaugurated its first scrap-based electric arc furnace in India, a 0.75 MTPA steelmaking and rolling plant at Ludhiana, in March 2026 and is ramping it up. It collects scrap and sells rebar within about 300 km, and emits about 0.3 ton of CO2 per ton of steel against 2.2 at Jamshedpur. It has won its first low-carbon steel order at a green premium, and management is considering similar plants in the west and south.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Inaugurated March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3000,
+     "target": "About half a million tons counted in FY2027 volumes while it ramps up; similar plants being looked at in the west and south",
+     "market": null
+    },
+    "numbers_note": "No revenue figure is given for the plant.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "0.75 MTPA at full ramp against FY2026 deliveries of roughly 31 million tons (India about 23, Netherlands about 6.1, UK about 2.2) is about 2.4% of volume, at the bottom of this band; no revenue is stated.",
+    "earnings_effect": "Lower profit per ton than the ore-based India business: management indicated Rs 5,000 to 7,000 EBITDA per ton for an Indian EAF, partly offset by about Rs 3,000 per ton of freight saved and retail pricing, with upside if carbon costs come to India.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "It is a 3,000-crore capex for a 0.75 MTPA plant, steelmaking and rolling plant."
+     },
+     {
+      "doc": "T1",
+      "quote": "We also secured the first order for low-carbon steel at a green premium from our Ludhiana facility."
+     },
+     {
+      "doc": "T5",
+      "quote": "Typically, an EAF kind of operation in the Indian context, I would say, is more of Rs 5,000 to 7,000 EBITDA per ton kind of thing."
+     }
+    ],
+    "watch": "Management has promised specific economics only after a full year of production, and the model depends on scrap prices and a green premium that is so far a single order."
+   },
+   {
+    "name": "Kalinganagar cold rolling and galvanising complex (advanced auto grades)",
+    "kind": "capacity",
+    "what": "The 2.2 MTPA cold rolling mill complex at Kalinganagar, with a continuous annealing line and two galvanising lines, has ramped up in volume and is now being upgraded in mix as car makers approve its grades. It lets Tata Steel sell ultra-high-strength and coated automotive steel instead of hot-rolled coil. The company holds about a 50% share of automotive steel in India.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ramp-up began in FY2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 26,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 26% is year-on-year growth in hi-end automotive sales in the July-September 2026 quarter, not growth of the complex alone.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "2.2 MTPA of cold-rolled and coated capacity against roughly 31 million tons of annual deliveries is about 7% of volume; it upgrades existing steel rather than adding tonnage, and no revenue is stated.",
+    "earnings_effect": "Richer mix and better realisations than hot-rolled coil; management says downstream typically adds 5-10% EBITDA even with steel transferred at market prices. Depreciation has risen as the facilities were capitalised.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our Automotive & Special Products vertical continued to deepen presence in advanced applications, with hi-end sales growing 26% YoY."
+     },
+     {
+      "doc": "T1",
+      "quote": "One is the cold rolling mill and galvanising lines in Kalinganagar, while they have ramped up in volume, the product mix continues to get ramped up as we get more and more approvals from the auto companies."
+     }
+    ],
+    "watch": "The gain depends on the pace of customer approvals and on auto demand staying strong."
+   },
+   {
+    "name": "Hot rolled pickling and galvanising line and tinplate doubling",
+    "kind": "capacity",
+    "what": "A 0.7 MTPA hot rolled pickling and galvanising line (HRPGL) in Maharashtra, described as the first of its kind in India, is under construction and will introduce galvannealed products. Tinplate capacity is being expanded from 0.4 to 0.7 MTPA in a first phase, towards 1 MTPA. Both are due within about 30 months of July 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Construction phase in 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Both on track for completion within the next 30 months (stated July 2026); tinplate phase 1 from 0.4 to 0.7 MTPA by 4QFY28",
+     "market": null
+    },
+    "numbers_note": "No capex or revenue is given for either project.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About 1.0 MTPA of added value-added capacity (0.7 HRPGL plus 0.3 tinplate) against roughly 31 million tons of annual deliveries is about 3% of volume, at higher value per ton; no revenue is stated.",
+    "earnings_effect": "Higher margin than base steel: management put tinplate at Rs 20,000-25,000 per ton of value added over hot-rolled.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The 0.7 MTPA HRPGL project has entered the construction phase, with structural erection and piping works underway."
+     },
+     {
+      "doc": "T2",
+      "quote": "we are doubling our Tinplate capacity, packaging steel capacity, which is Rs. 20,000-25,000 per ton value add on the hot rolled."
+     }
+    ],
+    "watch": "Neither line contributes before about FY2028-29, and execution timing is unproven."
+   },
+   {
+    "name": "Colour-coated steel: Tata Steel Colors and the Colorcoat brand in India",
+    "kind": "acquisition",
+    "what": "Tata Steel bought out BlueScope's 50% of their colour-coated joint venture on 31 December 2025, renamed it Tata Steel Colors, and has since launched its European Colorcoat pre-painted brand in India. Full ownership removed joint-venture restrictions on how it used its coating lines. The planned sale of this business to APL Apollo was terminated on 1 December 2026, so it stays in Tata Steel.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Buyout completed 31 December 2025; Colorcoat launched in India in 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 49,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Aim to double the profitability of the business in the next year or two (stated February 2026)",
+     "market": null
+    },
+    "numbers_note": "The buyout cost Rs 1,099.97 crore. The 49% is year-on-year growth in the July-September 2026 quarter. Revenue is given only for tubes and coated steel combined: Rs 11,088 crore in FY2026. The terminated sale valued the coated assets at Rs 16,300 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Tubes and coated steel together are estimated at Rs 13,989 crore for FY2027, about 5.7% of trailing sales of Rs 246,502 crore; coated steel is part of that and is not split out, so the band is a judgement from the combined figure.",
+    "earnings_effect": "Value-added business; management aims to double its profitability, and the terminated sale implied a multiple of 24.8x EV/EBITDA for tubes and coated together.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In addition, Tinplate and Tata Steel Colors grew 17% and 49% YoY, respectively."
+     },
+     {
+      "doc": "T4",
+      "quote": "So, there are many options that we have, and our aim is to actually double the profitability of the business in the next year or two."
+     },
+     {
+      "doc": "F118",
+      "quote": "Termination of SPA entered on November 22, 2026 for sale of stake of Tata Steel Colors Private Limited to APL Apollo Tubes Limited"
+     }
+    ],
+    "watch": "Its place in the group is unsettled after the APL Apollo sale was agreed and then cancelled within days."
+   },
+   {
+    "name": "Ready-to-use construction solutions",
+    "kind": "product",
+    "what": "Tata Steel is selling fabricated, ready-to-use products to builders rather than plain rebar: cut-and-bend, bore pile cages, weld mesh, plate fabricated sections and a newly launched mesh masonry reinforcement. It commissioned a wide weld mesh line at Cuttack in the April-June 2026 quarter. Management says this needs little capital and answers a shortage of labour on construction sites.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Built up over FY2026-FY2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 32,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 32% is year-on-year growth in the July-September 2026 quarter; no revenue or volume base is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only a growth rate (32% year on year) and no revenue, volume or target to size it against sales of Rs 246,502 crore.",
+    "earnings_effect": "Described as value-added and capital-light with better realisations for the same steel; no margin figure is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Overall, ready-to-use construction solutions grew 32% YoY in the second quarter, and we launched India's first CBRI-certified Mesh Masonry Reinforcement as an alternative to conventional RCC beams."
+     }
+    ],
+    "watch": "There is no disclosed base, so fast growth may still be on small numbers."
+   },
+   {
+    "name": "New end-markets: shipbuilding, data centres, containers, oil and gas",
+    "kind": "customer_class",
+    "what": "Using the Kalinganagar hot strip mill and international certifications, Tata Steel has gained approvals to supply shipbuilding and higher-specification oil and gas steel, has made first sales to data-centre projects, and has entered container steel. Shipbuilding grades are expected to be about 100 thousand tons this year, mostly domestic. These are approval-based segments like automotive.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "FY2026-FY2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About 100 kt this year for shipbuilding grades, which can be taken to about 0.5 million tons",
+     "market": null
+    },
+    "numbers_note": "Volumes only; no revenue is given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The stated ambition of about 0.5 million tons against roughly 31 million tons of annual deliveries is under 2% of volume.",
+    "earnings_effect": "Not stated in figures; management says such discerning, approval-based sectors help protect against commodity cycles.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And then we can take it to about 0.5 million tons, but I think the more important thing is once we get an entry into these sectors, get the approvals, just like in Auto, so we started small, we can always grow."
+     },
+     {
+      "doc": "P2",
+      "quote": "Entry into Container segment with high tensile steel supply for ~500 Dry Fit containers"
+     }
+    ],
+    "watch": "Volumes are still small and the data-centre opportunity is described only in general terms."
+   },
+   {
+    "name": "UK transition to a 3.2 MTPA electric arc furnace at Port Talbot",
+    "kind": "capacity",
+    "what": "The UK business has closed its blast furnaces and is building a scrap-based electric arc furnace, with a UK government grant; until then it rolls slab shipped mainly from India. Enabling works are complete, key contracts are awarded and major equipment is ordered. The National Grid power connection is delayed, by about 12 months on the estimate given in May 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Project under construction through FY2026-FY2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Cost position expected to be about £100 to £150 per ton better than before the transformation; UK expected close to EBITDA breakeven in 4Q FY27",
+     "market": null
+    },
+    "numbers_note": "Project cost is stated as £1.25 billion with £500 million of UK government funding; not converted because the documents give no explicit exchange rate. UK revenue was Rs 6,115 crore in the April-June 2026 quarter.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The furnace will replace purchased slab for a UK business that is already about 10% of sales (Rs 6,115 crore of Rs 60,794 crore in 1QFY27), so it changes cost more than it adds sales, and no commissioning date is stated.",
+    "earnings_effect": "The UK is loss-making now (EBITDA loss of £27 million in the April-June 2026 quarter). Breakeven guidance has slipped from the second half to close to breakeven in 4Q; after the furnace, management cites typical EAF margins of 6 to 8%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Llanwern pickle line has fully ramped up, and the 3.2 MTPA EAF project continues to progress in line with plan."
+     },
+     {
+      "doc": "P2",
+      "quote": "Funding – Project cost is £1.25 billion with £500 million funding from the UK Government"
+     },
+     {
+      "doc": "T1",
+      "quote": "So, our own expectation is that we will come close to breakeven in 4Q, when most of the stocks would have got flushed out of the system."
+     }
+    ],
+    "watch": "The grid connection delay, UK volumes at two-thirds of the required level and new quota limits on UK exports to the EU could keep the business in loss."
+   },
+   {
+    "name": "Digital sales platforms (Aashiyana and DigECA)",
+    "kind": "product",
+    "what": "Aashiyana takes online orders from individual home builders, fulfilled through more than 10,000 dealers, and DigECA serves small and medium enterprises. They are a route to market for existing products, almost all Tata Tiscon rebar, rather than a new product. Management has no plan yet to spin them off.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Older platforms, now growing fast",
+    "numbers": {
+     "revenue_cr": 2200,
+     "revenue_period": "April-June 2026 quarter (gross merchandise value)",
+     "share_of_sales_pct": 3.6,
+     "growth_pct": 61,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The figure is gross merchandise value routed through the platforms, already included in company sales; 3.6% is Rs 2,200 crore against consolidated quarterly revenue of Rs 60,794 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Rs 2,200 crore of GMV in a quarter with revenue of Rs 60,794 crore is 3.6%; it is a channel for existing steel, not additional sales.",
+    "earnings_effect": "Sold with no discounts at the same EBITDA margin as the rest of the company, per management.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Our digital platforms, Aashiyana and DigECA, continue to scale and combined GMV was around Rs 2,200 crores for the quarter, which is up 61% YoY."
+     }
+    ],
+    "watch": "It shifts how existing steel is sold and does not by itself add volume."
+   },
+   {
+    "name": "HIsarna and EASyMelt low-carbon ironmaking technologies",
+    "kind": "technology",
+    "what": "Tata Steel is preparing a commercial-scale HIsarna plant in India, with Nucor working alongside, and has partnered with SMS Group to deploy EASyMelt. HIsarna can use poorer ore and coal without a coke oven or sinter plant. Engineering is in progress; no investment decision is reported.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "HIsarna piloted in the Netherlands for over 10 years; EASyMelt partnership announced 21 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "A commercial-scale HIsarna plant in India which may be close to a million tons",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "A plant of about a million tons is still at the engineering stage with no investment decision, so nothing material is likely within three years.",
+    "earnings_effect": "Not stated; described as a possible game changer for raw material flexibility.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So, when we set up a commercial scale plant in India, which may be close to a million tons, Nucor will work very closely with us, and the engineering is being done for that."
+     },
+     {
+      "doc": "F053",
+      "quote": "Tata Steel Partners SMS Group to Deploy World-First EASyMelt Decarbonisation Technology"
+     }
+    ],
+    "watch": "Neither technology has been run at commercial scale."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "First order for low-carbon steel at a green premium, supplied from the Ludhiana electric arc furnace",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "We also secured the first order for low-carbon steel at a green premium from our Ludhiana facility."
+   },
+   {
+    "date": null,
+    "what": "High tensile steel supplied for about 500 dry containers, marking entry into the container segment",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P2",
+    "quote": "Entry into Container segment with high tensile steel supply for ~500 Dry Fit containers"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-23",
+    "kind": "acquisition",
+    "with": "S Gupta Holding Private Limited (promoter of APL Apollo Tubes Limited)",
+    "what": "Share purchase agreement for the 26.6% promoter stake in APL Apollo Tubes plus an open offer for 26%; a 9.91% block was bought on 23 November for about Rs 5,825 crore, and the agreement was amended on 1 December 2026.",
+    "opens": "A large position in India's steel tubes market through a 5 MTPA tubes maker",
+    "value_cr": 15510,
+    "doc": "P1",
+    "quote": "This morning, Tata Steel has executed agreements to acquire the 26.6% promoter stake in APL Apollo Tubes Ltd. at a price of Rs.2,100 per share for a consideration of Rs.15,510 crores."
+   },
+   {
+    "date": "2026-11-23",
+    "kind": "mou",
+    "with": "SG Tech Engineering Private Ltd. (SG Spectra), associated with the APL Apollo promoter group",
+    "what": "Memorandum for exclusive contract manufacturing of 5 MTPA of colour-coated products on a modular, pan-India basis; its status after the 1 December revision is not stated.",
+    "opens": "Asset-light growth in colour-coated steel",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "The first million tonne of capacity is expected to be built by SG Tech Engineering in the next 24 months."
+   },
+   {
+    "date": "2025-12-31",
+    "kind": "acquisition",
+    "with": "BlueScope Steel Asia Holdings Pty Ltd",
+    "what": "Bought the other 50% of Tata BlueScope Steel, now Tata Steel Colors, for Rs 1,099.97 crore.",
+    "opens": "Full control of the colour-coated business and freedom from joint-venture restrictions on its coating lines",
+    "value_cr": 1099.97,
+    "doc": "T5",
+    "quote": "We have often stressed about our focus on value added portfolio and hence as part of growing the portfolio in India, we executed yesterday a share purchase agreement with BlueScope Steel Australia to acquire the balance 50% stake in Tata BlueScope Steel Private Limited."
+   },
+   {
+    "date": "2026-01-30",
+    "kind": "acquisition",
+    "with": "Thriveni Earthmovers Private Limited (seller); Lloyds Metals & Energy holds the other 49.99%",
+    "what": "Bought 50.01% of Thriveni Pellets, which owns Brahmani River Pellets (BRPL), for Rs 635.13 crore.",
+    "opens": "Pellet supply, a slurry pipeline it plans to expand, and an in-house mine developer and operator for its mines",
+    "value_cr": 635.13,
+    "doc": "F010",
+    "quote": "Acquisition of 50.01% equity stake in Thriveni Pellets Private Limited from Thriveni Earthmovers Private Limited by Tata Steel Limited"
+   },
+   {
+    "date": "2026-08-20",
+    "kind": "acquisition",
+    "with": "IQ Martrade Holding Und Management GmbH",
+    "what": "Bought a further 23% of TM International Logistics for Rs 335 crore, taking its holding to 74% with NYK holding the rest.",
+    "opens": "Control of rail, port, warehouse and planned waterway logistics",
+    "value_cr": 335,
+    "doc": "T3",
+    "quote": "It was already a JV with 51% holding, and it will go to 74%, with NYK the balance."
+   },
+   {
+    "date": "2026-04-21",
+    "kind": "technology_tie_up",
+    "with": "SMS Group",
+    "what": "Partnership to deploy the EASyMelt decarbonisation technology.",
+    "opens": "A lower-carbon route for blast furnace ironmaking",
+    "value_cr": null,
+    "doc": "F053",
+    "quote": "Tata Steel Partners SMS Group to Deploy World-First EASyMelt Decarbonisation Technology"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Nucor",
+    "what": "Working together on HIsarna ironmaking, including a planned commercial-scale plant in India.",
+    "opens": "Ironmaking that can use lower-grade ore and coal without coke ovens or sinter plants",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "So, when we set up a commercial scale plant in India, which may be close to a million tons, Nucor will work very closely with us, and the engineering is being done for that."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Government of the Netherlands and Province of North Holland",
+    "what": "The non-binding Joint Letter of Intent on the Dutch health and decarbonisation project was extended to March 2027.",
+    "opens": "A possible state-supported move to DRI-EAF steelmaking at IJmuiden, still undecided",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Against this backdrop, Tata Steel, the Government of the Netherlands and the Province of North Holland have agreed to extend the Joint Letter of Intent by five months to March 2027."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The West Asia conflict has raised oil, freight, insurance, gas and coking coal costs",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Since the conflict has started, oil and freight rates have risen by about 40%, and spot coking coal prices have also moved from about $235 per ton to $280 per ton, though they have come down a bit in the last few days."
+   },
+   {
+    "condition": "EU import quotas and the carbon border mechanism (CBAM) are cutting imports and lifting European steel prices, which helps the Netherlands plant",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "CBAM is coming in. So, prices in Europe are strong, and the inventory of imports which we are dealing with in the UK is not there in Europe."
+   },
+   {
+    "condition": "Indian steel prices are rising into the seasonally strong half of the year",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In India, we expect the realisations to be about Rs. 3,500 to 3,600 per ton higher in 3Q compared to 2Q."
+   },
+   {
+    "condition": "Dutch regulators are pressing for closure of the coke and gas plants and tighter slag rules, leaving the future of the Netherlands site unresolved",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Firstly, discussions continue with the Regulator and the Province of North Holland regarding the timing and sequencing of the proposed closure of Coke & Gas Plants 2 and 1."
+   },
+   {
+    "condition": "Tata Steel's old captive iron ore leases come up for re-auction in 2030, raising future ore costs and already adding depreciation",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So, it will be about Rs 300 crores a quarter and Rs 1,200 crores every year additional depreciation in line so that there is not a big hit in 2030."
+   }
+  ],
+  "summary": "Most of what is new at Tata Steel is a push downstream in India rather than a new business, and against trailing sales of Rs 246,502 crore each piece is small. The largest new step is the APL Apollo Tubes transaction: about Rs 5,825 crore has been spent on a 9.91% stake, but the sale of Tata Steel's own tubes and colour-coated businesses to APL Apollo was cancelled on 1 December 2026 and the revised terms are not in the documents, so its size and earnings effect cannot be judged. Already in the numbers are the Kalinganagar cold rolling and galvanising lines (hi-end auto sales up 26%), Tata Steel Colors (up 49%), ready-to-use construction solutions (up 32%), the Ludhiana scrap-based furnace, and merchant iron ore sales rising from about 2 to about 10 million tons this year; none has a disclosed revenue figure. The big volume addition, the Rs 33,873 crore NINL expansion of 4.8 MTPA, does not arrive until FY2030, so India has little new steel tonnage for about three years and growth must come from mix, prices and cost savings (Rs 7,000 crore targeted for FY27, Rs 1,800 crore delivered in the first half). For earnings, downstream products carry higher margins and India prices are rising, while the West Asia conflict has lifted costs and the UK is still loss-making, with breakeven pushed to the fourth quarter. The main unknowns are the final shape of the APL Apollo deal and the Netherlands, where the future of the site is unresolved, management has left the carrying value unchanged pending clarity by March 2027, and the auditors gave a modified opinion on the September 2026 quarter results.",
+  "nothing_new_because": null
+ }
+}

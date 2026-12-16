@@ -1,0 +1,1124 @@
+{
+ "symbol": "HEROMOTOCO",
+ "stamp": "5ede0d11452853d25973ea49d2b0d476",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:49:02",
+ "usage": {
+  "input": 149207,
+  "output": 15722,
+  "seconds": 139
+ },
+ "cost_usd": 1.822536,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 53561.0,
+   "sales_prev_ttm_cr": 42176.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 14970.0,
+   "sales_growth_latest_quarter": 0.225241447045343,
+   "opm_pct": 13.0,
+   "industry": "2/3 Wheelers",
+   "broad_industry": "Automobiles",
+   "market_value_rank": 102
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106841561",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106737267",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106616635",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106531661",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449996",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106833126",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106730233",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — The Nomination and Remuneration Committee of the Company at its meeting held today i.e. November 12, 2025 has (i) allotted 13,752 equity shares of face value of Rs. 2/- each, and (ii) granted certain RSUs and PRSUs to the eligible employees of the Company under Employee Incentive Scheme 2014.",
+    "doc_id": "106440242",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — The Board of Directors at its meeting held today viz. November 13, 2025, has approved the unaudited standalone and consolidated financial results for the quarter and half year ended September 30, 2025. A copy of the said results along with the limited review report, is enclosed. A press release issued in this regard, is also enclosed.",
+    "doc_id": "106442620",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — Please find enclosed herewith a copy of the Press Release being issued by the Company.",
+    "doc_id": "106442698",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Resignation — Please find enclosed herewith a disclosure document with respect to a resignation of Mr. DhirajKapoor, Company Secretary & Compliance Officer of the Company.",
+    "doc_id": "106442722",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "General Updates — The Board of Directors at its meeting held today has approved an additional investment of upto Rs. 170 crore towards setting up of Global Part Center (GPC) 2.0 at Tirupati, Andhra Pradesh. The commercial operations at GPC 2.0 are expected to commence during FY 2027-28.",
+    "doc_id": "106442741",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "General Updates — Please refer to the attached disclosure document regarding filing of an addendum to Draft Red Herring Prospectus by Hero FinCorp Limited, an associate of the Company.",
+    "doc_id": "106448449",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Press Release — Please find enclosed herewith a copy of the Press release being issued by the Company.",
+    "doc_id": "106458492",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Action(s) taken or orders passed — Please find enclosed herewith the intimation made by the Company under Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106463990",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Press Release — Please find enclosed herewith a copy of the Press Release being issued by the Company.",
+    "doc_id": "106466922",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Press Release — Please find enclosed herewith a copy of the Press Release being issued by the Company.",
+    "doc_id": "106485385",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Action(s) taken or orders passed — Please find enclosed herewith the intimation made by the Company under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106502163",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Press Release — Please find enclosed herewith a copy of the Press Release being issued by the Company.",
+    "doc_id": "106515138",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — The Board of Directors at its meeting held today, viz. February 5, 2026 has considered and approved the matters given in the attached file.",
+    "doc_id": "106522500",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Disclosure of material issue — The Board of Directors at its meeting held today, viz. February 5, 2026, has considered and approved interim dividend @5,500% i.e. Rs. 110 per equity share for the financial year 2025-26. Accordingly, the Board has fixed February 11, 2026 as record date for determining entitlement of members for the purpose of payment of interim dividend. The payment of interim dividend will be completed by March ",
+    "doc_id": "106522518",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — Please find enclosed herewith a copy of the Press Release being issued by the Company.",
+    "doc_id": "106522522",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Acquisition — The Board of Directors at its meeting held today, viz. February 5, 2026 has considered and approved Additional investment of Rs. 275 crore (in one or more tranches, through a combination of primary infusion and / or secondary purchase) in Euler Motors Private Limited.",
+    "doc_id": "106522525",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Disclosure of material issue — The Board of Directors at its meeting held today, viz. February 5, 2026 has considered and approved investment in the Solar Power Wheeling project, for the Company s plants at Uttarakhand and Rajasthan under the Group Captive mechanism.",
+    "doc_id": "106522529",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Appointment — The Board of Directors at its meeting held today, viz. February 5, 2026 has appointed Mr. Prabhat Singh (Membership No.: F8724) as the Company Secretary & Compliance Officer of the Company, effective from February 5, 2026. Consequent thereto, he shall also be the Nodal Officer of the Company.",
+    "doc_id": "106522534",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — Please find enclosed herewith the revised details of the persons authorized jointly for the purpose of determining materiality of event or information under Regulation 30 of SEBI Listing Regulations.",
+    "doc_id": "106522535",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — Please find enclosed a specimen of the e-mail sent to the shareholders whose email addresses are registered with the depository participants/ registrar and share transfer agent intimating about the applicable provision of tax deducted at source on Interim Dividend declared for FY 2025-26 along with the Unaudited Financial Results and Press Release for Q3FY26.",
+    "doc_id": "106522543",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Press Release — Please find enclosed herewith a copy of the Press Release being issued by the Company.",
+    "doc_id": "106547722",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "General Updates — Please find enclosed a specimen of the letter sent to those shareholders whose dividend were not remitted electronically, as the transaction(s) were rejected by the banking system.",
+    "doc_id": "106554161",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Disclosure of material issue — Please find enclosed herewith the intimation made by the Company under Regulation 30 read with Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106555889",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed herewith the specimen of the letter(s) sent to those shareholders whose interim dividend for FY 2025-26 have been withheld.",
+    "doc_id": "106559615",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Appointment — Pursuant to Regulation 30 of the Listing Regulations, we hereby enclose the disclosure inrespect of the designation of an employee as Senior Management Personnel of the Company.",
+    "doc_id": "106561813",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — Please find enclosed herewith a copy of the press release issued by the Company.",
+    "doc_id": "106577369",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Acquisition — We write with reference to our earlier intimation dated February 5, 2026, wherein we had informed about the decision of the Board of Directors to make an additional investment of Rs. 275 crore (in one or more tranches, through a combination of primary infusion and / or secondary purchase) in Euler Motors, an associate company of Hero MotoCorp Limited ( the Company ). In this regard, we wish to inf",
+    "doc_id": "106577606",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Press Release — Please find enclosed herewith a copy of the Press Release being issued by the Company.",
+    "doc_id": "106606903",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Change in Management — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed herewith the disclosure document with respect to change in senior management personnel of the Company.",
+    "doc_id": "106607859",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — The Board of Directors at its meeting held today, viz. May 5, 2026 has considered and approved the matters given in the attached file.",
+    "doc_id": "106610124",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — Please find enclosed herewith a copy of the Press Release being issued by the Company.",
+    "doc_id": "106610135",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106610169",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — Please note that the Board of Directors at its meeting held today, viz. May 5, 2026 has approved convening the 43rd Annual General Meeting of the Company on Wednesday, August 5, 2026.",
+    "doc_id": "106610182",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Please find enclosed a specimen of the reminder letter sent to those shareholders whose dividend remained unpaid / unclaimed and whose shares are liable to be transferred to the Investor Education and Protection Fund Authority under Section 124(6) of the Companies Act, 2013.",
+    "doc_id": "106625181",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Please find enclosed a specimen of the e&#8208;mail which has been sent to the shareholders today, viz. May 22, 2026, whose dividend have remained unpaid/unclaimed, intimating about the Second 100 Days Campaign, Saksham Niveshak .",
+    "doc_id": "106636561",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — Please find enclosed herewith a copy of the Press Release being issued by the Company",
+    "doc_id": "106643068",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Press Release — Please find enclosed herewith a copy of the Press Release being issued by the Company.",
+    "doc_id": "106651678",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Press Release — Please find enclosed herewith a copy of the Press Release being issued by the Company.",
+    "doc_id": "106654041",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Press Release — Please find enclosed herewith a copy of the Press Release being issued by the Company.",
+    "doc_id": "106669985",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — This is to inform that the Nomination and Remuneration Committee of the Company at its meeting held today, viz. June 24, 2026 has approved the grant of Restricted Stock Units (RSUs) and Performance Restricted Stock Units (PRSUs) to the certain eligible employees of the Company.",
+    "doc_id": "106673499",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — Please find attached the specimen of the letter and email sent to all security holders holding securities in physical form, who are yet to furnish their Permanent Account Number, Know Your Client details and Choice of Nomination.",
+    "doc_id": "106676016",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Please find enclosed herewith the specimen copies of the email which has been sent to the shareholders today, viz. June 30, 2026 whose email addresses are registered with their Depository / Registrar and Share Transfer Agent.",
+    "doc_id": "106682388",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Press Release — Please find enclosed herewith a copy of the Press Release being issued by the Company.",
+    "doc_id": "106683072",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Press Release — Please find enclosed herewith a copy of the Press Release being issued by the Company.",
+    "doc_id": "106683667",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Press Release — Please find enclosed herewith a copy of the Press Release being issued by the Company.",
+    "doc_id": "106693583",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find attached the specimen copy of the letter sent to those shareholders, whose email address are not registered in the records of the RTA/ respective Depository Participants",
+    "doc_id": "106697510",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Acquisition — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please refer to attached disclosure regarding subscription of equity shares or other eligible securities representing equity shares or convertible into or exchangeable for equity shares, of Ather Energy Limited.",
+    "doc_id": "106697675",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Acquisition — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please refer to the attached disclosure regarding update on investment in Ather Energy Limited",
+    "doc_id": "106699313",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Press Release — Please find enclosed herewith a copy of the Press Release being issued by the Company.",
+    "doc_id": "106700085",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-26",
+    "title": "Press Release — Please find enclosed herewith a copy of the Press Release being issued by the Company.",
+    "doc_id": "106711275",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — Please find enclosed herewith a copy of the Press release being issued by the Company.",
+    "doc_id": "106719236",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Press Release — Please find enclosed herewith a copy of the Press Release being issued by the Company",
+    "doc_id": "106720903",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Change in Management — Pursuant to Regulation 30 of the SEBI listing Regulations, please refer to the attached disclosure.",
+    "doc_id": "106721608",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — The Board of Directors at its meeting held today viz. August 6, 2026 has approved the unaudited standalone and consolidated financial results for the quarter ended June 30, 2026. A copy of the said results along with the limited review report, is enclosed.",
+    "doc_id": "106730010",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Acquisition — Pursuant to Regulation 30 of the SEBI Listing Regulations, please refer to the attached disclosure regarding setting-up of a company under Section 8 of the Companies Act, 2013, to undertake Corporate Social Responsibility initiatives",
+    "doc_id": "106730019",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — Please find enclosed herewith a copy of the Press Release being issued by the Company.",
+    "doc_id": "106730049",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Change in Management — Pursuant to Regulation 30 of the SEBI Listing Regulations, please refer to the disclosure document regarding change in management.",
+    "doc_id": "106746375",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015, please find enclosed herewith the specimen of the letter(s) sent to thoseshareholders whose final dividend for FY 2025-26 have been withheld.",
+    "doc_id": "106756248",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Acquisition — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please refer to the attached disclosure regarding update on investment in Ather Energy Limited.",
+    "doc_id": "106756604",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Acquisition — Pursuant to Regulation 30 of the SEBI Listing Regulations, please find attached the disclosure document regarding purchase of additional equity shares in Ather Energy Limited.",
+    "doc_id": "106759698",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Acquisition — Pursuant to Regulation 30 of the SEBI Listing Regulations, please refer to the disclosure document regarding update on purchase of additional equity shares in Ather Energy Limited.",
+    "doc_id": "106760526",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Change in Management — Pursuant to Regulation 30 of the SEBI Regulations, please refer to the disclosure document.",
+    "doc_id": "106761828",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Press Release — Please find attached a copy of the Press Release being issued by the Company.",
+    "doc_id": "106765043",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Action(s) taken or orders passed — Pursuant to Regulation 30 of the SEBI Listing Regulations, please refer to the attached disclosure document.",
+    "doc_id": "106774676",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Press Release — Please find enclosed herewith a copy of the Press Release being issued by the Company.",
+    "doc_id": "106804830",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Press Release — Please find attached a copy of the press release being issued by the Company.",
+    "doc_id": "106820690",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "General Updates — The Nomination and Remuneration Committee of the Company at its meeting held today i.e. i.e. October 27, 2026 has (i) allotted 20,615 equity shares of face value of Rs. 2/- each to the eligible employees of the Company who have exercised their stock options / units, and (ii) granted certain RSUs and PRSUs to the eligible employees of the Company, under the Employee Incentive Scheme 2014.",
+    "doc_id": "106830768",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — The Board of Directors at its meeting held today viz. October 28, 2026 has approved the unaudited standalone and consolidated financial results for the quarter and half year ended September 30, 2026. A copy of the said results along with the limited review report, is enclosed.",
+    "doc_id": "106833080",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — Please find enclosed herewith a copy of the Press Release being issued by the Company.",
+    "doc_id": "106833090",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Acquisition — The Board of Directors at its meeting held today has approved an additional investment of up to Rs. 300 Crore in HMCL Netherlands B.V., a wholly-owned subsidiary of the Company.",
+    "doc_id": "106833101",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and Regulation 8 of the SEBI (Prohibition of Insider Trading) Regulations, 2015, the updated Code of practices and procedures of fair disclosure of unpublished price sensitiveinformation is attached herewith.",
+    "doc_id": "106833273",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Acquisition — Pursuant to Regulation 30 of the SEBI Listing Regulations, please find attached the disclosure document regarding the update on incorporation of a company under Section 8 of the Companies Act, 2013, under the name 'Hero MotoCorp Foundation- A Santosh Munjal Legacy'.",
+    "doc_id": "106835868",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Press Release — Please find enclosed herewith a copy of the Press Release being issued by the Company.",
+    "doc_id": "106838843",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — Please find attached a copy of the Press Release being issued by the Company",
+    "doc_id": "106842796",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Action(s) taken or orders passed — Pursuant to Regulation 30 of the Listing Regulations, please refer to the disclosure document regarding update on ESIC Order.",
+    "doc_id": "106863808",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pursuant to Regulation 30 of the SEBI Listing Regulations, please refer to disclosure document regarding an update on the Income Tax Matter.",
+    "doc_id": "106868235",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pursuant to Regulation 30 of the SEBI Listing Regulations, please refer to the disclosure document regarding the update on Trade Registration Certificate matter.",
+    "doc_id": "106869777",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Press Release — Please find enclosed herewith a copy of the Press Release being issued by the Company",
+    "doc_id": "106871495",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Press Release — Please find attached herewith a copy of Press Release issued by the Company.",
+    "doc_id": "106875575",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — Please find enclosed a specimen of the reminder letter sent to those shareholders whose dividend remained unpaid / unclaimed and whose shares are liable to be transferred to the Investor Education and Protection Fund Authority under Section 124(6) of the Companies Act, 2013.",
+    "doc_id": "106878991",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Hero MotoCorp makes and sells motorcycles and scooters, mainly to Indian commuters, and calls itself the world's largest two-wheeler maker for 25 consecutive years. In H1 FY27 it dispatched 35.45 lakh units, of which 31.13 lakh were motorcycles and 4.33 lakh were scooters (petrol and electric); in Q2 FY27 the volume mix was 87% motorcycles, 9% petrol scooters and 4% electric scooters. It holds about 85% of the 100cc motorcycle segment. Parts, accessories and merchandise brought in ₹1,941 crore in Q2 FY27 (about 13% of standalone revenue of ₹14,687 crore), the VIDA electric business ₹1,000 crore (about 7%), and exports were about ₹3,500 crore in FY26.",
+  "new": [
+   {
+    "name": "VIDA electric scooters (VX2 range)",
+    "kind": "business_line",
+    "what": "VIDA is Hero's electric two-wheeler brand; the VX2 scooter launched in July 2025 turned it from a marginal business into one with ₹1,000 crore of quarterly revenue. Monthly capacity has gone from 15,000 units at the end of FY26 to 30,000 in September 2026, with 45,000 planned for Q4 FY27 and over 80,000 by Q2 FY28. Dealer stock is about one day and management says it is still capacity constrained. It also earns software subscription (VIDA Edge), charging, battery-as-a-service and accessory revenue.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "VX2 launched July 2025; new 4.4 kWh and 3.1 kWh variants launched July-August 2026",
+    "numbers": {
+     "revenue_cr": 1000,
+     "revenue_period": "Q2 FY27 (July-September 2026)",
+     "share_of_sales_pct": 6.8,
+     "growth_pct": 98,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Capacity of 45,000 units a month in Q4 FY27 and over 80,000 units a month by Q2 of next financial year; management says it aims to emerge as a leader in EV.",
+     "market": "Electric vehicles are close to 22% to 23% of scooter sales in India; electric motorcycle penetration is very low single digits."
+    },
+    "numbers_note": "The share of sales is ₹1,000 crore against Q2 FY27 standalone revenue of ₹14,687 crore. Growth of 98% is Q2 EV wholesale volume; retail growth is given as 74% by the CFO, 105% by the CEO and 76% in the presentation. EV revenue was ₹660 crore in Q1 FY27 and ₹450 crore in Q3 FY26. Capex is not split out from the company's ₹1,500 crore FY27 guidance.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "It is already about 7% of quarterly revenue with roughly 66,000 units retailed in the quarter on 30,000 a month of capacity. Planned capacity of over 80,000 a month is about 2.7 times that; if it were filled at similar prices, revenue would be roughly ₹2,700 crore a quarter, or about ₹10,000-11,000 crore a year against company sales of ₹53,561 crore, which is the upper half of the 10-25% band.",
+    "earnings_effect": "Still loss-making at EBITDA level and a drag of about 220 basis points on company margin (petrol business 15.6% against 13.4% overall). The EBITDA drag fell to ₹168 crore in Q2 FY27 from ₹232 crore in Q1. The business turned gross-margin positive in Q2, ahead of guidance. Government PLI incentive was ₹63 crore in Q2 and is expected at about 13% of EV revenue from Q3.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Secondly, the EV revenue during quarter 2 was INR1,000 crores, right."
+     },
+     {
+      "doc": "T1",
+      "quote": "And looking at the demand that we see, we have already started further expansion as well, which will take our capacity to over 80,000 units a month by quarter 2 of next financial year."
+     },
+     {
+      "doc": "T1",
+      "quote": "And finally, we worked aggressively on improving the unit economics of our EV portfolio, and I'm happy to report that our VIDA business turned gross margin positive in the quarter."
+     }
+    ],
+    "watch": "Management gives no date for EBITDA breakeven and admits peers are closer to it; growth depends on component supply for the capacity ramp and on PLI incentives continuing."
+   },
+   {
+    "name": "Petrol scooter ramp (Destini and Xoom, including Xoom 160)",
+    "kind": "capacity",
+    "what": "Hero has long been under-represented in scooters. New Destini 110/125 and Xoom 125/160 models have lifted its petrol scooter share to about 7%, and above 10% in some southern markets. Capacity has been nearly doubled to about 80,000 scooters a month, and more Xoom capacity is planned because the model is now also exported.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "New Destini and Xoom models from FY26; capacity expanded in Q1 and Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 35,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management feels growth north of 50% should continue; further Xoom capacity expansion is planned.",
+     "market": "Scooters plus EVs are about 41% of the two-wheeler industry, per an analyst's figure; management endorses the share rising but gives no number."
+    },
+    "numbers_note": "Growth of 35% is Q2 FY27 domestic petrol scooter dispatches (1.53 lakh against 1.13 lakh); H1 was 2.75 lakh against 1.80 lakh, up 53%. Market share was 7.1% in H1 FY27. No revenue figure is given for scooters; they were 9% of Q2 dispatch volume.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Petrol scooters were 9% of Q2 FY27 dispatch volume. Capacity of 80,000 a month is about 9.6 lakh units a year against roughly 70 lakh annual dispatches, or about 14% of volume if filled. The documents give no revenue figure, so the band rests on volume.",
+    "earnings_effect": "Not stated separately; management says the richer mix of scooters, EVs and premium variants added about 5% to revenue growth in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We've already expanded our capacity in Splendor and have doubled our ICE scooter capacity to 80,000 units per month."
+     },
+     {
+      "doc": "T1",
+      "quote": "In some of the key markets of South, for example, which is a big scooter market, our ICE scooter market share has now crossed 10% level, and we are scaling our products to other regions rapidly."
+     }
+    ],
+    "watch": "An analyst noted earlier Hero scooter launches faded after an initial burst, and a 7% share is still small against the company's motorcycle position."
+   },
+   {
+    "name": "Parts and accessories acceleration and second Global Parts Centre (Tirupati)",
+    "kind": "capacity",
+    "what": "Parts, accessories and merchandise is an existing business that grew only about 6% in FY26 but has grown above 25% for two quarters running. Growth is coming from EV parts, Harley-Davidson parts, accessories and exports. Hero is building a second, automated Global Parts Centre at Tirupati that doubles its parts handling capacity.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Acceleration from Q1 FY27; foundation stone for the new centre laid 1 July 2026",
+    "numbers": {
+     "revenue_cr": 1941,
+     "revenue_period": "Q2 FY27 (H1 FY27: ₹3,630 crore; FY26: about ₹6,200 crore)",
+     "share_of_sales_pct": 13.2,
+     "growth_pct": 27,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 750,
+     "target": "Double parts handling capacity; the new centre is expected to be fully operational by end of next calendar year.",
+     "market": "Management estimates it serves about 50% of the parts demand of its own vehicles on the road; the rest goes to grey-market or spurious parts."
+    },
+    "numbers_note": "Share is ₹1,941 crore against Q2 FY27 standalone revenue of ₹14,687 crore. Capex is given as over ₹750 crore in the July 2026 press release and the Q1 call, and as over ₹700 crore in the Q2 call.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "It is already about 13% of standalone revenue (₹3,630 crore of ₹27,686 crore in H1 FY27) and is growing at 27-30%, a little faster than the company's 21-28%.",
+    "earnings_effect": "Management calls it a big contributor to profitability and very profit accretive; no margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our Parts business recorded a revenue growth of 27% year-on-year during the quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "And as you all know, this is a big contributor of our profitability."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we are investing over INR700 crores in setting up a complete new automated parts center and double our parts handling capacity from what it is right now."
+     }
+    ],
+    "watch": "The new centre is not operational until late 2027, and winning share from the grey market for older bikes is unproven."
+   },
+   {
+    "name": "New export markets (Brazil plant, Mexico, Africa, Europe, VIDA in Nepal)",
+    "kind": "geography",
+    "what": "Exports were about ₹3,500 crore and 4.02 lakh units in FY26 after two years of 40%-plus growth, but about half sits in Colombia and Bangladesh. Hero is setting up a manufacturing facility in Brazil, expanding in Mexico, launching in African countries, has entered Germany as its 53rd market and took VIDA abroad for the first time in Nepal. In October 2026 the board approved up to ₹300 crore for its Colombia and Brazil subsidiaries.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Europe entry in Q2-Q3 FY26; Germany and VIDA Nepal in July 2026; Africa launches from October 2026",
+    "numbers": {
+     "revenue_cr": 3500,
+     "revenue_period": "FY26 (total exports)",
+     "share_of_sales_pct": 7.5,
+     "growth_pct": 8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 300,
+     "target": "Management expects exports to return to double-digit growth in Q3 and Q4 FY27; in August it said it was aiming to continue 40% plus year-on-year growth.",
+     "market": null
+    },
+    "numbers_note": "Revenue is total exports, not the new markets alone, and is about 7.5% of FY26 standalone revenue of ₹46,830 crore. Growth of 8% is H1 FY27 export dispatch volume; Q2 FY27 dispatches fell to 85,000 from 1.12 lakh. The ₹300 crore is an approved equity investment in the overseas holding subsidiary, not stated capex.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Exports were about ₹3,500 crore in FY26, or 7.5% of that year's revenue. H1 FY27 export volume grew only 8% while company revenue grew 28%, so the share is not currently rising. No revenue figure is given for the new markets.",
+    "earnings_effect": "Management said in August that exports gave about 25 basis points of EBITDA benefit from foreign exchange in Q1 FY27; the Colombia subsidiary turned profitable in FY26. Margin of the new markets is not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In fact, as we had shared earlier, we are also setting up a manufacturing facility in Brazil."
+     },
+     {
+      "doc": "T3",
+      "quote": "Yes, it's around ₹3,500 crores. And in terms of volume, it is 4,02,000 units."
+     },
+     {
+      "doc": "F070",
+      "quote": "Additional investment of up to INR 300 Crore (Rupees Three Hundred Crore) in HMCL Netherlands B.V., a wholly-owned subsidiary of the Company, in one or more tranches, for the purpose of further investment in its subsidiary companies viz. HMCL Colombia S.A.S and Hero MotoCorp Do Brasil Ltda."
+     }
+    ],
+    "watch": "Colombia and Bangladesh are each about a quarter of exports, and an earthquake and a fuel-price shock in those two cut Q2 dispatches; the new markets have not yet reached scale."
+   },
+   {
+    "name": "Flex-fuel motorcycles (Splendor+ and HF Deluxe, E20 to E85)",
+    "kind": "technology",
+    "what": "Hero launched ethanol flex-fuel versions of its two largest-selling 100cc motorcycles and says it is the first to do so in that segment. It has dispatched close to 15,000 in a little over two months in a controlled launch at select dealerships, because E85 fuel is not available across the country. It also gives Hero a product for Brazil, where flex-fuel is needed.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Unveiled 3 June 2026; dispatches from the third week of July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Only a volume figure is given: close to 15,000 dispatches against quarterly company dispatches of about 18.7 lakh.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "About 15,000 units in two months is well under 2% of company volume, and these are versions of existing models, so they largely replace rather than add sales. The documents give no target.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "From the date we launched or started shipping it being a little over 2 months, and we have done close to 15,000 dispatches of flex-fuel vehicles."
+     }
+    ],
+    "watch": "Demand depends on E85 fuel becoming widely available, which the company says it is not today."
+   },
+   {
+    "name": "Premium Business Unit (Xtreme, Xpulse, Karizma, Harley-Davidson)",
+    "kind": "business_line",
+    "what": "Hero carved out a separate premium business unit in Q2 FY27 with its own head, a dedicated assembly line at Neemrana and 150 Premia stores. It launched the new Xtreme 160R 4V and refreshed Xtreme 250R in October 2026 and plans three to four more premium launches this financial year. Its premium market share is still only 1.9%.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Business unit carved out in Q2 FY27; Premia stores opened from about two years earlier",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 30,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "3 to 4 key launches in the remaining part of this financial year in the premium segment.",
+     "market": null
+    },
+    "numbers_note": "Growth of over 30% is H1 FY27 retail growth of the Xpulse franchise only, which has over 35% of the adventure bike segment. Premium market share of 1.9% is from H1 FY27 dispatches. No premium revenue is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or target for the premium unit; the only sizing fact is a 1.9% market share in the premium segment.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So far, markets and the results have not been great, but that also tells how big the headroom for us is to grow."
+     },
+     {
+      "doc": "P1",
+      "quote": "150 Premia Stores (+18 QoQ)"
+     }
+    ],
+    "watch": "Management itself says results so far have not been great, and earlier premium launches did not gain the expected traction."
+   },
+   {
+    "name": "Electric motorcycles (Project Ubex and the VXZ platform with Zero Motorcycles)",
+    "kind": "product",
+    "what": "Hero is developing two electric motorcycle platforms shown at EICMA 2025: an urban motorcycle code-named Ubex and a high-performance motorcycle built with Zero Motorcycles of the USA. Nothing is on sale yet; in August 2026 management said products would come from next year. A small children's electric off-road bike, DIRT.E K3, is already selling in select markets.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Platforms unveiled at EICMA 2025; launch from next year, per the August 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Electric motorcycle penetration is very low single digits, per management."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No launch date, price, volume or target is given, and management says product-market fit for electric motorcycles is still being established.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "It's not this year. We will be looking at products coming in from the next year."
+     },
+     {
+      "doc": "T1",
+      "quote": "As you know, that the product market fit in e-motorcycles is being established."
+     }
+    ],
+    "watch": "In the latest call management declined to give any launch pipeline or timing, and customer demand for electric motorcycles is unproven."
+   },
+   {
+    "name": "Larger stake in Ather Energy (associate)",
+    "kind": "acquisition",
+    "what": "In July-August 2026 Hero bought 1.188 crore Ather Energy shares for about ₹1,758 crore and subscribed to warrants worth about ₹960 crore, taking its holding to about 32.8% on a fully diluted basis. Ather is an electric two-wheeler maker with FY26 turnover of ₹3,671.76 crore. It stays an associate, so its sales are not part of Hero's sales, but it affects consolidated profit.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Committee approval 14 July 2026; share purchase completed 28 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The amounts are investments, not capex: about ₹1,758 crore for shares plus warrants of ₹959.99 crore, of which 25% (about ₹240 crore) was paid on allotment. Ather's turnover of ₹3,671.76 crore is its own, not Hero's.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Ather is an associate and its revenue is not included in Hero's sales, so the documents give nothing by which to size it against sales.",
+    "earnings_effect": "Q2 FY27 consolidated profit of ₹1,861 crore included a one-time gain of ₹397 crore from an associate's capital raise; the ongoing share of the associate's profit or loss is not stated.",
+    "evidence": [
+     {
+      "doc": "F061",
+      "quote": "We would like to inform you that the Company has completed the purchase of 1,18,80,000 (One Crore Eighteen Lakh Eighty Thousand) equity shares in Ather, for a total consideration of ~Rs. 1,758 crore (Rupees One Thousand Seven Hundred Fifty-Eight crore (approx.))."
+     },
+     {
+      "doc": "T1",
+      "quote": "Results for the quarter include INR397 crores onetime gain from the equity consolidation of an associate company following its capital raise via a QIP and private placement."
+     }
+    ],
+    "watch": "Management says it has not explored product synergies between Ather and VIDA, so the return on roughly ₹2,700 crore committed rests on Ather's own performance."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-28",
+    "kind": "acquisition",
+    "with": "Ather Energy Limited",
+    "what": "Purchase of 1.188 crore additional equity shares in the electric two-wheeler associate, taking the holding to about 32.8% fully diluted.",
+    "opens": "A larger share of a second electric two-wheeler brand and its charging infrastructure.",
+    "value_cr": 1758,
+    "doc": "F061",
+    "quote": "Following this transaction, the Company’s shareholding in Ather stands at ~32.8% shares (on a fully diluted basis)."
+   },
+   {
+    "date": "2026-08-25",
+    "kind": "acquisition",
+    "with": "Ather Energy Limited",
+    "what": "Subscription to 76,19,047 convertible warrants at ₹1,260 each on a preferential basis, with 25% paid on allotment.",
+    "opens": "The option to raise its Ather holding further within 18 months.",
+    "value_cr": 960,
+    "doc": "F059",
+    "quote": "In this regard, we wish to inform you that Ather has allotted 76,19,047 (Seventy-Six Lakh Nineteen Thousand Forty-Seven) convertible warrants to the Company on a preferential basis"
+   },
+   {
+    "date": "2026-04-01",
+    "kind": "acquisition",
+    "with": "Euler Motors Private Limited",
+    "what": "Further investment in the associate, taking the holding to 36.67% fully diluted; the board had approved up to ₹275 crore.",
+    "opens": "Additional electric vehicle categories beyond two-wheelers, with go-to-market synergies, per management.",
+    "value_cr": 210,
+    "doc": "F027",
+    "quote": "In this regard, we wish to inform you that the Company has completed the acquisition of 2,68,219 Series E Cumulative Compulsorily Convertible Preference Shares in Euler Motors, for an aggregate consideration of Rs. 210 crore."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "partnership",
+    "with": "Harley-Davidson",
+    "what": "A joint initiative called Mission: The Big RIDE to expand the Harley-Davidson brand in India through the existing partnership.",
+    "opens": "A wider dealer footprint and expanded product portfolio in premium motorcycles.",
+    "value_cr": null,
+    "doc": "F078",
+    "quote": "Marking 17 years since entering the Indian market, this initiative in partnership with Hero MotoCorp, will focus on an enhanced customer experience, wider dealer footprint, expanded product portfolio and deeper engagement with the country’s growing premium motorcycle and rider community."
+   },
+   {
+    "date": "2026-07-26",
+    "kind": "partnership",
+    "with": "CG Motors (Chaudhary Group), Nepal",
+    "what": "Distributor partnership to sell the VIDA VX2 scooters and DIRT.E K3 in Nepal.",
+    "opens": "VIDA's first market outside India.",
+    "value_cr": null,
+    "doc": "F050",
+    "quote": "VIDA, powered by Hero, today announced its global debut into Nepal, marking the brand's first international market entry and the start of its global operations through a distributor partnership with CG Motors (Chaudhary Group)"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Zero Motorcycles (USA)",
+    "what": "Collaboration on a high-performance electric motorcycle platform code-named VXZ.",
+    "opens": "Entry into electric motorcycles, which Hero does not yet sell.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "The second was our collaboration platform with Zero Motorcycles of USA"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Broad commodity inflation (steel, aluminium, plastics, rubber, freight) and currency depreciation tied to the West Asia conflict, only about half passed on in prices; EBITDA margin of 13.4% is below the 14-16% target range.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Looking ahead to quarter 3 financial year '27, due to extended West Asia conflict and sustained commodity price inflation, we expect input cost inflation pressure to persist."
+   },
+   {
+    "condition": "Electric two-wheeler demand exceeds industry supply; whoever adds capacity with a good product gains share immediately.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "So this capacity constraint for the entire industry definitely is a phenomenon."
+   },
+   {
+    "condition": "Strong two-wheeler demand after the September 2025 GST cut, though management expects growth to slow to mid-to-high single digits in H2 FY27 on a high base.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Q2 was another strong quarter for the 2-wheeler industry, with VAHAN retail growing by over 27%."
+   },
+   {
+    "condition": "Production Linked Incentive now certified for nearly all of the EV portfolio, up from about 70% in Q2.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As I said earlier, we now have PLI certification for almost the entire portfolio."
+   },
+   {
+    "condition": "Buyers are shifting from motorcycles towards scooters and EVs, where Hero has historically been weak and is now gaining share.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But the trajectory of category share going up, we do endorse that."
+   }
+  ],
+  "summary": "Hero is still overwhelmingly a commuter motorcycle company, but three things are changing its mix. The genuinely new business is VIDA electric scooters: revenue reached ₹1,000 crore in Q2 FY27 (about 7% of standalone revenue, up from ₹450 crore three quarters earlier), and capacity is going from 30,000 a month to 45,000 in Q4 FY27 and over 80,000 by Q2 FY28, a higher target than the 45,000 given in earlier calls. If that capacity is filled, VIDA could be in the upper half of 10-25% of sales, but it still loses money at EBITDA level (₹168 crore drag in Q2) even though it has just turned gross-margin positive. Petrol scooters are the second leg, with capacity doubled to 80,000 a month and dispatches up 53% in H1, and the parts business (about 13% of revenue, growing 27-30%) is the profitable third, with a new ₹750 crore parts centre due by end of 2027. New export markets, flex-fuel bikes, the premium unit and electric motorcycles are small or pre-launch. Exports fell in Q2 because half of them sit in Colombia and Bangladesh. Hero has also put about ₹2,000 crore of cash into Ather Energy shares and warrants (about ₹2,700 crore committed), which gave a one-time ₹397 crore gain in consolidated profit but adds nothing to sales. What is unproven is whether EV scale brings profit, whether scooter gains last, and whether margins return to the 14-16% range while commodity costs keep rising.",
+  "nothing_new_because": null
+ }
+}

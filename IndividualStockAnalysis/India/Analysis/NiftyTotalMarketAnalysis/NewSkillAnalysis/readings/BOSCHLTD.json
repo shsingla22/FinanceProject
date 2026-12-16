@@ -1,0 +1,845 @@
+{
+ "symbol": "BOSCHLTD",
+ "stamp": "46f6ebc4f1a70751ee34f284fd7c4ea2",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:39:40",
+ "usage": {
+  "input": 116624,
+  "output": 15638,
+  "seconds": 135
+ },
+ "cost_usd": 1.558512,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 25274.0,
+   "sales_prev_ttm_cr": 20135.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 7655.0,
+   "sales_growth_latest_quarter": 0.2824593734293852,
+   "opm_pct": 14.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 68
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854766",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106742135",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106638560",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-04-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106592481",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106530484",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106850224",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106735192",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Bosch Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106436930",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106465216",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106474138",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — 'Reply to clarification sought on volume movement by BSE Limited'.",
+    "doc_id": "106487499",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — 'Re-lodgement of Transfer request of physical shares'.",
+    "doc_id": "106490526",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Resignation — Resignation of Mr NISHANT SINHA as Other of the company w.e.f. January 14, 2026.",
+    "doc_id": "106498328",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Bosch Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106524304",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Appointment — Appointment of Mr Sanmay Dasgupta as Other of the company w.e.f. February 06, 2026.",
+    "doc_id": "106524316",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 17, 2026.",
+    "doc_id": "106538240",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Appointment — Appointment of Mr Tillmann Olsen as Chief Financial Officer of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106538250",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Resignation — Resignation of Ms Karin Gilges as Chief Financial Officer of the company w.e.f. May 31, 2026.",
+    "doc_id": "106538254",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 18, 2026.",
+    "doc_id": "106560165",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Press Release — a press release dated March 23, 2026, titled \"Press Release in connection with Joint venture project \".",
+    "doc_id": "106563744",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 08, 2026.",
+    "doc_id": "106583685",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106583691",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Press Release (Revised) — a revised press release dated April 08, 2026, titled \"Acquisition of Bosch Chassis Systems India Private Limited\".",
+    "doc_id": "106583754",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Bosch Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106631839",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Cessation — Cessation of Mr Pawan Kumar Goenka as Non- Executive Independent Director of the company w.e.f. May 20, 2026.",
+    "doc_id": "106631865",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Appointment — Appointment of Mr Ramesh Ramadurai as Non- Executive Independent Director of the company w.e.f. May 21, 2026.",
+    "doc_id": "106631866",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Other Restructuring — Other Restructuring - Joint Venture between Bosch Limited Brakes India Private Limited and Wheels India Limited",
+    "doc_id": "106631884",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106631889",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — a press release dated May 20, 2026, titled \"Press Release for the audited Financial Results - March 31, 2026\".",
+    "doc_id": "106631906",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Press Release for the Joint Venture between Bosch Limited, Brakes India Private Limited and Wheels India Limited\".",
+    "doc_id": "106633080",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'Annual Secretarial Compliance Report under Regulation 24A",
+    "doc_id": "106633972",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — the list of KMPs for the purpose of determining materiality of events as per Regulation 30(5) of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106651273",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — receipt of in-principle approval from the Stock Exchanges for allotment of 2460 equity shares on preferential basis",
+    "doc_id": "106653562",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Sub-Committee Meeting held on Jun 10, 2026 pertaining to allotment of equity shares",
+    "doc_id": "106659872",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Updates — 'Disclosure under Regulation 6(2) and 7(2)(a) of SEBI (PIT) Regulations, 2015'.",
+    "doc_id": "106662254",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — Bosch Chassis Systems India Private Limited becoming a Wholly Owned Subsidiary of the Company",
+    "doc_id": "106683358",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106693807",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Updates — 'Intimation about the receipt of trading approval'.",
+    "doc_id": "106703097",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Bosch Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106735113",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'Chairman's Speech'.",
+    "doc_id": "106737301",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'Chairman's Speech'.",
+    "doc_id": "106737327",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — the ESG Ratings provided by Crisil",
+    "doc_id": "106743703",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106776560",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106785810",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106818940",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Bosch Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106850180",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Bonus — Bosch Limited has informed the Exchange that the Board of Directors at its meeting held on November 06, 2026, have considered and approved bonus at the ratio of 442441500 : 147480500, i.e 442441500 Equity Shares for every 147480500 Equity Shares held.",
+    "doc_id": "106850193",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Stock split — Bosch Limited has informed the Exchange that the Board of Directors at its meeting held on November 06, 2026, has considered and approved subdivision of 1 equity shares of Rs. 10 each into 5 equity shares of Rs. 2 each.",
+    "doc_id": "106850201",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — Incorporation of JV",
+    "doc_id": "106856585",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Updates — 'Updates/clarification on machine readable form/ legible copy of financial results'.",
+    "doc_id": "106867237",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Updates — 'Attached is the clarification letter submitted by the Company to BSE about the announcement of the Voting results of remote e-voting process of Postal Ballot Notice dated November 06, 2026'.",
+    "doc_id": "106878817",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Updates — 'The previous letter which was submitted was dated as 04.11.2026 instead of 04.12.2026 we regret the inconvinience caused in this matter. Kindly take this letter on record.'.",
+    "doc_id": "106878841",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bosch Ltd. supplies automotive technology to vehicle makers in India: fuel-injection and powertrain systems (Power Solutions), braking and safety systems (Vehicle Motion, through Bosch Chassis Systems India, a wholly owned subsidiary since 1 July 2026), two-wheeler engine management and ABS, and aftermarket parts sold through spares channels and Bosch workshops. In the September 2026 quarter the mobility business was ₹6,813 crore of ₹7,655 crore consolidated revenue (about 89%), and consumer goods (power tools) was ₹511 crore (about 7%). Exports are about 8-9% of sales; the rest is domestic.",
+  "new": [
+   {
+    "name": "Bosch Chassis Systems India (RBIC) – Vehicle Motion: braking and safety systems",
+    "kind": "acquisition",
+    "what": "Bosch Ltd. bought 100% of a Bosch group sister company that makes ABS, ESP, new-generation braking systems for electric vehicles, brake boosters, airbag control units and vehicle-dynamics sensors, with plants at Chakan, Sanand and Manesar. The deal was approved by the board on 8 April 2026, paid almost entirely in cash (about ₹9,069 crore), and closed on 1 July 2026; the September 2026 quarter is the first consolidated one. It gives the listed company a product line that does not depend on the type of powertrain, and about one-third of RBIC's revenue comes from two-wheelers. RBIC has also started production of the new ESP10 generation and commissioned an additional two-wheeler ABS line.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Board approval 8 April 2026; wholly owned subsidiary from 1 July 2026",
+    "numbers": {
+     "revenue_cr": 4893.5,
+     "revenue_period": "FY2025-26 (full year, before acquisition)",
+     "share_of_sales_pct": 19.7,
+     "growth_pct": 27.9,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We believe we will hold margins very steady for the next 5 years or so.",
+     "market": null
+    },
+    "numbers_note": "Converted from INR million (1 crore = 10 million). The share of sales is my arithmetic: RBIC's September 2026 quarter revenue of ₹1,506.2 crore against consolidated revenue of ₹7,655.1 crore. Growth of 27.9% is the September 2026 quarter year on year; half-year revenue was ₹2,843.2 crore, up 24.5%. Purchase consideration was ₹9,068.70 crore. Prior-period consolidated figures appear to include RBIC, so the 28.2% consolidated growth is roughly like for like.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "RBIC already contributes about 20% of consolidated quarterly revenue (₹1,506 crore of ₹7,655 crore) and is growing at about the same rate as the rest of the company (27.9% against 28.6% standalone). Further upside from a two-wheeler ABS mandate for smaller bikes is not legislated and was not in the business case.",
+    "earnings_effect": "RBIC earned an EBITDA margin of about 18.5% in FY2025-26 (₹904.5 crore on ₹4,893.5 crore), above the parent's 13-14%. Its margin fell to about 13.8% in the first half of FY2026-27 and about 15.6% in the September quarter because of aluminium and ECU costs, rupee depreciation against the euro and one-time line start-up costs. Management expects this to last perhaps one more quarter before margins recover, with cost pass-through coming at a lag and possibly not in full. FY2025-26 PAT was ₹589.1 crore; management said there is no goodwill or amortisation charge.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "RBIC closed FY25-'26 with INR48,935 million in revenue, delivering an EBITDA of INR9,045 million and a PAT of INR5,891 million."
+     },
+     {
+      "doc": "T1",
+      "quote": "Quarter-on-quarter, revenue from operations of RBIC in July-September '26 stood at INR15,062 million, which grew by 27.9% over July-September '25."
+     },
+     {
+      "doc": "T1",
+      "quote": "This is also likely to be there for maybe one more quarter, that's our hope at least that we are able to come out of this soon. And after that, we should get back to better margins or earlier margins."
+     }
+    ],
+    "watch": "The 18-19% margin on which the roughly ₹9,069 crore price was justified has not been seen since consolidation, and the CFO said he cannot predict that 100% of the cost increase will be recovered from customers."
+   },
+   {
+    "name": "E-axle joint venture with Tata AutoComp (Puremotion Mobility Private Limited)",
+    "kind": "partnership",
+    "what": "A 50:50 joint venture with Tata AutoComp Systems to engineer and make e-axles and electric motors for electric vehicles, located inside Bosch's Nashik premises. The agreement was signed in March 2026, merger-control clearances are complete, and the company was incorporated on 11 November 2026. Bosch Ltd. does not currently supply e-axles to any vehicle maker in India, and management calls the e-axle the largest-value component in an electric vehicle after the battery.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Agreement announced 18 March 2026; company incorporated 11 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The TACO joint venture will get into production mid-next year",
+     "market": null
+    },
+    "numbers_note": "No revenue, order value or investment figure is given. Start of production was described as the third quarter of calendar 2027 in May 2026 and as mid-next year in the November 2026 call.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no order value, capacity commitment or revenue target. Management said an e-axle is typically a EUR1,000 component but that current Indian volumes do not fill even one Bosch line of 150,000 units, and as a 50:50 venture its revenue may not be counted in Bosch Ltd.'s sales.",
+    "earnings_effect": "Not stated; management said only that revenue and profit are shared 50:50 and that the venture was chosen to avoid idle capacity and low utilisation.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are setting up the Bosch TACO joint venture at Nashik, actually within our premises in Nashik."
+     },
+     {
+      "doc": "T3",
+      "quote": "We have orders from clients based on which the whole concept was worked on"
+     },
+     {
+      "doc": "T4",
+      "quote": "One Bosch e-axle line produces 150,000 e-axles. The volumes are not there."
+     }
+    ],
+    "watch": "Electric-vehicle volumes in India are small, no order size has been disclosed, and production has not started."
+   },
+   {
+    "name": "Commercial-vehicle air systems joint venture with Brakes India and Wheels India (TSF Group)",
+    "kind": "partnership",
+    "what": "A 50:50 joint venture to engineer, make and sell electronically controlled, software-driven modules for air compression, air processing, air suspension and air parking brakes for trucks and buses, to be set up in Chennai. Bosch says it is not present in this product area anywhere in the world, so this is an entry into a new portfolio. The market is largely global today, with Indian adoption expected in the coming years.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced 20 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The JV will offer according to customer demand, of course, samples in '27 and series readiness by 2028.",
+     "market": null
+    },
+    "numbers_note": "No figures are given. In November 2026 management said this venture would get going towards the end of next year and that it is still working towards a first order.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no market size, order, capacity or revenue target; management declined to state content per vehicle and said projects still have to be won.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "But in this area, specifically electronic control, software-driven modules for air compression processing or suspension, Bosch is not a player at all."
+     },
+     {
+      "doc": "T3",
+      "quote": "The JV will offer according to customer demand, of course, samples in '27 and series readiness by 2028."
+     },
+     {
+      "doc": "T1",
+      "quote": "The joint venture with TSF will be set up in Chennai."
+     }
+    ],
+    "watch": "There is no confirmed customer order yet and series production is not expected before 2028."
+   },
+   {
+    "name": "Two-wheeler exhaust gas sensors and engine-management/ABS content (OBD-II driven)",
+    "kind": "product",
+    "what": "OBD-II emission norms for two-wheelers from 1 April 2025 required exhaust gas (lambda) sensors, and Bosch's two-wheeler business grew 69.1% in FY2025-26 on the ramp-up. Growth has continued on value-added engine-management products, ABS and new premium motorcycle platforms, and management says it has gained market share with new products at new customers. Growth is slowing as the base catches up: 41.4% in the June 2026 quarter and 17.7% in the September 2026 quarter on a consolidated basis.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "OBD-II norms from 1 April 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 28.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Growth of 28.5% is the consolidated two-wheeler segment for April-September 2026 over April-September 2025. The company does not disclose the segment's revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only growth rates are given (69.1% in FY2025-26, 28.5% in the first half of FY2026-27); the documents do not state the two-wheeler segment's revenue or its share of sales.",
+    "earnings_effect": "Not stated for this product; management attributes overall margin improvement partly to favourable product mix.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The Two-Wheeler business grew by 63.4%, mainly on account of higher sales of exhaust gas sensors due to ramp-up of OBD2 norms implementation from 1st April 2025."
+     },
+     {
+      "doc": "T2",
+      "quote": "The 2-wheeler business grew by 41.4%, mainly on account of growth in value-added EMS products, increased sales to premium motorcycle platforms and steady demand from major domestic OEMs."
+     }
+    ],
+    "watch": "The regulatory step-up is now in the base, and management expects flat to modest two-wheeler growth in the December 2026 quarter."
+   },
+   {
+    "name": "Commercial-vehicle ADAS (regulated from 2027)",
+    "kind": "technology",
+    "what": "Advanced driver-assistance systems become mandatory for new commercial vehicle models from January 2027 and for all commercial vehicles from October 2027. Management calls this a whole new regulated technology market and says it is preparing customers and is well placed, including through the chassis business's braking systems. No orders or revenue are disclosed.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Regulation effective January 2027 (new models) and October 2027 (all models)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no content per vehicle, order or revenue figure for commercial-vehicle ADAS.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And for example, commercial vehicle ADAS is a whole new technology, a regulated market where we will see quite some action happening starting next year."
+     },
+     {
+      "doc": "T3",
+      "quote": "Our proactive approach positions our partners to comply seamlessly as this important regulation takes effect, starting in Jan 2027 for new commercial vehicle models and extend into all commercial vehicles by October 2027."
+     }
+    ],
+    "watch": "Bosch's share of this content and its value per vehicle are undisclosed, and the latest call did not update on it."
+   },
+   {
+    "name": "CNG direct injection and CAFE Phase 3 powertrain content",
+    "kind": "technology",
+    "what": "Bosch says it has validated CNG direct injection on engine and vehicle test benches for passenger cars and light commercial vehicles, with performance and efficiency on par with diesel. CAFE Phase 3 fuel-efficiency norms take effect in April 2027 with incentives for ethanol, CNG and hybrids, and management says this is raising its content per vehicle. It is in talks with Indian vehicle makers on hybrid technology but nothing has been concluded.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "CNG direct injection validation reported November 2026; CAFE Phase 3 effective April 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declined on three successive calls to state the content-per-vehicle increase from CAFE Phase 3, and CNG direct injection is at test-bench stage with no customer programme disclosed.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In a world's first, Bosch Limited has successfully validated CNG direct injection on engine and vehicle benches for passenger car and light commercial vehicle segments, achieving performance and fuel efficiency on par with diesel, confirming technological leadership in alternate fuels."
+     },
+     {
+      "doc": "T1",
+      "quote": "This alignment is directly accelerating our content-per-vehicle growth across all passenger segments."
+     }
+    ],
+    "watch": "Test-bench validation is not a production order, and the size of any content gain has not been quantified."
+   },
+   {
+    "name": "Power tools: hand tools and PPE safety helmets",
+    "kind": "business_line",
+    "what": "The power tools division launched hand tools as a new business segment, which reached ₹10 crore of revenue in its first year, and in the September 2026 quarter launched its first range of PPE safety helmets. It also launched the PRO360 digital platform for users and sub-dealers. These are small extensions inside a consumer goods segment that is about 7% of sales.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Hand tools reported in first year as of February 2026; PPE helmets launched in the July-September 2026 quarter",
+    "numbers": {
+     "revenue_cr": 10,
+     "revenue_period": "first year of hand tools (as reported February 2026)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "INR100 million converted to ₹10 crore; the figure is for hand tools only.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Hand tools earned ₹10 crore in the first year against trailing sales of ₹25,274 crore, and the whole consumer goods segment was ₹511 crore in the latest quarter.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "In addition, we successfully launched the Hand Tools as a new business segment. This initiative demonstrates strong market acceptance, achieving INR100 million in revenues within the first year."
+     },
+     {
+      "doc": "T1",
+      "quote": "the division successfully diversified beyond hand tools into an adjacent market with the launch of our first ever range of PPE safety helmets."
+     }
+    ],
+    "watch": "The division faces intense price pressure from Chinese competitors and these lines are too small to matter to group results."
+   },
+   {
+    "name": "Aftermarket: passenger-car clutch, suspension, LED lighting and CV battery ranges",
+    "kind": "product",
+    "what": "The aftermarket division added passenger-car clutch and suspension components, the Tulix LED lighting range and the Prithvi commercial-vehicle battery during 2026, and passed 5,000 Bosch workshops. Aftermarket growth recovered from 3.7% in FY2025-26 to 13.2% in the September 2026 quarter after a change in go-to-market approach.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Launched during April-September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 13.2,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Growth of 13.2% is the whole consolidated aftermarket segment for the September 2026 quarter, not the new products alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given for the new aftermarket product lines or for the aftermarket segment.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have successfully expanded our product offerings with the launch of new passenger car clutch and suspension components, capturing new touch points in the passenger vehicle segment."
+     }
+    ],
+    "watch": "These are range extensions in a mature business and their sales are not disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Customer orders for e-axles to be supplied through the Tata AutoComp joint venture; no value or customer disclosed.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "We have orders from clients based on which the whole concept was worked on"
+   },
+   {
+    "date": null,
+    "what": "Powertrain and safety electronics supplied on a newly launched 585 cc multicylinder motorcycle platform.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In parallel, we expanded our presence in the premium segment by deploying our powertrain and safety electronics on newly launched 585 cc multicylinder platform for motorcycles."
+   },
+   {
+    "date": null,
+    "what": "Safety systems fitted to the first electric motorcycle of a leading two-wheeler maker.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "Bosch's advanced safety systems were recently introduced, integrated into the first electric motorcycle from a leading 2-wheeler manufacturer for its commercial launch."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "2026-04-13",
+   "doc": "T4",
+   "quote": "Yes, see the current order book is very full."
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-08",
+    "kind": "acquisition",
+    "with": "Bosch Chassis Systems India Private Limited (bought from Robert Bosch Investment Nederland B.V. and Robert Bosch LLC, both promoter group)",
+    "what": "Purchase of 100% of the group's Indian braking and safety systems company, almost all in cash plus 2,460 preference-allotted shares; completed 1 July 2026.",
+    "opens": "The Vehicle Motion business: ABS, ESP, new braking systems for electric vehicles, airbag control units and sensors for cars and two-wheelers.",
+    "value_cr": 9068.7,
+    "doc": "T4",
+    "quote": "The purchase consideration for the transaction is INR9,068.70 crores."
+   },
+   {
+    "date": "2026-03-18",
+    "kind": "joint_venture",
+    "with": "Tata AutoComp Systems Limited",
+    "what": "50:50 joint venture, incorporated on 11 November 2026 as Puremotion Mobility Private Limited, to make e-axles and electric motors at Nashik.",
+    "opens": "Electric-vehicle drive units, which Bosch Ltd. does not currently supply in India.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "establishing a 50-50 joint venture to provide e-axles and electric motors for electric vehicles"
+   },
+   {
+    "date": "2026-05-20",
+    "kind": "joint_venture",
+    "with": "Brakes India Private Limited and Wheels India Limited (TSF Group)",
+    "what": "50:50 joint venture in Chennai for electronically controlled air compression, air processing, air suspension and air parking brake modules for commercial vehicles.",
+    "opens": "Commercial-vehicle air systems, a portfolio Bosch says it is not in anywhere in the world.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "In another strategic milestone, we are pleased to announce a joint venture with Brakes India Private Limited and Wheels India Limited."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Steep rise in raw material prices, mainly aluminium and ECUs, plus rupee depreciation against the euro, recovered from customers only with a lag and possibly not in full.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The growth in EBITDA was less pronounced due to adverse impacts of steep increase in raw material prices, particularly aluminum, and ECUs, which drove higher material costs."
+   },
+   {
+    "condition": "Demand is expected to moderate in the second half of FY2026-27 after a record quarter, on a high base, weak monsoon, inflation and a rate increase; tractors are already weak.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "A little more modest second half is likely outcome as we go forward."
+   },
+   {
+    "condition": "CAFE Phase 3 fuel-efficiency norms are notified for April 2027, with incentives for ethanol, CNG and hybrids.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Following the final gazette notification for CAFE Phase 3 effective April 2027, OEMs are actively aligning their platform road maps."
+   },
+   {
+    "condition": "ADAS becomes mandatory for commercial vehicles during 2027.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Our proactive approach positions our partners to comply seamlessly as this important regulation takes effect, starting in Jan 2027 for new commercial vehicle models and extend into all commercial vehicles by October 2027."
+   },
+   {
+    "condition": "A draft notification proposes BS-VII emission norms from 2029 for passenger cars and 2031 for commercial vehicles; retrofit emission-control rules for older diesel vehicles have also been released.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "In light of the draft notification released for Phase 3 BS-VII implementation 2029 for passenger cars and 2031 for commercial vehicles, alongside draft 215 test procedures, Bosch has initiated early platform and powertrain architecture consultations with OEMs across all segments."
+   }
+  ],
+  "summary": "The one new thing that is already large is the acquisition of Bosch Chassis Systems India, completed on 1 July 2026 for about ₹9,069 crore in cash. It adds braking and safety systems with ₹4,893.5 crore of FY2025-26 revenue, about 20% of consolidated sales in the September 2026 quarter, growing about 28%. It was bought as a higher-margin business (about 18.5% EBITDA in FY2025-26 against the parent's 13-14%), but its margin fell to about 14% in the first half of FY2026-27 on aluminium, ECU and currency costs. Management expects recovery after perhaps one more quarter and cannot promise full cost pass-through. Two 50:50 joint ventures open businesses the company was not in: e-axles with Tata AutoComp (incorporated November 2026, production from mid-2027, orders in hand but undisclosed) and commercial-vehicle air systems with the TSF Group (no order yet, series readiness by 2028). Neither has any figure to size it by. Regulation is the other driver: two-wheeler OBD-II sensors drove 69% growth in that segment in FY2025-26, with CAFE Phase 3, commercial-vehicle ADAS and draft BS-VII norms ahead, but management has repeatedly declined to quantify content per vehicle. Hand tools, PPE helmets and aftermarket range additions are too small to matter, and management guides to a more modest second half.",
+  "nothing_new_because": null
+ }
+}

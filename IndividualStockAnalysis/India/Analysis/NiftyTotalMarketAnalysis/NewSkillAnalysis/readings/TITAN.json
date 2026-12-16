@@ -1,0 +1,885 @@
+{
+ "symbol": "TITAN",
+ "stamp": "252e9db07111cddbfa69ef04da2ec131",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:23:07",
+ "usage": {
+  "input": 143960,
+  "output": 14382,
+  "seconds": 130
+ },
+ "cost_usd": 1.72696,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 94306.0,
+   "sales_prev_ttm_cr": 67904.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 20614.0,
+   "sales_growth_latest_quarter": 0.10088117489986659,
+   "opm_pct": 14.0,
+   "industry": "Gems, Jewellery And Watches",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 12
+  },
+  "left_out": [
+   "the end of P1 (it runs to 68,150 characters)",
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855083",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106738073",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106623764",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106534946",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106847693",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106731482",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Updates — 'Redemption of Commercial Paper'.",
+    "doc_id": "106455897",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Updates — 'Intimation of launch of Titan s first Lab Grown Diamond store in Mumbai'.",
+    "doc_id": "106477543",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Resignation — Resignation of Mr. Sandeep Nanduri as Non- Executive Director of the company w.e.f. January 04, 2026.",
+    "doc_id": "106482766",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Appointment — Appointment of Ms. Sandhya Venugopal Sharma, IAS as Chairperson and Additional Director of the company w.e.f. January 04, 2026.",
+    "doc_id": "106482778",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Updates — 'Quarterly Update Q3 FY 2025-26'.",
+    "doc_id": "106489394",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — Completion of acquisition of 67% stake in Damas Jewellery business.",
+    "doc_id": "106523465",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — Certificate pursuant to SEBI Circular no. SEBI/HO/DDHS/P/CIR/2021/613 dated 10th August 2021",
+    "doc_id": "106528088",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Titan Company Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528344",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Board meeting held on February 10, 2026.",
+    "doc_id": "106528400",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "General Updates — Redemption of Commercial Paper",
+    "doc_id": "106552871",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "General Updates — Redemption of Commercial Paper",
+    "doc_id": "106554906",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "General Updates — Redemption of Commercial Paper",
+    "doc_id": "106558301",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Change in Management — Change in Senior Management Personnel",
+    "doc_id": "106567946",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Appointment — Appointment of Mr. Srinivasan Varadarajan as Non- Executive Independent Director of the company w.e.f. April 01, 2026.",
+    "doc_id": "106568100",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "General Updates — Modification to the Trust Deed consequent to the change in composition of the Trustees - Titan Employee Stock Option Trust",
+    "doc_id": "106582271",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Updates — 'Quarterly Update Q4 FY 2025-26'.",
+    "doc_id": "106582688",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Retirement — Completion of Tenure of Independent Director",
+    "doc_id": "106610926",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Titan Company Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106614413",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — Certificate pursuant to SEBI Circular no. SEBI/HO/DDHS/P/CIR/2021/613 dated August 10, 2021",
+    "doc_id": "106614685",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Updates — 'Link to access webcast of Institutional Investors & Analyst Meet 2026 scheduled on 4th June 2026'.",
+    "doc_id": "106654591",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Updates — 'Redemption of Commercial Paper'.",
+    "doc_id": "106657482",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Updates — 'Communication to Shareholders - Intimation on Tax Deduction on Dividend'.",
+    "doc_id": "106658898",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Updates — 'Redemption of Commercial Paper'.",
+    "doc_id": "106669574",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Resignation — Resignation of Ms. Sandhya Sharma, IAS as Chairperson of the company w.e.f. Jun 22, 2026.",
+    "doc_id": "106670090",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Resignation — Resignation of Mr. Arun Roy, IAS as Non- Executive, Non-Independent Director of the company w.e.f. Jun 22, 2026.",
+    "doc_id": "106670091",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Resignation — Resignation of Ms. Mariam Pallavi Baldev as Non- Executive, Non-Independent Director of the company w.e.f. Jun 22, 2026.",
+    "doc_id": "106670092",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Appointment — Appointment of Dr. S Vijayakumar, IAS as Chairman and Additional Director of the company w.e.f. June 29, 2026.",
+    "doc_id": "106670095",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106670097",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — 'Redemption of Commercial Paper'.",
+    "doc_id": "106674403",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Updates — 'Intimation of date of 42nd Annual General Meeting and Record Date for payment of Dividend'.",
+    "doc_id": "106679398",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'Letter to shareholders in relation to Integrated Annual Report of the Company for the financial year 2025-26'.",
+    "doc_id": "106685819",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the Financial Year 2025-26'.",
+    "doc_id": "106685888",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Updates — 'Quarterly Update Q1 FY 2026-27'.",
+    "doc_id": "106688005",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106696505",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Appointment — Appointment of Dr. D Karthikeyan, IAS and Mr. K Vivekanandan, IAS as Non- Executive, Non-Independent Directors of the company w.e.f. August 05, 2026.",
+    "doc_id": "106717355",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Titan Company Limited has submitted to the Exchange, Unaudited Standalone and Consolidated Financial Results for the quarter ended 30th June 2026.",
+    "doc_id": "106731256",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 07, 2026 - appointment Senior Management Personnel effective 1st April 2027.",
+    "doc_id": "106731886",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 07, 2026 - Titan Company Limited Performance Based Stock Unit Scheme 2026",
+    "doc_id": "106731887",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Certificate pursuant to SEBI Circular no. SEBI/HO/DDHS/P/CIR/2021/613 dated August 10, 2021'.",
+    "doc_id": "106731961",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Appointment — Appointment of Ms. Priya Mathilakath as the Chief People Officer (CPO), Senior Management Personnel of the company w.e.f. April 01, 2027.",
+    "doc_id": "106732084",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — Titan Company Limited Performance Based Stock Unit Scheme 2026.",
+    "doc_id": "106732208",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — Redemption of Commercial Paper",
+    "doc_id": "106769929",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Press Release — a press release dated 0 ,",
+    "doc_id": "106772648",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — Redemption of Commercial Paper",
+    "doc_id": "106777734",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Updates — 'Quarterly Update Q2 FY 2026-27'.",
+    "doc_id": "106808719",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Updates — 'Redemption of Commercial Paper'.",
+    "doc_id": "106811243",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "General Updates — Redemption of Commercial Paper",
+    "doc_id": "106822009",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Acquisition — the Company has incorporated Titan Company Canada Inc. as its wholly owned subsidiary.",
+    "doc_id": "106831940",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Titan Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847532",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — Certificate pursuant to SEBI Circular no. SEBI/HO/DDHS/P/CIR/2021/613 dated August 10, 2021",
+    "doc_id": "106848049",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — Redemption of Commercial Paper",
+    "doc_id": "106848217",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Retirement — Retirement of Mr. Noel N. Tata as Director and Vice-Chairman",
+    "doc_id": "106848400",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "General Updates — Redemption of Commercial Paper",
+    "doc_id": "106853387",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — Redemption of Commercial Paper",
+    "doc_id": "106857341",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "General Updates — Redemption of Commercial Paper",
+    "doc_id": "106871823",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — Redemption of Commercial Paper",
+    "doc_id": "106877810",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "General Updates — Redemption of Commercial Paper",
+    "doc_id": "106880488",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — Redemption of Commercial Paper",
+    "doc_id": "106884302",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015 - Issue of Listed, Unsecured, Rated, Redeemable Non-Convertible Debentures (NCDs) on private placement basis",
+    "doc_id": "106885140",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Titan sells branded jewellery (Tanishq, Mia, Zoya, CaratLane and, since early 2026, Damas in the Gulf), watches (Titan, Fastrack, Sonata, Helios), eyewear (Titan Eye+), and smaller lines in sarees (Taneira), fragrances and women's bags, mostly to Indian consumers through 3,758 stores. In the September 2026 quarter jewellery brought ₹17,495 crore of the ₹20,533 crore consolidated income excluding bullion (about 85%), watches ₹1,881 crore (about 9%), eyecare ₹281 crore (about 1%), and other businesses including the engineering subsidiary TEAL ₹808 crore (about 4%). Domestic jewellery income was ₹16,343 crore and international jewellery ₹1,152 crore in the quarter.",
+  "new": [
+   {
+    "name": "Damas jewellery (Gulf) – 67% acquisition",
+    "kind": "acquisition",
+    "what": "Titan's Dubai subsidiary completed the purchase of 67% of Damas, a jewellery retailer with 122 stores across the six Gulf countries, serving mainly Arab customers. It has been consolidated since 1 January 2026, and the remaining 33% is linked to milestones after calendar 2029. It gives Titan a customer class it did not have, but the Middle East conflict has cut footfall and the core business is making losses.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Acquisition completed in Q4 FY26; consolidated from 1 January 2026",
+    "numbers": {
+     "revenue_cr": 760,
+     "revenue_period": "H1 FY27 (April–September 2026), Damas core business: ₹396 crore in Q1 and ₹364 crore in Q2",
+     "share_of_sales_pct": 1.8,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1190,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹1,190 crore is the price paid for the 67% stake (P1). The share of sales is my arithmetic: ₹760 crore against H1 FY27 consolidated income of ₹41,957 crore. Including stores converted to Tanishq, the Damas entity's revenue was ₹550 crore in Q1 and ₹474 crore in Q2. The liability for the remaining 33% was booked at ₹1,668 crore and cut by ₹671 crore in Q2 FY27, giving a non-operating credit in reported profit.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Core Damas revenue runs at about ₹1,500 crore a year (₹760 crore in H1 FY27), or ₹2,000 crore including converted stores, against ₹94,306 crore of company sales, so about 2%. This is in a war-hit year; the documents give no revenue target.",
+    "earnings_effect": "Loss-making now: Damas core EBIT was a loss of ₹67 crore in Q1 FY27 (-16.9% margin) and ₹24 crore in Q2 FY27 (-6.5%). Management says the core business was profitable before the conflict. The ₹671 crore cut in the liability lifted reported Q2 profit and can reverse in later quarters.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We are very happy to announce that we completed 67% stake acquisition of Damas."
+     },
+     {
+      "doc": "T2",
+      "quote": "The Core business was not loss-making. But given the current situation of war, I think purchasing jewellery in Dubai and Saudi and other countries is the last priority for anyone there."
+     },
+     {
+      "doc": "T1",
+      "quote": "which was accounted for in our books of accounts at ₹1,668 crores, the reassessed liability is less by ₹671 crores."
+     }
+    ],
+    "watch": "Recovery depends on the Gulf conflict easing; management cut its own view of Damas's four-year performance enough to reduce the liability by ₹671 crore, though it says the investment is not impaired."
+   },
+   {
+    "name": "Tanishq, Mia and CaratLane stores abroad (North America and the Gulf)",
+    "kind": "geography",
+    "what": "Titan has built an overseas jewellery business aimed at the Indian diaspora, with 33 stores at September 2026 and one added in Los Angeles in the quarter. Management says it started two to three years ago and turned profitable at operating level for the first time in FY26. In October 2026 Titan also incorporated a wholly owned subsidiary in Canada.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Started about two to three years before May 2026; Canadian subsidiary incorporated October 2026",
+    "numbers": {
+     "revenue_cr": 1701,
+     "revenue_period": "H1 FY27 (₹913 crore in Q1, ₹788 crore in Q2), excluding Damas core",
+     "share_of_sales_pct": 4.1,
+     "growth_pct": 40.6,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expects the international portfolio excluding Damas to keep making a mid-single-digit EBIT margin of 5% to 6%.",
+     "market": null
+    },
+    "numbers_note": "Growth is the Q2 FY27 year-on-year figure (Q1 was 64.7%). Revenue includes Gulf stores converted from Damas to Tanishq (₹154 crore in Q1, ₹110 crore in Q2). The share of sales is my arithmetic against H1 FY27 consolidated income of ₹41,957 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "It is about 4% of consolidated income now (₹1,701 crore of ₹41,957 crore in H1 FY27) and is growing faster than the group (40.6% against 25% in Q2), so it could edge above 5%. The documents give no revenue target.",
+    "earnings_effect": "Lower margin than domestic jewellery: EBIT was ₹43 crore at 5.5% in Q2 FY27 and ₹59 crore at 6.5% in Q1, against about 14% reported for domestic jewellery. Management expects it to move towards Indian jewellery margins over time.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So, on a full year basis, it is profitable."
+     },
+     {
+      "doc": "T2",
+      "quote": "I would think that our rest of the portfolio of international business, except Damas is making profit mid-single-digit EBIT margin, 5% - 6%, which they will continue to make."
+     },
+     {
+      "doc": "F048",
+      "quote": "the Company has incorporated Titan Company Canada Inc. as its wholly owned subsidiary."
+     }
+    ],
+    "watch": "The Gulf part is exposed to the same conflict that hurt Damas, and Canada is only a newly incorporated company with no stated store plan."
+   },
+   {
+    "name": "TEAL – engineering and automation subsidiary growing fast",
+    "kind": "business_line",
+    "what": "Titan Engineering & Automation Limited (TEAL) builds automation equipment and does precision manufacturing for industrial customers. It is an old business, but it is now growing about 50% a year at high margins. Management points to aerospace, defence, electronics, semiconductors and new energy as the areas opening up.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "An existing subsidiary; rapid growth is visible through FY26 and H1 FY27",
+    "numbers": {
+     "revenue_cr": 1075,
+     "revenue_period": "H1 FY27 (Q2 FY27: ₹636 crore)",
+     "share_of_sales_pct": 2.6,
+     "growth_pct": 53.3,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management says the normalised margin will gradually move towards 12% to 15%, 16%, though the full-year FY27 margin can be higher.",
+     "market": null
+    },
+    "numbers_note": "Growth is Q2 FY27 year on year (H1 growth was 49%). The share of sales is my arithmetic against H1 FY27 consolidated income of ₹41,957 crore. Management refers to a good order book but gives no figure.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "TEAL was ₹1,075 crore of ₹41,957 crore consolidated income in H1 FY27 (2.6%) and is growing at about 50% against the group's 25–35%. No order-book figure or revenue target is given to size it beyond that.",
+    "earnings_effect": "Much higher margin than the group at present: EBIT was ₹322 crore at 30.0% in H1 FY27 against 13.8% for all businesses, about 5.7% of business EBIT. Management warns that margins are lumpy project margins and should settle at 12% to 16%.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Overall, long term, growth is on a very strong wicket, but the normalized margin would be gradually gravitating towards 12% to 15%, 16%."
+     },
+     {
+      "doc": "T3",
+      "quote": "A lot of India manufacturing coming in, a lot of investments, aerospace sector, defense, infrastructure, electronic chips."
+     },
+     {
+      "doc": "T1",
+      "quote": "TEAL on the other side, and international jewellery business on North America, they have been doing extremely well, and we believe that they will continue their growth trajectory, making a meaningful contribution to Titan consolidated performance."
+     }
+    ],
+    "watch": "Current margins of about 30% include one-off servicing and retrofit work and seasonality, and management itself guides to roughly half that level."
+   },
+   {
+    "name": "beYon – lab-grown diamond jewellery stores",
+    "kind": "business_line",
+    "what": "Titan entered lab-grown diamond jewellery with a new brand, beYon, opening its first store in Mumbai on 29 December 2025. It had two stores in May 2026 and six stores in four towns by September 2026. Management wants 10 to 12 stores in two to three cities before deciding on a national launch.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "First store opened 29 December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expand to around 10 to 12 stores in two to three cities, then decide on a national launch.",
+     "market": null
+    },
+    "numbers_note": "No revenue is disclosed; beYon is reported inside domestic jewellery. Store count is 6 stores and about 6,000 sq ft at September 2026 (P1).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Six stores with about 6,000 sq ft against 5.6 million sq ft of group retail area, and a plan for only 10 to 12 stores before any national launch. Management says lab-grown diamonds are too small to move the needle even at industry level.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F002",
+      "quote": "beYon will offer a curated range of Lab Grown Diamond (LGD) jewellery making a start in this emerging category"
+     },
+     {
+      "doc": "T3",
+      "quote": "we would certainly like to expand to around 10 to 12 stores in two to three cities"
+     },
+     {
+      "doc": "T1",
+      "quote": "the size and quantum of what Arun mentioned is so small that it cannot move the needle at an overall industry level."
+     }
+    ],
+    "watch": "It is still a pilot with no disclosed sales, and a national launch has not been decided."
+   },
+   {
+    "name": "Tanishq natural gemstone jewellery ('Hues')",
+    "kind": "product",
+    "what": "Tanishq launched a natural gemstone-in-gold jewellery line at Akshaya Tritiya 2026, starting with the 'Hues' collection of about 200 styles. Management describes it as a fourth category alongside coins, gold jewellery and studded jewellery, and says more collections will follow. From Q1 FY27 coloured-stone jewellery is reported under gold rather than studded.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Akshaya Tritiya 2026 (Q1 FY27)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No sales figure is given. Half the styles are priced between about ₹40,000 and ₹2.5 lakh, with the range going up to ₹10 lakh.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, target or mix figure for gemstone jewellery; it is reported inside the gold category.",
+    "earnings_effect": "Not stated; management said it is not approaching the line from a margin standpoint.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We are adding a new dimension to it of natural gemstones with gold and therefore attempting to create another engine of growth for us."
+     },
+     {
+      "doc": "T3",
+      "quote": "Yes, we have about 200 styles, 50% of which is between about ₹40,000 and ₹2.5 lakhs."
+     }
+    ],
+    "watch": "There is no evidence yet of how much it sells, and it may simply replace other gold jewellery purchases."
+   },
+   {
+    "name": "Lower-caratage jewellery (18-carat gold, 14-carat and 9-carat studded)",
+    "kind": "product",
+    "what": "To keep jewellery affordable at high gold prices, Tanishq added 18-carat traditional gold jewellery and 14-carat studded jewellery, and Mia and CaratLane went down to 9 carat. CaratLane also launched diamonds set in silver ('Shaya Diamonds'). Management says the range was built over the 9 to 10 months to November 2026 and will be kept as a long-term choice even if gold prices fall.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Introduced in Tanishq around late 2025 to early 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No sales or mix figure is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says it is growing fast, with quicker adoption in the North and West, but gives no revenue or share figure.",
+    "earnings_effect": "Management says lower-caratage jewellery generally has a positive effect on margin; the size of the effect is not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we are seeing good adoption by customers, both in traditional gold, 18-carat, as well as studded jewellery in 14-carat"
+     },
+     {
+      "doc": "T2",
+      "quote": "We have talked about acceptability of customer or introduction of lower karatages jewellery, they generally have a positive impact on margin."
+     }
+    ],
+    "watch": "Adoption is uneven by region and it replaces 22-carat sales to some degree, so the net gain is unknown."
+   },
+   {
+    "name": "Vetra – Titan's in-house watch movement",
+    "kind": "technology",
+    "what": "In the September 2026 quarter Titan introduced Vetra, a watch movement developed in-house. This sits alongside its showing of an ultra-slim mechanical watch at Watches & Wonders Geneva 2026. It supports the move to higher-priced watches, where management says sales at ₹25,000 and above lifted the watch margin.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q2 FY27 (quarter ended September 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figures are given for Vetra. The whole watch business had income of ₹1,881 crore and a 21.9% EBIT margin in Q2 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no sales, volume or target for watches using the Vetra movement; the whole watch segment is about 9% of income.",
+    "earnings_effect": "Not stated for Vetra; management attributes the better watch margin in the quarter to higher price points.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Celebrating the spirit of Indian watchmaking through Titan’s journey in in-house movement development"
+     },
+     {
+      "doc": "T1",
+      "quote": "But even across the other categories, like I mentioned, the ₹25,000 and above price point sales was also really positive."
+     }
+    ],
+    "watch": "It is a capability announcement so far, with no stated sales contribution."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-06",
+    "kind": "acquisition",
+    "with": "Damas Jewellery; 33% retained by MC International Limited, a subsidiary of Mannai Corporation QPSC, Qatar",
+    "what": "Titan Holdings International FZCO acquired 67% of the Damas jewellery business in the Gulf through Signature Jewellery Holding Ltd. P1 states the price for the first tranche was ₹1,190 crore, with the remaining 33% linked to milestones after calendar 2029.",
+    "opens": "A 122-store jewellery network in six Gulf countries and the Arab customer segment.",
+    "value_cr": 1190,
+    "doc": "F006",
+    "quote": "has completed the acquisition of the Damas Jewellery business in the GCC countries through its subsidiary Signature Jewellery Holding Ltd."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Roamer (Swiss watchmaker)",
+    "what": "Titan brought the Roamer watch brand to India through its Helios and Titan World stores in Q1 FY27.",
+    "opens": "One more international brand in its premium watch retail range.",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Brought Swiss watchmaker Roamer to India"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Gold customs duty was raised from 6% to 15% on 13 May 2026, giving Titan one-time gains on inventory of ₹407 crore in Q1 FY27 and ₹536 crore in Q2 FY27 (₹490 crore in Tanishq/Mia/Zoya and ₹46 crore in CaratLane).",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "We had during this quarter, gains on account of customs duty rate increase from 6% to 15%."
+   },
+   {
+    "condition": "Since the duty increase, domestic gold has traded at a discount to international prices, grey-channel gold is flowing in, and rivals sitting on duty gains are discounting. This presses on Titan's gold price realisation and keeps its normalised jewellery margin near 11%.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Since increase in customs duty, the domestic market has been operating at a discount compared to international."
+   },
+   {
+    "condition": "Buyers have moved towards natural-diamond (studded) jewellery since January 2026 while coin and investment buying has softened. Studded grew about 32% and coins fell about 7% in Q2 FY27.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "we are seeing a secular trend where customers are demonstrating greater interest in natural diamonds"
+   },
+   {
+    "condition": "Competition in jewellery keeps rising as organised chains expand into new regions and smaller jewellers discount to hold customers.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I think it's our belief that competitive intensity is only going to increase."
+   },
+   {
+    "condition": "The conflict in the Middle East has cut jewellery footfall and ticket sizes in the Gulf, pushing Damas into losses.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So the footfall has fallen down. Ticket sizes have fallen down."
+   }
+  ],
+  "summary": "Titan is mostly an Indian jewellery retailer, and nothing new in these documents is yet large against its roughly ₹94,000 crore of sales. The biggest new thing is the 67% purchase of Gulf jeweller Damas for ₹1,190 crore, consolidated from January 2026; its core business sold ₹760 crore in H1 FY27 (about 2% of income) and lost ₹91 crore at EBIT because of the regional conflict. Tanishq, Mia and CaratLane stores abroad are further along, at ₹1,701 crore in H1 FY27 (about 4%), growing 40% or more at a 5–6% margin, and a Canadian subsidiary has just been set up. TEAL, the engineering subsidiary, is small (2.6% of income) but grew about 50% with a 30% EBIT margin in H1 FY27, which management says will settle at 12–16%. The lab-grown diamond brand beYon (six stores), Tanishq's gemstone jewellery, lower-caratage jewellery and the Vetra watch movement have no disclosed sales. The largest recent effect on earnings is not a new business: the customs duty increase added ₹943 crore of one-time gains in H1 FY27, and a ₹671 crore accounting credit on the Damas liability lifted reported Q2 profit. Unproven are Damas's recovery, whether TEAL's margins hold, and whether jewellery growth survives flat gold prices on a high base, with management holding its normalised jewellery margin target at about 11%.",
+  "nothing_new_because": null
+ }
+}

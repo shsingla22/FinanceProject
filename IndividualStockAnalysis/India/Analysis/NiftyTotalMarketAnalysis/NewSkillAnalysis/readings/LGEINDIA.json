@@ -1,0 +1,1008 @@
+{
+ "symbol": "LGEINDIA",
+ "stamp": "d3f8881cfd50678f587a58bdb8568fe2",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:45:43",
+ "usage": {
+  "input": 110896,
+  "output": 16678,
+  "seconds": 148
+ },
+ "cost_usd": 1.554288,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 26781.0,
+   "sales_prev_ttm_cr": 24281.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 7380.0,
+   "sales_growth_latest_quarter": 0.19533527696792996,
+   "opm_pct": 10.0,
+   "industry": "Household Appliances",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 90
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106857081",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106751424",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106645499",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539175",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106452043",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106846408",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106742255",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — LG Electronics India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106442103",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"LG Electronics India Limited announces its Q2FY26 Results. Strengthens market leadership across key product categories.\".",
+    "doc_id": "106442611",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Intimation under Regulation 30 (5) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106444906",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Change in Management — update in Senior Management Personnel (SMP) due to Internal Re-organisation",
+    "doc_id": "106456016",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Press Release — a press release dated November 27, 2025, titled \"LG Electronics India Limited announces Leadership re-organisation to drive post-IPO growth\".",
+    "doc_id": "106456024",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Updates — 'Financial Results for the quarter and half year ended September 30, 2025 in Machine- readable/ searchable form '.",
+    "doc_id": "106460995",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Press Release — a press release dated December 09, 2025, titled \"LG introduces new range of Washing Machines with AI DD 2.0 Technology\".",
+    "doc_id": "106464149",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Updates — \"update of Corporate Identification Number (CIN) of the Company\".",
+    "doc_id": "106469237",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Press Release — a press release dated December 23, 2025, titled \"K-pop Icon SEVENTEEN's JOSHUA brings his Global Charm to LG India's Essential Series.\"",
+    "doc_id": "106474764",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — Advance Pricing Agreement (APA) with the Central Board of Direct Taxes (CBDT)",
+    "doc_id": "106488033",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 16, 2026.",
+    "doc_id": "106499194",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106499199",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Updates — Receipt of Eligibility Certificate from Government of Maharashtra under Electronics Policy and Entitlement to Incentive ''.",
+    "doc_id": "106499885",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106500118",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Press Release — a press release dated January 19, 2026, titled \"LG ELECTRONICS INDIA MARKS IPO MILESTONE WITH THANKYOU INDIA NATIONWIDE CONSUMER INITIATIVE\".",
+    "doc_id": "106501122",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Press Release — a press release dated January 21, 2026, titled \"LG Electronics India Limited Leads the Industry: Among the First to Launch 2026 BEE Star Rated Air Conditioners in India\".",
+    "doc_id": "106503425",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106513964",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106524536",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — LG Electronics India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106530590",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"LG Electronics India Limited (LGE India) announces its Q3 FY26 results, continues to maintain market leadership and readies to increase export push\".",
+    "doc_id": "106530643",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106555013",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Draft order issued under section 144C of the Income Tax Act, 1961.",
+    "doc_id": "106564493",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Press Release — a press release dated March 25, 2026, titled LGE India Manufacturing Plants Accelerate Transition to Renewable Energy with Solar PPAs with Hinduja Renewables and Sunsure Energy.",
+    "doc_id": "106567385",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Press Release — a press release dated March 30, 2026, titled \"LG Electronics India Deploys Advanced HVAC Solutions at Seva Teerth, the Prime Ministers Office Building\"",
+    "doc_id": "106573684",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Press Release — a press release dated April 02, 2026, titled \"LG Electronics India Hits 1 Million AC Sales in Q1 CY 26 ReinforcesCompany s Market Leadership Leadership\".",
+    "doc_id": "106578432",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Press Release — a press release dated May 06, 2026, titled \"LG Electronics India Expands Home Appliances Portfolio: Introduces Premium Range of French Door Refrigerators, AI DD Washing Machines, and the All-New Essential Series \".",
+    "doc_id": "106611026",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — LG Electronics India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106634380",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"LG Electronics India Limited (LGE India) announces its Q4 FY 2026 results, delivers highest-ever quarterly revenue\".",
+    "doc_id": "106634427",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — Intimation of appointment of Secretarial Auditor and Internal Auditors",
+    "doc_id": "106634491",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Updates — 'Addenda to Eligibility Certificate issued by the Government of Maharashtra under Electronics Policy and Entitlement to Incentive'.",
+    "doc_id": "106639797",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106643087",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106646162",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Press Release — a press release dated Jun 12, 2026, titled \"LG Electronics Demonstrates the Evolution of the AI Home Ecosystem\".",
+    "doc_id": "106661999",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106668636",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106684493",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 21, 2026.",
+    "doc_id": "106705217",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Business Responsibility and Sustainability Report",
+    "doc_id": "106716312",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106716713",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — LG Electronics India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106742125",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"LG Electronics Delivers its strongest Quarterly Growth since Listing\".",
+    "doc_id": "106742432",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Press Release — a press release dated August 18, 2026, titled \"LG Electronics wins big at DIGIT India's Top Appliance Awards 2026\".",
+    "doc_id": "106748209",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106768243",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Press Release — a press release dated September 17, 2026, titled \"LG Electronics India Enters India's Chest Freezer Market with New Convertible Chest Freezer Range.\"",
+    "doc_id": "106783004",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Press Release — a press release dated September 17, 2026, titled \"LGE India recognised as Top Organisation with Innovative HR Practices CHO conferred with Most Impactful HR Leader Award.\"",
+    "doc_id": "106783141",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Press Release — a press release dated September 22, 2026, titled \"LG Electronics Introduces New Range of Semi-Automatic Washing Machines, Combining Powerful Performance, Smart Convenience and Bold Design\".",
+    "doc_id": "106787348",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106793114",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Press Release — a press release dated October 07, 2026, titled \"LG Electronics India Announces \"Celebration of Trust\" Diwali Offers on Home Appliances and Consumer Electronics\"\".",
+    "doc_id": "106809509",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"LG Electronics India Limited earns Great Place to Work® certification third year-in-a-row\".",
+    "doc_id": "106824769",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"LG Introduces its Ultra-Large 292 cm (115'')QNED evo Al Mini LED TV in India-The Giant of Entertainment\"\".",
+    "doc_id": "106830143",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106838483",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — LG Electronics India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106846349",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Adoption of new line(s) of business — Adoption of new line(s) of business",
+    "doc_id": "106846352",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"\"LG Electronics India Continues Strong Momentum Delivers Highest Growth Post Listing in Q2 FY27 \".",
+    "doc_id": "106846390",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106866094",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Updates — 'Proposed sale of equity shares of the Company by LG Electronics Inc., Promoter, to divest a part of its shareholding for complying with Minimum Public Shareholding requirement'.",
+    "doc_id": "106870405",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Updates — 'Sale of Equity Shares of the Company by LG Electronics Inc., Promoter, in the open market for complying with minimum public shareholding requirement'.",
+    "doc_id": "106872816",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Press Release — a press release dated December 07, 2026, titled \"LG Electronics India Enters Vehicle Solutions Business\".",
+    "doc_id": "106880291",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "LG Electronics India makes and sells home appliances and consumer electronics, mainly to Indian households, and says it leads the market in washing machines, refrigerators, air conditioners and televisions. In FY26 it had revenue of ₹24,605 crore: Home Appliances & Air Solution (refrigerators, washing machines, air conditioners, dishwashers, compressors) was ₹18,160 crore, about 74%, and Home Entertainment (televisions, monitors, commercial information displays) was ₹6,444 crore, about 26%. Management says business-to-business sales (commercial displays and commercial air conditioning) are about 10-11% of revenue. Exports were about 6-7% of revenue, and South India is 38-40% of the business.",
+  "new": [
+   {
+    "name": "Vehicle Solutions business (automotive telematics and infotainment)",
+    "kind": "business_line",
+    "what": "On 5 November 2026 the board approved entry into a Vehicle Solutions business, supplying automotive electronics to carmakers in India. It will start with telematics and add other vehicle products in phases, made at the new Sri City plant and drawing on the Korean parent's global technology. It is the company's first step outside consumer appliances and electronics, but no customer, order, capacity or revenue figure has been given.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval on 5 November 2026; announced on the Q2 FY27 call on 6 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management said it expects this business to become another growth engine and that it will share more details as the business progresses; no numeric target was given.",
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue, order, capex or market-size figure for this business.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no customer, order book, capacity or revenue target for Vehicle Solutions, so there is nothing to size it against trailing sales of ₹26,781 crore.",
+    "earnings_effect": "Not stated. Management only calls it one of its most attractive B2B opportunities, and separately says B2B generally earns above the company-average margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Today, I am very proud to announce that we are entering the Vehicle Solutions business in India."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our plan is to grow the VS business in phases. We will start with telematics and gradually expand into other Vehicle Solutions for the Indian market."
+     },
+     {
+      "doc": "F052",
+      "quote": "(b) Adoption of a new line of business – Vehicle Solutions Business"
+     }
+    ],
+    "watch": "No carmaker customer, order, production date or investment figure has been disclosed, so this is a stated intent rather than a business."
+   },
+   {
+    "name": "Sri City plant (third factory) with in-house air-conditioner compressors",
+    "kind": "capacity",
+    "what": "The company is building a third plant at Sri City, Andhra Pradesh, with a committed ₹5,000 crore funded from its own cash. Management says it will double existing production capacity and serve both domestic and export demand. Compressor production (2 million units of added capacity) was due to start in Q3 FY27 and room air-conditioner production around January 2027, with washing machine and refrigerator lines later. Making compressors in-house replaces units now bought outside LG.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Construction under way through FY26; compressor production scheduled for Q3 FY27 (October-December 2026) and air conditioners for Q4 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 5000,
+     "target": "Compressor production in Q3 FY27, air-conditioner production in Q4 FY27 (around January 2027); the plant is to double existing production capacities, with full operation by FY29 as stated on the first call.",
+     "market": null
+    },
+    "numbers_note": "₹657 crore had been deployed by March 2026; Q1 FY27 capex was INR7.36 billion (₹736 crore), of which INR5.88 billion (₹588 crore) was at Sri City; Q2 FY27 tangible-asset capex was INR8.7 billion (₹870 crore). The start-up order changed: the November 2025 call put the air-conditioner line first (October 2026); from May 2026 the compressor line comes first.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "This is a judgement: no revenue figure is given for the plant. Management says it will double existing capacity once fully operational, but only the compressor and air-conditioner lines start in FY27, so within about three years only part of that doubling can show in sales of ₹26,781 crore.",
+    "earnings_effect": "Management says in-house compressors cut costs and currency exposure and that the saving flows directly into margins and grows with volume. It also flagged some incremental near-term costs as the lines ramp up, and FY26 return ratios fell partly because cash was held for this project.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Commercial production for compressor begins in quarter three of this financial year, and air conditioner manufacturing follows in quarter four, around January 2027."
+     },
+     {
+      "doc": "T1",
+      "quote": "Once we start producing locally in our plant, with the additional capacity of 2 million units, those costs reduce significantly, and saving flows directly into our margins."
+     },
+     {
+      "doc": "T2",
+      "quote": "We are coming up with an outlay investment of INR5,000 crores in Sri City plant, which is underway and will be deployed in a phased manner over the next few years."
+     }
+    ],
+    "watch": "The documents do not yet confirm that production has actually started, and the margin benefit depends on volumes ramping up to fill a plant that doubles capacity."
+   },
+   {
+    "name": "Exports scale-up to developed and new emerging markets",
+    "kind": "geography",
+    "what": "The company is turning India into an export base for the LG group. It has widened its reach from 50 to 68 countries this year and its distributors from 112 to 151. It has started shipping India-made premium products (large refrigerators, side-by-side refrigerators, front-load washing machines) to developed markets and the Essential Series to Asia, the Middle East and Africa. Exports were about 6-7% of revenue and grew 30% in Q1 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Export organisation set up around the October 2025 listing; exports to advanced markets began in Q1 FY27",
+    "numbers": {
+     "revenue_cr": 1360,
+     "revenue_period": "FY25 and FY26, as stated on the February 2026 call (US$160 million)",
+     "share_of_sales_pct": 7,
+     "growth_pct": 30,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In February 2026 management aimed to double exports in FY27, subject to external factors; on the latest call it says only that it expects significant year-on-year growth this year.",
+     "market": null
+    },
+    "numbers_note": "US$160 million converted at ₹85 per US$ (the documents give no rate). The share is 'almost 7%' for H1 FY26 and '6% to 7%' in February 2026. The 30% growth is for Q1 FY27 only. The country count is given variously as 61, 'over 60' and 65 on the August call and 68 in November.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Exports of about US$160 million (about ₹1,360 crore) were 6-7% of revenue. If the stated aim to double is met, exports would be roughly ₹2,700 crore, about 10% of trailing sales of ₹26,781 crore, with Sri City adding export capacity after that.",
+    "earnings_effect": "Higher margin than the domestic business, according to management, and export receivables act as a natural hedge against rupee depreciation on imported components.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This year, we have expanded our export market from 50 to 68 countries."
+     },
+     {
+      "doc": "T2",
+      "quote": "See, despite of tough global scenario, our export business delivered a 30% growth in quarter one."
+     },
+     {
+      "doc": "T2",
+      "quote": "So our margins are relatively better in export as compared to our domestic sale."
+     }
+    ],
+    "watch": "The doubling target was softened to 'significant growth' on later calls, 30% growth in Q1 is well short of doubling, and exports depend on parent-company order allocations, tariffs and geopolitics."
+   },
+   {
+    "name": "LG Essential Series (affordable range for first-time buyers)",
+    "kind": "product",
+    "what": "A range designed in India for first-time buyers in smaller towns, launched on 14 October 2025 with a top-load washing machine and a refrigerator and since widened to more refrigerator sizes and a sub-1-ton air conditioner. More than 5 lakh units were sold in January-June 2026. It is also exported to 21-22 countries. It takes LG below its traditional premium position.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched 14 October 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No revenue target is stated; management plans more capacities, variants and a television range, and export to more countries.",
+     "market": null
+    },
+    "numbers_note": "Only unit figures are given: more than 5 lakh units in January-June 2026, and in Q4 FY26 about 1 lakh washing machines, about 80,000 refrigerators and about 20,000 air conditioners. No revenue is disclosed.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "This is rough arithmetic, not a company figure: 5 lakh units in six months at the launch prices quoted on the November 2025 call (about ₹16,000-20,000) would be about ₹900 crore per half-year at consumer prices, or roughly 6-7% of trailing sales of ₹26,781 crore if annualised. Company revenue per unit would be lower than consumer price.",
+    "earnings_effect": "Management says its margins are in line with the rest of the consumer portfolio and not dilutive, and on the latest call describes it as a real contributor to profit.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Essential Series is a product lineup that we introduced on 14th of October last year."
+     },
+     {
+      "doc": "T2",
+      "quote": "So we have sold more than 5 lakh unit in first 6 month of this calendar year with a strong response from both consumer and channel partner."
+     },
+     {
+      "doc": "T2",
+      "quote": "Essential margin are in line with the rest of our B2C portfolio and it is not margin dilutive."
+     }
+    ],
+    "watch": "No revenue or profit is disclosed for the range, so the claim that a low-priced line earns the same margin as the premium portfolio cannot be checked."
+   },
+   {
+    "name": "Business-to-business: commercial displays and commercial air conditioning",
+    "kind": "customer_class",
+    "what": "Sales to offices, retail, hospitality, schools and government of commercial displays (signage, interactive panels, commercial TVs) and commercial air-conditioning systems. This is an older business that management now calls a second profit engine. It reports record LED signage sales, a 36% market share in information displays and rising government project work. Its stated share of revenue has gone from about 6% (November 2025 call) to about 10-11% (November 2026 call).",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Existing business; management says it grew at a 20% compound rate from FY22 to FY25",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 10.5,
+     "growth_pct": 20,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Ambition of 20% plus growth over the long run, and a B2B share of revenue of 15% plus over the next three years.",
+     "market": null
+    },
+    "numbers_note": "Share is the midpoint of the stated 10%-11%. The 20% is the stated long-run growth ambition, not a reported growth rate for the period. The documents do not explain the jump from about 6% a year earlier, so the two figures may not be defined the same way.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management states B2B is about 10%-11% of total revenue today and targets 15% plus within three years.",
+    "earnings_effect": "Management says B2B margins are generally above the company average and steadier, cushioning the Home Entertainment segment's margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Today, B2B is approximately 10%-11% of our total revenue, and over the next three years, our goal is to meaningfully grow this share, and we believe 15% plus is a realistic and achievable target, given the pipeline of the opportunities we see across commercial, government, and infrastructure segments."
+     },
+     {
+      "doc": "T2",
+      "quote": "And with continuous inflow of government and corporate orders, we have also achieved 36% market share in this business and now we have created roughly around 5% gap with the number 2 player."
+     }
+    ],
+    "watch": "No B2B revenue, order book or margin is disclosed, and the business depends on government and corporate spending that management said had paused in 2025."
+   },
+   {
+    "name": "Data-centre cooling",
+    "kind": "customer_class",
+    "what": "The company supplies cooling systems (Multi V VRF systems and chillers) to mid-scale data centres and says it has executed several sites. For the much larger hyperscale segment it is at a preliminary stage and is evaluating partnerships with data-centre distributors and integrators. Management said this is not a key driver for FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First mentioned on the November 2025 call; mid-scale described as a live business in August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figures are given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or market-size figure, and management says it is too early to say more.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "On the mid-scale side, this is already a live business for us."
+     },
+     {
+      "doc": "T2",
+      "quote": "From a materiality standpoint, this is not a key driver for us in FY27 outlook, but yes, it aligns well with our long-term B2B growth strategy."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yet it is too early to tell you more about this, and we see this as an interesting opportunity for sure for the future, and we will have more to share as we progress further."
+     }
+    ],
+    "watch": "No hyperscale order or partner has been named, and management itself says the specifications are materially different from what it supplies today."
+   },
+   {
+    "name": "Annual maintenance contracts (non-hardware service revenue)",
+    "kind": "product",
+    "what": "The company is pushing paid annual maintenance contracts to appliance owners after the standard warranty ends, and set up a dedicated organisation for it around late 2025. Management describes it as a recurring, high-margin stream that also retains customers. No revenue figure is given.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Dedicated AMC organisation announced on the February 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figures are given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no revenue, contract count or target for the maintenance-contract business.",
+    "earnings_effect": "Described as high margin and recurring. In Q3 FY26 the incentives paid to sell contracts were expensed up front while revenue comes only after the one-year warranty expires, which hurt that quarter's margin.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Our Annual Maintenance Contract business is building into a high margin recurring revenue stream that deepens our relationship with B2C customers beyond the point-of-sale."
+     },
+     {
+      "doc": "T4",
+      "quote": "We also established a dedicated AMC organization to expand our AMC business, increasing profitability and deepening customer relationships."
+     }
+    ],
+    "watch": "Its size is undisclosed, so its contribution to profit cannot be judged."
+   },
+   {
+    "name": "French door refrigerators",
+    "kind": "product",
+    "what": "A premium multi-door refrigerator format the company entered in late 2025. Its market share in the format rose from 5% to 14% by March 2026, and management says it aims to be number one. On the latest call, side-by-side and French door refrigerators together were growing more than 50%.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Launched November-December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 50,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "To become the number one player in French door refrigerators.",
+     "market": null
+    },
+    "numbers_note": "The 'more than 50%' growth is for side-by-side and French door refrigerators together in Q2 FY27. The 5% to 14% is market share in the format, not share of company sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or market size is stated for the format; only its market share (14% by March 2026) is given.",
+    "earnings_effect": "Carries higher selling prices and adds to the richer premium mix that management credits for margin expansion.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We launched these products in the month of November, and our market share jumped from 5% to 14% by March 2026 and we will become number one player for French door refrigerator very soon."
+     },
+     {
+      "doc": "T1",
+      "quote": "Regarding refrigerator, premium multi-door format, that is side-by-side refrigerator and a French Door Refrigerator, are growing more than 50%."
+     }
+    ],
+    "watch": "It is a niche premium format with no disclosed revenue, so it may matter more for mix than for total sales."
+   },
+   {
+    "name": "Chest freezers",
+    "kind": "product",
+    "what": "A category the company was not in before. It announced a convertible chest freezer range on 17 September 2026, and management had earlier spoken of five models at competitive prices. Management puts the Indian chest freezer market at roughly ₹3,000 crore.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Chest freezer market of roughly ₹3,000 crore"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The whole market is put at about ₹3,000 crore; even a 15% share would be about ₹450 crore, under 2% of trailing sales of ₹26,781 crore.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Currently the chest freezer market sizes is roughly around INR3000 crores."
+     },
+     {
+      "doc": "F043",
+      "quote": "LG Electronics India Enters India's Chest Freezer Market with New Convertible Chest Freezer Range."
+     }
+    ],
+    "watch": "The market is small against the company's sales and no early sales figures have been given."
+   },
+   {
+    "name": "Fixed-speed and sub-1-ton air conditioners",
+    "kind": "product",
+    "what": "In 2026 the company entered air-conditioner segments it had not served: fixed-speed models, sub-1-ton units under the Essential Series, and a 2-ton five-star model. This fills gaps in the range as the company moved to number one in air conditioners and crossed 1 million units in January-March 2026.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Introduced in early 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management said fixed-speed units are 12% of the air-conditioner industry."
+    },
+    "numbers_note": "The only unit figure is about 20,000 sub-1-ton units sold in Q4 FY26.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The only sizing is about 20,000 sub-1-ton units in a quarter when over 1 million air conditioners were sold in total, and fixed-speed is described as 12% of the industry.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Similarly, we were not present in the fixed-speed AC segment earlier either."
+     }
+    ],
+    "watch": "These are lower-priced segments with no disclosed sales or margin."
+   },
+   {
+    "name": "Dishwashers",
+    "kind": "product",
+    "what": "An existing small category that is now growing fast. Management said dishwasher revenue doubled in FY26, that the company has become the number two player, and that the category had a 'breakout' quarter in Q2 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Called out as a growth driver from Q4 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 100,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "To become the number one player in dishwashers.",
+     "market": null
+    },
+    "numbers_note": "Growth of 100% reflects the statement that dishwashers 'have already doubled revenue this year' (FY26); no rupee figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or market size is stated for dishwashers.",
+    "earnings_effect": "Not stated separately; listed among the premium categories that enrich the mix.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Sales have been growing significantly year-on-year and we have moved up to become the number two player in this category."
+     }
+    ],
+    "watch": "The base is undisclosed and probably small, so doubling may add little to total sales."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-03-30",
+    "what": "Supply and installation of a VRF air-conditioning system at Seva Teerth, the Prime Minister's Office building; no value is disclosed.",
+    "customer": "Prime Minister's Office building (Seva Teerth)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F024",
+    "quote": "LGE India installed a Variable Refrigerant Flow (VRF) air-conditioning system with a total capacity of 1,590 horsepower, comprising 113 outdoor units."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-25",
+    "kind": "partnership",
+    "with": "Hinduja Renewables Energy Private Limited and Sunsure Energy",
+    "what": "Long-term solar power purchase agreements to supply the Pune and Greater Noida factories.",
+    "opens": "Renewable power for the existing factories; it does not open a new business.",
+    "value_cr": null,
+    "doc": "F023",
+    "quote": "LGE India has signed a 9.80 megawatt peak (MWp) solar PPA with HREPL for its Pune manufacturing facility"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "From 8 May 2026 the government restricted compressor imports by quantity (to about 60% of FY2024-25 levels for refrigerator compressors and about 70% for air-conditioner compressors). The company makes its own compressors, which favours it over import-dependent rivals.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "In this year, 8th of May, the Government of India, they introduced quantitative restriction on the import of compressors."
+   },
+   {
+    "condition": "Households are trading up to larger televisions and premium appliance formats; 55-inch and above is now more than half of the company's TV revenue.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Indian consumers are moving towards larger screens, and we don't think this is a one-season spike."
+   },
+   {
+    "condition": "Raw material costs (steel, aluminium, copper, resin), memory chips and a weaker rupee have raised input costs across the industry.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In recent months, the cost of raw materials such as steel, aluminum, copper, and resin has increased."
+   },
+   {
+    "condition": "The company has taken two rounds of selective price increases this year and reports no demand slowdown from them.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Regarding demand, we have not seen any major slowdown after the price increase."
+   },
+   {
+    "condition": "The GST rate cut effective 22 September 2025 made appliances and televisions more affordable and offset price increases for buyers.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The improvement in affordability including due to GST cut last year has further supported this demand."
+   }
+  ],
+  "summary": "The one thing wholly new to LG Electronics India is the Vehicle Solutions business (automotive telematics and infotainment for carmakers), approved by the board on 5 November 2026; it has no disclosed customer, order, investment or revenue, so its size cannot be judged. The largest concrete change is the ₹5,000 crore Sri City plant, which management says will double production capacity and bring air-conditioner compressors in-house; compressor production was due in Q3 FY27 and air conditioners around January 2027, with the stated benefit being lower costs and more export capacity. Three existing lines are becoming materially larger: exports (about 6-7% of revenue, up 30% in Q1 FY27, with an earlier aim to double), business-to-business sales (about 10-11% of revenue with a 15% plus target in three years) and the Essential Series for first-time buyers (over 5 lakh units in six months, no revenue disclosed). Management says exports, B2B and maintenance contracts earn above-average margins and that Essential is not dilutive, which supports its FY27 guidance of mid-teens revenue growth and an early double-digit EBITDA margin. New categories such as chest freezers (a roughly ₹3,000 crore market), French door refrigerators, fixed-speed air conditioners and dishwashers are small against sales of ₹26,781 crore; data-centre cooling is early and built-in kitchen products are only planned. Unproven are whether Sri City starts and ramps on time, whether exports come near doubling (the language softened to 'significant growth'), and whether Vehicle Solutions wins any customer. None of the new lines has its revenue or profit reported separately.",
+  "nothing_new_because": null
+ }
+}

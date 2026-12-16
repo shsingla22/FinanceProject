@@ -1,0 +1,1032 @@
+{
+ "symbol": "KOTAKBANK",
+ "stamp": "3f2576598cfa534c9c43193142531762",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:23:13",
+ "usage": {
+  "input": 70631,
+  "output": 12366,
+  "seconds": 113
+ },
+ "cost_usd": 1.059688,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 73545.0,
+   "sales_prev_ttm_cr": 67852.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 19856.0,
+   "sales_growth_latest_quarter": 0.15448572591429732,
+   "opm_pct": -10.0,
+   "industry": "Private Sector Bank",
+   "broad_industry": "Banks",
+   "market_value_rank": 15
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106837568",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106710179",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106615567",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106514009",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-24",
+    "title": "Investor presentation",
+    "doc_id": "106827454",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-17",
+    "title": "Investor presentation",
+    "doc_id": "106746371",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Stock split — We wish to inform you pursuant to the provisions of Regulation 30(2) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with Para A of Part A of Schedule III thereto that the Board of Directors of the Bank have, at their meeting held today on the occasion of 40th Foundation Day, i.e., on November 21, 2025, inter alia, considered a",
+    "doc_id": "106451888",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Stock split — Kotak Mahindra Bank Limited has informed the Exchange that the Board of Directors at its meeting held on November 21, 2025, has considered and approved subdivision of 1988752989 equity shares of Rs. 5 each into 9943764945 equity shares of Re. 1 each.",
+    "doc_id": "106451892",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Press Release — a press release dated November 21, 2025, titled \"Kotak Mahindra Bank Announces Stock Split on 40th Foundation Day\".",
+    "doc_id": "106451933",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "General Updates — Confirmation of payment of Interest to the Bondholders",
+    "doc_id": "106458285",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — Grant of Performance Linked Restricted Stock Units",
+    "doc_id": "106471339",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Action(s) taken or orders passed — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106472679",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-21",
+    "title": "Action(s) taken or orders passed — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106473264",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — letter sent to the shareholders holding shares of the Bank in physical form.",
+    "doc_id": "106484174",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) taken or orders passed — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106484283",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106487608",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106494117",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Press Release — a press release dated January 12, 2026, titled Kotak Mahindra Bank strengthens Leadership Team with appointment of Anup Kumar Saha as Whole-time Director .",
+    "doc_id": "106494155",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — Update Sub-division of Equity Shares",
+    "doc_id": "106499587",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Outcome of Board Meeting — Kotak Mahindra Bank Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106507166",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Outcome of Board Meeting — Board meeting held on January 24, 2026.",
+    "doc_id": "106507168",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Press Release — a press release dated January 24, 2026, titled \"Media Release on the Consolidated and Standalone Unaudited Financial Results of the Bank for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106507172",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "General Updates — Outcome of Board Meeting - Update on proposal for raising funds during FY 2026-27",
+    "doc_id": "106507180",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "General Updates — Investor Presentation for Earnings Conference Call on the Consolidated and Standalone Unaudited Financial Results of the Bank for the quarter and nine months ended December 31, 2025",
+    "doc_id": "106507181",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106524801",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106526825",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106526912",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "General Updates — Confirmation of payment of Interest to the Bondholders",
+    "doc_id": "106536867",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Appointment — Appointment of Mr. Ramesh Iyer as Independent of the company w.e.f. February 17, 2026.",
+    "doc_id": "106538339",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Cessation — Cessation of Mr Ashok Gulati as Independent Director of the company w.e.f. March 05, 2026.",
+    "doc_id": "106538350",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Appointment — Appointment of Mr Anup Kumar Saha as Whole-time Director (Executive Director) of the company w.e.f. March 06, 2026.",
+    "doc_id": "106551766",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — Confirmation of payment of Interest to the Bondholders",
+    "doc_id": "106562345",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106563230",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Disclosure of material issue — Kotak Mahindra Bank Limited has informed regarding Sale of stake in Infina Finance Private Limited, an associate company",
+    "doc_id": "106563231",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — Update on Kotak Mahindra Investments Limited",
+    "doc_id": "106566237",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — Update - Completion of sale of stake in Infina Finance Private Limited",
+    "doc_id": "106566244",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "News Verification — The Exchange has sought clarification from Kotak Mahindra Bank Limited with respect to recent news item captioned Kotak Mahindra Bank faces alleged Rs 160-crore FD fraud linked to Panchkula Municipal Corp. The response from the Company is awaited.",
+    "doc_id": "106570759",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106572323",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "News Verification — The Exchange has sought clarification from Kotak Mahindra Bank Limited with respect to recent news item captioned Kotak Mahindra Bank faces alleged Rs 160-crore FD fraud linked to Panchkula Municipal Corp. The response from the Company is attached.",
+    "doc_id": "106573674",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106574824",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106579691",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "General Updates — ESG Rating from NSE Sustainability Ratings & Analytics Limited for FY 2024-25",
+    "doc_id": "106600399",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106601130",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106602926",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Outcome of Board Meeting — Kotak Mahindra Bank Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106607316",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Press Release — a press release dated May 02, 2026, titled \"Media Release on the Consolidated and Standalone Audited Financial Results of the Bank for the Financial Year ended March 31, 2026\".",
+    "doc_id": "106607324",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "General Updates — Investor Presentation for the Earnings Conference Call on the Consolidated and Standalone Audited Financial Results of the Bank for the Financial Year ended March 31, 2026",
+    "doc_id": "106607325",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106622678",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "General Updates — Acquisition by way of direct assignment of loan portfolio and non-treasury investments from Kotak Mahindra Investments Limited",
+    "doc_id": "106649417",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106671001",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106678421",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Acquisition by the Bank of Deutsche Bank AG s Retail Banking, Private Banking and Wealth Management Business in India",
+    "doc_id": "106681661",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — Update on acquisition by the Bank, by way of direct assignment, of the loan portfolio from Kotak Mahindra Investments Limited",
+    "doc_id": "106684283",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106686737",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — Intimation of the date of the Forty-First Annual General Meeting of Kotak Mahindra Bank Limited.",
+    "doc_id": "106687543",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106692598",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106692658",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — Integrated Annual Report 2025-26 and Notice of Annual General Meeting.",
+    "doc_id": "106693806",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — Business Responsibility and Sustainability Report.",
+    "doc_id": "106693819",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Outcome of Board Meeting — Kotak Mahindra Bank Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106702445",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "General Updates — Investor Presentation for Earnings Conference Call on the Consolidated and Standalone Unaudited Financial Results of the Bank for the quarter ended June 30, 2026",
+    "doc_id": "106702454",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Press Release — a press release dated July 18, 2026, titled \"Media Release on the Consolidated and Standalone Unaudited Financial Results of the Bank for the quarter ended June 30, 2026\".",
+    "doc_id": "106702461",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Press Release (Revised) — Revised Media Release on the Consolidated and Standalone Unaudited Financial Results of the Bank for the quarter ended June 30, 2026",
+    "doc_id": "106702562",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Outcome of Board Meeting — Kotak Mahindra Bank Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106702746",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — Chairman Speech at the Forty-First Annual General Meeting of Kotak Mahindra Bank Limited",
+    "doc_id": "106720717",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — establishment of Euro Medium Term Note Programme.",
+    "doc_id": "106745794",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106748871",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — ESG rating",
+    "doc_id": "106750946",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106753466",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — General Updates.",
+    "doc_id": "106754778",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — General Updates.",
+    "doc_id": "106754860",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — Change in Senior Management Personnel",
+    "doc_id": "106778069",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106778093",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — Intimation of Scheme of Amalgamation of Kotak Mahindra Investments Limited with Kotak Alternate Asset Managers Limited, both, wholly-owned subsidiaries of the Bank",
+    "doc_id": "106794905",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Update on Appointment of New Managing Director & CEO of the Bank",
+    "doc_id": "106804172",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Updates — intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106807054",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Outcome of Board Meeting — Kotak Mahindra Bank Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106827433",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Press Release — a press release dated October 24, 2026, titled \"Press Release on the Consolidated and Standalone Unaudited Financial Results of the Kotak Mahindra Bank Limited for the quarter and half-year ended September 30, 2026\".",
+    "doc_id": "106827442",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106827557",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Appointment — Appointment of Ms Anu Aggarwal as Other of the company w.e.f. October 24, 2026.",
+    "doc_id": "106827569",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106828152",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Update on acquisition of Deutsche Bank AG s Retail Banking, Private Banking and Wealth Management Business in India",
+    "doc_id": "106842882",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106856756",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — Intimation regarding change in address of the Corporate Office of the Registrar and Transfer Agent of the Bank",
+    "doc_id": "106874557",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — confirmation of payment of Interest to the Bondholders.",
+    "doc_id": "106875485",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "General Updates — Change in Senior Management Personnel",
+    "doc_id": "106876998",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106878952",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — Update on acquisition by the Bank, of the non-treasury investments from Kotak Mahindra Investments Limited",
+    "doc_id": "106884097",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Updates — 'Media Statement'.",
+    "doc_id": "106886684",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Kotak Mahindra Bank is a private sector bank that also owns, at 100%, subsidiaries in car finance, stock broking, investment banking, life insurance, mutual funds and alternate assets. In Q2FY27 the bank itself earned ₹4,212 crore of the ₹5,645 crore consolidated profit after tax; Kotak Securities earned ₹348 crore, Kotak AMC ₹287 crore, Kotak Mahindra Prime ₹251 crore and Kotak Life ₹198 crore. The bank's advances at 30 September 2026 were 39% retail, 49% institutional (corporate and SME) and 12% independent product businesses (commercial vehicle, construction equipment and tractor finance). It has 51 million bank customers, deposits of ₹6.5 lakh crore and 2,327 bank branches.",
+  "new": [
+   {
+    "name": "FCNR(B) deposits under the RBI swap facility, and loans against them from international branches",
+    "kind": "product",
+    "what": "In the September 2026 quarter the bank raised about ₹55,344 crore (US$5.78 billion) of foreign-currency non-resident deposits under an RBI swap facility. Its international branches lent about ₹16,110 crore against those deposits and raised about ₹15,800 crore of borrowings. This one item accounts for most of the jump in reported growth: deposits rose 23% year on year, but about 12.7% without the FCNR(B) money (my arithmetic from the stated figures).",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Quarter ended 30 September 2026; the loan table shows no advances against FCNR(B) at 30 June 2026 or 30 September 2025.",
+    "numbers": {
+     "revenue_cr": 158,
+     "revenue_period": "Q2FY27 (processing fees on advances against FCNR(B) deposits only)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹158 crore is processing fees only; the documents do not give the interest earned or paid on this book. Balance-sheet size is ₹55,344 crore of deposits (US$5.78 billion at the bank's 30 September 2026 rate) and ₹16,110 crore of advances (US$1.68 billion). These are balances, not sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The deposits are about 8.5% of total deposits (₹55,344 crore of ₹651,491 crore) and the loans about 2.8% of net advances (₹16,110 crore of ₹577,295 crore). The documents give no yield, tenor or statement on whether the facility recurs, so a three-year share of sales cannot be sized.",
+    "earnings_effect": "The quarter carried about ₹158 crore of processing fees, about ₹116 crore of fees and other costs on international-branch borrowings, and about ₹120 crore of standard-asset provisions shared between FCNR(B) advances and loans moved from KMIL. Net interest margin was 4.31% against 4.53% the previous quarter and the CASA ratio fell to 38.2% from 40.3%; the documents do not say how much of that is due to this book.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Deposits as of 30th Sep, 2026 include FCNR(B) deposits aggregating to ~ ₹ 55,344 cr, pursuant to RBI’s swap facility"
+     },
+     {
+      "doc": "P1",
+      "quote": "Net Advances include loans against FCNR(B) deposits ~ ₹ 16,110 cr by Bank’s international branches as of 30th Sep, 2026"
+     },
+     {
+      "doc": "P1",
+      "quote": "Borrowings include ~ ₹ 15,800 cr raised during the quarter in Bank’s international branches"
+     }
+    ],
+    "watch": "This looks like a one-time, facility-driven inflow: the documents do not say how long the deposits stay or what spread they earn, and the fees are unlikely to repeat."
+   },
+   {
+    "name": "Acquisition of Deutsche Bank's India retail banking, private banking and wealth management business",
+    "kind": "acquisition",
+    "what": "On 30 June 2026 the bank signed a business transfer agreement to buy Deutsche Bank AG's retail banking, private banking and wealth management business in India as a going concern on a slump sale basis. The Competition Commission of India approved it on 3 November 2026. Completion still depends on conditions in the agreement and remaining regulatory approvals.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Business transfer agreement executed on 30 June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The filing text supplied does not include the annexures, so the price and the size of the loans, deposits and client assets being acquired are not available here.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The supplied filings state no consideration, loan book, deposits or revenue for the acquired business, so it cannot be set against sales of ₹73,545 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F046",
+      "quote": "Acquisition by the Bank of Deutsche Bank AG s Retail Banking, Private Banking and Wealth Management Business in India"
+     },
+     {
+      "doc": "F076",
+      "quote": "the aforesaid acquisition, which shall be completed upon fulfilment of conditions specified in the BTA"
+     }
+    ],
+    "watch": "The deal is not complete, its size is not given in these documents, and it adds customers in businesses the bank already runs."
+   },
+   {
+    "name": "Solitaire programme for affluent and high-net-worth families",
+    "kind": "product",
+    "what": "Solitaire is a programme launched in May 2025 that the bank now reports together with Private Banking as its high-net-worth segment. Families covered rose from 66 thousand in March 2026 to 78.2 thousand in June and 90.8 thousand in September 2026. Their relationship value (advances, deposits, demat and investments across the group) rose from ₹10.8 lakh crore to ₹13.6 lakh crore over the same period.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched in May 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹13.6 lakh crore is relationship value for Private Banking and Solitaire combined, not revenue; the documents do not separate Solitaire or give its income.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only family counts and relationship value are given, combined with the long-established private bank. No revenue or fee figure is stated to size it against sales.",
+    "earnings_effect": "The presentation describes the segment as bringing fee revenues with low capital intensity; no profit figure is given.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "90.8K (78.2K) Families with Relationship Value^ of ₹ 13.6 lakh"
+     },
+     {
+      "doc": "P1",
+      "quote": "Solitaire Programme was launched in May’25"
+     },
+     {
+      "doc": "P1",
+      "quote": "• Fee revenues & low capital intensity"
+     }
+    ],
+    "watch": "Relationship value includes market-linked demat and investment holdings, and nothing shows how much new income Solitaire itself produces."
+   },
+   {
+    "name": "Kotak811 digital bank for mass-market customers",
+    "kind": "product",
+    "what": "Kotak811 is the bank's fully digital account for what it calls Core India. It is not described as newly launched, but it is growing much faster than the rest of the deposit base. Its savings balances grew 34% year on year and 11% in the quarter, and are now 13.3% of the bank's savings deposits, with about 321 thousand new funded accounts a month.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Not stated in the documents.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 34,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 34% is growth in Kotak811 savings balances, not revenue. On stated savings balances of ₹151,145 crore (fixed-rate ₹136,643 crore plus floating-rate ₹14,502 crore), 13.3% is roughly ₹20,100 crore; that figure is my arithmetic, not the bank's.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is 13.3% of savings deposits, up from 12.2% in March 2026, but the documents give no revenue for it. It is a source of low-cost funding more than a sales line.",
+    "earnings_effect": "The presentation says it brings lower acquisition and servicing costs and a stable, granular deposit base; no profit figure is given.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "• Kotak811 SA is 13.3% (12.7%) of Bank’s total SA"
+     },
+     {
+      "doc": "P1",
+      "quote": "o Growing at 34% YoY & 11% QoQ"
+     },
+     {
+      "doc": "P1",
+      "quote": "• Monthly customer acquisition run rate# of 321K (298K)"
+     }
+    ],
+    "watch": "The bank's overall CASA ratio still fell to 38.2%, so Kotak811 growth is not yet offsetting the shift to term deposits."
+   },
+   {
+    "name": "Infinity Hybrid Long Short Fund (SIF) at Kotak AMC",
+    "kind": "product",
+    "what": "Kotak's asset management company launched a long-short fund in the SIF category and reports it has reached ₹3,152 crore of assets. It is a new product type for the fund house, but small against its total book.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First reported in the Q2FY27 presentation (October 2026); launch date not stated.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹3,152 crore is assets under management, not revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹3,152 crore of AUM is about 0.5% of Kotak AMC's Q2FY27 average AUM of ₹635,421 crore, and the whole AMC earned ₹287 crore of profit in the quarter against group profit of ₹5,645 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "• Launched and scaled the Infinity Hybrid Long Short Fund (SIF) to"
+     },
+     {
+      "doc": "P1",
+      "quote": "₹ 3,152 crore AUM"
+     }
+    ],
+    "watch": "No fee rate or flow trend is given, and it is too small to affect group results."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-30",
+    "kind": "acquisition",
+    "with": "Deutsche Bank AG (India branch)",
+    "what": "Business transfer agreement to acquire Deutsche Bank's retail banking, private banking and wealth management business in India; CCI approval received on 3 November 2026, completion pending.",
+    "opens": "More retail and wealth customers in businesses the bank already runs; size not given in the supplied text.",
+    "value_cr": null,
+    "doc": "F046",
+    "quote": "Acquisition by the Bank of Deutsche Bank AG s Retail Banking, Private Banking and Wealth Management Business in India"
+   },
+   {
+    "date": "2026-06-30",
+    "kind": "mou",
+    "with": "Deutsche Investments India Private Limited",
+    "what": "Kotak AMC and Kotak Alternate Asset Managers signed non-binding term sheets with Deutsche Bank's Indian investment subsidiary, alongside the main acquisition.",
+    "opens": "Not clear from the supplied text, which is cut off before the purpose is described.",
+    "value_cr": null,
+    "doc": "F046",
+    "quote": "Limited (“KAAML”) (both being wholly owned subsidiaries of Kotak Bank) have entered into non-binding term"
+   },
+   {
+    "date": "2026-07-02",
+    "kind": "acquisition",
+    "with": "Kotak Mahindra Investments Limited (wholly-owned subsidiary)",
+    "what": "The subsidiary's loan portfolio was directly assigned to the bank with effect from 1 July 2026, after the subsidiary stopped sanctioning new loans from 1 April 2026.",
+    "opens": "Nothing new for the group: the loans move from a subsidiary to the bank's corporate book, so consolidated business is unchanged.",
+    "value_cr": 9587.62,
+    "doc": "F047",
+    "quote": "aggregating to an outstanding amount of Rs. 9,587.62 crore as on"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "acquisition",
+    "with": "Kotak Mahindra Investments Limited (wholly-owned subsidiary)",
+    "what": "The bank bought the subsidiary's non-treasury investments, completing the transfer of its business into the bank.",
+    "opens": "Nothing new for the group; an internal transfer.",
+    "value_cr": 252.74,
+    "doc": "F082",
+    "quote": "December 10, 2026, acquired the non-treasury investments of KMIL, for an amount of Rs. 252.74 crore"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "IIT (institution not further named)",
+    "what": "A knowledge partnership cited as part of the bank's offer to SME customers.",
+    "opens": "Support for the SME proposition; no financial terms given.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "through knowledge and capabilities enabled by the IIT partnership."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The RBI opened a swap facility for FCNR(B) deposits, which let the bank raise about ₹55,344 crore of foreign-currency deposits in one quarter.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Deposits as of 30th Sep, 2026 include FCNR(B) deposits aggregating to ~ ₹ 55,344 cr, pursuant to RBI’s swap facility"
+   },
+   {
+    "condition": "RBI directions on financial services undertaken by banks led the group to stop new lending in its subsidiary Kotak Mahindra Investments and move that business into the bank.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F029",
+    "quote": "The above decisions will facilitate compliance with the provisions of the RBI Directions by the Bank and"
+   },
+   {
+    "condition": "The bank's August 2026 presentation put credit growth at about 19%.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Credit growth ~19%"
+   },
+   {
+    "condition": "Bad loans across the banking system are at record lows, which supports low credit costs.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Banks’ NPAs at record-low levels ~1.8%"
+   },
+   {
+    "condition": "The bank flags possible pressure on the rupee from global events.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P2",
+    "quote": "o INR may face headwinds from global events"
+   }
+  ],
+  "summary": "Little at Kotak Mahindra Bank is new in the sense of a business it was not already in. The four call-transcript filings supplied (T1 to T4) are cover letters only, so this reading rests on the two presentations and the exchange filings. The largest new item is the ₹55,344 crore of FCNR(B) deposits raised under the RBI swap facility in the September 2026 quarter, with ₹16,110 crore lent against them from international branches. It lifted reported deposit growth to 23% (about 12.7% without it, by my arithmetic) and brought about ₹158 crore of processing fees, but the documents give no spread or duration and it looks facility-driven. The pending purchase of Deutsche Bank's India retail, private banking and wealth business has competition approval but no size or price in these documents, so its contribution cannot be estimated. Solitaire (launched May 2025) and Kotak811 are growing fast in families and savings balances, and the new long-short fund has ₹3,152 crore of assets, but none has a stated revenue figure and the fund is well under 2% of the group. The move of Kotak Mahindra Investments' ₹9,588 crore loan book into the bank is an internal transfer that inflates the bank's own loan growth without changing the group. Still unproven are whether the FCNR(B) money stays, what the Deutsche deal adds, and whether margin (4.31% against 4.53% a quarter earlier) and the CASA ratio (38.2%) stabilise; the bank also disclosed a cloud security incident on 13 December 2026 that briefly suspended services, with no data compromise or financial loss identified so far.",
+  "nothing_new_because": null
+ }
+}

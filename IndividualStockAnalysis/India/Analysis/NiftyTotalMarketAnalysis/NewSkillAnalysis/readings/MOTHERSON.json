@@ -1,0 +1,1744 @@
+{
+ "symbol": "MOTHERSON",
+ "stamp": "ec4098d84262a11bce131f85a5078990",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:35:22",
+ "usage": {
+  "input": 141232,
+  "output": 22884,
+  "seconds": 198
+ },
+ "cost_usd": 2.045216,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 139242.0,
+   "sales_prev_ttm_cr": 117368.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 38280.0,
+   "sales_growth_latest_quarter": 0.26868392271235875,
+   "opm_pct": 9.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 50
+  },
+  "left_out": [
+   "the letters of 52 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106859066",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106742919",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643628",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537102",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451167",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Samvardhana Motherson International Limited has informed the stock exchange regarding Financial Results for quarter and half year ended September 30, 2025.",
+    "doc_id": "106441624",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "General Updates — Samvardhana Motherson International Limited has informed the stock exchange regarding acquisition of Onega Solar Power Limited (Onega) through its wholly owned subsidiary, namely, Motherson New Energy Limited. Onega will be a SPV for Captive Solar Project.",
+    "doc_id": "106441629",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "General Updates — Samvardhana Motherson International Limited has informed the stock exchange regarding Investor Presentation, inter-alia, on the Financial Results for the quarter and half year ended September 30, 2025.",
+    "doc_id": "106441634",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — Samvardhana Motherson International Limited has informed the stock exchange regarding Press Release on the Financial Results for the quarter and half year ended September 30, 2025.",
+    "doc_id": "106441644",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Samvardhana Motherson International Limited has informed the stock exchange regarding Financial Results for quarter and half year ended September 30, 2025.",
+    "doc_id": "106441678",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the exchange an intimation under Regulation 30 of SEBI Listing Regulations.",
+    "doc_id": "106449647",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Updates — 'Intimation under Regulation 8(2) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106450024",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the exchange an intimation under Regulation 30 of SEBI Listing Regulations.",
+    "doc_id": "106452091",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the exchange an intimation under Regulation 30 of SEBI Listing Regulations.",
+    "doc_id": "106452533",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "General Updates — the completion of acquisition of Business and Assets of Rubbertec Group via its indirect subsidiary namely Motherson Elastomers Pty Ltd.",
+    "doc_id": "106460226",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — an acquisition of remaining 10% stake of Motherson Lumen Systems South Africa Pty Ltd.",
+    "doc_id": "106461252",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Press Release — a press release dated December 05, 2025, titled \"Motherson and Adani Ports & SEZ partner to develop a state-of-the-art RoRo terminal at Dighi Port\".",
+    "doc_id": "106461708",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — an update on acquisition of remaining 10% stake of Motherson Lumen Systems South Africa Pty Ltd.",
+    "doc_id": "106465458",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-14",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the exchange an intimation under Regulation 30 of SEBI Listing Regulations.",
+    "doc_id": "106467898",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Press Release — a press release dated December 22, 2025, titled \"Press Release \".",
+    "doc_id": "106473810",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — Samvardhana Motherson International Limited has informed the Stock Exchange regarding acquisition by Motherson Global Investments B.V., indirect wholly owned subsidiary of the Company, of the business including assets and certain real estate of Nexans autoelectric GmbH and Elektrokontact GmbH and shares in the foreign subsidiaries of Nexans autoelectric GmbH and Elektrokontact GmbH.",
+    "doc_id": "106473813",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange Investors Presentation with respect to acquisition disclosure dated December 22, 2025.",
+    "doc_id": "106473816",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — completion of acquisition of Onega Solar Private Limited through its wholly owned subsidiary namely Motherson New Energy Limited.",
+    "doc_id": "106476972",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulation, 2015.",
+    "doc_id": "106477451",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "General Updates — update on acquisition.",
+    "doc_id": "106477519",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Press Release — a press release dated January 05, 2026, titled \"Motherson secures Government incentives under the Electronic Component Manufacturing Scheme.\".",
+    "doc_id": "106487353",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106490854",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with exchange a disclosure regarding voluntarily dissolution of non-operative indirect subsidiary.",
+    "doc_id": "106501089",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106503989",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — Samvardhana Motherson International Limited has informed the Stock Exchange regarding update on acquisition.",
+    "doc_id": "106512923",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015.",
+    "doc_id": "106519505",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange regarding update on acquisition.",
+    "doc_id": "106523586",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Samvardhana Motherson International Limited has submitted with the Stock Exchange Financial Results for the third quarter and nine months ended December 31, 2025.",
+    "doc_id": "106527929",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — Samvardhana Motherson International Limited has submitted with the Stock Exchange Press Release on the Financial Results for the third quarter and nine months ended December 31, 2025.",
+    "doc_id": "106527937",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange Investor Presentation, inter-alia, on the Financial Results for the third quarter and nine months ended December 31, 2025.",
+    "doc_id": "106527939",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Updates — Samvardhana Motherson International Limited has submitted a Press Release with the Stock Exchange with respect to inauguration of new automotive lighting facility by its Joint Venture, namely, Marelli Motherson Automotive Lighting India Private Limited.",
+    "doc_id": "106542444",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — incorporation of indirect wholly owned subsidiary namely Motherson Energy Systems Bhend Limited.",
+    "doc_id": "106543965",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — incorporation of indirect wholly owned subsidiary namely Motherson Energy Systems Naarangwadi Limited.",
+    "doc_id": "106543966",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange about completion of formation of Joint Venture with Macauto Industrial Co. Ltd., Taiwan.",
+    "doc_id": "106546933",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange regarding update on acquisition.",
+    "doc_id": "106554741",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange regarding update on acquisition.",
+    "doc_id": "106555141",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange update on acquisition.",
+    "doc_id": "106559101",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange regarding update on acquisition.",
+    "doc_id": "106560157",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Updates — 'Samvardhana Motherson International Limited has informed the exchange regarding Listing of Commercial Paper'.",
+    "doc_id": "106560649",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange regarding approval to execute a Joint Venture Agreement with Hellmann Worldwide Logistics (MESA) Holding Limited.",
+    "doc_id": "106561537",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with Stock Exchange disclosure regarding voluntarily dissolution of non-operative indirect wholly owned subsidiary.",
+    "doc_id": "106562623",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange about communication sent to shareholders.",
+    "doc_id": "106562672",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange an update on acquisition.",
+    "doc_id": "106564251",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange an update on acquisition.",
+    "doc_id": "106564268",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Press Release — Samvardhana Motherson International Limited has submitted a Press Release with the Stock Exchange regarding execution of Joint Venture Agreement with Hellmann Worldwide Logistics (MESA) Holding Limited.",
+    "doc_id": "106567257",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange regarding disclosure under regulation 30 of SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015",
+    "doc_id": "106582195",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Updates — 'Certificate in terms of Regulation 74(5) of SEBI (Depositories and Participants) Regulations, 2018'.",
+    "doc_id": "106585624",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-04-12",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange regarding voluntary dissolution of indirect wholly owned subsidiary.",
+    "doc_id": "106587627",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Press Release — Samvardhana Motherson International Limited has submitted with the Stock Exchanges regarding disclosure under regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106588249",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange regarding voluntary dissolution of Foreign Indirect subsidiary.",
+    "doc_id": "106589506",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange regarding merger of Foreign indirect subsidiary.",
+    "doc_id": "106590689",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange a disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015.",
+    "doc_id": "106590701",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange a disclosure on voluntary dissolution of foreign indirect subsidiary.",
+    "doc_id": "106591597",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange regarding merger of Foreign indirect subsidiary.",
+    "doc_id": "106595924",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange regarding acquisition of remaining 51% stake in Nissin Advanced Coating Indo Co. Private Limited.",
+    "doc_id": "106601463",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange regarding acquisition, through its wholly owned subsidiary namely MSSL Global RSA Module Engineering Limited, of remaining 49% stake in Vacuform 2000 Proprietary Limited.",
+    "doc_id": "106601464",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange regarding completion of acquiring 51% equity stake in Nissin Advanced Coating Indo Co. Private Limited.",
+    "doc_id": "106606228",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange regarding incorporation of wholly owned subsidiary, namely, Motherson Digital Technologies Limited.",
+    "doc_id": "106606229",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange regarding Press Release issued by Abu Dhabi Investment Office.",
+    "doc_id": "106611959",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange disclosure under regulation 30 of SEBI(Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding creation of Corporate Guarantee in favour its wholly owned subsidiary.",
+    "doc_id": "106615477",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Audited standalone and consolidated financial results for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106631306",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — Investor Presentation on the audited financial results for financial year ended March 31, 2026.",
+    "doc_id": "106631307",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — Press Release on the audited financial results for financial year ended March 31, 2026.",
+    "doc_id": "106631322",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — In-principle approval by the Board for issuance of Fund Raising (NCDs).",
+    "doc_id": "106631324",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Appointment of Statutory Auditor subject to shareholders approval.",
+    "doc_id": "106631329",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Appointment of Cost and Internal Auditors for FY 2026-27.",
+    "doc_id": "106631337",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange regarding Merger of indirect wholly owned subsidiary with its holding company.",
+    "doc_id": "106636879",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Press Release — Samvardhana Motherson International Limited has submitted a Press Release with the Stock Exchange titled Motherson has commissioned its first captive solar project in Uttar Pradesh, India, marking a step forward in industrial decarbonization.",
+    "doc_id": "106657381",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange a disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106658495",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange regarding communication sent to shareholders.",
+    "doc_id": "106662336",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange regarding acquisition by SMR Automotive (Langfang) Co., Ltd., an indirect wholly-owned subsidiary of the Company, of controlling stake in Shenzhen Autocruis Technology Co., Ltd.",
+    "doc_id": "106665309",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Updates — 'Listing of Commercial Paper.'.",
+    "doc_id": "106665518",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — Allotment of shares by Onega Solar Pvt Ltd., a step down subsidiary of the Company. Onega Solar is a SPV for development of Group Captive Solar Project.",
+    "doc_id": "106677803",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange an update on acquisition.",
+    "doc_id": "106679743",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — disclosure under regulation 30 of SEBI (Listing Obligations & Disclosure Requirements), Regulations, 2015, update on initial disclosure dated April 27, 2026.",
+    "doc_id": "106681978",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — disclosure under regulation 30 of SEBI (Listing Obligations & Disclosure Requirements), Regulations, 2015, update on initial disclosure dated April 29, 2025.",
+    "doc_id": "106682040",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — disclosure under regulation 30 of SEBI (Listing Obligations & Disclosure Requirements), Regulations, 2015, update on initial disclosure dated December 22, 2025.",
+    "doc_id": "106682047",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — Samvardhana Motherson International Limited has informed the Stock Exchange regarding voluntary dissolution of foreign wholly owned subsidiary.",
+    "doc_id": "106684576",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — the completion of acquisition of Autoelectric Group by Motherson Global Investments B.V., an indirect wholly owned subsidiary, on July 3, 2026.",
+    "doc_id": "106686308",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — Samvardhana Motherson International Limited has informed the Stock Exchange on Corporate Guarantee to indirect wholly owned subsidiary.",
+    "doc_id": "106692621",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — 'Certificate in terms of Regulation 74(5) of SEBI (Depositories and Participants) Regulations, 2018'.",
+    "doc_id": "106692631",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — Samvardhana Motherson International Limited has informed the Stock Exchange regarding Listing of Commercial Paper.",
+    "doc_id": "106694118",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange for updates on acquisition by indirect wholly owned subsidiary of the Company.",
+    "doc_id": "106697640",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange regarding update on acquisition made by indirect wholly owned subsidiary.",
+    "doc_id": "106702194",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange regarding final closing of the acquisition through indirect wholly owned subsidiary.",
+    "doc_id": "106706088",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange a disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106707025",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange regarding issuance of Corporate Guarantee for credit facility availed by indirect wholly owned subsidiary.",
+    "doc_id": "106708536",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange a disclosure under Regulation 30 of SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106717534",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — Samvardhana Motherson International Limited has informed the Stock Exchange regarding completion of acquisition through indirect wholly owned subsidiary.",
+    "doc_id": "106722906",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange a disclosure on incorporation of indirect wholly owned subsidiary, namely, Samvardhana Motherson Adsys Tech Holland Holding B.V.",
+    "doc_id": "106726385",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Samvardhana Motherson International Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106728113",
+    "opened": false
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Press Release on Financial Results \".",
+    "doc_id": "106728125",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted Investor Presentation on the unaudited financial results for the quarter ended June 30, 2026",
+    "doc_id": "106728132",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — Samvardhana Motherson International Limited has informed the Stock Exchange regarding submission of Corporate Presentation.",
+    "doc_id": "106729130",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — Samvardhana Motherson International Limited has informed the Stock Exchange regarding incorporation of Indirect Wholly Owned Subsidiary, namely, Motherson Aerospace Group Holdings Company B.V.",
+    "doc_id": "106729273",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted a disclosure under Regulation 30 of SEBI (Listing Regulations & Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106735286",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — disclosure under regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015.",
+    "doc_id": "106743973",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange regarding update on acquisition of Shenzhen Autocruis Technology Co., Ltd.",
+    "doc_id": "106747289",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange status update on scheme undertaken by Motherson Technology Services Limited (MTSL), a subsidiary of the Company, for capital reduction of MTSL.",
+    "doc_id": "106748213",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106750363",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106751498",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — record date of Compulsorily Convertible Debenture.",
+    "doc_id": "106757451",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production at the New Manufacturing Facility of a subsidiary of Samvardhana Motherson International Limited.",
+    "doc_id": "106757551",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — Samvardhana Motherson International Limited has informed the Stock Exchange regarding issuance of Corporate Guarantee for its subsidiary.",
+    "doc_id": "106766819",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-09-13",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange a disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106779836",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange a disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106781890",
+    "opened": true
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "General Updates — Samvardhana Motherson International Limited has informed the Stock Exchange about disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106785306",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — Samvardhana Motherson International Limited has informed the Stock Exchange a disclosure on approval to purchase by Samvardhana Motherson Adsys Tech Limited, a wholly owned subsidiary of the Company, of 50.1% equity stake in Rotary Connectors Private Limited.",
+    "doc_id": "106785790",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — Samvardhana Motherson International Limited has informed the Stock Exchange about communication sent to the Compulsorily Convertible Debenture Holders.",
+    "doc_id": "106786696",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange disclosure on incorporation of MH Supply Chain Limited, USA, an indirect subsidiary.",
+    "doc_id": "106788808",
+    "opened": true
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — Samvardhana Motherson International Limited Has Submitted With Stock Exchange A Disclosure Under Regulation 30 Of SEBI (Listing Regulation & Disclosure Requirements) Regulations, 2015 Regarding Closing Of Joint Venture.",
+    "doc_id": "106791930",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Updates — Samvardhana Motherson International Limited Has Informed The Stock Exchange Regarding Listing Of Commercial Paper.",
+    "doc_id": "106795226",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange a disclosure on payment of interest to Compulsorily Convertible Debenture Holders.",
+    "doc_id": "106803550",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — Samvardhana Motherson International Limited has informed the Stock Exchange regarding listing of Commercial Paper.",
+    "doc_id": "106803822",
+    "opened": true
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Updates — Samvardhana Motherson International Limited has submitted the certificate for the quarter ended September 30, 2026, issued by KFin Technologies Limited, the Registrar and Share Transfer Agent of the Company, confirming compliance with the Regulation 74(5) of the SEBI (Depositories and Participants) Regulations, 2018.",
+    "doc_id": "106810874",
+    "opened": true
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Conversion — Samvardhana Motherson International Limited has informed the Stock Exchange for the partial conversion of Compulsorily Convertible Debentures and thereupon allotment of Equity shares.",
+    "doc_id": "106811590",
+    "opened": false
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — Samvardhana Motherson International Limited has informed the Stock Exchange a disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106817596",
+    "opened": true
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange a disclosure on voluntary dissolution of indirect subsidiary of the Company.",
+    "doc_id": "106820704",
+    "opened": true
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — Samvardhana Motherson International Limited has paid remaining interest and fractional entitlements to the CCD holders who opted for conversion of CCDs into equity shares.",
+    "doc_id": "106820705",
+    "opened": true
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Scheme of Arrangement — Scheme of Arrangement.",
+    "doc_id": "106829111",
+    "opened": true
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Updates — Samvardhana Motherson International Limited has voluntarily submitted a disclosure on receipt of rescission notice on penalty, initially disclosed on October 14, 2026.",
+    "doc_id": "106830971",
+    "opened": true
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "General Updates — disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106830972",
+    "opened": true
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — Samvardhana Motherson International Limited has agreed to issue corporate guarantee for Term Facility to be availed by wholly owned subsidiary, namely, Motherson Global Investments B.V.",
+    "doc_id": "106835032",
+    "opened": true
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015.",
+    "doc_id": "106837895",
+    "opened": true
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — Samvardhana Motherson International Limited has informed the Stock Exchange regarding a press release dated November 02, 2026, titled \"Motherson and NTU Singapore Partner to Advance Magnetic Curing Technology for Manufacturing\" issued by MSSL (S) Pte Ltd, a Singapore based subsidiary.",
+    "doc_id": "106839978",
+    "opened": true
+   },
+   {
+    "id": "F126",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Samvardhana Motherson International Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847068",
+    "opened": false
+   },
+   {
+    "id": "F127",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Press Release on Financial Statement\".",
+    "doc_id": "106847076",
+    "opened": true
+   },
+   {
+    "id": "F128",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — Investor Presentation on the unaudited financial results for the second quarter and half year ended September 30, 2026.",
+    "doc_id": "106847080",
+    "opened": true
+   },
+   {
+    "id": "F129",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — General Updates for setting up of a new manufacturing facility in Paraguay, South America, through the acquisition of 100% stake in Golden Bridge Sociedad Anónima, a special purpose vehicle.",
+    "doc_id": "106847099",
+    "opened": true
+   },
+   {
+    "id": "F130",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — Samvardhana Motherson International Limited has submitted with the Stock Exchange a disclosure on Corporate Presentation.",
+    "doc_id": "106848588",
+    "opened": false
+   },
+   {
+    "id": "F131",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "General Updates — Samvardhana Motherson International Limited informed the Stock Exchange regarding voluntary dissolution of MSSL Korea WH Limited, an indirect wholly owned subsidiary.",
+    "doc_id": "106865382",
+    "opened": true
+   },
+   {
+    "id": "F132",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Updates — Samvardhana Motherson International Limited has informed the Stock Exchange regarding postponement of Board meeting scheduled on November 26, 2026.",
+    "doc_id": "106871565",
+    "opened": true
+   },
+   {
+    "id": "F133",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — Samvardhana Motherson International Limited has informed the Stock Exchange regarding dissolution of amalgamating companies.",
+    "doc_id": "106873099",
+    "opened": true
+   },
+   {
+    "id": "F134",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — 'RTA Correspondence Address Change'.",
+    "doc_id": "106874110",
+    "opened": true
+   },
+   {
+    "id": "F135",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Samvardhana Motherson International Limited has informed the Stock Exchange about dissolution of indirect wholly owned subsidiary.",
+    "doc_id": "106876031",
+    "opened": true
+   },
+   {
+    "id": "F136",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — dissolution of wholly owned subsidiary.",
+    "doc_id": "106884084",
+    "opened": true
+   },
+   {
+    "id": "F137",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — update on acquisition made by indirect wholly owned subsidiary.",
+    "doc_id": "106884782",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Samvardhana Motherson is a global auto-component supplier making wiring harnesses, modules and polymer parts (bumpers, dashboards, door panels), vision systems (mirrors and cameras) and integrated assemblies for carmakers and commercial-vehicle makers. A fifth group, 'emerging businesses', holds lighting and electronics (including consumer electronics), precision metals, aerospace, health and medical, logistics and the new vehicle systems vertical. Sales of the last four quarters were ₹139,242 crore; the transcripts do not give each segment's share of sales. Management said at FY26 year-end that non-automotive work was about 3% of booked business and EV programmes about 22%, with EVs about 11% of revenue.",
+  "new": [
+   {
+    "name": "Consumer electronics (glass components, GF1–GF3 plants, joint venture with BIEL)",
+    "kind": "business_line",
+    "what": "Motherson makes glass parts for consumer electronics in a joint venture with technology partner BIEL, which holds 10% and may go up to 49%. Two small plants (GF1, GF2) reached a run rate of 14–16 million units a year in Q4 FY26, and the third plant (GF3), with 40 million units a year at full scale, is in trial production. In the latest call commercial production at GF3 is scheduled for Q4 FY27, a slip from the Q3 FY27 stated earlier, and total planned capex has risen from ₹2,600 crore to about ₹7,500 crore to add capacity and backward integration. It is the largest plant in the group and serves a customer class the company did not have five years ago.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Management says it had zero consumer electronics business five years ago; the second plant became operational in Q3 FY26 and GF3 is due to start commercial production in Q4 FY27.",
+    "numbers": {
+     "revenue_cr": 1300,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 1.0,
+     "growth_pct": 650,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 7500,
+     "target": "Full capacity at GF3 'by next year'; management declines to guide on revenue or margin and says the business must show a path to 40% ROCE.",
+     "market": null
+    },
+    "numbers_note": "The ₹1,300 crore FY26 revenue and 8% EBITDA margin were stated by an analyst on the Q1 FY27 call and not corrected by management; the company does not report this business separately. Share of sales is my arithmetic against FY26 revenue of just over ₹1.25 lakh crore. Growth of 650% is the stated 7.5x rise in FY26. About one-third of the ₹7,500 crore capex had been spent by August 2026. A combined order book of US$3 billion for consumer electronics and aerospace was stated in November 2025, with no split.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Unit capacity rises from about 16 million to about 56 million a year, against FY26 revenue of about ₹1,300 crore, with added backward integration. An analyst inferred about US$1.4 billion of consumer electronics orders for FY28 (about ₹11,800 crore at 84.55, roughly 8% of trailing sales of ₹139,242 crore); management replied only that it hoped to do more and that it depends on customer pull.",
+    "earnings_effect": "The business turned EBITDA-positive in FY26. Management says it has 'very attractive margins' and will be accretive to the group, but heavy capex is weighing on group ROCE (16.1% in FY26 against 17.2%) until GF3 ramps.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have also commenced trial production at our GF3 plant, with commercial production scheduled in fourth quarter of the current financial year."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think total is around INR7,500 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "Our consumer electronics business scaled up significantly during the year with revenues increasing approximately 7.5x year-on-year."
+     }
+    ],
+    "watch": "GF3's capacity is committed to a single unnamed customer on one-year order cycles, the start has already slipped a quarter, and revenue per unit and margins at scale are undisclosed."
+   },
+   {
+    "name": "Autoelectric (Nexans wiring harness business) – passenger-vehicle harnesses outside India",
+    "kind": "acquisition",
+    "what": "Motherson completed the purchase of Nexans' Autoelectric wiring harness business on 3 July 2026 and consolidated it for the full September quarter. It gives the company a sizeable passenger-vehicle harness business outside India for the first time, supplying BMW (the largest customer), Daimler, Porsche and Audi, plus design engineering teams. About one-third of the wiring harness division's 68% growth in the quarter came from it.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Agreement approved 22 December 2025; completed 3 July 2026; consolidated from Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Autoelectric and Yutaka Giken together: 'around annual revenue of around $2 billion or thereabout' in the first full year.",
+     "market": null
+    },
+    "numbers_note": "No separate revenue is given for Autoelectric. The combined US$2 billion with Yutaka Giken is about ₹16,900 crore at ₹84.55 per US$, the rate the company uses for Vision 2030 reporting.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The two acquisitions together are about US$2 billion a year, and Yutaka was earlier described as 1.2 billion, leaving roughly US$0.8 billion (about ₹6,800 crore) for Autoelectric. That is close to 5% of trailing sales of ₹139,242 crore, so it sits at the top of this band.",
+    "earnings_effect": "Its margin is currently below the group's, and the 20 basis point fall in Q2 FY27 EBITDA margin to 8.8% was attributed mainly to the newly acquired businesses. Management expects improvement through purchasing synergies and integration.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Generally speaking, we didn't have a sizable presence in passenger vehicle wiring harness business outside India, and this particular acquisition is going to give us this opportunity to further penetrate this particular market outside India."
+     },
+     {
+      "doc": "T1",
+      "quote": "Broadly speaking, out of the total growth, we can roughly assume one-third came from acquisition and balance came from other reasons."
+     },
+     {
+      "doc": "T1",
+      "quote": "EBITDA margin stood at 8.8% compared with 9% in Q2 FY 2026, representing a small contraction of approximately 20 basis points, but this was primarily attributable to the integration of the newly acquired businesses, which I mentioned before."
+     }
+    ],
+    "watch": "The business depends on German premium carmakers at a time when European volumes are contracting, and the margin turnaround is not yet shown."
+   },
+   {
+    "name": "Yutaka Giken – new 'Vehicle Systems' vertical (exhaust systems, brake discs)",
+    "kind": "acquisition",
+    "what": "Motherson closed the purchase of 81% of Yutaka Giken, a Honda-linked Japanese supplier, on 22 July 2026; Honda keeps 19%. It brings products the group did not make (exhaust systems, and brake discs for two-wheelers) and plants in India, ASEAN, the Americas and China. It sits in a new vertical called Vehicle Systems within emerging businesses and was consolidated for two months of the September quarter.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Announced 29 August 2025; final closing 22 July 2026; consolidated for two months of Q2 FY27.",
+    "numbers": {
+     "revenue_cr": 10146,
+     "revenue_period": "annual, as stated in November 2025 before closing",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Autoelectric and Yutaka Giken together: 'around annual revenue of around $2 billion or thereabout' in the first full year.",
+     "market": "Management cites the Indonesian two-wheeler market at 5.5 million vehicles."
+    },
+    "numbers_note": "The then-CFO said 'the revenue is 1.2 billion' without naming the currency; I have read it as US dollars and converted at ₹84.55 per US$. The purchase price is not in the documents provided.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Stated revenue of about 1.2 billion (about ₹10,100 crore if US dollars) is about 7% of trailing sales of ₹139,242 crore. Management says the two acquisitions together should give about US$2 billion in the first full year.",
+    "earnings_effect": "Margin is currently below group level. Management says synergies will take longer here than at Autoelectric because the products are completely new to the group.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "I mean, if it helps, Jyoti, I think the revenue is 1.2 billion."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yutaka Giken got consolidated for two months in this quarter, and Autoelectric got consolidated for the entire quarter, for all the three months."
+     },
+     {
+      "doc": "T1",
+      "quote": "Two-wheeler market is a big market for Yutaka."
+     }
+    ],
+    "watch": "Exhaust systems are tied to combustion engines and the business has been largely a Honda supplier, so growth depends on winning other customers."
+   },
+   {
+    "name": "Aerospace",
+    "kind": "business_line",
+    "what": "Motherson supplies metallic parts, sub-assemblies and wire harnesses to aircraft makers, became a Tier 1 supplier to Airbus in 2025, and has added business jets and rotary-wing programmes. Revenue grew 40% in FY26 and more than 20% year-on-year in both quarters of FY27 so far. Two new Indian plants are being added, new aerospace holding companies were set up in the Netherlands, and 50.1% of Rotary Connectors was agreed in September 2026 to add defence capability.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Management says it began seeding aerospace in 2017; revenue has grown nearly 10x over the three years to FY26.",
+    "numbers": {
+     "revenue_cr": 2400,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 1.9,
+     "growth_pct": 40,
+     "order_book_cr": 13528,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Asked about US$1 billion of revenue by Vision 2030: 'if it is just $1 billion, we will be short of where we want it to be. I hope it is in multiples of that.'",
+     "market": null
+    },
+    "numbers_note": "The ₹2,400 crore FY26 revenue is an analyst's figure, not corrected by management. Share of sales is my arithmetic against FY26 revenue of just over ₹1.25 lakh crore. The order book is US$1.6 billion converted at ₹84.55 per US$; it runs over about 5 to 8 years and had grown a further 17% or more by August 2026.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹2,400 crore growing at 20–40% a year for three years gives roughly ₹4,100–6,600 crore, or 3–5% of trailing sales of ₹139,242 crore. The US$1 billion aspiration (about ₹8,500 crore) is for 2030 and needs acquisitions and new plants.",
+    "earnings_effect": "Management cited aerospace as one driver of the 200 basis point EBITDA margin improvement in Q4 FY26. No separate margin is disclosed.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our aerospace business registered growth of more than 20% year-on-year during the quarter."
+     },
+     {
+      "doc": "T3",
+      "quote": "So that is some number that we have already disclosed, 1.6 Billion is the order book."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think if it is just $1 billion, we will be short of where we want it to be."
+     }
+    ],
+    "watch": "Existing plants are running at high capacity, so further growth depends on greenfields and acquisitions that take time to deliver."
+   },
+   {
+    "name": "Atsumitec – precision metals and machining",
+    "kind": "acquisition",
+    "what": "Atsumitec, a Honda-linked Japanese precision-parts maker, was consolidated for the first time in FY26 inside emerging businesses. It was the main reason an analyst saw the precision metals and modules sub-segment grow 2.7x. Management now calls machining a core focus that also serves aerospace.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "First consolidated in Q1 FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue for Atsumitec. In November 2025 the then-CFO indicated it added a few percentage points to the 8.5% revenue growth of that quarter, but his figures were not precise.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order book or target is stated for Atsumitec alone. The only indication is that it added a few points of group revenue growth in Q2 FY26.",
+    "earnings_effect": "It was described as a relatively lower-margin business when first consolidated, with some improvement since.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We have also consolidated Atsumitec first time, and that is also getting reflected in emerging businesses."
+     },
+     {
+      "doc": "T3",
+      "quote": "You've also seen the growth happen meaningfully there because of Atsumitec acquisition will reflect over there."
+     }
+    ],
+    "watch": "Its size and profitability are not disclosed, so its contribution cannot be tracked."
+   },
+   {
+    "name": "Shenzhen Autocruis – digital vision and driver-monitoring systems",
+    "kind": "acquisition",
+    "what": "Motherson's mirror business completed the purchase of 64.76% of Autocruis, a Chinese maker of camera monitoring systems, full digital mirrors, surround-view and driver monitoring systems, on 11 December 2026. It gives the vision systems division camera-based products to sell in China and to bring to India as driver-monitoring rules develop.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Announced 17 June 2026; completed 11 December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 192,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹192 crore is the investment of CNY 153.3 million (about US$22.6 million) converted at ₹85 per US$, as the filing gives no rupee rate. It is the price paid, not revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The stake cost about US$22.6 million against trailing sales of ₹139,242 crore, and no revenue is stated. Management itself calls Autocruis a startup.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F137",
+      "quote": "Upon completion of conditions precedent, SMR Langfang has now completed aforesaid acquisition of Autocruis on December 11, 2026."
+     },
+     {
+      "doc": "T2",
+      "quote": "This acquisition broadens Motherson's technology offering and competitiveness in interior and exterior digital vision systems and strengthen our position in next-generation mobility."
+     }
+    ],
+    "watch": "Indian carmakers are currently meeting driver-monitoring rules with cheaper workarounds, and the products still need homologation in India."
+   },
+   {
+    "name": "In-house electronics manufacturing (PCB assembly plant, Pune)",
+    "kind": "capacity",
+    "what": "Subsidiary Motherson Electro Components started a greenfield plant in Pune in August 2026 to make printed circuit board assemblies and electronic control units. It gives the lighting and vision systems businesses backward integration by bringing purchased electronics in-house.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Consent to operate received 25 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 94,
+     "target": "Initial capacity of approximately 1.5 million pieces a year, 'which will be ramped up further'.",
+     "market": null
+    },
+    "numbers_note": "INR 940 million is ₹94 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Investment so far is ₹94 crore and the output is largely for the group's own use, so it replaces purchases more than it adds external sales.",
+    "earnings_effect": "Described as backward integration, which management says should support margins; no figure is given.",
+    "evidence": [
+     {
+      "doc": "F103",
+      "quote": "The facility has commenced operations with an initial installed capacity of approximately 1.5 million pieces p.a. which will be ramped up further."
+     },
+     {
+      "doc": "F103",
+      "quote": "The total investment in the facility as of date is INR 940 million (approximately)."
+     },
+     {
+      "doc": "T1",
+      "quote": "During the quarter, one of our greenfield facilities, which will manufacture PCBs, became operational."
+     }
+    ],
+    "watch": "The plant is small and no external customers or revenue targets are stated."
+   },
+   {
+    "name": "Logistics joint venture with Hellmann (3PL to 4PL)",
+    "kind": "partnership",
+    "what": "Motherson signed a joint venture with Hellmann Worldwide Logistics in March 2026 to offer integrated third-party and fourth-party logistics to automotive and other customers globally, except Japan. The 51%-owned holding company was incorporated in Dubai in August 2026 and a US subsidiary in September 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Joint venture agreement executed 25 March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capital commitment or target for the joint venture.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "In logistics, our partnership with Hellmann represents another big strategic step allowing us to evolve from 3PL to 4PL capabilities and provide increasingly integrated solutions to customers."
+     },
+     {
+      "doc": "F101",
+      "quote": "In this regard, a new joint venture company, namely, MHSCL JVC Holding Limited has been incorporated on August 19, 2026."
+     }
+    ],
+    "watch": "Only the legal entities exist so far; no customers or revenue have been disclosed."
+   },
+   {
+    "name": "Health and medical devices",
+    "kind": "business_line",
+    "what": "Motherson is building a contract-manufacturing business for medical device brands, with its first and largest medical plant now running in Chennai and an acquisition, Irillic, that makes diagnostic devices. Management admits the business has been slower than planned; an analyst noted revenue had fallen and losses risen over three years.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Not dated in the documents; the Chennai plant was described as commissioned by August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order book or target is stated; management says only that the order book is 'growing gradually, organically'.",
+    "earnings_effect": "Loss-making according to an analyst's question; management said it hoped the negative trend would reverse in coming quarters.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Medical's first plant is already up and running in Chennai."
+     },
+     {
+      "doc": "T1",
+      "quote": "We've also done an acquisition of a company called Irillic, which is making full devices in the diagnostics place, which is doing well."
+     }
+    ],
+    "watch": "The business has shrunk while losing money and has no disclosed customers or order values."
+   },
+   {
+    "name": "Parts for semiconductor equipment makers, robotics and humanoids",
+    "kind": "customer_class",
+    "what": "Management says it already supplies parts to some semiconductor companies and has won small orders linked to robotics and humanoids, using its plastics, electronics, harness and precision machining skills. It also says joint ventures in this area are under discussion but unsigned.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "First discussed on the February 2026 and August 2026 calls.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management itself says revenue is 'very, very marginal' and the work is at concept phase; nothing in the documents sizes it.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The revenue is very, very marginal right now because these are all in concept phase, and nothing that we can, again, report that is hugely substantial."
+     },
+     {
+      "doc": "T2",
+      "quote": "I'm also really glad to tell you that we already have won small orders for actually supporting production."
+     }
+    ],
+    "watch": "This is talk plus small orders; there are no named customers, signed joint ventures or figures."
+   },
+   {
+    "name": "New manufacturing base in Paraguay",
+    "kind": "geography",
+    "what": "The board approved in November 2026 setting up a manufacturing facility in Paraguay by buying a special purpose company. The readable part of the filing does not say which product it will make.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Board approval on 5 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No investment, capacity or revenue figure is given in the part of the filing provided.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F129",
+      "quote": "setting up of a new manufacturing facility in Paraguay, South America, through the acquisition of 100% stake in Golden Bridge Sociedad Anónima, a special purpose vehicle"
+     }
+    ],
+    "watch": "Only a board approval exists so far."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "The whole capacity of the new GF3 consumer electronics plant (40 million units a year at full scale) is committed to the existing customer.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "But what we are doing and the capacities that we are setting up in this facility are already completely taken by the customer that we have."
+   },
+   {
+    "date": null,
+    "what": "Aerospace orders for metallic parts, sub-assemblies and wire harnesses on business jet and rotary-wing programmes, lifting the aerospace order book to US$1.6 billion at FY26 year-end.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "We also expanded our product portfolio across multiple platforms, securing orders for metallic parts, subassemblies and wire harness across business jets and rotary wing aircraft programs."
+   },
+   {
+    "date": null,
+    "what": "Small first orders for parts in robotics and humanoid-related production.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "I'm also really glad to tell you that we already have won small orders for actually supporting production."
+   }
+  ],
+  "order_book": {
+   "value_cr": 1000000,
+   "as_of": "30 September 2026. This is US$106 billion of lifetime 'booked business' across all programmes, not a one-year backlog; the rupee figure is management's own rounded conversion of 'INR10 lakh crores' given on the call.",
+   "doc": "T1",
+   "quote": "Our booked business has reached USD 106 billion and providing strong growth and reflecting the confidence our customers place on Motherson across businesses and geographies."
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-03",
+    "kind": "acquisition",
+    "with": "Nexans autoelectric GmbH and Elektrokontact GmbH (Autoelectric)",
+    "what": "Purchase of the Autoelectric wiring harness business, with subsidiaries in the US, Mexico, China, Tunisia, Ukraine, Romania, Slovakia, the Czech Republic and Switzerland.",
+    "opens": "Passenger-vehicle wiring harnesses outside India, with German premium carmakers as customers.",
+    "value_cr": null,
+    "doc": "F079",
+    "quote": "Post completion of the transaction, Autoelectric has become indirect wholly owned subsidiary of the Company."
+   },
+   {
+    "date": "2026-07-22",
+    "kind": "acquisition",
+    "with": "Yutaka Giken Co., Ltd. (seller: Honda Motor)",
+    "what": "Purchase of 81% of Yutaka Giken, with Honda keeping 19%.",
+    "opens": "A new Vehicle Systems vertical in exhaust systems and brake discs, including two-wheeler customers in India and ASEAN.",
+    "value_cr": null,
+    "doc": "F085",
+    "quote": "The resulting shareholding of YGCL is, a) 81% held by MGI BV and, b) 19% is held by Honda Motor."
+   },
+   {
+    "date": "2026-12-11",
+    "kind": "acquisition",
+    "with": "Shenzhen Autocruis Technology Co., Ltd.",
+    "what": "Subscription to new shares for a 64.76% stake; completed 11 December 2026. The value is about US$22.6 million converted at ₹85 per US$.",
+    "opens": "Camera monitoring systems, digital mirrors, surround-view and driver monitoring systems for the vision systems business.",
+    "value_cr": 192,
+    "doc": "F098",
+    "quote": "primary capital increase (subscription of fresh equity) of CNY 153.3 million (equivalent to approximately USD 22.6 million) for a 64.76% equity stake on a fully diluted basis."
+   },
+   {
+    "date": "2026-09-21",
+    "kind": "acquisition",
+    "with": "Rotary Connectors Private Limited",
+    "what": "Board approval to buy 50.1% from existing shareholders, with the promoters keeping 49.9%.",
+    "opens": "Broader aerospace and defence capabilities.",
+    "value_cr": null,
+    "doc": "F108",
+    "quote": "Post completion of the afore-mentioned transaction, SMAST will hold 50.1% of equity share capital of RCPL and thereupon, RCPL will become an indirect subsidiary of SAMIL."
+   },
+   {
+    "date": "2026-03-25",
+    "kind": "joint_venture",
+    "with": "Hellmann Worldwide Logistics (MESA) Holding Limited",
+    "what": "A 51:49 joint venture for integrated third-party and fourth-party logistics services globally, except Japan.",
+    "opens": "A move from 3PL to 4PL logistics services for automotive and other customers.",
+    "value_cr": null,
+    "doc": "F101",
+    "quote": "In this regard, a new joint venture company, namely, MHSCL JVC Holding Limited has been incorporated on August 19, 2026."
+   },
+   {
+    "date": "2025-12-05",
+    "kind": "partnership",
+    "with": "Adani Ports & SEZ",
+    "what": "Development of a dedicated roll-on roll-off terminal at Dighi Port, Maharashtra, for handling finished vehicles.",
+    "opens": "End-to-end finished-vehicle port logistics.",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "Motherson and Adani Ports & SEZ partner to develop a state-of-the-art RoRo terminal at Dighi Port"
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Egtronics Company Limited",
+    "what": "A joint venture to manufacture clean mobility electronics, mentioned on the February 2026 call.",
+    "opens": "Electronics for electrified vehicles.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "a joint venture with Egtronics Company Limited focused on manufacturing clean mobility electronics."
+   },
+   {
+    "date": "2026-02-27",
+    "kind": "joint_venture",
+    "with": "Macauto Industrial Co. Ltd., Taiwan",
+    "what": "Formation of a joint venture was completed; the readable filing does not describe the products.",
+    "opens": "Not stated in the documents provided.",
+    "value_cr": null,
+    "doc": "F034",
+    "quote": "completion of formation of Joint Venture with Macauto Industrial Co. Ltd., Taiwan."
+   },
+   {
+    "date": "2026-11-02",
+    "kind": "technology_tie_up",
+    "with": "NTU Singapore",
+    "what": "A partnership through Singapore subsidiary MSSL (S) Pte Ltd to advance magnetic curing technology for manufacturing.",
+    "opens": "A new manufacturing process technology; no commercial detail is given.",
+    "value_cr": null,
+    "doc": "F125",
+    "quote": "Motherson and NTU Singapore Partner to Advance Magnetic Curing Technology for Manufacturing"
+   },
+   {
+    "date": "2025-12-03",
+    "kind": "acquisition",
+    "with": "Rubbertec Group",
+    "what": "Purchase of the business and assets of Rubbertec Group through Motherson Elastomers Pty Ltd.",
+    "opens": "Not described in the documents provided beyond the elastomers business.",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "the completion of acquisition of Business and Assets of Rubbertec Group via its indirect subsidiary namely Motherson Elastomers Pty Ltd."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Copper, aluminium and polymer prices have risen sharply and are passed on to customers only with a lag of roughly three to six months, with working capital also rising.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "On margins, we continue to face pressure from higher input costs, particularly copper, aluminium, and polymers."
+   },
+   {
+    "condition": "Global light vehicle production fell 2.3% in the half year, with China down 5.5%, North America down 3.8% and Europe slightly down, and European carmakers are still reshuffling their model plans.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Global light vehicle production has declined, led by declines in China, prompting several OEMs to revise their production and business outlooks globally."
+   },
+   {
+    "condition": "Commercial vehicle production is recovering strongly, especially in North America, which lifts the wiring harness business; management expects this to continue through the second half of FY27.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "North America and India recorded particularly strong growth of 43.6% and 18.9% respectively."
+   },
+   {
+    "condition": "Indian vehicle demand is growing strongly after the GST relaxation, with light vehicle production up 15%.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Second, as Vaaman and Mr. Sehgal mentioned, India continues with its bright phase of growth after GST relaxation, so that also contributed."
+   },
+   {
+    "condition": "India's driver drowsiness monitoring rule (AIS-184) and similar safety rules should raise demand for camera-based vision systems, but carmakers are for now using cheaper non-camera workarounds and enforcement is uneven.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "You are right, there are workarounds being managed by the OEMs as of now, not to use expensive technologies."
+   }
+  ],
+  "summary": "Motherson is still overwhelmingly an auto-component company, but several things are genuinely new. The largest in sales terms are two acquisitions closed in July 2026: Autoelectric, which takes it into passenger-vehicle wiring harnesses outside India, and Yutaka Giken, which adds exhaust systems and brake discs. Together management expects about US$2 billion a year, roughly 12% of trailing sales of ₹139,242 crore, though both currently earn below-group margins and pulled the September-quarter EBITDA margin down to 8.8%. The newest business in kind is consumer electronics glass, at about ₹1,300 crore of revenue in FY26 (about 1% of sales, an analyst's figure) with about ₹7,500 crore of planned capex. Its third plant lifts unit capacity roughly three and a half times and could take the business to perhaps 5–10% of sales, with margins management calls accretive. Aerospace is about ₹2,400 crore of revenue, growing over 20% a year with a US$1.6 billion order book, and could reach 2–5% of sales. Still unproven are the ramp of the GF3 plant (already a quarter late and tied to one customer), the margin turnaround at the acquired businesses, and the semiconductor, humanoid and medical activities, which management itself describes as marginal or slow.",
+  "nothing_new_because": null
+ }
+}

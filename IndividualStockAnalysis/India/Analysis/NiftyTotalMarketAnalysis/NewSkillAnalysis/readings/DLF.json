@@ -1,0 +1,831 @@
+{
+ "symbol": "DLF",
+ "stamp": "2126f605c8af1c18800a8bc2937b1b12",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:35:38",
+ "usage": {
+  "input": 96028,
+  "output": 21249,
+  "seconds": 190
+ },
+ "cost_usd": 1.618184,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6375.0,
+   "sales_prev_ttm_cr": 9017.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1261.0,
+   "sales_growth_latest_quarter": -0.2325015216068168,
+   "opm_pct": 1.8,
+   "industry": "Residential, Commercial Projects",
+   "broad_industry": "Realty",
+   "market_value_rank": 53
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106825290",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106731095",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106628278",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106511727",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-16",
+    "title": "Investor presentation",
+    "doc_id": "106820506",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-03",
+    "title": "Investor presentation",
+    "doc_id": "106722301",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI Listing Regulations'.",
+    "doc_id": "106470562",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106497585",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — Un-audited Financial Results (Standalone & Consolidated) for the quarter and nine months ended 31st December 2025",
+    "doc_id": "106505055",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — Un-audited Financial Results (Standalone & Consolidated) for the quarter and nine months ended 31st December 2025",
+    "doc_id": "106505061",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — DLF announces Financial Results for Q3FY26",
+    "doc_id": "106505154",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI Listing Regulations -Update on intimation submitted on 16th April 2025",
+    "doc_id": "106518399",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — Intimation received from DLF Home Developers Limited (DHDL), a wholly-owned material subsidiary company, regarding approval of Scheme of Amalgamation by the Hon'ble NCLT, Chandigarh Bench, pertaining to merger of two wholly-owned subsidiary companies with DHDL.",
+    "doc_id": "106534187",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Updates — Intimation regarding approval of Scheme of Amalgamation by the Hon'ble NCLT, Chandigarh Bench, pertaining to merger of eight subsidiary companies with Highvista Buildcon Private Limited, a subsidiary company.",
+    "doc_id": "106539145",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "News Verification — The Exchange has sought clarification from DLF Limited with respect to recent news item captioned No Water, No Power At DLF's Luxury Homes In Gurgaon, Supreme Court Orders CBI Probe. The response from the Company is awaited.",
+    "doc_id": "106549465",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Rumour Verification - Regulation 30(11) — Reply to Clarification Sought by the Stock Exchange(s)",
+    "doc_id": "106549687",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "News Verification — The Exchange has sought clarification from DLF Limited with respect to recent news item captioned No Water, No Power At DLF's Luxury Homes In Gurgaon, Supreme Court Orders CBI Probe. The response from the Company is attached.",
+    "doc_id": "106550227",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — Update on intimation(s) submitted on 16th April 2025 and 3rd February 2026",
+    "doc_id": "106574679",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Audited Financial Results (Standalone & Consolidated) for the Quarter and Financial Year ended 31st March 2026",
+    "doc_id": "106621069",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Audited Financial Results (Standalone & Consolidated) for the Quarter and Financial Year ended 31st March 2026",
+    "doc_id": "106621129",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — DLF announces Financial Results for Q4 & FY26",
+    "doc_id": "106621186",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — Reply to Volume Movement Letter dated 16th June 2026",
+    "doc_id": "106664829",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Updates — Intimation of Record date for payment of dividend on equity shares for the Financial Year ended 31st March 2026.",
+    "doc_id": "106694796",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Updates — Letter to the Shareholders",
+    "doc_id": "106694800",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Updates — Business Responsibility and Sustainability Report for the Financial Year ended 31st March 2026.",
+    "doc_id": "106694806",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Un-audited Financial Results (Standalone and Consolidated) for the quarter ended 30th June 2026",
+    "doc_id": "106722203",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Change in Management — Re-appointment of Cost Auditor for financial year 2026-27",
+    "doc_id": "106722237",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — DLF announces Financial Results for Q1FY27",
+    "doc_id": "106722270",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — 61st Annual General Meeting - Chairman's Speech",
+    "doc_id": "106722389",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Acquisition — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106748526",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-04",
+    "title": "Press Release — Press Release",
+    "doc_id": "106806452",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — 'Intimation pursuant to the provisions of Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106810204",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — Un-audited Financial Results (Standalone & Consolidated) for the Quarter and Half year ended 30th September 2026",
+    "doc_id": "106820321",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Updates — Intimation regarding approval of the Board for reclassification",
+    "doc_id": "106820340",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Press Release — DLF announces financial results for Q2FY27",
+    "doc_id": "106820488",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Updates — Submission of reclassification application to Stock Exchanges seeking no-objection",
+    "doc_id": "106820719",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — Press Release",
+    "doc_id": "106849241",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106874358",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — Receipt of no-objection letters from Stock Exchanges",
+    "doc_id": "106882654",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "DLF develops and sells homes, mostly luxury and super-luxury housing in Gurugram, with smaller projects in the rest of North India, Mumbai (a 51% joint venture) and other metros, and it owns and leases offices and malls. Its reported sales cover only the development business and the rental assets held directly by DLF (rental income of ₹223 crore in H1 FY27). The roughly 50 million sq ft rental portfolio sits mostly in DLF Cyber City Developers (DCCDL, 66.67% owned, about ₹2,000 crore of revenue a quarter) and Atrium Place (67%), which are not consolidated line by line and reach DLF only as a share of profit. DLF books home-sale revenue only when a project is completed, so reported sales have fallen (₹6,375 crore in the last four quarters against ₹9,017 crore before) while ₹60,134 crore of homes already sold is still to be recognised.",
+  "new": [
+   {
+    "name": "The Dahlias super-luxury project, DLF 5 Gurugram",
+    "kind": "product",
+    "what": "A super-luxury condominium project launched about two years ago as the successor to The Camellias, with entry prices now above ₹100 crore a unit. 276 units have been sold, with ₹20,887 crore of sales booked to 30 September 2026 and realisations above ₹1 lakh per sq ft. No revenue has been recognised yet because DLF books revenue on completion; it is the largest single block of unrecognised margin in the company.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Selling for about 18 months to two years as of the August and October 2026 calls; bookings were paused in Q3 FY26 for a redesign and resumed in January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 20887,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management hopes Dahlias sales stay at INR 5,000 crores to INR 6,000 crores in FY27 after about INR 5,000 crores in FY26; it expects about another three years to sell out.",
+     "market": null
+    },
+    "numbers_note": "The ₹20,887 crore is sales booked but not yet recognised as revenue (P1 project table); balance margin yet to be recognised is ₹14,410 crore. In January 2026 management put the project's total sales value at about ₹42,000 crore, up from about ₹29,000 crore at the start.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "₹20,887 crore already booked is more than three times the last four quarters' sales of ₹6,375 crore and is recognised only on completion. Management said in August 2026 that construction will take 3 to 3.5 years, so recognition may fall at or just beyond the three-year mark.",
+    "earnings_effect": "Very high margin: ₹14,410 crore of balance margin on ₹20,887 crore of booked sales (about 69%), against a 47% gross margin on what was recognised in Q2 FY27. Nothing reaches the profit and loss account until completion, while overheads, brokerage and marketing are expensed now.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On a saleable, on an average, we were much ahead of INR 1,00,000 realization per square feet in this quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "Please understand that Dahlias has been the biggest success so far in the last 18 months, we are almost about 65% sold."
+     },
+     {
+      "doc": "T1",
+      "quote": "We continue to see absolutely strong demand for our super-luxurious project, Dahlias, in the current quarter as well."
+     }
+    ],
+    "watch": "The structure was only coming up to raft level in August 2026, the redesign raises construction cost, and demand at ₹100 crore-plus per unit for the remaining higher floors is still to be shown."
+   },
+   {
+    "name": "Arbour and Privana completions (start of revenue recognition)",
+    "kind": "product",
+    "what": "The Arbour and the three Privana phases (South, West, North) in New Gurugram are large luxury projects launched since 2023 and fully sold. None has been recognised as revenue. Management calls the completion of The Arbour, expected next year (FY27-28), the inflection point after which a run of completions lifts reported sales.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Sold out over the last few years; first completion (The Arbour) expected in FY27-28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 33805,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management says the revenue inflection comes in FY'27-'28 with Arbour, and that the revenue of almost INR 75,000 crores of launched projects will be recognised over the following years.",
+     "market": null
+    },
+    "numbers_note": "₹33,805 crore is the P1 line 'Arbour/Aureva + Privana' at 30 September 2026 and includes about ₹1,900 crore of Aureva bookings; the same line was ₹31,887 crore at 30 June 2026 before Aureva. Balance margin on the line is ₹12,850 crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "₹33,805 crore of booked, unrecognised sales against trailing sales of ₹6,375 crore; management expects Arbour and the three Privana phases to be completed over the three years from FY27-28.",
+    "earnings_effect": "Balance margin of ₹12,850 crore on ₹33,805 crore (about 38%) will be recognised as the projects complete. Until then reported operating profit is thin (2% operating margin in the latest quarter on the figures given) because overheads are expensed as incurred.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As we have said, that our inflection point is FY'27-'28 from Arbour, and thereafter there are series of projects will start getting completed."
+     },
+     {
+      "doc": "T1",
+      "quote": "This we have highlighted earlier, that our inflection point of revenue, which is almost INR 75,000 crores of launched and projects so far, the inflection point you will see in FY'27-'28, and going forward next two/four/five years, is when this entire revenue is going to get recognized."
+     }
+    ],
+    "watch": "Completion depends on construction pace, which management says is constrained by annual pollution-related work stoppages and limited contractor capacity; the August call named FY28 as the inflection year, the October call said FY'27-'28."
+   },
+   {
+    "name": "The Aureva luxury retirement housing (senior living)",
+    "kind": "business_line",
+    "what": "DLF's first senior-living product: 172 luxury retirement residences on 4.17 acres in Sector 63, Gurugram. It was deferred from Q1 FY27 for approvals, launched in Q2 and sold out completely for about ₹1,985 crore, of which about ₹1,900 crore was booked in the quarter.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in Q2 FY27; sell-out announced 4 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 1985,
+     "order_value_cr": 1985,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹1,985 crore is booked sales, not recognised revenue; about ₹1,900 crore was recorded in Q2 FY27 and a few units spilled into October.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "One project of about ₹1,985 crore, which is about 3% of the ₹60,134 crore of booked sales still to be recognised; revenue comes only at completion, for which no date is given, and no further senior-living project is announced.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We launched Aureva, the luxury retirement housing address, which received an extremely strong response with a complete sellout."
+     },
+     {
+      "doc": "T1",
+      "quote": "Puneet, out of 1,985 total potential, close to INR 1,900 crores was reported in the current quarter."
+     }
+    ],
+    "watch": "It is a single project; the documents give no follow-on senior-living pipeline, margin or completion date."
+   },
+   {
+    "name": "Mumbai: The Westpark (51% joint venture)",
+    "kind": "geography",
+    "what": "DLF's entry into Mumbai housing, which management described as a 'dipping toes into water' project. The first phase of about 0.9 million sq ft sold out with ₹2,313 crore booked, and a second phase of about 0.8 million sq ft is being readied for launch in Q3 FY27. Management sees more than 5 million sq ft at this location over the next few years and is looking at other Mumbai opportunities.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "First phase launched and sold in FY26; next phase planned for Q3 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 2313,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management believes Westpark has the potential to be more than a 5 million square feet development over the next few years.",
+     "market": null
+    },
+    "numbers_note": "₹2,313 crore is booked sales of the joint-venture project; DLF's share of the embedded gross margin is ₹423 crore. The presentation says joint ventures are not consolidated line by line, so this may reach DLF as a share of profit and not as sales.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹2,313 crore booked is 2.6% of DLF's ₹87,471 crore of cumulative bookings in the project table; one more phase of about 0.8 million sq ft is due this year. If the joint venture is equity-accounted, its contribution to reported sales would be nil.",
+    "earnings_effect": "Lower margin than Gurugram for DLF: its share of balance margin is ₹423 crore on ₹2,313 crore of booked sales, because DLF owns 51% and only its share is counted.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Overall, the way the stars are aligning around that development, we believe it has the potential to be more than a 5 million square feet development over the next few years."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are gearing up for both this Mumbai launch for Q3 and then, of course, there's a Gurgaon one."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, we are in Mumbai now for good for sure clearly."
+     }
+    ],
+    "watch": "The next phase depends on approvals, and DLF has said it will be cautious and selective in Mumbai, so scale beyond this one location is unproven."
+   },
+   {
+    "name": "Rental assets held directly by DLF: three new malls and offices",
+    "kind": "capacity",
+    "what": "Three new malls held in DLF Limited itself: Midtown Plaza (Delhi) and Summit Plaza (Gurugram) were commissioned in 2026, and Promenade Goa is due to open around the end of 2026. With them DLF began reporting development and rental as separate segments from Q1 FY27. Unlike DCCDL, this rent is part of DLF's reported sales.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Malls commissioned during FY27; segment reporting from Q1 FY27",
+    "numbers": {
+     "revenue_cr": 223,
+     "revenue_period": "H1 FY27 (rental income of the DLF-held portfolio, per P1)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Exit run rate at full potential close to INR 175 -180 crores quarterly, or close to INR 750 crores annual, excluding Atrium Place; the presentation says DLF's portfolio is to increase to 25% of the total rental portfolio from 10% currently.",
+     "market": null
+    },
+    "numbers_note": "Rental income of the DLF-held portfolio was about ₹120 crore in Q2 FY27 per the analyst's question, and ₹102 crore in Q1 FY27 per P2.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The stated run rate of about ₹750 crore a year is about 12% of the last four quarters' sales of ₹6,375 crore, but reported sales should be much larger three years out once project completions are recognised, which pulls the share down.",
+    "earnings_effect": "Not stated for these assets specifically; management says the rental business as a whole delivered high-teen growth in profitability, and rent is recurring unlike project revenue.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, exit run rate, I would say, with full potential, it should be close to INR 175 -180 crores -- quarterly. So, on an annualized basis, close to INR 750 crores annual."
+     },
+     {
+      "doc": "T2",
+      "quote": "With this, all 3 malls in DLF Limited will be operational in the current financial year, leading to a significant increase in run rate of rental business within the DLF entities itself."
+     }
+    ],
+    "watch": "Promenade Goa was 64% leased at end-July 2026 in a market many brands have not tried, and the larger pipeline of DLF-held rental projects (12 million sq ft planned) has no start dates."
+   },
+   {
+    "name": "Atrium Place and DCCDL's new towers (rental capacity outside reported sales)",
+    "kind": "capacity",
+    "what": "Atrium Place (67% joint venture with Hines, 3.2 million sq ft, fully leased) is in its first full rent-generating year. DCCDL is building 3.6 million sq ft in Downtown Chennai (operational in calendar 2027) and Downtown Gurgaon Phase 2 plus Mall of India Gurgaon (operational mostly FY29-FY30). None of this enters DLF's reported sales; it reaches DLF through share of profit and dividends.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Atrium Place towers received occupation certificates during FY26 and FY27; Chennai towers due in calendar 2027",
+    "numbers": {
+     "revenue_cr": 185,
+     "revenue_period": "H1 FY27 (Atrium Place rental income, per P1)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 816,
+     "target": "Exit rental for DCCDL close to INR 6,800 crores; the group is aiming to reach ~ Rs 10,000 crore of rental income in the medium term; Atrium Place is expected to generate about INR 700 crores of rent.",
+     "market": null
+    },
+    "numbers_note": "Capex shown is DCCDL's Q2 FY27 quarterly capex of ₹816 crore. DCCDL revenue was ₹2,014 crore and profit ₹752 crore in Q2 FY27. In May 2026 management gave a group exit rental of about ₹8,200 crore for FY27; by August this was ₹7,300-7,500 crore, and in October the DCCDL figure alone was put at about ₹6,800 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "DCCDL (about ₹2,000 crore a quarter) and Atrium Place (₹150-175 crore a quarter) are not consolidated, so their contribution to DLF's reported sales is nil; DLF's Q2 FY27 profit from DCCDL and other joint ventures was ₹499 crore.",
+    "earnings_effect": "Adds to profit below the sales line: DCCDL's profit grew 17% year on year in Q2 FY27, and DLF booked a one-time fair-valuation gain of ₹738 crore on its Atrium Place investment in other income that quarter.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, I mean if I may say, in a very accounting construct, that the entire revenue of Cyber City, which is about INR 2,000 crores a quarter, and Atrium Place, which is another INR 150-175 crores a quarter, is not consolidated there, even though we I mean, we own the majority control in those entities."
+     },
+     {
+      "doc": "T3",
+      "quote": "Please don't call just the Atrium. It's 3.2 million square feet and will generate about INR 700 crores of rent."
+     },
+     {
+      "doc": "T1",
+      "quote": "So on the Chennai 1, 2, 3 are already operational. Block 4 and 5 is what is under construction, which is together 3.6 million square feet, which will become operational by calendar next year."
+     }
+    ],
+    "watch": "Pre-leasing of the new towers was partial in August 2026 (about 40% in Gurgaon Phase 2, 17-18% in Chennai), and Atrium Place carries net debt of ₹3,166 crore at 8.4 times EBITDA."
+   },
+   {
+    "name": "IREO: Sector 61 land and proposed Everstone joint venture",
+    "kind": "acquisition",
+    "what": "DLF acquired about 28.5 acres of IREO land in Gurugram through a bond transaction about two years ago, completed payment for the last 7.06 acres in Q2 FY27 and added a 7.48-acre collaboration, making a 36-acre contiguous parcel in Sector 61. In November 2026 it signed a binding term sheet with Everstone Group to form a joint venture investing in IREO group companies, with DLF putting in about ₹3,750 crore for a majority stake.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Land transaction about two years before October 2026; Everstone term sheet dated 6 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3750,
+     "target": "In January 2026 management put the IREO land parcel at 7.5 to 8 million square feet with a possible sales value in the range of Rs. 27,000 crores, Rs. 28,000 crores; it hopes to conclude the enlarged land transaction by Q4 and will launch only after the land is finalised.",
+     "market": null
+    },
+    "numbers_note": "₹3,750 crore is DLF's intended investment in the proposed Everstone joint venture, not capex on the Sector 61 land. The ₹27,000-28,000 crore estimate predates the extra 7.48 acres, which management says has enhanced the project potential. The documents do not say what assets the IREO India Companies hold.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Nothing is launched; the ₹27,000-28,000 crore is an estimate of sales value for the land parcel, and revenue is recognised only on completion, which would be well beyond three years. The documents give no size for the assets behind the Everstone joint venture.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F031",
+      "quote": "Through the proposed arrangement, DLF intends to invest approximately Rs 3,750 crore for a majority stake, in the JV, which will hold economic interest in the IREO India Companies."
+     },
+     {
+      "doc": "T4",
+      "quote": "I mean, it's a huge land parcel, as we know, with potential GDV of 8 million or 7.5 million square feet plus, which frankly could be in the range of Rs. 27,000 crores, Rs. 28,000 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we also entered into a collaboration for a fresh 7.48 acres of land, again, which is contiguous to this 28 acres."
+     }
+    ],
+    "watch": "The Everstone deal is a term sheet with definitive documents still to be signed, and the land parcel has no launch date."
+   },
+   {
+    "name": "Luxury-plus group housing launch in DLF City Phase 4",
+    "kind": "product",
+    "what": "A large, not yet named luxury-plus housing project in DLF City Phase 4 (analysts call it Hamilton), planned for launch in Q4 FY27. In May 2026 management sized the year's one big DLF City launch at ₹8,000-9,000 crore or more. In August it was still on the drawing board; by October management had fixed the positioning and the quarter.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Planned launch in Q4 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "One big launch in DLF City in the INR 8,000 to INR 9,000 crores range, if not higher; management aims to launch it in Q4.",
+     "market": null
+    },
+    "numbers_note": "The ₹8,000-9,000 crore figure is management's May 2026 estimate of launch sales value, not revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "A launch of ₹8,000-9,000 crore would exceed the last four quarters' reported sales of ₹6,375 crore, but it is not yet launched and revenue would be recognised only on completion several years later.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It's in the same vicinity, but it is going to be a luxury-plus product and we aim to launch it in Q4."
+     },
+     {
+      "doc": "T3",
+      "quote": "we should have 1 big launch in DLF City, for sure, which should hopefully be in the INR 8,000 to INR 9,000 crores range, if not higher."
+     }
+    ],
+    "watch": "Launch timing is driven by approvals, and DLF deferred several launches in the past year."
+   },
+   {
+    "name": "Goa: Promenade Goa mall and a stalled housing project",
+    "kind": "geography",
+    "what": "DLF is entering Goa with a 705,000 sq ft mall, which got its occupation certificate in July 2026 and is due to be commissioned around Christmas or New Year, and with a housing project. The housing project has all approvals but is held back by public-interest litigation, and DLF has chosen not to take customer money until that is clear.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Mall occupation certificate received July 2026; housing launch pending",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Mall rental of about INR170 to INR175 per sq ft on super area across 705,000 square feet; management said the Goa housing component of the ₹20,000 crore sales guidance was just about a couple of thousand crore.",
+     "market": null
+    },
+    "numbers_note": "The mall's rent is part of the ₹750 crore run rate given for the DLF-held rental portfolio and is not stated separately.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The housing project is about ₹2,000 crore of bookings if launched, with revenue only on completion; the mall is one of three behind a combined run rate of about ₹750 crore a year for the whole DLF-held portfolio.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So yes, I mean, the Goa Residential project, as you know, is involved in some sort of PIL form of litigation, which is not uncommon in that part of the country."
+     },
+     {
+      "doc": "T1",
+      "quote": "Promenade Goa should get commissioned hopefully around the Christmas/New Year timeframe."
+     }
+    ],
+    "watch": "The housing launch has no date while the litigation continues; the October call did not mention it among coming launches."
+   },
+   {
+    "name": "Data-centre buildings leased to operators (Noida)",
+    "kind": "business_line",
+    "what": "DLF builds data-centre buildings in Noida and leases them to data-centre companies, acting only as the real-estate developer. Rent on the building called Data Centre 2 started in Q3 FY26 and Data Centre 3 is under construction, with rent expected around March-April 2027. Management has ruled out running data centres itself.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Rent on Data Centre 2 commenced in the quarter ended December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no rent, area or investment figure for the data-centre buildings.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And we are constructing data centers for the companies as real estate developers, but not getting into the business of buying the technology and running the data centers ourselves, and we don't intend to do so."
+     }
+    ],
+    "watch": "Management has deliberately limited this to building and leasing, so it stays a small part of the rental portfolio unless that stance changes."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-04",
+    "what": "Complete sell-out of The Aureva, 172 luxury retirement residences in Sector 63, Gurugram, for about ₹1,985 crore",
+    "customer": "Individual home buyers",
+    "value_cr": 1985,
+    "new_segment": true,
+    "doc": "F025",
+    "quote": "today announced the complete sell-out of The Aureva, its thoughtfully curated luxury residential community in Sector 63, Gurugram in the retirement segment."
+   },
+   {
+    "date": "2026-03-30",
+    "what": "Asset sale, not an order win: transfer of the Kolkata IT/ITeS SEZ building DLF TechPark II and sale of about 17.75 acres of vacant land in Kolkata",
+    "customer": "Srijan Group",
+    "value_cr": 710.23,
+    "new_segment": false,
+    "doc": "F012",
+    "quote": "The aggregate consideration for the aforesaid transactions is ~₹ 710.23 crore"
+   },
+   {
+    "date": null,
+    "what": "Pre-leasing of Tower 7 (2.2 million sq ft) of Downtown Gurgaon Phase 2, in DCCDL; rent is not part of DLF's reported sales",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Out of this, Tower 7, which is 2.2 million is nearly fully leased."
+   },
+   {
+    "date": null,
+    "what": "Lease of the whole of Atrium Place Tower 4 to one tenant; Atrium Place is a 67% joint venture and is not consolidated",
+    "customer": "A single tenant from the US (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "We've just completed leasing the entire tower of downtown of Atrium place Tower 4 to a single tenant from the US."
+   }
+  ],
+  "order_book": {
+   "value_cr": 60134,
+   "as_of": "2026-09-30 (not an order book as such: balance revenue to be recognised from homes already sold, grand total of the project table; with launched but unsold inventory management speaks of almost ₹75,000 crore)",
+   "doc": "P1",
+   "quote": "Projects Summary [as on 30.09.2026]"
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-06",
+    "kind": "joint_venture",
+    "with": "Everstone Group, Singapore",
+    "what": "Binding and exclusive term sheet to form a joint venture that will invest in IREO Private Limited and other IREO group companies in India; DLF to take a majority stake.",
+    "opens": "An economic interest in the IREO group's Indian companies; the documents do not list the underlying assets.",
+    "value_cr": 3750,
+    "doc": "F031",
+    "quote": "Through the proposed arrangement, DLF intends to invest approximately Rs 3,750 crore for a majority stake, in the JV, which will hold economic interest in the IREO India Companies."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Landowner of a 7.48-acre parcel in Sector 61, Gurugram (not named; proceeds go to that company's lenders)",
+    "what": "Collaboration for 7.48 acres next to the 28 acres bought from IREO, making a contiguous 36-acre parcel.",
+    "opens": "A larger single project in Sector 61 than the land already held allowed.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "And we also entered into a collaboration for a fresh 7.48 acres of land, again, which is contiguous to this 28 acres."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Samsung",
+    "what": "Samsung engaged to do project management for The Dahlias.",
+    "opens": "Outside execution oversight for DLF's largest and highest-value project.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "For Dahlias, we have lined up Samsung to do the project management."
+   },
+   {
+    "date": "2026-08-18",
+    "kind": "acquisition",
+    "with": "Balang Renewables Private Limited",
+    "what": "A DCCDL subsidiary agreed to buy about 26.97% of a renewable-power company for ₹4.20 crore so that it qualifies as a captive user of the green power it buys.",
+    "opens": "Captive green power supply for the Chennai office assets; no new business.",
+    "value_cr": 4.2,
+    "doc": "F024",
+    "quote": "to qualify as a Captive User in terms of the Electricity Act, 2003 and the allied rules, the Acquirer is required to subscribe to the equity shares comprising at least 26% of the issued and paid-up equity share capital of the Target Entity."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Super-luxury home prices in Gurugram keep rising, with The Dahlias up about 10% in the quarter and entry prices above ₹100 crore a unit",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "In fact, it's already gone up by almost about 10% even this time."
+   },
+   {
+    "condition": "Pollution-control (GRAP) construction bans in the Delhi region stop work for 30 to 45 days most winters, slowing construction and the collections tied to it",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Typically, I mean in Gurgaon, we have seen almost 30 to 40 days of GRAP happens once those guidelines come into play, those specific thresholds are reached by them."
+   },
+   {
+    "condition": "Limited construction and contractor capacity in India caps how much DLF is willing to launch and sell",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "most importantly, you all need to understand that the construction capabilities in our country are still limited."
+   },
+   {
+    "condition": "Uncertainty over AI's effect on hiring and the Iran-US war slowed leasing decisions by global companies in the first half of 2026; management saw enquiries returning from about July",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "These two did slow down the decision-making of the global companies because as you investors and analysts will appreciate, no one likes uncertainty."
+   },
+   {
+    "condition": "Office rents for new buildings in Gurugram are well above those of older stock (about ₹200 per sq ft in Downtown Phase 2 against ₹140-150 in Cyber City)",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The leasing that we are doing in Phase 2 is now averaging INR 200."
+   }
+  ],
+  "summary": "Most of what is new at DLF is more and larger projects of the kind it already builds, not a new business. The biggest items are The Dahlias (₹20,887 crore booked, nothing recognised) and the Arbour and Privana projects (₹33,805 crore booked including Aureva), which sit inside ₹60,134 crore of sold but unrecognised revenue against trailing sales of ₹6,375 crore. Because DLF books revenue only on completion, reported sales are falling now; management says the turn comes when The Arbour completes in FY27-28. The new departures are senior living (The Aureva, about ₹1,985 crore sold out), Mumbai (₹2,313 crore booked in a 51% joint venture), three malls held by DLF itself (rent run rate of about ₹750 crore a year at full potential), a Goa mall and stalled Goa housing, and a proposed ₹3,750 crore joint venture with Everstone to invest in the IREO group. On earnings, ₹28,700 crore of gross margin on sold homes and ₹10,825 crore on unsold launched inventory is still to be recognised, while Q2 FY27 profit was helped by a one-time ₹738 crore fair-value gain. Still unproven are the completion timetable under pollution-related work stoppages and limited contractor capacity, demand for the remaining Dahlias units at ₹100 crore-plus, launch approvals for Mumbai, DLF City and Goa, and the Everstone deal, which is only a term sheet. Most rental growth (DCCDL and Atrium Place) will never show in DLF's reported sales, only in share of profit and dividends.",
+  "nothing_new_because": null
+ }
+}

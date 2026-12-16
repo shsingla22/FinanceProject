@@ -1,0 +1,1040 @@
+{
+ "symbol": "PAYTM",
+ "stamp": "b8e840d90df8321027b80d5a159bf4aa",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:49:30",
+ "usage": {
+  "input": 123008,
+  "output": 16670,
+  "seconds": 154
+ },
+ "cost_usd": 1.650864,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 9554.0,
+   "sales_prev_ttm_cr": 7719.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2648.0,
+   "sales_growth_latest_quarter": 0.284813197476953,
+   "opm_pct": 10.0,
+   "industry": "Financial Technology (Fintech)",
+   "broad_industry": "Financial Technology (Fintech)",
+   "market_value_rank": 103
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106837390",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106711492",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106618686",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106519743",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Paytm Payments Services Limited receives Certificate of Authorization to operate as a Payment Aggregator under the Payment and Settlement Systems Act, 2007",
+    "doc_id": "106455259",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Agreements — Update on execution of Business Transfer Agreement ( BTA ) and transfer of Offline Merchant Payments Business to Paytm Payments Services Limited (Wholly-Owned Subsidiary).",
+    "doc_id": "106457145",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106457148",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Acquisition — Update on simplification of Group Structure",
+    "doc_id": "106457174",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Acquisition — Update on Acquisition",
+    "doc_id": "106467254",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — General Update - Paytm Payments Services Limited receives RBI Authorisation for Offline and Cross-Border Payments, in addition to earlier authorisation for Online Payment Aggregation",
+    "doc_id": "106470712",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Incorporation — Incorporation of 2 (Two) overseas Step Down Wholly Owned Subsidiaries of the Company through Paytm Cloud Technologies Limited, a Wholly Owned Subsidiary of the Company",
+    "doc_id": "106474142",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Sale or disposal — Change in Status - From Wholly Owned Step Down Subsidiary to Step Down Subsidiary of the Company",
+    "doc_id": "106474169",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Acquisition — Update on simplification of Group Structure.",
+    "doc_id": "106484064",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Acquisition — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Updates on Acquisition",
+    "doc_id": "106496532",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "News Verification — The Exchange has sought clarification from One 97 Communications Limited with respect to recent news item captioned Paytm shares fall 10% from day's high, extend their losses for the week. The response from the Company is awaited.",
+    "doc_id": "106505985",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Rumour Verification - Regulation 30(11) — Clarification on Payment Infrastructure Development Fund (PIDF) Scheme - Expected to be significantly offset by higher revenues and more targeted sales efforts",
+    "doc_id": "106506122",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "News Verification — The Exchange has sought clarification from One 97 Communications Limited with respect to recent news item captioned Paytm shares fall 10% from day's high, extend their losses for the week. The response from the Company is attached.",
+    "doc_id": "106506718",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held on January 29, 2026",
+    "doc_id": "106511871",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — One 97 Communications Limited has submitted to the Exchange, the financial results for the quarter and nine months ended December 31, 2025",
+    "doc_id": "106511889",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Earnings Release'.",
+    "doc_id": "106511904",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Cessation — Cessation of Mrs Pallavi Shardul Shroff (DIN: 00013580) as Non- Executive Independent Director of the Company w.e.f. the closure of business hours on February 08, 2026 due to completion of her second consecutive term as an Independent Director of the Company",
+    "doc_id": "106511939",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Acquisition — update on simplification Group Structure",
+    "doc_id": "106511961",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — Closure of board meeting",
+    "doc_id": "106512006",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (LODR) Regulations Compounding Order received from Reserve Bank of India, pursuant to regulatory resolution mechanism available under FEMA; has no material impact on the Company s financials or operations",
+    "doc_id": "106516930",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Renewal of Insurance Regulatory and Development Authority of India ( IRDAI ) Insurance Broking License of Paytm Insurance Broking Private Limited under the Direct (Life & General Insurance Broker) Category",
+    "doc_id": "106528022",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106534092",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - NPCI Circular: Revision in TPAP and Payer PSP Fees for RuPay Credit Card on UPI Transactions.'",
+    "doc_id": "106554447",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Agreements — One 97 Communications Limited has informed the Exchange under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015: Loan Waiver by other shareholder in FGTPL; No Financial Impact on the Company",
+    "doc_id": "106572570",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Incorporation — update on incorporation of a wholly owned step down subsidiary in Indonesia.",
+    "doc_id": "106587178",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015 Paytm is now an Indian Owned and Controlled Company (\"IOCC\").",
+    "doc_id": "106590202",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Acquisition — One 97 Communications Limited has informed the Exchange under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) regarding acquisition through conversion of First Games Technology Private Limited' Loan.",
+    "doc_id": "106591962",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106600024",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Sale or disposal — Voluntary winding up of Paytm Payments Bank Limited, an associate company of the Company.",
+    "doc_id": "106600529",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — One 97 Communications Limited has submitted to the Exchange, the financial results for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106611811",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106611816",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — the re-appointment of Mr. Ashit Ranjit Lilani (DIN:00766821) as Non-Executive Independent Director for a second consecutive term of 5 (Five) Years in the Outcome of Board Meeting held on May 06, 2026.",
+    "doc_id": "106611823",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106611827",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Press Release — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Press Release titled as Paytm Launches Pocket Money, Bringing Paytm UPI Payments to Teenagers Without a Bank Account .",
+    "doc_id": "106626937",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Acquisition — Acquisition of additional shares of wholly owned step down subsidiary.",
+    "doc_id": "106639404",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — General Updates regarding the Discontinued First Games Business GST Matter Has No Impact on the Company or Financials",
+    "doc_id": "106644427",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Acquisition — update on Acquisition for Completion of EUR 9 million investment in Paytm Europe Payments S.A., a stepdown wholly owned subsidiary",
+    "doc_id": "106651589",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Cessation — Cessation of Mr. Ashit Ranjit Lilani (DIN:00766821) as a Non- Executive Independent Director of the company w.e.f. closure of business hours on July 04, 2026.",
+    "doc_id": "106655268",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Grant of Payment Institution License to Paytm Europe Payments S.A ( Paytm Europe ), Luxembourg, a step down wholly owned subsidiary of One 97 Communications Limited ( the Company ) by Commission de Surveillance du Secteur Financier, Luxembourg.",
+    "doc_id": "106685195",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106686330",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Resignation — Resignation of the Whole-time Director of the Company.",
+    "doc_id": "106686335",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Change in Management — the Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Additions to Senior Management Personnel of the Company",
+    "doc_id": "106686337",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106686458",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Rumour Verification - Regulation 30(11) — Clarification on the news item appeared in CNBC International, Inside India dated July 09, 2026 captioned \"FLIP to partner with India s Paytm to bring Soundbox Tech to Indonesia .",
+    "doc_id": "106692663",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — One 97 Communications Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106704148",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — the Earnings Release for the quarter ended June 30, 2026.",
+    "doc_id": "106704152",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Bonus — One 97 Communications Limited has informed the Exchange that the Board of Directors at its meeting held on July 20, 2026, &#8288;after evaluating the proposal from the perspective of long-term shareholder value and due deliberation, the Board was of the view that the Company should continue to focus on further compounding growth and profitability for shareholder value creation. Accordingly, the Bo",
+    "doc_id": "106704155",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Appointment — Appointment of Mr. Amitabh Kumar Singhal (DIN: 07630166) as Non- Executive Non- Independent Director of the Company w.e.f. July 20, 2026.",
+    "doc_id": "106704158",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Acquisition — Additional investment by the Company by way of subscription to the equity shares of its wholly owned subsidiary, namely Paytm Money Limited.",
+    "doc_id": "106704159",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — Disclosure under regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015-Press Release titled as \" Paytm Launches Split Bills This Friendship Day to Help Friends Track, Split and Settle Shared Expenses \".",
+    "doc_id": "106714782",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) SEBI proceedings relating to disclosure requirements concerning the December 06, 2023 Corporate Announcement",
+    "doc_id": "106740589",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015: Resilient proposes Block Market Trade in Paytm shares under existing OCD agreement with Antfin; economic value to be retained by Antfin.",
+    "doc_id": "106747464",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — 'Intimation regarding 26th Annual General Meeting of Members of the Company for the financial year 2025- 26'.",
+    "doc_id": "106748382",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — Disclosure under Regulation 34 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Business Responsibility and Sustainability Report of the Company for the financial year 2025-26",
+    "doc_id": "106752948",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Updates — Disclosure under Regulation 30 and 36(1)(b) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Dispatch of letter to shareholders whose e-mail addresses are not registered with Company/ Registrar & Share Transfer Agent/ Depository Participant(s).",
+    "doc_id": "106753273",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Rumour Verification - Regulation 30(11) — Clarification regarding media report dated September 9, 2026",
+    "doc_id": "106776169",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Effect(s) on listed entity due to changed regulatory framework applicable — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) - Introduction of MDR on UPI P2M transactions above &#8377;2,000",
+    "doc_id": "106781206",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Acquisition — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106794072",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Effect(s) on listed entity due to changed regulatory framework applicable — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Update on levy of MDR on select UPI P2M transactions",
+    "doc_id": "106815763",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Proposed GST Demand on First Games Reduced; Assessing Solutions Under Relevant Provisions; No Incremental Impact on the Company",
+    "doc_id": "106816348",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — One 97 Communications Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106829216",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "General Updates — the Earnings Release for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106829218",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 26, 2026.",
+    "doc_id": "106829242",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Acquisition — Additional investment by the Company into Paytm Cloud Technologies Limited (\"PCTL\"), a wholly owned subsidiary of the Company and the subsequent investment by PCTL into its wholly owned subsidiary, namely Paytm Singapore Pte. Ltd.",
+    "doc_id": "106829249",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Effect(s) on listed entity due to changed regulatory framework applicable — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - National Payments Corporation of India ( NPCI ) Circular update",
+    "doc_id": "106829252",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "General Updates — Closure of board meeting",
+    "doc_id": "106829304",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Updates — 'Disclosure under Regulation 8(2) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015- Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information'.",
+    "doc_id": "106830301",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations,2015 regarding 'In-principle authorisation granted by the Reserve Bank of India to Paytm Payments Services Limited, a wholly owned subsidiary of the Company, for Prepaid Payment Instruments (PPI)'.",
+    "doc_id": "106858627",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Acquisition — the Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Paytm Singapore Board approves partnership with Funding Societies, including a proposed investment of up to INR 200 crore",
+    "doc_id": "106866537",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — the Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Paytm Singapore Board approves partnership with Funding Societies, including a proposed investment of up to INR 200 crore",
+    "doc_id": "106866543",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Acquisition — the update on completion of additional investments.",
+    "doc_id": "106866549",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015: Resilient to further reduce stake (held under OCD agreement with Antfin) through Block Market Trade; economic value to be retained by Antfin; Founder's direct shareholding remains unchanged",
+    "doc_id": "106875916",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "General Updates — the update on Block Market Trade by Resilient in Paytm shares; economic value of which will be retained by Antfin",
+    "doc_id": "106876995",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "One 97 Communications (Paytm) acquires consumers and merchants through payments (UPI app, QR, Soundbox and card devices, online payment gateway) and earns by cross-selling financial services, chiefly distribution and collection of merchant loans for partner lenders. Management said payments is about 55% of revenue and financial services about 30% (May 2026 call), with marketing services (advertising, travel, deals, merchant marketing tools) making up the rest. Sales of the last four quarters were ₹9,554 crore, the latest quarter grew 28.5% year on year at a 10% operating margin, and the CEO referred to a base of 16 million device merchants.",
+  "new": [
+   {
+    "name": "Merchant fee (MDR) on UPI payments above ₹2,000",
+    "kind": "business_line",
+    "what": "The payments network NPCI has set a framework under which merchants pay a fee (MDR) on UPI bank-account payments above ₹2,000; until now these earned Paytm nothing from the merchant. It was due to go live on 15 October 2026 and was postponed until after Diwali; on the 27 October call management said it could be switched on on day one without merchant negotiation. Management treats it as pure upside on top of the existing model.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Disclosed to the exchange on 15 September 2026; go-live moved from 15 October 2026 to after Diwali, with no date confirmed in the documents",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About 2.5 basis points of extra payment processing margin; on GMV of 28 lakh crores at current scale this is 'something slightly more than 700 crores', and the CFO called an analyst's roughly ₹900 crore for FY28 'ballpark'.",
+     "market": null
+    },
+    "numbers_note": "The ₹700 crore is management's annual estimate at current GMV, not reported revenue; nothing had been earned at the time of the call. The ₹900 crore FY28 figure is the analyst's arithmetic, which the CFO accepted as ballpark.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management's ₹700 crore-plus at current scale is about 7% of the ₹9,554 crore trailing sales. Management expects GMV to grow faster than the market and says the estimate excludes any platform fees.",
+    "earnings_effect": "Management says it drops to the bottom line and does not change consumer acquisition spending. Against a latest-quarter operating profit of roughly ₹265 crore (10% of ₹2,648 crore), ₹700 crore a year would be a large addition.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "on our GMV, which is 28 lakh crores, at a current scale, 2.5 bps would give you something slightly more than 700 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "the MDR on UPI is an upside to our business model."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, but it will come only when you have transactions of more than 2000 rupees."
+     }
+    ],
+    "watch": "It was not live at the time of the last call, NPCI controls the date and the framework, merchant lobbies are seeking lower rates, and the consumer-side share could be competed away."
+   },
+   {
+    "name": "Paytm Postpaid relaunch (buy-now-pay-later credit line on UPI)",
+    "kind": "product",
+    "what": "Paytm relaunched Postpaid, a small credit line from partner lenders that consumers spend through UPI at merchants. It had crossed one lakh customers three months after launch (January 2026 call), and management says it is ramping about twice as fast as the first version. It earns a merchant fee and feeds personal-loan distribution.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Relaunched about three months before the January 2026 call; the earlier version was withdrawn",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No number guided. Management says it has a target expectation of the earlier peak (analysts cite about ₹9,000 crore of disbursals a quarter) with no timeline, and expects FY28 to be the year it adds meaningfully.",
+     "market": null
+    },
+    "numbers_note": "No revenue figure is given. Disbursals were described in July 2026 as not even a thousand crore a month; the ₹9,000 crore a quarter peak is the analysts' figure for the earlier version.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give disbursal indications only and no take rate or revenue, so its share of sales cannot be sized.",
+    "earnings_effect": "Management says it is EBITDA positive and contribution-margin positive on its own. Paytm pays interchange on it, which raises payment processing cost.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We have crossed one lakh customers."
+     },
+     {
+      "doc": "T2",
+      "quote": "Currently, we are tracking roughly twice as fast."
+     },
+     {
+      "doc": "T2",
+      "quote": "Postpaid is like not even thousand crore in a month, let's just say that."
+     }
+    ],
+    "watch": "It is unsecured consumer credit run through partner lenders; the earlier version was pulled back, and no revenue or credit-quality figures are disclosed."
+   },
+   {
+    "name": "AI agent services sold to merchants",
+    "kind": "business_line",
+    "what": "Paytm is building AI agents for small businesses (marketing, customer outreach and similar tasks) and selling them for a subscription, a usage fee or both. It reports first paying customers, including a monthly platform fee on a programme with Meta, and says something for large businesses is in preparation. The CEO calls it future upside beyond payments and financial services, to be reported within marketing services.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "First revenue of a few lakhs was mentioned on the July 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No number. On when it becomes meaningful: 'by the same quarter next year, we should look at what it has done.'",
+     "market": null
+    },
+    "numbers_note": "The only revenue indication is 'few lakhs', which is far below ₹1 crore. Management did not accept an analyst's suggested milestone of ₹500 crore or 5% of revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Revenue today is a few lakhs against sales of ₹9,554 crore. Management says revenue per merchant is small and it will show as a small contribution for some time.",
+    "earnings_effect": "Not stated for this line specifically. Management says its internal AI spending is no drag and pays back within the same quarter.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "I'm very happy that some of our products have started showing up few lakhs of revenue"
+     },
+     {
+      "doc": "T1",
+      "quote": "But right now we are focused on creating agents for small businesses."
+     },
+     {
+      "doc": "T1",
+      "quote": "It's a small revenue per merchant."
+     }
+    ],
+    "watch": "Revenue is negligible, the pricing model is still being chosen, and there is no evidence yet that small merchants will pay for it at scale."
+   },
+   {
+    "name": "International merchant payments and lending (UAE, Europe, Indonesia, Singapore)",
+    "kind": "geography",
+    "what": "Through its subsidiary Paytm Cloud Technologies, Paytm is taking its merchant payments and lending stack abroad. It set up a UAE company in which Abbar Global took 49%, obtained a payment institution licence in Luxembourg and put EUR 9 million into that company, incorporated an Indonesian subsidiary, and approved up to ₹200 crore of investment alongside a partnership with Singapore's Funding Societies. The board has cleared up to ₹500 crore over twelve months for this subsidiary.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "UAE entity incorporated April 2025; further steps from December 2025 through November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "These are equity investments, not capex or revenue: an enabling limit of up to ₹500 crore; up to ₹200 crore for Funding Societies, of which about ₹162 crore is for 19.1% of CardUp; EUR 9 million into Paytm Europe (no rupee rate given, not converted); about ₹8.15 crore subscribed in Indonesia.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or target for any overseas market; they give only investment amounts.",
+    "earnings_effect": "Investment phase. Management describes the money as seed investments and funding for overseas ventures; no profit or loss figures are given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we took an enabling resolution that we can put up to 500 crores in the subsidiary."
+     },
+     {
+      "doc": "F022",
+      "quote": "comprising 49% of the post-issue paid-up share capital of PAPL, with effect from February 13, 2026."
+     },
+     {
+      "doc": "F069",
+      "quote": "INR 162 Crores (Indian Rupees One Hundred Sixty Two Crores Only) for a 19.1% stake in CardUp Pte. Ltd."
+     }
+    ],
+    "watch": "No overseas revenue has been reported, the Funding Societies investment is still subject to due diligence and approvals, and the Indonesian tie-up with FLIP appears only as a clarification of a news report."
+   },
+   {
+    "name": "Payment aggregator licences and reopening of online merchant onboarding",
+    "kind": "customer_class",
+    "what": "The RBI authorised subsidiary Paytm Payments Services as a payment aggregator for online payments in November 2025 and for offline and cross-border payments in December 2025. This ended a period in which Paytm could not sign new online merchants. Paytm moved its offline merchant business into the same subsidiary, put ₹2,250 crore into it, and is hiring enterprise sales staff to win online and direct-to-consumer merchants.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Online authorisation 26 November 2025; offline and cross-border 17 December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹2,250 crore is an equity investment in the wholly owned subsidiary, not capex. Online is described only as a very meaningful double-digit share of merchant GMV; no revenue is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says online is a double-digit share of merchant GMV and is growing fast, but gives no revenue or margin for it, so the added share of sales cannot be sized.",
+    "earnings_effect": "Management says online carries margin through platform fees, EMI and card products. Merging the online and offline platforms caused a one-time rise in cloud costs in the September 2026 quarter, with some to continue next quarter.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "online had a headwind that we did not have permission to onboard new customers for about half the year."
+     },
+     {
+      "doc": "T3",
+      "quote": "It is a very meaningful double digits GMV."
+     },
+     {
+      "doc": "F005",
+      "quote": "investment of INR 2,250 crores (Indian Rupees Two Thousand two Hundred and Fifty Crores only)"
+     }
+    ],
+    "watch": "Large online merchants bargain hard; Paytm let one large loss-making customer go in the September 2026 quarter, which left merchant GMV roughly flat on the previous quarter."
+   },
+   {
+    "name": "Wealth as a third pillar: Paytm Money and margin trading funding (MTF)",
+    "kind": "product",
+    "what": "Management names wealth (equity broking and mutual fund distribution through Paytm Money) as the third leg after payments and credit. It has begun lending its own cash to broking customers through MTF and put a further ₹100 crore into Paytm Money in September 2026. On the latest call it said broking is doing well on MTF but weak market volumes have held back scale-up.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Paytm Money is an existing business; the MTF push was first described on the January 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Make Paytm Money a top five player in less than three years; more disclosure once it is a high single-digit share of revenue.",
+     "market": null
+    },
+    "numbers_note": "In January 2026 management put Paytm Money at 'low to mid single digits' of revenue; no exact figure is given. The ₹100 crore is an equity investment in the subsidiary.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "It was a low to mid single-digit share of revenue in January 2026, and management speaks of it reaching a high single-digit share and aims for a top-five position within three years.",
+    "earnings_effect": "Management says MTF gives a very good return on the company's cash; no margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Currently, it's low to mid single digits."
+     },
+     {
+      "doc": "T4",
+      "quote": "And we want to make Paytm Money a top five player in less than next three years."
+     },
+     {
+      "doc": "F058",
+      "quote": "additional investment of INR 100 crore (Indian Rupees One Hundred Crore only) in its wholly owned subsidiary"
+     }
+    ],
+    "watch": "The latest call names equity broking and wealth, including gold, among the few areas facing headwinds, and MTF puts Paytm's own cash at risk."
+   },
+   {
+    "name": "Wallet (prepaid instrument) licence, in principle",
+    "kind": "product",
+    "what": "On 13 November 2026 the RBI gave Paytm Payments Services in-principle authorisation to issue prepaid payment instruments such as a wallet. Final authorisation is still needed before it can be offered. Paytm lost its wallet when its associate payments bank was restricted in 2024, and management wants it back for completeness.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Applied by Q1 FY2027; in-principle authorisation dated 13 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹500 crore is the wallet profitability management cited for January 2024. In January 2026 management said the product is no longer that big in the industry and gave no new figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only figure is the old wallet's ₹500 crore profitability from January 2024, which management explicitly says should not be expected again.",
+    "earnings_effect": "Not stated for the new wallet.",
+    "evidence": [
+     {
+      "doc": "F068",
+      "quote": "The Company had mentioned in its Q1 FY2027 earnings release that PPSL has applied for a wallet license."
+     },
+     {
+      "doc": "T4",
+      "quote": "We had talked about wallet profitability being Rs 500 crores in January 2024."
+     }
+    ],
+    "watch": "Final authorisation has not been granted, and management itself says wallets matter less than they did three years ago."
+   },
+   {
+    "name": "Paytm Check-in (AI chat-based travel and commerce app)",
+    "kind": "product",
+    "what": "Paytm launched a separately branded consumer app in which an AI agent handles the whole booking by chat. Management calls it an experiment to test whether Indian consumers accept an agent interface, and says conversion is several times that of a normal tap-based flow.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Discussed from the January 2026 call; described in May 2026 as launched a few quarters earlier",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Only conversion rates are given, not revenue or user numbers.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, users or target, and management calls it an experiment.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "It is one of the AI-first products that we talked about"
+     },
+     {
+      "doc": "T3",
+      "quote": "And this is our experiment."
+     }
+    ],
+    "watch": "It is an experiment with no disclosed scale, and travel is named as a headwind area on the latest call."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-19",
+    "kind": "partnership",
+    "with": "Funding Asia Group Pte. Ltd. (Funding Societies), Singapore",
+    "what": "Paytm Singapore's board approved a partnership including investment of up to ₹200 crore in Funding Societies subsidiaries, starting with about ₹162 crore for 19.1% of its payments arm CardUp; it is subject to due diligence and approvals.",
+    "opens": "A foothold in South-East Asian small-business payments and lending.",
+    "value_cr": 200,
+    "doc": "F069",
+    "quote": "INR 162 Crores (Indian Rupees One Hundred Sixty Two Crores Only) for a 19.1% stake in CardUp Pte. Ltd."
+   },
+   {
+    "date": "2026-02-13",
+    "kind": "joint_venture",
+    "with": "Abbar Global Opportunities Holdings Limited (Abu Dhabi Global Market)",
+    "what": "Abbar was allotted 49% of Paytm Arab Payments L.L.C., which is now a 51% step-down subsidiary.",
+    "opens": "Distribution of Paytm's merchant payments and financial services stack in the UAE with a local partner.",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "comprising 49% of the post-issue paid-up share capital of PAPL, with effect from February 13, 2026."
+   },
+   {
+    "date": "2026-10-27",
+    "kind": "partnership",
+    "with": "Meta",
+    "what": "Paytm charges merchants a monthly platform fee and takes a percentage of spend on an AI marketing service run with Meta.",
+    "opens": "First paid use of Paytm's AI services for small merchants.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We are working with Meta and Google, actually rather Meta, where we are charging a monthly platform fee."
+   },
+   {
+    "date": "2025-11-28",
+    "kind": "acquisition",
+    "with": "Other shareholders of Paytm Insuretech, Paytm Financial Services and Foster Payment Networks",
+    "what": "Paytm bought out the remaining stakes to make these group companies wholly owned, as part of simplifying its structure.",
+    "opens": "Nothing new commercially; it is a clean-up of group structure.",
+    "value_cr": null,
+    "doc": "F004",
+    "quote": "67.55% equity shares of Paytm Insuretech Private Limited."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A merchant fee (MDR) is being introduced on UPI merchant payments above ₹2,000; it was postponed from 15 October 2026 to after Diwali with no date in the documents.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "We're ready. The industry is ready."
+   },
+   {
+    "condition": "The government's PIDF subsidy for deploying payment devices has ended, removing about ₹80 crore a quarter of income; management says it has been offsetting this through subscription pricing and more targeted sales effort.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "So last quarter, this number was some Rs 80 crores."
+   },
+   {
+    "condition": "AI is being used across sales, collections, service and coding; management says it lowers cost and lifts revenue within the same quarter.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I mean, every dollar that we spend on AI has more dollars made than ever."
+   },
+   {
+    "condition": "The consumer credit cycle has turned; lenders want to do unsecured personal loans again after many weak quarters, reviving Paytm's personal-loan distribution.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So, now that these things are starting to turn around, we are seeing significant upside on the consumer side."
+   },
+   {
+    "condition": "The ban on online real money gaming ended a small advertising income stream and closed the First Games subsidiary, which also faces a GST demand.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "It was about 1% of our total revenue."
+   }
+  ],
+  "summary": "The largest new item is regulatory: a merchant fee on UPI payments above ₹2,000, which management estimates at slightly more than ₹700 crore a year at current volumes, about 7% of the ₹9,554 crore trailing sales. Management says nearly all of it would reach profit, which is large against a latest-quarter operating profit of roughly ₹265 crore, but it had not gone live at the time of the last call and the date rests with NPCI. Second, payment aggregator licences reopened online merchant onboarding, the relaunched Postpaid credit line is ramping about twice as fast as the first version, and wealth (Paytm Money with margin funding) is being built from a low to mid single-digit share of revenue. No revenue is disclosed for any of these. Third, the genuinely new businesses are tiny or pre-revenue: AI agent services for merchants earn a few lakhs, and the overseas push into the UAE, Luxembourg, Indonesia and Singapore so far shows only investments, within a limit of up to ₹500 crore. The core business is what is driving results today, with sales up 28.5% and management targeting a 15-20% EBITDA margin in two to three years. Unproven or adverse points include the fee's start date and how much is kept, the loss of a large online merchant, a lender returning to default-loss guarantees that will front-load cost next quarter, and a ₹703.66 crore GST demand on the discontinued gaming subsidiary.",
+  "nothing_new_because": null
+ }
+}

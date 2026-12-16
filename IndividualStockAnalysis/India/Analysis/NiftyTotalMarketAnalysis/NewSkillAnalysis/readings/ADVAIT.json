@@ -1,0 +1,1145 @@
+{
+ "symbol": "ADVAIT",
+ "stamp": "e30f19b8d3190a3fb70861f7be0bc925",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:55:02",
+ "usage": {
+  "input": 109291,
+  "output": 25398,
+  "seconds": 224
+ },
+ "cost_usd": 1.890248,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 839.0,
+   "sales_prev_ttm_cr": 566.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 221.0,
+   "sales_growth_latest_quarter": 0.40764331210191074,
+   "opm_pct": 14.0,
+   "industry": "Other Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 1163
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106849145",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-06-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106656955",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540349",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-01",
+    "title": "Investor presentation",
+    "doc_id": "106838830",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106734333",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106519605",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Confirmation for L1 stage Successful bidder - Procurement of Centre Tower Crane for Mechanized Erection of Transmission Line Towers under Vendor Development.'.",
+    "doc_id": "106523685",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Confirmation for L1 stage Successful bidder - Procurement of Centre Tower Crane for Mechanized Erection of Transmission Line Towers under Vendor Development.'.",
+    "doc_id": "106523898",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Updates — 'Non-binding Memorandum of Understanding executed by AdvaitGreenergy Private Limited, Subsidiary Company'.",
+    "doc_id": "106525363",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Standalone and Consolidated Unaudited Financial Results for the quarter and nine months ended on December 31, 2025, approved at the Board meeting held on February 11, 2026.",
+    "doc_id": "106529913",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Updates — 'Statement of Deviation or Variation in utilization of funds raised under Regulation 32 of SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015 for the Quarter and nine months ended December 31, 2025'.",
+    "doc_id": "106530263",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Advait Energy Transitions Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106530753",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — 'Intimation Confirmation for L1 stage Successful bidder for 150 MW/ 300 MWh from the project Request for Setting up of Projects of 335 MW / 670 MWh Standalone Battery Energy Systems in Gujarat under Tariff-Based Competitive Bidding with Viability Gap Funding supported through PSDF (Phase-VIII)'.",
+    "doc_id": "106531748",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "News Verification — The Exchange has sought clarification from Advait Energy Transitions Limited with respect to recent news item captioned HEC Infra Projects bags &#8377;100 cr order from Dakshin Gujarat Vij Co. The response from the Company is awaited.",
+    "doc_id": "106551533",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "News Verification — The Exchange has sought clarification from Advait Energy Transitions Limited with respect to recent news item captioned HEC Infra Projects bags &#8377;100 cr order from Dakshin Gujarat Vij Co. The response from the Company is attached.",
+    "doc_id": "106553038",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106557013",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Memorandum of Understanding/Agreements — Memorandum of Understanding/Agreements",
+    "doc_id": "106557137",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'Order received - Supply, Installation, Testing and Commissioning of 11 KV Medium Voltage Covered Conductor (MVCC) Amreli District PGVCL Package 10'.",
+    "doc_id": "106575597",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'Order received - Supply, Installation, Testing and Commissioning of 11 KV Medium Voltage Covered Conductor (MVCC) Surendranagar District PGVCL Package 11'.",
+    "doc_id": "106575600",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'Order received - Supply, Installation, Testing and Commissioning of 11 KV Medium Voltage Covered Conductor (MVCC) Rajkot District PGVCL Package 9'.",
+    "doc_id": "106575602",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'Order received - Supply, Installation, Testing and Commissioning of 11 KV Medium Voltage Covered Conductor (MVCC) Morbi District PGVCL Package 7'.",
+    "doc_id": "106575604",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'Order received - Supply, Installation, Testing and Commissioning of 11 KV Medium Voltage Covered Conductor (MVCC) Bhavnagar District PGVCL Package 8'.",
+    "doc_id": "106575607",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106576204",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — 'Intimation under Regulation 30 of Securities and Exchange Board of India (Listing Obligation and Disclosure Requirements) Regulations, 2015 Winding up of Wholly Owned Subsidiary named Advait Energy Holdings AS - Norway based'.",
+    "doc_id": "106577989",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Updates — 'Intimation Confirmation for L1 stage successful bidder '.",
+    "doc_id": "106587032",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106595689",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106602936",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Agreements — Agreements - MOU signed during 3rd India - Nordic summit",
+    "doc_id": "106629272",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Advait Energy Transitions Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106643155",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Investors Presentation'.",
+    "doc_id": "106644134",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Acquisition — Acquisition - Incorporation of new Subsidiary named \"Advait BESS Bhesaan Private Ltd\"",
+    "doc_id": "106644191",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "General Updates — General Updates - Clarification",
+    "doc_id": "106649463",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106652730",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Updates — 'Disclosures received under Regulation 10(5) of SEBI (Substantial Acquisition of Sharesand Takeovers) Regulations, 2011 in respect of proposed acquisitions by Mr. Shalin Sheth'.",
+    "doc_id": "106658946",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Updates — 'Disclosure received under Regulation 29(2) of SEBI (Substantial Acquisition of Sharesand Takeovers) Regulations, 2011.'.",
+    "doc_id": "106666808",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106689128",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106693397",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106693401",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106693405",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106693406",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — 'Intimation - Report under Regulation 10(7) of SEBI (Substantial Acquisition ofShares and Takeovers) Regulations, 2011 ( SEBI SAST Regulations ) - Acquisition ofequity shares pursuant to interse Promoter Transfer as Gift'.",
+    "doc_id": "106694185",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 22, 2026.",
+    "doc_id": "106707199",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Advait Energy Transitions Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106730984",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Approved the Unaudited Financial Results (Standalone and Consolidated) for the quarter ended June 30, 2026, duly reviewed and recommended by the Audit Committee and approved by the Board of Directors of the Company and reappointment of Mr. Ramesh Kumar Agrawal for further term of 5 years subject to approval of shareholders.",
+    "doc_id": "106731001",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106736442",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106748201",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106751426",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106756119",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106785469",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Updates — 'Master supply Agreement executed between Advait battery ecosystems Pvt Ltd and Hithium'.",
+    "doc_id": "106797179",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "General Updates — Grant of Electricity Distribution Licence by HERC to Consortium in which the Company is a Member",
+    "doc_id": "106823410",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Advait Energy Transitions Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836817",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 30, 2026.,for appointment of Mr. Vimal Kishore Yadav as Chief Operating Officer of the Company",
+    "doc_id": "106836873",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 30, 2026., for ESOP grant options to employees and acquisition of additional shares of subsidiaries",
+    "doc_id": "106836900",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Powering the Transition: Advait Energy Transitions Reports 88.5% Growth in Q2 FY27 Profit; Order Book Reaches &#8377;1,574.8 Crore\".",
+    "doc_id": "106837041",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts - DGVCL, Vyara Division",
+    "doc_id": "106845153",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106845166",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106864010",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106887328",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106887333",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Advait Energy Transitions makes specialised power-transmission products (OPGW optical ground wire, aluminium-clad steel wire, stringing tools, emergency restoration systems) and does transmission and distribution EPC for state utilities and private EPC firms. Its Power Transmission Solutions (PTS) arm had revenue of ₹299.4 crore in H1 FY27. Its New & Renewable Energy (NRE) arm, mainly the subsidiary Advait Greenergy (AGPL), does solar, battery-storage and green-hydrogen EPC and had revenue of ₹100.8 crore in H1 FY27. The order book was ₹1,574.83 crore at 30 September 2026, 68% PTS and 32% NRE. Management says about 60-62% of what it sells today is EPC and about 38% is manufacturing.",
+  "new": [
+   {
+    "name": "Battery energy storage (BESS) container manufacturing, 2.5 GWh at Gangad",
+    "kind": "capacity",
+    "what": "A step-down subsidiary, Advait Battery Ecosystem, is building a 2.5 GWh a year BESS assembly plant (expandable to 5 GWh) inside the new 4,00,000 sq. ft. Gangad facility. Final plant and machinery orders are placed and a supply agreement for up to 1 GWh of battery cells has been signed with Hithium. It would move the company from BESS EPC into making the battery containers, which management says are 60-65% of a BESS project's value.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Plant and machinery ordered in Q1 FY27; Hithium agreement signed 18 September 2026; plant expected operational by Q4 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "40% to 60% capacity utilisation in the plant's first year; revenue of INR 1,000 crores to INR 1,100 crores per GWh at full utilisation; expansion to 5 GWh by FY28-FY29",
+     "market": null
+    },
+    "numbers_note": "Capex for BESS alone is not given; in February 2026 management put total AGPL capex for electrolysers and BESS together at about ₹180-200 crore. The start date has slipped: the June 2026 call expected the plant in September-October 2026 with ₹100-200 crore of FY27 business, while the November 2026 call says Q4 FY27. On the same November call a utilisation of 40-45% was also agreed to.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "2.5 GWh at 40-60% utilisation and ₹1,000-1,100 crore per GWh works out to roughly ₹1,000-1,650 crore a year, against trailing sales of ₹839 crore. No external supply orders for the plant are disclosed yet.",
+    "earnings_effect": "Management says NRE EBITDA margins of about 7-8% will improve through manufacturing, and that group EBITDA margin should reach 15% once the manufacturing set-up is established. No margin specific to BESS manufacturing is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For our 2.5 GWh BESS manufacturing facility, which can be expandable up to 5 GWh, We have placed the final plant and machinery orders, and the plant is expected to be operational by Q4 financial year '27."
+     },
+     {
+      "doc": "T1",
+      "quote": "Okay, per GWh if you are asking, then it will be on the scale of INR 1,000 crores to INR1,100 crores of revenue and per GWh."
+     },
+     {
+      "doc": "T1",
+      "quote": "And, for the capacity utilization, we are looking forward for anywhere about 40% to 60% capacity utilization for the first year of the plant capacity."
+     }
+    ],
+    "watch": "The plant is not yet running, its start has already moved from September-October 2026 to Q4 FY27, and no third-party orders for its output are disclosed."
+   },
+   {
+    "name": "BESS asset ownership (build-own-operate storage projects for GUVNL)",
+    "kind": "business_line",
+    "what": "The company has won two grid-scale storage projects that it will own and operate for Gujarat's power utility GUVNL: 50 MW / 100 MWh at Radhanpur and 150 MW / 300 MWh at Bhesan, Junagadh, both with viability gap funding. The battery storage purchase agreement for the second was signed on 1 June 2026 through a new subsidiary. This is a move from selling products and EPC into owning assets that earn long-term capacity revenue, and management says the asset on the parent balance sheet will be moved to a separate asset platform.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "First IPP BESS project started in 2025; second project won in February-March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "ambition to build a GW-scale portfolio of renewable and energy storage assets over the next three years",
+     "market": null
+    },
+    "numbers_note": "No revenue from operating the assets is reported yet. The BESS EPC revenue booked so far (AGPL ₹46.58 crore in Q1 FY27 and ₹49.14 crore in FY26) is EPC work on the company's own build-own-operate project, done through the subsidiary. The Q1 FY27 presentation showed the 50 MW project's scheduled commercial operation date as November 2026 and the 150 MW project's as November 2027; the October 2026 presentation labels the 50 MW project completed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give project sizes (200 MW / 400 MWh in total) and subsidy per MWh but no tariff or annual revenue for the assets, so the sales contribution cannot be sized.",
+    "earnings_effect": "Management puts return on capital for development projects at about 12% to 15%, below manufacturing (25-30%) and EPC (15-25%). The build-out is debt-funded: debt-to-equity rose to 0.86 times at September 2026 from 0.42 times at March 2026.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In BESS storage, we secured the new order of 150 Mw /300 MWh standalone BESS system in Junagadh, Gujarat."
+     },
+     {
+      "doc": "T2",
+      "quote": "Sir, electricity generation revenue will be reported in special purpose vehicle -SPV company separately."
+     },
+     {
+      "doc": "T3",
+      "quote": "And for our development project, the ROCE will be about 12% to 15%."
+     }
+    ],
+    "watch": "Owning assets ties up capital at lower returns and has already roughly doubled leverage in six months; the company says it plans an equity raise in Q3 or Q4."
+   },
+   {
+    "name": "Electrolyser manufacturing for green hydrogen",
+    "kind": "business_line",
+    "what": "AGPL inaugurated a 30 MW alkaline electrolyser semi-assembly line at Kadi on 13 March 2026 and plans a larger plant at Gangad, with 300 MW allocated under the SECI production-linked incentive scheme. It has completed a 300 kW project for THDC and a 1 MW project for a private client, and tested a 5 MW batch in front of more than 13 Indian green-hydrogen players. The 30 MW line has no commercial orders yet; management calls it a demonstration facility that will show up in the numbers in FY28.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Entered hydrogen in 2022; 30 MW assembly line commissioned March 2026",
+    "numbers": {
+     "revenue_cr": 6.19,
+     "revenue_period": "FY26 (AGPL green hydrogen EPC)",
+     "share_of_sales_pct": null,
+     "growth_pct": 7,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "150 MW can book the revenue anywhere between INR 600 to INR 1,000 crores based on the scope",
+     "market": "active inquiry of more than 1 GW, as management puts it"
+    },
+    "numbers_note": "The ₹6.19 crore is green hydrogen EPC revenue, not electrolyser sales. The ₹200 crore capex is the February 2026 figure for the electrolyser factory over the current and next two financial years. Plans changed: the Q1 FY27 presentation showed 300 MW at Gangad, while the November 2026 call says only 150 MW will be made operational in 2027, around Q4, with construction able to reach 1 GW by 2028-29. In February 2026 management guided ₹200-300 crore for the first full year (FY28).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management's earlier guide of ₹200-300 crore in FY28 and its later figure of ₹600-1,000 crore for 150 MW compare with trailing sales of ₹839 crore and FY27 guidance above ₹1,000 crore. There are no booked orders, so the lower end is the more supportable reading.",
+    "earnings_effect": "Management said margins would be around 5% to 10% to start and around 20% in the subsequent year once the supply chain is added; in February 2026 it gave a net margin of 8% to 10%. The business is in its investment phase now.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, to answer your question, for the 30-MW, assembly line that we had inaugurated in March Currently, we are in the market, we are looking out for good opportunities for doing the business."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are looking forward to work on 150 capacity to be operational in 2027, nearly in Q4."
+     },
+     {
+      "doc": "T1",
+      "quote": "150 MW can book the revenue anywhere between INR 600 to INR 1,000 crores based on the scope."
+     }
+    ],
+    "watch": "There are no electrolyser supply orders yet and management itself says green hydrogen economics need 1 to 3 years to become meaningful."
+   },
+   {
+    "name": "Hydrogen fuel cell manufacturing (TECO / AVL technology)",
+    "kind": "technology",
+    "what": "The company has a technology and licensing arrangement with TECO Fuel Cell Technology of Norway and AVL to make PEM fuel cells in India, and signed a further MoU with TECO on 18 May 2026. Targets are stationary power for data centres first, then shipping, ferries and defence. A fuel cell facility is listed in Phase 1 of the Gangad plant, and management promised a sizeable announcement next quarter.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Strategic partnership entered in 2025; MoU signed 18 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 22,
+     "target": "Stationary power applications, including data centre systems – targeted production from Q1 CY2027",
+     "market": "Management personally sees the Indian fuel cell market reaching 500 megawatt in two to three years"
+    },
+    "numbers_note": "The ₹22 crore is the investment in TECO for fuel cell technology shown in the annual report, as cited by an investor on the November 2026 call; management said it is for the manufacturing licence. The investor noted the original TECO filed for bankruptcy in December 2024; management answered that the licence remains intact.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or capacity-based sales figure for fuel cells; management says demand depends on hydrogen costs and may take 2 to 3 years.",
+    "earnings_effect": "Not stated; it is a pre-revenue investment.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Yes, it's a part of getting the license for requirement of manufacturing of the fuel cell, and that remains intact."
+     },
+     {
+      "doc": "T2",
+      "quote": "It will take about 1.5 year from now to put up the manual plant at our level and it will take about 2 years or 3 years to put an automatic plant for the fuel cell."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we are quite hopeful that this will start happening with fuel cell in the next 2 to 3 years as well."
+     }
+    ],
+    "watch": "There is no plant, no order and no market yet, and the status of the technology partner was questioned on the call."
+   },
+   {
+    "name": "Solar EPC through Advait Greenergy",
+    "kind": "business_line",
+    "what": "AGPL builds solar plants for developers, so far mostly balance-of-plant work at Khavda for Adani and KP Group (30 MWp, 100 MWp and 67.5 MWp done). It has now qualified for full EPC and in August 2026 won a ₹116 crore turnkey order for a 200 MW project at Bikaner from KPI Green Energy. Solar EPC was the bulk of AGPL's FY26 revenue but is lumpy: it fell to ₹3.13 crore in Q1 FY27.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "NRE entered in 2022; first solar projects completed in FY26",
+    "numbers": {
+     "revenue_cr": 211.9,
+     "revenue_period": "FY26 (AGPL solar EPC)",
+     "share_of_sales_pct": null,
+     "growth_pct": 121,
+     "order_book_cr": null,
+     "order_value_cr": 116,
+     "capex_cr": null,
+     "target": "Target 250+ MW a year",
+     "market": "Management foresees about 10 to 15 gigawatt of new installations in the Kutch region in the next few years"
+    },
+    "numbers_note": "₹211.90 crore was 79% of AGPL's FY26 revenue; set against FY26 consolidated revenue of ₹714.52 crore that is about 30% (my arithmetic). Q1 FY27 solar EPC revenue was ₹3.13 crore, down 92.86% year on year, and AGPL's H1 FY27 revenue was down 5.2%.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "It delivered about ₹212 crore in FY26 and has a new ₹116 crore order, with management putting capacity at 100-200 MW a year. Management wants NRE at half of sales in 2-3 years, but BESS and electrolysers are meant to drive that, and the rest of the company is growing fast.",
+    "earnings_effect": "Lower margin than the core business: management cites 5% to 7% EBITDA on NRE EPC and 8% to 10% targeted on the KPI Green order, against 17% to 18% on core PTS products. This mix pulled consolidated margin down in FY26.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "211.90 Cr, 79% | 121% YoY"
+     },
+     {
+      "doc": "P1",
+      "quote": "NRE won a ₹116 crore solar EPC order for a 200 MW project from KPI Green Energy, strengthening its renewable execution pipeline."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, we are working towards obtaining an EBITDA of somewhere around, 8% to 10% for the order."
+     }
+    ],
+    "watch": "Revenue is lumpy and low-margin, and depends on a few developer customers."
+   },
+   {
+    "name": "Distribution (DISCOM) EPC: covered conductor and underground cabling for Gujarat utilities",
+    "kind": "business_line",
+    "what": "The company has moved from transmission products into turnkey distribution work for Gujarat's state discoms: medium-voltage covered conductor under RDSS and VKY-2, and now conversion of overhead lines to underground cable. It began with small projects to build qualifications and this became half of standalone revenue in FY26. Fresh wins include about ₹256 crore of discom EPC orders in Q1 FY27 and underground cabling packages from PGVCL and DGVCL.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Described in February 2026 as a recent foray that started with smaller projects",
+    "numbers": {
+     "revenue_cr": 223.18,
+     "revenue_period": "FY26 (standalone, Power DISCOM projects)",
+     "share_of_sales_pct": null,
+     "growth_pct": 145,
+     "order_book_cr": null,
+     "order_value_cr": 256,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹223.18 crore was 50% of standalone FY26 revenue, not of consolidated revenue. Q1 FY27 revenue was ₹49.50 crore, 38% of standalone and up 97%. The ₹256 crore is Q1 FY27 discom EPC order inflow; Q2 FY27 PTS orders of about ₹462 crore were led by PGVCL underground cabling.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "It was ₹223 crore of ₹715 crore consolidated FY26 sales (about 31%) and order inflow of ₹256 crore in Q1 plus a large part of ₹462 crore in Q2 keeps it at that scale. Its share may fall later as management aims for 70-75% manufacturing from 2028-29.",
+    "earnings_effect": "Not stated separately; management says standalone core business EBITDA margin is 17% to 18% and PTS margins have been steady.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "223.18 Cr, 50% | +145% YoY"
+     },
+     {
+      "doc": "P1",
+      "quote": "PTS secured orders of about ₹462 crore. These were led by underground cabling for PGVCL and Emergency Restoration Systems orders from MPPTCL and GETCO."
+     },
+     {
+      "doc": "T3",
+      "quote": "From a segment perspective, the DISCOM, EPC business continues to be key growth driver, contributing about 46% revenue growth for the ninth year '26."
+     }
+    ],
+    "watch": "The work is concentrated in Gujarat state utilities and is working-capital heavy; operating cash flow was weak in FY26."
+   },
+   {
+    "name": "High ampacity conductor plant and PTS capacity expansion at Gangad",
+    "kind": "capacity",
+    "what": "Phase 1 of the Gangad facility adds a new product, high ampacity conductors (12,000 km a year), which the company currently installs in reconductoring EPC jobs but does not make. It also adds a tower erection crane and expands ERS, stringing tools and OPGW capacity. Phase 1 is planned to be operational by Q4 FY27 and is the basis of the plan to turn the company from mostly EPC to mostly manufacturing.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Under construction in 2026; Phase 1 operational by Q4 FY27",
+    "numbers": {
+     "revenue_cr": 41.33,
+     "revenue_period": "FY26 (standalone reconductoring HTLS EPC projects, the existing related activity)",
+     "share_of_sales_pct": null,
+     "growth_pct": 27,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": "if we run the plant in full capacity, we should be able to do the manufacturing sales of more than INR 2,500 crores",
+     "market": null
+    },
+    "numbers_note": "The ₹41.33 crore is existing reconductoring EPC revenue, not conductor manufacturing sales, which have not begun. Capex of about ₹100 crore for the PTS division was stated in February and June 2026; total FY27 capex across the group was guided at ₹300-350 crore, with ₹101 crore spent in H1 and ₹140 crore planned for H2. Capital work-in-progress was ₹159.71 crore at September 2026.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management says the PTS capex at full capacity supports manufacturing sales of more than ₹2,500 crore, about three times trailing sales of ₹839 crore. That is a full-utilisation ceiling for all PTS products, not a forecast for conductors alone.",
+    "earnings_effect": "Positive for margins as stated: management targets 70% to 75% manufacturing from 2028-29, says manufacturing earns a return on capital above 25% to 30%, and expects group EBITDA margin of 15% once the manufacturing set-up is established.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But broadly I can see the capex what we've been putting for the PTS side, if we run the plant in full capacity, we should be able to do the manufacturing sales of more than INR 2,500 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "As per our new integrated manufacturing plan, our company is aiming to be 70% to 75% manufacturing, from the year 2028-29 based on the new facilities that are coming."
+     }
+    ],
+    "watch": "The plant is not yet operating and the ₹2,500 crore figure assumes full utilisation of capacity that has no disclosed order backing."
+   },
+   {
+    "name": "Indigenous Emergency Restoration Systems (ERS)",
+    "kind": "product",
+    "what": "ERS are modular aluminium-alloy bypass towers that restore a transmission line in days after a tower failure; the company says its ERS was the first developed, made and commissioned in India. Revenue so far is small, but the company has now won its largest ERS orders, including one it put at ₹70 crore, plus orders from GETCO and MPPTCL in August 2026. ERS capacity is being raised from 300+ to 360 towers a year.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Manufacturing division set up in 2022; first Make in India ERS commissioned in 2024; large orders from Q3-Q4 FY26",
+    "numbers": {
+     "revenue_cr": 6.5,
+     "revenue_period": "FY26 (standalone)",
+     "share_of_sales_pct": null,
+     "growth_pct": -38,
+     "order_book_cr": null,
+     "order_value_cr": 70,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹70 crore order was described on the June 2026 call as ERS supply 'to MNRE'; the exchange filing of 4 February 2026 records an ERS order from MSETCL without a value. Q1 FY27 ERS revenue was ₹2.53 crore. In Q1 FY27 the company also bid in ERS tenders at GETCO, BSPTCL and MPPTCL with a combined value of about ₹134 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "A ₹70 crore order to be delivered over about 4 to 6 quarters, plus tenders of about ₹134 crore of which GETCO and MPPTCL orders have since been won, against trailing sales of ₹839 crore.",
+    "earnings_effect": "Not stated for ERS specifically; it is a manufactured product, which management says earns higher returns than EPC.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "And I think this was the first ERS indigenously developed, manufactured, supplied and commissioned in India."
+     },
+     {
+      "doc": "T2",
+      "quote": "We have successfully secured supply of ERS for the company amounting to INR70 crores to MNRE."
+     },
+     {
+      "doc": "T3",
+      "quote": "And our revenue for the biggest orders will start from the Q4 of this year to be continued for about 4 to 6 quarters for the coming year for the current orders what we received."
+     }
+    ],
+    "watch": "Revenue recognised is still tiny (₹6.5 crore in FY26) and demand comes in lumpy utility tenders."
+   },
+   {
+    "name": "Electricity distribution licence in Gurugram and Nuh (consortium member)",
+    "kind": "business_line",
+    "what": "In October 2026 the Haryana regulator granted an electricity distribution licence for the Gurugram and Nuh districts to a consortium led by Eleven Power Private Limited, in which the company is a participating member. This would be a first step into running a distribution business outside Gujarat. The documents give no detail on the company's share, investment or role.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Licence grant disclosed 21 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no stake, revenue, capex or timeline for this licence, and it was not discussed on the November 2026 call.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F046",
+      "quote": "Grant of Electricity Distribution Licence by HERC to Consortium in which the Company is a Member"
+     },
+     {
+      "doc": "F046",
+      "quote": "Power Private Limited, in which the Company is a participating member."
+     }
+    ],
+    "watch": "Nothing is disclosed about the company's economic interest or obligations in the consortium."
+   },
+   {
+    "name": "Tower erection crane for mechanised transmission tower erection",
+    "kind": "product",
+    "what": "The company was the lowest bidder in a Power Grid Corporation vendor-development tender for a centre tower crane used to erect transmission towers mechanically. The crane is listed among the new products for the Gangad plant. It is a small first step into a new tool category.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "L1 confirmation received 6 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1.96,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹1,96,21,180 including taxes, converted to ₹1.96 crore; this was an L1 position, with the award to follow.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only figure is a ₹1.96 crore vendor-development order; no volume or target is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F002",
+      "quote": "Limited (PGCIL) on February 6, 2026, having order value of ₹ 1,96,21,180/- including taxes."
+     }
+    ],
+    "watch": "It is a single development order with no stated follow-on demand."
+   },
+   {
+    "name": "Carbon credit and I-REC services",
+    "kind": "business_line",
+    "what": "The company offers carbon credit registration, I-REC issuance and related advisory, now housed in a new subsidiary incorporated in April 2026. It has taken on customers in mobility, textiles and paper. Revenue is negligible so far.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Dedicated subsidiary incorporated 27 April 2026; the activity existed earlier inside the group",
+    "numbers": {
+     "revenue_cr": 0.16,
+     "revenue_period": "FY26 (AGPL carbon business)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "A further ₹0.04 crore of sustainability consultancy was booked in the parent in FY26.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "FY26 revenue was ₹0.16 crore against consolidated sales of ₹715 crore and no target is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "In Single Month, Carbon division has issued 63,000 I-RECs for Nepal Based Client."
+     }
+    ],
+    "watch": "It is immaterial to sales today and the documents give nothing to suggest that changes soon."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Aggregate PTS order inflow in Q2 FY27, led by PGVCL underground cabling and ERS orders (overlaps some individual orders below)",
+    "customer": "PGVCL, MPPTCL, GETCO and others",
+    "value_cr": 462,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "PTS secured orders of about ₹462 crore. These were led by underground cabling for PGVCL and Emergency Restoration Systems orders from MPPTCL and GETCO."
+   },
+   {
+    "date": "2026-03-31",
+    "what": "Letter of intent to set up, own and operate a 150 MW / 300 MWh standalone battery storage project in Gujarat; value not stated",
+    "customer": "Gujarat Urja Vikas Nigam Limited (GUVNL)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F018",
+    "quote": "150MW/300MWh - Standalone Battery Energy Storage Systems (BESS) in Gujarat"
+   },
+   {
+    "date": null,
+    "what": "Aggregate EPC orders from Gujarat discoms in Q1 FY27",
+    "customer": "Gujarat-based discoms",
+    "value_cr": 256,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Secured our significant business from Gujarat based various Discoms, with EPC orders amounting to approximately ₹256 Cr."
+   },
+   {
+    "date": null,
+    "what": "Largest EPC order, distribution work for PGVCL, as cited by an investor from the company's presentation",
+    "customer": "Paschim Gujarat Vij Company Ltd (PGVCL)",
+    "value_cr": 216,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "So sir, my next question is, so in this presentation, as we have mentioned that we have got our largest EPC order of INR216 crores from PGVCL."
+   },
+   {
+    "date": "2026-08-17",
+    "what": "Turnkey solar EPC for a 200 MW ground-mounted project at Bikaner, Rajasthan, won by AGPL",
+    "customer": "KPI Green Energy Limited",
+    "value_cr": 116,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "NRE won a ₹116 crore solar EPC order for a 200 MW project from KPI Green Energy, strengthening its renewable execution pipeline."
+   },
+   {
+    "date": null,
+    "what": "Supply of Emergency Restoration Systems, the company's largest ERS order",
+    "customer": "Stated on the call as MNRE",
+    "value_cr": 70,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We have successfully secured supply of ERS for the company amounting to INR70 crores to MNRE."
+   },
+   {
+    "date": "2026-07-06",
+    "what": "Turnkey supply and installation of 11 kV medium voltage covered conductor under the VKY-2 scheme",
+    "customer": "Dakshin Gujarat Vij Company Ltd (DGVCL)",
+    "value_cr": 51.62,
+    "new_segment": false,
+    "doc": "F031",
+    "quote": "Kalyan Yojana-2 (VKY-2) Scheme / or other scheme of ₹ 51,61,56,375.00/- on July 6, 2026."
+   },
+   {
+    "date": null,
+    "what": "First direct EPC order in Uttarakhand state",
+    "customer": null,
+    "value_cr": 33,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We have successfully secured the first direct business in Uttarakhand state by securing the first EPC order amounting to INR33 crores."
+   },
+   {
+    "date": null,
+    "what": "EPC order for re-conductoring of old conductor",
+    "customer": "GETCO",
+    "value_cr": 27,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We have also received the EPC order amounting to about INR27 crores from GETCO for re-conductoring of the old conductor."
+   },
+   {
+    "date": "2026-08-10",
+    "what": "Design, manufacture and supply of Emergency Restoration System for 400 kV class lines; value not stated",
+    "customer": "Gujarat Energy Transmission Corporation Limited (GETCO)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F040",
+    "quote": "Emergency Restoration System (ERS) for 400KV and suitable to use for 220kV/132kV/66kV"
+   }
+  ],
+  "order_book": {
+   "value_cr": 1574.83,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "Order book of ₹1,574.83 crore as of 30 September 2026, up 47% YoY."
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-18",
+    "kind": "partnership",
+    "with": "Hithium",
+    "what": "Master supply agreement for up to 1 GWh of 314 Ah LFP battery cells over twelve months",
+    "opens": "Secures cell supply for the planned 2.5 GWh BESS assembly plant",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "It is backed by a Master Supply Agreement (MSA) with Hithium for up to 1 GWh of LFP battery cells."
+   },
+   {
+    "date": "2026-05-18",
+    "kind": "mou",
+    "with": "TECO Fuel Cell Technology AS, Norway",
+    "what": "MoU for knowledge transfer and joint engineering in hydrogen fuel cell technology, signed at the India-Nordic Summit",
+    "opens": "Domestic fuel cell manufacturing for stationary power, including data centres, and other sectors",
+    "value_cr": null,
+    "doc": "F023",
+    "quote": "entered into a Memorandum of Understanding (“MoU”) with TECO Fuel Cell Technology AS,"
+   },
+   {
+    "date": "2026-10-21",
+    "kind": "partnership",
+    "with": "Consortium led by Eleven Power Private Limited",
+    "what": "Consortium granted an electricity distribution licence for Gurugram and Nuh districts by the Haryana regulator",
+    "opens": "Entry into electricity distribution as a licensee",
+    "value_cr": null,
+    "doc": "F046",
+    "quote": "Power Private Limited, in which the Company is a participating member."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Cospower",
+    "what": "MoU to localise BESS container and battery pack manufacturing with technology transfer",
+    "opens": "BESS manufacturing technology and know-how",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Advait Energy Transitions Ltd. has entered into an MoU with Cospower to establish localized BESS container and battery pack manufacturing capabilities in India."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Adaptive Engineering Pvt. Ltd.",
+    "what": "Strategic partnership for battery assembly, energy management systems, SCADA and system integration",
+    "opens": "Integrated BESS manufacturing and solutions platform",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Advait Battery Ecosystems Pvt. Ltd. has entered into a strategic partnership with Adaptive Engineering Pvt. Ltd. to establish an integrated BESS manufacturing and solutions platform in India."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "MEIL",
+    "what": "MoU to jointly pursue power and energy transition projects in India and abroad",
+    "opens": "Access to large-scale projects alongside a bigger execution partner",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Advait Energy Transitions Ltd. has entered into an MoU with MEIL to jointly pursue power and energy transition opportunities across India and international markets."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "RNH Ventures, Sri Lanka",
+    "what": "MoU to explore clean energy opportunities with a proposed two-year exclusive distribution arrangement",
+    "opens": "Sri Lanka as a market for batteries, electrolysers and related products",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "AGPL has entered into an MoU with RNH Ventures, Sri Lanka, to explore clean energy opportunities across Solar EPC, BESS, Green Hydrogen, Fuel Cells and Carbon Credits."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "CENmat",
+    "what": "Non-binding MoU signed at India Energy Week, 27-30 January 2026, on electrolyser technology",
+    "opens": "PEM and AEM electrolyser technology for green hydrogen projects",
+    "value_cr": null,
+    "doc": "F004",
+    "quote": "CENmat - for collaboration between the Parties in relation to PEM & AEM electrolyser"
+   },
+   {
+    "date": "2026-10-30",
+    "kind": "acquisition",
+    "with": "Own subsidiaries (including AGPL, per the November 2026 call)",
+    "what": "Board approved acquiring additional shares of subsidiaries",
+    "opens": "A larger stake in the subsidiary that houses the electrolyser, BESS and solar businesses",
+    "value_cr": null,
+    "doc": "F049",
+    "quote": "for ESOP grant options to employees and acquisition of additional shares of subsidiaries"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Strong tender and developer demand for battery energy storage",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Yes, as mentioned, there is a lucrative market for BESS that we are seeing in terms of the public market tenders and on the developer inquiries, and we are working towards the same."
+   },
+   {
+    "condition": "Tenders and offtake buyers barring equipment bought from China in hydrogen projects",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "they have a very clear mandate that the projects and the molecule development should not have any equipment purchased from the countries like China."
+   },
+   {
+    "condition": "Domestic-content rules (ALMM) for solar from 1 June 2026, which management expects to extend to batteries and electrolysers",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So yes, you are right and this is actually a good signalling because this will be a similar clause addition in even the battery business and the hydrogen electrolysers business in time ahead."
+   },
+   {
+    "condition": "Green hydrogen is not yet cost-competitive, delaying electrolyser and fuel cell demand",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So it's a gradual transition which is happening and we believe that it will take about 1 to 3 years as to have the unit economics to be more meaningful and direct to impact our industry."
+   },
+   {
+    "condition": "Sharp rises in metal, fuel and input prices, which cannot be passed on for some products such as OPGW",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Looking at the margin, madam, in this year we have seen very high growth in the prices of the metals, also the fuel, and lot of ingredients."
+   }
+  ],
+  "summary": "Advait is a fast-growing transmission products and EPC company that is trying to become a manufacturer of energy-transition equipment, and most of what is new is not yet in its sales. Two newer lines already matter: distribution EPC for Gujarat discoms (₹223 crore in FY26) and solar EPC (₹212 crore in FY26, but only ₹3 crore in Q1 FY27), together more than half of FY26 consolidated revenue of ₹715 crore. The larger bets are still being built at the Gangad facility due in Q4 FY27: a 2.5 GWh battery container plant, a high ampacity conductor plant, electrolyser capacity and fuel cells. Management says the battery plant alone could yield ₹1,000-1,100 crore per GWh, 150 MW of electrolysers ₹600-1,000 crore, and the PTS capacity more than ₹2,500 crore at full use, against trailing sales of ₹839 crore. It guides to FY27 revenue above ₹1,000 crore and group EBITDA margin of 15% once manufacturing is established, up from 14.2% in H1 FY27. The company is also starting to own battery storage assets (200 MW / 400 MWh for GUVNL), which management says earn lower returns, and debt-to-equity has risen to 0.86 times from 0.42 times in six months. Unproven: none of the new plants is operating, the battery plant has slipped from September-October 2026 to Q4 FY27, there are no electrolyser or fuel cell orders, and an equity raise is planned.",
+  "nothing_new_because": null
+ }
+}

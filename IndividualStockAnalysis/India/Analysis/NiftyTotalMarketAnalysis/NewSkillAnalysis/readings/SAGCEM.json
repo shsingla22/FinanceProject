@@ -1,0 +1,539 @@
+{
+ "symbol": "SAGCEM",
+ "stamp": "9afd33094b113188752144d403d4cdc8",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:48:54",
+ "usage": {
+  "input": 72032,
+  "output": 11057,
+  "seconds": 97
+ },
+ "cost_usd": 1.018536,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2789.0,
+   "sales_prev_ttm_cr": 2495.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 705.0,
+   "sales_growth_latest_quarter": 0.17109634551495012,
+   "opm_pct": 6.0,
+   "industry": "Cement & Cement Products",
+   "broad_industry": "Cement & Cement Products",
+   "market_value_rank": 1178
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106851180",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106717426",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106631426",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106509485",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Disclosure of material issue — Sagar Cements Limited has informed regarding letter dated 08.01.2026, please find enclosed the disclosure as required under Part A of Schedule III read with Regulation 30(4)(i)(c) of SEBI (LODR) Regulations, 2015 in respect of offer for sale of up to 75,00,000 equity shares of face value of Rs. l 0/- each equivalent to 8.14% of the total issued equity share capital of Andhra Cements Limited (\"Offe",
+    "doc_id": "106491697",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Disclosure of material issue — Sagar Cements Limited has informed regarding Sale of Equity Shares of Andhra Cements Limited held by Sagar Cements Limited, Promoter for achieving Minimum Public Shareholding",
+    "doc_id": "106496417",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Change in Management — change in Management-Re-appointment of Smt.N.Sudha Rani (DIN: 09032212) as Nominee Director of Telangana Industrial Development Corporation Limited",
+    "doc_id": "106499385",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106499389",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — Board meeting held on January 21, 2026 had accorded approval for providing inter corporate loan of upto Rs.125 crores to its Subsidiary Andhra Cements Limited subject to regulatory approvals as may be required.",
+    "doc_id": "106503871",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — Sagar Cements Limited has submitted to the Exchange, Further to our letter dated 13th January, 2026, we are pleased to forward herewith our unaudited stand-alone and consolidated financial results for the third quarter and nine months period ended 31 st December, 2025, which were taken on record and approved by our Board at their meeting held on today, after review by the Audit Committee. We are a",
+    "doc_id": "106503875",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Outcome of the Board Meeting",
+    "doc_id": "106503878",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Press Release — a press release dated January 21, 2026, titled \"Further to our letter of date, we are sending herewith a copy of the Press Release being issued by us in connection with the un-audited financial results for the third quarter and nine months period ended 31 st December 2025.\".",
+    "doc_id": "106503892",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — Newspaper Advertisement under Regulation 47 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106506267",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "General Updates — the company has executed a Corporate Guarantee agreement today i.e. on 24th January, 2026 in favour of Axis Finance Limited for the term loan facility of Rs. 74.00 Crores availed by one of our subsidiary, Sagar Cements (M) Private Limited for its ongoing project expansion.",
+    "doc_id": "106507149",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106557236",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Updates — 'Offer for Sale'.",
+    "doc_id": "106558291",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Disclosure of material issue — Sagar Cements Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106558295",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Disclosure of material issue — Sagar Cements Limited has informed regarding Sale of Equity Shares of Andhra Cements Limited held by Sagar Cements Limited, Promoter for achieving Minimum Public Shareholding",
+    "doc_id": "106561301",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106571492",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Board of Directors of the company at its meeting held on today i.e., 30th March, 2026 has accorded in-principle approval for the proposed merger of one of our subsidiary companies viz., Andhra Cements Limited with the company, which will be subject to necessary appr",
+    "doc_id": "106574470",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Sagar Cements Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106621380",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 13, 2026.",
+    "doc_id": "106621396",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Appointment — Appointment of Mr Bhushan Deshpande as CEO of the New Division w.e.f. July 15, 2026.",
+    "doc_id": "106621407",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"Press Release regarding audited Financial Results (Standalone and Consolidated) for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106621415",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (LODR) Regulations 2015.",
+    "doc_id": "106622725",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106649182",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Friday, 05th June 2026 - Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015(\"SEBI Listing Regulations\")",
+    "doc_id": "106656164",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "General Updates — we are pleased to inform you that one of our subsidiaries, Sagar Cements (M) Private Limited (SCMPL) has successfully commissioned and commenced its commercial operations of additional installed capacity of 0.5 MTPA at its cement manufacturing plant at Jeerabad, Tehsil-Gandhwani, Dhar District in the State of Madhya Pradesh.With the commissioning of the aforesaid unit, SCMPL total cement grinding ",
+    "doc_id": "106659609",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — General Updates4.35 MW WHRS has now been successfully commissioned and is now operational, please refer the letter attached",
+    "doc_id": "106672506",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — Sagar Cements Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106711943",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Press Release — a press release dated July 27, 2026, titled \"Press Release regarding un-audited Financial Results {Standalone and Consolidated) for the first quarter ended 30th June, 2026\".",
+    "doc_id": "106712352",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106798345",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Sagar Cements Limited has submitted to the Exchange, Regulation 33 of SEBI (LODR) Regulations 2015 - Furnishing of Un-audited Standalone and Consolidated Financial Results for the second quarter and half year ended 30th September, 2026",
+    "doc_id": "106837083",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Press Release regarding un-audited Financial Results (Standalone and Consolidated) for the second quarter and half year ended 30th September, 2026\".",
+    "doc_id": "106837178",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Amalgamation/Merger — Receipt of Observation Letters from BSE Limited (BSE) and National Stock Exchange of India Limited (NSE) in relation to the Scheme of Amalgamation between Andhra Cements Limited (Transferor Company) with and into Sagar Cements Limited (Transferee Company) and their respective shareholders and creditors under Sections 230 to 232 and other applicable provisions of the Companies Act, 2013",
+    "doc_id": "106851067",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Amalgamation/Merger — Receipt of Observation Letters from BSE Limited (BSE) and National Stock Exchange of India Limited (NSE) in relation to the Scheme of Amalgamation between Andhra Cements Limited (Transferor Company) with and into Sagar Cements Limited (Transferee Company) and their respective shareholders and creditors under Sections 230 to 232 and other applicable provisions of the Companies Act, 2013",
+    "doc_id": "106851116",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — Intimation regarding change in Corporate Office address of the Registrar and Share Transfer Agent (RTA)",
+    "doc_id": "106874374",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Amalgamation/Merger — Hyderabad II Bench of Hon'ble National Company Law Tribunal, vide it's order dated 30th November, 2026, has directed the Company to convene meetings of the Equity Shareholders and Unsecured Creditors of both the Transferor Company and the Transferee Company and dispensed with convening the meetings of the Secured Creditors in relation to the proposed Scheme of Amalgamation of Andhra Cements Limite",
+    "doc_id": "106875706",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sagar Cements makes and sells cement (OPC and blended), plus some clinker and GGBS (ground slag), from six plants: Mattampally in Telangana, Gudipadu, Bayyavaram and Dachepalli (Andhra Cements, a 75%-owned listed subsidiary) in Andhra Pradesh, Jajpur in Odisha and Jeerabad in Madhya Pradesh. Group capacity is 11.75 million tonnes a year, and management says about 80% of its footprint is in South India. The sales mix by state in Q3 FY26 was Telangana 28%, Andhra Pradesh 28%, Odisha 10%, Maharashtra 9%, Madhya Pradesh 8%, Karnataka 7%, Tamil Nadu 6% and Gujarat 3%. It sold 6.1 million tonnes in FY26, and sales for the last four quarters were ₹2,789 crore.",
+  "new": [
+   {
+    "name": "Superfine Building Materials division (ultrafine GGBS, fly ash, microsilica)",
+    "kind": "business_line",
+    "what": "The Board approved a new division on 13 May 2026 to make very finely ground slag, fly ash and microsilica for high-performance concrete, precast, structural repair and finishing. By November 2026 the capex was approved, land was identified at Galsi in West Bengal for microsilica, and separator modifications were planned at Bayyavaram for ultrafine GGBS. Management said in May that ordinary GGBS sells at ₹2,500 to ₹3,000 a tonne while superfine sells above ₹30,000 a tonne, at low volumes and through technical selling. It is the only business in the documents that is not plain cement.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval on 13 May 2026; operations expected to start by the end of Q3 FY27 (microsilica), with results from the middle of Q4 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 60,
+     "target": "₹25 crore to ₹30 crore of EBITDA in FY28, the first full year, at EBITDA margins of 35% to 40%, then 'to scale up aggressively'",
+     "market": null
+    },
+    "numbers_note": "Capex is about ₹60 crore over 18 months plus ₹20 crore of working capital; part of the Bayyavaram spend is maintenance capex. No revenue figure is stated. The division has no sales yet.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management's ₹25-30 crore EBITDA at a 35-40% margin implies first-full-year revenue of roughly ₹62-86 crore, about 2-3% of the ₹2,789 crore of trailing sales. Management says it will scale up after that but gives no later target.",
+    "earnings_effect": "Much higher margin than cement: 35-40% EBITDA margin against a 6% group operating margin in the latest quarter. The ₹25-30 crore of EBITDA targeted for FY28 compares with about ₹500 crore management is pencilling in for the group that year, so roughly 5-6% of it. No major contribution is expected in FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We did identify the land in Galsi in West Bengal. We should start the operations by end of this quarter, from a microsilica perspective."
+     },
+     {
+      "doc": "T1",
+      "quote": "anywhere between ₹25 crore to ₹30 crore of EBITDA for the next year, subsequently to scale up aggressively from there on."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think in that business; the EBITDA margins are upwards around 35% to 40%."
+     }
+    ],
+    "watch": "Nothing has been sold yet, volumes are small by nature, and the product needs technical selling and R&D, so the FY28 EBITDA target is unproven."
+   },
+   {
+    "name": "Andhra Cements (Dachepalli) rebuild, grinding expansion to 3.0 MTPA and ramp-up",
+    "kind": "capacity",
+    "what": "Sagar took over Andhra Cements about three years ago. It commissioned a new six-stage preheater around January 2026 and completed the grinding expansion in September 2026, which took group capacity to 11.75 MTPA. The plant ran at 57% utilisation in Q2 FY27, up from 38-42% in the two quarters before. Management expects it to break even at the operating level in H2 FY27 or Q1 FY28. Most group debt sits here, and a merger of Andhra Cements into Sagar is before the NCLT.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Taken over about three years before July 2026; new preheater commissioned around January 2026; grinding expansion completed in September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Around 60% utilisation by the end of FY27 and 60% to 70% in the coming years; operating break-even in H2 FY27, 'if not in the current year, I think Q1 next year'",
+     "market": null
+    },
+    "numbers_note": "The filing (F028) says grinding capacity rose from 1.82 to 3.00 MTPA, while the November call calls it a 0.75 million tonne addition. Pending capex was about ₹140 crore in May 2026; total project capex is not stated. An analyst on the November call put Andhra's Q2 EBITDA at ₹402 a tonne and its annual interest at ₹127 crore; management did not dispute or confirm these.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "At 60-70% utilisation of 3.0 MTPA the plant would sell about 1.8-2.1 million tonnes, roughly 22-26% of the 8 to 8.25 million tonnes targeted for FY28. The newly added grinding capacity alone (1.18 MTPA per the filing) at the same utilisation is about 9-10% of that volume.",
+    "earnings_effect": "Management calls Andhra a significant drag that is now near break-even. Fuel use fell from 850-880 to about 720 kcal per kg of clinker, and the new mill should save ₹25-50 a tonne. Variable cost is still ₹100-125 a tonne above Mattampally because it has no waste heat recovery, which is planned for FY28 with a saving of ₹1.5 crore a month.",
+    "evidence": [
+     {
+      "doc": "F028",
+      "quote": "With the commissioning of the aforesaid operations in ACL, the group cement manufacturing capacity stands at 11.75 MTPA."
+     },
+     {
+      "doc": "T1",
+      "quote": "See, I think the operations at Andhra, we should see the breakeven in the second half, at least at an operational level."
+     },
+     {
+      "doc": "T2",
+      "quote": "I think by end of this year, we should reach close to 60% capacity utilisation."
+     }
+    ],
+    "watch": "The plant must fill a much larger capacity in a market management itself describes as having very high competitive intensity, and it does not yet cover its own interest."
+   },
+   {
+    "name": "Jeerabad (Madhya Pradesh) grinding expansion from 1.0 to 1.5 MTPA",
+    "kind": "capacity",
+    "what": "The subsidiary Sagar Cements (M) Private Limited commissioned an extra 0.5 MTPA of grinding capacity at Jeerabad in June 2026. The plant had been running at about 95% utilisation, so it was capacity-constrained and was selling some clinker. Utilisation on the larger base was 72% in Q2 FY27, a quarter that included a maintenance shutdown. State incentives of about ₹30 crore a year come with this plant.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Commissioned and in commercial operation from June 2026 (filing dated 10 June 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Part of the group volume target of about 7 million tonnes in FY27 and 8 to 8.25 million tonnes in FY28",
+     "market": null
+    },
+    "numbers_note": "Total project capex is not stated. Pending capex was ₹33 crore in May 2026, and Sagar guaranteed a ₹74 crore term loan from Axis Finance for the expansion. Madhya Pradesh was 8% of volumes in Q3 FY26, before the expansion.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The added 0.5 million tonnes, if fully used, is about 6% of the 8 to 8.25 million tonnes of volume targeted for FY28.",
+    "earnings_effect": "Positive: management expected a fixed-cost saving of at least ₹150 to ₹200 a tonne at Jeerabad from operating leverage. The expansion should also qualify for further state incentives paid over seven years, subject to government sanction.",
+    "evidence": [
+     {
+      "doc": "F024",
+      "quote": "With the commissioning of the aforesaid unit, SCMPL total cement grinding capacity has increased from 1.0 MPTA to 1.5 MTPA and group cement capacity of the company stands at 11.00 MTPA."
+     },
+     {
+      "doc": "T2",
+      "quote": "In our case, even Madhya Pradesh remains a very strong market because we just expanded by half a million."
+     },
+     {
+      "doc": "T1",
+      "quote": "See, I think the expected incentive for Jeerabad is at ₹30 crore per year."
+     }
+    ],
+    "watch": "Price rises in Madhya Pradesh have been only ₹5-10 a bag against about ₹25 in the South, and incentives for the expansion still need government sanction."
+   },
+   {
+    "name": "4.35 MW waste heat recovery power system at Gudipadu",
+    "kind": "technology",
+    "what": "The company commissioned a 4.35 MW waste heat recovery system at Gudipadu in two stages, in May and June 2026. It generates power from kiln heat and so cuts purchased power cost; it adds no sales. A similar system at Andhra Cements (FY28) and a 7-8 MW solar plant at Jeerabad (saving ₹4 to 4.5 crore a year) are planned but not yet built.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "2.80 MW commissioned on 12 May 2026; the balance 1.55 MW commissioned in June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "A saving of ₹25 per tonne on consolidated volume (₹100 to ₹125 per tonne at the plant level)",
+     "market": null
+    },
+    "numbers_note": "Total capex is not stated; ₹17 crore was pending in May 2026. This is a cost saving, not revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It produces power for the company's own use and adds no sales. On my arithmetic, the stated saving of ₹25 a tonne on about 7 million tonnes is roughly ₹17-18 crore a year.",
+    "earnings_effect": "A small margin gain. In the November call management said waste heat recovery and lower maintenance cost could save ₹50 to ₹75 a tonne, which it had not built into its guidance.",
+    "evidence": [
+     {
+      "doc": "F025",
+      "quote": "With the commissioning of the aforesaid capacity, the Company's entire 4.35 MW WHRS has now been successfully commissioned and is now operational."
+     },
+     {
+      "doc": "T2",
+      "quote": "Overall, on a consolidated volume, we expect a ₹25 per ton, saving on that account, though at Jeerabad volume it could be ₹100, ₹125."
+     }
+    ],
+    "watch": "The saving is small against the fuel inflation of about ₹200 a tonne that management reports."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Cement prices in the South rose sharply in September and October 2026. Non-trade prices rose ₹20 a bag in each month; trade prices rose ₹20 and then ₹5. Sagar's blended realisation is up about ₹500 a tonne on Q2.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "We have seen on an average ₹25 per bag, which is roughly translating to ₹500 odd per ton increase at realization level."
+   },
+   {
+    "condition": "Demand in Sagar's core states is growing fast. Management cites Amaravati capital construction and Telangana low-cost housing, and expects the momentum to last at least two years.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "I think year-to-date, AP and Telangana have grown up of 15%."
+   },
+   {
+    "condition": "Fuel, packaging and other input costs are up because of the West Asia conflict. Management reports about ₹200 a tonne of fuel cost increase, is covered only to the end of January 2027, and says spot buying could add another ₹200.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Profitability continued to reflect elevated input costs, particularly across fuel, packaging, and other operating expense owing to geopolitical developments in West Asia."
+   },
+   {
+    "condition": "Higher diesel prices pushed freight cost to ₹900 a tonne in Q2 FY27, from ₹855 a year earlier.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Diesel prices have gone up as you are aware."
+   },
+   {
+    "condition": "Competitors are adding capacity in Andhra Pradesh (Ramco's Kolimigundla Line-2 and an UltraTech Line-4), and management has said earlier price rises did not hold because of competitive intensity.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "Probably before the end of next financial year, we do expect Ramco's Kolimigundla Line-2."
+   }
+  ],
+  "summary": "Little at Sagar Cements is new in kind; most of what has changed is more cement capacity and a better market. The one new business is the Superfine Building Materials division, approved in May 2026, which has no sales yet. Management targets ₹25-30 crore of EBITDA from it in FY28 at 35-40% margins, which implies revenue of only about 2-3% of today's ₹2,789 crore of sales. The larger changes are the completed expansions at Andhra Cements (to 3.0 MTPA) and Jeerabad (to 1.5 MTPA), which took group capacity to 11.75 MTPA and underpin volume targets of about 7 million tonnes in FY27 and 8 to 8.25 million tonnes in FY28, against 6.1 million in FY26. The strongest new condition is price: realisations are up about ₹500 a tonne since Q2 on strong demand in Andhra Pradesh and Telangana, partly offset by about ₹200 a tonne of fuel inflation. Management expects EBITDA of about ₹650 a tonne in H2 FY27, against ₹265 in Q2 when the company lost ₹52 crore, and about ₹500 crore of EBITDA in FY28. Against that, FY27 EBITDA guidance has been cut from about ₹600 a tonne in May to ₹350-375 crore in November, and fuel is covered only to January 2027. Still unproven are whether the price rises hold, whether Andhra Cements breaks even, and the Vizag land sale (₹350 crore net expected, ₹150 crore of it as an advance this year), which has waited on a government order since at least January 2026 and matters because gross debt is ₹1,735 crore.",
+  "nothing_new_because": null
+ }
+}

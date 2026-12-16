@@ -1,0 +1,797 @@
+{
+ "symbol": "NUCLEUS",
+ "stamp": "b4ede8ad8b5d8963147015c95e332111",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:37:01",
+ "usage": {
+  "input": 83462,
+  "output": 11558,
+  "seconds": 104
+ },
+ "cost_usd": 1.130016,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 883.0,
+   "sales_prev_ttm_cr": 867.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 228.0,
+   "sales_growth_latest_quarter": 0.06542056074766345,
+   "opm_pct": 7.0,
+   "industry": "Software Products",
+   "broad_industry": "IT - Software",
+   "market_value_rank": 1221
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106851615",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106722234",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641542",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106536197",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106442170",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 18, 2025.",
+    "doc_id": "106448734",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106448755",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Updates — 'Disclosure under SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106449900",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Press Release — a press release dated November 24, 2025, titled \"Nucleus Software Awarded Great Place to Work® Certification for Excellence in Workplace Culture\".",
+    "doc_id": "106453002",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Press Release — a press release dated December 01, 2025, titled \"Tamilnad Mercantile Bank Goes Live with Nucleus Software s FinnOne Neo® to Power the Next Era of Digital Lending\".",
+    "doc_id": "106458060",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Press Release — a press release dated December 16, 2025, titled \"Nucleus Software s FinnOne Neo® platform has provided an innovative solution for Military Joint Stock Commercial Bank (MB Bank), one of Vietnam s top five commercial bank\".",
+    "doc_id": "106469008",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Press Release — a press release dated December 18, 2025, titled \"Nucleus for India I Synapse 2025 Unveils India's AI-Defined Banking Blueprint and Announces Global Release of FinnOne Neo® GA 8.5\".",
+    "doc_id": "106471148",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Cessation — completion of existing term of Mr. Anurag Mantri as an Executive Director of the company on December 18, 2025 and consequently ceased to be the Executive Director of the Company with effect from end of business hours of December 18, 2025.",
+    "doc_id": "106471563",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — RECONSTITUTION OF COMMITTEE",
+    "doc_id": "106472278",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Press Release — a press release dated January 08, 2026, titled \"Nucleus Software Celebrates 25 Years of Partnership & Innovation in Japan at Imperial Hotel, Tokyo Reaffirms Long-Term Commitment to Japan s Financial Ecosystem and Global Fintech Collaboration\".",
+    "doc_id": "106491047",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Appointment — appointment of Senior Management Personnel i.e. Dr. Apurva Chamaria as the Chief Business Officer of the Company w.e.f. February 02, 2026.",
+    "doc_id": "106515953",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"Nucleus Software Strengthens Leadership Team with Appointment of Dr. Apurva Chamaria as Chief Business Officer\".",
+    "doc_id": "106516003",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Nucleus Software Exports Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106527985",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Appointment — Appointment of Mr. Nitin R Gokarn as Non- Executive Independent Director of the company w.e.f. February 10, 2026.",
+    "doc_id": "106528005",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Financial Press Release for the Quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106528152",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Incorporation — Incorporation of \"NUCLEUS SOFTWARE VIETNAM COMPANY LIMITED\" in Vietnam.",
+    "doc_id": "106539328",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 16, 2026.",
+    "doc_id": "106558234",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "General Updates — RECONSTITUTION OF COMMITTEES",
+    "doc_id": "106558243",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Cessation — Mr. Siddhartha Mahavir Acharya, Independent Director of the Company and Chairperson of the Board shall retire from close of business hours on March 18, 2026, upon completion of his second term of five consecutive years",
+    "doc_id": "106558252",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Press Release — a press release dated March 16, 2026, titled \"Nucleus Software Appoints Mrs. Yasmin Javeri Krishan as Chairperson, Reinforcing Governance Depth and Inclusive Board Leadership\".",
+    "doc_id": "106558513",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 25, 2026.",
+    "doc_id": "106568251",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — the Board approved the request submitted by Dr. Ritika Dusad, Executive Director for an extension of her sabbatical leave for a further period of up to one year.",
+    "doc_id": "106568280",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — the Board of Directors, at its meeting held on March 25, 2026, has approved the request of Dr. Ritika Dusad, Executive Director, for an extension of her sabbatical leave for a further period of up to one year i.e. until March 30, 2027",
+    "doc_id": "106569637",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Press Release — a press release dated March 27, 2026, titled \"Nucleus Software Marks 30 Years on BSE, Advances Customer-Centric, AI-Led Global Growth Strategy\".",
+    "doc_id": "106571544",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — receipt of order from Income Tax Department, Delhi",
+    "doc_id": "106574493",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106611075",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Nucleus Software Exports Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106633573",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Financial Press Release for the Quarter and Year Ended March 31, 2026\"",
+    "doc_id": "106633653",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Resignation — Resignation of Mr. Aabhinna Suresh Khare, Chief Marketing Officer (CMO) of the Company, designated as Senior Management Personnel has tendered his resignation from the services of the Company vide letter dated June 05, 2026 to pursue opportunities outside the organization. He will be relieved from the services of the Company with effect from close of business hours on June 08, 2026.",
+    "doc_id": "106656237",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106656257",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Press Release — a press release dated Jun 10, 2026, titled \"Nucleus Software Deepens Indonesia Presence Through Strategic Partnership with Azentra Solusi Digital\".",
+    "doc_id": "106659781",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Press Release — a press release dated Jun 12, 2026, titled \"Hatton National Bank and Nucleus Software Celebrate Five Years of Partnership Driving Transaction Banking Transformation and Excellence, Powered by FinnAxia® \".",
+    "doc_id": "106662023",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Appointment — Appointment of Mr. Bhavit Vijay Godiwala as Chief Customer Success Officer of the company w.e.f. Jun 22, 2026.",
+    "doc_id": "106669609",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Press Release — a press release dated June 23, 2026, titled \"Nucleus Software Appoints Bhavit Godiwala as Chief Customer Success Officer\".",
+    "doc_id": "106670883",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — 'Business Responsibility and Sustainability Report for the financial year 2025-26'",
+    "doc_id": "106684971",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106713336",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Nucleus Software Exports Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106717287",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"Financial Press Release for the Quarter ended June 30, 2026\".",
+    "doc_id": "106717330",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Nucleus Software and FPT Launch FinnOne Neo® 9.0 and FinnAxia® 9.0 at the First Nucleus Synapse Vietnam\".",
+    "doc_id": "106728038",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Stanbic IBTC Bank advances Transaction Banking capabilities through Nucleus Software s FinnAxia® 9.0 upgrade\".",
+    "doc_id": "106738789",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Nucleus Software Equity Incentive Trust Trust Deed",
+    "doc_id": "106744380",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — 'ESOP Updates'.",
+    "doc_id": "106747005",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — 'RSU's Updates",
+    "doc_id": "106747021",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — INTIMATION REGARDING AMENDMENT TO THE POLICY ON CODE OF CONDUCT FOR PREVENTION OF INSIDER TRADING UNDER SEBI (PROHIBITION OF INSIDER TRADING) REGULATIONS, 2015",
+    "doc_id": "106764332",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Appointment — Appointment of Mr. Sudhanshu Tripathi as Chief Marketing Officer of the company w.e.f. September 21, 2026.",
+    "doc_id": "106786134",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Press Release — a press release dated September 22, 2026, titled \"Nucleus Software Appoints Sudhanshu Tripathi as CMO to Accelerate Global Growth in Banking Technology\".",
+    "doc_id": "106786965",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106800732",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Press Release — a press release dated October 16, 2026, titled \"The Loan Statement Finds Its Voice.: Nucleus Software's Generative AI agent turns Loan Data into Personalized Videos in 11+ languages, Wins CII National AI Award\".",
+    "doc_id": "106819857",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Outcome of Board Meeting — Nucleus Software Exports Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106838169",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Press Release — a press release dated October 31, 2026, titled \"Financial Press Release for the Quarter and Half Year ended September 30, 2026\".",
+    "doc_id": "106838237",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Shinhan Finance Selects Nucleus Software s FinnOne Neo® 9.0 to Support Lending Growth in Vietnam\".",
+    "doc_id": "106843338",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Press Release — a press release dated November 18, 2026, titled \"Nucleus Software and KIFS Housing Finance Complete FinnOne Neo® 9.0 Upgrade in Just 29 Days with Minimal Business Disruption\".",
+    "doc_id": "106864465",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106874417",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Nucleus Software sells lending software (FinnOne Neo, and the older FinnOne) and transaction-banking software (FinnAxia) to banks, NBFCs and other financial institutions, and earns licence, implementation and annual maintenance (AMC) fees. In the September 2026 quarter, products were 84.4% of revenue and projects and services the rest. India was 57.3% of revenue, the Middle East 12.4%, South-East Asia 11% and Europe 5.7%, and the top five clients gave 27%. Sales of the last four quarters were ₹883 crore, and quarterly revenue has sat in a ₹200-230 crore band for about three years.",
+  "new": [
+   {
+    "name": "Doubling of the order book on new customer wins",
+    "kind": "order",
+    "what": "The order book rose from ₹671 crore in September 2025 to ₹1,317 crore in September 2026. The company added seven new customers in FY26 (against three in FY25) and five more in the first half of FY27. Management says a significant part came from new logos and a reasonable part from existing customers renewing AMC at better prices. It matters because revenue has not yet moved: the same products are being sold, but in far larger volume than the company has booked before.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "The quarter ended March 2026, when the order book jumped from ₹657 crore to ₹1,044 crore",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 96,
+     "order_book_cr": 1317,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 96% growth is my calculation from the stated order book of ₹671.10 crore on 30 September 2025 and ₹1,317 crore on 30 September 2026. The order book includes AMC contracts, some counted for five years and some for one year; the company does not give the split between new licence and implementation work and AMC renewals.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The order book grew by about ₹646 crore in a year against sales of ₹883 crore, and implementation takes 3 to 18 months while AMC accrues over up to five years. The company gives no split or timing, so this band is a judgement that only part of the increase reaches any one year's revenue, not a company figure.",
+    "earnings_effect": "Not yet visible. EBITDA margin was 6.8% in the September 2026 quarter against 10.8% a year earlier, and 5.3% for the half year against 13.2%, because staff, marketing and AI spending rose ahead of revenue. Management says the benefit will show as the order book is implemented, and gives no number.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Order book position as on September 30, 2026 is Rs. 1,317 crore, out of which 90% is product and 10% is projects."
+     },
+     {
+      "doc": "T2",
+      "quote": "Yes, a significant portion is coming from the new logos, but a reasonable part is coming from existing customer also. AMC getting renewed at a significantly better price."
+     },
+     {
+      "doc": "T1",
+      "quote": "As and when the order book gets implemented, obviously, that reflection will come in respective quarters."
+     }
+    ],
+    "watch": "Three quarters after the jump, revenue is still about ₹228 crore a quarter, and the company will not say how much of the order book is multi-year AMC rather than new licence and implementation work."
+   },
+   {
+    "name": "FinnOne Neo 9.0 and FinnAxia 9.0 with embedded AI",
+    "kind": "product",
+    "what": "The company launched release 9.0 of both its lending and transaction-banking platforms in 2026, following FinnOne Neo GA 8.5 in December 2025. The new release carries AI features built into the product. It is a major version of existing products, not a new product line, and management says AI will not be sold as a separate revenue line. Early uses include Shinhan Finance in Vietnam selecting 9.0, and upgrades at KIFS Housing Finance and Stanbic IBTC Bank.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "GA 8.5 launched in December 2025; release 9.0 launched around July-August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, price or order figure for release 9.0 or for its AI features. Management says AI is embedded in the product and is not a revenue stream of its own.",
+    "earnings_effect": "Investment phase. Hiring AI-skilled staff at higher pay is one reason management gives for higher employee cost, and it says productivity benefits from AI are not yet being measured.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Secondly, recently, we launched our similar new GA, the full-blown release 9.0, which among other things also brings embedded AI capabilities across the lending life cycle."
+     },
+     {
+      "doc": "T1",
+      "quote": "We don't have AI as a revenue stream."
+     }
+    ],
+    "watch": "Nothing in the documents shows the AI features winning higher prices or lowering delivery cost yet."
+   },
+   {
+    "name": "New lending lines in the product: co-lending, gold loan and finance against securities",
+    "kind": "product",
+    "what": "The company has added co-lending as a new line of business within FinnOne Neo and is strengthening gold loan and finance against securities. Management names these three as the areas where it is getting the most traction. They widen what an existing or new lender can run on the same platform.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Co-lending was described as the newest line in the GA 8.5 release of late 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or customer count for these lines; management speaks only of traction.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "The other business lines that we are seeing traction is gold loan, finance against securities, co-lending, these are the three areas from where we are getting a lot of traction."
+     },
+     {
+      "doc": "T3",
+      "quote": "Yeah. I think both co-lending and gold loan is going to be the focus area."
+     }
+    ],
+    "watch": "Traction is asserted but no order or revenue is attributed to these lines."
+   },
+   {
+    "name": "First order in the United States (auto finance)",
+    "kind": "geography",
+    "what": "The company booked a US order in the March 2026 quarter, from an auto finance customer, after what it calls a couple of years of background work in a tough market. In February 2026 it had described its US interest as minimal. Management says it expects to build on this order.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Order booked in the quarter ended March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The value of the US order is not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no value for the US order and no US revenue figure; the US is not shown separately in the geographic split.",
+    "earnings_effect": "Management says it is focusing on higher-margin deals as it grows outside India, but entering new markets is raising marketing spend now.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "happy to share that one of the order which we have booked is from US, and most of the orders are from India."
+     },
+     {
+      "doc": "T2",
+      "quote": "Definitely, we have got our footing in U.S. markets also, and we see growing in these markets little differentially than other markets."
+     }
+    ],
+    "watch": "This is a single order of undisclosed size, and no second US customer is reported."
+   },
+   {
+    "name": "Vietnam: new subsidiary, FPT partnership and Shinhan Finance win",
+    "kind": "geography",
+    "what": "The company set up a wholly owned subsidiary in Vietnam in February 2026 and works there with FPT as strategic partner. MB Bank went live on FinnOne Neo collections in December 2025. In August 2026 it launched release 9.0 at its first customer event in Vietnam, and in November 2026 Shinhan Finance selected FinnOne Neo 9.0 for origination, loan management and collections.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Subsidiary incorporated February 2026; MB Bank implementation announced December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No Vietnam revenue or order value is given. South-East Asia as a whole was 11% of revenue in the September 2026 quarter.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Vietnam is not sized separately; the only figure is South-East Asia at 11% of revenue, and no contract value is disclosed.",
+    "earnings_effect": "Investment phase: management says spending in markets where it is setting foot will yield results in later quarters.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We have recently set our subsidiary in Vietnam."
+     },
+     {
+      "doc": "T1",
+      "quote": "A key milestone during the quarter was the launch of FinnOne Neo 9.0 and FinnAxia 9.0 in Vietnam."
+     },
+     {
+      "doc": "F051",
+      "quote": "Shinhan Finance will implement the Customer Acquisition System, Loan Management System and Collections modules across its lending operations."
+     }
+    ],
+    "watch": "Contract values are undisclosed and South-East Asia's share of revenue has not risen (11.9% in the first half of last year, 10.9% this half)."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Order bookings of more than ₹600 crore in the quarter ended March 2026, the largest quarter of order intake the company has reported; mostly India, with one US order. Not a single contract.",
+    "customer": null,
+    "value_cr": 600,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "last quarter, we have dropped our biggest order book of INR 600 plus crores in a quarter."
+   },
+   {
+    "date": null,
+    "what": "Order bookings of more than ₹300 crore in the quarter ended June 2026, across new logos and AMC renewals.",
+    "customer": null,
+    "value_cr": 300,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "Continuing on that trend, this quarter also we have locked the order book in excess of 300 crores."
+   },
+   {
+    "date": null,
+    "what": "First US order, from an auto finance lender, booked in the quarter ended March 2026. The lending segment is the company's own; the geography is new. Value not disclosed.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "happy to share that one of the order which we have booked is from US, and most of the orders are from India."
+   },
+   {
+    "date": "2026-11-04",
+    "what": "Shinhan Finance in Vietnam selected FinnOne Neo 9.0 for customer acquisition, loan management and collections. Value not disclosed.",
+    "customer": "Shinhan Vietnam Finance Company Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F051",
+    "quote": "Shinhan Finance will implement the Customer Acquisition System, Loan Management System and Collections modules across its lending operations."
+   }
+  ],
+  "order_book": {
+   "value_cr": 1317,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "Order book position as on September 30, 2026 is Rs. 1,317 crore, out of which 90% is product and 10% is projects."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "FPT (Vietnam)",
+    "what": "Strategic partner in Vietnam; co-hosted the launch of FinnOne Neo 9.0 and FinnAxia 9.0 at the first Nucleus Synapse Vietnam, and an FPT consortium worked on the MB Bank implementation.",
+    "opens": "Local selling and implementation reach in Vietnam, alongside the new Vietnam subsidiary.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Together with our strategic partner FPT at the first Nucleus Synapse, which is our customer event in Vietnam."
+   },
+   {
+    "date": "2026-06-10",
+    "kind": "partnership",
+    "with": "Azentra Solusi Digital (Indonesia)",
+    "what": "Strategic partnership to strengthen local execution for lending and transaction-banking projects in Indonesia, a market the company has served for nearly two decades.",
+    "opens": "Local delivery capacity in an existing market; not a new market.",
+    "value_cr": null,
+    "doc": "F031",
+    "quote": "today announced a strategic partnership with Azentra Solusi Digital, a fast-growing digital transformation and technology solutions provider in Indonesia"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "AWS and Oracle",
+    "what": "Ongoing technology and go-to-market partnerships; the company was also named Oracle's 2026 APAC ISV Partner of the year. Sales through partners are described as very small so far.",
+    "opens": "A partner-led sales channel that management calls exploratory.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "So, of course, partnership with partners like AWS, Oracle, that is steadily progressing."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The market for AI-skilled staff is heating up, raising the company's employee cost as it hires and retrains for AI.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "One is we are investing on AI talents, and currently the market is heating up for AI talents, everybody is scouting for those talents, and obviously that comes at a higher cost than the current ongoing rates for the resources."
+   },
+   {
+    "condition": "India's new labour codes have raised employee cost on a continuing basis.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Second is the labor code change impact, which has come."
+   },
+   {
+    "condition": "Lenders are asking for systems for gold loans, finance against securities and co-lending, and MSME lending is growing.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "The other business lines that we are seeing traction is gold loan, finance against securities, co-lending, these are the three areas from where we are getting a lot of traction."
+   },
+   {
+    "condition": "Competition limits price increases, and a large customer can take its business to a competitor it has invested in, as Bajaj Finance did.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Okay so Bajaj Finance is not because of any other reason, but I would say they have been, on their own invested in a company which is a competitor to us so that was a strategic reason with which this decision was taken."
+   },
+   {
+    "condition": "The war situation in the Middle East postponed a couple of orders and pushed up diesel and power costs.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "And, additionally, there were a few orders, at least couple of them which got postponed from Middle East because of the war situation."
+   }
+  ],
+  "summary": "Little here is a new business; what is new is the order book, which has roughly doubled in a year to ₹1,317 crore at September 2026, against sales of ₹883 crore over the last four quarters. The company won seven new customers in FY26 and five more in the first half of FY27, and existing customers renewed AMC at better prices. Around this sit smaller new things: release 9.0 of both platforms with AI built in (not a separate revenue line), new lending lines such as co-lending and gold loan, a first US order in auto finance, and a Vietnam subsidiary with FPT as partner and Shinhan Finance as a new customer. None of these has a disclosed revenue or contract value, so their size cannot be judged from the documents. Revenue has not yet responded: the latest quarter was ₹228 crore, up 6.5% on a year earlier and no higher than seven quarters ago. Earnings have fallen meanwhile, with EBITDA margin at 5.3% for the half year against 13.2%, because staff, AI hiring, labour-code, RSU and marketing costs rose first. Management says revenue and margin will follow as orders are implemented over 3 to 18 months, but gives no guidance and will not split the order book between new licence work and multi-year AMC. Also unproven is the slow move of the older FinnOne customers, about half the base, to FinnOne Neo, and whether the loss of Bajaj Finance to a competitor it invested in stays a one-off.",
+  "nothing_new_because": null
+ }
+}

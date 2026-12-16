@@ -1,0 +1,968 @@
+{
+ "symbol": "AHCL",
+ "stamp": "cdcf1facb209e355fb3c52ed48344f93",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:30:00",
+ "usage": {
+  "input": 146597,
+  "output": 18120,
+  "seconds": 156
+ },
+ "cost_usd": 1.897576,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 182.43,
+   "sales_prev_ttm_cr": 143.79,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 60.45,
+   "sales_growth_latest_quarter": 0.15804597701149414,
+   "opm_pct": 23.95,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 1245
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850539",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106738880",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106658297",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106543347",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106453187",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106837347",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-05",
+    "title": "Investor presentation",
+    "doc_id": "106725901",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Anlon Healthcare Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106436959",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Anlon Healthcare Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2025.",
+    "doc_id": "106437993",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Press Release for the Financial Result for the quarter and half year ended September 30, 2025.\".",
+    "doc_id": "106438848",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Updates — The earlier copy of financial results was not in machine readable form. We have attached herewith revised copy in Machine readable form.",
+    "doc_id": "106456887",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Others — With reference to the captioned subject, we would like to inform you that company has entered into a Share Purchase Agreement ( SPA ) with Bizotic Lifescience Private Limited.",
+    "doc_id": "106456954",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Others — With reference to the captioned subject, we would like to inform you that company has entered into a Share Purchase Agreement ( SPA ) with Apiqo Organics Private Limited (formerly known as M/s Apple Life Science, a partnership firm).",
+    "doc_id": "106459112",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 05, 2025.",
+    "doc_id": "106461831",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106472365",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — 'continuation of our earlier intimation dated December 02, 2025 regarding the execution of Share Purchase Agreement dated December 2, 2025'.",
+    "doc_id": "106492794",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — 'Intimation as per Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (the Listing Regulations ) Development of New Product'.",
+    "doc_id": "106509445",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — the Company has purchased a commercial office at Ahmedabad, Gujarat and shall be used for marketing office.",
+    "doc_id": "106522373",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Anlon Healthcare Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526189",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Updates — 'Approved the resignation of Mr. Hitesh Bavanjibhai Makwana, Chief Financial Officer of the Company'.",
+    "doc_id": "106526333",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Updates — 'Approved the Appointment of Mr. Naimish Dilipbhai Bhatt as a Chief FinancialOfficer (CFO) of ANLON HEALTHCARE LIMITED.'.",
+    "doc_id": "106526343",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Appointment — Appointment of Mr. Kishan Vinodkumar Raja as Non- Executive Independent Director of the company w.e.f. February 09, 2026.",
+    "doc_id": "106526369",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Resignation — Resignation of Mr. Shailesh Kantilal Thakkar as Non- Executive Independent Director of the company w.e.f. February 09, 2026.",
+    "doc_id": "106526376",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Resignation — Resignation of Mr. Hitesh Bhavanjibhai Makwana as Chief Financial Officer of the company w.e.f. February 09, 2026.",
+    "doc_id": "106526384",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Appointment — Appointment of Mr. Naimish Dilipbhai Bhatt as Chief Financial Officer of the company w.e.f. February 09, 2026.",
+    "doc_id": "106526398",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Intimation for Press release of Financial Results for the quarter and Nine Months ended December 31, 2025.\".",
+    "doc_id": "106527774",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Amendment(s) — Amendment(s) in Share Purchase Agreement dated November 28, 2025, in relation to acquisition of stake in Bizotic Life Science Private Limited.",
+    "doc_id": "106547035",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Stock split — Anlon Healthcare Limited has informed the Exchange that the Board of Directors at its meeting held on March 06, 2026, has considered and approved 1. Sub-division of equity shares from face value of Rs.10/- each to face value of Rs.02/- each., 2. Alteration of Capital Clause of the Memorandum of Association of the Company Subsequent to Sub-Division of Equity Shares, 3. Increase in Authorized Share ",
+    "doc_id": "106551325",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Updates — 'Anlon Healthcare Limited has informed the Exchange that the Board of Directors at its meeting held on March 06, 2026, has considered and approved 1. Sub-division of equity shares from face value of Rs.10/- each to face value of Rs.02/- each., 2. Alteration of Capital Clause of the Memorandum of Association of the Company Subsequent to Sub-Division of Equity Shares, 3. Increase in Authorised Share",
+    "doc_id": "106551390",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Updates — 'Disclosure dated November 28, 2025, and February 27, 2026, regarding acquisition of stake in Bizotic Life Science Private Limited'.",
+    "doc_id": "106562172",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 16, 2026.",
+    "doc_id": "106591406",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Agreements — Agreements",
+    "doc_id": "106591488",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Updates — 'Intimation of New ISIN pursuant to Sub-division/Split of Equity Shares.'.",
+    "doc_id": "106596972",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 27, 2026, regarding allotment of Bonus equity shares.",
+    "doc_id": "106600704",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106600950",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — 'Disclosure dated April 16, 2026, regarding acquisition of stake in Remember India Health Links Private Limited'",
+    "doc_id": "106614429",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Anlon Healthcare Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026, considered at the Board Meeting held on 29th May, 2026.",
+    "doc_id": "106646645",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Press Release — a press release dated May 29 2026, titled \"Intimation for Press release of Audited Financial Results (Standalone and Consolidated) for the Quarter & Year Ended March 31, 2026.\"",
+    "doc_id": "106648867",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Updates — Media Interaction of Chairman & Managing Director.",
+    "doc_id": "106658961",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015 Invitation for TV Interview on NDTV Profit.'.",
+    "doc_id": "106660699",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 01, 2026.",
+    "doc_id": "106682924",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — interview of Chairman & Managing Director with Money TV'.",
+    "doc_id": "106683047",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — Disclosure regarding interview/podcast of Chairman & Managing Director with Sumit Mehrotra, former Senior Anchor @cnbcawaaz",
+    "doc_id": "106688088",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106692666",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106694826",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Anlon Healthcare Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106716746",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"Press release of Financial Results for the quarter ended June 30, 2026.\".",
+    "doc_id": "106718579",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Agreements — the Share Swap Agreement ( SSA )",
+    "doc_id": "106733412",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Others — Others",
+    "doc_id": "106741284",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 13, 2026.",
+    "doc_id": "106743024",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Disclosure of material issue — Anlon Healthcare Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106786071",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Disclosure of material issue — Anlon Healthcare Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106786079",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106792101",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 13, 2026.",
+    "doc_id": "106816475",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Updates — 'Intimation of receipt of 'In-Principle' Approval under Regulation 30 of SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106834641",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Anlon Healthcare Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834734",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Disclosure of material issue — Anlon Healthcare Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106879213",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106885207",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Anlon Healthcare makes pharmaceutical intermediates and active pharmaceutical ingredients (APIs) at Rajkot, chiefly the pain-relief molecules loxoprofen, ketoprofen and dexketoprofen, and sells them to drug makers in India and abroad. Since January 2026 it has become a group: in H1 FY27 the parent was 44.6% of consolidated revenue, Apiqo Organics (industrial and fine chemicals) 43.7% and Bizotic Lifescience (a second API site) 11.7%. Within the parent, intermediates were 81.1% of revenue and APIs 17.1%, the rest being nutraceuticals and others. The documents report consolidated revenue of ₹105.61 crore for Q2 FY27 and ₹193.17 crore for H1 FY27, well above the ₹60 crore and ₹182 crore figures supplied with the task, which look like parent-only numbers.",
+  "new": [
+   {
+    "name": "Apiqo Organics – industrial and fine chemicals",
+    "kind": "acquisition",
+    "what": "Anlon bought 67.48% of Apiqo Organics (Bharuch) for ₹5.40 crore in cash, completed on 9 January 2026. Apiqo makes bromination-based intermediates and industrial chemicals for pharma and agrochemical buyers, a business outside Anlon's own pharma range. It is already almost as large as the parent in consolidated revenue, and a 500–600 MTPA expansion is planned for Q1 FY28. A share swap to take it to 100% has slipped to 31 January 2027.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Share purchase agreement 2 December 2025; acquisition completed 9 January 2026",
+    "numbers": {
+     "revenue_cr": 45,
+     "revenue_period": "Q1 FY27 (management's approximate figure)",
+     "share_of_sales_pct": 43.7,
+     "growth_pct": null,
+     "order_book_cr": 125,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY27 revenue 'between 120 to 150 CR from Apiqo' (Q1 FY27 call)",
+     "market": null
+    },
+    "numbers_note": "The 43.7% share is of H1 FY27 consolidated revenue of ₹193.17 crore. The order book is the lower end of the ₹125–130 crore confirmed for FY27 that management cited in February 2026. Installed capacity is 700–800 MTPA.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Apiqo was 43.7% of H1 FY27 consolidated revenue, and management guides ₹120–150 crore from it within FY27 group revenue of ₹380–400 crore (about 32–38%). A further 500–600 MTPA is being added there by Q1 FY28.",
+    "earnings_effect": "Lower margin than the pharma business: management puts Apiqo's sustainable EBITDA margin at about 20–23% and PAT margin at 11–13%, against 25–27% EBITDA for the parent. This pulls the consolidated sustainable EBITDA margin down to 23–25%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In terms of contribution during the half year, Anlon Healthcare on a stand-alone basis accounted for 44.6% of consolidated revenue, Apiqo Organics for 43.7% and Bizotic Lifescience for 11.7%."
+     },
+     {
+      "doc": "T1",
+      "quote": "There you will have the revenue is on the very higher side. But the sustainable EBITDA margin is somewhere around 20% to 23% with the PAT margin is around 11% to 13%."
+     },
+     {
+      "doc": "F009",
+      "quote": "successfully completed the acquisition of 67.48% equity shareholding of the Target Company today i.e., January 9, 2026."
+     }
+    ],
+    "watch": "Apiqo is a lower-margin, volume business sold to a few domestic buyers, about a third of it still belongs to minority holders until the delayed share swap closes, and its promised use for backward integration has not started."
+   },
+   {
+    "name": "Rajkot greenfield expansion (about 1,200 MTPA, 8 clean lines)",
+    "kind": "capacity",
+    "what": "The parent plant (400 MTPA) is running at 85–86% utilisation and cannot grow further. Anlon is building about 1,200 MTPA of new capacity on adjoining land at Rajkot at a cost of about ₹130 crore, so that eight APIs can run at once. Construction has started, only ₹15–20 crore had been spent by early November 2026, and commissioning is targeted for Q1 FY28 with revenue from Q2 FY28.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Construction planned from mid-2026; under way by November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 130,
+     "target": "'we are expecting between INR650 crores to INR700 crores in FY28' for the group; parent with expansion 'INR 400 to INR 450 CR in the standalone at the peak level'",
+     "market": null
+    },
+    "numbers_note": "Funding is a ₹65–70 crore bank term loan plus internal accruals. The FY28 group revenue target was ₹700–800 crore in June 2026 and is now ₹650–700 crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "FY28 guidance of ₹650–700 crore against ₹380–400 crore for FY27 implies ₹250–300 crore of added sales, which management ties mainly to this expansion. Parent peak revenue with the expansion is put at ₹400–450 crore against about ₹180 crore now.",
+    "earnings_effect": "Not stated specifically; management expects group EBITDA margin of about 25–27% to hold in FY28 if conditions stay the same, with PAT margin guided at 12–13% as depreciation and interest on the term loan rise.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our greenfield expansion at Rajkot will add roughly 1,200 metric tonne per annum through 8 new clean lines commissioning in Q1 FY28, which will allow us to run 8 APIs simultaneously, a further 500 metric tonnes per annum of expansion is planned across the group."
+     },
+     {
+      "doc": "T1",
+      "quote": "The only first initial stage, we have spent around INR15 crores to INR20 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "See, right now, considering whatever the projects we are doing the expansion, the way what we are doing, we are expecting between INR650 crores to INR700 crores in FY28."
+     }
+    ],
+    "watch": "Most of the money is still unspent, a public hearing is due in December 2026 and management already allows for a one-to-two-month slip, while the whole FY28 revenue target depends on this plant."
+   },
+   {
+    "name": "Bizotic Lifescience – second API and intermediate site",
+    "kind": "acquisition",
+    "what": "Anlon bought 56.67% of Bizotic Lifescience (Morbi) for ₹3.79 crore in cash, completed on 20 March 2026. It gives a ready 300–400 MTPA plant where the group makes backward-integrated key starting materials and APIs for domestic customers. A share swap to raise the stake towards 100% is pending.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Share purchase agreement 28 November 2025; acquisition completed 20 March 2026",
+    "numbers": {
+     "revenue_cr": 12,
+     "revenue_period": "Q1 FY27 (management's approximate figure)",
+     "share_of_sales_pct": 11.7,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About ₹60 crore of revenue in FY27, as stated on the Q1 FY27 call",
+     "market": null
+    },
+    "numbers_note": "The 11.7% share is of H1 FY27 consolidated revenue. In February 2026 management had expected ₹75–80 crore from Bizotic; by August 2026 this was about ₹60 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Bizotic was 11.7% of H1 FY27 consolidated revenue, and about ₹60 crore is guided for FY27 against ₹380–400 crore for the group (about 15%). No expansion is planned there.",
+    "earnings_effect": "Management says Bizotic is profitable, but its EBITDA margin percentage is under pressure and weighs on the consolidated margin; it had earlier indicated 30–35%.",
+    "evidence": [
+     {
+      "doc": "F023",
+      "quote": "completed the acquisition of 56.67% equity shareholding of the Target Company on March 20, 2026."
+     },
+     {
+      "doc": "T2",
+      "quote": "Punit Rasadia: See, revenue from the Bizotic it is somewhere around 12 CR."
+     }
+    ],
+    "watch": "The revenue expectation for Bizotic has already been cut once and the plant was only about half used when bought."
+   },
+   {
+    "name": "Anlon Medicos (formerly Remember India Health Links) – finished dosage formulations",
+    "kind": "acquisition",
+    "what": "Anlon bought 63.98% of Remember India Health Links for ₹5.38 crore, completed on 8 May 2026. It is the group's entry into tablets and capsules, with more than 30 formulation dossiers and access to domestic retail and hospital markets. The unit is being upgraded and re-registered and has no sales yet; first revenue has slipped to Q4 FY27.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Share purchase agreement 16 April 2026; acquisition completed 8 May 2026",
+    "numbers": {
+     "revenue_cr": 0.83,
+     "revenue_period": "FY25, before acquisition",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Tablets and capsules 'up to the INR80 crores to INR90 crores at the peak level'; first revenue in Q4 FY27",
+     "market": null
+    },
+    "numbers_note": "FY25 turnover is given as ₹83.08 lakh, converted to ₹0.83 crore. No revenue from this unit is included in the FY27 guidance of ₹380–400 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Stated peak revenue of ₹80–90 crore from tablets and capsules against group guidance of ₹650–700 crore for FY28 is about 12–13%. No timeline to reach that peak is given.",
+    "earnings_effect": "An investment and turnaround phase now: its costs and depreciation are consolidated with no revenue and were one of two reasons the Q1 FY27 EBITDA margin fell to 17.8%. Management expects margins above 25% once it operates.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "See, Anlon Medicos, we are expected to get the first revenue in Q4 of this FY27 because due to certain re-registration and after takeover, some of the regulatory approvals were pending."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think right now, the set of the product what we are planning in terms of the tablet and capsule that we can go up to the -- in existing setup with the product what we have finalized up to the INR80 crores to INR90 crores at the peak level."
+     },
+     {
+      "doc": "F029",
+      "quote": "successfully completed the acquisition of 63.98% (Sixty Three Point Nine Eight percent) equity shareholding of the Target Company today i.e., on May 8, 2026."
+     }
+    ],
+    "watch": "The acquired company had under ₹1 crore of sales, the start has already been delayed by regulatory re-registration, and Anlon has no track record selling finished medicines."
+   },
+   {
+    "name": "Loxoprofen topical gel for India",
+    "kind": "product",
+    "what": "Anlon is seeking approval to launch its own loxoprofen gel in India, positioned against the diclofenac-based gels that dominate pain relief. It already makes the API and its key starting material, and plans to make the gel in-house at Anlon Medicos and market it across India. Filings are under way with CDSCO and DCGI.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Development first described in February 2026; regulatory filing under way by November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Approval 'by at least Q1 of FY28 from the DCGI'; revenue 'may be much, much higher than what is the existing of the tablet and capsule, maybe 2x or 3x'",
+     "market": null
+    },
+    "numbers_note": "The '2x or 3x' is management's anticipation relative to the ₹80–90 crore tablet and capsule peak; the documents give no rupee figure for the gel.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management anticipates gel revenue of two to three times the ₹80–90 crore tablet and capsule peak, which would be ₹160–270 crore against FY28 group guidance of ₹650–700 crore. This rests only on that remark, and the product is not yet approved.",
+    "earnings_effect": "Not stated in figures; management says it captures formulation-level value on a molecule whose chemistry it already controls.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are also progressing our Loxoprofen topical gel for the Indian market. Regulatory filings are underway with CDSCO and DCGI with approval anticipated in FY28."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, in those terms, the revenue may be much, much higher than what is the existing of the tablet and capsule, maybe 2x or 3x."
+     }
+    ],
+    "watch": "There is no approval yet, and a pan-India consumer brand needs marketing and distribution the company has never built."
+   },
+   {
+    "name": "CDMO – three molecules for two global innovators",
+    "kind": "business_line",
+    "what": "Anlon is developing three molecules under contract for two global innovator companies. Validation quantities of the first have been supplied, but commercial supply, earlier targeted for Q3 FY27, has slipped by one to two months. The other two are now expected to commercialise after H1 FY28 rather than between Q4 FY27 and Q1 FY28.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Described as under development in November 2025; first validation quantity dispatched February–March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'FY28, Q4, we are expecting one molecule will be definitely giving the significant contribution in the revenue'",
+     "market": "Global pharma CDMO market of USD 174 billion in 2025, as cited in the investor presentation"
+    },
+    "numbers_note": "No revenue from CDMO is included in the FY27 or FY28 guidance.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management gives no volume, price or contract value and explicitly leaves CDMO out of its ₹380–400 crore and ₹650–700 crore guidance.",
+    "earnings_effect": "Management expects better profitability from CDMO than from regular products, but gives no figure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In CDMO, we continue to develop 3 molecules for 2 global innovator companies, so validation quantities for the first molecule have been supplied and commercial supplies are targeted from Q3 FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have not started yet because see the commercial quantity and the details we already received from the customer, I think it is still delayed by 1 or 2 months."
+     },
+     {
+      "doc": "T1",
+      "quote": "But to be on safer side, right now, we are not considering anything from the CDMO business."
+     }
+    ],
+    "watch": "Timelines have slipped on all three molecules and management says market acceptance of the customers' end products could take one to three years."
+   },
+   {
+    "name": "New APIs and DMF-backed products for regulated export markets",
+    "kind": "product",
+    "what": "Anlon has 21 drug master files (DMFs) filed and expects 5 to 7 of those products to move into regular commercial supply in FY27; about four are already commercialised and validated. It also plans to launch 7 new APIs in other therapy areas and file about six more DMFs in FY27. The ketoprofen US filing is on hold pending a customer-triggered USFDA audit.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'we are trying to do the at least somewhere around 60% of the export contribution in this FY27' (June 2026 call)",
+     "market": "Loxoprofen market USD 1.8 billion (2025) to USD 3.1 billion (2034); dexketoprofen USD 1.8 billion to USD 3.2 billion; ketoprofen API USD 381 million to USD 585 million, as cited in the presentation"
+    },
+    "numbers_note": "The October 2026 presentation shows an H1 FY27 geographic revenue chart of 2% and 98% for export and domestic; its labelling is ambiguous, but it does not show exports near the 60% target.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given for the newly commercialised products; management only says they are included in the FY28 projection of ₹650–700 crore.",
+    "earnings_effect": "Management says new API products carry better profitability than regular products and that export sales earn a wider margin than domestic sales; no figure is given for the new products.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On the regulatory side, we have 21 DMFs filed with the global authorities. And we expect 5 to 7 of these products to commercialize during FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are targeting 3 to 5 additional DMF filing this year and the launch of 7 new APIs across additional therapeutic categories."
+     },
+     {
+      "doc": "T1",
+      "quote": "And right now, we are not having any plan to file the DMF directly for the U.S. of the Ketoprofen."
+     }
+    ],
+    "watch": "The export share target is not visible in the reported mix, the US filing is stalled, and the parent plant has no spare capacity for new products until the expansion is ready."
+   },
+   {
+    "name": "Anlon Medicare – surgical implants and medical devices",
+    "kind": "business_line",
+    "what": "A subsidiary incorporated on 9 July 2026 to make surgical implants for trauma, spine and joints, sold to the same orthopaedic hospitals that use Anlon's pain medicines, in India and parts of Africa. Nothing has been built or sold yet. Management's timing for first revenue varies between Q2 and Q3 of FY28.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Incorporated 9 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'within the next 3 years, we are expecting somewhere around INR70 crores to INR80 crores of the business revenue in surgical business'",
+     "market": null
+    },
+    "numbers_note": "Not included in the FY28 revenue projection.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "A three-year target of ₹70–80 crore against FY28 group guidance of ₹650–700 crore is roughly 10% or a little above, and less if group sales keep growing.",
+    "earnings_effect": "Management says the business gives better EBITDA than pharma; no figure, and an investment phase comes first.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So ballpark number within the next 3 years, we are expecting somewhere around INR70 crores to INR80 crores of the business revenue in surgical business."
+     },
+     {
+      "doc": "T1",
+      "quote": "See, medical devices, we have not expected any revenue by FY28 because we are expecting by Q3, it will be started to be contributing to the revenue."
+     }
+    ],
+    "watch": "This is a different manufacturing technology and regulatory path with no plant, product approval or customer yet."
+   },
+   {
+    "name": "Anlon Biologics – peptides, oligonucleotides and biosimilars",
+    "kind": "business_line",
+    "what": "A subsidiary incorporated on 10 July 2026 to develop and make peptides, oligonucleotides and biosimilars, to be sold as finished dosage forms on a contract basis rather than as APIs. An injectable facility at Anlon Medicos has been started for this, and much of a proposed fund raise of up to ₹250 crore is meant for this and other capex.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Incorporated 10 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "First revenue in Q4 FY28",
+     "market": null
+    },
+    "numbers_note": "The up-to-₹250 crore fund raise is for capex across the parent and subsidiaries; no amount is earmarked for biologics in the documents.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue target, capacity or capex for this business, only a first-revenue date of Q4 FY28.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Anlon Biologics has been established to develop and manufacture peptides, oligonucleotides, biosimilar and biological composition."
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect first revenue from Anlon Medicos in Q2 FY28 and from Anlon Biologics in Q4 FY28."
+     },
+     {
+      "doc": "T1",
+      "quote": "So exact figure and amount is yet to be decided, but we have just finalized it up to INR250 crores."
+     }
+    ],
+    "watch": "There is no facility, product approval or customer tie-up yet, and it will need new equity funding in a company that has not yet produced positive operating cash flow."
+   },
+   {
+    "name": "Nigerian subsidiary",
+    "kind": "geography",
+    "what": "Anlon incorporated Anlon Healthcare Nigeria Limited on 20 September 2026. Management has spoken of selling into parts of the African market alongside India for its implants and medicines. No operations or sales are described.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Incorporated 20 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, target or plan for the Nigerian entity.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F045",
+      "quote": "has been incorporated as a subsidiary of the Anlon Healthcare Limited (“Company”), with effect from September 20, 2026."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, see, basically, we are planning right now for the domestic market as well as some of the parts in the African market."
+     }
+    ],
+    "watch": "Only a legal entity exists so far."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": 280,
+   "as_of": "3 June 2026 (Q4 FY26 call), for FY27 on a consolidated basis; management gave a range of ₹280–300 crore",
+   "doc": "T3",
+   "quote": "See, right now we have the clear visibility in terms of the order book is somewhere around INR 280 to 300 CR for the whole year in consolidation basis."
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-09",
+    "kind": "acquisition",
+    "with": "Apiqo Organics Private Limited",
+    "what": "Bought 67.48% for ₹5.40 crore in cash; it became a subsidiary.",
+    "opens": "An industrial and fine chemicals business with 700–800 MTPA of capacity and scope for backward integration.",
+    "value_cr": 5.4,
+    "doc": "F009",
+    "quote": "successfully completed the acquisition of 67.48% equity shareholding of the Target Company today i.e., January 9, 2026."
+   },
+   {
+    "date": "2026-03-20",
+    "kind": "acquisition",
+    "with": "Bizotic Lifescience Private Limited",
+    "what": "Bought 56.67% for ₹3.79 crore in cash; it became a subsidiary.",
+    "opens": "A second, ready-to-run API and intermediate site of 300–400 MTPA.",
+    "value_cr": 3.79,
+    "doc": "F023",
+    "quote": "completed the acquisition of 56.67% equity shareholding of the Target Company on March 20, 2026."
+   },
+   {
+    "date": "2026-05-08",
+    "kind": "acquisition",
+    "with": "Remember India Health Links Private Limited (now Anlon Medicos)",
+    "what": "Bought 63.98% for ₹5.38 crore; it became a subsidiary.",
+    "opens": "Entry into finished dosage formulations (tablets, capsules, ointments) with more than 30 dossiers.",
+    "value_cr": 5.38,
+    "doc": "F029",
+    "quote": "successfully completed the acquisition of 63.98% (Sixty Three Point Nine Eight percent) equity shareholding of the Target Company today i.e., on May 8, 2026."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "acquisition",
+    "with": "Minority shareholders of Apiqo Organics and Bizotic Lifescience (share swap)",
+    "what": "Share swap agreements of 8 August 2026 to acquire up to 44.94% of Apiqo and 47.41% of Bizotic by issuing 8,05,35,651 new Anlon shares; completion has been extended to 31 January 2027.",
+    "opens": "Near-full ownership of both subsidiaries, removing the minority share of their profits, at the cost of issuing new shares.",
+    "value_cr": null,
+    "doc": "F050",
+    "quote": "agreements have mutually agreed to extend the time period for completion of the respective acquisitions to January 31, 2027"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Two global innovator companies (unnamed)",
+    "what": "Contract development of three molecules; the first is at validation and awaiting commercial supply.",
+    "opens": "Entry into contract development and manufacturing for innovators.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "In CDMO, we continue to develop 3 molecules for 2 global innovator companies, so validation quantities for the first molecule have been supplied and commercial supplies are targeted from Q3 FY27."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Sharp rise in solvent and petrochemical raw material prices since the March 2026 geopolitical conflict, which has not reversed",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Because raw material prices are not normalized yet. It is almost at par with what is increased after that war situation in the March."
+   },
+   {
+    "condition": "Customers have accepted higher selling prices, lifting EBITDA margin from 17.8% in Q1 FY27 to 23.9% in Q2 FY27",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Majorly, we have passed on the cost to the customer."
+   },
+   {
+    "condition": "Buyers diversifying supply away from China, with Indian policy support for API manufacturing",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Supply chains are diversifying away from single country sourcing. And India remains the principal beneficiary of the China Plus One strategy supported by domestic policy on API manufacturing."
+   },
+   {
+    "condition": "Rising outsourcing of API manufacturing by drug innovators",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The global API and CDMO market continue to benefit from rising outsourcing with 73% of novel drugs approval in 2025 involving outsourced API manufacturing."
+   },
+   {
+    "condition": "India–European Union trade agreement signed; the company exports a key product to Italy and Germany",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "F010",
+    "quote": "we are pleased to inform that the Government of India and the European Union (EU) have signed a trade agreement."
+   }
+  ],
+  "summary": "Anlon has changed more in the past year than most companies do: over half of its H1 FY27 consolidated revenue of ₹193.17 crore came from two businesses bought in 2026 for under ₹10 crore in cash. The largest, Apiqo Organics (43.7% of revenue), is a new industrial and fine chemicals line that earns lower margins than the pharma business. The next big step is a ₹130 crore, 1,200 MTPA expansion at Rajkot due in Q1 FY28, on which the FY28 revenue target of ₹650–700 crore (against ₹380–400 crore for FY27) depends; only ₹15–20 crore had been spent by November 2026. Formulations, the loxoprofen gel, contract manufacturing for innovators, surgical implants and biologics are all pre-revenue, and none is in the guidance. On earnings, the new mix and a raw-material price shock have pulled margins down: management spoke of 35% EBITDA in February 2026 and now calls 23–25% sustainable for the group, with Q2 FY27 at 23.9%. Several dates have slipped (first contract-manufacturing supply, formulation revenue, the share swap now due by 31 January 2027) and the FY28 target was cut from ₹700–800 crore. Operating cash flow is still negative (₹7.94 crore used in H1 FY27), and the share swap and a proposed raise of up to ₹250 crore will add shares.",
+  "nothing_new_because": null
+ }
+}

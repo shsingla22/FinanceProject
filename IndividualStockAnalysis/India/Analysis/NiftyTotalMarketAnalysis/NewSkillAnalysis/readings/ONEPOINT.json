@@ -1,0 +1,773 @@
+{
+ "symbol": "ONEPOINT",
+ "stamp": "33d8eb71cdc6d697213bd486d64e5d69",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:40:46",
+ "usage": {
+  "input": 92958,
+  "output": 16539,
+  "seconds": 146
+ },
+ "cost_usd": 1.405224,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 506.0,
+   "sales_prev_ttm_cr": 273.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 175.0,
+   "sales_growth_latest_quarter": 1.464788732394366,
+   "opm_pct": 24.0,
+   "industry": "Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO)",
+   "broad_industry": "Commercial Services & Supplies",
+   "market_value_rank": 1211
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854010",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106746623",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106650789",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106843333",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106739779",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106436301",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — One Point One Solutions Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106441943",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Updates — 'Business update on strategic multi-year partnership with leading Edu-tech providers to scale secure, AI-enabled test integrity operations worldwide. '.",
+    "doc_id": "106453668",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Outcome of Board Meeting — Board meeting held on December 11, 2025.",
+    "doc_id": "106466332",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Outcome of Board Meeting — REVISED OUTCOME of Board meeting held on December 11, 2025.",
+    "doc_id": "106466386",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Press Release — a press release dated December 12, 2025, titled \"One Point One Solutions Limited Secures Strategic Account Addition with Ducati India, expanding Its Position as the Trusted AI-Integration Partner for Global Brands.\".",
+    "doc_id": "106466657",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106473374",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Updates — 'Investor Presentation on Netcom BCC Acquisition deal'.",
+    "doc_id": "106473639",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 07, 2026.",
+    "doc_id": "106490345",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a press release dated January 23, 2026, titled \"Press release in respect of Awards Received at ELETS AI SUMMIT 2026\".",
+    "doc_id": "106506163",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — One Point One Solutions Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528373",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"Press release in respect of Quarterly Earnings of the Company for the quarter ended 31 December 2025.\".",
+    "doc_id": "106529706",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 18, 2026.",
+    "doc_id": "106539183",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Press Release — a press release dated February 26, 2026, titled \"Press release in respect of One Point One Solutions Limited Wins People First Organization Award at India HR Summit & Awards 2026\".",
+    "doc_id": "106545471",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Press Release — a press release dated February 26, 2026, titled \"Press release in respect of One Point One Solutions Limited Wins Customer Experience Innovation award at Generative AI summit 2026\".",
+    "doc_id": "106545473",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Press Release — a press release dated March 05, 2026, titled \"Intimation of Press Release regarding Successful Completion of Acquisition of Netcom BCC by One Point One MENA Holdings Limited, a Wholly-Owned Subsidiary of the Company\".",
+    "doc_id": "106550022",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Acquisition — Acquisition; Intimation of Successful Completion of Acquisition of Netcom BCC by One Point One MENA Holdings Limited, a Wholly-Owned Subsidiary of the Company",
+    "doc_id": "106550023",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106560387",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Press Release — a press release dated March 20, 2026, titled \"Press Release on: One Point One Solutions Limited secures &#8377;60 crore, three-year CX operations contract with Piramal Finance Limited.\".",
+    "doc_id": "106562126",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Press Release — a press release dated March 27, 2026, titled Disclosure under Regulation 30- Managing Director Honored with Most Promising Business Leader of the Year Award at ET Edge Asian Business Leaders Conclave 2026..",
+    "doc_id": "106570536",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106589650",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Press Release — a press release dated April 15, 2026, titled \"Intimation of Press Release regarding Listing of Equity Shares on BSE Limited with effect from April 15, 2026\".",
+    "doc_id": "106589654",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Press Release (Revised) — a revised press release dated April 15, 2026, titled \"Intimation of Press Release regarding Listing of Equity Shares on BSE Limited with effect from April 15, 2026\".",
+    "doc_id": "106589655",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106589656",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — certificate issued by MUFG Intime India Private Limited, Registrar and Transfer Agent of the Company, confirming compliance under Regulation 74 (5) of SEBI (Depositories and Participants) Regulations, 2018 for the quarter ended 31 March 2026.",
+    "doc_id": "106639929",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — One Point One Solutions Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106643387",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 27, 2026, titled \"Intimation of Press Release regarding Financial Results for Q4 & FY26 and Launch of ResolX\".",
+    "doc_id": "106643491",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — Investor Presentation Q4 FY 2025-26.",
+    "doc_id": "106643559",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106700509",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"Intimation of Press Release in respect of Winning 3-Year Customer Experience Mandate from Vijayanand Travels Pvt. Ltd.\".",
+    "doc_id": "106730363",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — One Point One Solutions Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106739009",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Intimation of Press Release on Financial Results of the Company for the quarter ended 30 June 2026.\".",
+    "doc_id": "106739045",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Press Release — a press release dated August 25, 2026, titled \"Sub: Intimation of Press Release regarding the Best Use of AI in Customer Service Award at the India CX Strategy & Summit 2026\".",
+    "doc_id": "106755479",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 28, 2026.",
+    "doc_id": "106760498",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Press Release — a press release dated September 23, 2026, titled \"Sub: Intimation of Press Release regarding securing of Customer Experience Centre of Excellence (CoE) mandate valued at INR 39.32 Crores from a leading power utility Company.\".",
+    "doc_id": "106788864",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015 Subscription of Shares of Subsidiary'.",
+    "doc_id": "106805396",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — 'Intimation of Receipt of in-principle approval for issue of 15,00,000 Warrants Convertible into 15,00,000 Equity shares of Rs. 2/- each at a price not less than Rs. 60/- to Non promoter on preferential basis.'.",
+    "doc_id": "106809999",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 16, 2026.",
+    "doc_id": "106820500",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 16, 2026.",
+    "doc_id": "106820515",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Intimation of Press Release regarding international recognition at WORLDCOB's THE BIZZ Awards\".",
+    "doc_id": "106829745",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106839631",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — One Point One Solutions Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106842602",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Updates — 'Intimation regarding acquisition of shares by Promoter'.",
+    "doc_id": "106851527",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Press Release — a press release dated November 16, 2026, titled \"Intimation of Press Release regarding securing mandate from National Securities Depository Limited (NSDL)\".",
+    "doc_id": "106862149",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Press Release — a press release dated November 23, 2026, titled \"Intimation of Press Release regarding securing a four-year contract from Costa Rica's National Training Institute (INA)\".",
+    "doc_id": "106868462",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "One Point One Solutions (1Point1) is a business process outsourcing company that runs customer contact centres, collections and recovery, trust and safety checks, finance and accounting, knowledge processes (medical, legal and IP records) and IT services for more than 100 enterprise clients. Banking, financial services and insurance is its largest sector, and it has over 8,000 staff in 10 delivery centres across India, the US and Latin America. Since February 2026 it has owned Netcom BCC, a Costa Rica-based contact-centre company that management said contributed roughly 50% of consolidated revenue in the June 2026 quarter. Almost all revenue is still billed on a time-and-material basis; the documents give no other segment split.",
+  "new": [
+   {
+    "name": "Netcom BCC acquisition (Costa Rica, Colombia, Panama)",
+    "kind": "acquisition",
+    "what": "A wholly-owned subsidiary bought 100% of Netcom Business Contact Centre (Costa Rica), Netcom BCC Colombia and related Panama assets for USD 33.37 million. Netcom is a 30-year-old Spanish and English contact-centre operator serving Latin American banks, with four delivery centres. It gives the company a nearshore Latin American base it did not have, and it is the main reason reported sales have more than doubled. The standalone Indian business grew only 11.6% year on year in the June 2026 quarter.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Purchase agreement signed 22 December 2025; completed February 2026 (completion filed 5 March 2026). One month was consolidated in FY26, and the first full quarter was Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "Q1 FY27 (April-June 2026)",
+     "share_of_sales_pct": 50,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"We should be able to try and double our revenues this year\" (August 2026 call); in May 2026 management spoke of a top line \"north of roughly around INR 600-700 CR\" with Netcom consolidated for the full year.",
+     "market": null
+    },
+    "numbers_note": "The 50% share is management's rough figure for Q1 FY27, when consolidated revenue was ₹158.3 crore; no rupee revenue for Netcom is stated. The USD 33.37 million purchase price is about ₹284 crore at an assumed ₹85 per US$, as the documents give no rate. The acquisition loan was USD 14.75 million disbursed out of about USD 23 million of exposure, at about 9%; an analyst on the August call put total debt at ₹220 crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management said Netcom was roughly 50% of Q1 FY27 revenue of ₹158.3 crore, so it is already about half of sales. It has since won a USD 10.8 million four-year contract of its own.",
+    "earnings_effect": "Netcom's EBITDA margin of 24-25% is below the standalone business's 30.4%, so the consolidated margin fell from about 30.6% a year earlier to 25.9% in Q2 FY27. Finance cost rose to ₹8.1 crore in Q1 FY27 from ₹1.9 crore a year earlier because of acquisition borrowing. Management calls the acquisition EPS-accretive from day one and says the margin dip is temporary, though the CEO also described the current margin as the steady state.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Netcom, right now, in this quarter, contributed roughly about 50% of the numbers that we see here."
+     },
+     {
+      "doc": "T2",
+      "quote": "Netcom’s margins are in a similar range of 24-25% as well."
+     },
+     {
+      "doc": "T1",
+      "quote": "The company has only taken one debt for the acquisition of Netcom business. It's 14.75 million has disbursed from one of the banks. And debt cost is around 9% like that."
+     }
+    ],
+    "watch": "The headline 147% growth is mostly bought rather than organic and fades once Netcom is in the base (management guides to 15-20% growth next year), while the debt and lower margin stay."
+   },
+   {
+    "name": "ResolX agentic AI platform (Resolution-as-a-Service)",
+    "kind": "product",
+    "what": "ResolX is the company's own agentic AI platform, built in its subsidiary 1Point1 Technology Labs on a base acquired with Singapore's ITNITY in September 2025. Its modules (Omvia, Frequensee, Penpal, Prowise) automate customer journeys, call auditing and agent assistance. It is live in 14 deployments at seven enterprise clients across insurance, aviation, banking, automotive and digital assets, up from 12 deployments in August 2026. It is priced differently from the rest of the business: a one-time integration and deployment fee, then a charge per resolution, with no licence fee. The parent owns 62.75% of the subsidiary, not 100% as the August presentation stated.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Launched May 2026; the technology subsidiary was registered in June 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": "\"We should be able to see a good amount of revenue showing up in a horizon for about 12-18 months or probably even slightly more.\" (August 2026 call)",
+     "market": null
+    },
+    "numbers_note": "The ₹100 crore is the CFO's May 2026 figure for total AI investment to date (\"around INR 100 CR\"). On the November call an analyst cited almost ₹80 crore of capital work-in-progress, which the CFO attributed to the AI platform still under development. No ResolX revenue is disclosed; management says billing runs through the parent and it will separate the figures in coming quarters.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order value or target for ResolX. Management said in August the numbers were too small to show and in November that a breakup was not feasible. Deployment counts (14 at seven clients) cannot be converted into sales.",
+    "earnings_effect": "Management says ResolX work should earn a higher margin than the existing business, but operating leverage will take 'some time' to show at group level. The development spend sits in capital work-in-progress and is not yet depreciated; the CFO said depreciation starts once the product is complete, which will be a new charge on profit.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In the five months since launch, ResolX has progressed to 14 deployments across seven enterprise clients."
+     },
+     {
+      "doc": "T2",
+      "quote": "The margins are showing up in a few of our projects, but from our larger scheme of events in terms of our revenue and numbers today, the numbers are too small to be brought out or to be noticeable in this stage of AI business."
+     },
+     {
+      "doc": "T1",
+      "quote": "Once the development is completed and a revenue line is also visible, then depreciation will be charged."
+     }
+    ],
+    "watch": "Six months after launch there is no disclosed revenue, yet about ₹80-100 crore has been spent, the product is described as both 'live' and 'under development', and minority holders own 37.25% of the subsidiary that houses it."
+   },
+   {
+    "name": "Clariva AI medical record retrieval and summarisation",
+    "kind": "product",
+    "what": "Clariva is an AI tool that organises and summarises medical records for insurers, record-retrieval and legal firms in North America. The company has done this work manually for close to two decades and has now packaged it as a product. Management says it processes over 100,000 records a month with under three days' turnaround and 99.7% accuracy; the August 2026 presentation showed 25k+ records a month for this service line.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described as launched in the August 2026 investor presentation; management said it gained traction in the September 2026 quarter.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Only volumes are given (100,000+ records a month); no price, revenue or client count is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state record volumes but no revenue, pricing or target, so there is nothing to size it against sales of ₹506 crore.",
+    "earnings_effect": "Not stated in figures; the presentation presents it as a route to 'scalable, higher-value AI-led revenue streams' and outcome-linked pricing.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are now processing over 100,000 records per month on record delivery with less than three days of output and accuracy as high as 99.7%."
+     },
+     {
+      "doc": "T1",
+      "quote": "Just to give you a little more context, we've been in this business for over close to two decades, and this work has been happening very manually."
+     }
+    ],
+    "watch": "It may simply replace manual work the company already bills for; the documents do not show that it brings new revenue or better pricing."
+   },
+   {
+    "name": "RightFIT (AI hiring) and NETS (AI voice coaching)",
+    "kind": "product",
+    "what": "These are two new ResolX modules that take the platform beyond customer service into hiring and employee training. RightFIT matches resumes, runs structured voice interviews and produces candidate scorecards; so far it is used only inside 1Point1. NETS runs role-play practice for sales staff and has an approval for deployment at one insurer.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Introduced in the September 2026 quarter (first shown in the November 2026 presentation).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, contract value or target is given; one module has no external customer and the other has a single approval.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As part of our commitment to validate our solutions in live environments, RightFIT is already deployed within 1Point1 Solutions for mid management and senior leadership hiring."
+     },
+     {
+      "doc": "T1",
+      "quote": "Within its month of launch, NETS secured approval for deployment within a leading insurance player, demonstrating early enterprise traction and the potential to scale AI led workforce deployment in highly regulated environments."
+     }
+    ],
+    "watch": "There is no paying external customer for RightFIT and only an approval, not revenue, for NETS."
+   },
+   {
+    "name": "Selling AI standalone through 1Point1 Technology Labs",
+    "kind": "customer_class",
+    "what": "Management says it will sell its AI services on their own to captive centres (GCCs), rival contact centres and healthcare service firms, not only bundled with its own outsourcing contracts. To that end the AI business sits in a separate subsidiary. In October 2026 the parent converted ₹25.82 crore owed to it by the subsidiary into shares, lifting its stake from 60% to 62.75%. The subsidiary then became a public limited company and issued bonus shares.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Stake increase disclosed 1 October 2026; bonus shares allotted 30 October 2026; discussed on the November 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹25.82 crore was converted at ₹3,467.10 per share for a 2.75-point rise in stake; management declined to comment on what valuation this implies. The CFO said the subsidiary 'has no revenue like that' at present.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No standalone customer, revenue or target is stated; the CFO said the subsidiary currently has no revenue of its own.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And to really try and provide them services, which is a stand-alone from its own and improve our revenue contribution, bring value to the company, this has been spun off as a separate entity to try and get into the market and coupled along with our positioning to create a much larger enterprise value in the market here."
+     },
+     {
+      "doc": "F036",
+      "quote": "Consequent to the aforesaid subscription of shares, OPOSL's holding rose by 2.75% in OPO Tech Lab, increasing from 6,05,999 shares (60.00%) to 6,80,479 shares (62.75%)."
+     }
+    ],
+    "watch": "This is stated intent with a corporate restructuring behind it but no named standalone customer, and the subsidiary could not repay ₹25.82 crore to its parent in cash."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-23",
+    "what": "Four-year contact-centre and operational services contract won by subsidiary Netcom, worth USD 10.8 million in total (about ₹92 crore at an assumed ₹85 per US$), or roughly USD 2.7 million a year.",
+    "customer": "Costa Rica's National Training Institute (Instituto Nacional de Aprendizaje, INA)",
+    "value_cr": 91.8,
+    "new_segment": false,
+    "doc": "F045",
+    "quote": "The mandate covers contact center and operational services supporting the INA Assistance Center and the National Employment Agency (ANE), with an estimated Total Contract Value (TCV) of USD 10.8 million."
+   },
+   {
+    "date": "2026-03-20",
+    "what": "Three-year customer experience operations contract.",
+    "customer": "Piramal Finance Limited",
+    "value_cr": 60,
+    "new_segment": false,
+    "doc": "F019",
+    "quote": "One Point One Solutions Limited secures ₹60 crore, three-year CX operations contract with Piramal Finance Limited."
+   },
+   {
+    "date": "2026-09-23",
+    "what": "Customer Experience Centre of Excellence mandate covering contact centre, physical experience centres, back office and digital service, with ResolX deployed alongside.",
+    "customer": "A leading power utility company (not named)",
+    "value_cr": 39.32,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In India, we secured a INR39.32 crore customer experience center of excellence mandating from a leading power utility company, bringing in our operating capabilities together with ResolX to improve customer engagement, automate high volume processes and strengthening analytics led decision making."
+   },
+   {
+    "date": "2026-11-16",
+    "what": "Three-year mandate for customer support and billing operations plus an omnichannel contact-centre platform, CRM, ticketing and email automation; no value stated.",
+    "customer": "National Securities Depository Limited (NSDL)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F044",
+    "quote": "has secured a mandate from National Securities Depository Limited (NSDL) covering non-IT customer support, billing operations in Mumbai, alongside the implementation of an integrated digital contact centre and automation platform"
+   },
+   {
+    "date": "2026-08-07",
+    "what": "Three-year customer experience mandate for passenger support, delivered from Bengaluru; no value stated. The company calls it an expansion into travel and transportation.",
+    "customer": "Vijayanand Travels Pvt. Ltd. (VRL Logistics group)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F030",
+    "quote": "We are enclosing a copy of the Press Release detailing this strategic win, which marks our expansion into the travel and transportation sector."
+   },
+   {
+    "date": "2025-12-12",
+    "what": "New account in premium automotive, later described as a ResolX deployment that turned a customer-engagement channel into a lead-management system; no value stated.",
+    "customer": "Ducati India",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F006",
+    "quote": "One Point One Solutions Limited Securing a Strategic Account Addition with Ducati India, expanding Its Position as the Trusted AI-Integration Partner for Global Brands."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-05",
+    "kind": "acquisition",
+    "with": "Netcom Business Contact Center S.A. (Costa Rica), Netcom BCC Colombia S.A.S. and related Panama assets",
+    "what": "100% acquisition through wholly-owned subsidiary One Point One MENA Holdings for USD 33.37 million (about ₹284 crore at an assumed ₹85 per US$), part-funded by a bank loan at about 9%.",
+    "opens": "A nearshore Spanish and English delivery base in Latin America and banking clients there; about half of group revenue.",
+    "value_cr": 283.6,
+    "doc": "F017",
+    "quote": "has successfully completed the acquisition of Netcom Business Contact Center S.A. (Costa Rica), Netcom BCC Colombia S.A.S., and related Panama Assets."
+   },
+   {
+    "date": "2026-10-01",
+    "kind": "acquisition",
+    "with": "One Point One Technology Labs (own subsidiary housing ResolX)",
+    "what": "Subscribed to 74,480 shares at ₹3,467.10 each, totalling ₹25.82 crore, paid by cancelling money the subsidiary owed the parent.",
+    "opens": "Nothing new; it raises the parent's share of the AI subsidiary from 60% to 62.75%.",
+    "value_cr": 25.82,
+    "doc": "F036",
+    "quote": "Consequent to the aforesaid subscription of shares, OPOSL's holding rose by 2.75% in OPO Tech Lab, increasing from 6,05,999 shares (60.00%) to 6,80,479 shares (62.75%)."
+   },
+   {
+    "date": "2026-07-16",
+    "kind": "acquisition",
+    "with": "ITCube Solutions Private Limited",
+    "what": "Final tranche of the acquisition first agreed in February 2024, taking ownership to 100%.",
+    "opens": "Nothing new; it completes ownership of the existing IT services and knowledge-process business.",
+    "value_cr": null,
+    "doc": "F029",
+    "quote": "Company has successfully completed the final tranche of the acquisition and has acquired 100% of the share capital of ITCube."
+   },
+   {
+    "date": "2025-11-25",
+    "kind": "partnership",
+    "with": "Leading ed-tech providers (not named)",
+    "what": "Multi-year partnership for AI-enabled test integrity (exam proctoring) operations.",
+    "opens": "A larger trust-and-safety workload in education testing; no value stated.",
+    "value_cr": null,
+    "doc": "F003",
+    "quote": "This partnership aims to scale our secure, AI-enabled test integrity operations worldwide"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "A third-party collections platform (not named)",
+    "what": "Integration of the Omvia module with an outside collections platform at a life-insurance client.",
+    "opens": "Extends ResolX from onboarding and engagement into recovery workflows.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Its integration with a third-party collections platform will further extend its orchestration capabilities from customer onboarding and engagement to recovery workflows."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Agentic AI is changing outsourcing from headcount-based work to automated, outcome-based work; the company is positioning its own platform for this.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Agentic AI is creating a fundamental shift in enterprise operations."
+   },
+   {
+    "condition": "Automation cuts the number of people clients need, while the bulk of the company's revenue is still billed on time and material.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But with automation coming in, we are seeing 30, 40, 50% efficiency being driven, which means less people will be required to actually using that particular license."
+   },
+   {
+    "condition": "Clients increasingly want measurable outcomes rather than seats and capacity.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The market is looking beyond capacity towards AI-led measurable outcomes."
+   },
+   {
+    "condition": "The underlying large language models are a commodity, so the company builds workflows on top of them and does not build models.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "Today, LLMs are commoditized."
+   },
+   {
+    "condition": "Dollar-priced work from the Americas is expected to bring larger volumes than Indian work.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "But you will see a lot of business showing up with larger volume, purely because of dollar arbitrage from the Americas."
+   }
+  ],
+  "summary": "The one new thing that is already large is the Netcom BCC acquisition in Latin America, completed in February 2026 for USD 33.37 million. Management says it supplies roughly half of revenue, and it explains most of the jump in trailing sales from ₹273 crore to ₹506 crore; the standalone business grew only 11.6% in the June 2026 quarter. It came with a lower margin (24-25% against about 30% standalone, pulling the group to 25.9%) and acquisition debt at about 9%. The second new thing is ResolX, the company's own agentic AI platform launched in May 2026. It has 14 deployments at seven clients and charges per resolution, but six months on there is no disclosed revenue against roughly ₹80-100 crore invested, and depreciation on that spend has not yet started. Clariva, the two new hiring and coaching modules, and the plan to sell AI standalone through the 62.75%-owned technology subsidiary are all earlier still and have no revenue figures. On guidance, management said in May that FY27 revenue would be about ₹600-700 crore and in August that it would double; in November it gave 15-20% growth for the following year before any acquisition and said its ₹2,000 crore FY30 goal is on track. Recent contract wins (USD 10.8 million in Costa Rica, ₹60 crore Piramal Finance, ₹39.32 crore power utility) are multi-year and modest against annual sales. What remains unproven is whether AI adds revenue and margin rather than just shrinking the time-and-material work the company bills for today.",
+  "nothing_new_because": null
+ }
+}

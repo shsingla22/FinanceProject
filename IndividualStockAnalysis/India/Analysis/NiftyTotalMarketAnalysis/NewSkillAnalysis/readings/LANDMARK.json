@@ -1,0 +1,734 @@
+{
+ "symbol": "LANDMARK",
+ "stamp": "3c8f3875b433bbc7c7dc9cdfa0c72c13",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:51:16",
+ "usage": {
+  "input": 117615,
+  "output": 15469,
+  "seconds": 141
+ },
+ "cost_usd": 1.55968,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5378.0,
+   "sales_prev_ttm_cr": 4559.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1452.0,
+   "sales_growth_latest_quarter": 0.19900908340214696,
+   "opm_pct": 6.0,
+   "industry": "Auto Dealer",
+   "broad_industry": "Automobiles",
+   "market_value_rank": 1173
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106867241",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106749902",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106653844",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539161",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448790",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-12",
+    "title": "Investor presentation",
+    "doc_id": "106857522",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106737520",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Landmark Cars Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437849",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Press Release — a press release dated December 06, 2025, titled \"Landmark Cars Expands BYD Partnership, Enters Pune with New Showroom and Workshop\".",
+    "doc_id": "106462480",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 31, 2025.",
+    "doc_id": "106484404",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'Proposed investments in Wholly Owned Subsidiaries'.",
+    "doc_id": "106484425",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Updates — 'Business Update under Regulation 30 of SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106498281",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — the outcome of Board Meeting held on February 10, 2026 and submitted unaudited Standalone and Consolidated Financial results for the quarter and nine months ended December 31, 2025. The detailed outcome is enclosed.",
+    "doc_id": "106528393",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Press Release — a press release dated March 12, 2026, titled \"Landmark Cars enhances its Hyderabad Aftersales Network with a New Mahindra & Mahindra Workshop.\"",
+    "doc_id": "106556240",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Press Release — a press release dated March 26, 2026, titled \"Landmark Cars exits Volkswagen operations in Delhi NCR.\".",
+    "doc_id": "106570186",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Updates — 'Business Update for Q4 FY 2025-26 under Regulation 30 of SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106589551",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — 'Application received from Person falling under Promoter Group for Reclassification of status to Public under Regulation 31A of LODR, 2015'.",
+    "doc_id": "106635622",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Landmark Cars Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106642022",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Appointment — Appointment of M/s. Ernst & Young LLP as an Internal Auditors of the Company to conduct the Internal audit of the Company for the financial year 2026-27.",
+    "doc_id": "106642156",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — Landmark Cars Limited informed exchange regarding recommendation of Final Dividend at 30.00 % i.e. Re. 1.50 (One Rupee Fifty Paise Only) per equity share of the face value of Rs. 5/- each for the financial year 2025-26, subject to the approval of the shareholders at the ensuing Annual General Meeting of the Company.",
+    "doc_id": "106642167",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Amalgamation/Merger — approval of the scheme of Amalgamation between Landmark Cars Limited (Transferee Company) and Landmark Cars (East) Private Limited, wholly owned subsidiary Company (Transferor Company) and their respective Shareholders and Creditors ('the Scheme') under Sections 230 and 233 of the Companies Act, 2013 read with Rule 25 of Companies (Compromises, Arrangements and Amalgamations) Rules, 2016.",
+    "doc_id": "106642218",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — approval of the application of Ms. Spruha Mehta, a member of promoter group for reclassification of her status from Promoter group category to public category, subject to approval by the Stock Exchanges where equity shares of the Company are listed ie. Bombay Stock Exchange and National Stock Exchange and any other regulatory approval, if required.",
+    "doc_id": "106642221",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Updates — 'Filling of Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106649757",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — Landmark Cars Limited has submitted to the exchange about the filling of application with the stock exchanges on May 30, 2026 for approval of reclassification from Promoter Group category to Public Category.",
+    "doc_id": "106654092",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — ''Business Update for Q1 FY 2026-27 under Regulation 30 of SEBI (LODR) Regulations, 2015''.",
+    "doc_id": "106696889",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Press Release — a press release dated July 25, 2026, titled \"Landmark Cars to Expand MG Footprint in Ahmedabad, Gujarat with the Launch of a New MG Experia Outlet.\".",
+    "doc_id": "106710790",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — the outcome of Board Meeting held on August 11, 2026, and submitted the Unaudited Standalone and Consolidated Financial results for the quarter ended June 30, 2026. The detailed outcome is enclosed herewith.",
+    "doc_id": "106737234",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — the outcome of Board Meeting held on August 11, 2026, and submitted the Unaudited Standalone and Consolidated Financial results for the quarter ended June 30, 2026. The detailed outcome is enclosed herewith.",
+    "doc_id": "106737235",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — the outcome of Board Meeting held on August 11, 2026, and submitted the Unaudited Standalone and Consolidated Financial results for the quarter ended June 30, 2026. The detailed outcome is enclosed herewith.",
+    "doc_id": "106737236",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Appointment — Re-appointment of Mr. Manish Chokhani as Non- Executive Independent Director of the company w.e.f. October 28, 2026.",
+    "doc_id": "106737365",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Appointment — Reappointment of Mr. Gautam Trivedi as Non- Executive Independent Director of the company w.e.f. October 28, 2026.",
+    "doc_id": "106737366",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Appointment — Appointment of Ms. Rita Teaotia as Non- Executive Independent Director of the company w.e.f. August 11, 2026.",
+    "doc_id": "106737367",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'Book Closure for the purpose of the 20th Annual General Meeting'.",
+    "doc_id": "106737613",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — Landmark Cars Limited submitted the Exchange a letter providing the web link, including the exact path, for accessing the Annual Report for FY 2025-26, which has been sent to those Members whose e-mail addresses are not registered",
+    "doc_id": "106768193",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Press Release — a press release dated September 24, 2026, titled Landmark Cars and OLX India Partner to Build India's Leading Phygital Pre-Owned Car Platform.",
+    "doc_id": "106790363",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106794838",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Press Release — a press release dated September 28, 2026, titled \"Landmark Cars Expands Footprint with BYD and Mahindra & Mahindra\".",
+    "doc_id": "106798787",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Updates — 'Business Update for Q2 FY 2026-27 under Regulation 30 of SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106817125",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"Landmark Cars signs letters of intent with JSW Motors for its New Passenger Cars Brand.\"",
+    "doc_id": "106828217",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106832514",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — the outcome of Board Meeting held on November 12, 2026, and submitted the Unaudited Standalone and Consolidated Financial results for the quarter and half year ended September 30, 2026. The detailed outcome is enclosed herewith.",
+    "doc_id": "106857449",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — 'Proposed investments in Wholly Owned Subsidiaries'.",
+    "doc_id": "106857554",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "Updates — 'The decision of the Stock Exchanges on the application filed under Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.The disclosure is enclosed herewith.",
+    "doc_id": "106885657",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Landmark Cars is a multi-brand premium and luxury car dealer in India with 143 outlets (77 showrooms and 66 workshops) across 12 states and 29 cities. It sells new cars for Mercedes-Benz, Honda, Volkswagen, Renault, Jeep and Citroën, BYD, MG, Mahindra, Kia and Ashok Leyland, and services them in its own workshops. In H1 FY27 proforma revenue (which adds back Mercedes cars sold under the agency model) was about ₹3,678 crore, of which after-sales was ₹550 crore, roughly 15%. Mercedes-Benz is the largest brand at roughly 37-41% of new car sales per the presentations, and after-sales is the higher-margin part, described as about 40% gross and 18% EBITDA margin.",
+  "new": [
+   {
+    "name": "New high-growth brands: BYD, MG, Mahindra and Kia dealerships",
+    "kind": "business_line",
+    "what": "Over the last two to three years Landmark added dealerships for BYD, MG, Mahindra and Kia, which it now reports as 'New High Growing Brands'. Management says BYD, MG and Mahindra are now its second, third and fourth largest passenger-vehicle brands by revenue, and Landmark is BYD's largest partner in India. Their after-sales business is still ramping, which management calls a large upside.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Added during the 'period of massive expansion' of the last 2-3 years; management refers to 'the investments done by the company in the last 2 years'.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 34,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 34% is these brands' share of total proforma revenue in H1 FY27 per the P1 chart (28% in FY26); they were 37% of new car sales and 19% of after-sales revenue. The chart is poorly laid out in the extracted text, so treat the figures as approximate. Separately, P1 says the three brands added (taking the portfolio from 8 to 11) were ~20% of FY26 proforma revenue. No rupee figure is given.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The presentation already shows these brands at about 34% of proforma revenue in H1 FY27, up from 28% in FY26. Their after-sales share (19%) still lags their new-car share (37%), and management is adding workshop capacity for them.",
+    "earnings_effect": "In February 2026 management said these brands were not yet as profitable as the older ones because of front-loaded costs and immature workshops. By November 2026 it said sales margins were back to normal, with the highest ever new car sales EBITDA at 39% of total EBITDA. Further gains are expected as their after-sales, a roughly 18% EBITDA margin business, catches up.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "new brands, BYD, MG and Mahindra today are number two, three and four position in our revenue in terms of the PVs."
+     },
+     {
+      "doc": "T2",
+      "quote": "if you look at your aftersales contribution from these high-growing brands to our overall aftersales is 19% versus 38% in new car sales"
+     },
+     {
+      "doc": "T4",
+      "quote": "So yes, they are clearly not as profitable as the old brands."
+     }
+    ],
+    "watch": "BYD cars are fully imported and have faced supply gaps and import quotas, and the after-sales catch-up depends on adding workshop capacity and building the car parc."
+   },
+   {
+    "name": "Electric and new-energy vehicles as a large share of sales",
+    "kind": "product",
+    "what": "EVs have moved from over 21% of Landmark's sales in FY26 commentary to about 29-30% of new car sales revenue in H1 FY27, which management puts at nearly three times the industry average. This comes from its bets on BYD, MG and Mahindra, with Mercedes EVs (GLC EV, CLA EV) now adding to it. Landmark's own data on two brands suggests EVs do not reduce after-sales revenue per car, because they are driven more and accident repairs cost more.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Built up over the last two years with the new brands; 'over 21%' of sales stated in May 2026, 30% by value in Q1 FY27, nearly 29% in H1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 29,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "India's EV penetration in passenger cars is 'more or less 5%' (May 2026 call); Landmark's share is 'nearly 3x the industry average' (November 2026 call)."
+    },
+    "numbers_note": "29% is the share of new car sales revenue in H1 FY27 (P1), not of total company sales. Mercedes EV penetration is stated as just under 10% this year, held back by supply.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "EVs are already about 29% of new car sales revenue, and new cars are about 85% of proforma revenue. Management expects EV numbers to rise further as Mercedes EV supply improves and Honda, MG and BYD launch more electric and hybrid models.",
+    "earnings_effect": "Management says after-sales margins on EVs are similar to ICE cars and are not expected to be lower in the near term. Its internal study shows total service revenue per car 45% higher for EVs in one brand and 9% higher in another, excluding warranty work.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Nearly 29% of the vehicles sold by us are new energy vehicles, which is nearly 3x the industry average."
+     },
+     {
+      "doc": "T3",
+      "quote": "For Landmark, EVs contribute to over 21% of its sales."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have, in our presentation shared how service revenue for EV repairs has no negative impact on our workshop business."
+     }
+    ],
+    "watch": "The after-sales finding rests on two brands and a sample of 300 and 1,855 EVs, which the company itself calls indicative, and it leans on higher accident-repair revenue."
+   },
+   {
+    "name": "OLX India pre-owned car 'phygital' partnership",
+    "kind": "partnership",
+    "what": "Landmark signed an agreement with OLX India (part of CarTrade Tech) to buy and sell used cars jointly: OLX runs the online journey and Landmark's outlets act as inspection and handover centres. Cars are jointly acquired and co-funded, sit on Landmark's balance sheet, are co-branded, and margins after costs are shared. Landmark had deliberately held little used-car inventory before, so this is a fresh attempt at a business management says nobody in India has made profitable.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Press release dated 24 September 2026; first transactions done after Diwali 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management declined to give a number: 'difficult to give you an exact number right now'; the stated aim is 'to be a prominent player in the pre-owned car industry over time'.",
+     "market": "OLX reaches 23 million+ used-car consumers a year (P1). Management says new car retailers in India get only a single-digit share of revenue from used cars, against around 30% in the US."
+    },
+    "numbers_note": "Initial capital is described as very small; when an analyst suggested ₹5-10 crore, management answered 'In that range to start with', shared between the two companies.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or target. The only sizing is initial capital of about ₹5-10 crore and a phased roll-out in select cities before any expansion.",
+    "earnings_effect": "Not stated in numbers. Management says the two partners intend not to burn money and to be capital efficient, with margins shared after costs; it also expects used-car sellers to feed new-car enquiries.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have signed an agreement with OLX India, part of car trade tech, to develop a phygital proposition that combines OLX India's industry-leading digital reach with Landmark's leadership in physical retail and service networks."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we've just gone live having done our first few transactions in the post Diwali period."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, it will be lying in the balance sheet of Landmark Cars."
+     }
+    ],
+    "watch": "The model is unproven, inventory risk sits on Landmark's balance sheet, and falling new-car prices after the GST cut have already put pressure on used-car values."
+   },
+   {
+    "name": "Denza, BYD's luxury brand, dealership in Mumbai",
+    "kind": "product",
+    "what": "Landmark is taking on Denza, BYD's luxury brand, which was unveiled in India on 13 November 2026 with two models, the D9 luxury MPV and the Z9 GT. Landmark will set up the Mumbai dealership at the same location as its BYD outlet. Management says both models were sold out for the next quarter before launch.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Unveiled 13 November 2026; the outlet was yet to open at the time of the presentation.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No separate capex is given; Denza is part of the roughly ₹30 crore of additional capex management expects in H2 FY27, on top of about ₹50 crore spent in H1.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no prices, volumes or revenue for Denza. It is one dealership in one city with two imported models.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We will be establishing their dealership in Mumbai."
+     },
+     {
+      "doc": "T1",
+      "quote": "The response for both these models have been great with them already being sold out for the next quarter, even prior to launch."
+     }
+    ],
+    "watch": "Volumes depend on BYD's supply of imported cars, which has run short before, and no sales figures have been disclosed."
+   },
+   {
+    "name": "JSW Motors dealerships in Ahmedabad and Bhopal",
+    "kind": "partnership",
+    "what": "Landmark has received letters of intent from JSW Motors, JSW Group's new passenger car brand separate from JSW MG, for Ahmedabad and Bhopal. It plans five outlets: three showrooms and two workshops. The first model, the JSW Combat, is to go on sale early in Q4 FY27.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Letters of intent announced 26 October 2026; set-up was ongoing in November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No separate capex is given. Management said the roughly ₹30 crore of further H2 FY27 capex was estimated with JSW in mind, and that the investment in subsidiaries is going towards JSW.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state only the outlet plan (five outlets, against 143 today) and the launch timing. There is no volume, price or revenue figure for a brand that has not yet sold a car.",
+    "earnings_effect": "Not stated for JSW. Management's past experience with new brands was that costs are front-loaded and margins are lower until outlets and workshops mature.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Landmark has recently received the letter of intent for JSW Motors for the markets of Ahmedabad and Bhopal."
+     },
+     {
+      "doc": "T1",
+      "quote": "The first product called the JSW Combat which is based on the Jetour T2 will go on sale early during Q4 FY27."
+     }
+    ],
+    "watch": "JSW Motors is an untested brand with no sales yet, and Landmark holds only letters of intent."
+   },
+   {
+    "name": "ChargeZone EV charging revenue share",
+    "kind": "partnership",
+    "what": "Landmark signed an MoU with ChargeZone, an EV charging network with 16,000+ charge points. Landmark puts its EV customers onto ChargeZone's existing network, customers get wallet credit, and Landmark earns a percentage of their charging spend on a recurring basis. Management calls it an industry-first arrangement between a retailer and a charging provider; Landmark is not building chargers itself.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Disclosed on the Q1 FY27 call on 12 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management refused to disclose the commercial terms, citing exclusivity.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, revenue-share percentage or customer numbers are given, so the documents give nothing to size it by. It is a commission on customers' charging spend, not a sale of goods.",
+    "earnings_effect": "Management describes it as commission income that is pure profit and expects it to help slowly and gradually, with no capital invested in chargers.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "As part of our strategy to build a comprehensive EV ecosystem for our customers, we have signed an MoU with ChargeZone, one of India's leading EV charging networks."
+     },
+     {
+      "doc": "T2",
+      "quote": "So this, we believe, will also help us slowly gradually, and it's going to be pure profit from the commission from the charging that people will do."
+     }
+    ],
+    "watch": "It is only an MoU with undisclosed terms, and it was not discussed again on the November 2026 call."
+   },
+   {
+    "name": "Jogeshwari multi-brand workshop, Mumbai",
+    "kind": "capacity",
+    "what": "Landmark has commissioned a large multi-brand workshop in Jogeshwari, Mumbai, for Mercedes-Benz, BYD and Jeep, replacing three smaller Mumbai workshops. The November presentation gives its size as 106,000+ sq. ft. and describes an AI-powered vehicle scanner; the August call had described it as a 50,000 sq. ft. workshop. It adds service capacity, including for BYD, where management said it badly needed more.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Mercedes part inaugurated 12 August 2026; described as commissioned by November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No separate capex or revenue is given. The size differs between documents: 50,000 sq. ft. on the August call and 106,000+ sq. ft. in the November presentation.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or bay count for the facility. After-sales as a whole is about 15% of proforma revenue and this is one of 66 workshops.",
+    "earnings_effect": "Management expects operating leverage, better margins and lower operating costs from consolidation. Q2 FY27 carried some extra cost from the overlap during the move, which management says has normalised.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have commissioned a very large state-of-the-art multi-brand workshop in Jogeshwari in place of three smaller workshops in the Mumbai region. This will give us operating leverage."
+     },
+     {
+      "doc": "T1",
+      "quote": "The quarter gone by includes some additional expenses on account of overlap of transition, which has normalized as we speak."
+     }
+    ],
+    "watch": "This is a consolidation of existing workshops, so the gain depends on filling the larger capacity."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-24",
+    "kind": "partnership",
+    "with": "OLX India (part of CarTrade Tech)",
+    "what": "Agreement to jointly acquire, refurbish and sell co-branded pre-owned cars on a revenue-sharing basis, with OLX handling the digital journey and Landmark's outlets acting as physical experience centres.",
+    "opens": "An organised pre-owned car business, which Landmark had kept small until now.",
+    "value_cr": null,
+    "doc": "F028",
+    "quote": "Landmark Cars and OLX India Partner to Build India's Leading Phygital Pre-Owned Car Platform"
+   },
+   {
+    "date": "2026-10-26",
+    "kind": "partnership",
+    "with": "JSW Motors Limited",
+    "what": "Letters of intent to open JSW Cars dealerships in Ahmedabad and Bhopal, planned as three showrooms and two workshops.",
+    "opens": "A new passenger car brand in Landmark's portfolio, with first sales expected early in Q4 FY27.",
+    "value_cr": null,
+    "doc": "F032",
+    "quote": "Landmark Cars signs letters of intent with JSW Motors for its New Passenger Cars Brand."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "BYD (Denza brand)",
+    "what": "Landmark will set up the Mumbai dealership for Denza, BYD's luxury brand, which launched in India on 13 November 2026 with the D9 and Z9 GT.",
+    "opens": "A second luxury brand alongside Mercedes-Benz, in the electric and new-energy segment.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "The company is expanding its ambitions in India with the introduction of its luxury brand, Denza, marking its entry into the higher-end premium mobility segment."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "ChargeZone",
+    "what": "MoU under which Landmark's EV customers get wallet credit on ChargeZone's charging network and Landmark earns a share of their charging revenue.",
+    "opens": "A recurring commission income stream from EV customers after the sale.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "Under this partnership, our EV customers will receive wallet credit redeemable at ChargeZone's charging locations, while we will earn a share of charging revenue from onboarded customers."
+   },
+   {
+    "date": "2025-12-06",
+    "kind": "partnership",
+    "with": "BYD",
+    "what": "Expansion of the BYD dealership into Pune with a new showroom and workshop, which became operational in July 2026.",
+    "opens": "A new city for Landmark's BYD business; this is more of an existing brand, not a new business.",
+    "value_cr": null,
+    "doc": "F002",
+    "quote": "Landmark Cars Expands BYD Partnership, Enters Pune with New Showroom and Workshop"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "GST 2.0 rate cuts on cars from September 2025 have lifted passenger vehicle demand, with the industry expected to cross 5 million vehicles this financial year; management warns that growth percentages will moderate in H2 on a high base.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The growth in the auto industry is relentless since GST 2.0 last September."
+   },
+   {
+    "condition": "Buyers are shifting to electric and new-energy vehicles, where Landmark's brand mix gives it a much higher share than the industry.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "Electric mobility traction increased significantly in recent times amidst geopolitical situations and EV adaptation is emerging as an important structural change and a trend."
+   },
+   {
+    "condition": "The India-EU free trade agreement is expected to take effect early next year, cutting duties on imported European cars and helping Mercedes-Benz, Volkswagen, Renault and Stellantis brands; about 92% of Landmark's Mercedes sales are locally assembled, so the main benefit is in new imported models.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The EU FTA is also likely to come into effect early next year. This is likely to boost our business positively."
+   },
+   {
+    "condition": "The insurance regulator IRDAI has issued a consultation paper on motor insurance that could affect dealers' insurance commission income; the dealers' association has objected, the outcome is open and management has not quantified the impact.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Now this IRDAI matter, you may know that the first phase was the consultation paper, which will be followed by draft regulations and then the third stage is the actual regulations."
+   },
+   {
+    "condition": "Car makers have been raising prices because of raw material costs and currency, with another increase expected in January 2027; the dealer earns a percentage of the higher price and a one-time gain on stock held.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So the margins per se in percentage would not increase, in absolute number will increase."
+   }
+  ],
+  "summary": "Landmark is a car dealer, so what is new is mostly new brands and new ways of earning around its customer base, not a new industry. The largest new thing is already big: the BYD, MG, Mahindra and Kia dealerships added in the last two to three years are about 34% of proforma revenue in H1 FY27 (28% in FY26), and EVs are about 29% of new car sales revenue against an industry average management puts at roughly a third of that. These brands were less profitable than the older ones while outlets matured, but Q2 FY27 produced the highest ever EBITDA (₹86 crore) and a profit after tax of ₹18.5 crore against ₹1.5 crore a year earlier; their after-sales share (19%) still lags their new-car share (37%). The newer steps are small or unsized: the OLX used-car partnership has done only its first transactions with ₹5-10 crore of initial capital, Denza has bookings but no open outlet, JSW Motors is at the letter-of-intent stage with five outlets planned, and the ChargeZone charging commission is an MoU with undisclosed terms. Industry conditions are favourable (GST cuts, the EV shift, the coming EU trade agreement and Mercedes's 40-plus global model launches), with the IRDAI motor insurance proposal the main stated regulatory risk. Still unproven are whether the used-car model can make money, whether EV after-sales revenue holds up beyond a two-brand sample, and whether cash flow recovers after inventory rose to about 35 days and Q2 operating cash flow turned negative.",
+  "nothing_new_because": null
+ }
+}

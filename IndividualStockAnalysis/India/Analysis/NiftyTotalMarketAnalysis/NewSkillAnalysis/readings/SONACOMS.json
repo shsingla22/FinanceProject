@@ -1,0 +1,809 @@
+{
+ "symbol": "SONACOMS",
+ "stamp": "9b13cbce324bd09f48832e596426b64e",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:17:57",
+ "usage": {
+  "input": 116391,
+  "output": 20993,
+  "seconds": 192
+ },
+ "cost_usd": 1.770848,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5295.0,
+   "sales_prev_ttm_cr": 3725.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1536.0,
+   "sales_growth_latest_quarter": 0.3497363796133568,
+   "opm_pct": 23.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 196
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106838453",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106717049",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106610674",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106514294",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-26",
+    "title": "Investor presentation",
+    "doc_id": "106828553",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-17",
+    "title": "Investor presentation",
+    "doc_id": "106782737",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — Incorporation of Step Down subsidiary company in india",
+    "doc_id": "106456988",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "General Updates — Allotment of equity shares under PSP 2025",
+    "doc_id": "106504967",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — the financial results and the Outcome of Board meeting held on January 23, 2026.",
+    "doc_id": "106506208",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a press release dated January 23, 2026, titled \"Q3 Financial Results\".",
+    "doc_id": "106506249",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Sona Blw Precision Forgings Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106506343",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Updates — 'Outcome of Board Meeting held on 20th March, 2026'.",
+    "doc_id": "106562552",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — Resignation of Company Secretary and Compliance Officer of the Company.",
+    "doc_id": "106562558",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — Appointment of Company Secretary and Compliance officer of the Company.",
+    "doc_id": "106562564",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Press Release — a press release dated April 07, 2026, titled \"Sona Comstar Achieves Significant Production Milestones\".",
+    "doc_id": "106581409",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — allotment of equity shares under ESOP 2023 Plan",
+    "doc_id": "106605329",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Sona Blw Precision Forgings Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106605808",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated April 30, 2026, titled \"Press Release\".",
+    "doc_id": "106605875",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106610042",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106664621",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 16, 2026.",
+    "doc_id": "106664638",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106664723",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 16, 2026.",
+    "doc_id": "106664925",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Updates — 'BRSR '.",
+    "doc_id": "106668926",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Updates — 'Letter send to shareholders for link of annual report under 36(1)b of SEBI LODR'.",
+    "doc_id": "106671337",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Updates — ''.",
+    "doc_id": "106697514",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 22, 2026 and Intimation under Reg 30 of SEBI LODR Regulations",
+    "doc_id": "106706735",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — a press release dated July 22, 2026, titled \"SONA Comstar partners with DENSO Corporation Japan\".",
+    "doc_id": "106706748",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — Sona Blw Precision Forgings Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106708144",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — a press release dated July 23, 2026, titled \"Press Release on Q1 financial results\".",
+    "doc_id": "106708155",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release (Revised) — a revised press release dated July 23, 2026, titled \"Press Release on Q1 financial results\".",
+    "doc_id": "106708228",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Updates — 'Allotment of equity Shares under ESOP Plan 2023'.",
+    "doc_id": "106720881",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — Disclosure under Reg 30 of SEBI (LODR) Regulations",
+    "doc_id": "106730382",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Updates — 'Allotment of equity shares under ESOP Plan 2023'.",
+    "doc_id": "106744524",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — 'Allotment of equity shares under ESOP Scheme 2023'.",
+    "doc_id": "106766728",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-04",
+    "title": "Updates — 'Allotmenet of equity shares under ESOP 2023'.",
+    "doc_id": "106806457",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Rescission/termination(s) — Rescission/termination(s)",
+    "doc_id": "106808342",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Sona Blw Precision Forgings Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106828679",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"Press Release for Q2 financial results\".",
+    "doc_id": "106828722",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "General Updates — Allotment of equity shares under ESOP Scheme 2023",
+    "doc_id": "106831130",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Updates — 'Allotment of Equity Shares under ESOP Plan 2023 by Nomination and Remuneration Committee'.",
+    "doc_id": "106864173",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Updates — 'Allotmenet of equity shares under ESOP Plan 2023'.",
+    "doc_id": "106876560",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sona BLW Precision Forgings (Sona Comstar) makes driveline parts (differential gears and differential assemblies), starter motors, EV traction motors and controllers, EV suspension motors and radar sensors for vehicle makers, plus railway brakes, couplers and suspension. Sales were ₹5,295 crore in the four quarters to September 2026. Battery-electric vehicles were 51% of automotive product revenue in Q2 FY27, the split is roughly 70% automotive and 30% non-automotive, and electric two- and three-wheelers are 14% of revenue. Eastern markets are now almost two-thirds of revenue, with India above 50% in FY26.",
+  "new": [
+   {
+    "name": "Robotics and Physical AI vertical",
+    "kind": "business_line",
+    "what": "A new growth vertical announced in July 2026, supplying components and subsystems (motors, gearboxes, sensors), perception software and engineering services, and selected full robots (autonomous mobile robots and cobots). The first three orders added ₹6 billion and took the vertical's order book to ₹8 billion in Q1 FY27; it was ₹9 billion, about 4% of the order book, in Q2 FY27. The company showed an AMR prototype at CES 2026 and is deploying its AMRs on its own factory floors.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Work began more than a year before the July 2026 announcement; entry was announced with Q1 FY27 results on 23 July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 900,
+     "order_value_cr": 600,
+     "capex_cr": 62,
+     "target": "No revenue target; management says it cannot name the inflection year but 'whenever it does come, the curve will be very steep', and hopes it becomes over the next decade what EV was in the last.",
+     "market": "Management cites a Morgan Stanley estimate that over 25 years the global markets could reach about $60 billion for radars, $1.4 trillion for reducers and $2.5 trillion for motors."
+    },
+    "numbers_note": "The ₹9 billion order book is read from the Q2 FY27 slide and matches the call's '4% of a 250 billion order book'. The ₹62 crore capex is what the CEO attributed to this area on the Q2 call; the March 2026 board filing (F006) describes INR 622 million as gear capacity enhancement in the Driveline Business.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The ₹900 crore order book is about 4% of the ₹25,100 crore net order book and compares with ₹5,295 crore of trailing sales. Management says the three orders start production between Q1 FY27 and about 15 months later, but gives no revenue figure or target.",
+    "earnings_effect": "Not stated for margins. R&D spending on it is described as considerable by the company's standards and is said to be already reflected in the 23-25% EBITDA margin range.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Together, these three orders, they add ₹6 billion to our Robotics and Physical AI orderbook"
+     },
+     {
+      "doc": "T1",
+      "quote": "4% of a 250 billion order book is I would say small compared to our size"
+     },
+     {
+      "doc": "T2",
+      "quote": "Actually, 1 is this quarter, 1 is next quarter, 1 within 15 months."
+     }
+    ],
+    "watch": "Revenue is not yet disclosed, management cannot say when the business inflects, and product generations in robotics change faster than in autos, so order life is uncertain."
+   },
+   {
+    "name": "DENSO joint ventures for electric and hybrid powertrains",
+    "kind": "partnership",
+    "what": "On 22 July 2026 Sona signed definitive agreements with DENSO Corporation, Japan, for two joint ventures. One takes Sona into high-voltage electric and hybrid powertrain systems for cars and commercial vehicles, where it had no presence; DENSO holds the majority, contributes the technology and leads management. The other houses Sona's existing two- and three-wheeler traction motor business, where Sona keeps majority ownership and control and licenses its technology in. Royalty arrangements are described as equal and reciprocal, with Sona receiving royalty from the two- and three-wheeler JV.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Definitive agreements signed 22 July 2026. The two/three-wheeler carve-out is targeted to close by end December 2026 (may spill into January); the high-voltage JV is targeted for the first half of calendar 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Market leadership: 'neither Denso nor us, have ever accepted anything less than market leadership'. Start-of-production timing for the high-voltage JV is withheld for confidentiality.",
+     "market": "Indian hybrid and EV car and commercial vehicle market of over 2.3 million vehicles, roughly a ₹24,000 crore opportunity in 2030, which management says could be about three times that by 2035."
+    },
+    "numbers_note": "An analyst on the Q2 call referred to about ₹900 crore coming from DENSO by year end; management did not confirm the figure and said only that tax would be paid on what it receives. The documents label the two JVs inconsistently as JV1 and JV2, so they are described here by content.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only sizing is the ₹24,000 crore 2030 addressable market for the high-voltage JV. DENSO holds the majority there, no start date, market share or revenue is given, and management notes a purchase order typically takes about 32 months to reach production.",
+    "earnings_effect": "Margins are not stated. High-voltage motors and controllers are described as capital-light (₹11-12 of revenue per ₹1 of capex), and Sona will earn royalty income from the two/three-wheeler JV.",
+    "evidence": [
+     {
+      "doc": "F022",
+      "quote": "to establish two joint ventures to develop, design, manufacture and market advanced electric and hybrid powertrain systems across multiple vehicle segments."
+     },
+     {
+      "doc": "T2",
+      "quote": "In this JV, Denso will hold the majority stake, contribute the relevant technology and intellectual property, and lead the business from a management perspective."
+     },
+     {
+      "doc": "T1",
+      "quote": "we are targeting to close and have it sometime in the 1st half of calendar year 2027."
+     }
+    ],
+    "watch": "Neither JV has closed, the high-voltage JV has no disclosed customer or start date, and the documents do not say how the DENSO-majority JV will show up in Sona's reported sales."
+   },
+   {
+    "name": "EV suspension motors (predictive active suspension)",
+    "kind": "product",
+    "what": "A motor-controller for a fully active suspension system, developed in-house and launched in 2025, sold through one end customer (ClearMotion) into Nio vehicles in China. After a weak first model, the customer's newer model has sold well and this became Sona's fastest-growing product, making China its fastest-growing geography. It is made at a plant in Hangzhou.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Order won in 2021; launched in calendar 2025; ramping sharply through FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 7,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management in April 2026: single-digit share of revenue this year and 'Next year, maybe it even touches double digits'; volume seen at 3 to 4 times the previous year.",
+     "market": null
+    },
+    "numbers_note": "Traction motors and suspension motors together have an annualised revenue run rate of ₹1,400 crore as of Q2 FY27; the split between them is not given.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "It is already about 7% of revenue in H1 FY27 and the fastest-growing product, and management said it may touch double digits of revenue next year. That depends on the single customer's models and on winning further carmakers.",
+    "earnings_effect": "Margin for this product is not stated. Motor products are described as assembly businesses with lower value-add than driveline.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Suspension Motors was our fastest growing business this quarter, and I think it's already reached 7%."
+     },
+     {
+      "doc": "T1",
+      "quote": "The order book so far is limited to that one customer across, now it will span across variants."
+     },
+     {
+      "doc": "T3",
+      "quote": "Next year, maybe it even touches double digits"
+     }
+    ],
+    "watch": "The whole business rests on one end customer and its vehicle models; orders from other carmakers are still only conversations."
+   },
+   {
+    "name": "EV traction motors and controllers for electric two- and three-wheelers",
+    "kind": "product",
+    "what": "Traction motors and controllers developed in-house over the last four years, now a large and fast-growing business. Sales grew almost 50% quarter on quarter in Q2 FY27 on higher wallet share, market growth and three-wheeler programs, helped by a quick switch to light rare-earth magnets. Management puts its India two/three-wheeler share at about 25%. This business is being moved into the Sona-majority JV with DENSO.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Developed in-house over roughly the last four years; three-wheeler programs began ramping in FY26-FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 14,
+     "growth_pct": 50,
+     "order_book_cr": null,
+     "order_value_cr": 700,
+     "capex_cr": null,
+     "target": "Management expects very high double-digit growth for some time and asks 'Why not more than 50%?' market share in India two/three-wheelers.",
+     "market": null
+    },
+    "numbers_note": "The 14% is the electric two/three-wheeler segment's share of revenue in Q2 FY27; traction motors alone were called 'almost 10%' of revenue in April 2026. The 50% is quarter-on-quarter growth. The ₹700 crore is the Q2 FY27 order-book addition for extra traction motor volumes, read from the slide layout.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Electric two/three-wheelers are already 14% of revenue and the business grew almost 50% in one quarter. Q2 FY27 added a further ₹700 crore of traction motor volumes and, read from the slide, ₹1,250 crore for an integrated motor controller.",
+    "earnings_effect": "Lowers the margin percentage: management says this category has the lowest margins relative to the company average and names it as the main reason EBITDA margin fell to 23.0% in Q2 FY27, while absolute EBITDA still grew.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The business has grown almost 50% quarter on quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "that product category has the lowest margins relative to our average company margin"
+     },
+     {
+      "doc": "T3",
+      "quote": "It's almost 10% of our revenue now."
+     }
+    ],
+    "watch": "Faster growth here keeps diluting group margin, and the two/three-wheeler segment is described as more competitive than high-voltage systems."
+   },
+   {
+    "name": "Railway business (acquired) and its new products",
+    "kind": "acquisition",
+    "what": "Sona bought a railway equipment business in FY26 (brakes, couplers, suspension), taking it beyond automotive. Since then it has added electric control panels, HVAC systems and air springs for coaches, with first supplies in FY27. Railway brake systems are about 7% of revenue in H1 FY27 and the railway order book is ₹13 billion.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Acquired and consolidated during FY26 (around mid-2025); electric panels and HVAC approved in Q4 FY26; air springs commercialised in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 7,
+     "growth_pct": null,
+     "order_book_cr": 1300,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No business-wise guidance; management says the group aspiration 'does imply a 25% CAGR' and that it has enough in the product pipeline to support railway growth over five years.",
+     "market": "HVAC about ₹2,000-2,500 crore and electric panels about ₹1,500 crore in India; air springs are said to quadruple the addressable market in suspension systems."
+    },
+    "numbers_note": "The 7% is railway brake systems only; total railway revenue is not disclosed. The ₹1,800 crore cited for the purchase is described as an 'aggregate amount' in a sentence that also mentions a land purchase and the last Novelic tranche. The ₹1,300 crore order book is read from the Q2 FY27 slide.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The railway order book of ₹1,300 crore is to be executed largely within 12 months, against trailing sales of ₹5,295 crore. Non-automotive revenue rose from 9% in FY25 to 31% in the first nine months of FY26 after the acquisition.",
+    "earnings_effect": "Lower margin than the group average (the EBITDA range was cut to 23-25% after the acquisition), but management says it is return-accretive.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Railway business order book is based on the purchase orders received from the customers to be executed largely within next 12 months"
+     },
+     {
+      "doc": "T3",
+      "quote": "HVAC is about between 2,000 to 2,500 crore market size, and electric panel is also about 1,500 crore."
+     },
+     {
+      "doc": "T4",
+      "quote": "The share of non-automotive revenues from 9% in FY25 today is 31% in the first nine months of this year."
+     }
+    ],
+    "watch": "New railway products need long approvals and field trials (12-15 months for panels, about three years for HVAC across rolling stock), so they matter only from about the third year."
+   },
+   {
+    "name": "Radar sensors made in India (in-cabin, short-range exterior, two-wheeler rear radar)",
+    "kind": "product",
+    "what": "Through its NOVELIC unit Sona is moving from radar design into making radar sensors in India. A step-down subsidiary, Novelic India, was incorporated in November 2025 and a Chennai line set up for an awarded in-cabin radar program. A short-range exterior radar was won from an Indian commercial vehicle maker ahead of new ADAS rules, and in Q2 FY27 a rear radar sensor for two-wheelers was won from a new Indian customer.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Novelic India incorporated 28 November 2025; in-cabin radar production targeted for end of calendar 2026; rear radar order won in Q2 FY27 with production from H2 FY28.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 100,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹100 crore is the order-book addition shown for the rear radar sensor on the Q2 FY27 slide, read from the slide layout. The commercial vehicle short-range radar order is counted inside the Robotics and Physical AI order book.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only figure is a ₹100 crore order-book addition for the rear radar sensor, starting in H2 FY28. No revenue, market size or target is given for radar sensors.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Second, we won an order for a rear radar sensor, this is for a two-wheeler customer in India, and for us, this is a new customer."
+     },
+     {
+      "doc": "T3",
+      "quote": "The SOP is going to be end of this year."
+     },
+     {
+      "doc": "T4",
+      "quote": "The recent government notification on implementation of ADAS systems for M2, M3, N2, and N3 class of vehicles"
+     }
+    ],
+    "watch": "Volumes are unproven, orders so far are small, and European in-cabin safety requirements were pushed back by a year."
+   },
+   {
+    "name": "New driveline products: helical limited-slip differential and differential assemblies for ICE cars",
+    "kind": "product",
+    "what": "In Q2 FY27 Sona commercialised a helical limited-slip differential, described as among its most advanced and highest-valued driveline products for cars, with an order from an existing global EV customer. It also won its first differential assembly order for petrol/diesel passenger cars, from an Indian customer that previously bought only gears. Hybrid differential assembly orders came from Europe (Q4 FY26) and North America (Q1 FY27).",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Orders won in Q2 FY27; production starts H1 FY29 (limited-slip differential) and H2 FY28 (ICE differential assembly), per the slide.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 540,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management says ICE differential assemblies open 'a very large market'; across ICE, hybrid and EV differential assemblies Sona is 'barely 3% of the world'."
+    },
+    "numbers_note": "₹540 crore is the sum of order-book additions read from the Q2 FY27 slides: ₹380 crore for the limited-slip differential and ₹160 crore for the ICE differential assembly. These are multi-year program values, not annual revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The two orders add about ₹540 crore to a ₹25,100 crore order book that spans up to ten years, and production starts only in FY28-FY29. Management calls the initial ICE assembly order small.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we won an order for our new helical limited slip differential."
+     },
+     {
+      "doc": "T1",
+      "quote": "This was an existing customer for differential gears who have now converted into a differential assembly customer."
+     }
+    ],
+    "watch": "Both are single first orders with production two years away; the large market management describes still has to be won."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-26",
+    "what": "Integrated motor controller for electric two-wheelers, from an existing Indian maker of ICE and EV two-wheelers; the slide shows ₹12,500 million added to the order book, with production from H1 FY28 (value read from slide layout).",
+    "customer": "Existing Indian two-wheeler OEM (not named)",
+    "value_cr": 1250,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Third win is for an integrated motor controller."
+   },
+   {
+    "date": "2026-10-26",
+    "what": "Additional traction motor volumes on two existing electric two-wheeler programs under a revised purchase order; the slide shows ₹7,000 million added, with production from H2 FY27 (value read from slide layout).",
+    "customer": "Existing Indian OEM of two- and three-wheelers (not named)",
+    "value_cr": 700,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Fourth is additional traction motor volumes from an existing customer where we have got a revised PO with increased volumes"
+   },
+   {
+    "date": "2026-07-23",
+    "what": "Three Robotics and Physical AI orders: an advanced robotic subsystem, perception engineering services for AMRs, and a short-range radar perception solution for an Indian commercial vehicle maker.",
+    "customer": "Not named",
+    "value_cr": 600,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "Together, these three orders, they add ₹6 billion to our Robotics and Physical AI orderbook"
+   },
+   {
+    "date": "2026-10-26",
+    "what": "Helical limited-slip differential for electric passenger vehicles, a new product, from an existing global EV maker; the slide shows ₹3,800 million added, with production from H1 FY29.",
+    "customer": "Existing global EV OEM (not named)",
+    "value_cr": 380,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "we won an order for our new helical limited slip differential."
+   },
+   {
+    "date": "2026-10-26",
+    "what": "Starter motor program for ICE passenger vehicles from an existing North American OEM; the slide shows ₹3,300 million added, with production from H1 FY29.",
+    "customer": "Existing North American OEM (not named)",
+    "value_cr": 330,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "There is also a starter motor program that is mentioned."
+   },
+   {
+    "date": "2026-04-30",
+    "what": "Seven non-EV differential gear programs from existing customers in Q4 FY26.",
+    "customer": "Existing customers (not named)",
+    "value_cr": 300,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "which totaled ₹3 billion addition to the orderbook"
+   },
+   {
+    "date": "2026-07-23",
+    "what": "ICE differential gear program from a traditional North American carmaker.",
+    "customer": "Traditional North American OEM (not named)",
+    "value_cr": 210,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We received an ICE differential gear program from a traditional North American OEM with an order value of ₹2.1 billion."
+   },
+   {
+    "date": "2026-10-26",
+    "what": "First differential assembly order for ICE passenger cars, from an Indian customer that previously bought only differential gears; the slide shows ₹1,600 million added, with production from H2 FY28.",
+    "customer": "Existing Indian OEM of PVs, CVs, OHVs and EVs (not named)",
+    "value_cr": 160,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "This was an existing customer for differential gears who have now converted into a differential assembly customer."
+   },
+   {
+    "date": "2026-10-26",
+    "what": "Rear radar sensor for two-wheelers, a new product and a new customer; the slide shows ₹1,000 million added, with production from H2 FY28.",
+    "customer": "New Indian two-wheeler OEM (not named)",
+    "value_cr": 100,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "Second, we won an order for a rear radar sensor, this is for a two-wheeler customer in India, and for us, this is a new customer."
+   },
+   {
+    "date": "2026-04-30",
+    "what": "Three driveline orders from European carmakers in Q4 FY26 (EV differential gears, EV differential assemblies for a luxury carmaker, hybrid differential assemblies), the first European EV wins in almost four years; values not stated.",
+    "customer": "European OEMs (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "First, we've won 3 driveline orders from European OEMs in a single quarter."
+   }
+  ],
+  "order_book": {
+   "value_cr": 25100,
+   "as_of": "30 September 2026 (end of Q2 FY27)",
+   "doc": "F033",
+   "quote": "Strong order additions of Rs 36bn propel net order book to 2nd highest ever at Rs 251bn"
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-22",
+    "kind": "joint_venture",
+    "with": "DENSO Corporation, Japan",
+    "what": "Two joint ventures: a DENSO-majority JV for high-voltage electric and hybrid powertrain systems for cars and commercial vehicles, and a Sona-majority JV for two- and three-wheeler powertrains, with reciprocal royalties.",
+    "opens": "Entry into high-voltage EV and hybrid powertrains for four-wheelers, which Sona did not have, plus new customers and export markets for its two/three-wheeler motors.",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "to establish two joint ventures to develop, design, manufacture and market advanced electric and hybrid powertrain systems across multiple vehicle segments."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Neura Robotics, Germany",
+    "what": "A memorandum of understanding signed during FY26 on robotics.",
+    "opens": "Opportunities in cognitive robotics, AMRs and humanoids, which fed into the Robotics and Physical AI vertical.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "Our foray into other mobility domains was further strengthened with an MoU with the Neura robotics of Germany."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Railway business (seller not named in the documents)",
+    "what": "Purchase of a railway brakes, couplers and suspension business, completed and consolidated during FY26 (around mid-2025, so slightly more than a year ago). The ₹1,800 crore is described as an aggregate amount in a sentence that also mentions land and a Novelic tranche.",
+    "opens": "A non-automotive end-market (Indian railways and metro rolling stock) and a base for new products such as HVAC, electric panels and air springs.",
+    "value_cr": 1800,
+    "doc": "T3",
+    "quote": "nearly 1,800 crores of aggregate amount which we used for purchase of railway business"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "EV demand is accelerating, led by electric two- and three-wheelers in India and by Europe, even though the US EV market is flat to weak.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Our EV business grew by almost unbelievable 129% year on year."
+   },
+   {
+    "condition": "Input cost inflation linked to the war in West Asia (steel, copper, oil derivatives, freight) is squeezing margin percentages. Costs are passed through with a lag, and management holds its 23-25% EBITDA range, expecting around 23%.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Freight rates have also risen sharply, they've nearly doubled from the previous quarter's level."
+   },
+   {
+    "condition": "European carmakers want a supply chain outside China, and several European driveline competitors are in financial difficulty, sending business towards capable Indian suppliers.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "a lot of European OEMs want to have an alternative supply chain to China"
+   },
+   {
+    "condition": "China's export restrictions on heavy rare-earth magnets continue with no sign of easing. Sona redesigned its motors around light rare-earth magnets and says it gained share as a result.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "because of our technical capability we were able to circumvent that and go to light rare earth and scale up faster and gain more."
+   },
+   {
+    "condition": "India is mandating ADAS functions on medium and heavy commercial vehicles from calendar 2027, creating demand for radar sensors.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "The recent government notification on implementation of ADAS systems for M2, M3, N2, and N3 class of vehicles"
+   }
+  ],
+  "summary": "Sona Comstar has several genuinely new things at once. The ones already in the numbers are EV suspension motors (about 7% of H1 FY27 revenue, one customer, selling in China), traction motors for electric two- and three-wheelers (that segment is 14% of revenue and grew almost 50% in a quarter) and the railway business bought in FY26 (₹1,300 crore order book due largely within 12 months). Together they drove sales up 42% to ₹5,295 crore over the last four quarters and could each reach 10-25% of sales within about three years. The newer bets are still small or pre-revenue: Robotics and Physical AI has a ₹900 crore order book (4% of the ₹25,100 crore total), and the DENSO joint ventures open high-voltage EV and hybrid powertrains for cars against a stated ₹24,000 crore 2030 market, but neither JV has closed. On earnings, the fast growers are lower-margin assembly products: EBITDA margin fell to 23.0% from 25.3% a year earlier while absolute EBITDA rose 23%, and management holds a 23-25% range, expecting around 23%. Still unproven are the timing and size of robotics revenue, customers and start dates for the DENSO high-voltage JV, suspension motor demand beyond one customer, and whether margins hold if commodity inflation continues.",
+  "nothing_new_because": null
+ }
+}

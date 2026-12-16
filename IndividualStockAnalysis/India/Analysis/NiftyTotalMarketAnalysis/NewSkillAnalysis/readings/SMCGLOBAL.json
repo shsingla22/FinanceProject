@@ -1,0 +1,664 @@
+{
+ "symbol": "SMCGLOBAL",
+ "stamp": "d21b09e86cf8e181366b1749685b61c5",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:37:32",
+ "usage": {
+  "input": 80496,
+  "output": 12975,
+  "seconds": 119
+ },
+ "cost_usd": 1.162968,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2059.0,
+   "sales_prev_ttm_cr": 1741.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 532.0,
+   "sales_growth_latest_quarter": 0.209090909090909,
+   "opm_pct": 19.0,
+   "industry": "Stockbroking & Allied",
+   "broad_industry": "Capital Markets",
+   "market_value_rank": 1220
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106841362",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106719660",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106615215",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106527021",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106830076",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-27",
+    "title": "Investor presentation",
+    "doc_id": "106711727",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Press Release — a press release dated December 16, 2025, titled \"Clarification on the price movement. Document attached.\".",
+    "doc_id": "106469272",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Updates — ' Attach Herewith Is With Form C Under SEBI Insider Trading Regulation In Respect Of Equity Shares Of The Company Sell By Jai Ambey Share Broking Ltd. (Promoter Group Of The Company). Detailed Document Is Attached Herewith For Your Reference'.",
+    "doc_id": "106476884",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'Form C under SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106484468",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Smc Global Securities Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106516660",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — 'Smc Global Securities Limited has informed the Exchange regarding 'disclosure under Regulation 31(4) & 31(5) of SEBI (Substantial Acquisition of Shares '.",
+    "doc_id": "106578661",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Outcome of Board Meeting — Smc Global Securities Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106607479",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106607543",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Updates — 'Declaration on Unmodified Opinion on Audit Report'.",
+    "doc_id": "106607544",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Change in Management — change in Management appointment of Internal Auditor of the company for the FY 2026-27",
+    "doc_id": "106607550",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "General Updates — authorization of Board of Directors for determination of the materiality by KMP.",
+    "doc_id": "106607587",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — ''Smc Global Securities Limited has informed the Exchange regarding 'Annual Secretarial Compliance Report'.",
+    "doc_id": "106609819",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — AGM date and Record date",
+    "doc_id": "106647003",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106679615",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-26",
+    "title": "Outcome of Board Meeting — Smc Global Securities Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106711290",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 26, 2026.",
+    "doc_id": "106711291",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-26",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106711293",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106711294",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106711295",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-26",
+    "title": "Resignation — Resignation of Mr Mr. Nikhil Mehta as Other of the company w.e.f. May 30, 2026.",
+    "doc_id": "106711296",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-26",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106711298",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-12",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106779807",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106781279",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Updates — 'Draft Prospectus For NCD Issuance - SMC Global Securities Limited'.",
+    "doc_id": "106781280",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106792192",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106798839",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Updates — 'SMC Global Securities Limited has informed the Exchange regarding 'Prospectus For NCD Issuance - SMC Global Securities Limited'.'.",
+    "doc_id": "106798843",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106804705",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106806287",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 14, 2026.",
+    "doc_id": "106817673",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106817683",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Smc Global Securities Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106829254",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — 'Disclosure of Resignation of the Compliance Officer appointed under SEBI (PIT) Regulations, 2015 of the Company pursuant to Regulation 9(3) of the SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106859391",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106883522",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "SMC Global Securities is a diversified Indian financial services group with three reported segments. In Q2 FY27 broking, distribution and trading (full-service broking under SMC, discount broking under StoxKart, clearing, margin funding, proprietary arbitrage, wealth, investment banking and GIFT City) brought in ₹288.3 crore, about 56% of revenue. Insurance broking brought in ₹193.8 crore (about 34%, some 90% of it general insurance), and the NBFC lending arm Moneywise brought in ₹62.0 crore (about 10%). It serves 14.2 lakh broking clients through 193 branches, 1,929 authorised persons and 16,916 insurance point-of-sale agents, and the NBFC has ₹1,031 crore of loans.",
+  "new": [
+   {
+    "name": "StoxKart subscription-led discount broking",
+    "kind": "platform",
+    "what": "StoxKart is the group's fully online discount broker for self-directed traders. Its Smart Trader Plan charges clients an upfront subscription for the trading software, which management calls new to the industry. It opened about 100,000 clients in FY26 and 26,000 subscription clients in Q1 FY27, and quarterly revenue is now above ₹20 crore. Management is deliberately keeping it loss-making to fund technology and marketing.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The documents give no launch date; rapid growth is described over FY26 and the five quarters to June 2026.",
+    "numbers": {
+     "revenue_cr": 20,
+     "revenue_period": "Q1 FY27 (management said 'north of Rs. 20 crores' a quarter on the Q2 FY27 call)",
+     "share_of_sales_pct": 3.9,
+     "growth_pct": 300,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we at least aim for more than Rs. 100 crores revenue this year and good increase next year also",
+     "market": null
+    },
+    "numbers_note": "Share of sales is computed as about ₹20 crore against Q1 FY27 consolidated revenue of ₹515.1 crore. Growth of 300% reflects management's statement that revenue quadrupled year on year in Q1; for FY26 as a whole it said revenue grew 150%. The planned further ₹50 crore is an investment mainly in the margin-funding book, not capex.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The FY27 target of more than ₹100 crore is about 5% of trailing four-quarter sales of ₹2,059 crore. Management guides to a 'good increase' next year from a base that quadrupled year on year, which would take it above 5% three years out if delivered.",
+    "earnings_effect": "It is loss-making and in an investment phase. Management does not expect break-even in FY27, intends to hold the loss at the current level, and says margins should exceed full-service broking once marketing spend rationalises. The size of the loss is not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, currently, we have a quarterly revenue of north of Rs. 20 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Hence, I do not see break even coming this year, but we will maintain the same level of bottom line."
+     },
+     {
+      "doc": "T2",
+      "quote": "And these clients are paying us upfront subscription for the trading software and are subsequently trading on our software."
+     }
+    ],
+    "watch": "The ₹100 crore target needs a clear step-up from roughly ₹20 crore a quarter, the loss is undisclosed, and subscription renewals and client activity are unproven in a weaker derivatives market."
+   },
+   {
+    "name": "Margin trading funding (MTF and T+5) book",
+    "kind": "product",
+    "what": "The group lends to broking clients against delivery positions. Management described the book rising from ₹760 crore to more than ₹900 crore on the Q1 FY27 call, and the Q2 FY27 presentation puts it above ₹1,200 crore at an IRR of 14-15%. A further ₹50 crore is earmarked to grow StoxKart's MTF book. It is an existing product that is now growing fast as clients shift from derivatives to cash and delivery trading.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "An existing product; the fast growth is reported in the Q1 and Q2 FY27 documents.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We want to increase our book size in MTF.",
+     "market": null
+    },
+    "numbers_note": "The documents give the book size (above ₹1,200 crore including T+5 receivables) and the IRR (14-15%) but not the interest income earned. The period over which the book rose from ₹760 crore is not stated.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "A book of ₹1,200 crore at the stated 14-15% IRR implies gross interest of roughly ₹170-180 crore a year, about 8-9% of trailing sales of ₹2,059 crore. This is arithmetic on stated figures, not a disclosed revenue number.",
+    "earnings_effect": "The documents state a gross yield of 14-15% but no net spread. The book is funded by borrowing: standalone interest cost rose to ₹46.3 crore in Q2 FY27 from ₹34.9 crore a year earlier, and consolidated debt-to-equity rose to 1.63x from 1.53x in March 2026.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "SMC Group Margin funding book including T+5 receivables at +₹1200 Cr with an IRR of 14-15%"
+     },
+     {
+      "doc": "T2",
+      "quote": "So, delivery-based business & our MTF book has increased from 760 crores to more than 900 crores, MTF and T+5 book."
+     }
+    ],
+    "watch": "The book depends on market sentiment and on borrowed money, at a time when the RBI now requires full collateralisation of bank facilities to brokers and has raised the repo rate."
+   },
+   {
+    "name": "NBFC shift to micro-LAP, gold loans and asset finance",
+    "kind": "product",
+    "what": "The lending arm has stopped large-ticket loans against property and tightened unsecured business loans. It is building a granular secured retail book instead. Micro-LAP loans rose to ₹172 crore from ₹121 crore in six months and gold loans to ₹74 crore from ₹66 crore. Total loans fell to ₹1,031 crore from ₹1,119 crore because the old products are running down faster than the new ones grow.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "In February 2026 management said it had moved from LAP to micro-LAP over the previous one and a half years.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 42,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "So, AUM by the end of the year, we expect to be around Rs. 1125 to Rs. 1150 crores.",
+     "market": null
+    },
+    "numbers_note": "Growth of 42% is the computed rise in micro-LAP loans from ₹121 crore (March 2026) to ₹172 crore (September 2026); revenue from the focus products is not disclosed. The FY27 loan-book target was cut on the latest call from ₹1,250-1,300 crore (July 2026) to ₹1,125-1,150 crore. Management aims for 20-25% annual loan growth only after a year or two.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The whole NBFC segment is about 10% of sales (₹108.5 crore of ₹1,047.5 crore in H1 FY27). Micro-LAP and gold loans are ₹246 crore, about 24% of the ₹1,031 crore book, so roughly 2-3% of group sales today, growing as the mix shifts.",
+    "earnings_effect": "It raises margins. Portfolio yield rose to 15.87% from 14.30% in March 2026 and NIM to 7.8% from 7.3%. NBFC profit after tax was ₹23.3 crore in H1 FY27 against ₹24.6 crore in all of FY26. Management expects a 20 basis point rise in borrowing cost from the repo hike to be offset by higher yields.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Within this, our focus products are growing, micro-LAP AUM has risen to ₹172 crore from ₹121 crore in March 2026, and gold loans to ₹74 crore from ₹66 crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "NIM improved to 7.8% in H1 FY27 from 7.3% in FY26, and the NBFC earned a profit after tax of ₹23.3 crore in the first half, close to the ₹24.6 crore it earned in the whole of FY26."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, AUM by the end of the year, we expect to be around Rs. 1125 to Rs. 1150 crores."
+     }
+    ],
+    "watch": "The total loan book is still shrinking and guidance has been cut twice in a year; gross NPA is 3.02%, and small-ticket secured lending at 16-22% rates is untested through a credit cycle here."
+   },
+   {
+    "name": "Reinsurance broking (composite broker licence)",
+    "kind": "business_line",
+    "what": "During FY26 the insurance broking subsidiary was upgraded from direct broker to composite broker, which allows it to broke reinsurance for the first time. Management is spending on people and technology for it and names scaling reinsurance as one of three priorities. The September 2026 presentation lists reinsurance as a business line for the first time.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "The category upgrade took place during FY26 (reported on the May 2026 call).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we expect basically a 15% growth over the next financial year as well, given our reinsurance segment that will also be a contributor to our revenue",
+     "market": null
+    },
+    "numbers_note": "No reinsurance revenue, premium or client figure is disclosed; the 15% target is for the whole insurance broking segment.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, premium or target for reinsurance on its own. The insurance broking segment in total was ₹361.1 crore in H1 FY27.",
+    "earnings_effect": "It is in an investment phase that is holding back segment profit. Insurance broking EBIT was ₹4.5 crore on ₹193.8 crore of revenue in Q2 FY27, up 7.1% against revenue growth of 19.3%.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "A key strategic development during the year was the upgrade of our category from direct broker to composite broker, which now allowed us to expand into the reinsurance segment as well."
+     },
+     {
+      "doc": "T1",
+      "quote": "The EBIT performance continues to reflect our investments in manpower, technology and the reinsurance business."
+     }
+    ],
+    "watch": "No reinsurance revenue has been reported yet, and the segment already earns a very thin margin while a regulator's paper on distribution economics is pending."
+   },
+   {
+    "name": "Commodity broking",
+    "kind": "product",
+    "what": "Commodity trading is an existing product whose share of the group's brokerage has roughly doubled, from 4-5% to about 10%. Management links this to new exchange contracts such as electricity, rising retail participation, and the commodity transaction tax being left unchanged while the securities transaction tax was raised. In FY26 equity cash was about 50% of brokerage and futures and options about 40%.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "An existing business; the rise to about 10% of brokerage was reported in February and May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "gradually this percentage should keep on increasing",
+     "market": null
+    },
+    "numbers_note": "The 10% is a share of brokerage income, not of total sales; brokerage income is not disclosed separately from the broking, distribution and trading segment.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Commodity is about 10% of brokerage, and brokerage is only part of a segment that is about 56% of sales. That puts it below roughly 5% of group sales today, with management expecting the share to rise gradually.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So, we have seen like earlier the commodity ratio was around 4% to 5%, now it has grown up to 10% and even in future, we foresee a good growth into commodity business."
+     }
+    ],
+    "watch": "No rupee figure is given, and commodity volumes are as exposed to regulation and sentiment as the derivatives business they partly replace."
+   },
+   {
+    "name": "AI chatbot and AI-based algo trading platform",
+    "kind": "technology",
+    "what": "The company says it built an AI base over six months and has launched an in-app chatbot on its own language model and an AI-based algo trading platform. AI-generated research insights in the mobile app were in testing in July 2026. SEBI's opening of algo trading to retail clients is the stated reason for the algo push.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Built over the six months to July 2026, according to the Q1 FY27 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue, user or spending figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, pricing or user numbers for the AI features; they are presented as tools to cut service cost and raise client activity.",
+    "earnings_effect": "Management says the chatbot gives a very cost-efficient chat layer; no figures are stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Secondly, we have launched a new feature, a very special feature, which is AI-based Algo platform."
+     },
+     {
+      "doc": "T2",
+      "quote": "And there are few AI-based initiatives that we have already launched within the app, first is Chatbot."
+     }
+    ],
+    "watch": "There is no evidence yet that these features bring in clients or revenue, and management itself notes peers are building the same."
+   },
+   {
+    "name": "GIFT City (IFSC) broking and clearing",
+    "kind": "geography",
+    "what": "A subsidiary is a stockbroker and clearing member at GIFT City across NSE IX, India INX and the international gold exchange. Management claims more than 25% market share there and calls it a growth priority. It also says activity on the exchanges has yet to pick up and that the gold exchange was disrupted by litigation over a quota system before restarting.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated in the documents.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 25% market share is management's claim on the call; no revenue is disclosed and the basis of the share is not defined.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or target is given for GIFT City, only a claimed market share of more than 25% on exchanges management says have yet to pick up.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "You can see our market share more than 25% in gift city."
+     },
+     {
+      "doc": "T1",
+      "quote": "And while other exchange, they are doing reasonably good, but still it has yet to pick up."
+     }
+    ],
+    "watch": "A high share of a small market may not translate into meaningful revenue unless GIFT City volumes grow."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "smallcase (written as 'small case' in the transcript)",
+    "what": "A tie-up mentioned by the chairman on the Q1 FY27 call alongside the research offering; no terms are given.",
+    "opens": "A wider product shelf for retail and HNI broking clients; the documents do not say more.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "So, we have also tied up with small case and our research base is also very good."
+   },
+   {
+    "date": "2026-09-24",
+    "kind": "acquisition",
+    "with": "Kheria Autocomp Limited",
+    "what": "SMC acted as market maker in this company's IPO and holds 10.57% of its equity with persons acting in concert. This is market-making inventory from the investment banking business, not a strategic purchase.",
+    "opens": "Nothing new; it reflects activity in the existing merchant banking and market-making business.",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "has acquired along with PACs 16,75,200"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The exchanges introduced a Closing Auction Session for F&O stocks from 3 August 2026. Management says clients lost money, traded less, and arbitrage opportunities dried up, which cut brokerage and treasury income and caused Q2 profit to fall from Q1; a modified version is due in December 2026.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "From 3rd August, the exchanges introduced the Closing Auction Session for F&O stocks, followed by a realigned pre-open session from 7th September."
+   },
+   {
+    "condition": "Domestic retail participation keeps widening: record demat account additions, record IPO fund-raising and record monthly SIP flows, with client activity shifting from derivatives to cash and delivery.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Close to 90 lakhs new demat accounts were opened during the quarter, the strongest quarterly addition since late 2024, taking the country's investor base past 24 crore accounts."
+   },
+   {
+    "condition": "The insurance regulator's September 2026 consultation paper on distribution economics, which an analyst on the call described as proposing commission caps and tighter expense limits. Management declined to size the impact while it is a draft. Insurance broking is about 34% of revenue on a thin margin.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "On the regulatory side, IRDAI moved insurance intermediaries to continuous registration from 30 July, and in September released a consultation paper on the economics of insurance distribution."
+   },
+   {
+    "condition": "The RBI's revised rules on bank lending to capital market intermediaries require full collateralisation from 1 July 2026, raising the capital and funding bar for brokers. Management believes this favours well-capitalised firms like itself, and it has raised ₹150 crore of public NCDs to diversify funding.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "On funding, the RBI's revised framework for bank lending to capital market intermediaries came into effect from 1 July, requiring full collateralisation of bank facilities to brokers."
+   },
+   {
+    "condition": "The RBI raised the repo rate by 25 basis points to 5.50% on 7 October 2026. The NBFC expects its borrowing cost to rise by about 20 basis points but sees a negligible effect on net interest margin because yields are rising.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Our more than 90% of the borrowing is at floating rate."
+   }
+  ],
+  "summary": "Little at SMC Global is entirely new; most of what is changing is a shift inside businesses it already runs. The clearest new growth engine is StoxKart, the discount broker with an upfront subscription model: it earns just over ₹20 crore a quarter (about 4% of sales), targets more than ₹100 crore in FY27, and is loss-making with no break-even expected this year. The margin funding book has grown to above ₹1,200 crore at a 14-15% yield, which by arithmetic could be 8-9% of sales, but it is funded with borrowing and debt-to-equity has risen to 1.63x. The lending arm's move into micro-LAP and gold loans has lifted yield and profit (₹23.3 crore in H1 FY27 against ₹24.6 crore in all of FY26), yet the total loan book is still shrinking and the FY27 target was cut to ₹1,125-1,150 crore from ₹1,250-1,300 crore. Reinsurance broking is the one genuinely new line, opened by a composite broker licence, but it has no disclosed revenue and is currently a cost. Commodity broking, AI trading tools and GIFT City are growing or launched but carry no rupee figures. Against this, the new closing-auction rules cut Q2 profit by 23% from Q1 after management had said Q2 might be much better, and the insurance regulator's draft on distribution economics is an open risk to a third of revenue. The company has also received in-principle exchange approval to issue one crore convertible warrants on a preferential basis.",
+  "nothing_new_because": null
+ }
+}

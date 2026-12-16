@@ -1,0 +1,1229 @@
+{
+ "symbol": "BHEL",
+ "stamp": "a6592acfaf11537533ce7c0f50ea9471",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:39:06",
+ "usage": {
+  "input": 117476,
+  "output": 23182,
+  "seconds": 195
+ },
+ "cost_usd": 1.867088,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 37781.0,
+   "sales_prev_ttm_cr": 29269.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 9300.0,
+   "sales_growth_latest_quarter": 0.2380191693290734,
+   "opm_pct": 11.0,
+   "industry": "Heavy Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 65
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106446561",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "General Updates — Postal Ballot Notice",
+    "doc_id": "106448465",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106453744",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106456964",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106458930",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106465452",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106468335",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106468726",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106476649",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106477232",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106485914",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company- Revised Information",
+    "doc_id": "106485953",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106486161",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Press Release — a press release dated January 08, 2026, titled \"Press Release\".",
+    "doc_id": "106491348",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106491859",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Press Release — a press release dated January 15, 2026, titled \"BHEL commences supply of Semi-High-Speed Underslung Traction Transformers for Vande Bharat Sleeper Train Project\".",
+    "doc_id": "106498037",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Outcome of Board Meeting — Bharat Heavy Electricals Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106500566",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Updates — Intimation under SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106500573",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — BHEL Q3 FY 2025-26 Results Supplementary Information",
+    "doc_id": "106501003",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106507474",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Appointment — Appointment of Mr Asit Gopal as Non- Executive (Govt. Nominee) Director of the company w.e.f. February 03, 2026.",
+    "doc_id": "106517475",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106519251",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106528185",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Offer for sale — an announcement with respect to offer for sale through Stock Exchange Mechanism for sale upto 10,44,61,901 Equity shares of face value of INR 2/- each of Bharat Heavy Electricals Limited. Date and time of the opening of the offer for Non-Retail Investors: February 11, 2026 at 9:15 a.m.; Date and time of the closing of the offer for Non-Retail Investors: February 11, 2026 at 3:30 p.m.; Date and tim",
+    "doc_id": "106528831",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Offer for sale — its intention to exercise over-subscription option for 6,96,41,267 equity shares",
+    "doc_id": "106530248",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — disclosure under regulation 7(2) of SEBI (PIT) Regulation, 2015",
+    "doc_id": "106534002",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106538367",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-21",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106541797",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106547855",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 19, 2026.",
+    "doc_id": "106561380",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106561446",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106566611",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106569331",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106572786",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106573893",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "News Verification — The Exchange has sought clarification from Bharat Heavy Electricals Limited with respect to recent news item captioned Centre relaxes Land Border norms for BHEL tenders.. The response from the Company is awaited.",
+    "doc_id": "106574796",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "News Verification — The Exchange has sought clarification from Bharat Heavy Electricals Limited with respect to recent news item captioned Centre relaxes Land Border norms for BHEL tenders.. The response from the Company is attached.",
+    "doc_id": "106576018",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106577277",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Agreements — Agreements",
+    "doc_id": "106584900",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Rescission/termination(s) — Rescission/termination(s)",
+    "doc_id": "106592879",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106593094",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Press Release — BHEL Registers Strong Revenue Growth in FY 2025 26",
+    "doc_id": "106593123",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106600528",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106601082",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Agreements — Agreements",
+    "doc_id": "106602846",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Outcome of Board Meeting — BHELQ4 Financial Results",
+    "doc_id": "106607850",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "General Updates — BHEL Q4 FY 2025-26 Results Supplementary Information",
+    "doc_id": "106608271",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106645177",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Cessation — completion of tenure of Shri Ramesh Patlya Mawaskar as Non- Executive Independent Director from the company on Jun 01, 2026.",
+    "doc_id": "106652136",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106654086",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106655713",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106660869",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Intimation of date of Annual General Meeting & Record Date for Final Dividend for FY 2025-26'.",
+    "doc_id": "106682916",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Agreements — Agreements",
+    "doc_id": "106688844",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — 'Business Responsibility & Sustainability Report for FY 2025-26'.",
+    "doc_id": "106694024",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Outcome of Board Meeting — Bharat Heavy Electricals Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106700043",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — BHEL Q1 FY 2026-27 Supplementary Information",
+    "doc_id": "106700700",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — 'BHEL s statement on news being circulated Online and also through Social Media about successful development of its 1200 kV Transformer'.",
+    "doc_id": "106715523",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106719006",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Arrangements for strategic, technical, manufacturing, or marketing tie up",
+    "doc_id": "106741398",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106755165",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106757492",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Acquisition — Outcome of Board Meeting Equity investment in Joint Venture",
+    "doc_id": "106780055",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Signing of Joint Venture Agreement with Titagarh Rail Systems Limited",
+    "doc_id": "106780659",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Updates — 'Signing of Tripartite Agreement'.",
+    "doc_id": "106784394",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106792636",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Outcome of Board Meeting — Bharat Heavy Electricals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106817112",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Updates — 'Decisions at Board Meeting held on 14.10.2026'.",
+    "doc_id": "106817124",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — Q2 FY 2026-27 Results: Supplementary Information",
+    "doc_id": "106817219",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Appointment — Appointment of Mr Manepalli Sridhar as Executive Director of the company w.e.f. October 22, 2026.",
+    "doc_id": "106825188",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-10-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106827797",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106843331",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106852167",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "Action(s) taken or orders passed — Adjudication Order passed u/s 73 of CGST Act/ TGST Act, 2017",
+    "doc_id": "106853509",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106854811",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106870069",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106873922",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106884853",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106884888",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "BHEL is a Government of India-controlled (58.17%) maker of heavy electrical equipment and an EPC contractor. It supplies boilers, turbines and generators for coal, gas, hydro and nuclear power plants, and equipment for transmission, railways, defence, captive power and oil and gas, mainly to Indian utilities, central and state public-sector companies and large industrial groups. It reports two segments: in FY 2025-26 Power was ₹25,407 crore (75%) and Industry ₹8,375 crore (25%) of revenue from operations of ₹33,782 crore. Its order book was ₹2,39,057 crore at 31 March 2026, of which over ₹66,000 crore was non-thermal.",
+  "new": [
+   {
+    "name": "Coal gasification (coal-to-chemicals) EPC",
+    "kind": "business_line",
+    "what": "BHEL has taken its first orders in coal gasification: two turnkey packages (LSTK-1 gasification and raw syngas cleaning, LSTK-2 syngas purification) for a coal to 2,000 tonnes-per-day ammonium nitrate plant in Odisha. The customer is Bharat Coal Gasification and Chemicals Ltd, a joint venture in which BHEL holds 49% and Coal India 51%, and the orders were awarded on nomination basis. The plant uses BHEL's own pressurised fluidised bed gasification technology and is described as India's first commercial-scale coal gasification plant.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Joint venture incorporated 21 May 2024; letters of acceptance received 8 January 2026 (LSTK-1) and 10 February 2026 (LSTK-2).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 8288,
+     "capex_cr": null,
+     "target": null,
+     "market": "National target of gasifying 100 million tonnes of coal by 2030; Government of India's ₹37,500 crore coal and lignite gasification initiative."
+    },
+    "numbers_note": "The ₹8,288 crore is the combined value of both packages, excluding taxes, as given in the annual report. The execution period is cut off in the filings shown.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The ₹8,288 crore order equals about 22% of the last four quarters' sales of ₹37,781 crore in total. Spread over an assumed three to four years it is roughly ₹2,000-2,800 crore a year, about 5-7% of today's sales and less of a larger sales base three years out. No second gasification order is disclosed.",
+    "earnings_effect": "Not stated. BHEL has also given a corporate guarantee for the joint venture without charging a fee, and its share of the venture's loss was ₹2.36 crore in FY 2025-26.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Received first ever order for coal gasification from BCGCL worth ~D8,288 Crore for its Coal to 2,000 TPD Ammonium Nitrate Project."
+     },
+     {
+      "doc": "R1",
+      "quote": "BHEL received order for both LSTK-1 and LSTK-2 packages from BCGCL during the year which marked BHEL’s entry into coal gasification business."
+     },
+     {
+      "doc": "F015",
+      "quote": "Letter of Acceptance (LOA) of Bid received on 08th January 2026 for Coal Gasification & Raw Syngas Cleaning Plant (LSTK 1 Package) of BCGCL's Coal to 2000 TPD Ammonium Nitrate Project"
+     }
+    ],
+    "watch": "The technology has not been run at commercial scale, the only customer is BHEL's own joint venture, and no order from an outside customer is disclosed."
+   },
+   {
+    "name": "Export gas turbine generator packages (Dangote, Nigeria and Ethiopia)",
+    "kind": "customer_class",
+    "what": "BHEL signed a contract in June 2026 to supply 8 gas turbine generator packages to Dangote's refinery and polypropylene plant in Nigeria, and a second in December 2026 for 9 packages for Dangote's fertiliser projects in Nigeria and Ethiopia. Export orders were only ₹209 crore in all of FY 2025-26, whereas the Q1 FY 2026-27 information sheet shows exports of ₹2,353 crore secured in one quarter. The company also says gas-turbine demand overseas is rising because of data centres and that it is in discussions with several customers.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Contract agreement signed 2 June 2026; second contract disclosed 11 December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 2353,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹2,353 crore is the total export business secured in Q1 FY 2026-27 as shown in the supplementary information, which includes the 8-unit contract. The value of each Dangote contract is not visible in the filings shown.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Q1 FY 2026-27 export orders of ₹2,353 crore are about 6% of the last four quarters' sales of ₹37,781 crore in total. Executed over a few years, and with a second unsized 9-unit contract, this suggests a low single-digit share of annual sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F050",
+      "quote": "Design, Manufacturing, Supply and Supervision of Erection & Commissioning of 8 Nos. Gas Turbine Generator Package for their Petroleum Refinery and Polypropylene Plant in Dangote Industries Free Zone, Nigeria."
+     },
+     {
+      "doc": "F057",
+      "quote": "Significant expansion in international business"
+     },
+     {
+      "doc": "R1",
+      "quote": "In the Power plant segment, there is an increasing demand for Gas Turbine based projects driven by growth in Data Centers and BHEL is involved in discussions with several customers for its offerings in this segment."
+     }
+    ],
+    "watch": "Both contracts are with one overseas group, their values and delivery schedules are not visible, and the annual report itself says the geopolitical situation is both a challenge and an opportunity for exports."
+   },
+   {
+    "name": "Vande Bharat sleeper trainsets, semi-high-speed propulsion and a 35-year maintenance joint venture",
+    "kind": "product",
+    "what": "In a consortium with Titagarh Rail Systems, BHEL is making 80 Vande Bharat sleeper trainsets with 35 years of maintenance. In January 2026 it began supplying underslung traction converters and traction transformers for the project, which it calls its entry into semi-high-speed propulsion. In September 2026 it signed a joint venture agreement with Titagarh to maintain the trainsets.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First traction converters flagged off 8 January 2026; joint venture agreement signed 15 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Indian Railways capital expenditure of approximately ₹3 lakh crore in fiscal 2026-27, as cited in the annual report."
+    },
+    "numbers_note": "The documents shown give no contract value or revenue for the trainset project.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state 80 trainsets and 35 years of maintenance but give no value, delivery schedule or BHEL's share of the consortium's work.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Through a consortium with Titagarh Rail Systems Limited (TRSL), BHEL is manufacturing 80 Vande Bharat trainsets along with 35 years of maintenance."
+     },
+     {
+      "doc": "F014",
+      "quote": "BHEL commences supply of Semi-High-Speed Underslung Traction Converters for Vande Bharat Sleeper Train Project"
+     },
+     {
+      "doc": "F064",
+      "quote": "To form a Joint Venture Company (JVC) for comprehensive maintenance of supplied Vande Bharat Sleeper Trainsets for 35 years."
+     }
+    ],
+    "watch": "Only component supply has started; trainset deliveries, the contract value and the economics of 35 years of maintenance are not disclosed."
+   },
+   {
+    "name": "Kavach train-collision-avoidance signalling",
+    "kind": "business_line",
+    "what": "BHEL received its first order to design, develop, install and commission the Kavach signalling system on a 36 km route of South Western Railway. It is still developing its first safety-certified prototype and has set up a Kavach centre of excellence in Bengaluru. Railway signalling is a segment BHEL was not in.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Maiden order received in FY 2025-26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only order is a development order for 36 km with no value stated; the documents give nothing to size later business by.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Maiden order for design, development, installation, and commissioning of Kavach signalling system in 36 km route of South Western region of Indian Railways."
+     },
+     {
+      "doc": "R1",
+      "quote": "BHEL is in the process of developing its first Safety Integrity Level-4 certified KAVACH prototype—India’s indigenous Train Collision Avoidance System (TCAS)."
+     }
+    ],
+    "watch": "The prototype is not yet certified, and commercial orders depend on certification and on winning tenders in a segment where BHEL has no track record."
+   },
+   {
+    "name": "Railway track machines",
+    "kind": "product",
+    "what": "BHEL entered the track-machine segment with first orders from Indian Railways for Self-Propelled Inspection Cars and a Rail Borne Maintenance Vehicle. This extends its railway business beyond locomotives and propulsion equipment.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FY 2025-26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value, quantity or target is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Entered into track machine segment by securing maiden orders for Self-Propelled Inspection Cars (SPIC) and Rail Borne Maintenance Vehicle (RBMV) from Indian Railways."
+     }
+    ],
+    "watch": "These are first orders of undisclosed size, with nothing delivered yet as far as the documents show."
+   },
+   {
+    "name": "Synchronous condensers for grid stability",
+    "kind": "product",
+    "what": "The annual report presents synchronous condensers as a diversification product for stabilising a grid with more renewable power, built on BHEL's existing generator, control and transformer skills. In November 2026 it received two orders from Power Grid Corporation, each for two +300/-200 MVAR synchronous condensers, at the Barmer-II HVDC terminal station and at Kalyanpur in Gujarat.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Offered as a diversification product in the FY 2025-26 annual report; orders disclosed 7 and 11 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The order values are cut off in the filings shown.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Two orders for four machines in total are disclosed, without values.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Additionally, as a part of diversification strategy, BHEL is well poised to offer synchronous condenser as a grid stability solution by leveraging in-house core competencies in synchronous machines, controls and transformer."
+     },
+     {
+      "doc": "F073",
+      "quote": "establishment of 2 Nos. +300/-200 MVAR Synchronous Condenser at Barmer-II HVDC"
+     },
+     {
+      "doc": "F075",
+      "quote": "establishment of 2 Nos. +300/-200 MVAR Synchronous Condenser at Kalyanpur (Gujarat)"
+     }
+    ],
+    "watch": "The documents do not show the order values or whether BHEL has delivered such machines before, so execution and repeat demand are unproven."
+   },
+   {
+    "name": "Green hydrogen electrolysers",
+    "kind": "technology",
+    "what": "BHEL is aiming to manufacture electrolysers and build green hydrogen plants. It has completed a 5 kW alkaline electrolyser, licensed a 50 kW alkaline system from Bhabha Atomic Research Centre, and in July and August 2026 signed collaboration agreements with thyssenkrupp nucera India (alkaline) and Hystar of Norway (PEM). No order or revenue is disclosed.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Development and licensing reported in FY 2025-26; collaboration agreements signed 7 July 2026 and 13 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There are no orders, capacity figures or targets; the systems built so far are kilowatt-scale prototypes.",
+    "earnings_effect": "Not stated; it is at the development and investment stage.",
+    "evidence": [
+     {
+      "doc": "F054",
+      "quote": "Bharat Heavy Electricals Limited (BHEL) has signed Strategic Collaboration Agreement (SCA) with M/s thyssenkrup nucera India Private Limited for Alkaline Electrolyser System for Green Hydrogen projects."
+     },
+     {
+      "doc": "F060",
+      "quote": "Bharat Heavy Electricals Limited (BHEL) has signed Strategic Collaboration Agreement (SCA) with M/s Hystar AS, Norway for PEM Electrolyser Systems for Green Hydrogen projects."
+     },
+     {
+      "doc": "R1",
+      "quote": "Development of 5kW alkaline electrolyser system completed which is a step towards development of a MW scale Electrolyser System to build capability."
+     }
+    ],
+    "watch": "BHEL's own systems are far from megawatt scale and the terms of the two collaborations are marked confidential."
+   },
+   {
+    "name": "Process-plant EPC for refineries (sulphur recovery unit)",
+    "kind": "business_line",
+    "what": "BHEL commissioned its first process-industry EPC package, a Sulphur Recovery Unit at Indian Oil's Paradip refinery. The company says this lets it bid for more process EPC work in downstream oil and gas, beyond its usual equipment supply to refineries.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Maiden order commissioned in FY 2025-26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Refining capacity targeted at 310 MMTPA by 2030, as cited in the annual report."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "One completed package with no value stated and no follow-on process EPC order disclosed.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Successful Commissioning of IOCL Paradip SRU Package- BHEL’s maiden order for a Process Industry EPC package."
+     }
+    ],
+    "watch": "A single reference project does not yet show that BHEL can win repeat process EPC orders."
+   },
+   {
+    "name": "Additional thermal and nuclear set capacity at Haridwar",
+    "kind": "capacity",
+    "what": "In October 2026 the board approved about ₹500 crore of additional facilities at the Haridwar plant for making thermal and nuclear turbine-generator sets. This is more capacity for the core business, to execute the record order book. In January 2026 the board short-closed an earlier plan for a new plant at Varanasi and moved those products to other locations.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Board approval on 14 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 500,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹500 crore is the approximate estimated cost stated in the filing; total capital expenditure in FY 2025-26 was ₹671 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The filing gives the cost but not the added output or a completion date.",
+    "earnings_effect": "Not stated for this project; the annual report says the record order book supports higher volumes and potential operating leverage.",
+    "evidence": [
+     {
+      "doc": "F068",
+      "quote": "manufacturing of Thermal & Nuclear Sets at HEEP-Haridwar Unit at an"
+     },
+     {
+      "doc": "F068",
+      "quote": "cost of Rs. 500 Crore approx."
+     }
+    ],
+    "watch": "It is a board approval only, with no timeline or capacity figure."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Two turnkey packages (LSTK-1 and LSTK-2) for a coal to 2,000 TPD ammonium nitrate plant at Lakhanpur, Odisha; letters of acceptance dated 8 January and 10 February 2026.",
+    "customer": "Bharat Coal Gasification and Chemicals Limited (joint venture of Coal India 51% and BHEL 49%)",
+    "value_cr": 8288,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "Received first ever order for coal gasification from BCGCL worth ~D8,288 Crore for its Coal to 2,000 TPD Ammonium Nitrate Project."
+   },
+   {
+    "date": "2026-11-04",
+    "what": "Supply of boiler, turbine and generator equipment and services for four thermal projects of 2x800 MW each.",
+    "customer": "Adani Power Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F072",
+    "quote": "BHEL has received orders from Adani Power Limited for 4 projects of 2x800 MW each."
+   },
+   {
+    "date": "2026-06-05",
+    "what": "EPC package for the 3x800 MW Meja supercritical thermal power project Stage-II, Uttar Pradesh.",
+    "customer": "Meja Urja Nigam Private Ltd. (joint venture of NTPC and UPRVUNL)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F051",
+    "quote": "Bharat Heavy Electricals Limited (BHEL) has received a Notification of Award (NOA) from Meja Urja Nigam Private Ltd. (MUNPL) for 3x800 MW Meja STPP Stage-II (EPC package)"
+   },
+   {
+    "date": "2026-03-30",
+    "what": "Main plant package (boiler, turbine, generator, with civil works) for the 3x800 MW Telangana Stage-II supercritical thermal project.",
+    "customer": "NTPC Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F035",
+    "quote": "Bharat Heavy Electricals Limited (BHEL) has received a Notification of Award (NOA) from NTPC Limited for 3x800 MW Telangana Stage-II STPP (Main Plant Package)."
+   },
+   {
+    "date": "2025-04-03",
+    "what": "+/-800 kV, 6,000 MW HVDC terminal stations at Bhadla and Fatehpur with associated AC substations, in consortium with Hitachi Energy India; later novated to another Adani Energy Solutions subsidiary.",
+    "customer": "Rajasthan Part I Power Transmission Limited (Adani Energy Solutions group)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "Industry Sector and International Operations booked orders worth `16,660 Crore, around 50% higher than the previous year, including a major +/- 800 kV, 6,000 MW HVDC order for the Bhadla-Fatehpur link and export orders from Guatemala, Fiji and Nicaragua."
+   },
+   {
+    "date": "2026-06-03",
+    "what": "Design, manufacture, supply and supervision of 8 gas turbine generator packages for a refinery and polypropylene plant in Nigeria.",
+    "customer": "Dangote Petroleum Refinery & Petrochemicals Free Zone Enterprise, Nigeria",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F050",
+    "quote": "Design, Manufacturing, Supply and Supervision of Erection & Commissioning of 8 Nos. Gas Turbine Generator Package for their Petroleum Refinery and Polypropylene Plant in Dangote Industries Free Zone, Nigeria."
+   },
+   {
+    "date": "2026-12-11",
+    "what": "Design, manufacture, supply and supervision of 9 gas turbine generator packages for fertiliser projects in Nigeria and Ethiopia.",
+    "customer": "Dangote Projects Free Zone Enterprise, Nigeria",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F078",
+    "quote": "Order receipt from M/s Dangote Projects Free Zone Enterprise, Nigeria"
+   },
+   {
+    "date": "2026-06-11",
+    "what": "Limited notice to proceed for the main plant package of the 1x800 MW Durgapur supercritical thermal power station; the full order is to follow.",
+    "customer": "Damodar Valley Corporation",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F052",
+    "quote": "Bharat Heavy Electricals Limited has received a Limited Notice to Proceed (LNTP) from Damodar Valley Corporation (DVC), Kolkata, of 1x800 MW Durgapur supercritical thermal power station"
+   },
+   {
+    "date": "2026-02-04",
+    "what": "2x150 MW boiler-turbine-generator package for the Aditya Aluminium expansion at Lapanga, Odisha.",
+    "customer": "Hindalco Industries Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F022",
+    "quote": "Letter of Intent (LOI) received on 3rd February 2026 for Design, Engineering, Supply of equipment, Installation, Commissioning and Performance Acceptance Test (PAT) for 2 x 150 MW BTG Package for Aditya Expansion Project Phase II"
+   },
+   {
+    "date": "2026-02-17",
+    "what": "Captive power plant package on turnkey basis for the IISCO steel plant expansion at Burnpur, won in a global tender.",
+    "customer": "Steel Authority of India Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F027",
+    "quote": "Letter of Acceptance (LOA) received on 17th February 2026 for Captive Power Plant (CPP) (Pkg. No. CPP-1) of 4.08 MTPA CS expansion of SAIL, IISCO Steel Plant, Burnpur."
+   }
+  ],
+  "order_book": {
+   "value_cr": 239057,
+   "as_of": "2026-03-31",
+   "doc": "R1",
+   "quote": "With an order inflow of `75,916 Crore, your Company’s order book reached an all-time high of `2,39,057 Crore, reaffirming customer confidence and strong revenue visibility."
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-15",
+    "kind": "joint_venture",
+    "with": "Titagarh Rail Systems Limited",
+    "what": "Agreement to form a joint venture company to maintain the Vande Bharat sleeper trainsets the consortium supplies.",
+    "opens": "A 35-year maintenance business for trainsets, which BHEL did not have.",
+    "value_cr": null,
+    "doc": "F064",
+    "quote": "To form a Joint Venture Company (JVC) for comprehensive maintenance of supplied Vande Bharat Sleeper Trainsets for 35 years."
+   },
+   {
+    "date": "2026-07-07",
+    "kind": "partnership",
+    "with": "thyssenkrupp nucera India Private Limited",
+    "what": "Strategic collaboration agreement on alkaline electrolyser systems; terms are marked confidential.",
+    "opens": "Alkaline electrolyser systems for green hydrogen projects.",
+    "value_cr": null,
+    "doc": "F054",
+    "quote": "Bharat Heavy Electricals Limited (BHEL) has signed Strategic Collaboration Agreement (SCA) with M/s thyssenkrup nucera India Private Limited for Alkaline Electrolyser System for Green Hydrogen projects."
+   },
+   {
+    "date": "2026-08-13",
+    "kind": "partnership",
+    "with": "Hystar AS, Norway",
+    "what": "Strategic collaboration agreement on PEM electrolyser systems; terms are marked confidential.",
+    "opens": "PEM electrolyser systems for green hydrogen projects.",
+    "value_cr": null,
+    "doc": "F060",
+    "quote": "Bharat Heavy Electricals Limited (BHEL) has signed Strategic Collaboration Agreement (SCA) with M/s Hystar AS, Norway for PEM Electrolyser Systems for Green Hydrogen projects."
+   },
+   {
+    "date": "2026-04-28",
+    "kind": "licence",
+    "with": "NSTL-DRDO, Vishakhapatnam",
+    "what": "Licensing agreement for transfer of technology for a gas-turbine infrared suppression system (LM2500 GT-IRSS) for naval vessels.",
+    "opens": "A new naval defence product that BHEL can fabricate, install and commission.",
+    "value_cr": null,
+    "doc": "F045",
+    "quote": "Bharat Heavy Electricals Limited (BHEL) has entered into Licensing Agreement for Transfer of Technology (LAToT) with M/s NSTL-DRDO, Vishakhapatnam for Fabrication, Installation & Commissioning of the LM2500 GT-IRSS for Naval Vessels."
+   },
+   {
+    "date": "2026-04-09",
+    "kind": "technology_tie_up",
+    "with": "E2S Company Limited, Republic of Korea",
+    "what": "Technology collaboration agreement for static and brushless excitation systems for synchronous machines.",
+    "opens": "Updated excitation-system technology for its generators and synchronous machines.",
+    "value_cr": null,
+    "doc": "F039",
+    "quote": "Bharat Heavy Electricals Limited (BHEL) has signed ‘Technology Collaboration Agreement (TCA) for Excitation System for Synchronous machines’ with M/s E2S Company Limited, Republic of Korea."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Horizon Fuel Cell Technologies Pte Ltd, Singapore",
+    "what": "Memorandum of understanding to develop hydrogen fuel-cell-powered trains.",
+    "opens": "Hydrogen fuel-cell rolling stock.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "MoU signed with Singapore-based Horizon Fuel Cell Technologies Pte Ltd to develop hydrogen fuel cellpowered trains (rolling stock) as a green alternative to diesel/electric trains."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "NUOVO Pignone International, Italy",
+    "what": "Ten-year memorandum of understanding aimed at energy-efficiency revamp projects in Indian fertiliser plants.",
+    "opens": "Revamp and modernisation work in the fertiliser sector.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Entered into 10 years MoU with NUOVO Pignone International, Italy to address opportunities emerging out of energy efficiency projects in Indian fertilizer sector."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Bhabha Atomic Research Centre (BARC)",
+    "what": "Technology licensing agreement for a 50 kW alkaline electrolyser system and a membrane diaphragm for electrochemical cells.",
+    "opens": "Home-grown electrolyser technology for green hydrogen.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "BHEL has entered into technology licensing agreement with Bhabha Atomic Research Centre (BARC) for 50kW Alkaline Electrolyser system"
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Not named in the documents",
+    "what": "Licensing agreement for transfer of technology for ceramic radar domes.",
+    "opens": "A new defence product for strategic applications.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Entered into licensing agreement for Transfer of Technology of Ceramic Radar Domes for strategic applications"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Coal-based power ordering has revived in India on energy-security grounds, with a target of 315 GW of thermal capacity by 2035-36; BHEL reports about 57% market share in coal-based orders in FY 2025-26.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Over 35 GW of thermal power project’s ordering on OEMs during the past two fiscals serves as a clear testament to this resurgence."
+   },
+   {
+    "condition": "Renewable growth is driving large transmission investment, including HVDC links, transformers and grid-stability equipment.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "To support this demand growth, a cumulative transformation capacity of around 23.45 lakh MVA along with ~66 GW of HVDC capacity is planned by CEA."
+   },
+   {
+    "condition": "The SHANTI Act opens nuclear power generation to private players, against a national target of 100 GW by 2047; BHEL says it is the only Indian supplier of nuclear steam turbines and generators.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The SHANTI Act has paved the way for the participation of the private players in India’s nuclear power generation sector thereby boosting development of nuclear power plants to meet the India’s target of nuclear power capacity to 100 GW by 2047."
+   },
+   {
+    "condition": "A government roadmap for 100 GW of pumped storage hydro by 2035-36 creates demand for reversible pump-turbines, which BHEL says it can design and make up to 350 MW unit size.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The CEA’s roadmap targeting 100 GW of PSP capacity by 2035–36 presents substantial opportunities for BHEL over the next 4–5 years."
+   },
+   {
+    "condition": "Geopolitical disruption is raising commodity prices and straining supply chains; direct material cost rose to 70.6% of output from 69.1%.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Direct Material cost percentage marginally increased compared to the previous year, primarily due to the completion of legacy projects coupled with the persistent global geopolitical disruptions affecting key commodity prices and supply chains."
+   }
+  ],
+  "summary": "No call transcripts were supplied, so this rests on the opening part of the FY 2025-26 annual report and the year's exchange filings. Most of what is driving BHEL is its old business in a new industry condition: a revival of coal-plant ordering took the order book to a record ₹2,39,057 crore at March 2026, about seven times FY 2025-26 revenue of ₹33,782 crore, and sales of the last four quarters rose to ₹37,781 crore from ₹29,269 crore. The largest genuinely new item is coal gasification, where first orders of about ₹8,288 crore came from BHEL's own joint venture with Coal India; spread over an assumed three to four years that is a low-to-mid single-digit share of annual sales. Next is export gas-turbine packages for Dangote, where ₹2,353 crore of export business was secured in Q1 FY 2026-27 against ₹209 crore of export orders in all of FY 2025-26, and a second contract followed in December 2026. Smaller first steps are Kavach rail signalling, track machines, the Vande Bharat sleeper trainsets with a 35-year maintenance joint venture, synchronous condensers, refinery process EPC and green hydrogen electrolysers; none has a revenue figure and several have no order value. The documents state no margin for any new line; EBITDA rose to 9.4% of revenue from 6.2% in FY 2025-26, attributed to volume and efficiency. Still unproven are the gasification technology at commercial scale, whether exports repeat beyond one customer group, and whether the smaller ventures can matter against a company of this size.",
+  "nothing_new_because": null
+ }
+}

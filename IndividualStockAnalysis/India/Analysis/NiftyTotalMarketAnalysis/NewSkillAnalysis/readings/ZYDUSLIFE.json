@@ -1,0 +1,1877 @@
+{
+ "symbol": "ZYDUSLIFE",
+ "stamp": "1f620e410568d0252182ee4bcead3ff5",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:44:25",
+ "usage": {
+  "input": 165518,
+  "output": 23837,
+  "seconds": 207
+ },
+ "cost_usd": 2.277624,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 30378.0,
+   "sales_prev_ttm_cr": 24494.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 7910.0,
+   "sales_growth_latest_quarter": 0.291850400130655,
+   "opm_pct": 24.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 82
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852434",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748237",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106638412",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106536203",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106441097",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106843780",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-23",
+    "title": "Investor presentation",
+    "doc_id": "106753670",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Zydus receives approval from China s NMPA for Venlafaxine Extended-Release Capsules, 75 mg and 150 mg\".",
+    "doc_id": "106436397",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Zydus Amplitude receives CE mark for its robotic surgical system Andy .",
+    "doc_id": "106441325",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Zydus receives final approval from USFDA for Diroximel Fumarate Delayed-Release Capsules, 231 mg\".",
+    "doc_id": "106441497",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Revised press release\".",
+    "doc_id": "106441965",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Closure of USFDA inspection at Zydus oncology injectable manufacturing facility in SEZ1, Ahmedabad\".",
+    "doc_id": "106442585",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — a press release dated November 14, 2025, titled \"Zydus receives final approval from USFDA for Leuprolide Acetate injection, 14 mg/2.8 mL (1 mg/0.2 mL) multiple-dose vial\".",
+    "doc_id": "106443905",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Updates — 'Disclosures under SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106447900",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106449950",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Press Release — a press release dated November 25, 2025, titled \"Zydus receives final approval from USFDA for Verapamil Hydrochloride Extended-Release Tablets USP, 120 mg, 180 mg and 240 mg\".",
+    "doc_id": "106454041",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Press Release — a press release dated November 26, 2025, titled \"Zydus and RK Pharma enter into an exclusive licensing and commercialization agreement for a novel 505(b)(2) product of supportive oncology treatment for the USA market.\".",
+    "doc_id": "106454826",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Press Release — a press release dated November 27, 2025, titled \"Zydus receives tentative approval from USFDA for Empagliflozin and Linagliptin Tablets, 10 mg/5 mg and 25 mg/5 mg\".",
+    "doc_id": "106455935",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Press Release — a press release dated December 04, 2025, titled \"Zydus receives EIR for the injectable facility located at Jarod\".",
+    "doc_id": "106460897",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Press Release — a press release dated December 09, 2025, titled \"Zydus and Formycon enter into an Exclusive Partnership for the Licensing and Supply of Biosimilar to Keytruda® (Pembrolizumab), in US and Canada\".",
+    "doc_id": "106464260",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Press Release — a press release dated December 10, 2025, titled \"Zydus launches biosimilar Denosumab 120 mg SC protecting bone health in cancer patients\".",
+    "doc_id": "106464817",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Press Release — a press release dated December 15, 2025, titled \"Sentynl Therapeutics Announces FDA Acceptance of CUTX-101 NDA Resubmission\".",
+    "doc_id": "106468587",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106469492",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Press Release — a press release dated December 19, 2025, titled \"Zydus Lifesciences Limited signs an exclusive agreement with Myriad Genetics of US to launch cancer-risk assessment diagnostic tests in India\".",
+    "doc_id": "106472060",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Press Release — a press release dated December 23, 2025, titled \"Zydus Partners with Bioeq for U.S. Commercialisation rights for NUFYMCO®, an Interchangeable Biosimilar to Lucentis®. NUFYMCO®. BLA has been approved by the USFDA\".",
+    "doc_id": "106475477",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106476821",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Updates — 'Intimation of ESG Rating'.",
+    "doc_id": "106479129",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106482974",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106486047",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106493761",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Press Release — a press release dated January 13, 2026, titled \"Sentynl Therapeutics Inc. Announces FDA Approval of ZYCUBO® (copper histidinate)\".",
+    "doc_id": "106495500",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Press Release — a press release dated January 15, 2026, titled \"Zydus receives final approval from USFDA for Eltrombopag Tablets,12.5 mg, 25 mg, 50 mg, and 75 mg\".",
+    "doc_id": "106498093",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106498287",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106500024",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Updates — 'Revision in ESG Rating'.",
+    "doc_id": "106501794",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \"Zydus launches the world s first biosimilar of Nivolumab, Tishtha , in India to treat multiple cancers\".",
+    "doc_id": "106504388",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a press release dated January 23, 2026, titled \"Outcome of USFDA inspection\".",
+    "doc_id": "106506513",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106514744",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"Zydus receives tentative approval from USFDA for Dapagliflozin Tablets, 5 mg and 10 mg\".",
+    "doc_id": "106519414",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"Zydus receives USFDA Orphan Drug Designation (ODD) for Desidustat for the treatment of Sickle Cell Disease\".",
+    "doc_id": "106523201",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Zydus Lifesciences Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526023",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Updates — 'Board comments on penalties levied by BSE and NSE'.",
+    "doc_id": "106526025",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Press Release\".",
+    "doc_id": "106526039",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106531053",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Press Release — a press release dated February 14, 2026, titled \"Zydus receives final approval from USFDA for Ammonium Lactate Cream, 12%\".",
+    "doc_id": "106535250",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Press Release — a press release dated February 17, 2026, titled \"Zydus launches PEPAIR, a first in India, affordable, drug-free, handheld device for better respiratory health\".",
+    "doc_id": "106537617",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Press Release — a press release dated February 18, 2026, titled \"Zydus receives final approval from USFDA for Bosentan tablets for oral suspension, 32 mg\".",
+    "doc_id": "106539333",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Press Release — a press release dated February 19, 2026, titled \"Zydus launches biosimilar Aflibercept 2 mg ANYRA for advancing ophthalmic care \".",
+    "doc_id": "106539799",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Press Release — a press release dated February 19, 2026, titled \"Closure of USFDAinspection at Zydus Injectable plant at Ahmedabad\".",
+    "doc_id": "106540473",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Press Release — a press release dated February 25, 2026, titled \"Zydus plans to launch innovative Semaglutide Injection in India on Day 1 of patent expiry, expanding patient access to GLP-1 therapy\".",
+    "doc_id": "106544721",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Press Release — a press release dated February 27, 2026, titled \"Zydus Lifesciences announces successful clinical development of Pembrolizumab biosimilar FYB206, marking a milestone toward USFDA filing\".",
+    "doc_id": "106546570",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Press Release — a press release dated February 28, 2026, titled \"Zydus receives final approvals from USFDA for Ivermectin Tablets USP, 3 mg and Dapsone Tablets USP, 25 mg and 100 mg\".",
+    "doc_id": "106547297",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Press Release — a press release dated March 12, 2026, titled \"Zydus expands companion diagnostics portfolio with the launch of AI-powered Continuous Glucose Monitor DiasensTM and GlucoLiveTM\".",
+    "doc_id": "106555827",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Press Release — a press release dated March 13, 2026, titled \"Zydus receives final approval from USFDA for Cevimeline Hydrochloride Capsules 30mg\".",
+    "doc_id": "106556589",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Press Release — a press release dated March 14, 2026, titled \"Zydus new drug discovery, Desidustat licensed to China Medical System Holdings receives approval from NMPA of China\".",
+    "doc_id": "106557555",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Press Release — a press release dated March 16, 2026, titled \"Sentynl Therapeutics Enters into Agreement with PRG S&T to License Molecule for Hutchinson-Gilford Progeria Syndrome\".",
+    "doc_id": "106558545",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Press Release — a press release dated March 17, 2026, titled \"Zydus and Lupin sign licensing agreement for co-marketing innovative Semaglutide Injection in India\".",
+    "doc_id": "106559126",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Press Release — a press release dated March 18, 2026, titled \"Zydus and Torrent Pharma sign licensing agreement to co-market innovative Semaglutide Injection in India\".",
+    "doc_id": "106560302",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Press Release — a press release dated March 19, 2026, titled \"Zydus launches Aerolife Mini , to simplify inhaler use for asthma and COPD patients\".",
+    "doc_id": "106561048",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Press Release — a press release dated March 21, 2026, titled \"Zydus launches Semaglutide Injection in an innovative, reusable multi-dose pen device in India\".",
+    "doc_id": "106562958",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106567768",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — 'Reporting of violation of Code of Conduct under SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106570614",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106575898",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106576777",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106580867",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Press Release — a press release dated April 08, 2026, titled \"Zydus receives final approval from USFDA for Dapagliflozin Tablets, 5 mg and 10 mg\".",
+    "doc_id": "106582956",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106585960",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106591019",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Press Release — a press release dated April 16, 2026, titled \"Zydus receives EIR for oncology injectable manufacturing facility in SEZ1, Ahmedabad\".",
+    "doc_id": "106591374",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Press Release — a press release dated April 25, 2026, titled \"Zydus receives approval from DCGI to initiate Phase III trials of Zintrodiazine, a novel anti-malarial candidate\".",
+    "doc_id": "106600306",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106605166",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106606804",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106606810",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106609101",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Press Release — a press release dated May 06, 2026, titled \"USFDA inspection concludes at Zydus' Biologics Injectable plant, Ahmedabad\".",
+    "doc_id": "106610760",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Cessation — Cessation of Mr Apurva S. Diwanji as Non- Executive Independent Director of the company w.e.f. May 12, 2026.",
+    "doc_id": "106619864",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106620728",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106621371",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Zydus Lifesciences Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106629278",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 19, 2026.",
+    "doc_id": "106629286",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106629288",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"Press Release\".",
+    "doc_id": "106629298",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Updates — 'Intention of promoters to participate in buyback'.",
+    "doc_id": "106630126",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Buyback — Buyback",
+    "doc_id": "106630211",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106631118",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106631172",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'Public Announcement on Buyback'.",
+    "doc_id": "106633369",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — 'Disclosure under SEBI (PIT) Reg 2015'.",
+    "doc_id": "106641258",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106643745",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Buyback — addendum to the Public Announcement for the buyback of equity shares",
+    "doc_id": "106643899",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Buyback — newspaper publication of addendum to Public Announcement for Buyback",
+    "doc_id": "106645063",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Press Release — a press release dated May 28, 2026, titled \"Zydus Therapeutics New Drug Application (NDA) for Saroglitazar to treat Primary Biliary Cholangitis (PBC) granted Priority Review by the US FDA\".",
+    "doc_id": "106645639",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-05-31",
+    "title": "Buyback — Buyback",
+    "doc_id": "106650400",
+    "opened": false
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Buyback — Buyback",
+    "doc_id": "106651262",
+    "opened": false
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Buyback — Buyback",
+    "doc_id": "106651264",
+    "opened": false
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106653242",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106658926",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Press Release — a press release dated Jun 16, 2026, titled \"Zydus announces the successful completion of acquisition of Assertio Holdings\".",
+    "doc_id": "106664538",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106664798",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Updates — 'Extinguishment Certificate'.",
+    "doc_id": "106668204",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Updates — 'Disclosures under Insider Trading Regulations'.",
+    "doc_id": "106668729",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — Joint Venture in Sri Lanka",
+    "doc_id": "106676265",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106679319",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Press Release — a press release dated July 03, 2026, titled \"Zydus signs MoU with Apollo Hospitals to expand access to the Shield Multi-Cancer Detection test (MCD) in India\".",
+    "doc_id": "106685504",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "News Verification — The Exchange has sought clarification from Zydus Lifesciences Limited with respect to recent news item captioned Delhi HC Temporarily Restricts Supply Of Zydus Cancer Drug Ikra In AbbVie Patent Dispute. The response from the Company is awaited.",
+    "doc_id": "106697352",
+    "opened": false
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "News Verification — The Exchange has sought clarification from Zydus Lifesciences Limited with respect to recent news item captioned Delhi HC Temporarily Restricts Supply Of Zydus Cancer Drug Ikra In AbbVie Patent Dispute. The response from the Company is attached.",
+    "doc_id": "106697711",
+    "opened": false
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — a press release dated July 23, 2026, titled \"Zydus receives approval for Phase III trial of Desidustat in patients with Sickle Cell Disease, to be conducted in collaboration with ICMR\".",
+    "doc_id": "106707566",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Disruption of Operations — Disruption of Operations",
+    "doc_id": "106711035",
+    "opened": false
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106714992",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Press Release — a press release dated August 01, 2026, titled \"Zydus receives EIR from the USFDA for its injectable facility with VAI classification\".",
+    "doc_id": "106720726",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Zydus announces Final Approval from the USFDA for Indocyanine Green for Injection with 180-Days CGT exclusivity\".",
+    "doc_id": "106723925",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"Zydus launches REVAHALE , India s first once-daily nebulised LAMA for COPD\".",
+    "doc_id": "106734453",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Zydus Lifesciences Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736391",
+    "opened": false
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"Press Release\".",
+    "doc_id": "106736404",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"Sentynl Therapeutics and Mereo BioPharma Announce Option and License Agreement for alvelestat in Alpha-1 Antitrypsin Deficiency- Associated Lung Disease (AATD-LD)\".",
+    "doc_id": "106737494",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'Reporting of violation of Code of Conduct under SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106737566",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106737741",
+    "opened": false
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Press Release — a press release dated August 21, 2026, titled \"Zydus announces final approval from the USFDA for Ascorbic Acid Injection with 180-Days CGT exclusivity\".",
+    "doc_id": "106752316",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106752730",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — 'Disclosure under SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106754738",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106755868",
+    "opened": true
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106756937",
+    "opened": true
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Press Release — a press release dated August 31, 2026, titled \"Zydus Announces Positive Topline Results from Completed EVIDENCES-X Phase II(b) Clinical Trial of Saroglitazar Mg in MASH\".",
+    "doc_id": "106761932",
+    "opened": true
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106763687",
+    "opened": true
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106771432",
+    "opened": true
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Press Release — a press release dated September 26, 2026, titled \"USFDA inspection of pharmacovigilance and post marketing system concludes at Zydus USA Office with nil observations\".",
+    "doc_id": "106795333",
+    "opened": true
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Press Release — a press release dated September 28, 2026, titled \"USFDA inspection concludes at Zydus' manufacturing plant at SEZ II, Ahmedabad\".",
+    "doc_id": "106798352",
+    "opened": true
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106805686",
+    "opened": true
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Press Release — a press release dated October 05, 2026, titled \"Zydus, MSN partner to Launch First Generic of Adempas® (Riociguat Tablets) in the U.S.\".",
+    "doc_id": "106807525",
+    "opened": true
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Press Release — a press release dated October 12, 2026, titled \"Zydus Therapeutics Presents New Post Hoc Analysis of Phase 3 EPICS-III Trial at ACG 2026 Showing Greater Biochemical Response With Investigational Saroglitazar Compared to Placebo Across Geographic Subgroups in PBC\".",
+    "doc_id": "106814759",
+    "opened": true
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Press Release — a press release dated October 13, 2026, titled \"Zydus and Formycon: FYB206 Becomes First Publicly Announced Keytruda® Biosimilar Accepted for Review by USFDA\".",
+    "doc_id": "106815340",
+    "opened": true
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Press Release — a press release dated October 13, 2026, titled \"USFDA inspection concludes at Zydus' manufacturing plant at Moraiya, Ahmedabad\".",
+    "doc_id": "106816448",
+    "opened": true
+   },
+   {
+    "id": "F126",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — a press release dated October 15, 2026, titled \"Zydus Sunshine Lifesciences signs agreement with Board of Investment, Sri Lanka to establish a pharmaceutical manufacturing facility in Sri Lanka\".",
+    "doc_id": "106818321",
+    "opened": true
+   },
+   {
+    "id": "F127",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — General Updates ESG Rating",
+    "doc_id": "106820300",
+    "opened": true
+   },
+   {
+    "id": "F128",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Press Release — a press release dated October 21, 2026, titled \"Zydus receives USFDA approval for Estradiol and Levonorgestrel Transdermal System, eligible for 180-day CGT exclusivity\".",
+    "doc_id": "106823056",
+    "opened": true
+   },
+   {
+    "id": "F129",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Press Release — a press release dated October 21, 2026, titled \"Zylidac Bio and Prolific Machines Partner to Scale Prolific s Next-Generation Biologics Manufacturing Platform to GMP Production\".",
+    "doc_id": "106823771",
+    "opened": true
+   },
+   {
+    "id": "F130",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106838526",
+    "opened": false
+   },
+   {
+    "id": "F131",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106839319",
+    "opened": true
+   },
+   {
+    "id": "F132",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Zydus Lifesciences Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106843746",
+    "opened": false
+   },
+   {
+    "id": "F133",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 04, 2026.",
+    "doc_id": "106843762",
+    "opened": false
+   },
+   {
+    "id": "F134",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press release\".",
+    "doc_id": "106843792",
+    "opened": true
+   },
+   {
+    "id": "F135",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Press Release\".",
+    "doc_id": "106851457",
+    "opened": true
+   },
+   {
+    "id": "F136",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106856003",
+    "opened": true
+   },
+   {
+    "id": "F137",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Press Release — a press release dated November 14, 2026, titled \"Closure of USFDA inspection at Zydus LiqMeds, UK\".",
+    "doc_id": "106860307",
+    "opened": true
+   },
+   {
+    "id": "F138",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106869503",
+    "opened": true
+   },
+   {
+    "id": "F139",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Press Release — a press release dated November 25, 2026, titled \"Zydus receives EIR for its manufacturing facility in SEZ II, Ahmedabad\".",
+    "doc_id": "106870367",
+    "opened": true
+   },
+   {
+    "id": "F140",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Press Release — a press release dated November 25, 2026, titled \"Zydus receives EIR from the USFDA for its API Unit 2 manufacturing plant at Ankleshwar\".",
+    "doc_id": "106870392",
+    "opened": true
+   },
+   {
+    "id": "F141",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106871688",
+    "opened": true
+   },
+   {
+    "id": "F142",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 30, 2026.",
+    "doc_id": "106874079",
+    "opened": false
+   },
+   {
+    "id": "F143",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106877953",
+    "opened": true
+   },
+   {
+    "id": "F144",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Press Release — a press release dated December 04, 2026, titled \"USFDA inspection concludes at Zydus' transdermal manufacturing plant at SEZ, Ahmedabad with NIL observations\".",
+    "doc_id": "106878890",
+    "opened": true
+   },
+   {
+    "id": "F145",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Press Release — a press release dated December 07, 2026, titled \"Zydus to acquire global rights to Richter's romiplostim biosimilar, strengthening its global biosimilars portfolio\".",
+    "doc_id": "106880101",
+    "opened": true
+   },
+   {
+    "id": "F146",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Press Release — a press release dated December 09, 2026, titled \"Zydus and Polpharma Biologics sign exclusive licence, supply and commercialisation agreement for proposed guselkumab biosimilar in the US and Canada\".",
+    "doc_id": "106882914",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Zydus Lifesciences is a drug maker selling generic and branded medicines, consumer wellness products and medical devices. In the September 2026 quarter, North America formulations were 43% of sales, India formulations 24%, consumer wellness 14%, international-market formulations 13%, MedTech 3% and APIs and others 3%. Management says branded businesses (pharma brands, wellness and MedTech) were about 57% of revenue that quarter, against a medium-term aim of two-thirds. The group also has its own new drugs (Saroglitazar, Desidustat), biosimilars and vaccines, sold mainly in India so far.",
+  "new": [
+   {
+    "name": "US specialty business (505(b)(2) products, Sentynl rare-disease drugs, Rolvedon via Assertio)",
+    "kind": "business_line",
+    "what": "Zydus is building a branded, non-generic business in the US from three parts: its own and licensed 505(b)(2) products, three rare-disease drugs sold by its subsidiary Sentynl, and Rolvedon, a long-acting oncology supportive-care biologic that came with the Assertio Holdings acquisition completed in June 2026. Specialty was 10% of US revenue in the June 2026 quarter and 16% in the September 2026 quarter, the jump coming mainly from Rolvedon. It matters because it moves the largest segment away from plain generics, where two big products (Revlimid, Mirabegron) are fading.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Described as still very small in May 2026; first oncology 505(b)(2) product (Beizray) launched October 2025; third rare-disease drug (Zycubo) approved January 2026; Assertio acquisition completed 16 June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1414,
+     "capex_cr": null,
+     "target": "Rolvedon: around $15-$20 million per quarter run rate, stable for the next couple of quarters with a bump up in 6 to 8 quarters. In August 2026 management expected specialty to cross 15% or more of US business by year end; it reached 16% in the September quarter.",
+     "market": null
+    },
+    "numbers_note": "The 16% is a share of US revenue, not of company sales; the documents give no rupee figure for specialty. The order value is the Assertio purchase price of about USD 166.4 million, converted at ₹85 per US$ because the filing gives no rate. Sentynl's revenue last year was stated as around $60 million.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Specialty is 16% of US revenue and North America is 43% of company sales, so it is already roughly 7% of company sales. Management expects the share to keep rising, but gives no three-year target.",
+    "earnings_effect": "Management says Sentynl has broken even and is profitable, the 505(b)(2) portfolio is becoming profitable, and Rolvedon was profitable from day one. The Assertio deal raised amortisation, with depreciation expected to stay at the current level to September 2027.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "specialty products accounted for 16% of US revenues during the quarter"
+     },
+     {
+      "doc": "T1",
+      "quote": "Yeah, the major jump is Rolvedon and also better traction on Sentynl."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, I think, we have just begun. So, it seems to be on track. We are looking at around $15-$20 million per quarter run rate."
+     }
+    ],
+    "watch": "Most of the latest step-up was bought rather than built, Rolvedon is expected to be flat for the next couple of quarters, and one 505(b)(2) product (Beizray) is scaling slower than expected."
+   },
+   {
+    "name": "Saroglitazar for primary biliary cholangitis (PBC) in the US",
+    "kind": "product",
+    "what": "Saroglitazar would be the first drug Zydus discovered itself to be sold in the US. The application got priority review with a target date of 27 November 2026, and on the 4 November call management expected approval on that date and a March launch. On 26 November 2026 the company instead disclosed a Complete Response Letter from the USFDA, tied to observations from the October 2026 inspection of its Moraiya plant, so approval and launch timing are now open. The company has already built a US commercial team for it.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Positive Phase 2(b)/3 results reported in the September 2025 quarter; priority review granted May 2026; Complete Response Letter disclosed 26 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Peak sales of $200-$300 million on a conservative view and $400+ million on an optimistic one; goal of 20% patient share as third to market, with 10 to 12% share by FY30; no meaningful revenue in FY28. Commercial spend of around $100 million every year.",
+     "market": "About 0.1 million PBC patients; two approved competing drugs already on the market."
+    },
+    "numbers_note": "All targets were given before the Complete Response Letter. At ₹85 per US$ (assumed; no rate given), $200-300 million is about ₹1,700-2,550 crore and $100 million of yearly spend is about ₹850 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management guided to 10-12% patient share by FY30 against a 20% goal that it ties to $200-300 million peak sales. That implies roughly half of peak, or about ₹850-1,500 crore, about three years out against trailing sales of ₹30,378 crore. The Complete Response Letter could push this later.",
+    "earnings_effect": "It is a cost today. Launch preparation took about 150 basis points off EBITDA margin in the September 2026 quarter, and management said spending would rise over the next two quarters towards about $100 million a year, with meaningful revenue only from FY29 or FY30.",
+    "evidence": [
+     {
+      "doc": "F141",
+      "quote": "The CRL relates to the Company’s ongoing review of the resolution plan addressing observations from October 2026 inspection of the Moraiya facility."
+     },
+     {
+      "doc": "T1",
+      "quote": "FY28 will not be any meaningful revenue. It will mostly be starting from FY29, but more realistically FY30."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, as I always said, on a conservative side, we are looking at a $200-$300 million range. And maybe more optimistic, we can cross the $400+ million range."
+     }
+    ],
+    "watch": "Approval now depends on resolving the Moraiya plant observations, while the commercial team's cost is already running and two competitors are ahead in the market."
+   },
+   {
+    "name": "International consumer wellness: Comfort Click digital vitamins and supplements",
+    "kind": "acquisition",
+    "what": "Zydus bought UK-based Comfort Click in the September 2025 quarter, its first consumer acquisition outside India. Comfort Click sells vitamins, minerals and supplements online and direct to consumers in the UK and Europe under the WeightWorld, maxmedix and Animigo brands. It lifted consumer wellness from 31% growth to 76% growth in the September 2026 quarter and gave the group an online, overseas consumer business it did not have.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Acquired in the September 2025 quarter; first full quarter of consolidation was October-December 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 12,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Strong double-digit growth for the Comfort Click business in FY27, with plans to launch in the Middle East, the US and other geographies.",
+     "market": "The VMS market in Europe is estimated at around £11 billion."
+    },
+    "numbers_note": "The documents do not give Comfort Click's own revenue. The whole consumer wellness segment was ₹1,122 crore (14% of sales, up 76%) in the September 2026 quarter. The 12% is like-to-like growth of the international consumer business that quarter, down from 25% the quarter before and 31.4% in the March 2026 quarter.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The segment is 14% of sales and rose from ₹637 crore to ₹1,122 crore in a year while the domestic part grew 29%, which suggests the acquired international part is a low-to-mid single-digit share of company sales. This is an inference; the documents give no separate figure.",
+    "earnings_effect": "Comfort Click's margin is lower than the company's, and management cites wellness as one reason gross margin did not improve. It was described as already EPS accretive in the March 2026 quarter.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "CCL is among the fastest growing digital consumer healthcare platforms in the VMS i.e. vitamins, minerals, and supplements space, and derives most of its revenues from e-commerce and D2C channels."
+     },
+     {
+      "doc": "T1",
+      "quote": "International business, including the Comfort Click portfolio, delivered a like-to-like growth of 12% during the quarter."
+     },
+     {
+      "doc": "T3",
+      "quote": "It is already EPS Accretive in this fourth quarter and going forward also will be EPS Accretive."
+     }
+    ],
+    "watch": "Like-to-like growth has slowed from 31.4% to 25% to 12% over three quarters, and two of the three brands are still small."
+   },
+   {
+    "name": "MedTech: Amplitude Surgical orthopaedics, cardiology devices and dialyser membranes",
+    "kind": "business_line",
+    "what": "Zydus has made medical devices its third business vertical, chiefly by buying the French orthopaedic implant maker Amplitude Surgical (100% owned by October 2025). Amplitude's surgical robot Andy got its CE mark in November 2025. The company also has stents and an in-licensed heart valve (TAVI), is building a dialyser membrane plant, and bought two small French distributors in 2026.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Amplitude acquired during the September 2025 quarter; first full quarter of consolidation was October-December 2025.",
+    "numbers": {
+     "revenue_cr": 220,
+     "revenue_period": "September 2026 quarter",
+     "share_of_sales_pct": 3,
+     "growth_pct": 47,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "A platform build over the next 5 years: scale orthopaedics and build nephrology and cardiovascular; Amplitude to grow in double digits with cost savings.",
+     "market": null
+    },
+    "numbers_note": "The 47% growth is against a quarter in which Amplitude was owned for only two months. Revenue fell from ₹280 crore in the June 2026 quarter, which management put down to the European summer. Amplitude's like-to-like growth was described as high single digit in February 2026.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "MedTech was 2.9% of FY26 sales and 3% of the latest quarter, on a platform the company describes as about €100 million of revenue. Management says strong momentum is 3-4 years away, so the share is unlikely to leave this band soon.",
+    "earnings_effect": "The existing business, mostly Amplitude, runs at about 20% EBITDA margin, a little below the company's 24%. Management calls it a long-term investment with cost savings to come from sourcing.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In the medical devices space, the business registered revenues of ₹2.2 billion during the quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, today, the existing business, which is mostly the Amplitude Surgical business is around 20% EBITDA margins, which is a platform built."
+     },
+     {
+      "doc": "T3",
+      "quote": "The Medical Devices business is a platform build that we are going through. So, it will take at least 3-4 years before we see a strong momentum."
+     }
+    ],
+    "watch": "Device prices in Europe are renegotiated every three to four years (France cut 3-4%), and the nephrology and heart-valve parts have no sales yet."
+   },
+   {
+    "name": "US biologics contract manufacturing (Zylidac Bio, the former Agenus plants in California)",
+    "kind": "business_line",
+    "what": "In January 2026 Zydus completed the purchase of two biologics manufacturing plants in California from Agenus, with a 5.9% stake in Agenus and India and Sri Lanka rights to its cancer therapy BOT/BAL. The plants give it a US contract-manufacturing (CDMO) business, starting with supply of BOT/BAL to Agenus. It is also supplying clinical material to another company running a Phase III cancer trial, and in October 2026 signed a scale-up partnership with Prolific Machines.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Agreement signed June 2025; acquisition completed January 2026; commercial supply expected from the second half of FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "BOT/BAL supply of around 10 to 15 million of revenue; a meaningful Bio CDMO business in 2-3 years, which management said would be a little higher than the $50-100 million an analyst suggested.",
+     "market": "Global biologics CDMO market of about US$49.5-52.5 billion by 2030, as shown in the company presentation."
+    },
+    "numbers_note": "At ₹85 per US$ (assumed), 10-15 million dollars is about ₹85-130 crore. The plants add about $20 million a year of operating expense.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management's only sizing is that it will be a little higher than $100 million in 2-3 years, about ₹850 crore or roughly 2.8% of trailing sales of ₹30,378 crore. Today's visible revenue is only $10-15 million.",
+    "earnings_effect": "A drag for now: about $20 million a year of added expense against $10-15 million of initial revenue, with the plants not expected to be well used for about three years.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Yeah, so it's not going to be significant but it's around 10 to 15 million revenue."
+     },
+     {
+      "doc": "T4",
+      "quote": "So, in the next 2-3 years, say, we would have a meaningful Bio CDMO business."
+     },
+     {
+      "doc": "T3",
+      "quote": "But it will take at least next 3 years before we see that facility being well utilized."
+     }
+    ],
+    "watch": "The business depends on the regulatory progress of one customer's therapy and on signing new customers, none of which is named with a value."
+   },
+   {
+    "name": "US biosimilars (Nufymco ranibizumab launched; pembrolizumab, guselkumab and romiplostim in-licensed)",
+    "kind": "business_line",
+    "what": "Zydus entered the US biosimilar market in the June 2026 quarter by launching Nufymco, a licensed copy of Lucentis. Its partner Formycon's copy of Keytruda (pembrolizumab) was accepted for USFDA review in October 2026, described as the first such filing publicly announced. In December 2026 it added US and Canada rights to a guselkumab biosimilar and global rights to a romiplostim biosimilar.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Licences signed December 2025; Nufymco launched in the April-June 2026 quarter; pembrolizumab filing accepted October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Real meaningful scale-up in the US in calendar year 2029, with a couple of products before then; pembrolizumab economics are a profit share with Formycon.",
+     "market": "Keytruda is described as a very large biologic with $30 plus billion of revenue."
+    },
+    "numbers_note": "No revenue figure is given for Nufymco or for the US biosimilar business.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declined to size the pembrolizumab opportunity, saying it depends on launch timing and the number of competitors, and placed the meaningful scale-up in calendar 2029, at the edge of a three-year view.",
+    "earnings_effect": "Not stated, beyond pembrolizumab being a profit-share arrangement and the launches using the existing US specialty sales team.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "we launched NufymcoTM Injection, which is Ranibizumab, our first biosimilar in the US market"
+     },
+     {
+      "doc": "T1",
+      "quote": "This is the first publicly announced Keytruda biosimilar filing accepted for review in the United States."
+     },
+     {
+      "doc": "T1",
+      "quote": "But the launch will depend on the IP litigation."
+     }
+    ],
+    "watch": "The pembrolizumab launch date depends on patent litigation and the products are licensed from partners, so profits are shared."
+   },
+   {
+    "name": "Vaccines for global tenders",
+    "kind": "customer_class",
+    "what": "Zydus's vaccine business has been mainly Indian. It now has WHO pre-qualification for its typhoid conjugate and rabies vaccines, has won its first tenders from PAHO (rabies) and UNICEF (typhoid conjugate), and has filed its measles-rubella vaccine with WHO. This opens the multilateral-agency tender market, which it was not supplying before.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "First global tender awards reported in February 2026; India measles-rubella tender won in FY26.",
+    "numbers": {
+     "revenue_cr": 450,
+     "revenue_period": "current annualised run rate, stated November 2026",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Double the business from the ₹450 crore annualised run rate in the next 3 to 4 years; in February 2026 the aim was a ₹1,000 crore plus vaccines business in 3 to 4 years.",
+     "market": "Annual UNICEF typhoid conjugate tender volumes of 80 to 100 million doses."
+    },
+    "numbers_note": "The ₹450 crore is the whole vaccines business, India included; the global tender part is not split out.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Doubling ₹450 crore gives about ₹900 crore, roughly 3% of trailing sales of ₹30,378 crore; today it is about 1.5%.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, in the next 3 to 4 years, we'll definitely double our business from the current annualized run rate of ₹450 crores."
+     },
+     {
+      "doc": "T4",
+      "quote": "recently we have been awarded the tender to supply rabies vaccine to PAHO for Latin American countries and the typhoid conjugate vaccine to UNICEF for low and middle-income countries"
+     }
+    ],
+    "watch": "Tender awards start small and no value has been disclosed for the global wins."
+   },
+   {
+    "name": "Nivolumab biosimilar (Tishtha) and the India biosimilar franchise, now going to export markets",
+    "kind": "product",
+    "what": "In January 2026 Zydus launched what it calls the world's first biosimilar of the cancer drug Nivolumab in India, followed by an Aflibercept biosimilar for eye care. Management calls Nivolumab a great success and says India biosimilar sales have crossed ₹1,000 crore. Sales outside India are small today, with global biosimilar revenue expected from FY28.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Tishtha launched January 2026; Anyra (Aflibercept) launched February 2026.",
+    "numbers": {
+     "revenue_cr": 1000,
+     "revenue_period": "India biosimilars, period not stated (described as having crossed ₹1,000 plus crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Global biosimilar revenues from FY28 onwards across emerging markets and the US.",
+     "market": "Nivolumab biosimilar likely to benefit over 500,000 patients at about one-fourth the cost of the reference drug."
+    },
+    "numbers_note": "The ₹1,000 crore is the whole India biosimilar portfolio, not Nivolumab alone; no figure is given for Nivolumab.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "India biosimilars of over ₹1,000 crore are about 3.3% of trailing sales of ₹30,378 crore. Management expects similar launches every year and export sales from FY28, but gives no target.",
+    "earnings_effect": "Management describes biosimilars as a meaningfully scaled and very profitable business.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "launched the world's first biosimilar of Nivolumab under the brand name TishthaTM"
+     },
+     {
+      "doc": "T1",
+      "quote": "India, we have obviously crossed ₹1000 plus crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, in FY28 onwards, you would see global revenues of biosimilars also."
+     }
+    ],
+    "watch": "A Delhi High Court order temporarily restricting another Zydus cancer drug in a patent dispute (July 2026) shows that early launches can be challenged."
+   },
+   {
+    "name": "Semaglutide injection in a reusable multi-dose pen (India, then 20-plus markets)",
+    "kind": "product",
+    "what": "Zydus launched its own semaglutide (the GLP-1 diabetes and weight-loss drug) in India in March 2026 on patent expiry, in a single reusable pen that covers all dose steps. It also supplies the product to Lupin and Torrent to co-market. Management says the three together hold a strong share but that semaglutide is a small contributor to India growth so far. Registrations are under way in more than 20 other markets.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in India on 21 March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Launches in other markets depending on approval cycles; management expects semaglutide to add meaningfully to the business outside India.",
+     "market": null
+    },
+    "numbers_note": "No revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management gives no sales figure or target and describes the product as a small contributor today.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F053",
+      "quote": "Zydus launches Semaglutide Injection in an innovative, reusable multi-dose pen device in India"
+     },
+     {
+      "doc": "T2",
+      "quote": "Sema is a contributor, but a small contributor to that."
+     },
+     {
+      "doc": "T3",
+      "quote": "We already have a partnership/registration plan for more than 20 plus markets, which is already ongoing."
+     }
+    ],
+    "watch": "The Indian market is crowded with many launches, and Zydus says it is not in the first wave in most export markets."
+   },
+   {
+    "name": "First generic of Adempas (Riociguat) in the US, with Palbociclib to follow",
+    "kind": "product",
+    "what": "In October 2026 Zydus, with partner MSN, launched the first generic version of Riociguat tablets in the US; sales start in the December 2026 quarter. Management says both of the only two specialty distributors are working with it. A generic of Ibrance (Palbociclib) with six months of exclusivity is expected around September-October 2027. These are meant to replace fading contributions from Revlimid and Mirabegron.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Riociguat launched October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Single-digit constant-currency growth in the US for FY27 on the high FY26 base; 15 to 20 US launches in the next two to three quarters.",
+     "market": null
+    },
+    "numbers_note": "No revenue figure is given for either product.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no sales figure for Riociguat or Palbociclib, and exclusivity-period sales are temporary by nature.",
+    "earnings_effect": "Management expects second-half margin to be similar to the first half's 24% because the Riociguat gain is offset by higher Saroglitazar spending.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Recently, in the month of October 2026, we launched the first generic version of Riociguat tablets."
+     },
+     {
+      "doc": "T1",
+      "quote": "There are only two specialty distributors and both are working with us."
+     },
+     {
+      "doc": "T1",
+      "quote": "No. It will be, our estimate is for the September and October launch."
+     }
+    ],
+    "watch": "These are time-limited opportunities that erode once more generics arrive, as Revlimid and Mirabegron have shown."
+   },
+   {
+    "name": "Transdermal patch capacity doubling",
+    "kind": "capacity",
+    "what": "Zydus sells hormonal, Rivastigmine and Scopolamine patches in the US and says it is selling everything it can make, with market demand 50% above what is supplied. It plans to add capacity that could double output in about a year. It received another patch approval in October 2026, and its transdermal plant cleared a USFDA inspection with no observations in December 2026.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Shortage and expansion plan described on the November 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Capacity could double in at least a year.",
+     "market": "Demand in the market is 50% more than what is currently served."
+    },
+    "numbers_note": "No revenue or capex figure is given for patches; installed capacity is shown as 19.2 million patches.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue for patches, only that capacity could double.",
+    "earnings_effect": "Management calls patches a good upside that is significantly helping, as a long-term rather than short-term opportunity; no margin is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The demand in the market is 50% more than what is currently served."
+     },
+     {
+      "doc": "T1",
+      "quote": "It will take at least a year, but we could double our capacity."
+     }
+    ],
+    "watch": "New capacity takes at least a year, and the shortage could ease if competitors also add capacity."
+   },
+   {
+    "name": "Desidustat approved in China (licensed to China Medical System)",
+    "kind": "geography",
+    "what": "Desidustat, Zydus's own oral drug for anaemia in kidney disease, was approved by China's regulator in March 2026 for its licensee China Medical System Holdings. Zydus has supplied the active ingredient and will earn a royalty or profit share. Uptake waits on inclusion in China's national reimbursement list, which management puts 4-5 quarters away.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Licensed in 2020; Chinese approval March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Uptake once the reimbursement pathway is set up in China, maybe in the next 4-5 quarters; nothing meaningful factored into the current year.",
+     "market": "120 million chronic kidney disease patients in China; a competing molecule already launched is doing about $200+ million there."
+    },
+    "numbers_note": "Zydus earns a royalty or profit share, not the full product sales.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The competing product sells about $200+ million in China and Zydus would earn only a royalty on its licensee's sales, which is small against company sales of ₹30,378 crore.",
+    "earnings_effect": "Not stated; as royalty income it would carry little cost.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, Desidustat is a royalty arrangement. So, you know, once the reimbursement pathway is set up in China, maybe in the next 4 - 5 quarters, then we would see the uptake and it's a royalty."
+     },
+     {
+      "doc": "T2",
+      "quote": "And I think they are doing about $200+ million in the Chinese market."
+     }
+    ],
+    "watch": "Nothing is earned until the drug is on China's reimbursement list, and the royalty rate is not disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "India public-market measles-rubella (MR) vaccine tender won in FY26, described as a hundred plus crore opportunity on a single product.",
+    "customer": null,
+    "value_cr": 100,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "the MR tender, which is a hundred plus crore already opportunity that we have realized on a single product"
+   },
+   {
+    "date": null,
+    "what": "First global vaccine tender awards: rabies vaccine for PAHO and typhoid conjugate vaccine for UNICEF; no value stated.",
+    "customer": "PAHO and UNICEF",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "recently we have been awarded the tender to supply rabies vaccine to PAHO for Latin American countries and the typhoid conjugate vaccine to UNICEF for low and middle-income countries"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-16",
+    "kind": "acquisition",
+    "with": "Assertio Holdings, Inc. (USA)",
+    "what": "Bought all shares of the Nasdaq-listed specialty company for about USD 166.4 million (stated in the May 2026 filing); value converted at ₹85 per US$ as no rate is given.",
+    "opens": "A US oncology supportive-care sales platform and the approved biologic Rolvedon.",
+    "value_cr": 1414,
+    "doc": "F091",
+    "quote": "Zydus announces the successful completion of acquisition of Assertio Holdings"
+   },
+   {
+    "date": "2026-02-12",
+    "kind": "licence",
+    "with": "Astellas Pharma Inc.",
+    "what": "Settlement of US patent litigation over Mirabegron: USD 120 million plus a prepaid per-unit licence fee on US sales until September 2027; value converted at ₹85 per US$.",
+    "opens": "Lets Zydus keep selling generic Mirabegron in the US; the fee is being amortised until September 2027.",
+    "value_cr": 1020,
+    "doc": "F037",
+    "quote": "Zydus shall pay Astellas an aggregate amount of USD 120 million."
+   },
+   {
+    "date": "2025-12-09",
+    "kind": "licence",
+    "with": "Formycon AG",
+    "what": "Exclusive licence and supply for FYB206, a biosimilar of Keytruda (pembrolizumab), on a profit-share basis.",
+    "opens": "A potential first-wave US and Canada biosimilar of a very large cancer drug.",
+    "value_cr": null,
+    "doc": "F013",
+    "quote": "Zydus and Formycon enter into an Exclusive Partnership for the Licensing and Supply of Biosimilar to Keytruda® (Pembrolizumab), in US and Canada"
+   },
+   {
+    "date": "2025-12-23",
+    "kind": "licence",
+    "with": "Bioeq",
+    "what": "US commercial rights to Nufymco, an approved interchangeable ranibizumab biosimilar.",
+    "opens": "Zydus's first biosimilar sale in the US, launched in the June 2026 quarter.",
+    "value_cr": null,
+    "doc": "F018",
+    "quote": "Zydus Partners with Bioeq for U.S. Commercialisation rights for NUFYMCO®, an Interchangeable Biosimilar to Lucentis®."
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "licence",
+    "with": "Polpharma Biologics",
+    "what": "Exclusive licence, supply and commercialisation of a proposed guselkumab biosimilar.",
+    "opens": "A further US and Canada biosimilar, in immunology.",
+    "value_cr": null,
+    "doc": "F146",
+    "quote": "Zydus and Polpharma Biologics sign exclusive licence, supply and commercialisation agreement for proposed guselkumab biosimilar in the US and Canada"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "licence",
+    "with": "Richter",
+    "what": "Agreement to acquire global rights to a romiplostim biosimilar.",
+    "opens": "Adds a global biosimilar asset to the pipeline.",
+    "value_cr": null,
+    "doc": "F145",
+    "quote": "Zydus to acquire global rights to Richter's romiplostim biosimilar, strengthening its global biosimilars portfolio"
+   },
+   {
+    "date": "2026-08-11",
+    "kind": "licence",
+    "with": "Mereo BioPharma",
+    "what": "Sentynl took an option and licence on alvelestat, a late-stage drug being prepared for Phase III in a rare genetic lung disease.",
+    "opens": "A possible first oral treatment for that disease, extending the US rare-disease portfolio.",
+    "value_cr": null,
+    "doc": "F108",
+    "quote": "Sentynl Therapeutics and Mereo BioPharma Announce Option and License Agreement for alvelestat in Alpha-1 Antitrypsin Deficiency- Associated Lung Disease (AATD-LD)"
+   },
+   {
+    "date": "2026-03-17",
+    "kind": "licence",
+    "with": "Lupin (a similar agreement with Torrent Pharma was signed on 18 March 2026)",
+    "what": "Zydus licenses and supplies its semaglutide pen for partners to co-market in India.",
+    "opens": "Wider doctor reach and share of voice for its semaglutide in a crowded market.",
+    "value_cr": null,
+    "doc": "F050",
+    "quote": "Zydus and Lupin sign licensing agreement for co-marketing innovative Semaglutide Injection in India"
+   },
+   {
+    "date": "2026-10-05",
+    "kind": "partnership",
+    "with": "MSN",
+    "what": "Partnership to launch the first US generic of Adempas (Riociguat tablets).",
+    "opens": "A first-generic launch in a market with only two specialty distributors.",
+    "value_cr": null,
+    "doc": "F122",
+    "quote": "Zydus, MSN partner to Launch First Generic of Adempas® (Riociguat Tablets) in the U.S."
+   },
+   {
+    "date": "2026-10-15",
+    "kind": "joint_venture",
+    "with": "Sunshine Healthcare Lanka Limited",
+    "what": "50:50 joint venture, Zydus Sunshine Lifesciences, completed 11 November 2026, to build a drug plant in Sri Lanka.",
+    "opens": "Local manufacturing in Sri Lanka.",
+    "value_cr": null,
+    "doc": "F126",
+    "quote": "Zydus Sunshine Lifesciences signs agreement with Board of Investment, Sri Lanka to establish a pharmaceutical manufacturing facility in Sri Lanka"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Large exclusive US generics are fading: Revlimid sales have ended and Mirabegron now faces competition, which with Saroglitazar launch costs has taken EBITDA margin from 31.2% in FY26 to about 24%.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "I think FY27, looking at competition, also Revlimid competition, Mirabegron competition, expenses related to Saro launch, we are expecting margins in excess of 24%."
+   },
+   {
+    "condition": "USFDA scrutiny of plants: five observations at the Moraiya plant in October 2026 led to a Complete Response Letter on the Saroglitazar application; the Baddi plant also received a warning letter in June 2026.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "F141",
+    "quote": "The CRL relates to the Company’s ongoing review of the resolution plan addressing observations from October 2026 inspection of the Moraiya facility."
+   },
+   {
+    "condition": "Shortage of transdermal patches in the US, with demand above what any supplier can make.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, currently the market is obviously having more demand than actual availability."
+   },
+   {
+    "condition": "The US market for PBC drugs is growing faster than expected as more patients are diagnosed and treated.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, the market has expanded faster, both in terms of patients as well as in terms of more patients being put on to the drugs."
+   },
+   {
+    "condition": "The Indian pharmaceutical market is growing at about 10-11% and Zydus is growing faster, at 19% in the latest quarter.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, we still believe that the market will grow between 10 to 11% and we will definitely grow at 200 to 400 basis points consistently more than the IPM from the future point of view."
+   }
+  ],
+  "summary": "Much is new at Zydus, but most of the new sales so far were bought. Comfort Click (online supplements) and Amplitude Surgical (orthopaedic devices) together explain much of the jump in consumer wellness to 14% of sales and MedTech to 3%. Assertio's Rolvedon lifted US specialty products to 16% of US revenue, roughly 7% of company sales. The largest home-grown prospect is Saroglitazar in the US, for which management targets $200-300 million of peak sales. On 4 November management expected approval that month and a March launch, but on 26 November the USFDA issued a Complete Response Letter linked to the Moraiya plant, so timing is open while about $100 million a year of launch cost is being built. Smaller new legs are US biosimilars, US biologics contract manufacturing, vaccines for global tenders, semaglutide, Desidustat in China and a doubling of patch capacity; each looks like a low single-digit share of sales or cannot be sized from the documents. Earnings have gone the other way for now: sales rose 29% in the September 2026 quarter but EBITDA margin fell to 24% from 32.9% and net profit fell 26.6%, as exclusive US generics faded and acquisition amortisation, interest and launch spending rose. Management aims for 28-30% margins towards the end of a five-year period, which rests on Saroglitazar approval, the acquired businesses holding their growth, and biosimilar launches that depend on patent litigation.",
+  "nothing_new_because": null
+ }
+}

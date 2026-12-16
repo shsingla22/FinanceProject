@@ -1,0 +1,242 @@
+{
+ "symbol": "HATHWAY",
+ "stamp": "ef6f8e02c35db082b2b550e6fd729dcb",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:33:06",
+ "usage": {
+  "input": 89333,
+  "output": 5139,
+  "seconds": 47
+ },
+ "cost_usd": 0.9202239999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2216.0,
+   "sales_prev_ttm_cr": 2091.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 568.0,
+   "sales_growth_latest_quarter": 0.05772811918063314,
+   "opm_pct": 10.0,
+   "industry": "TV Broadcasting & Software Production",
+   "broad_industry": "Entertainment",
+   "market_value_rank": 1230
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Diversification/Disinvestment — Disclosure pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Sale of entire stake in subsidiaries / associate of the Company",
+    "doc_id": "106449976",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Outcome of Board Meeting — Hathway Cable & Datacom Limited has submitted to the Exchange, the Consolidated And Standalone Unaudited Financial Results For The Quarter And Nine Months ended December 31, 2025.",
+    "doc_id": "106498430",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Updates — 'Disclosure pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106537938",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106550206",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Acquisition — Acquisition of balance equity shares of Hathway Channel 5 Cable and Datacom Private Limited, a subsidiary of the Company.",
+    "doc_id": "106588689",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Outcome of Board Meeting — Hathway Cable & Datacom Limited has submitted to the Exchange, the consolidated and standalone audited financial results of the Company for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106593055",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Appointment — Appointment of Mr. Gurjeev Singh Kapoor as COO cum CEO Designate of the Company w.e.f. April 20, 2026.",
+    "doc_id": "106593073",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Outcome of Board Meeting — Hathway Cable & Datacom Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106700230",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Updates — 'The 66th Annual General Meeting of the members of the Company will be held on Wednesday, August 19, 2026 at 03:00 p.m. (IST) through Video Conferencing / Other Audio Visual Means.'.",
+    "doc_id": "106703187",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — the appointment of Auditors.",
+    "doc_id": "106750016",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Change in Management — change in Chief Financial Officer (Key Managerial Personnel).",
+    "doc_id": "106762808",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting",
+    "doc_id": "106817795",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Hathway Cable and Datacom, a subsidiary of Reliance Industries, sells wired home broadband and digital cable television in India. Broadband is run in the listed company itself and earned ₹581.98 crore in FY2025-26, about 27% of consolidated revenue of ₹2,149.58 crore, from 1.02 million subscribers (1.06 million a year earlier). Cable TV is run through the wholly owned subsidiary Hathway Digital (turnover ₹1,575.74 crore), which reaches over 700 towns through local cable operators; the annual report gives its viewer base variously as 4.63, 4.3 and 4.03 million. The company also holds 37.32% of GTPL Hathway, an associate offering cable and broadband.",
+  "new": [
+   {
+    "name": "IPTV service and hybrid OTT-cable set-top boxes (Hathway Digital)",
+    "kind": "product",
+    "what": "Hathway Digital has begun offering Internet Protocol TV and is deploying hybrid set-top boxes that combine cable channels with OTT streaming. The annual report says IPTV is at a very nascent stage and the subsidiary is working to scale it. It matters because the report's industry section expects distributors to bundle pay TV with IPTV and broadband to counter cord cutting, and Hathway's cable subscriber base is under pressure.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated; the FY2025-26 annual report describes IPTV as being at a very nascent stage.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "The annual report's industry section expects Connected TV homes in India to reach 67 million by 2028 and broadband access in the home to exceed 90 million homes by 2028."
+    },
+    "numbers_note": "The documents give no revenue, subscriber count, capex or target for IPTV or hybrid boxes; the market figures are all-India figures from the EY-sourced industry section, not company figures.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no revenue, subscriber numbers, capex or target for IPTV, only that it is very nascent. There is nothing to size it against sales of ₹2,216 crore over the last four quarters.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Hathway Digital also provides Internet Protocol (IP) TV services, however the same is at a very nascent stage and Hathway Digital is working towards scaling the IP TV operations."
+     },
+     {
+      "doc": "R1",
+      "quote": "With the rollout of next-generation set-top boxes, hybrid OTT-cable offerings, and ongoing network upgrades, the Company is well-positioned to offer an enriched viewing experience to its subscribers."
+     },
+     {
+      "doc": "R1",
+      "quote": "Bundled offerings will accelerate as DPOs counter cord cutting by integrating Pay TV content with IPTV and broadband services."
+     }
+    ],
+    "watch": "No figures are disclosed, so there is no evidence yet that IPTV or hybrid boxes are winning subscribers or offsetting the decline in traditional cable."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-13",
+    "kind": "acquisition",
+    "with": "Existing minority shareholders of Hathway Channel 5 Cable and Datacom Private Limited",
+    "what": "Hathway bought the remaining 49% of this Delhi cable TV subsidiary for ₹40,000, making it wholly owned. The filing says the purpose is consolidation of business operations.",
+    "opens": "Nothing new: the subsidiary's turnover was nil in each of the last three financial years, so this is group tidying.",
+    "value_cr": 0.004,
+    "doc": "F005",
+    "quote": "With this acquisition, Channel 5 has now become a wholly owned subsidiary of the Company."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Linear (traditional) TV revenues in India are forecast to shrink through 2028 as viewers move to digital and connected TV.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Linear TV revenues will decline at 5% until 2028, with advertising falling at 7% while subscription falls at 3%."
+   },
+   {
+    "condition": "Cable TV subscriber numbers are falling as higher-spending customers move to OTT and price-sensitive ones move to free television such as Free Dish.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Subscriber numbers continued to decline, highlighting mounting pressure on the traditional distribution ecosystem."
+   },
+   {
+    "condition": "Wired broadband homes in India are growing quickly, though Hathway's own broadband subscribers and revenue fell in FY2025-26.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "India has seen its wired broadband increase from 32 million to 46 million during the last two years."
+   },
+   {
+    "condition": "Wireless broadband technologies (such as fixed wireless access) and price competition threaten wired broadband operators and limit price increases.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Rapid technology evolution & emerging wireless broadband technologies requiring continuous investment & pose a competitive threat."
+   },
+   {
+    "condition": "TRAI's Seventh Amendment to the interconnection regulations, effective April 1, 2026, moves distributor audits to a financial-year cycle and curbs repeated audits.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "These amendments are expected to reduce compliance burdens, improve data consistency, and limit disputes arising from overlapping audit cycles"
+   }
+  ],
+  "summary": "Very little is genuinely new at Hathway. The one new offering is IPTV, with hybrid OTT-cable set-top boxes, at Hathway Digital; the annual report calls it very nascent and gives no revenue, subscriber, capex or target figure, so its potential share of sales cannot be sized. The rest of the year's activity is housekeeping: five step-down subsidiaries merged into Hathway Digital, four non-operating companies sold for ₹40, and the last 49% of a nil-turnover Delhi subsidiary bought for ₹40,000. The core businesses are under pressure: broadband revenue fell to ₹581.98 crore from ₹602.12 crore and subscribers to 1.02 million from 1.06 million, while the cable industry faces declining subscribers and a forecast 5% annual fall in linear TV revenue. Consolidated revenue rose to ₹2,149.58 crore from ₹2,039.65 crore, but operating EBITDA margin slipped to 15% from 17% and profit after tax fell to ₹82.24 crore from ₹92.54 crore. No call transcripts or presentations were provided, and no orders, order book or meaningful partnerships are disclosed. It is unproven whether IPTV and bundled offerings can offset cable decline.",
+  "nothing_new_because": null
+ }
+}

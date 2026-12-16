@@ -1,0 +1,1841 @@
+{
+ "symbol": "BHARTIARTL",
+ "stamp": "2375d705f8bf92d29714e691fe8a5c85",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:20:32",
+ "usage": {
+  "input": 164855,
+  "output": 19855,
+  "seconds": 176
+ },
+ "cost_usd": 2.11304,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 228782.0,
+   "sales_prev_ttm_cr": 194613.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 60878.0,
+   "sales_growth_latest_quarter": 0.167475309233867,
+   "opm_pct": 57.0,
+   "industry": "Telecom - Cellular & Fixed line services",
+   "broad_industry": "Telecom - Services",
+   "market_value_rank": 3
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106857062",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106735246",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106632401",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106534480",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106437339",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106445766",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Press Release — a press release dated November 17, 2025, titled \"Airtel brings connectivity to Ladakh s remote villages of Man & Merak\".",
+    "doc_id": "106447226",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106448562",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Updates — an intimation received from Indian Continent Investment Limited, member of promoter group of the Company.",
+    "doc_id": "106455119",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106456202",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI Listing Regulations w.r.t. incorporation of Nxtra Vizag Limited, a step-down subsidiary",
+    "doc_id": "106457128",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106460069",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106461714",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106463525",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106465454",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106469672",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106471556",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106471564",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — the outcome of the Board meeting dt. December 18, 2025 w.r.t. First and Final Call on partly paid-up equity shares.",
+    "doc_id": "106471598",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Agreements — Agreements",
+    "doc_id": "106471649",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106476623",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106478751",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Press Release — a press release dated December 29, 2025, titled \"Airtel Expands Entertainment Offerings with Exclusive Launch of Airtel Cartoon Network Classics\".",
+    "doc_id": "106480576",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106482392",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106483683",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106485870",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106495133",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Press Release — a press release dated January 19, 2026, titled \"Airtel brings faster speeds and wider 5G coverage to millions in MP & Chhattisgarh with 2,400+ new sites\".",
+    "doc_id": "106500539",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106501882",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Press Release — a press release dated January 21, 2026, titled \"Airtel Powers Seamless Mobile Connectivity on Vidyasagar Setu\".",
+    "doc_id": "106503339",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \"Airtel opens its 100th retail store in Gujarat, strengthens customer access in Ahmedabad \".",
+    "doc_id": "106504586",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106506933",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"'In a global first, Airtel provides 360 million Indians with free access to Adobe Express Premium'\".",
+    "doc_id": "106510692",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106511306",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106514372",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106515957",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106519746",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Bharti Airtel Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521694",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Press Release w.r.t. financial results for third quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106521709",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — 'Quarterly Report w.r.t. Financial Results for third quarter and nine months ended December 31, 2025'.",
+    "doc_id": "106521720",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106527970",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"Airtel Launches new AI-powered protection from fraud caused by OTP leakages \".",
+    "doc_id": "106529537",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Notice for Payment of First and Final Call on partly paid-up equity shares of Bharti Airtel Limited",
+    "doc_id": "106534290",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106537899",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106538031",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106538893",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106539435",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Press Release — a press release dated February 20, 2026, titled \"Zscaler, Together With Bharti Airtel, Announce Launch of AI & Cyber Threat Research Center to Advance Cyber Resilience and Trusted AI Adoption\".",
+    "doc_id": "106541254",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-02-21",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106541786",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Press Release — a press release dated February 23, 2026, titled \"Airtel plans major push to build a high-scale NBFC platform\".",
+    "doc_id": "106542490",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106547073",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106547359",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Press Release — a press release dated March 01, 2026, titled \"Airtel and Google Collaborate to Advance Spam Protection in India With Secure RCS Messaging\".",
+    "doc_id": "106547717",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Press Release — a press release dated March 10, 2026, titled \"Airtel Extends Connectivity to Remote Marwah Region\".",
+    "doc_id": "106553710",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106555747",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Press Release — a press release dated March 12, 2026, titled \"Customer Day 2026: Airtel Reinforces its Culture of Customer Obsession\".",
+    "doc_id": "106555817",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106558469",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106559657",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Updates — 'Update on First and Final Call '.",
+    "doc_id": "106560848",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Updates — 'Update on conversion of partly paid-up equity shares into fully paid-up equity shares, upon receipt of First and Final Call'.",
+    "doc_id": "106562648",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Press Release — a press release dated March 23, 2026, titled \"Airtel brings faster speeds and wider 5G coverage to millions in Gujarat with 2,750+ new sites\".",
+    "doc_id": "106563703",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Updates — an announcement as issued by Airtel Africa plc, subsidiary of the Company.",
+    "doc_id": "106567101",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106569639",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106572902",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Press Release — a press release dated March 30, 2026, titled \"Airtel Announces US$1 Billion Investment in Nxtra Led by Alpha Wave Global and Existing Investor Carlyle. Bharti Airtel Will Also Participate\".",
+    "doc_id": "106574969",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106574973",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106575437",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Press Release — a press release dated April 02, 2026, titled \"Airtel, World s Second Largest Telco, Hits 650-Million Customer Milestone\".",
+    "doc_id": "106578074",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106579240",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Press Release — a press release dated April 06, 2026, titled \"Airtel expands its 5G network footprint across UP East with over 4300+ new sites \".",
+    "doc_id": "106580174",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106583254",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106585243",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106587105",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106593392",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Press Release — a press release dated April 21, 2026, titled \"Airtel brings wider 5G coverage and faster speeds to millions in Maharashtra & Goa with 3,400+ new sites\".",
+    "doc_id": "106595352",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106597593",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106600422",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106602396",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106606858",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Press Release — a press release dated May 07, 2026, titled \"Airtel Secure Workforce India s first, fully-managed and unified Zero Trust Architecture (ZTA) security solution for protecting enterprises with a hybrid workforce\".",
+    "doc_id": "106612450",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Bharti Airtel Limited has submitted to the Exchange about the Financial Results for the Fourth Quarter (Q4) and Year Ended March 31, 2026 and Recommendation of final Dividend for FY 2025-26.",
+    "doc_id": "106620633",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, w.r.t financial results for the fourth quarter (Q4) and year ended March 31, 2026.",
+    "doc_id": "106620640",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — Quarterly Report w.r.t. Financial Results for fourth quarter (Q4) and year ended March 31, 2026.",
+    "doc_id": "106620651",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Issue of Securities — outcome of Board meeting dt. May 13, 2026",
+    "doc_id": "106620874",
+    "opened": false
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106620893",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Acquisition — outcome of Board meeting dt. May 13, 2026",
+    "doc_id": "106620912",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Appointment — re-appointment of Mr. Sunil Bharti Mittal as Chairman of the company w.e.f. October 01, 2026, subject to approval of the Shareholders.",
+    "doc_id": "106621289",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Appointment — re-appointment of Ms. Nisaba Godrej as Independent Director of the company w.e.f. August 04, 2026 subject to the approval of Shareholders.",
+    "doc_id": "106621290",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — persons authorized for determining the materiality of an event/ information & disclosure thereof to the stock exchanges.",
+    "doc_id": "106621320",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — 'Declaration under Regulation 33(3)(d) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106621454",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — Publication of Newspaper advertisements w.r.t. Audited Financial Results for the fourth quarter (Q4) and year ended March 31, 2026",
+    "doc_id": "106622182",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106624608",
+    "opened": false
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"Airtel launches Priority Postpaid delivering superior network experience for its customers\".",
+    "doc_id": "106629469",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — publication of newspaper advertisements w.r.t Extraordinary General Meeting of the Company scheduled for June 12, 2026 through video conferencing.",
+    "doc_id": "106629561",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106632270",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — newspaper advertisements w.r.t. Notice of Extraordinary General Meeting of the Company",
+    "doc_id": "106636072",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106643467",
+    "opened": false
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — ''.",
+    "doc_id": "106648481",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106649676",
+    "opened": false
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — update on Material litigation.",
+    "doc_id": "106658696",
+    "opened": false
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106659162",
+    "opened": false
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106659189",
+    "opened": false
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Press Release — a press release dated Jun 10, 2026, titled \"Airtel brings faster speeds and wider 5G coverage to millions with 2900+ new sites\".",
+    "doc_id": "106659641",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Press Release — a press release dated Jun 15, 2026, titled \"Press Release dated June 15, 2026 titled 'Bharti Airtel Secures Strong Shareholder Backing for Landmark Africa Stake Consolidation', as issued by the Company.",
+    "doc_id": "106663160",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Acquisition — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) - Incorporation of a wholly-owned subsidiary",
+    "doc_id": "106663791",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106664506",
+    "opened": false
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Press Release — a press release dated Jun 17, 2026, titled \"Airtel Extends Connectivity for Indian Army in Arunachal Pradesh\".",
+    "doc_id": "106665443",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106665656",
+    "opened": false
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Cessation — Disclosure under Regulation 30 of SEBI (Listing Obligations and DisclosureRequirements) Regulations, 2015 ('SEBI Listing Regulations') - Change in SeniorManagement Personnel",
+    "doc_id": "106667286",
+    "opened": false
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — update on composite transaction comprising issuance of 146,761,335 fully paid-up equity shares of the Company to Indian Continent Investment Limited ( ICIL ), on a preferential basis against swap of 16.3% shareholding (595,204,251 shares) held by ICIL, in Airtel Africa plc, a UK listed subsidiary",
+    "doc_id": "106670358",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106681990",
+    "opened": false
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Commencement of commercial production/operations — Commencement of commercial operations",
+    "doc_id": "106683308",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106683456",
+    "opened": false
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — Reminder Notice for Payment of First and Final Call on partly paid-up equity shares of Bharti Airtel Limited, on which First and Final Call remains unpaid.",
+    "doc_id": "106683879",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Press Release — a press release dated July 03, 2026, titled \"Bharti Airtel Strengthens Connectivity for Amarnath Yatra with Expanded Network\".",
+    "doc_id": "106685482",
+    "opened": true
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-07-12",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the Financial Year 2025-26'.",
+    "doc_id": "106694995",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Press Release — a press release dated July 14, 2026, titled \"Airtel strengthens network readiness across Odisha ahead of Puri Rath Yatra\".",
+    "doc_id": "106696754",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed.",
+    "doc_id": "106701559",
+    "opened": false
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed.",
+    "doc_id": "106702038",
+    "opened": false
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106706585",
+    "opened": false
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106709474",
+    "opened": false
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — 'Update on conversion of partly Paid-up equity shares Into Fully Paid-Up Equity Shares, Upon Receipt Of First And Final Call.'.",
+    "doc_id": "106710468",
+    "opened": true
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106716935",
+    "opened": false
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106719175",
+    "opened": false
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106720737",
+    "opened": false
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Bharti Airtel Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106724165",
+    "opened": false
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Bharti Airtel Limited has informed the Exchange regarding a press release dated August 04, 2026, titled \"financial results for first quarter (Q1) ended June 30, 2026\"\".",
+    "doc_id": "106724176",
+    "opened": true
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — 'Bharti Airtel Limited has informed the Exchange regarding 'Quarterly Report w.r.t. Financial Results for first quarter (Q1) ended June 30, 2026''.",
+    "doc_id": "106724192",
+    "opened": true
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Change in Management — appointment of Vivek Mehta as Chief Internal Auditor and Head - Internal Assurance (Senior Management) of the Company effective August 5, 2026, in place of Ramjee Verma who will be moving into a new role within the Group w.e.f. August 5, 2026.",
+    "doc_id": "106724793",
+    "opened": false
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106725176",
+    "opened": false
+   },
+   {
+    "id": "F126",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — Publication of Newspaper advertisements w.r.t. Audited Financial Results for the first quarter (Q1) ended June 30, 2026",
+    "doc_id": "106726037",
+    "opened": true
+   },
+   {
+    "id": "F127",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Acquisition — Bharti Airtel Limited has informed the Exchange that Nxtra Data Limited ( Nxtra Data ), a subsidiary of the Company, has entered into agreements for acquisition of upto 85% stake each, in one or more tranches, in Rochak Systems Private Limited and Rovision Tech Hub Private Limited.",
+    "doc_id": "106730052",
+    "opened": true
+   },
+   {
+    "id": "F128",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106730799",
+    "opened": false
+   },
+   {
+    "id": "F129",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"Airtel Business and ITI Limited enter into strategic partnership to accelerate India s digital transformation\".",
+    "doc_id": "106734033",
+    "opened": true
+   },
+   {
+    "id": "F130",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — an update.",
+    "doc_id": "106746972",
+    "opened": true
+   },
+   {
+    "id": "F131",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — 'Update on conversion of partly paid-up equity shares into fully paid-up equity shares, upon receipt of First and Final Call pursuant to Reminder Notice issued by the Company'.",
+    "doc_id": "106749024",
+    "opened": true
+   },
+   {
+    "id": "F132",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106755730",
+    "opened": false
+   },
+   {
+    "id": "F133",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106763130",
+    "opened": false
+   },
+   {
+    "id": "F134",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106777749",
+    "opened": false
+   },
+   {
+    "id": "F135",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106784634",
+    "opened": false
+   },
+   {
+    "id": "F136",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106784805",
+    "opened": false
+   },
+   {
+    "id": "F137",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106785843",
+    "opened": false
+   },
+   {
+    "id": "F138",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Press Release — a press release dated September 22, 2026, titled \"Airtel enhances its Postpaid Offering by adding Apple s newly expanded iCloud+ with Apple TV and Apple Arcade\".",
+    "doc_id": "106787160",
+    "opened": true
+   },
+   {
+    "id": "F139",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106800485",
+    "opened": false
+   },
+   {
+    "id": "F140",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106804587",
+    "opened": false
+   },
+   {
+    "id": "F141",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Press Release — a press release dated October 05, 2026, titled \"Airtel Business launches IQ Gateway India s first business communications platform with telco-grade network intelligence for safe enterprise messaging\".",
+    "doc_id": "106806829",
+    "opened": true
+   },
+   {
+    "id": "F142",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Press Release — a press release dated October 07, 2026, titled \"Airtel offers Free International Roaming on All Postpaid Plans\".",
+    "doc_id": "106809356",
+    "opened": true
+   },
+   {
+    "id": "F143",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106817274",
+    "opened": false
+   },
+   {
+    "id": "F144",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106834064",
+    "opened": false
+   },
+   {
+    "id": "F145",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106837634",
+    "opened": false
+   },
+   {
+    "id": "F146",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Second Reminder Notice for Payment of First and Final Call on partly paid-up equity shares of Bharti Airtel Limited ( Company ).",
+    "doc_id": "106843083",
+    "opened": true
+   },
+   {
+    "id": "F147",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106844634",
+    "opened": false
+   },
+   {
+    "id": "F148",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Updates'.",
+    "doc_id": "106844705",
+    "opened": true
+   },
+   {
+    "id": "F149",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Bharti Airtel Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847388",
+    "opened": false
+   },
+   {
+    "id": "F150",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Bharti Airtel Limited has informed the Exchange regarding a press release dated November 5, 2026, titled financial results for second quarter (Q2) and six months ended September 30, 2026.\".",
+    "doc_id": "106847401",
+    "opened": true
+   },
+   {
+    "id": "F151",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Bharti Airtel Limited has informed the Exchange regarding Quarterly Report w.r.t. Financial Results second quarter (Q2) and six months ended September 30, 2026.'.",
+    "doc_id": "106847413",
+    "opened": true
+   },
+   {
+    "id": "F152",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Publication of Newspaper Advertisements w.r.t Audited Financial Results for the second quarter (Q2) and six months ended September 30, 2026",
+    "doc_id": "106849880",
+    "opened": true
+   },
+   {
+    "id": "F153",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106850251",
+    "opened": false
+   },
+   {
+    "id": "F154",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106862795",
+    "opened": false
+   },
+   {
+    "id": "F155",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106869559",
+    "opened": false
+   },
+   {
+    "id": "F156",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106872743",
+    "opened": false
+   },
+   {
+    "id": "F157",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106877565",
+    "opened": false
+   },
+   {
+    "id": "F158",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Updates — 'Update on Conversion of Partly Paid-Up Equity Shares into Fully Paid-Up Equity Shares, Upon Receipt of First and Final Call.'.",
+    "doc_id": "106880482",
+    "opened": true
+   },
+   {
+    "id": "F159",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106882629",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bharti Airtel sells mobile, home broadband, digital TV and enterprise connectivity services in India, runs mobile and mobile-money operations in 14 African countries through Airtel Africa, and owns the tower company Indus Towers. On the November 2026 call management put the revenue mix at about 51% India mobile, 30.5% Africa, 13% India non-mobile (homes, Airtel Business, digital TV) and 6% Indus. Sales for the four quarters to September 2026 were ₹228,782 crore, and Airtel Business alone did about ₹5,800 crore in the latest quarter.",
+  "new": [
+   {
+    "name": "Nxtra data centres: build-out from about 120-130 MW to 1 gigawatt",
+    "kind": "capacity",
+    "what": "Airtel's data-centre subsidiary Nxtra is expanding from roughly 120-130 MW towards a stated ambition of 1 gigawatt, including a purpose-built AI data centre for Google in Visakhapatnam. In the last year it raised US$1 billion of equity (Alpha Wave, Carlyle, Anchorage, with Airtel participating), bought a ₹2,900 crore land parcel that can hold a 400-500 MW plant, and agreed to buy up to 85% of two companies, Rochak Systems and Rovision Tech Hub. Airtel is also consolidating about 100 switching centres into 56 edge data centres. Management says its roughly 12% market share is too low for a company of its size.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Nxtra is an existing business; the 1 GW ambition was first stated on the November 2025 call, the equity raise was announced on 30 March 2026, and the land purchase was in the September 2026 quarter.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2900,
+     "target": "\"our ambition to build one gigawatt capacity over the next few years\"; earlier described as about 25% market share in three to four years",
+     "market": null
+    },
+    "numbers_note": "The ₹2,900 crore is the land purchase only. The US$1 billion equity raise is about ₹8,500 crore and the post-deal Nxtra valuation of US$3.1 billion is about ₹26,350 crore, both at an assumed ₹85 per US$. Management refused to give capex per megawatt or any Nxtra revenue figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capacity is planned to rise roughly eightfold (120-130 MW to 1 GW), but the documents give no Nxtra revenue, no revenue per megawatt and no contract values. The whole of Airtel Business, of which data centres are one of four parts, is about ₹5,800 crore a quarter, or roughly 9.5% of group sales.",
+    "earnings_effect": "This is an investment phase with lumpy capex over the next 12 to 18 months, to be funded partly by debt at Nxtra, so reported capex will run ahead of capitalised assets. Management says margins in data centres are commensurate with the heavy investment and that contracts are firm for 20-25 years. It gave no profit figure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In addition, we invested about 2,900 Crores in a strategic land parcel to pursue our one-gigawatt data center capacity ambition."
+     },
+     {
+      "doc": "T2",
+      "quote": "We believe that our market share here at about 12% is clearly low for the large heft and size that we have as a Company."
+     },
+     {
+      "doc": "F060",
+      "quote": "Nxtra to be Valued at Around US$3.1 Billion Post-Closing of Transaction"
+     }
+    ],
+    "watch": "Many operators are announcing gigawatt-scale plans in India, the capex per megawatt and the revenue are undisclosed, and part of the 1 GW still depends on securing land in Mumbai and filling it."
+   },
+   {
+    "name": "Airtel Money Africa (mobile money), now separately listed in London",
+    "kind": "product",
+    "what": "Airtel Money is the mobile-money business inside Airtel Africa. It is not new, but management says it has only now reached meaningful scale, and it was listed on the London Stock Exchange in October 2026 at a valuation of about US$7 billion. It went live with lending in the September 2026 quarter and is extending that to more countries.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "An existing business; the listing was in October 2026 and lending went live in the quarter to September 2026.",
+    "numbers": {
+     "revenue_cr": 3400,
+     "revenue_period": "Quarter ended June 2026 (Q1 FY2027)",
+     "share_of_sales_pct": 5.8,
+     "growth_pct": 26,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "64% of adults across Airtel Africa's footprint are still without access to a formal bank account"
+    },
+    "numbers_note": "Revenue of \"over $400 million\" is converted at an assumed ₹85 per US$. The 5.8% share is that figure against Q1 consolidated revenue of ₹58,500 crore. Growth is year-on-year in constant currency. The US$7 billion listing valuation is about ₹59,500 crore at ₹85.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "It was already about 5.8% of group sales in Q1 FY2027 (about ₹3,400 crore of ₹58,500 crore) and was growing 26% a year against group growth of about 16-17%, so its share should rise within the 5-10% band.",
+    "earnings_effect": "Management says Airtel Money is net cash positive with no net interest cost. Its margin is not stated in these documents.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Airtel Money has now achieved meaningful scale with a Q1 revenue of over $400 million growing at 26% year-on-year in constant currency terms"
+     },
+     {
+      "doc": "T1",
+      "quote": "In October, Airtel Money Africa got listed on the London Stock Exchange at a valuation of about $7 billion"
+     }
+    ],
+    "watch": "African currency devaluation, which management itself puts at 5-7% a year over the long run, reduces the rupee value of this revenue, and the new lending business is in its early days."
+   },
+   {
+    "name": "Stake in Airtel Africa raised to about 79% by share swap",
+    "kind": "acquisition",
+    "what": "In June 2026 Airtel bought a further 16.3% of its London-listed subsidiary Airtel Africa from promoter-group entity ICIL, paying with 146,761,335 new Airtel shares at ₹1,923 each and no cash. Africa was already fully consolidated, so reported sales do not change, but a larger share of Africa's profit now belongs to Airtel shareholders. Africa is about 30.5% of revenue and supplied almost half of last year's consolidated revenue growth.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Approved by the board on 13 May 2026 and completed on 22 June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 30.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Chairman: \"Ambition for Airtel should be whatever is allowed to go up to 90%, one day should get there\"",
+     "market": "Tele-density of 45%, smartphone penetration of 52%, home broadband penetration of 2% and a population of about 680 million across 14 countries"
+    },
+    "numbers_note": "The 30.5% is Africa's share of consolidated revenue in the September 2026 quarter, not something added by the deal. The shares issued are worth about ₹28,222 crore (146,761,335 × ₹1,923, my arithmetic from stated figures); the chairman called it a US$3 billion transaction. Africa's annualised EBITDA is stated as over ₹35,000 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The transaction itself adds nothing to consolidated sales because Airtel Africa was already a consolidated subsidiary. The underlying Africa business is about 30.5% of sales and management expects its share to keep rising.",
+    "earnings_effect": "Management calls the swap EPS accretive: Airtel's share of Africa's profit rises from about 63% to about 79% with no cash paid and no added debt, in return for issuing about 3.25% of post-issue equity to ICIL.",
+    "evidence": [
+     {
+      "doc": "F105",
+      "quote": "Consequently, the Company’s effective stake in Airtel Africa has increased to ~79%."
+     },
+     {
+      "doc": "T2",
+      "quote": "contributing in the last one year almost half of our consolidated revenue growth of 16% odd for the year"
+     }
+    ],
+    "watch": "This increases exposure to African currency volatility, and the shares were bought from a promoter-group entity at a valuer-certified swap ratio."
+   },
+   {
+    "name": "Airtel Money Limited: own lending company (NBFC) in India",
+    "kind": "business_line",
+    "what": "Airtel received a Reserve Bank of India licence in February 2026 for a non-deposit-taking finance company and began lending on its own book on 1 July 2026. Until then it only distributed partners' loans through its Airtel Finance storefront. Management argues its telecom data and digital platforms give lower delinquencies, lower acquisition cost and lower collection cost than lenders acting alone.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Licence dated 13 February 2026; commercial operations from 1 July 2026. Loan distribution for partners had been built over the previous three years.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Chairman: \"we have stated Rs. 20,000 Crores, of which Rs.14,000 Crores has to come from Airtel\" over five years, adding it will probably be significantly less",
+     "market": null
+    },
+    "numbers_note": "The ₹770 crore monthly disbursement run rate is for the whole Airtel Finance storefront, which includes partner lenders, not only Airtel's own book. No revenue or loan-book figure is given for the NBFC. The separate, older Airtel Payments Bank has an annualised revenue run rate of over ₹3,500 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Disbursements through the storefront run at about ₹770 crore a month (about ₹9,240 crore a year, partners included), and the chairman describes it as a very small, controlled business. Interest income on a book of that order would be well under 2% of ₹228,782 crore of sales.",
+    "earnings_effect": "Not stated; management says it will stop funding it if it does not show demonstrable success within one to one-and-a-half years.",
+    "evidence": [
+     {
+      "doc": "F107",
+      "quote": "Airtel Money Limited, a subsidiary of the Company, has commenced its commercial operations as a Type II Non-Deposit accepting Non-Banking Financial Company"
+     },
+     {
+      "doc": "T1",
+      "quote": "Airtel Finance, the storefront of our financial services business, continues to scale strong with monthly loan disbursement run rate now, about Rs.770 Crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "the total amount that we are looking at allocating in the next five years, we have stated Rs. 20,000 Crores, of which Rs.14,000 Crores has to come from Airtel."
+     }
+    ],
+    "watch": "Credit quality on Airtel's own balance sheet is untested, and the claimed advantage rests on its experience distributing other lenders' loans."
+   },
+   {
+    "name": "Airtel Cloud (sovereign public cloud for Indian enterprises)",
+    "kind": "business_line",
+    "what": "Airtel has built a cloud platform in three regions, controlled and operated in India, and sells it to domestic enterprises and public-sector bodies as a sovereign alternative to global cloud providers. It had six signed deals in November 2025, 24 by March 2026 and 33 customers by June 2026. The latest call says almost all critical services are live and new customers were added, without giving a count.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "First customer deals were reported on the November 2025 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue, deal value or capex is disclosed for the cloud. Management described the early deals as small.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "There are 33 customers, the deals are described as small, and decisions have a long gestation. All of Airtel Business is only about 9.5% of group sales, and cloud is one small part of its digital portfolio.",
+    "earnings_effect": "Cloud carries heavy capex, and management expects Airtel Business margins to trend slightly down as the digital portfolio grows; it says the measure to watch is faster revenue growth.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Over the quarter, we have added 11 new customers, taking the total customer count to 33."
+     },
+     {
+      "doc": "T1",
+      "quote": "Airtel Cloud is gaining strong momentum with almost all critical services now live on our platform."
+     }
+    ],
+    "watch": "Signed customers must actually move workloads before revenue follows, since much of it is billed on usage, and Airtel competes with far larger cloud providers."
+   },
+   {
+    "name": "Fast Lane / Priority Postpaid (5G network slicing for postpaid customers)",
+    "kind": "product",
+    "what": "In May 2026 Airtel launched Priority Postpaid, which uses 5G standalone network slicing (branded Fast Lane) to give postpaid customers a better experience in congested areas. Postpaid additions then hit records of 1.0 million and 1.2 million in the next two quarters, against about 0.6-0.8 million before. Postpaid is 8.3% of customers, and Airtel sees about 90 million credit-scored prepaid customers it could upgrade.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched 19 May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "About 30-31 million postpaid customers today; management cites about 90 million credit-scored customers as candidates for postpaid"
+    },
+    "numbers_note": "No postpaid revenue or ARPU is disclosed. Management declined to say how much of the acceleration is due to Fast Lane. Overall mobile ARPU was ₹271 in the September 2026 quarter against ₹264 the quarter before.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give customer counts (1.2 million quarterly additions, 8.3% of the base) but no postpaid revenue or price premium, so the sales contribution cannot be sized. It works through India mobile, which is about 51% of group sales.",
+    "earnings_effect": "It supports mobile ARPU growth at very little capex, since management says 5G standalone is largely a software change; no margin figure is given.",
+    "evidence": [
+     {
+      "doc": "F088",
+      "quote": "Airtel launches Priority Postpaid – delivering superior network experience for its customers"
+     },
+     {
+      "doc": "T2",
+      "quote": "Our recently launched Fast Lane technology, leveraging network slicing on 5G, is delivering the differentiation on postpaid, which is driving an acceleration of the business."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our post-paid segment delivered yet another quarter of solid performance, with the highest ever net ads of 1.2 million."
+     }
+    ],
+    "watch": "Management concedes the slice makes little difference on an uncongested network, and Airtel has since added free international roaming and Apple services to postpaid plans, which may cost revenue or margin."
+   },
+   {
+    "name": "IPTV and One Airtel converged plans",
+    "kind": "product",
+    "what": "Airtel launched IPTV (television delivered over its broadband) in FY2026 and One Airtel plans that bundle broadband, content and mobile. IPTV adoption is described as strong and is replacing a shrinking satellite TV base, which lost over 4 lakh customers in the latest quarter. Management says bundling Wi-Fi with mobile cuts customer churn by nearly half.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "IPTV was launched in FY2026; One Airtel plans were described as recently launched in May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "About 100 million connected homes in India over the medium term"
+    },
+    "numbers_note": "No IPTV subscriber or revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no IPTV revenue or subscriber numbers. Its value is stated mainly as lower churn and higher lifetime value in homes, which sits inside the 13% India non-mobile share of sales.",
+    "earnings_effect": "Home broadband is in an investment phase and its EBIT margin has softened on fibre and customer-equipment spending and poor-quality acquisitions; IPTV set-top equipment adds to depreciation.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We have seen converging Wi-Fi and mobile for our customers drops their churn by nearly 50%."
+     },
+     {
+      "doc": "T1",
+      "quote": "Digital TV, we lost over 4 lakh customers during the quarter led by the DTH business, while our IPTV adoption continues to remain strong."
+     }
+    ],
+    "watch": "Home broadband additions fell from 1.1 million in the March 2026 quarter to 473,000 and then 670,000 after Airtel cut back fixed wireless and cleaned up poor-quality sales, and home ARPU fell."
+   },
+   {
+    "name": "Indus Towers entering Africa",
+    "kind": "geography",
+    "what": "Airtel's tower subsidiary Indus Towers, until now an India-only business, is being taken into Africa, starting with three markets according to an analyst on the August 2026 call. Management says Indus brings a low-cost tower model to a market with very high tower rentals, lowering Airtel Africa's rental and energy costs. It is being run lean with remote monitoring.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Discussed on the August 2026 call as a decision already taken.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No tower count, capex or revenue is given for the Africa entry. Indus as a whole is 6% of group revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give nothing to size it by. Much of the revenue would come from Airtel Africa itself and so be eliminated on consolidation; the benefit is stated as lower costs for Africa.",
+    "earnings_effect": "Management expects better operating costs for Airtel Africa on rentals and possibly energy; no figure is given.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "This experience has also affirmed our decision to introduce Indus into Africa."
+     },
+     {
+      "doc": "T1",
+      "quote": "Indus expansion will further bolster value creation for Africa business."
+     }
+    ],
+    "watch": "It is at an early stage in three markets, with no disclosed results, and management would not commit to further countries."
+   },
+   {
+    "name": "Airtel's telecom software platform sold to other telcos",
+    "kind": "product",
+    "what": "Airtel has turned its in-house customer-data and operations software (its converged data engine) into a product for other telecom operators abroad. It has also deployed it in Airtel Africa, the payments bank, Indus and the new lending company. In February 2026 management said it had won two outside deals and was in final stages with two more.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Described on the November 2025 call as in talks with over 40 customers globally.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No deal values or revenue are disclosed. The three calls since February 2026 give no further update on outside customers.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Only two external deals are reported and no values are given, against group sales of ₹228,782 crore.",
+    "earnings_effect": "Not stated for external sales; inside the group, management credits the platform with faster revenue growth in Africa and the speed of the lending launch.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "There we have won two deals, one of which is now getting much deeper, where we are actually winning repeat businesses across a bunch of things that we have already done."
+     }
+    ],
+    "watch": "The most recent calls say nothing about new outside customers, so external momentum is unconfirmed."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Composite deal to build an AI data centre in Visakhapatnam through Nxtra, plus terrestrial fibre connectivity and a cable landing station, for Google's India AI hub. Google is using two build partners, and ground was broken in April 2026.",
+    "customer": "Google",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "we are absolutely building data centers in Vishakhapatnam for Google, so that is part of the deal"
+   },
+   {
+    "date": null,
+    "what": "Sovereign cloud customer wins, reaching 33 customers by June 2026.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "Over the quarter, we have added 11 new customers, taking the total customer count to 33."
+   },
+   {
+    "date": null,
+    "what": "Multi-year contract to supply a full suite of cyber-security services.",
+    "customer": "Indian Railways Security Operations Center",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "We have recently secured a multi-year contract from the Indian Railways Security Operations Center to deliver a comprehensive suite of security services."
+   },
+   {
+    "date": null,
+    "what": "Two deals to supply Airtel's telecom software platform to other telecom operators.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "There we have won two deals, one of which is now getting much deeper, where we are actually winning repeat businesses across a bunch of things that we have already done."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "FY2026 (year ended March 2026); only the growth rate of the Airtel Business order book is stated, not its value",
+   "doc": "T3",
+   "quote": "we ended the year with a strong order book growth of 17% in FY2026"
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-22",
+    "kind": "acquisition",
+    "with": "Indian Continent Investment Limited (promoter-group entity)",
+    "what": "Bought a further 16.3% of Airtel Africa plc by issuing 146,761,335 Airtel shares at ₹1,923 each; the value shown is those two stated figures multiplied.",
+    "opens": "A larger share of Africa's profit for Airtel shareholders; effective stake about 79%.",
+    "value_cr": 28222,
+    "doc": "F105",
+    "quote": "The Company has completed the acquisition of 595,204,251 shares (~16.3% stake) of Airtel Africa, from ICIL on June 22, 2026."
+   },
+   {
+    "date": "2026-03-30",
+    "kind": "partnership",
+    "with": "Alpha Wave Global, Carlyle and Anchorage Capital",
+    "what": "US$1 billion equity investment in data-centre subsidiary Nxtra, with Airtel also participating; the value shown is converted at an assumed ₹85 per US$.",
+    "opens": "Funding for the AI data-centre expansion towards 1 gigawatt.",
+    "value_cr": 8500,
+    "doc": "F060",
+    "quote": "Airtel Announces US$1 Billion Investment in Nxtra Led by Alpha Wave Global and Existing Investor Carlyle. Bharti Airtel Will Also Participate"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Google",
+    "what": "Jointly establishing a purpose-built AI data centre in Visakhapatnam, with Airtel also providing connectivity and a cable landing station.",
+    "opens": "A hyperscale AI data-centre anchor customer outside Mumbai.",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "Airtel and Google will jointly establish the purpose-built data center in Vishakhapatnam."
+   },
+   {
+    "date": "2026-08-06",
+    "kind": "acquisition",
+    "with": "Rochak Systems Private Limited and Rovision Tech Hub Private Limited",
+    "what": "Nxtra agreed to acquire up to 85% of each company in one or more tranches.",
+    "opens": "The filing text provided does not state what the two companies do or the price.",
+    "value_cr": null,
+    "doc": "F127",
+    "quote": "has entered into agreements for acquisition of upto 85% stake each, in one or more tranches, in Rochak Systems Private Limited"
+   },
+   {
+    "date": "2026-02-20",
+    "kind": "partnership",
+    "with": "Zscaler",
+    "what": "Launch of a joint AI and cyber-threat research centre.",
+    "opens": "Supports the enterprise cyber-security portfolio.",
+    "value_cr": null,
+    "doc": "F043",
+    "quote": "Zscaler, Together With Bharti Airtel, Announce Launch of AI & Cyber Threat Research Center to Advance Cyber Resilience and Trusted AI Adoption"
+   },
+   {
+    "date": "2026-08-10",
+    "kind": "partnership",
+    "with": "ITI Limited",
+    "what": "Strategic partnership between Airtel Business and the state-owned ITI Limited.",
+    "opens": "The filing text gives no detail beyond the title.",
+    "value_cr": null,
+    "doc": "F129",
+    "quote": "Airtel Business and ITI Limited enter into strategic partnership to accelerate India’s digital transformation"
+   },
+   {
+    "date": "2026-03-01",
+    "kind": "partnership",
+    "with": "Google",
+    "what": "Collaboration on spam protection using secure RCS messaging.",
+    "opens": "Extends Airtel's anti-spam offering into RCS messaging.",
+    "value_cr": null,
+    "doc": "F048",
+    "quote": "Airtel and Google Collaborate to Advance Spam Protection in India With Secure RCS Messaging"
+   },
+   {
+    "date": "2026-01-29",
+    "kind": "partnership",
+    "with": "Adobe",
+    "what": "Free Adobe Express Premium access for Airtel customers.",
+    "opens": "A customer-engagement benefit; no revenue is stated.",
+    "value_cr": null,
+    "doc": "F028",
+    "quote": "In a global first, Airtel provides 360 million Indians with free access to Adobe Express Premium"
+   },
+   {
+    "date": "2026-09-22",
+    "kind": "partnership",
+    "with": "Apple",
+    "what": "Apple's iCloud+ with Apple TV and Apple Arcade added to Airtel postpaid plans.",
+    "opens": "Strengthens the premium postpaid proposition.",
+    "value_cr": null,
+    "doc": "F138",
+    "quote": "Airtel enhances its Postpaid Offering by adding Apple’s newly expanded iCloud+ with Apple TV and Apple Arcade"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Indian mobile pricing is flat, with unlimited data at low price points, so heavy data use is not charged for; Airtel says it cannot fix this alone.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "it is a very flat architecture and at very low ARPUs, you are giving away unlimited usage and data, and you are not monetizing consumption in any way"
+   },
+   {
+    "condition": "Airtel raised prices on its own prepaid ladder in August 2026 (discontinuing the ₹299 pack), lifting ARPU to ₹271 from ₹264 at the cost of some temporary customer churn.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the intervention that we have taken on pricing on prepaid ladder in Q2 has already, kind of, played out"
+   },
+   {
+    "condition": "Global memory and chipset prices have risen, making fixed wireless home broadband equipment much costlier; Airtel has scaled back fixed wireless and pivoted to fibre.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "In addition, driving global memory and chipset pricing have also challenged FWA economics."
+   },
+   {
+    "condition": "Data-centre demand is growing in India, and management agrees some demand that cannot be met in the U.S. may move to India.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "some of that demand from the U.S. may get directed towards India"
+   },
+   {
+    "condition": "Entry-level smartphone prices have risen sharply and shipments have slowed, softening feature-phone to smartphone upgrades, partly offset by a growing refurbished-phone market.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Gaurav, we have seen some softness in customer upgrades. I think entry-level smartphone prices have gone up substantially, and shipments have slowed"
+   }
+  ],
+  "summary": "Bharti Airtel is a very large company (₹228,782 crore of sales in the last four quarters), so most of what is new is small against the whole. The new thing with the most capital behind it is the data-centre build-out from about 120-130 MW towards 1 gigawatt, backed by a US$1 billion equity raise, a ₹2,900 crore land purchase and a Google AI data-centre contract, but the documents give no revenue for it and its eventual share of sales cannot be sized. The new thing already large in the numbers is in Africa: Airtel Money Africa earns over US$400 million a quarter (roughly 6% of group sales), grows 26% a year and was listed in London in October 2026, and Airtel raised its stake in Airtel Africa to about 79% in a share swap that management calls EPS accretive but that adds no sales. The genuinely new businesses, a lending company started in July 2026 and a sovereign cloud with 33 customers, are each likely to stay under 2% of sales in three years on the figures given. In the core mobile business, the Fast Lane priority postpaid product launched in May 2026 has coincided with record postpaid additions, and Airtel's own prepaid price increase in August 2026 took ARPU to ₹271. What is unproven is the return on data-centre spending whose cost per megawatt is undisclosed, credit quality in lending, whether cloud customers actually move workloads, and whether home broadband additions recover after the retreat from fixed wireless.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,317 @@
+{
+ "symbol": "SIMPLEXINF",
+ "stamp": "b8a21ddeb0b26af4ea53254fdb5e2357",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:47:24",
+ "usage": {
+  "input": 83243,
+  "output": 9174,
+  "seconds": 86
+ },
+ "cost_usd": 1.032904,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1183.0,
+   "sales_prev_ttm_cr": 1003.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 361.0,
+   "sales_growth_latest_quarter": 0.4556451612903225,
+   "opm_pct": 11.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 1182
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Board meeting held on November 14, 2025.",
+    "doc_id": "106445004",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Submission of Unaudited Financial Results Standalone and Consolidated for the 2nd quarter and half year ended 30th September,2025",
+    "doc_id": "106445422",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Updates — 'Intimation of Award of New Contract'.",
+    "doc_id": "106503434",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Intimation of Award of New Contract'.",
+    "doc_id": "106523852",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Board meeting held on February 12, 2026.",
+    "doc_id": "106532373",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Simplex Infrastructures Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532433",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 12, 2026.",
+    "doc_id": "106532554",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Simplex Infrastructures Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106645702",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Simplex Infrastructures Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106737569",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Updates — We wish to inform you that the Company has been awarded a new contract for oil drilling services by Oil India Limited, aggregating to approximately &#8377;255.52 Crores.In addition, the Company had received during the current financial year so far, several orders across various sectors and locations from both public and private sectors, aggregating approximately &#8377;920 Crores.The receipt of th",
+    "doc_id": "106806882",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Outcome of Board Meeting — Simplex Infrastructures Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106854389",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Conversion — Conversion",
+    "doc_id": "106868162",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Simplex Infrastructures is a Kolkata-based civil engineering and construction contractor, about a century old, that builds for government and private clients in India and the Middle East. It reports no sales split by segment; its order book at 31 March 2026 was 36% power and transmission, 29% roads and bridges, 13% buildings and housing, 13% industrial structures and 9% urban infrastructure, with railways and marine insignificant. Consolidated revenue for the year to March 2026 was ₹1,021 crore (₹1,076 crore the year before), with profit after tax of ₹40.4 crore (₹12.1 crore). The company is coming out of a debt restructuring with National Asset Reconstruction Company Limited (NARCL), which now holds 15% of the equity.",
+  "new": [
+   {
+    "name": "Oil drilling services contract from Oil India Limited",
+    "kind": "order",
+    "what": "In October 2026 the company announced a contract for oil drilling services from Oil India Limited worth about ₹255.52 crore. Oil drilling is not among the segments the annual report discusses, but the report shows the company already owns drilling rigs and imported top-drive drilling equipment for a 2000 Hp rig in 2024. The order matters because it alone is roughly a fifth of the last four quarters' sales and of the March 2026 order book.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Contract announced 5 October 2026; top-drive drilling technology was imported in 2024 and is reported as fully absorbed.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 255.52,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The filing gives no contract tenure, start date or margin. The documents give no revenue figure for oil drilling.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹255.52 crore is about 22% of the last four quarters' sales of ₹1,183 crore. The tenure is not stated, so the band is a judgement that assumes a multi-year contract: about 7% of sales a year over three years, but about 22% if executed in one.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "the Company has been awarded a new contract for oil drilling services by Oil India Limited"
+     },
+     {
+      "doc": "R1",
+      "quote": "Absorption of Top Drive technology for Oil Drilling Rigs as per the Client requirement."
+     }
+    ],
+    "watch": "The filing does not give the contract's duration, margin or rig investment needed, so its yearly contribution to sales and profit cannot be fixed from the documents."
+   },
+   {
+    "name": "Sharp pick-up in order inflow in FY2026-27",
+    "kind": "order",
+    "what": "Besides the Oil India contract, the company said in October 2026 that it had received orders of about ₹920 crore so far in the financial year, across sectors and from public and private clients. Together that is about ₹1,175 crore in roughly six months, against about ₹530 crore of new orders in the whole of FY2025-26 and an order book of just over ₹1,200 crore at March 2026. The work is the company's existing kind of construction, so this is a change in scale, not a new business.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "Financial year beginning April 2026, as reported on 5 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 920,
+     "capex_cr": null,
+     "target": "we expect the order book to strengthen further, supporting growth in revenues, improvement in margins and profitability",
+     "market": null
+    },
+    "numbers_note": "The ₹920 crore is stated as 'in addition' to the ₹255.52 crore Oil India contract; no breakdown by project, customer or sector is given. FY2025-26 inflow of ₹5,295 million and the order book of ₹12,000 million are converted at 10 million per crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "About ₹920 crore of new orders (₹1,175 crore with Oil India) is close to the last four quarters' sales of ₹1,183 crore and nearly doubles the March 2026 order book of about ₹1,200 crore. These orders would therefore make up a large part of sales over the next two to three years.",
+    "earnings_effect": "Not quantified. Management says it bids selectively for projects with better margins and shorter execution periods, and expects a stronger order book to support revenue growth and better margins and profitability.",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "In addition, the Company had received during the current financial year so far, several orders across various sectors and locations from both public and private sectors"
+     },
+     {
+      "doc": "R1",
+      "quote": "This improvement will be an important milestone, as it is expected to enhance our bidding capabilities and improve our success rate, thereby supporting accelerated order inflows in line with our desired parameters."
+     }
+    ],
+    "watch": "The credit rating was still 'D' at the last stated review and the upgrade management expects by January 2027 has not happened, so winning and funding these orders (bank guarantees, working capital) is unproven."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-05",
+    "what": "Several orders across sectors and locations received in the financial year so far, aggregating about ₹920 crore, stated as in addition to the Oil India contract",
+    "customer": null,
+    "value_cr": 920,
+    "new_segment": false,
+    "doc": "F010",
+    "quote": "In addition, the Company had received during the current financial year so far, several orders across various sectors and locations from both public and private sectors"
+   },
+   {
+    "date": "2026-10-05",
+    "what": "Contract for oil drilling services, about ₹255.52 crore",
+    "customer": "Oil India Limited",
+    "value_cr": 255.52,
+    "new_segment": false,
+    "doc": "F010",
+    "quote": "the Company has been awarded a new contract for oil drilling services by Oil India Limited"
+   },
+   {
+    "date": "2026-01-21",
+    "what": "New EPC contract in the power sector",
+    "customer": null,
+    "value_cr": 154,
+    "new_segment": false,
+    "doc": "F003",
+    "quote": "the Company has been awarded a new EPC contract in the power sector, aggregating to approximately Rs. 154 Crores."
+   },
+   {
+    "date": "2026-02-06",
+    "what": "New contract in the power sector",
+    "customer": null,
+    "value_cr": 91.96,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "the Company has secured a new contract in the power sector, aggregating to approximately Rs. 91.96 Crores"
+   },
+   {
+    "date": null,
+    "what": "EPC chimney package for a 3x800 MW thermal power project at Nabinagar, Bihar, secured in FY2025-26 (value not stated)",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "EPC contract of Chimney Package For Nabinagar STPP Stage-II (3x800 Mw) at Bihar in Power Sector"
+   },
+   {
+    "date": null,
+    "what": "Chimney package for a 2x800 MW thermal power project at Gadarwara, Madhya Pradesh, secured in FY2025-26 (value not stated)",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "Chimney Package for Gadarwara STPP Stage-II (2x800 Mw) at Madhya Pradesh in Power Sector"
+   },
+   {
+    "date": null,
+    "what": "Piling work for an overhead transmission line in Jeddah, Saudi Arabia, secured in FY2025-26 (value not stated)",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "Piling work for Overhead Transmission Line in Jeddah, Saudi Arabia, Ground Engineering Sector."
+   }
+  ],
+  "order_book": {
+   "value_cr": 1200,
+   "as_of": "2026-03-31",
+   "doc": "R1",
+   "quote": "During the year under review, the Company bagged new orders amounting to approx H5295 mns in various vertical it operates making the order book above H12000 mns as on 31st March, 2026."
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Government-led infrastructure spending is expected to keep construction-sector revenue growing in FY2027.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The Indian construction sector is expected to witness steady growth, with revenues projected to increase by approximately 8–10% in FY 2027, driven by a healthy order book and sustained execution of infrastructure projects."
+   },
+   {
+    "condition": "Power transmission build-out driven by electricity demand and renewable integration; power and transmission is 36% of the company's order book.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "During FY 2025–26, the power transmission sector in India witnessed steady growth driven by rising electricity demand, rapid renewable energy integration, and government focus on strengthening the national grid."
+   },
+   {
+    "condition": "Input cost inflation (steel, cement, fuel) and elevated interest rates.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Inflationary pressures on key inputs such as steel, cement, and fuel, along with elevated interest rates, may impact project viability and margins."
+   },
+   {
+    "condition": "Intense competition and aggressive bidding in construction contracts.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The industry faces intense competition, often resulting in aggressive bidding practices that put pressure on margins."
+   }
+  ],
+  "summary": "Nothing here is a new business in the strict sense; what is new is a financial turnaround and a jump in order inflow. I had only the opening part of the annual report and the exchange filings to read, with no call transcripts or presentations. The company has settled or restructured 99.55% of its debt under the NARCL agreement, raised equity and warrants at ₹289 a share, and expects a credit-rating upgrade by January 2027 that management says will improve its ability to bid. Orders in FY2026-27 to early October were about ₹920 crore plus a ₹255.52 crore oil drilling contract from Oil India, against about ₹530 crore of orders in all of FY2025-26, an order book of about ₹1,200 crore at March 2026 and trailing sales of ₹1,183 crore. If executed, these orders would make up a large part of sales over the next two to three years; the oil drilling contract alone is about 22% of a year's sales, over a tenure the filing does not give. On earnings, consolidated EBITDA rose to ₹90.3 crore from ₹75.7 crore and profit after tax to ₹40.4 crore from ₹12.1 crore in FY2025-26 on slightly lower revenue, and management says it is choosing better-margin, shorter projects, but gives no margin for the new orders. Still unproven are the rating upgrade (the rating was still 'D' at the last stated review), the funding and execution of a much larger order book, and governance: the secretarial auditor reports that several directors remain disqualified under Section 164 of the Companies Act.",
+  "nothing_new_because": null
+ }
+}

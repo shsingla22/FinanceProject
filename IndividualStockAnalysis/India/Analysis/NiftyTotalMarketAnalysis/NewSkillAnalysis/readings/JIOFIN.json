@@ -1,0 +1,1060 @@
+{
+ "symbol": "JIOFIN",
+ "stamp": "a63ca8ab1644730f672b202c24b0e826",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:38:25",
+ "usage": {
+  "input": 99932,
+  "output": 19423,
+  "seconds": 169
+ },
+ "cost_usd": 1.576376,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5623.0,
+   "sales_prev_ttm_cr": 2524.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1699.0,
+   "sales_growth_latest_quarter": 0.7319062181447502,
+   "opm_pct": 63.0,
+   "industry": "Investment Company",
+   "broad_industry": "Finance",
+   "market_value_rank": 62
+  },
+  "left_out": [
+   "6 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106824809",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106706600",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106598085",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106503286",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-22",
+    "title": "Investor presentation",
+    "doc_id": "106824809",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-15",
+    "title": "Investor presentation",
+    "doc_id": "106819299",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Acquisition — Investment in Reliance International Leasing IFSC Private Limited by Jio Leasing Services Limited",
+    "doc_id": "106443801",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Press Release — Please find attached a media release by the Company, titled JioFinance app gets a new feature to track and analyse finances seamlessly in one place.",
+    "doc_id": "106447099",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — This is further to our disclosure dated November 11, 2025. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - Non-Deal Roadshow with Investec on November 17, 2025",
+    "doc_id": "106448593",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Acquisition — Investment in Jio BlackRock Investment Advisers Private Limited, Joint Venture between the Company and BlackRock",
+    "doc_id": "106465273",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Acquisition — Investment in Jio BlackRock Asset Management Private Limited, Joint Venture between the Company and BlackRock",
+    "doc_id": "106465287",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106470653",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Acquisition — Investment in Jio Leasing Services Limited, wholly owned subsidiary of the Company",
+    "doc_id": "106475416",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Acquisition — Investment in Reliance International Leasing IFSC Private Limited by Jio Leasing Services Limited",
+    "doc_id": "106484307",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Outcome of Board Meeting — Unaudited Financial Results for the quarter and nine months ended December 31, 2025",
+    "doc_id": "106498230",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Press Release — Media Release - Consolidated and Standalone Unaudited Financial Results for the quarter and nine months ended December 31, 2025",
+    "doc_id": "106498248",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Incorporation — Incorporation of a wholly owned subsidiary of the Company named Jio Alternative Investment Manager Limited.\"",
+    "doc_id": "106507103",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — Please find attached a media release by the Company, titled JioFinance app introduces platform for fixed deposits offered by a diverse set of banks and NBFCs.",
+    "doc_id": "106529532",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106537871",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Incorporation — Initial subscription in Jio Alternative Investment Manager Limited",
+    "doc_id": "106538393",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Updates — This is further to the disclosure dated February 20, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors Meeting - Kotak Securities Limited's Chasing Growth 2026 on February 25, 2026",
+    "doc_id": "106544667",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Acquisition — Investment in Jio Credit Limited, wholly owned subsidiary of the Company",
+    "doc_id": "106545730",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Press Release — Please find attached a media release by the Company, titled JioFinance unveils intelligent digital marketplace for Bharat; invites users to shape the future of finance.",
+    "doc_id": "106546623",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Acquisition — Investment in Allianz Jio Reinsurance Limited, joint venture of the Company",
+    "doc_id": "106550574",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Grant of Certificate of Registration by IRDAI to Allianz Jio Reinsurance Limited to commence business as Reinsurance Company.",
+    "doc_id": "106557015",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Updates — Press note by the Company, titled Jio Payments Bank introduces UPI-based cash withdrawal services.",
+    "doc_id": "106559238",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Acquisition — Investment in Reliance International Leasing IFSC Private Limited by Jio Leasing Services Limited",
+    "doc_id": "106568643",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting",
+    "doc_id": "106592915",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Press Release — Media Release - Consolidated and Standalone Financial Results for the quarter and year ended March 31, 2026",
+    "doc_id": "106592951",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106592977",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — Adoption of \"Jio Financial Services Limited - Employee Stock Option Plan 2026\"",
+    "doc_id": "106592982",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106594121",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "General Updates — Joint Venture with Allianz Europe B.V. for general insurance business in India",
+    "doc_id": "106597147",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Press Release — a press release dated April 22, 2026, titled \"Joint Venture with Allianz Europe B.V. for general insurance business in India\".",
+    "doc_id": "106597157",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Acquisition — Investment in Jio Finance Platform and Service Limited, wholly owned subsidiary of the Company",
+    "doc_id": "106611685",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Acquisition — Incorporation of a joint venture company named Jio Allianz General Insurance Limited",
+    "doc_id": "106620453",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Acquisition — Initial subscription in Jio Allianz General Insurance Limited",
+    "doc_id": "106630070",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Updates — This is further to the disclosure dated May 12, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors Meeting - Motilal Oswal s Singapore Corporate Day, 2026",
+    "doc_id": "106630153",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — This is further to the disclosure dated May 13, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors Meeting",
+    "doc_id": "106634274",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — This is further to the disclosure dated June 2, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors Meeting",
+    "doc_id": "106656238",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Updates — This is further to the disclosure dated June 3, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors Meeting",
+    "doc_id": "106658283",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Updates — This is further to the disclosure dated June 4, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors Meeting",
+    "doc_id": "106659630",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Updates — This is further to the disclosure dated June 8, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors Meeting",
+    "doc_id": "106661844",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "Updates — This is further to the disclosure dated June 8, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors Meeting",
+    "doc_id": "106662652",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — Contact details of Key Managerial Personnel of the Company authorized under Regulation 30(5) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106672961",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting",
+    "doc_id": "106700406",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — The Third Annual General Meeting (Post Listing) of the members of the Company will be held on Wednesday, August 26, 2026 at 2:00 P.M. (IST) through Video Conferencing / Other Audio Visual Means",
+    "doc_id": "106718876",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Updates — 'Business Responsibility and Sustainability Report of the Company for the financial year 2025-26'.",
+    "doc_id": "106721735",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — Investment of up to Rs. 18,268.22 crore by NB Holdings Corporation, wholly owned subsidiary of Bank of America Corporation in Jio Credit Limited, wholly owned subsidiary of the Company",
+    "doc_id": "106740311",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — Investment of up to Rs. 18,268.22 crore by NB Holdings Corporation, wholly owned subsidiary of Bank of America Corporation in Jio Credit Limited, wholly owned subsidiary of the Company",
+    "doc_id": "106740333",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Updates — 'Presentation on Item Nos. 6 and 7 of the notice of 3rd Annual General Meeting (Post Listing) of the Company'.",
+    "doc_id": "106744672",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — This is further to the disclosure dated August 12, 2026 made by the Company. We wish to inform that the Company executives participated in the Institutional Investors Meeting.",
+    "doc_id": "106747294",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — Presentation made to the members during the Third Annual General Meeting (Post Listing) of the Company",
+    "doc_id": "106757759",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106757972",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Updates — This is further to the disclosure dated August 26, 2026 made by the Company. We wish to inform that the Company executives participated in the Institutional Investors' Meeting - Ashwamedh Elara India Dialogue 2026",
+    "doc_id": "106764326",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Updates — This is further to the disclosure dated September 16, 2026 made by the Company. We wish to inform that the Company executives participated in the Institutional Investors' Meeting - J. P. Morgan India Conference 2026",
+    "doc_id": "106786283",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Updates — Update on Institutional Investors Meeting",
+    "doc_id": "106792004",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Acquisition — Investment in Jio Allianz General Insurance Limited, joint venture between the Company and Allianz Europe B.V.",
+    "doc_id": "106803183",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting",
+    "doc_id": "106819054",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Updates — This is further to the disclosure dated November 12, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors Meeting - Avendus Spark INDX: Annual Investor Conference at Mumbai",
+    "doc_id": "106863821",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Acquisition — Investment in Jio BlackRock Asset Management Private Limited, Joint Venture between the Company and BlackRock",
+    "doc_id": "106865195",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — Change in the Corporate Office address of KFin Technologies Limited, Registrar and Transfer Agent (RTA) of the Company with effect from December 1, 2026",
+    "doc_id": "106874777",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Jio Financial Services is a Core Investment Company that owns and funds a set of financial businesses: lending (Jio Credit), payments (Jio Payments Bank and Jio Payment Solutions), insurance broking, the JioFinance app, and 50:50 joint ventures with BlackRock (asset management, wealth, broking) and Allianz (reinsurance, general insurance). In the September 2026 quarter consolidated total income was Rs. 1,699 crore, of which interest income was Rs. 1,258 crore (about 74%, from lending and treasury), fees and commission Rs. 277 crore (about 16%, from payments and insurance broking) and fair-value gains on treasury investments Rs. 165 crore (about 10%). It also holds Reliance Industries shares through two investment subsidiaries, which paid Rs. 509 crore of dividends in the June 2026 quarter. The joint ventures are not in sales; they appear only as a share of profit or loss (a Rs. 44 crore loss in the quarter).",
+  "new": [
+   {
+    "name": "Jio Credit (secured lending NBFC)",
+    "kind": "business_line",
+    "what": "Jio Credit lends against homes and property (44.5% of the book), to corporates and SMEs (44.2%) and against securities (11.3%). Its loan assets reached Rs. 37,320 crore at September 2026, up 154% in a year and 149 times the FY24 level by March 2026, funded by a little over Rs. 42,000 crore of borrowings at about 7.08%. It is now the main engine of group income and profit.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Built out since FY24; AUM at March 2026 was 149x the FY24 level and 2.4x FY25.",
+    "numbers": {
+     "revenue_cr": 900,
+     "revenue_period": "Q2 FY27 (interest income of Jio Credit)",
+     "share_of_sales_pct": 53,
+     "growth_pct": 154,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Share of sales is my arithmetic: Rs. 900 crore of Jio Credit interest income against Rs. 1,699 crore consolidated total income; the documents do not state a share. Growth of 154% is AUM growth year on year; interest income was described as three-fold. FY26 interest income was Rs. 1,469 crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Jio Credit's interest income of Rs. 900 crore is already about 53% of the quarter's Rs. 1,699 crore consolidated income, and quarterly disbursements hit a record Rs. 13,135 crore. A further roughly Rs. 18,000 crore of equity from Bank of America is planned.",
+    "earnings_effect": "Profitable and growing: Q2 FY27 net interest income was Rs. 302 crore (+116%), pre-provision profit Rs. 201 crore (+151%) and profit after tax Rs. 120 crore (+140%), against consolidated profit after tax of Rs. 340 crore. Group finance costs rose to Rs. 578 crore and provisions to Rs. 41 crore as the book grew; capital adequacy fell from 25.91% in March 2026 to 18.50%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During the quarter, gross disbursements reached a new all time high of Rs. 13,135 crore, representing a 98% year-on-year increase, and up from Rs. 11,252 crore in Q1 FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "This performance was driven by a three-fold growth in interest income to Rs. 900 crore, reflecting the expansion in our assets under management."
+     },
+     {
+      "doc": "T1",
+      "quote": "Profit after tax was up 140% year-on-year and 24% sequentially to Rs. 120 crore for the quarter."
+     }
+    ],
+    "watch": "The book is very young and has grown 154% in a year, so its credit quality is untested, and the documents give no bad-loan figures."
+   },
+   {
+    "name": "Bank of America to take 49.9% of Jio Credit",
+    "kind": "partnership",
+    "what": "In August 2026 the company signed agreements for a Bank of America subsidiary to invest up to Rs. 18,268.22 crore in Jio Credit for a 49.9% stake. A first tranche of about Rs. 9,500 crore is expected once approvals come. That compares with Jio Credit's present equity of Rs. 7,379 crore, so it multiplies the lender's capacity to grow.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Agreements executed on August 12, 2026; subject to regulatory and statutory approvals.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 18268.22,
+     "capex_cr": null,
+     "target": "Expected to bring around Rs. 18,000 crore in growth capital; first tranche of around Rs. 9,500 crore.",
+     "market": null
+    },
+    "numbers_note": "The Rs. 18,268.22 crore is equity capital coming into the subsidiary, not revenue or an order.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The deal brings capital, not sales. The documents do not say how much lending it will support or how Jio Credit will be accounted for once the company owns only 50.1%.",
+    "earnings_effect": "Not stated. The company would keep only about half of Jio Credit's profit after the deal; the documents say only that the capital will strengthen the balance sheet for expansion.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In our lending vertical, we struck a landmark partnership during the quarter with Bank of America agreeing to acquire a 49.9% stake in Jio Credit."
+     },
+     {
+      "doc": "T1",
+      "quote": "The transaction, which is subject to regulatory approvals, is expected to bring around Rs. 18,000 crore in growth capital."
+     },
+     {
+      "doc": "F043",
+      "quote": "for investment of up to ₹18,268.22 crore by NB Holdings, USA in JCL and the said agreements have been executed today at 8.15 p.m (IST)."
+     }
+    ],
+    "watch": "Approvals have not been received and no money has come in; the effect on shareholders' share of lending profit is not explained."
+   },
+   {
+    "name": "JioBlackRock Asset Management (mutual funds, SIF, GIFT City fund)",
+    "kind": "business_line",
+    "what": "A 50:50 joint venture with BlackRock that launched mutual funds in June 2025 and reached Rs. 22,746 crore of assets by September 2026, with a liquid fund averaging over Rs. 10,000 crore. It has added a Specialized Investment Fund (about Rs. 480 crore in three months), regular plans through over 15,000 distributors, and approval for a global equity fund from GIFT City. Asset management is a business the company was not in before.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Launched in June 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 57,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Growth of 57% is closing AUM year on year (24% sequentially). No revenue figure is given. The company put in Rs. 136 crore in December 2025 and Rs. 123 crore in November 2026 as its share of rights issues.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "As a 50:50 joint venture its income is not in consolidated sales; it shows only in share of associates and joint ventures. The documents give assets of Rs. 22,746 crore but no fee income.",
+    "earnings_effect": "Loss-making investment phase: the BlackRock and Allianz ventures together contributed to a Rs. 44 crore loss in share of associates and joint ventures in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In asset management, JioBlackRock AMC saw its Closing AUM reach Rs. 22,746 crore, growing 57% year-on-year and 24% sequentially."
+     },
+     {
+      "doc": "T1",
+      "quote": "In Specialized Investment Funds, or SIFs, our maiden fund reached an AUM of approximately Rs. 480 crore within just three months of launch, positioning JioBlackRock among the top 10 players in the SIF category with a single fund."
+     },
+     {
+      "doc": "T1",
+      "quote": "As our joint ventures with BlackRock for asset management, wealth management and broking are at a nascent stage, they require necessary gestation expenses to scale operations and expand their market reach."
+     }
+    ],
+    "watch": "Much of the money is in low-fee liquid funds, no revenue or profit is disclosed, and the venture keeps needing fresh capital."
+   },
+   {
+    "name": "JioBlackRock Broking and wealth management",
+    "kind": "business_line",
+    "what": "Two more BlackRock joint ventures: an investment-advisory (wealth) business launched in February 2026 and a stock-broking platform that went live in the September 2026 quarter with zero brokerage as an introductory offer. Both are new businesses for the company and are at the very start.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Wealth management launched February 2026; broking went live in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No customer, asset or revenue figures are given. The company invested Rs. 93.50 crore in the investment-advisory venture in December 2025.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, customers or targets, and as joint ventures their income is not in consolidated sales.",
+    "earnings_effect": "Gestation losses, taken through share of associates and joint ventures; the zero-brokerage offer means little broking revenue at the start.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "JioBlackRock Broking went live with its self-directed investing platform, featuring an introductory zero-brokerage structure across stocks, ETFs, and IPOs."
+     },
+     {
+      "doc": "T2",
+      "quote": "Looking ahead, our Wealth Management vertical is moving fast, and we are now well-positioned for the beta launch of our Securities Broking platform in Q2 FY27."
+     }
+    ],
+    "watch": "Nothing yet shows that customers are coming or that the business can earn money once zero brokerage ends."
+   },
+   {
+    "name": "Allianz Jio Reinsurance",
+    "kind": "business_line",
+    "what": "A joint venture with Allianz that received its reinsurance licence in March 2026 and began operations that month. It wrote Rs. 266 crore of gross premium in its first full quarter and Rs. 244 crore in the second, Rs. 510 crore in six months. It is the company's first step into underwriting insurance risk.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Regulatory approval and start of operations in March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Gross written premium of Rs. 510 crore in H1 FY27 is the joint venture's premium, not the company's revenue. The company's aggregate investment was Rs. 150 crore as of March 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The premium of Rs. 510 crore in six months belongs to a joint venture and does not enter consolidated sales. No profit or target is given.",
+    "earnings_effect": "Incubation stage; results flow through share of associates and joint ventures, which was a loss. Underwriting profitability is not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our reinsurance business, Allianz Jio Reinsurance Limited underwrote Rs. 244 crore in Gross Written Premium."
+     },
+     {
+      "doc": "T1",
+      "quote": "This sequential moderation was driven by primary insurers recalibrating their exposure on account of crop insurance to align with current seasonal and environmental factors."
+     },
+     {
+      "doc": "T3",
+      "quote": "On our Joint Ventures with Allianz, we received regulatory approval for our Reinsurance joint venture in March 2026."
+     }
+    ],
+    "watch": "Premium fell in the second quarter and no claims or profit figures have been disclosed."
+   },
+   {
+    "name": "Jio Allianz General Insurance (general and health insurance)",
+    "kind": "business_line",
+    "what": "A 50:50 joint venture with Allianz for general and health insurance, agreed in April 2026 and incorporated in May 2026. The company subscribed Rs. 320.05 crore in September 2026, and the venture is awaiting the regulator's approval to start. A life insurance venture with Allianz is still only under a non-binding agreement.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Joint venture agreement April 22, 2026; incorporated May 12, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 375,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Rs. 375 crore is the company's aggregate equity investment as stated in the September 2026 filing; the two disclosed subscriptions (Rs. 4.95 crore and Rs. 320.05 crore) add to Rs. 325 crore, and the filing does not explain the difference.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The venture has not started selling and the documents give no premium target; as a joint venture it would not enter consolidated sales.",
+    "earnings_effect": "Investment phase with start-up costs that add to the loss in share of associates and joint ventures.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In general and health insurance, Jio Allianz General Insurance Limited is in advanced stages for securing regulatory approvals to commence operations."
+     },
+     {
+      "doc": "F052",
+      "quote": "The aggregate investment by the Company in JV till date is Rs. 375 crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "We continue to be strongly engaged with Allianz under the non-binding agreement to strategise the launch of our life insurance JV."
+     }
+    ],
+    "watch": "The licence to operate has not yet been received, and the life insurance venture has no binding agreement."
+   },
+   {
+    "name": "JioFinance app as an AI marketplace (JioFinance+, JioFinance360)",
+    "kind": "product",
+    "what": "The app was relaunched in 2026 as an AI-driven marketplace selling the group's own and third-party products: 71 credit card variants, personal loans from 11 lenders, fixed deposits from 7 partners, 94 insurance plans, digital gold and silver. In the September 2026 quarter it added JioFinance+, a membership that shares platform commission with customers, and JioFinance360, a free financial health report. It has 3.2 crore unique users and about 36,000 product purchases a day.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "New app unveiled February 2026; JioFinance+ and JioFinance360 introduced in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 300,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Rs. 300 crore is the equity the company put into the app subsidiary in May 2026 (Rs. 335 crore in total), not capital expenditure as such. No revenue is disclosed for the app.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give users (3.2 crore) and purchases (about 36,000 a day) but no commission income or target to size it by.",
+    "earnings_effect": "Incubation stage. JioFinance+ gives part of the platform's commission back to customers and is free for the first 365 days, so near-term earnings from it are held back.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Earlier this year, we launched a major update to the JioFinance app, transforming it into a neural agentic marketplace powered by 50 AI agents and 10 machine learning models."
+     },
+     {
+      "doc": "T1",
+      "quote": "During the quarter, we saw approximately 36,000 own and third-party products purchased daily across our digital platforms."
+     }
+    ],
+    "watch": "Average monthly active users fell to about 80 lakh from 9.3 million in the March 2026 quarter, and no revenue from the marketplace has been shown."
+   },
+   {
+    "name": "Jio Payment Solutions (merchant payments, cross-border collections)",
+    "kind": "business_line",
+    "what": "A payment gateway and aggregator for merchants. Its payment value grew 2.5 times in FY26 to over Rs. 52,200 crore, and it obtained a cross-border licence and launched collections in over 100 currencies for exporters. In the September 2026 quarter it deliberately dropped low-margin volume: payment value fell to Rs. 14,682 crore from Rs. 19,208 crore the quarter before, while net margin rose to 14 basis points.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Older business that scaled in FY26; cross-border licence received in Q4 FY26.",
+    "numbers": {
+     "revenue_cr": 130,
+     "revenue_period": "Q2 FY27 (gross fee and commission income)",
+     "share_of_sales_pct": 7.7,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Share of sales is my arithmetic (Rs. 130 crore against Rs. 1,699 crore). Gross fee income was Rs. 176 crore in Q1 FY27, so it fell in the latest quarter; net fee income was Rs. 21 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Gross fees of Rs. 130 crore are about 7.7% of the quarter's Rs. 1,699 crore income, but they fell from Rs. 176 crore a quarter earlier while lending income keeps growing faster.",
+    "earnings_effect": "Thin margins: net fee income was only Rs. 21 crore on Rs. 130 crore of gross fees, but net margin rose from 9 to 14 basis points in a year and the business reached an operational turnaround in Q1 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Correspondingly, Gross Fee and Commission Income reached Rs. 130 crore, while Net Fee and Commission Income grew 74% year-on-year to Rs. 21 crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "Consequently, we chose to let go of certain high-volume, low-margin engagements, as our focus remains firmly on profitable growth rather than volume expansion alone."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our net processing margin increased to 14 basis points in Q2 FY27, up from 9 basis points in Q2 FY26 and 12 basis points in Q1 FY27."
+     }
+    ],
+    "watch": "Volume and gross fees fell in the latest quarter, and it is not yet shown that higher-margin SME and exporter business can replace what was let go."
+   },
+   {
+    "name": "Jio Payments Bank: toll processing and new fee services",
+    "kind": "business_line",
+    "what": "The payments bank became a wholly owned subsidiary in June 2025 and has since added highway toll processing (20 toll plazas and 2 barrier-free plazas), a correspondent network of over 633,000 points, and approvals for a 3-in-1 savings account and to act as banker to public issues. It has 40 lakh customers and Rs. 643 crore of deposits.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Wholly owned from June 2025; empanelled for toll processing in FY26.",
+    "numbers": {
+     "revenue_cr": 94,
+     "revenue_period": "Q2 FY27 (total income of the payments bank)",
+     "share_of_sales_pct": 5.5,
+     "growth_pct": 213,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Share of sales is my arithmetic (Rs. 94 crore against Rs. 1,699 crore). Total income was Rs. 61 crore in Q3 FY26, Rs. 87 crore in Q4 FY26 and Rs. 83 crore in Q1 FY27, so growth has slowed quarter to quarter.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Income of Rs. 94 crore is about 5.5% of the quarter's Rs. 1,699 crore, but it has been roughly flat for three quarters (Rs. 87, 83, 94 crore) while group income grows about 14% a quarter.",
+    "earnings_effect": "Its losses came into the consolidated accounts when it was fully consolidated in 2025; management says it achieved an operational turnaround in Q1 FY27. No profit figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Consequently, our Total Income for the quarter grew 213% year-on-year to Rs. 94 crore."
+     },
+     {
+      "doc": "T2",
+      "quote": "Through sharp focus on revenue growth through diversified service lines and cost optimisation, I am happy to report that Jio Payments Bank achieved an operational turnaround in Q1 FY27."
+     },
+     {
+      "doc": "T4",
+      "quote": "Notably, we have secured 4 out of the 8 MLFF mandates that have been awarded this far, positioning us at the forefront of this emerging digital infrastructure."
+     }
+    ],
+    "watch": "Deposits are tiny at Rs. 643 crore and no profit figure has been disclosed for the bank."
+   },
+   {
+    "name": "Jio Insurance Broking: digital agent and direct channels",
+    "kind": "customer_class",
+    "what": "The existing insurance broking business has added a digital agent (POSP) channel and direct-to-customer online journeys, shifting its mix toward retail policies. Premium facilitated was Rs. 346 crore in the September 2026 quarter and fee income Rs. 54 crore.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Digital POSP channel completed its first year in FY26.",
+    "numbers": {
+     "revenue_cr": 54,
+     "revenue_period": "Q2 FY27 (total fee and commission income)",
+     "share_of_sales_pct": 3.2,
+     "growth_pct": 46,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Share of sales is my arithmetic (Rs. 54 crore against Rs. 1,699 crore). Fee income was Rs. 61 crore in Q1 FY27.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Fee income of Rs. 54 crore is about 3.2% of the quarter's Rs. 1,699 crore and grew 46% in a year, slower than the group's income.",
+    "earnings_effect": "Not stated beyond a favourable shift to retail policies lifting fee income faster than premium.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Total Fee and Commission Income grew 46% year-over-year to Rs. 54 crore."
+     },
+     {
+      "doc": "T3",
+      "quote": "Business volume through the D2C channel grew 11 times year-on-year, supported by optimized digital journeys and higher conversion rates."
+     }
+    ],
+    "watch": "The insurance regulator's draft distribution rules could change commissions, and management says it will recalibrate once they are final."
+   },
+   {
+    "name": "Jio Alternative Investment Manager (alternative investment fund)",
+    "kind": "business_line",
+    "what": "A wholly owned subsidiary incorporated in January 2026 to manage an alternative investment fund the company plans to set up, subject to regulatory approval. The company has put in Rs. 1 crore; nothing further is reported.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Incorporated January 23, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Rs. 1 crore is the initial equity subscription.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no fund size, fee or target.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F011",
+      "quote": "to act as an investment manager to the Alternative Investment Fund to be set up by the Company subject to regulatory approvals"
+     },
+     {
+      "doc": "F014",
+      "quote": "invested Rs. 1 crore towards the initial subscription of 10,00,000 equity shares of face value of Rs. 10 each, in Jio Alternative Investment Manager Limited."
+     }
+    ],
+    "watch": "No fund has been set up and the calls do not mention it."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Mandates to process tolls at barrier-free (Multi-Lane Free Flow) highway toll plazas, alongside conventional toll plazas, won by Jio Payments Bank as an acquirer bank; no value is stated.",
+    "customer": "National Highways Authority of India / Indian Highway Management Company Limited",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "Notably, we have secured 4 out of the 8 MLFF mandates that have been awarded this far, positioning us at the forefront of this emerging digital infrastructure."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-12",
+    "kind": "partnership",
+    "with": "Bank of America (through NB Holdings Corporation)",
+    "what": "Agreements for Bank of America to invest up to Rs. 18,268.22 crore in Jio Credit for a 49.9% stake, subject to approvals.",
+    "opens": "A much larger capital base for the lending business and a global banking partner.",
+    "value_cr": 18268.22,
+    "doc": "F043",
+    "quote": "for investment of up to ₹18,268.22 crore by NB Holdings, USA in JCL and the said agreements have been executed today at 8.15 p.m (IST)."
+   },
+   {
+    "date": "2026-04-22",
+    "kind": "joint_venture",
+    "with": "Allianz Europe B.V.",
+    "what": "50:50 joint venture for general and health insurance, later incorporated as Jio Allianz General Insurance Limited.",
+    "opens": "Entry into underwriting general and health insurance in India.",
+    "value_cr": null,
+    "doc": "F027",
+    "quote": "The Board of Directors of the Company at its meeting held today, have approved the formation of a 50:50 domestic general insurance joint venture company with Allianz"
+   },
+   {
+    "date": "2026-09-30",
+    "kind": "joint_venture",
+    "with": "Allianz Europe B.V.",
+    "what": "The company and Allianz each subscribed Rs. 320.05 crore of equity in Jio Allianz General Insurance.",
+    "opens": "Capital for the general insurance venture ahead of its licence.",
+    "value_cr": 320.05,
+    "doc": "F052",
+    "quote": "The aggregate investment by the Company in JV till date is Rs. 375 crore."
+   },
+   {
+    "date": "2026-03-12",
+    "kind": "joint_venture",
+    "with": "Allianz Europe B.V.",
+    "what": "Allianz Jio Reinsurance received its registration and began operations in March 2026.",
+    "opens": "Entry into reinsurance underwriting.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "On our Joint Ventures with Allianz, we received regulatory approval for our Reinsurance joint venture in March 2026."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Allianz",
+    "what": "Non-binding agreement toward a life insurance joint venture.",
+    "opens": "A possible entry into life insurance; nothing binding yet.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We continue to be strongly engaged with Allianz under the non-binding agreement to strategise the launch of our life insurance JV."
+   },
+   {
+    "date": "2026-11-18",
+    "kind": "joint_venture",
+    "with": "BlackRock",
+    "what": "The company and BlackRock each subscribed Rs. 123 crore of new equity in Jio BlackRock Asset Management.",
+    "opens": "More capital to scale the mutual fund business.",
+    "value_cr": 123,
+    "doc": "F055",
+    "quote": "aggregating Rs. 123 crore, on a rights issue basis"
+   },
+   {
+    "date": "2026-03-25",
+    "kind": "joint_venture",
+    "with": "Reliance Strategic Business Ventures Limited (a Reliance Industries subsidiary)",
+    "what": "Jio Leasing Services subscribed Rs. 63.94 crore of preference shares in the 50:50 leasing joint venture Reliance International Leasing IFSC, after Rs. 45 crore and Rs. 46 crore in late 2025.",
+    "opens": "Funding for a leasing venture in the international financial services centre.",
+    "value_cr": 63.94,
+    "doc": "F021",
+    "quote": "The investment is made to fund the business operations of RILIPL."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The insurance regulator has published draft rules on insurance distribution; management expects consolidation that favours large, well-capitalised brokers, but will reset its strategy once the rules are final.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "We view this as a significant regulatory shift that will reshape the industry landscape and may lead to consolidation."
+   },
+   {
+    "condition": "Primary insurers cut back their crop insurance exposure, which lowered the reinsurance venture's premium in the September 2026 quarter.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "This sequential moderation was driven by primary insurers recalibrating their exposure on account of crop insurance to align with current seasonal and environmental factors."
+   },
+   {
+    "condition": "Volatile bond yields tied to geopolitical tension cut mark-to-market gains on the company's large treasury portfolio in March 2026; fair-value gains remain a swing item (Rs. 165 crore in Q2 FY27 against Rs. 210 crore in Q1).",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Third, we witnessed a steep increase in treasury yields in late March 2026 driven by geopolitical tensions."
+   },
+   {
+    "condition": "AI and automation in financial services, which management says lets it grow volumes without costs rising in step.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "This allows us to continuously optimize unit economics, improve process turnaround times, and scale our operating volume without a linear increase in cost structure."
+   }
+  ],
+  "summary": "Almost everything that produces operating income here is new. The lending arm, Jio Credit, has grown its loan book to Rs. 37,320 crore, earns Rs. 900 crore of interest a quarter (about 53% of consolidated income of Rs. 1,699 crore) and made Rs. 120 crore of profit after tax in the September 2026 quarter. Bank of America has agreed to put in up to Rs. 18,268 crore for 49.9% of it, which would greatly expand lending capacity but is awaiting approvals and would leave the company with about half of that profit. The payments businesses are newly visible in fees (Rs. 130 crore gross at Payment Solutions and Rs. 94 crore income at the Payments Bank in the quarter), with thin margins, and Payment Solutions' volume fell as it dropped low-margin merchants. The BlackRock ventures (mutual funds with Rs. 22,746 crore of assets, wealth, broking) and the Allianz ventures (reinsurance with Rs. 510 crore of premium in six months, general insurance awaiting a licence) are genuinely new but are joint ventures: they add nothing to sales and currently subtract from profit (a Rs. 44 crore loss in the quarter). Part of the jump in reported sales is accounting, not growth: Reliance Services and Holdings has been consolidated line by line since April 2026, which adds to income without changing profit after tax, and treasury income and Reliance dividends remain large and uneven. Still unproven are the credit quality of a very young loan book, the profitability of the joint ventures, whether the JioFinance app's 3.2 crore users turn into revenue (monthly active users fell to about 80 lakh), and completion of the Bank of America deal.",
+  "nothing_new_because": null
+ }
+}

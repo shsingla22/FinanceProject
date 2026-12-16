@@ -1,0 +1,1110 @@
+{
+ "symbol": "ADANIGREEN",
+ "stamp": "1c4846866f8bfe17c8f593df862ed40e",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:31:19",
+ "usage": {
+  "input": 99046,
+  "output": 14850,
+  "seconds": 132
+ },
+ "cost_usd": 1.386368,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 14809.0,
+   "sales_prev_ttm_cr": 12221.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4258.0,
+   "sales_growth_latest_quarter": 0.41555851063829796,
+   "opm_pct": 89.0,
+   "industry": "Power Generation",
+   "broad_industry": "Power",
+   "market_value_rank": 43
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106828233",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106711832",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106603018",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-04-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106603007",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-01-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106512635",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "News Verification — The Exchange has sought clarification from Adani Green Energy Limited with respect to recent news item captioned Adani plans India's biggest battery storage in Gujarat. The response from the Company is awaited.",
+    "doc_id": "106439353",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "News Verification — The Exchange has sought clarification from Adani Green Energy Limited with respect to recent news item captioned Adani plans India's biggest battery storage in Gujarat. The response from the Company is attached.",
+    "doc_id": "106443133",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — Receipt of Letter of Award",
+    "doc_id": "106443379",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Media Release'.",
+    "doc_id": "106443502",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "General Updates — Investor Presentation",
+    "doc_id": "106447201",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "General Updates — Incorporation of step-down subsidiary companies",
+    "doc_id": "106452033",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Updates — 'Operationalization of Projects'.",
+    "doc_id": "106457800",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Updates — 'Intimation of Incorporation of step-down subsidiary companies'.",
+    "doc_id": "106459433",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106462137",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106462153",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — 'Media Release: Adani Green Energy deepens nature-positive leadership with a global biodiversity disclosure framework'.",
+    "doc_id": "106462809",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Updates — ESG Rating by NSE Sustainability Ratings & Analytics Limited",
+    "doc_id": "106464345",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "General Updates — Compliance Certificate of RG I entities",
+    "doc_id": "106477378",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "General Updates — Compliance Certificate of RG II entities",
+    "doc_id": "106477381",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — Incorporation of step-down subsidiary company",
+    "doc_id": "106479075",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'Operationalization of Projects'.",
+    "doc_id": "106483377",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — incorporation of step-down subsidiary company",
+    "doc_id": "106483647",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — Incorporation of step-down subsidiary company",
+    "doc_id": "106485954",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — 'details of Investor Calls'.",
+    "doc_id": "106487650",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "General Updates — Incorporation of step-down subsidiary companies",
+    "doc_id": "106489331",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "General Updates — Incorporation of step-down subsidiary company",
+    "doc_id": "106489879",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Agreements — execution of Power Consumption Agreement and Investment Agreement by subsidiary of the Company",
+    "doc_id": "106490749",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — Provisional operational update: 9M FY26",
+    "doc_id": "106494290",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "News Verification — The Exchange has sought clarification from Adani Green Energy Limited with respect to recent news item captioned SEC seeks fresh pathway to advance in stalled Adani fraud case. The response from the Company is awaited.",
+    "doc_id": "106505968",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Board meeting held on January 23, 2026.",
+    "doc_id": "106506093",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Adani Green Energy Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106506099",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — Presentation on Operational & Financial Highlights for nine months ended December 31, 2025",
+    "doc_id": "106506112",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'Clarification on news item'.",
+    "doc_id": "106507055",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "News Verification — The Exchange has sought clarification from Adani Green Energy Limited with respect to recent news item captioned SEC seeks fresh pathway to advance in stalled Adani fraud case. The response from the Company is attached.",
+    "doc_id": "106507056",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Updates — 'Update'.",
+    "doc_id": "106507402",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-01-25",
+    "title": "Updates — 'Operationalization of Project'.",
+    "doc_id": "106507479",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "News Verification — The Exchange has sought clarification from Adani Green Energy Limited with respect to recent news item captioned Adani Green targets 7 GWh BESS in Gujarat & up to &#8377;40,000 crore capex in FY27. The response from the Company is awaited.",
+    "doc_id": "106507980",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — 'Clarification on news item'.",
+    "doc_id": "106508123",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "News Verification — The Exchange has sought clarification from Adani Green Energy Limited with respect to recent news item captioned Adani Green targets 7 GWh BESS in Gujarat & up to &#8377;40,000 crore capex in FY27. The response from the Company is attached.",
+    "doc_id": "106508129",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Adani Companies Secure Landmark Japanese Credit Ratings JCR Ratings\".",
+    "doc_id": "106512402",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106513209",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — incorporation of step-down subsidiary company",
+    "doc_id": "106513706",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Updates — 'Further Update on USA Matter'.",
+    "doc_id": "106514187",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Updates — 'Further update on USA matter'.",
+    "doc_id": "106514274",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "News Verification — The Exchange has sought clarification from Adani Green Energy Limited with respect to recent news item captioned Three Adani group companies plan to raise $2 billion from Japanese markets. The response from the Company is awaited.",
+    "doc_id": "106515139",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "News Verification — The Exchange has sought clarification from Adani Green Energy Limited with respect to recent news item captioned Three Adani group companies plan to raise $2 billion from Japanese markets. The response from the Company is attached.",
+    "doc_id": "106515760",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "General Updates — incorporation of step-down subsidiary company",
+    "doc_id": "106538321",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — Incorporation of wholly-owned subsidiary company",
+    "doc_id": "106544647",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "General Updates — Operationalization of Project",
+    "doc_id": "106547358",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Updates — 'Operationalization of Projects'.",
+    "doc_id": "106563353",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Updates — 'Operationalization of Projects '.",
+    "doc_id": "106573494",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'Operationalization of Projects'.",
+    "doc_id": "106576628",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — a press release dated April 01, 2026, titled \"Adani Green Energy Delivers on 5GW Commitment in FY26, Marking a Global High for Greenfield Expansion\".",
+    "doc_id": "106576631",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — 'Further update on USA matter'.",
+    "doc_id": "106583432",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Updates — 'Intimation of execution of Joint Venture Agreement by wholly-owned subsidiary with Minerva Holding RSC Ltd for Minerva Renewables Holding RSC Limited'.",
+    "doc_id": "106584636",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Updates — 'Provisional Operational Update: FY 26'.",
+    "doc_id": "106586903",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-04-11",
+    "title": "Updates — 'ESG Rating'.",
+    "doc_id": "106587600",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Updates — 'Further update on USA Matter'.",
+    "doc_id": "106593554",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Updates — 'Operationalisation ofProject'.",
+    "doc_id": "106597384",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Outcome of Board Meeting — Adani Green Energy Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106599369",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — 'Presentation on Operational and Financial highlights'.",
+    "doc_id": "106599373",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — incorporation of step-down subsidiary companies",
+    "doc_id": "106612731",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-05-10",
+    "title": "Updates — 'Operationalisation of Project'.",
+    "doc_id": "106616197",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — 'Further Update on US Matter '.",
+    "doc_id": "106623875",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Updates — 'Further Update on US Matter'.",
+    "doc_id": "106628453",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — 'Operationalization of Projects'.",
+    "doc_id": "106640620",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"Adani Green Energy commissionsthe world's largest single-location battery energy storage system of 3.37 GWh;strengthens reliable and clean power access\".",
+    "doc_id": "106640621",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Integrated Annual Report for FY 25-26 and Notice of the 11th AGM",
+    "doc_id": "106648424",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Business Responsibility and Sustainability Report for the Financial Year ended March 31, 2026",
+    "doc_id": "106648428",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Notice of 11th Annual General Meeting",
+    "doc_id": "106648441",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Updates — 'Operationalisation of Project'.",
+    "doc_id": "106650899",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — ESG rating",
+    "doc_id": "106662324",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — incorporation of wholly owned subsidiary",
+    "doc_id": "106662332",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — Proceedings of 11th Annual General Meeting",
+    "doc_id": "106674021",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-06-28",
+    "title": "Updates — 'Operationalisation of Project'.",
+    "doc_id": "106678694",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Operationalization of Projects'.",
+    "doc_id": "106682689",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Change in Senior Management Personnel Chief People Officer'.",
+    "doc_id": "106683237",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Updates — 'ESG Rating - Crisil'.",
+    "doc_id": "106690185",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106693262",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — 'Provisional operational update: Q1 FY27'.",
+    "doc_id": "106694231",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Adani Green Energy Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106706388",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — presentation on operational & financial highlights for the quarter ended June 30, 2026",
+    "doc_id": "106706403",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Change in Management — change in Senior Management Personnel - Chief People Officer",
+    "doc_id": "106706412",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106720775",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106735928",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106735929",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Updates — 'Operationalisation ofProject'.",
+    "doc_id": "106764246",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106788244",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Operationalization of Projects'.",
+    "doc_id": "106804467",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-10-10",
+    "title": "Updates — 'Provisional Operational Update: H1 FY27'.",
+    "doc_id": "106813509",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Outcome of Board Meeting — Adani Green Energy Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106823276",
+    "opened": false
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Updates — 'Presentation on Operational & Financial highlights for the quarter and half year ended September 30, 2026'.",
+    "doc_id": "106823291",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — 'Power Sale Agreements'.",
+    "doc_id": "106874080",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — assignment of ESG Rating by NSE Sustainability Ratings & Analytics Limited ( NSE Sustainability ).",
+    "doc_id": "106875393",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — 'Operationalization of Projects'.",
+    "doc_id": "106880933",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — 'Power PurchaseAgreements'.",
+    "doc_id": "106883910",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Adani Green Energy builds and runs solar, wind and hybrid power plants in India and sells the electricity mainly under 25-year fixed-tariff contracts to government buyers, with the rest sold to group company Adani Energy Solutions (AESL) or on the merchant market. Its FY26 sustainability report puts renewable power generation at 94.4% of turnover and sale of solar power equipment at 5.6%. Operating capacity was 20.8 GW at end-September 2026, over 10 GW of it at Khavda in Gujarat. Revenue from power supply in H1 FY27 was ₹8,299 crore, up 36%, with EBITDA from power supply of ₹7,957 crore.",
+  "new": [
+   {
+    "name": "Battery energy storage (BESS) at Khavda",
+    "kind": "business_line",
+    "what": "The company had no operating battery storage until 31 March 2026, when it commissioned its first 1,376 MWh at Khavda. It reached 6,632 MWh by 1 October 2026 and 10,142 MWh on 7 December 2026, which meets its 10 GWh target for FY27 ahead of the year-end. Batteries store daytime solar power, including power that would otherwise be curtailed, and sell it in the evening peak. On 30 November 2026 it signed power sale agreements for 10,258 MWh of battery capacity at ₹4.94/kWh plus the cost of charging power.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "First 1,376 MWh commissioned on 31 March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 15000,
+     "target": "Exceed 10 GWh in FY27 and about 50 GWh by FY30; the October 2026 call spoke of 'nearer to 40, 50 gigawatt hour of batteries' by FY29-30.",
+     "market": null
+    },
+    "numbers_note": "Capex is management's April 2026 figure for about 10 GWh at ₹1.5 crore per MWh. Management's EBITDA thumb rule is ₹25-30 lakh per MWh a year, i.e. ₹0.25-0.30 crore. The company has not yet reported battery revenue separately.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The documents give battery EBITDA, not revenue: 10,142 MWh at ₹0.25-0.30 crore per MWh is about ₹2,500-3,000 crore of EBITDA a year, or 17-20% of the last four quarters' sales of ₹14,809 crore. The 40-50 GWh target for FY29-30 would be four to five times that, though total sales will also grow as renewable capacity rises towards 45 GW.",
+    "earnings_effect": "Management says battery returns are similar to or slightly better than solar and wind, and better still when charged with curtailed power that otherwise has no value. Batteries were one stated reason Q2 FY27 EBITDA from power supply grew 51% against 33% growth in generation. Battery construction is debt-funded and keeps net debt to EBITDA near the current 5.6 times until FY28-29.",
+    "evidence": [
+     {
+      "doc": "F090",
+      "quote": "With commissioning of this project, AGEL has achieved total operational renewable generation capacity of 20,762.70 MW and total operational BESS capacity of 10,142 MWh."
+     },
+     {
+      "doc": "T2",
+      "quote": "It's about INR25 lakh to INR30 lakh per MW-hour in that range where the EBITDA would come in based on the capitalization that takes place over the next nine months of the year."
+     },
+     {
+      "doc": "T1",
+      "quote": "During the quarter, we commissioned 3 gigawatt hour of battery energy storage at Khavda, taking our total installed storage capacity to 6.6 gigawatt hour."
+     }
+    ],
+    "watch": "Battery economics rest on a 15-year fixed contract with a counterparty the documents do not describe, on cycles per day that management says it is still studying, and on an evening-peak price spread that may narrow as more storage is built."
+   },
+   {
+    "name": "Long-term sale of merchant capacity to Adani Energy Solutions (AESL)",
+    "kind": "customer_class",
+    "what": "Since 2026 the company no longer sells uncontracted power on the exchange or directly to commercial and industrial (C&I) customers. It contracts that capacity to listed sister company AESL on 25-year fixed tariffs (15 years for batteries), modelled on the standard government (SECI) contract, and AESL faces the end customers. About 4 GW of generation was contracted this way by July 2026, at ₹2.7 per unit for solar and ₹3.93 for wind. On 10 December 2026 a further 410 MW was contracted for 25 years at ₹2.70 solar and ₹3.80 wind with Powerpulse Trading Solutions, a buyer the filing does not describe.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Described on the April 2026 call; contracts in place by the July 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "More than 90% of installed capacity to be tied up in long-term contracts; return on assets of 13% to 14% with AA+ counterparties.",
+     "market": null
+    },
+    "numbers_note": "No rupee value is stated for the AESL contracts; only tariffs and about 4 GW of capacity.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "At March 2026, 4.2 GW of the 19.3 GW operating portfolio was pure merchant capacity, about 22%, and AESL said about 4 GW is contracted from the company. That share of capacity is the best guide to share of sales, since no revenue figure is given.",
+    "earnings_effect": "The solar contract at ₹2.7 is above the merchant realisation of ₹2.4 this year and ₹2.1 last year; wind at ₹3.93 is close to the roughly ₹4 earned on the merchant market. Management put last year's EBITDA loss from low merchant prices at ₹800-1,000 crore and does not expect it to recur. The company gives up any merchant upside, and the transmission-charge waiver benefit, to AESL.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So, what we have, we have taken off the risk of merchant capacities and the risk thereof, ups and downs."
+     },
+     {
+      "doc": "T1",
+      "quote": "In a solar capacity for that, for the PPA with AESL for 25 years, it's INR 2.7."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, if you will look at our business update, which we had given after the Q1 call also, we have tied up wind at INR 3.93 for the 25-year period."
+     }
+    ],
+    "watch": "This is a large related-party contract whose tariffs are set between two group companies, and power that cannot be scheduled because the grid lacks capacity is still not paid for."
+   },
+   {
+    "name": "Pumped hydro storage (Chitravathi and Assam)",
+    "kind": "business_line",
+    "what": "The company is building its first pumped storage plant, 500 MW at Chitravathi in Andhra Pradesh, due for completion by the end of FY27. In November 2025 it won a 500 MW storage contract from Assam's distribution company with a fixed annual payment for 40 years, and said it intends to invest about ₹15,000 crore in two Assam projects totalling 2,700 MW. Chitravathi had no offtake contract as of July 2026.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Assam letter of award received 13 November 2025; Chitravathi under construction, due by end of FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 15000,
+     "target": "Maiden 500 MW Chitravathi project by year-end; 5 gigawatt of pump storage capacity by FY29-30.",
+     "market": null
+    },
+    "numbers_note": "The ₹15,000 crore is the intended investment in the two Assam projects (2,700 MW combined), not Chitravathi. The Assam tariff is ₹1,02,92,887 per MW per year, i.e. about ₹1.03 crore per MW.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The Assam award alone is 500 MW at about ₹1.03 crore per MW a year, roughly ₹515 crore annually once commissioned, or about 3.5% of the last four quarters' sales of ₹14,809 crore. Chitravathi's revenue cannot be sized because it has no contract, and management said most pumped hydro beyond it is about two years away.",
+    "earnings_effect": "Not stated for pumped hydro specifically; it is in the investment phase, and management applies the same 13% to 14% return-on-assets threshold to all assets.",
+    "evidence": [
+     {
+      "doc": "F003",
+      "quote": "The Annual Fixed Cost (tariff) payable under the LOA is Rs. 1,02,92,887 per MW per Annum for the entire period of 40 years from COD."
+     },
+     {
+      "doc": "T1",
+      "quote": "While our maiden 500-megawatt pump storage project at Chitravathi is also progressing towards completion by year-end."
+     },
+     {
+      "doc": "F004",
+      "quote": "Adani Green Energy intends to invest Rs ~15,000 Cr in two PSP projects with a combined capacity of 2,700 MW"
+     }
+    ],
+    "watch": "Chitravathi is still uncontracted, and the Assam projects are long-gestation construction with no commissioning date given."
+   },
+   {
+    "name": "UAE joint venture (Minerva Renewables Holding)",
+    "kind": "geography",
+    "what": "The company incorporated a wholly-owned subsidiary in the United Arab Emirates in February 2026. In April 2026 that subsidiary signed a joint venture agreement with Minerva Holding RSC Ltd for Minerva Renewables Holding RSC Limited. The filing links the venture to EPointZero, the energy and infrastructure arm of International Holding Company (IHC). The documents give no capacity, investment or timeline, and it was not discussed on the calls.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Subsidiary incorporated 25 February 2026; joint venture agreement signed 8 April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no capacity, investment, revenue or target for the joint venture.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F050",
+      "quote": "Intimation of execution of Joint Venture Agreement by wholly-owned subsidiary with Minerva Holding RSC Ltd for Minerva Renewables Holding RSC Limited"
+     }
+    ],
+    "watch": "Nothing has been built or sold, and the scope of the venture is not disclosed in the text available."
+   },
+   {
+    "name": "Greenfield renewable capacity past 20 GW",
+    "kind": "capacity",
+    "what": "The company added 5.1 GW of solar, wind and hybrid capacity in FY26, mostly at Khavda, and crossed 20 GW in June 2026. This is the same business at larger scale, and it is what drives the 21% rise in trailing sales. The FY27 plan of 4.5 to 5 GW now depends on a 7 GW transmission line at Khavda that has slipped from December 2026 to the January-March 2027 quarter; only about 1.5 GW had been added by 1 October 2026.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Ongoing; 5.1 GW added in FY26.",
+    "numbers": {
+     "revenue_cr": 8299,
+     "revenue_period": "H1 FY27 (revenue from power supply, whole company)",
+     "share_of_sales_pct": null,
+     "growth_pct": 36,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 42000,
+     "target": "4.5 to 5 GW in FY27; 50 GW by 2030; run-rate EBITDA of about ₹17,000 crore today and about ₹21,000 crore expected for FY27.",
+     "market": null
+    },
+    "numbers_note": "Revenue and growth are for the whole company's power supply, not the new capacity alone. Capex of about ₹42,000 crore is FY27 guidance covering both renewables and batteries; the programme through FY30 is ₹2.4 lakh crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Capacity is planned to rise from 20.8 GW to 45-50 GW by FY30, so plants not yet built would supply well over a quarter of sales three years out.",
+    "earnings_effect": "EBITDA margin from power supply was 92% in Q2 FY27. Curtailment cost 5% to 7% of EBITDA; H1 FY27 EBITDA of ₹8,276 crore would have been close to ₹9,000 crore without it.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "During the year, we have added 5.1 gigawatts, a 35% year-on-year growth with a cumulative 19.3 gigawatt operating portfolio today."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, we still believe that if this corridor comes by the end of this next quarter, I mean quarter 4, we will be in a position to commission 4.5 to 5 gigawatt."
+     }
+    ],
+    "watch": "The FY27 addition depends on a transmission corridor outside the company's control that has already slipped by a quarter."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-30",
+    "what": "Power sale agreements for 10,258 MWh of battery storage capacity at Khavda, at ₹4.94/kWh plus the cost of charging power. No total contract value is stated.",
+    "customer": "Powerpulse Trading Solutions Limited",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F088",
+    "quote": "for sell of power at a tariff of Rs. 4.94/kWh plus cost of charging power."
+   },
+   {
+    "date": null,
+    "what": "Long-term contracts (25 years for solar and wind) for about 4 GW of formerly merchant capacity, sold to the group's listed C&I-facing company at ₹2.7 solar and ₹3.93 wind. No rupee value is stated.",
+    "customer": "Adani Energy Solutions Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "AGEL and AESL have an agreement at the back end where AGEL will contract capacities with AESL at market-driven rates between 2 listed companies."
+   },
+   {
+    "date": "2025-11-13",
+    "what": "Letter of award for 500 MW of pumped hydro storage capacity for 40 years, at about ₹1.03 crore per MW per year (roughly ₹515 crore a year by arithmetic).",
+    "customer": "Assam Power Distribution Company Limited",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F003",
+    "quote": "The Annual Fixed Cost (tariff) payable under the LOA is Rs. 1,02,92,887 per MW per Annum for the entire period of 40 years from COD."
+   },
+   {
+    "date": "2026-12-10",
+    "what": "25-year power purchase agreements for 410 MW (50 MW solar, 360 MW wind) at ₹2.70/kWh solar and ₹3.80/kWh wind.",
+    "customer": "Powerpulse Trading Solutions Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F091",
+    "quote": "for supply of power at a tariff of Rs. 2.70/kWh Solar Project and Rs. 3.80/kWh for Wind Projects, for a period of 25 years."
+   },
+   {
+    "date": "2026-01-07",
+    "what": "Power consumption agreement to supply 20.8 MW of solar-wind hybrid power from Khavda directly to an industrial customer; small in size.",
+    "customer": "Asahi India Glass Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F022",
+    "quote": "Agreement for supply of 20.8 MW of solar-wind hybrid power to Asahi India Glass"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "April 2026",
+   "doc": "T4",
+   "quote": "we have a total of 28 gigawatts that's already signed up"
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-08",
+    "kind": "joint_venture",
+    "with": "Minerva Holding RSC Ltd (the filing links it to EPointZero, the energy and infrastructure arm of International Holding Company, UAE)",
+    "what": "Joint venture agreement signed by the company's UAE subsidiary for Minerva Renewables Holding RSC Limited.",
+    "opens": "A first step outside India, in the UAE; scope and size are not disclosed in the text available.",
+    "value_cr": null,
+    "doc": "F050",
+    "quote": "Intimation of execution of Joint Venture Agreement by wholly-owned subsidiary with Minerva Holding RSC Ltd for Minerva Renewables Holding RSC Limited"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Adani Energy Solutions Limited (group company)",
+    "what": "The company contracts its open capacity to AESL at arm's-length rates, and AESL sells onward to C&I and data-centre customers.",
+    "opens": "Long-term fixed-price offtake for capacity that was previously sold at merchant prices, without the company dealing with C&I customers itself.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "That is the listed company that interfaces with C&I customers."
+   },
+   {
+    "date": "2026-01-07",
+    "kind": "partnership",
+    "with": "Asahi India Glass Limited",
+    "what": "Investment agreement alongside a power consumption agreement for 20.8 MW of hybrid power from Khavda.",
+    "opens": "A direct industrial customer taking a stake in the supplying project company; small.",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "have also signed Investment Agreement with Asahi India Glass"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Transmission lines out of Khavda are late. The 7 GW Phase 3 corridor expected by December 2026 is now expected in the January-March 2027 quarter, and the second 7 GW line also looks delayed. This causes curtailment of solar output and holds back new commissioning.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Now we are expecting this transmission line of Phase 3, the evacuations to come by the next quarter."
+   },
+   {
+    "condition": "Demand is rising for firm, dispatchable renewable power and for renewables combined with storage, including from AI, data centres and industrial customers.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Looking ahead, we see significant opportunities emerging from growing needs for firm and dispatchable renewable energy, rising power demand from AI, data centers and hyperscalers alongside growing demand for integrated renewables plus storage solutions from commercial as well as industrial customers."
+   },
+   {
+    "condition": "The waiver of inter-state transmission (ISTS) charges ended for new projects. The company rushed merchant capacity in FY26 to lock in the waiver for 25 years, at a short-term cost; projects built from now do not get it.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "Obviously, last year was an anomaly because as all of us know, the ISTS benefit was going away."
+   },
+   {
+    "condition": "Merchant power prices improved year on year, lifting realisations on capacity not yet under contract.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "last year, our number was nearer to about INR 2.1, and this year, because of the better listing, our merchant rates have come to INR 2.4."
+   },
+   {
+    "condition": "Bond yields and interest rates are rising in India and globally. Management says the effect is limited because most project loans are fixed for three to five years; its average cost of debt is 8.9%.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "72% of our project loans are all fixed rate for a medium term to long term."
+   }
+  ],
+  "summary": "The genuinely new thing at Adani Green is battery storage: from nothing before March 2026 it has commissioned 10,142 MWh at Khavda by December 2026, and it has signed power sale agreements for 10,258 MWh at ₹4.94/kWh plus charging cost. On management's thumb rule of ₹25-30 lakh of EBITDA per MWh, that is roughly ₹2,500-3,000 crore of EBITDA a year against trailing sales of ₹14,809 crore, and the 40-50 GWh target for FY29-30 would multiply it. The second change is commercial: about 4 GW of formerly merchant capacity is now sold to sister company AESL on 25-year fixed tariffs, which removes price risk but is a large related-party arrangement. Pumped hydro is earlier: Chitravathi (500 MW) is due by the end of FY27 without a contract, and a 500 MW Assam award is worth about ₹515 crore a year once built. A UAE joint venture is only announced, with no numbers. The core business remains more solar and wind at Khavda, where late transmission lines cost 5% to 7% of EBITDA through curtailment and have pushed the FY27 additions into the last quarter. Still unproven are battery returns over a 15-year contract, how many cycles a day the batteries run, and whether the delayed transmission corridor arrives by March 2027.",
+  "nothing_new_because": null
+ }
+}

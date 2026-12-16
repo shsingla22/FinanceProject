@@ -1,0 +1,390 @@
+{
+ "symbol": "IGPL",
+ "stamp": "581a5ddcdec7724ec90b29f76008c4a7",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:38:58",
+ "usage": {
+  "input": 27387,
+  "output": 6353,
+  "seconds": 54
+ },
+ "cost_usd": 0.473216,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2366.0,
+   "sales_prev_ttm_cr": 1973.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 759.0,
+   "sales_growth_latest_quarter": 0.6322580645161291,
+   "opm_pct": 17.0,
+   "industry": "Commodity Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 1212
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854987",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106737360",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643667",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539270",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106439530",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106849632",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106730388",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106465103",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — IG Petrochemicals Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106530452",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106574154",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — IG Petrochemicals Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106628070",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 18, 2026.",
+    "doc_id": "106628357",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106628370",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106628371",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106628423",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106694901",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — IG Petrochemicals Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106726591",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106808705",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106808826",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106840631",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — IG Petrochemicals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106848008",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106863664",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106864537",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106869718",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "I G Petrochemicals makes Phthalic Anhydride (PAN) from ortho-xylene at five plants in one complex at Taloja, Maharashtra, with 275,110 MTPA of installed capacity and about 50% of India's PAN market. It sells to 120+ clients in paints, plasticizers, resins, PVC, pigments and other industries. It also makes Maleic Anhydride (it says it is India's only producer), Benzoic Acid and Di-ethyl Phthalate (DEP); this non-phthalic business brought in Rs. 68 crore of the Rs. 770 crore total revenue in Q2 FY27. Exports were about 4% of revenue in Q2 FY27, down from about 10% in Q1 FY27.",
+  "new": [
+   {
+    "name": "Plasticizer plant (forward integration from PAN)",
+    "kind": "capacity",
+    "what": "A new plant at the Taloja complex that turns the company's own PAN into plasticizers, used in wires and cables, flexible PVC film and pipes. Mechanical completion was reported on 30 March 2026 and production began on 30 September 2026, the last day of the latest reported quarter. It takes the company into what it calls PAN's largest end-market, where it was until now only a supplier of the raw material.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Mechanical completion 30 March 2026; production commenced 30 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no capacity, capex, revenue or target for the plant. Capital work-in-progress fell from Rs. 173.1 crore (Mar-26) to Rs. 34.7 crore (Sep-26) while property, plant and equipment rose from Rs. 911.3 crore to Rs. 1,114.2 crore, but the presentation does not attribute this to the plasticizer plant.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, revenue, price or target is stated for the plasticizer plant, so it cannot be sized against the Rs. 2,366 crore of trailing sales. Production began only on the last day of the latest quarter, so no sales from it are in the reported numbers.",
+    "earnings_effect": "Not stated in figures; the company says only that the plant is expected to support long-term growth and expand the earnings base over the coming years.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Plasticizer plant commenced production on 30th September 2026"
+     },
+     {
+      "doc": "F003",
+      "quote": "the Company has achieved the mechanical completion of its Plasticizer plant today."
+     },
+     {
+      "doc": "P1",
+      "quote": "The DEP debottlenecking and Plasticizer plant are expected to support long-term growth and expand the earnings base over the coming years."
+     }
+    ],
+    "watch": "The plant's capacity, ramp-up, margins and customers are undisclosed, and selling plasticizers may put the company in competition with its own PAN customers."
+   },
+   {
+    "name": "Compressed Biogas (CBG) project",
+    "kind": "business_line",
+    "what": "An organic waste-to-biogas plant, a business unrelated to the company's chemical products. In August 2026 the company expected the CBG project to start in Q3 FY27 with mechanical completion in Q2 FY27; in November 2026 it said production is expected to commence in December 2026. Separately, I G Biofuels Ltd. became a wholly owned subsidiary on 9 December 2025, though the filings do not say that this subsidiary houses the CBG plant.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Not stated; production expected to commence in December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Production expected to commence in December 2026.",
+     "market": null
+    },
+    "numbers_note": "No capacity, capex, revenue or offtake figure is given for the CBG project.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity, investment, selling price or revenue target for the CBG plant, so there is nothing to size it against the Rs. 2,366 crore of trailing sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Production expected to commence in December 2026."
+     },
+     {
+      "doc": "P2",
+      "quote": "Plasticizer plant is expected to start production in Q2 FY27 & the CBG Project in Q3 FY27."
+     },
+     {
+      "doc": "F001",
+      "quote": "M/s. I G Biofuels Ltd. has become the wholly owned subsidiary of the Company effective 9th December, 2025."
+     }
+    ],
+    "watch": "The plant had not started production as of the latest presentation, and its size, economics and buyers are not disclosed."
+   },
+   {
+    "name": "DEP debottlenecking (non-phthalic business)",
+    "kind": "capacity",
+    "what": "The company has raised capacity for Di-ethyl Phthalate, a PAN derivative it has made since FY22 for personal care, incense sticks and cosmetics, by debottlenecking the existing plant. DEP sits inside the non-phthalic business (with Maleic Anhydride and Benzoic Acid), whose revenue rose from Rs. 49 crore in Q1 FY27 to Rs. 68 crore in Q2 FY27. This is an expansion of an existing product, not a new business.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "DEP manufacturing began in FY22; the date of the debottlenecking is not stated",
+    "numbers": {
+     "revenue_cr": 68,
+     "revenue_period": "Q2 FY27 (non-phthalic business as a whole; Rs. 117 crore for H1 FY27)",
+     "share_of_sales_pct": 8.8,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The revenue is for the whole non-phthalic business, not DEP alone. The share is my arithmetic: Rs. 68 crore over Rs. 769.7 crore of standalone total revenue (including other income) for Q2 FY27; for H1 it is Rs. 117 crore over Rs. 1,394.7 crore, about 8.4%. Year-on-year growth and DEP's added capacity are not stated.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The non-phthalic business is already about 8-9% of total revenue (Rs. 68 crore of Rs. 770 crore in Q2 FY27; Rs. 117 crore of Rs. 1,395 crore in H1 FY27). The band assumes it stays near that share, because no added capacity or target is given.",
+    "earnings_effect": "Not stated in figures; the company says the debottlenecking is expected to expand the earnings base, and that Q1 FY27 non-phthalic revenue was led by better realizations in DEP and MAN.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Revenue from the Non-Phthalic business also increased to Rs. 68 Crs for Q2FY27, and Rs. 117 Crs for H1FY27."
+     },
+     {
+      "doc": "P1",
+      "quote": "Increased DEP capacity through debottlenecking."
+     },
+     {
+      "doc": "P2",
+      "quote": "Revenue from the Non-Phthalic business stood at Rs. 49 crore, led by an improvement in overall realizations in DEP and MAN"
+     }
+    ],
+    "watch": "The recent rise in non-phthalic revenue is attributed to realizations rather than volume, so it could reverse if prices fall."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-09",
+    "kind": "acquisition",
+    "with": "I G Biofuels Ltd.",
+    "what": "The company completed the acquisition of shares, making I G Biofuels Ltd. a wholly owned subsidiary.",
+    "opens": "The filing does not say what the subsidiary does; the name suggests a biofuels activity, and the presentations separately describe a Compressed Biogas project.",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "M/s. I G Biofuels Ltd. has become the wholly owned subsidiary of the Company effective 9th December, 2025."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Realizations improved across all of the company's products in FY27, lifting Q2 FY27 revenue 63% year on year and the EBITDA margin from 5.8% to 18.8%. The documents do not say what caused the improvement.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Total revenue for Q2FY27 grew by 63% on YoY basis at Rs. 770 Crs, and at Rs. 1,395 Crs for H1FY27, up 46% YoY, led by improved realizations across all products."
+   },
+   {
+    "condition": "The profit recovery is sharp: H1 FY27 EBITDA of Rs. 264 crore is about double the Rs. 130.4 crore earned in the whole of FY26.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "EBITDA grew significantly for Q2 FY27 to Rs. 144 crore and Rs. 264 crore in H1 FY27, with margins of 18.8% and 19.0%, respectively."
+   },
+   {
+    "condition": "The company expects PAN demand in Asia Pacific, which is most of global consumption, to keep expanding on private and government spending.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Over 60% of global PAN consumption is in ASIA Pacific, which is anticipated to expand because of increased private and government spending."
+   }
+  ],
+  "summary": "The five call-transcript filings supplied are only cover letters pointing to the company's website, so this reading rests on the two investor presentations and the exchange filings, not on management's spoken commentary. The most important change is not a new product but better realizations across all products, which took the standalone EBITDA margin from 5.8% in Q2 FY26 to 18.8% in Q2 FY27 and H1 FY27 profit after tax to Rs. 161 crore, against Rs. 23.2 crore for all of FY26; the documents do not explain why prices improved or how long this will last. The genuinely new project is the plasticizer plant, which began production on 30 September 2026 and takes the company downstream into PAN's largest end-market. A Compressed Biogas plant, a business unrelated to chemicals, is expected to start production in December 2026. For neither project do the documents give capacity, capex, revenue or a target, so their contribution to the Rs. 2,366 crore of trailing sales cannot be sized. The non-phthalic business, where DEP capacity was debottlenecked, is already about 8-9% of revenue at Rs. 68 crore in Q2 FY27. Still unproven are the durability of current margins in a commodity business that earned only 6.7% EBITDA in FY26, and the ramp-up and economics of both new plants.",
+  "nothing_new_because": null
+ }
+}

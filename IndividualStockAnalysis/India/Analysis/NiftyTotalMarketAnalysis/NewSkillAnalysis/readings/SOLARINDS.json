@@ -1,0 +1,978 @@
+{
+ "symbol": "SOLARINDS",
+ "stamp": "f6e61d2347e46a7fe53344890d93a1fd",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:34:04",
+ "usage": {
+  "input": 84336,
+  "output": 19141,
+  "seconds": 165
+ },
+ "cost_usd": 1.4403279999999998,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 12788.0,
+   "sales_prev_ttm_cr": 8376.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3519.0,
+   "sales_growth_latest_quarter": 0.6902017291066282,
+   "opm_pct": 29.0,
+   "industry": "Explosives",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 49
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850884",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-09-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106783177",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106627255",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526230",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106444316",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106841682",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-05-15",
+    "title": "Investor presentation",
+    "doc_id": "106624540",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Board meeting held on November 10, 2025.",
+    "doc_id": "106434720",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Solar Industries India Limited has submitted to the Exchange, the Unaudited financial results for the period ended September 30, 2025.",
+    "doc_id": "106434727",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a press release dated November 10, 2025, titled \"Updates on Unaudited Financial Result for the quarter and half year ended on September 30, 2025.\".",
+    "doc_id": "106434789",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — Presentation on Unaudited Financial Result for the quarter and half year ended on September 30, 2025.",
+    "doc_id": "106434799",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106437752",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of export order of INR 1400 Crores",
+    "doc_id": "106448558",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Appointment — Appointment of Mr Ramesh M. Bhujang as Non- Executive Independent Director of the company",
+    "doc_id": "106461020",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106461912",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106475482",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Bagging/Receiving of orders/contracts — the receipt of an additional order amounting to INR 1,746 Crores from Coal India Limited",
+    "doc_id": "106483753",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Updates — 'Visit of Hon ble Raksha Mantri - Shri Rajnath Singh Ji to Solar Defence and Aerospace Limited.'.",
+    "doc_id": "106500557",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of export order for Supply of Defence Products of INR 830 Crores",
+    "doc_id": "106512866",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of export order for Supply of Defence Products of INR 589 Crores",
+    "doc_id": "106513961",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Board meeting held on February 03, 2026.",
+    "doc_id": "106517573",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Solar Industries India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106517577",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — 'Fact Sheet - Presentation on Unaudited Financial Results for the quarter and nine monthsended on December 31, 2025.'.",
+    "doc_id": "106517586",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — a press release dated February 03, 2026, titled \"Updates on Unaudited Financial Results (Standalone & Consolidated) for the quarter and nine months ended as on December 31, 2025.\".",
+    "doc_id": "106517599",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Updates — 'Certificate confirming fulfilment of payment obligation with respect to Commercial Paper issued dated November 11, 2025 by Solar Industries India Limited.'.",
+    "doc_id": "106526395",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-08",
+    "title": "General Updates — Intimation of Bhoomi Pujan for upcoming Robotics and UAV Manufacturing Facility",
+    "doc_id": "106552365",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Updates — Corrigendum to disclosure submitted under Regulation 7 of the SEBI (Prohibition of Insider Trading)Regulations, 2015 dated March 11, 2026.",
+    "doc_id": "106555930",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — Certificate confirming fulfilment of payment obligation with respect to Commercial Paper issued dated December 23, 2025 by Solar Industries India Limited.",
+    "doc_id": "106564184",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Appointment — Appointment of Mr Kirit Ramesh Kamdar as Non- Executive Independent Director of the company w.e.f. April 01, 2026.",
+    "doc_id": "106576216",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Cessation — Cessation of Mr Dinesh Kumar Batra as Non- Executive Independent Director of the company w.e.f. March 31, 2026.",
+    "doc_id": "106576859",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — \"Submission of Newspaper Clippings for the Notice of transfer of Equity shares of the Company to Investor Education and Protection Fund (IEPF).\"",
+    "doc_id": "106599426",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Resignation — Resignation of Shri Kirit Ramesh Kamdar as Non- Executive Independent Director of the company w.e.f. May 06, 2026.",
+    "doc_id": "106611829",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106623349",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Solar Industries India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106624447",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — a press release dated May 15, 2026, titled \"Updates on Audited Financial Results (Standalone & Consolidated) of the Company for thequarter and year ended on March 31, 2026.\".",
+    "doc_id": "106624547",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106625285",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Bagging/Receiving of orders/contracts — Intimation for Receipt of export order for Supply of Defence Products of INR 1076 Crores",
+    "doc_id": "106646430",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Issue of Securities — issue of Securities.",
+    "doc_id": "106668201",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — incorporation",
+    "doc_id": "106692574",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for FY 2025-26.'.",
+    "doc_id": "106704114",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Updates — 'Letter to the Shareholders - Annual Report FY 2025-26'.",
+    "doc_id": "106704741",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Solar Industries India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106741441",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"Updates on the Unaudited Financial Result (Standalone & Consolidated) of the Company for the quarter ended on June 30, 2026.\".",
+    "doc_id": "106741498",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — Presentation on Unaudited Financial Results for the quarter ended on June 30, 2026.",
+    "doc_id": "106741538",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "News Verification — The Exchange has sought clarification from Solar Industries India Limited with respect to recent news item captioned Solar Industries likely to acquire big global firm in South Africa, reports CNBC-Awaaz; shares rise 4.5%. The response from the Company is awaited.",
+    "doc_id": "106767596",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "News Verification — The Exchange has sought clarification from Solar Industries India Limited with respect to recent news item captioned Solar Industries likely to acquire big global firm in South Africa, reports CNBC-Awaaz; shares rise 4.5%. The response from the Company is attached.",
+    "doc_id": "106767778",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Press Release — a press release dated September 14, 2026, titled \"Press release on proposed acquisition of Omnia Holdings Limited by Solar SA Investments Proprietary Limited\".",
+    "doc_id": "106779916",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106779919",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — Certificate confirming fulfilment of payment obligation with respect to Commercial Paper issued dated June 19, 2026, by Solar Industries India Limited.",
+    "doc_id": "106783197",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Acquisition — Incorporation of Step down subsidiary.",
+    "doc_id": "106800860",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106819139",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Solar Industries India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841627",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Updates on Unaudited Financial Results (Standalone & Consolidated) of the Company for the quarter and half year ended on September 30, 2026.\".",
+    "doc_id": "106841667",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Solar Industries makes industrial explosives and initiating systems for mining and infrastructure customers in India and overseas, and defence products such as rockets, ammunition and energetic materials. In the half year to September 2026, international explosives were 40% of sales (₹2,879 crore), domestic explosives 32% (₹2,324 crore) and defence 27% (₹1,935 crore), on consolidated sales of ₹7,187 crore. It says it supplies more than 90 countries and manufactures in 11, with most overseas business coming from Africa. Sales of the last four quarters were ₹12,788 crore, and the latest quarter's EBITDA margin was 29.02%.",
+  "new": [
+   {
+    "name": "Proposed acquisition of Omnia Holdings (South Africa)",
+    "kind": "acquisition",
+    "what": "In September 2026 a step-down subsidiary signed definitive agreements to buy 100% of Omnia Holdings, a Johannesburg-listed mining-explosives (BME brand) and agritech company, for ₹12,951 crore in cash. Omnia brings nitric acid and ammonium nitrate plants, which Solar does not have, plus bulk explosives, electronic detonation systems and presence in markets such as Canada, the United States, Australia and Indonesia. Management says manufacturing presence would go from 11 to 25 countries and Africa mining sales from about US$300 million to US$900 million to US$1 billion. The deal is not closed and awaits shareholder and regulatory approvals.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Definitive agreement signed September 14, 2026; benefits expected to become visible from FY28.",
+    "numbers": {
+     "revenue_cr": 13300,
+     "revenue_period": "Omnia's own top line last year, as stated on the September 2026 call (not yet part of Solar's sales)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 12951,
+     "capex_cr": null,
+     "target": "Omnia to do INR15,000 crores plus in FY28; combined revenue of INR31,000-32,000 crores and EBITDA of INR6,800-7,000 crores in FY28; debt to stay below two times EBITDA.",
+     "market": null
+    },
+    "numbers_note": "₹12,951 crore is the purchase price from the company's press release; an analyst on the call put it at US$1.35 billion. Omnia's EBITDA (about US$180 million expected, without synergies) and the Africa sales figures were given only in US dollars and are not converted here.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management expects Omnia to contribute INR15,000 crore plus of a combined INR31,000-32,000 crore in FY28, which is close to half of group sales. That compares with Solar's own sales of ₹12,788 crore over the last four quarters.",
+    "earnings_effect": "It adds a large amount of profit at a lower margin. Management guides combined FY28 EBITDA of INR6,800-7,000 crore against INR2,750 crore in FY26, but at a blended margin of 22-23% against Solar's 29% today, because BME earns 13-14%. Acquisition and regular debt would reach about INR10,000-11,000 crore, with interest of INR1,000-1,100 crore a year, and management sees profit before tax above INR5,000 crore.",
+    "evidence": [
+     {
+      "doc": "F040",
+      "quote": "Omnia Holdings Limited for ₹12,951 Crores"
+     },
+     {
+      "doc": "T2",
+      "quote": "So if you look at just what I answered just now, basically, the revenue of Solar and Omnia together in FY28 could be plus INR30,000 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "So we believe that in any situation, the debt will not cross the two times of EBITDA generation."
+     }
+    ],
+    "watch": "The deal still needs shareholder and regulatory approvals, the funding structure is not final, and the FY28 revenue, synergy and margin figures are management's internal estimates; on the November call it declined to give a closing timeline."
+   },
+   {
+    "name": "Agriculture and crop-nutrition business (comes with Omnia)",
+    "kind": "business_line",
+    "what": "Omnia's agriculture segment sells crop nutrition, biological and biostimulant products and houses the nitric acid and ammonium nitrate plants. Solar has never been in agriculture; management calls it a complementary vertical it will keep as long as it adds value. It has no plan to bring the agriculture business to India.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Would come with the Omnia acquisition agreed in September 2026, once completed.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents do not give the agriculture segment's revenue separately; they say only that Omnia's mining business should exceed INR7,000 crore in the next couple of years, out of an Omnia total of INR15,000 crore plus.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue figure for the agriculture segment. Only Omnia's total (INR15,000 crore plus in FY28) and its mining part (more than INR7,000 crore) are stated.",
+    "earnings_effect": "Not stated for agriculture itself; an investor on the call suggested its margins are lower than the mining business and management did not dispute it.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So definitely, it's a new vertical for us, but definitely it's add complementary support for the Solar ambition of becoming a global explosive company."
+     },
+     {
+      "doc": "T2",
+      "quote": "we have no intention as of now to expand agriculture business into the Indian market."
+     }
+    ],
+    "watch": "Solar has no operating experience in agriculture and has given no numbers for it, so its contribution and returns cannot be sized from the documents."
+   },
+   {
+    "name": "Defence business reaching scale",
+    "kind": "business_line",
+    "what": "Solar entered defence about 15 years ago, but it is only now a large and fast-growing part of sales. Defence revenue was ₹1,355 crore in FY25, ₹2,634 crore in FY26 (up 94%) and ₹1,935 crore in the first half of FY27 (up 109%). The defence order book is ₹17,568 crore, most of it from international customers, covering energetic materials, ammunition and Pinaka rockets.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Entered about 15 years ago; quarterly defence revenue first crossed ₹1,000 crore in Q4 FY26.",
+    "numbers": {
+     "revenue_cr": 1935,
+     "revenue_period": "H1 FY27 (April to September 2026)",
+     "share_of_sales_pct": 27,
+     "growth_pct": 109,
+     "order_book_cr": 17568,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY27 defence revenue guidance of INR4,500 crores, which management now expects to cross.",
+     "market": null
+    },
+    "numbers_note": "Capex is not split between defence and explosives; group capex is ₹2,050 crore planned for FY27, and management refers to a roughly INR12,000 crore capex programme announced two years ago. FY26 defence revenue of ₹2,634 crore fell short of the INR3,000 crore guided during that year.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Defence was already 29% of sales in Q2 FY27 (₹1,002 crore of ₹3,519 crore), and the ₹17,568 crore defence order book exceeds the last four quarters' total sales of ₹12,788 crore. If Omnia is consolidated, total sales roughly double and the defence share would fall.",
+    "earnings_effect": "Management says margins should improve as defence grows. EBITDA margin rose from 26.94% in FY25 to 27.95% in FY26 and 28.45% in H1 FY27, and management expects to average above 29% for FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "defense revenue has increased to 27% from 22% and stands at INR1,935 crores for the half year"
+     },
+     {
+      "doc": "T3",
+      "quote": "and we should cross defense revenue of INR4,500 crores in FY '27."
+     },
+     {
+      "doc": "T4",
+      "quote": "as defence keep growing, definitely margin should keep improving."
+     }
+    ],
+    "watch": "The company refuses product-wise detail, most of the order book is export orders delivered over three to four years, and it missed its FY26 defence guidance of INR3,000 crore."
+   },
+   {
+    "name": "Pinaka rocket family, including Guided Pinaka",
+    "kind": "product",
+    "what": "Solar holds a Pinaka rocket order of about INR6,000 crore; commercial supplies slipped from Q3 to Q4 FY26 and have since begun. A further Guided Pinaka order of about INR3,000 crore is in final negotiation and management hopes to sign it before the end of FY27. It has also started supplying Pinaka rockets to some international customers.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Order received about 1.5 years before November 2026; commercial supplies started in Q4 FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 6000,
+     "capex_cr": null,
+     "target": "Guided Pinaka order of around INR3,000 crores expected before the end of FY27, taking the Pinaka family to around INR9,000 crores.",
+     "market": null
+    },
+    "numbers_note": "The INR6,000 crore is the order already received; the INR3,000 crore Guided Pinaka order is not yet signed. Pinaka revenue is not disclosed separately.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About INR9,000 crore of Pinaka orders (INR3,000 crore not yet signed), on programmes management describes as 7 to 10 years long, implies roughly ₹900-1,300 crore a year against sales of ₹12,788 crore. Export orders would add to this.",
+    "earnings_effect": "Not stated for Pinaka specifically.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So coupled together, all the variants of Pinaka, the order size will be around INR9,000 crores as a Pinaka -- from the Pinaka family."
+     },
+     {
+      "doc": "T1",
+      "quote": "This is happening for the first time from the private sector."
+     },
+     {
+      "doc": "T1",
+      "quote": "But we are very optimistic that we should be able to get this order before end of this financial year."
+     }
+    ],
+    "watch": "The Guided Pinaka contract is not signed, and the first Pinaka deliveries already slipped by a quarter."
+   },
+   {
+    "name": "Bhargavastra counter-drone system and loitering munitions",
+    "kind": "product",
+    "what": "Bhargavastra is a hard-kill counter-drone system that Solar is developing itself; there are no commercial orders yet. Field trials were first expected by March 2026 and are now targeted for the end of calendar 2026. The Nagastra loitering munition has been supplied and has a repeat order.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "In development for the last couple of years (as of May 2026); trials targeted for completion in calendar 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says end users have not disclosed how much they will buy and declines to give any market size or revenue figure.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And as far as Bhargavastra is concerned, like we have said that we are likely to conclude all our internal trials in this calendar year and we are still very optimistic that we should be able to complete the trial and conduct the field trial also in this calendar year."
+     },
+     {
+      "doc": "T5",
+      "quote": "As far as loitering ammunitions are concerned, we have successfully supplied the products in last year, and those were used in recent conflicts also."
+     }
+    ],
+    "watch": "The trial timeline has already slipped, and management itself says moving from trials to commercial orders in defence can take years."
+   },
+   {
+    "name": "155 mm artillery ammunition",
+    "kind": "product",
+    "what": "Solar has set up a facility for 155 mm ammunition and already supplies the propellants and intermediates that go into it. The complete round is still in qualification. Management says the existing defence order book includes 155 mm products and it wants more export orders for them.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Work began in the year before February 2026; intermediates were being supplied by May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The company refuses to give capacity, order or revenue figures for this product.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As far as 155 mm products are concerned, definitely, they are establishing our product into this vertical and we have set up the facility also."
+     },
+     {
+      "doc": "T1",
+      "quote": "And all these orders capture variety of products, which includes the products from 155 mm also."
+     }
+    ],
+    "watch": "Commercial production of the complete round was first promised for Q4 FY26, and by November 2026 management would still not confirm its status."
+   },
+   {
+    "name": "Medium calibre ammunition plant (23 mm, 30 mm, 40 mm)",
+    "kind": "capacity",
+    "what": "A new medium calibre ammunition plant in Nagpur was inaugurated by the Defence Minister in January 2026. Solar so far makes this ammunition only for the navy and is supplying products from the new plant for qualification. It has bid in a long-term Ministry of Defence tender and expects army orders after final trials.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Facility inaugurated January 18, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value, capacity or revenue is given; management says only that army orders could become a good portion of defence revenue.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "That is already commissioned, and we are starting supplying the products for qualification."
+     },
+     {
+      "doc": "T4",
+      "quote": "At the moment, we are only manufacturing for naval requirement."
+     }
+    ],
+    "watch": "The army orders depend on trials and a tender that had not been awarded in any of the documents."
+   },
+   {
+    "name": "Robotics and UAV manufacturing facility, MALE drone programme",
+    "kind": "business_line",
+    "what": "In March 2026 the defence subsidiary held the ground-breaking for a robotics and unmanned aerial vehicle plant at the MIHAN special economic zone in Nagpur. Solar is developing a medium-altitude long-endurance (MALE) drone itself and has said it is interested in humanoid robots for security uses. Nothing is in production and no orders are reported.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Ground-breaking on March 7, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capex, capacity, order or revenue figure for this facility or these programmes.",
+    "earnings_effect": "Not stated; it is in the investment phase.",
+    "evidence": [
+     {
+      "doc": "F019",
+      "quote": "The proposed facility will focus on the development and manufacturing of Unmanned Aerial Vehicles (UAVs), robotics platforms, and next-generation defence technologies aimed at strengthening indigenous capabilities."
+     },
+     {
+      "doc": "T1",
+      "quote": "MALE UAV is definitely a strategic program. And as we have already shared that we are developing these products indigenously."
+     }
+    ],
+    "watch": "This is far from revenue: management says it will take its own time and is not counting on the current MALE drone procurement."
+   },
+   {
+    "name": "New missile programmes",
+    "kind": "technology",
+    "what": "The government has opened missile technologies to the private sector. Solar says it has started missile integration and has taken part in a couple of missile programmes; earlier calls name trial orders on the Kusha programme and participation in the MPATGM programme. Management expects orders only in about two years, after trials, tenders and contracting.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Trial orders on the Kusha programme were mentioned in November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Orders from new missile programmes after about two years.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No programme value or revenue is given; management gives only a timeline of about two years to first orders.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So for next 2 years or after 2 years, we should see orders flowing up from the new missile programs for Solar."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we are part of some critical missile development programs, and it is in public domain."
+     }
+    ],
+    "watch": "Trials are not complete, and by management's own timeline tenders and contracts take a further year to a year and a half."
+   },
+   {
+    "name": "New domestic explosives plants outside Nagpur",
+    "kind": "capacity",
+    "what": "Solar has added plants at Dhule (Maharashtra) and Dholpur (Rajasthan), plans plants in Odisha, Telangana and Andhra Pradesh, and in October 2026 agreed to buy Sivasakthi Industrial Explosives. The aim is to be closer to customers and cut freight cost in the same explosives business. Domestic explosives sales rose 55% in H1 FY27, helped by higher ammonium nitrate prices as well as volume.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "New facilities at Dhule and Dholpur were announced in February 2026; the Sivasakthi agreement was signed October 15, 2026.",
+    "numbers": {
+     "revenue_cr": 2324,
+     "revenue_period": "H1 FY27, all domestic explosives (not only the new plants)",
+     "share_of_sales_pct": 32,
+     "growth_pct": 55,
+     "order_book_cr": 2610,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Volume growth of around 10% to 15% a year against industry growth of 6% to 7%.",
+     "market": null
+    },
+    "numbers_note": "The revenue, share and growth figures are for the whole domestic explosives segment; the new plants' contribution is not disclosed. The ₹2,610 crore order book is the Coal India and Singareni portion.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Domestic explosives are already 32% of H1 FY27 sales, but that is the whole existing segment; the new plants only support the targeted 10-15% yearly volume growth. The share is falling as defence and international grow, and would fall further with Omnia.",
+    "earnings_effect": "Not stated beyond lower logistics cost from being nearer customers.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Our recent expansions into Northern and Western parts of India, paired with upcoming plants in the East and South India as well, will definitely help us to strengthen our domestic footprint."
+     },
+     {
+      "doc": "T1",
+      "quote": "Like I said that industry growth should be around 6% to 7%, and the volume growth, what we are targeting is around 10% to 15%."
+     },
+     {
+      "doc": "F044",
+      "quote": "have entered into a Share Purchase Agreement with Sivasakthi Industrial Explosives Private Limited"
+     }
+    ],
+    "watch": "Much of this year's domestic growth is price pass-through and a weak-monsoon base, and management says a year can also be flat."
+   },
+   {
+    "name": "New overseas explosives plants and countries",
+    "kind": "geography",
+    "what": "Solar has started plants in Zimbabwe and Kazakhstan and operations in Ghana, expects to start in Sierra Leone and Australia, and incorporated a subsidiary in Botswana in September 2026. This is the same explosives business in new countries, where management says it takes three to five years to establish itself. International explosives sales rose 61% in H1 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Ongoing; the Zimbabwe and Kazakhstan plants were reported as started in May 2026.",
+    "numbers": {
+     "revenue_cr": 2879,
+     "revenue_period": "H1 FY27, all international explosives (not only the new countries)",
+     "share_of_sales_pct": 40,
+     "growth_pct": 61,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About 10% volume and 15% value growth a year in international markets; around 30% growth expected in FY27, helped by commodity prices.",
+     "market": null
+    },
+    "numbers_note": "The figures are for the whole international explosives segment; the new countries' contribution is not disclosed.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "International explosives are already 40% of H1 FY27 sales (₹2,879 crore of ₹7,187 crore), but that is the existing segment as a whole. The documents give nothing to size the newly opened countries on their own.",
+    "earnings_effect": "Management says the international business no longer drags on margins as it did a couple of years ago; subsidiary margins were subdued in the first half of FY26 and improved from Q3 FY26.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "And in this year, we are expecting to start operation in Sierra Leone. And in Turkey, we have a strong base, and we have started Kazakhstan plant."
+     },
+     {
+      "doc": "T3",
+      "quote": "And next year also, we are expecting a growth of around 30%."
+     }
+    ],
+    "watch": "Part of the growth comes from higher commodity prices, and management cites currency shortages, payment delays and entry restrictions in African markets."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-12-31",
+    "what": "Additional order for supply of bulk explosives over two years, taking the total Coal India order value to ₹2,229 crore",
+    "customer": "Coal India Limited, for its subsidiaries",
+    "value_cr": 1746,
+    "new_segment": false,
+    "doc": "F010",
+    "quote": "has bagged an additional order aggregating to INR 1,746 Crores from Coal India Limited for and on behalf of its subsidiaries for the supply of Bulk Explosives, to be delivered over a period of two years."
+   },
+   {
+    "date": "2025-11-18",
+    "what": "Export orders for defence products, to be delivered over 4 years",
+    "customer": "International clients (not named)",
+    "value_cr": 1400,
+    "new_segment": false,
+    "doc": "F006",
+    "quote": "have received export orders worth INR 1400 Crores for Supply of Defence Products, to be delivered over a period of 4 years."
+   },
+   {
+    "date": "2026-05-29",
+    "what": "Export orders for defence products, to be delivered over 3 years",
+    "customer": "International clients (not named)",
+    "value_cr": 1076,
+    "new_segment": false,
+    "doc": "F030",
+    "quote": "received export orders worth INR 1076 Crores for Supply of Defence Products, to be delivered over a period of 3 years."
+   },
+   {
+    "date": "2026-01-30",
+    "what": "Export orders for defence products, to be delivered over 4 years",
+    "customer": "International clients (not named)",
+    "value_cr": 830,
+    "new_segment": false,
+    "doc": "F012",
+    "quote": "have received export orders worth INR 830 Crores for Supply of Defence Products, to be delivered over a period of 4 years."
+   },
+   {
+    "date": "2026-01-30",
+    "what": "Export orders for defence products, to be delivered over 4 years",
+    "customer": "International clients (not named)",
+    "value_cr": 589,
+    "new_segment": false,
+    "doc": "F013",
+    "quote": "have received export orders worth INR 589 Crores for Supply of Defence Products, to be delivered over a period of 4 years."
+   }
+  ],
+  "order_book": {
+   "value_cr": 20178,
+   "as_of": "As stated on the November 4, 2026 call and in the Q2 FY27 presentation; of this, defence is ₹17,568 crore and Coal India and Singareni ₹2,610 crore. It is down from ₹21,300 crore plus in May 2026.",
+   "doc": "T1",
+   "quote": "the total order book what we have as of now is around INR20,178 crores"
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-14",
+    "kind": "acquisition",
+    "with": "Omnia Holdings Limited (South Africa)",
+    "what": "Definitive agreement for a step-down subsidiary to buy 100% of Omnia's ordinary shares in cash, funded by internal accruals and debt with no equity issue; subject to shareholder and regulatory approvals.",
+    "opens": "Own ammonium nitrate and nitric acid production, the BME mining-explosives business across Africa and markets such as Canada, the United States, Australia and Indonesia, and a new agriculture vertical.",
+    "value_cr": 12951,
+    "doc": "F041",
+    "quote": "acquisition by the Acquirer of 100% of the issued ordinary shares of Omnia, other than treasury shares."
+   },
+   {
+    "date": "2026-10-15",
+    "kind": "acquisition",
+    "with": "Sivasakthi Industrial Explosives Private Limited",
+    "what": "Share purchase agreement for a wholly owned subsidiary, Solar Explochem Limited, to buy 100% of Sivasakthi's equity.",
+    "opens": "More domestic explosives capacity; the documents provided do not state the value or location.",
+    "value_cr": null,
+    "doc": "F044",
+    "quote": "have entered into a Share Purchase Agreement with Sivasakthi Industrial Explosives Private Limited"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "DRDO (Defence Research and Development Organisation)",
+    "what": "Solar is a development partner on several DRDO programmes, alongside products it develops on its own.",
+    "opens": "Participation in new missile and ammunition programmes beyond Pinaka.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "DRDO is developing many of the products, and we have also partnered with those programs."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Higher ammonium nitrate and commodity prices are being passed through to customers, inflating explosives revenue this year.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "So out of this 30%, 32% or 33% growth, we expect that 10% to 15% should come from volume growth and around 20% -- 18% to 20% should come from the price rise."
+   },
+   {
+    "condition": "A global shortage of ammunition and energetic materials is driving export defence orders.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T5",
+    "quote": "So there is definitely a big shortages of these products in the global ammunition markets."
+   },
+   {
+    "condition": "The government has opened missile technologies to the private sector.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So we believe that these kind of initiatives will definitely help company like us from the defense private sector segment."
+   },
+   {
+    "condition": "Domestic coal mining demand has recovered after a flat FY26, helped by a below-average monsoon.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And looking at the growing demand from coal mining in Indian market, definitely, we see that the growth momentum will be better in the second half of the year."
+   },
+   {
+    "condition": "Geopolitical tension, supply chain disruption and volatile commodity prices make costs and guidance uncertain and led the company to carry higher inventory.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "due to geopolitical issues, supply chain disruptions and commodity prices are also fluctuating a lot, so it will be too difficult for us to revise guidance looking at these kind of uncertainties"
+   }
+  ],
+  "summary": "Two things are new at Solar Industries and both are large. First, defence has gone from 18% of sales in FY25 to 27% in the first half of FY27 (₹1,935 crore, up 109%), with a defence order book of ₹17,568 crore and FY27 guidance of INR4,500 crore that management now expects to beat; Pinaka rockets, with about INR6,000 crore ordered and a further INR3,000 crore expected, are the main domestic programme. Second, in September 2026 it agreed to buy South Africa's Omnia Holdings for ₹12,951 crore, which would add ammonium nitrate production, a much larger African mining-explosives business and an agriculture business Solar has never run. Management's own estimate is combined FY28 sales of INR31,000-32,000 crore and EBITDA of INR6,800-7,000 crore, against FY26 sales of ₹9,838 crore and EBITDA of ₹2,750 crore. That would come at a blended margin of 22-23% rather than today's 29%, and with debt of INR10,000-11,000 crore. Growth is strong now (H1 FY27 sales up 70%, and management expects to surpass its INR14,000 crore FY27 guidance), but part of the explosives growth is price pass-through from higher ammonium nitrate prices. Still unproven: the Omnia deal is not approved or closed, the Guided Pinaka order is not signed, and the counter-drone system, 155 mm ammunition, medium calibre ammunition, drones, robotics and missiles are in trials or development with no figures given. The order book has also slipped from ₹21,300 crore plus in May 2026 to ₹20,178 crore.",
+  "nothing_new_because": null
+ }
+}

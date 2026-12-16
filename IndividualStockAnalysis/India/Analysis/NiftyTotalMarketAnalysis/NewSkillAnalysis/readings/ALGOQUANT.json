@@ -1,0 +1,252 @@
+{
+ "symbol": "ALGOQUANT",
+ "stamp": "77cd0fd563098398a30ea271e78d26c9",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:50:20",
+ "usage": {
+  "input": 89454,
+  "output": 5741,
+  "seconds": 52
+ },
+ "cost_usd": 0.945272,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 247.26,
+   "sales_prev_ttm_cr": 209.53,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 39.71,
+   "sales_growth_latest_quarter": -0.2257750048742445,
+   "opm_pct": 37.77,
+   "industry": "Other Financial Services",
+   "broad_industry": "Finance",
+   "market_value_rank": 1171
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Resignation — Algoquant Fintech Limited has informed about resignation of Company Secretary and Compliance Officer of the Company",
+    "doc_id": "106513664",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Outcome of Board Meeting — Algoquant Fintech Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106536071",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Press Release — a press release dated February 16, 2026, titled \"Algoquant Fintech Limited has informed the Exchange about Copy of Newspaper Publication regarding Unaudited Financials (Standalone and Consolidated) for the Quarter and Nine Months ended December 31, 2025\".",
+    "doc_id": "106536433",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 30, 2026.",
+    "doc_id": "106605955",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Appointment — Appointment of Mr Mohd Intzar as Company Secretary & Compliance Officer of the company w.e.f. April 30, 2026.",
+    "doc_id": "106605962",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Intimation for Change / Updation of Company s Email ID",
+    "doc_id": "106636595",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Algoquant Fintech Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106644766",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Appointment of internal auditor.",
+    "doc_id": "106646884",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Algoquant Fintech Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106745304",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Algoquant Fintech Limited has informed about the \"Dispatch of letter to members whose e-mail addresses are not registered with Company/Registrar & Transfer Agent/Depository Participants\"",
+    "doc_id": "106768192",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — General Updates on Acquisition of Shares by Right Issue in the Subsidiary Company",
+    "doc_id": "106817719",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Algoquant Fintech Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106861298",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Algoquant Fintech describes itself as a technology-driven trading entity that trades securities and financial instruments on its own account, mainly low-risk arbitrage and high-frequency trading across Indian equity, commodity and currency exchanges. The annual report says segment reporting does not apply, so no split of sales is given. Consolidated revenue from operations for the year to March 2026 was ₹235.46 crore, up 0.32% on the year before, with profit after tax of ₹33.40 crore. During that year it also became a stock broker, clearing member and depository participant.",
+  "new": [
+   {
+    "name": "Stock broking, clearing and depository participant business (transferred from Growth Securities)",
+    "kind": "business_line",
+    "what": "Under a Composite Scheme of Arrangement approved by the NCLT Ahmedabad bench, the stock-broking business of group company Growth Securities Private Limited, with its clearing and self-clearing activities, was transferred into Algoquant in FY2025-26. The company now holds trading memberships of NSE, BSE and MCX, clearing memberships, and is a depository participant with CDSL. It matters because it adds client-facing fee businesses to a company that until now earned its revenue from proprietary trading.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2025-26; the annual report says operations as stock broker, clearing member and depository participant commenced 'during the period under review, 2025'",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue, client count or profit for broking. The only figures are company-wide: consolidated revenue from operations was ₹23,545.98 lakh (₹235.46 crore) in FY2025-26 against ₹23,470.18 lakh (₹234.70 crore) the year before.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No broking revenue, target or guidance is stated, and the company reports no segments. Total revenue rose only 0.32% in the year the business was brought in, so its contribution is not visible in the reported numbers.",
+    "earnings_effect": "Not stated. The company says it will keep investing in technology, systems, people and risk management to scale operations; consolidated profit before tax rose 11.7% to ₹41.48 crore, but this is not attributed to broking.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Pursuant to the Scheme, the stock-broking business of Growth Securities Private Limited, along with its related clearing and self-clearing activities, was transferred to and integrated with the Company."
+     },
+     {
+      "doc": "R1",
+      "quote": "The commencement of stock broking and clearing operations, together with the transfer of Depository Participant activities, provides the Company with an opportunity to develop an integrated offering covering multiple segments of the capital market."
+     }
+    ],
+    "watch": "The business came from a promoter-controlled group company, its size is undisclosed, and flat total revenue gives no evidence yet that it adds meaningfully to sales."
+   },
+   {
+    "name": "Planned broker-dealer unit at GIFT City for foreign clients",
+    "kind": "geography",
+    "what": "The company says it is planning a Separate Business Unit, a broker-dealer at GIFT City, Gujarat, to serve foreign clients and look for business in markets outside India. This is a stated plan only. The group already has a subsidiary, Growth Global Securities (IFSC) Private Limited, held since April 2023, which reported no turnover and a loss of ₹29.21 lakh in FY2025-26; the documents do not say whether the new unit will sit in it.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Stated as a plan in the FY2025-26 annual report (Board's Report dated 29 August 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figures are given for the planned unit. The existing IFSC subsidiary had nil turnover and a loss of ₹29.21 lakh (₹0.29 crore) in FY2025-26.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, investment, timeline or target for the GIFT City unit, and the existing IFSC subsidiary has no turnover.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Broker-Dealer at GIFT City, Gujarat, with the objective of expanding its business operations, attracting and servicing foreign clients, and exploring business opportunities in international markets outside India."
+     }
+    ],
+    "watch": "This is an intention with no stated step, licence, investment or date, so it may not materialise."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Growth Securities Private Limited and Algoquant Investments Private Limited (group entities), by Composite Scheme of Arrangement",
+    "what": "The stock-broking business of Growth Securities, with its clearing and self-clearing activities, was transferred into Algoquant Fintech during FY2025-26 under an NCLT-approved scheme.",
+    "opens": "Client stock broking, clearing membership and depository participant services alongside the existing proprietary trading business.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Pursuant to the Scheme, the stock-broking business of Growth Securities Private Limited, along with its related clearing and self-clearing activities, was transferred to and integrated with the Company."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Rising retail participation in Indian capital markets, with household savings shifting into financial assets",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Retail participation continued to grow, with demat accounts crossing 21.6 crore, reflecting the continued shift of household savings towards financial assets."
+   },
+   {
+    "condition": "Deepening capital markets and wider adoption of technology-led financial solutions",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "At the same time, the Indian financial markets continued to witness increased participation, deepening of capital markets, greater financialisation of savings and growing adoption of technology-led financial solutions."
+   },
+   {
+    "condition": "Regulatory developments in financial markets, which the company presents as widening investor participation",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The Company also recognises that regulatory developments can contribute to increased investor engagement and broader participation in financial markets, thereby creating opportunities for the financial services sector."
+   }
+  ],
+  "summary": "The one genuinely new thing at Algoquant is client stock broking, clearing and depository participant services, which came in during FY2025-26 when the broking business of group company Growth Securities was merged into it. The documents give no revenue, client or profit figure for it, and the company reports no segments. Total consolidated revenue was flat at ₹235.46 crore (up 0.32%) in the year it arrived, and the supplied results show latest-quarter sales down 22.6% on a year earlier, so its size against total sales cannot be judged. The second item, a broker-dealer unit at GIFT City for foreign clients, is only a stated plan with no figures or timeline. The effect of either on earnings is not stated; management says only that it will keep investing in technology, systems and people. Separately, the company put ₹0.525 crore into its 75% subsidiary AQ Capital Services through a rights issue in October 2026, with no purpose given. Investors should also note the AGM resolutions for related-party loan and guarantee limits of up to ₹500 crore each with the two promoter-directors, which is more than twice last year's turnover. No call transcripts or presentations were supplied, so this rests on the annual report and filing headlines alone.",
+  "nothing_new_because": null
+ }
+}

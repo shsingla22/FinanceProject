@@ -1,0 +1,995 @@
+{
+ "symbol": "MARICO",
+ "stamp": "abac7b04371d87a03393cf0e5c7e85ab",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:49:30",
+ "usage": {
+  "input": 94208,
+  "output": 16475,
+  "seconds": 141
+ },
+ "cost_usd": 1.412664,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 14692.0,
+   "sales_prev_ttm_cr": 12195.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3897.0,
+   "sales_growth_latest_quarter": 0.12956521739130444,
+   "opm_pct": 18.0,
+   "industry": "Edible Oil",
+   "broad_industry": "Agricultural Food & other Products",
+   "market_value_rank": 105
+  },
+  "left_out": [
+   "7 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850812",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-10-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106818260",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-08-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106756413",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106737702",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-07-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106712735",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-02",
+    "title": "Investor presentation",
+    "doc_id": "106877049",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106847841",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Please find enclosed outcome of the Board Meeting held on November 14, 2025.",
+    "doc_id": "106443818",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — Please find enclosed the Information Update along with an earnings presentation on the un-audited consolidated and standalone financial results of the Company for the quarter and half year ended September 30, 2025.",
+    "doc_id": "106443829",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Press Release — Please find attached a press release by Marico Limited, titled \"Marico Launches Nihar Naturals Shanti Aloe Vera Amla Hair Oil; Reimagines Traditional Haircare for the Modern Indian Woman\".",
+    "doc_id": "106453833",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — Please find enclosed an intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - ESG Ratings",
+    "doc_id": "106465010",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Press Release — Please find attached a press release by Marico Limited, titled \"Marico Achieves Dual A- CDP Scores and secures Leadership in NSE ESG Ratings\".",
+    "doc_id": "106470278",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Acquisition — Please find attached intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106470561",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — Please find enclosed an update on the operating performance and demand trends witnessed during the quarter ended December 31, 2025.",
+    "doc_id": "106486095",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-26",
+    "title": "Acquisition — Please find attached intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106507525",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — Please find enclosed outcome of the Board Meeting held on January 27, 2026",
+    "doc_id": "106508136",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "General Updates — Please find enclosed the Information Update along with an earnings presentation on the un-audited consolidated and standalone financial results of the Company for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106508147",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "General Updates — Please find enclosed an intimation under Regulation 30 of SEBI LODR Regulations, 2015.",
+    "doc_id": "106508157",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Acquisition — Please find attached intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106511679",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Acquisition — Please find attached intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106520000",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Acquisition — Please find attached intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106522306",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Acquisition — Please find attached intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106526776",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Change in Management — Pursuant to the provisions of Regulation 30 of the SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015, we wish to inform you of the change in Senior Management Personnel of the Company.",
+    "doc_id": "106531488",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Press Release — Please find attached a press release by Marico Limited, titled \"Nihar Shanti Pathshala Funwala strengthens early childhood care education across 100 Anganwadi centres in aspirational district Bahraich\".",
+    "doc_id": "106544460",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Management — Pursuant to the provisions of Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 we wish to inform you of the change in Senior Management Personnel of the Company.",
+    "doc_id": "106577155",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — Update on intra-group restructuring involving integration of business of Zed Lifestyle Private Limited, a wholly owned subsidiary",
+    "doc_id": "106577535",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — Please find enclosed an update on the operating performance and demand trends witnessed during the quarter ended March 31, 2026.",
+    "doc_id": "106578243",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Acquisition — Please find attached intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106578679",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Please find enclosed outcome of the Board Meeting held on May 5, 2026.",
+    "doc_id": "106609445",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — Please find enclosed the Information Update along with an earnings presentation on the audited consolidated financial results of the Company for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106609458",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Appointment — Please find enclosed an intimation on the appointment of Mr. Girish Paranjpe (DIN: 02172725) as an Additional Director in the capacity of Independent Director.",
+    "doc_id": "106609467",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — This is to inform you that the Board of Directors of the Company has at its meeting held today i.e. May 5, 2026 approved inter-alia convening of 38th AGM on Thursday, August 6, 2026 at 9:00 a.m. IST through Video Conferencing and Other Audio-Visual Means.",
+    "doc_id": "106609479",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — Please find attached a press release by Marico Limited, titled \"Marico enters the hair cleansing segment with Parachute Advansed Protein Shampoo, reinforcing its innovation-led growth strategy\".",
+    "doc_id": "106641096",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — Please find enclosed an intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - ESG Ratings.",
+    "doc_id": "106661122",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — Update on intra-group restructuring involving integration of business of Zed LifestylePrivate Limited, wholly owned subsidiary",
+    "doc_id": "106679223",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106683126",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — Please find enclosed an update on the operating performance and demand trends witnessed during the quarter ended June 30, 2026.",
+    "doc_id": "106684544",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — Please find enclosed the minutes of resolution passed by way of Postal Ballot through remote e-voting process on June 13, 2026. The results of the Postal Ballot were announced vide our earlier letter dated June 15, 2026.",
+    "doc_id": "106689520",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — Please find enclosed the Business Responsibility and Sustainability Report of the Company for the financial year 2025-26, which also forms part of the Integrated Annual Report for the financial year 2025-26.",
+    "doc_id": "106691770",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — Pursuant to the provisions of Regulation 36(1)(b) of the SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015, we hereby inform you that the Company has sent a letter providing weblink for accessing the Notice of the 38th Annual General Meeting and the Integrated Annual Report for FY 2025-26 to those Members who have not registered their e-mail address with the Company/Registrar ",
+    "doc_id": "106692484",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Please find enclosed outcome of the Board Meeting held on August 4, 2026.",
+    "doc_id": "106724013",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — Please find enclosed the Information Update along with an earnings presentation on the un-audited consolidated financial results of the Company for the quarter ended June 30, 2026.",
+    "doc_id": "106724028",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — Please find enclosed an intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - ESG Ratings.",
+    "doc_id": "106737175",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — Please find enclosed an intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - ESG Ratings.",
+    "doc_id": "106751344",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — We enclose herewith copy of transcript of the 38th Annual General Meeting of the Company held on Thursday, August 6, 2026 at 9.00 A.M. IST through Video Conferencing/Other Audio-Visual Means.",
+    "doc_id": "106756413",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Press Release — Please find attached a press release by Marico Limited, titled \"Marico Limited Celebrates World Water Week; Creates 547 Crore Litres of Water Conservation Potential in FY26\".",
+    "doc_id": "106759249",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Please find enclosed an intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - ESG Ratings.",
+    "doc_id": "106768778",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — Please find enclosed an intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Ratings.",
+    "doc_id": "106784669",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — Please find enclosed an intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - ESG Ratings.",
+    "doc_id": "106791602",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106804773",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "General Updates — Please find enclosed an update on the operating performance and demand trends witnessed during the quarter ended September 30, 2026",
+    "doc_id": "106806518",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Acquisition — Please find attached an intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106807508",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — Please find attached a press release by Marico Limited, titled Marico Marks International Day of Climate Action with 89.3% Reduction in Operational Emissions Intensity Since FY13 .",
+    "doc_id": "106824472",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Please find enclosed outcome of the Board Meeting held on November 2, 2026.",
+    "doc_id": "106839624",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — Please find enclosed the Information Update along with an earnings presentation on the un-audited consolidated and standalone financial results of the Company for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106839636",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Appointment — Please find enclosed an intimation on the appointment of Mr. Rohit Jawa (DIN: 10063590) as an Additional Director in the capacity of Independent Director.",
+    "doc_id": "106839672",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Acquisition — Please find attached an intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106850912",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Acquisition — Please find attached an intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106850932",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — Please find attached a press release by Marico Limited, titled Marico unveils Nihar Shanti Mazbooti Ki Paathshala, a renewed identity for its flagship CSR education initiative .",
+    "doc_id": "106858502",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "General Updates — Trade by Designated Person",
+    "doc_id": "106867805",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — Please find enclosed an intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - ESG Ratings.",
+    "doc_id": "106881478",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Press Release — Please find attached a press release by Marico Limited, titled \"Marico Limited Strengthens its Clean Energy Transition: Achieves 77.3% Renewable Energy Share; Jalgaon and Perundurai Facilities Declared Carbon Neutral\".",
+    "doc_id": "106886146",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Marico sells branded consumer products in beauty, wellness and foods: Parachute coconut oil, Saffola edible oils and foods, value-added hair oils, premium personal care and a set of digital-first brands (Beardo, Plix, Just Herbs, True Elements, Cosmix, 4700BC). In FY26 consolidated revenue was ₹13,611 crore, of which the India business was ₹10,348 crore and overseas markets (Bangladesh, Vietnam, Middle East and North Africa, South Africa) about 24%. Foods, Premium Personal Care and digital-first brands together were about 23% of India revenue in FY26; the rest is the core of Parachute, Saffola oils and hair oils. The data source labels the company 'Edible Oil', but management describes a diversified consumer goods portfolio.",
+  "new": [
+   {
+    "name": "Foods platform (Saffola Foods, True Elements, Cosmix, 4700BC)",
+    "kind": "business_line",
+    "what": "Marico has built a packaged foods business around Saffola oats, muesli and soya chunks and has added acquired brands True Elements, Cosmix (plant protein) and 4700BC (gourmet snacking). It crossed a ₹1,500 crore annualised run rate in Q2 FY27, up from ₹1,300 crore a quarter earlier and from just over ₹1,000 crore of revenue in FY26. Management is positioning the group as a broad protein player across four brands.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Built over several years; crossed ₹1,000 crore revenue in FY26, with 4700BC and Cosmix added in January-February 2026",
+    "numbers": {
+     "revenue_cr": 1500,
+     "revenue_period": "annualised revenue run rate, Q2 FY27 (quarter to September 2026)",
+     "share_of_sales_pct": null,
+     "growth_pct": 45,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Revenues expected to scale to ~9x FY20 levels by FY27 and ~15x by FY30; growth portfolio should deliver 20% to 25% while improving profitability",
+     "market": null
+    },
+    "numbers_note": "The 45% growth includes the acquired 4700BC and Cosmix brands; the core Saffola Foods franchise grew in the early teens. The ₹1,500 crore is a run rate, not reported twelve-month revenue. Soya chunks is about ₹100 crore run rate within this.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "A ₹1,500 crore run rate is already about 10% of trailing sales of ₹14,692 crore. At management's 20-25% growth construct it would be roughly ₹2,600-2,900 crore in three years against a company aiming at ₹20,000 crore, which is about 13-15% (my arithmetic on stated figures).",
+    "earnings_effect": "Management says profitability of the diversification businesses is improving and synergies across the food platform are being used to lift margins. Cosmix makes high-teens operating margins, while 4700BC is still loss-making and heading to breakeven ahead of target.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Foods grew 45% and crossed annualized revenue run rate of INR1,500 crores, a significant jump from the last quarter."
+     },
+     {
+      "doc": "T3",
+      "quote": "The Foods business delivered double-digit value growth in FY26 and remains on a strong growth trajectory, with revenues expected to scale to ~9x FY20 levels by FY27 and ~15x by FY30."
+     },
+     {
+      "doc": "T1",
+      "quote": "Saffola Foods delivered early teens growth led by Oats, Muesli and Soya chunks."
+     }
+    ],
+    "watch": "Organic growth of the core Saffola Foods business is early teens, well below the 45% headline, so the 20-25% construct depends on the newer acquired brands continuing to scale."
+   },
+   {
+    "name": "Digital-first brands portfolio (Beardo, Plix, Just Herbs and others)",
+    "kind": "business_line",
+    "what": "Marico has bought and scaled a set of online-first brands in male grooming, plant-based nutrition and personal care. The digital-first personal care portfolio is now about ₹1,150 crore, with Beardo expected to cross ₹400 crore this year and Plix cited at ₹800 crore. Beardo was folded into the parent in June 2026, Marico raised its Plix stake to 84.09% in October 2026, and Plix is testing a Korean beauty brand that management calls a prototype.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Beardo taken over in 2020; Plix first acquired in July 2023; portfolio exited FY26 at a run rate above ₹1,100 crore",
+    "numbers": {
+     "revenue_cr": 1150,
+     "revenue_period": "portfolio size as stated on the Q2 FY27 call (November 2026)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Happy to get 25% growth while doing it profitably; confident to have a INR4,000 crores early teens kind of EBITDA margin business by 2030",
+     "market": null
+    },
+    "numbers_note": "The Beardo and Plix figures as stated add up to more than ₹1,150 crore, so the definitions of the portfolio figure and the brand figures evidently differ; the documents do not reconcile them. The ₹4,000 crore 2030 figure appears to cover all digital brands, including the food ones counted under Foods, so the items overlap.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹1,150 crore is about 8% of trailing sales of ₹14,692 crore. At the 25% base-case growth it would be roughly ₹2,250 crore in three years, about 11% of a ₹20,000 crore company; the stated ₹4,000 crore by 2030 for the wider digital business would be about 20%.",
+    "earnings_effect": "Profitability is improving: Beardo's margin has risen by 1,900 basis points and is in double digits, Plix is in high single digits, and management says margin gains in food and digital brands are a significant part of this year's EBITDA growth. Just Herbs is still loss-making and expected to break even over the next few quarters.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Over the years, our digital first personal care portfolio has grown to about INR1,150 crores and we have built some serious holistic internal capabilities to scale our digital brands profitably."
+     },
+     {
+      "doc": "T1",
+      "quote": "Since we took over the brand under Marico's leadership in 2020, the business has scaled by more than 6x and is expected to cross INR400 crores this year."
+     },
+     {
+      "doc": "T4",
+      "quote": "This began as an iterative thing, and we now have a pretty structured playbook, and we are pretty confident to have a INR4,000 crores early teens kind of EBITDA margin business by 2030."
+     }
+    ],
+    "watch": "Management itself says Plix at ₹800 crore will not grow 30-40%, and an analyst noted the portfolio's growth looks closer to 20%, so the ₹4,000 crore 2030 figure needs new brands or acquisitions."
+   },
+   {
+    "name": "Parachute Advansed Protein Shampoo (entry into shampoo in India)",
+    "kind": "product",
+    "what": "In May 2026 Marico entered the Indian shampoo category for the first time under the Parachute Advansed brand, in sachets and bottles across all channels, after running shampoos in Bangladesh, the Middle East and Vietnam. Management calls shampoo and almond hair oil its two big bets in the core and is spending heavily on advertising behind them. A protein hair conditioner has followed.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched 26 May 2026; expanded into general trade in July-August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "INR100 crores plus ARR this year with an aspiration to build it into a INR400 crores to INR500 crores ARR portfolio in the medium term",
+     "market": "Described only as a very large category in India; no figure given"
+    },
+    "numbers_note": "No current revenue is stated for the India shampoo; the ₹100 crore is a run-rate target for FY27. Shampoo across all countries and brands is said to be nearly 4% to 5% of total turnover.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The medium-term aspiration of ₹400-500 crore against a company of roughly ₹20,000 crore is about 2-2.5%, so this sits at the bottom of the band and only if the aspiration is met within about three years; this year's ₹100 crore target is under 1% of sales.",
+    "earnings_effect": "Currently an investment phase: a significant part of the 44% rise in advertising spend went to shampoo and almond oil. Management groups it with premium personal care, which it describes as a more profitable part of the mix.",
+    "evidence": [
+     {
+      "doc": "F026",
+      "quote": "Marico Limited, one of India’s leading FMCG companies, today announced the launch of Parachute Advansed Protein Shampoo, deepening the brand’s presence in the hair care segment and marking its entry into the hair cleansing category."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are witnessing very good traction in shampoos and are confident of achieving INR100 crores plus ARR this year with an aspiration to build it into a INR400 crores to INR500 crores ARR portfolio in the medium term."
+     },
+     {
+      "doc": "T1",
+      "quote": "Interestingly, shampoo as a category globally across different brands is beginning to contribute nearly 4% to 5% of our total turnover."
+     }
+    ],
+    "watch": "The category is dominated by multinationals, the product is under a year old, and repeat purchase once heavy launch advertising normalises is not yet shown."
+   },
+   {
+    "name": "Premium Personal Care portfolio (Livon serums, shampoo, male grooming, skin care)",
+    "kind": "business_line",
+    "what": "This is Marico's India premium personal care grouping outside the digital-first brands, led by Livon serums and the new shampoo. Its run rate has gone from ₹350 crore at the end of FY26 to about ₹450 crore in Q1 FY27 and above ₹500 crore in Q2 FY27. It overlaps with the shampoo item above.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Older franchise, accelerating in FY27 with the shampoo launch",
+    "numbers": {
+     "revenue_cr": 500,
+     "revenue_period": "annualised revenue run rate, Q2 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Growth portfolio should deliver 20% to 25% while improving profitability; drivers will be serums and shampoos",
+     "market": null
+    },
+    "numbers_note": "Run rate, not reported revenue; includes the India shampoo.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹500 crore is about 3.4% of trailing sales of ₹14,692 crore; at 20-25% growth it would be roughly ₹900-1,000 crore in three years, just under 5% of a ₹20,000 crore company (my arithmetic on stated figures).",
+    "earnings_effect": "Management says the shift to premium categories is margin-accretive and reduces dependence on commodity-linked businesses; no margin figure is given for this portfolio.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The portfolio comprising premium hair nourishment, hair cleansing, male grooming and skin care has crossed an annualized revenue run rate of INR500 crores."
+     }
+    ],
+    "watch": "Much of the recent jump coincides with the shampoo launch and pipeline filling, so the underlying growth rate is not yet clear."
+   },
+   {
+    "name": "4700BC gourmet snacking (Zea Maize acquisition)",
+    "kind": "acquisition",
+    "what": "Marico bought 93.27% of Zea Maize, owner of the premium gourmet snacking brand 4700BC, from PVR INOX in January 2026. This takes Marico into snacking, a category it was not in. Management says the brand is doing well on quick commerce and in gifting, and is tracking ahead of its acquisition assumptions.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Agreement 26 January 2026; completed 29 January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management said it should be able to share a definitive run rate by the end of next quarter",
+     "market": null
+    },
+    "numbers_note": "The documents excerpted here give no revenue or purchase price for 4700BC; its sales are inside the Foods run rate.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, price or target is stated for the brand on its own; it is one part of the ₹1,500 crore Foods run rate.",
+    "earnings_effect": "Loss-making at present; management expects breakeven significantly ahead of its target dates, with cost synergies being reinvested in advertising.",
+    "evidence": [
+     {
+      "doc": "F008",
+      "quote": "As part of the aforesaid strategic investment, the Company will acquire 93.27% of Zea Maize’s paid-up share capital from PVR INOX Limited (existing holding company), subject to terms and conditions of the definitive agreements."
+     },
+     {
+      "doc": "T1",
+      "quote": "And other good news is that I think the breakeven of 4700BC will be definitely significantly ahead of our target dates."
+     },
+     {
+      "doc": "T1",
+      "quote": "True Elements, 4700BC and Cosmix are scaling up in line with our plans, with growth accelerating sequentially."
+     }
+    ],
+    "watch": "No size is disclosed and snacking is outside Marico's existing categories, so the brand's contribution cannot yet be measured."
+   },
+   {
+    "name": "Cosmix functional wellness and plant protein (acquisition)",
+    "kind": "acquisition",
+    "what": "Marico bought 60% of Cosmix Wellness, a digital-first functional wellness brand selling plant and yeast protein, in February 2026 and raised the stake to 80% in November 2026. It is one of four brands through which Marico plans to play protein, and management says it will soon move into vitamins, minerals and supplements.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Agreement 4 February 2026; completed 5 February 2026; stake raised to 80% on 6 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Tracking ahead of acquisition assumptions; a definitive run rate to be shared by the end of next quarter",
+     "market": null
+    },
+    "numbers_note": "No revenue or price is given in the excerpts provided; its sales sit inside the Foods run rate.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no standalone revenue or target for Cosmix.",
+    "earnings_effect": "Already profitable with high-teens operating margins, so it adds to margin within the Foods platform.",
+    "evidence": [
+     {
+      "doc": "F050",
+      "quote": "Consequently, the Company’s aggregate stake in Cosmix Wellness has increased from 60% to 80% of its paid-up share capital."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think Cosmix is also very profitable, as you know, makes high-teens operating margins."
+     }
+    ],
+    "watch": "Competition in plant protein is intense, with many start-ups and private labels discounting, as an analyst pointed out on the Q1 call."
+   },
+   {
+    "name": "Almond hair oil challenger franchise",
+    "kind": "product",
+    "what": "Marico is building an almond hair oil franchise to challenge the incumbent leader, comparing it to how it took leadership in amla oil. It is one of the two big bets in the core, alongside shampoo, and is receiving a significant share of the higher advertising spend.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Called out as a focus from Q1 FY27; start date not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Annualized revenue run rate of over INR100 crores by FY28; INR200 crore to INR250 crores ARR franchise by FY30",
+     "market": null
+    },
+    "numbers_note": "No current revenue stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Even the FY30 aspiration of ₹200-250 crore is a little over 1% of a ₹20,000 crore company; the FY28 target of ₹100 crore is under 1%.",
+    "earnings_effect": "The mid and premium hair oil segment it belongs to is described as both growth and margin accretive, but almond oil is currently in an advertising-heavy investment phase.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We remain on track to scale it to an annualized revenue run rate of over INR100 crores by FY28 with a medium-term aspiration of being a scaled challenger by building it into a INR200 crore to INR250 crores ARR franchise by FY30."
+     }
+    ],
+    "watch": "An analyst noted other hair oil companies have tried this without much success and the category leader is doing well."
+   },
+   {
+    "name": "Saffola cold-pressed oils",
+    "kind": "product",
+    "what": "Marico has launched cold-pressed oils under Saffola and is cutting back low-margin entry variants of Saffola edible oil at the same time. Management calls cold-pressed the category of the future and expects it to be a sizable part of Saffola by next year.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launch date not stated; discussed from the Q1 FY27 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "By the next year, it will be a sizable portion of the Saffola business",
+     "market": null
+    },
+    "numbers_note": "No revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only the statement that it will be a sizable portion of Saffola by next year, with no figure for cold-pressed or for Saffola oils alone.",
+    "earnings_effect": "Gross margin is described as far superior to core Saffola edible oil; the accompanying cull of low-margin variants is causing a high single-digit volume decline in Saffola oils for another two to three quarters.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "And I believe by the next year, it will be a sizable portion of the Saffola business."
+     },
+     {
+      "doc": "T4",
+      "quote": "It is far superior to the core Saffola Edible Oil gross margin."
+     },
+     {
+      "doc": "T1",
+      "quote": "At the same time, our premium portfolio, led by cold pressed oils and Saffola Total continued to grow significantly ahead of the overall franchise."
+     }
+    ],
+    "watch": "Saffola edible oil volumes are falling while the mix is reset, and no number shows cold-pressed is large enough to offset that."
+   },
+   {
+    "name": "Skinetiq in Vietnam (Candid skincare and Murad distribution)",
+    "kind": "acquisition",
+    "what": "Marico's Vietnam subsidiary bought 75% of Skinetiq, which owns the digital-first skincare brand Candid and holds exclusive Vietnam distribution rights for Murad. It adds science-backed skincare to a Vietnam business that has been in male and female personal care.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Agreement 9 February 2026; completed 2 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue or price appears in the excerpts provided. Vietnam as a whole had revenue of ₹653 crore in FY26, before this acquisition.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no figure for Skinetiq; all of Vietnam was ₹653 crore in FY26, under 5% of group sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F021",
+      "quote": "Further to the above, we wish to inform you that the aforesaid transaction has been completed on April 2, 2026, pursuant to which Skinetiq has become a subsidiary of MSEA and consequently, a subsidiary of the Company."
+     },
+     {
+      "doc": "F015",
+      "quote": "As part of the aforesaid strategic investment, MSEA will acquire 75% of total shares of Skinetiq from its existing shareholders, subject to receipt of requisite regulatory approvals and terms of the definitive agreements."
+     }
+    ],
+    "watch": "Management did not discuss Skinetiq on either of the last two calls, so its size and progress are unknown."
+   },
+   {
+    "name": "Bonorizon Consumer Ventures (51% international venture)",
+    "kind": "partnership",
+    "what": "In November 2026 Marico agreed to take 51% of Bonorizon Consumer Ventures through a fresh share subscription, as a venture with its founders to pursue growth in global markets. The filing excerpt does not say which products or countries it covers.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Agreements announced 6 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No investment amount or revenue is visible in the excerpt provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, investment value or target for the venture.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F051",
+      "quote": "As part of the venture, the Company will acquire 51% of Bonorizon’s equity share capital and voting rights through primary subscription, subject to the terms and conditions of the definitive agreements."
+     }
+    ],
+    "watch": "Nothing is disclosed about what the venture will sell or where, so it cannot be sized."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-26",
+    "kind": "acquisition",
+    "with": "Zea Maize Private Limited (brand 4700BC), bought from PVR INOX Limited",
+    "what": "Acquisition of 93.27% of the company that owns the premium gourmet snacking brand 4700BC; completed on 29 January 2026.",
+    "opens": "Entry into premium gourmet snacking, a category Marico was not in.",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "As part of the aforesaid strategic investment, the Company will acquire 93.27% of Zea Maize’s paid-up share capital from PVR INOX Limited (existing holding company), subject to terms and conditions of the definitive agreements."
+   },
+   {
+    "date": "2026-02-04",
+    "kind": "acquisition",
+    "with": "Cosmix Wellness Private Limited (brand Cosmix) and its founders",
+    "what": "Acquisition of 60% of a digital-first functional wellness brand, completed 5 February 2026; stake later raised to 80%.",
+    "opens": "A premium plant-protein and wellness brand, with a planned move into vitamins, minerals and supplements.",
+    "value_cr": null,
+    "doc": "F013",
+    "quote": "As part of the aforesaid strategic investment, the Company will acquire 60% of Cosmix Wellness’ paid-up share capital from its Founders, subject to terms and conditions of the definitive agreements."
+   },
+   {
+    "date": "2026-11-06",
+    "kind": "acquisition",
+    "with": "Cosmix Wellness Private Limited",
+    "what": "Purchase of a further 20% of Cosmix Wellness.",
+    "opens": "Greater ownership of an already profitable brand; nothing new opened.",
+    "value_cr": null,
+    "doc": "F050",
+    "quote": "Consequently, the Company’s aggregate stake in Cosmix Wellness has increased from 60% to 80% of its paid-up share capital."
+   },
+   {
+    "date": "2026-02-09",
+    "kind": "acquisition",
+    "with": "Skinetiq Joint Stock Company, Vietnam (brand Candid; distributor of Murad)",
+    "what": "Marico South East Asia acquired 75% of Skinetiq; completed 2 April 2026.",
+    "opens": "Digital-first and clinical skincare in Vietnam.",
+    "value_cr": null,
+    "doc": "F015",
+    "quote": "As part of the aforesaid strategic investment, MSEA will acquire 75% of total shares of Skinetiq from its existing shareholders, subject to receipt of requisite regulatory approvals and terms of the definitive agreements."
+   },
+   {
+    "date": "2026-11-06",
+    "kind": "joint_venture",
+    "with": "Founders of Bonorizon Consumer Ventures Private Limited",
+    "what": "Marico will subscribe to new shares for 51% of Bonorizon as a strategic venture.",
+    "opens": "Described only as strengthening the international growth strategy across global markets.",
+    "value_cr": null,
+    "doc": "F051",
+    "quote": "As part of the venture, the Company will acquire 51% of Bonorizon’s equity share capital and voting rights through primary subscription, subject to the terms and conditions of the definitive agreements."
+   },
+   {
+    "date": "2026-10-05",
+    "kind": "acquisition",
+    "with": "Satiya Nutraceuticals Private Limited (brand Plix), founders and other shareholders",
+    "what": "Agreement to buy a further 38.18% in tranches; 24.09% acquired so far.",
+    "opens": "Fuller ownership of Marico's largest digital-first brand; nothing new opened.",
+    "value_cr": null,
+    "doc": "F045",
+    "quote": "As part of the aforesaid transaction, the Company has currently acquired 24.09% stake in Satiya Nutraceuticals, thereby increasing its aggregate stake from 60% to 84.09% on a fully diluted basis."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Copra (the raw material for coconut oil) has fallen about 35% from last year's peak, lifting gross margin by about 600 basis points in Q2 FY27 and allowing a price cut that drove 13% Parachute volume growth.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "On the cost front, copra prices have stayed rangebound about 35% below last year's peak."
+   },
+   {
+    "condition": "Crude-linked inputs (packaging polymers, liquid paraffin) and vegetable oils are rising on geopolitical tension in West Asia and weather concerns.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Crude linked derivatives and vegetable oils, however, have risen further on the back of geopolitical developments and weather-related concerns."
+   },
+   {
+    "condition": "Supply chain shocks and input shortages are hurting smaller and regional competitors more than large players, helping Marico gain share (Parachute volume share at a new high of 60%).",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But usually, in tough times, it is the smaller players, regional players who get squeezed and the larger players consolidate."
+   },
+   {
+    "condition": "Quick commerce is growing fast as a sales channel in India and is about 5% of India revenue excluding digital brands; it particularly helps the digital and snacking brands.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "Quick commerce continued its accelerated scale up, reporting more than 50% growth for our core business."
+   },
+   {
+    "condition": "Demand in Bangladesh, Marico's largest overseas market, is soft because of persistent inflation; growth there was 5% in constant currency in Q2 FY27.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The business recorded sequential improvement despite continued demand softness amidst persistent inflation and a broader macroeconomic challenge."
+   }
+  ],
+  "summary": "What is new at Marico is a shift away from coconut oil and edible oil towards three growth engines: Foods (₹1,500 crore run rate, about 10% of trailing sales), digital-first brands (about ₹1,150 crore, about 8%) and Premium Personal Care (₹500 crore run rate). Together, management expects these to rise from about 23% of India revenue in FY26 to about 27% in FY27 and about 33% by FY30. The newest pieces are small or unsized: the India shampoo launched in May 2026 targets ₹100 crore this year and ₹400-500 crore in the medium term, almond hair oil targets ₹100 crore by FY28, and the documents give no revenue for 4700BC snacking, Cosmix, Skinetiq in Vietnam or the Bonorizon venture. Foods and digital brands can each plausibly reach 10-25% of sales in about three years, while shampoo, almond oil and cold-pressed oils are individually only a few percent or less of sales. On earnings, management says margin gains in food and digital brands, a richer mix and cheaper copra are driving this year's profit. On the latest call it raised FY27 EBITDA growth guidance from about 20% to the mid-twenties and now aspires to reach ₹20,000 crore of revenue in FY29, a year early, with at least mid-teens EBITDA growth after this year. Still unproven are whether the shampoo holds once launch advertising (up 44% in the quarter) normalises, how large the new acquisitions really are, and how much of this year's margin gain is the copra cycle, with crude-linked costs rising against it.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,1030 @@
+{
+ "symbol": "TECHM",
+ "stamp": "874202fb8b662484d6f56aab152528b1",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:38:13",
+ "usage": {
+  "input": 148236,
+  "output": 19533,
+  "seconds": 170
+ },
+ "cost_usd": 1.9672079999999998,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 61361.0,
+   "sales_prev_ttm_cr": 54016.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 16180.0,
+   "sales_growth_latest_quarter": 0.15612718828152916,
+   "opm_pct": 18.0,
+   "industry": "Computers - Software & Consulting",
+   "broad_industry": "IT - Software",
+   "market_value_rank": 61
+  },
+  "left_out": [
+   "the end of P2 (it runs to 121,095 characters)",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-07-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106706236",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-04-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106603126",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-01-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106502363",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-07",
+    "title": "Investor presentation",
+    "doc_id": "106879937",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-15",
+    "title": "Investor presentation",
+    "doc_id": "106818832",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — Special Window for Re-lodgement of Transfer Requests of Physical Shares of the Company.",
+    "doc_id": "106441837",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Diversification/Disinvestment — Diversification/Disinvestment",
+    "doc_id": "106442293",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — the Newspaper Advertisement - Disclosure under Regulations 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106443706",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Amalgamation/Merger — Plan of Merger",
+    "doc_id": "106458462",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106462111",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Sale or disposal — Intimation under Regulation 30 of the Securities and Exchange Board of India (ListingObligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulation ) Liquidation of wholly-owned subsidiary of the Company.",
+    "doc_id": "106464465",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106464679",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106465437",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106468204",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106468247",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106468277",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106472643",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — ESG rating",
+    "doc_id": "106474133",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106474462",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Sale or disposal — Cessation of a wholly-owned subsidiary.",
+    "doc_id": "106478905",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Outcome of Board Meeting — Tech Mahindra Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106499071",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Outcome of Board Meeting — Board meeting held on January 16, 2026.",
+    "doc_id": "106499074",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Press Release — a press release dated January 16, 2026, titled \"Press Release on the financial results for the quarter ended 31 December 2025\".",
+    "doc_id": "106499091",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106499099",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106503808",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Press Release — a press release dated March 02, 2026, titled \"Orange Business and Tech Mahindra to forge strategic partnership to accelerate end-to-end digital transformation for enterprise customers worldwide, focusing on AI, automation and secure digital platforms\".",
+    "doc_id": "106547949",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106552443",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106553754",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106559342",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106577137",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "General Updates — Newspaper Advertisement published regarding information on opening of Special Window to facilitate transfer and dematerialisation of physical securities which were executed prior to 1st April, 2019.",
+    "doc_id": "106581843",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Outcome of Board Meeting — Tech Mahindra Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106596816",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 22, 2026.",
+    "doc_id": "106596819",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Press Release — a press release dated April 22, 2026, titled \"Press Release on the financial results\".",
+    "doc_id": "106596822",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Updates — '39th Annual General Meeting of the Company is scheduled to be held on 17th July, 2026'.",
+    "doc_id": "106596824",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — There is no change in financial results, enclosing machine readable copy of outcome of Board meeting.",
+    "doc_id": "106598217",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106606486",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — the Newspaper Advertisement published today.",
+    "doc_id": "106640885",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106671494",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106671796",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — Letter to Shareholders.",
+    "doc_id": "106671798",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — the Newspaper Advertisement published today regarding:1. Completion of dispatch of Notice of 39th AGM and Integrated Annual Report 2025-26;2. Remote e-voting and e-voting facility during the 39th AGM provided to the Members.",
+    "doc_id": "106674082",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — the Newspaper Advertisement Published today regarding:1. Completion of dispatch of Notice of 39th AGM and Integrated Annual Report 2025-26;2. Remote e-voting and e-voting facility during the 39th AGM provided to the Members.",
+    "doc_id": "106674297",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106680246",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106683876",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Outcome of Board Meeting — Tech Mahindra Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106700185",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 16, 2026.",
+    "doc_id": "106700192",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Press Release — a press release dated July 16, 2026, titled \"Press Release\".",
+    "doc_id": "106700196",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106700609",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — Notice to Shareholders regarding Scheme of Merger between Zen3 Infosolutions Private Limited, Tech Mahindra Enterprise Services Limited, Begig Private Limited and Tech Mahindra Limited",
+    "doc_id": "106703602",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106705690",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) ESG Rating",
+    "doc_id": "106713425",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106733042",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106767764",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Sale or disposal — Liquidation of step down subsidiary of the Company",
+    "doc_id": "106813205",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Sale or disposal — Liquidation of a stepdownsubsidiary of the Company",
+    "doc_id": "106813301",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — Tech Mahindra Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106818798",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Bonus — Tech Mahindra Limited has informed the Exchange that the Board of Directors at its meeting held on October 15, 2026, have considered and approved bonus at the ratio of 1 : 1, i.e 1 Equity Shares for every 1 Equity Shares held.",
+    "doc_id": "106818810",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — a press release dated October 15, 2026, titled \"Press Release on the financial results\".",
+    "doc_id": "106818828",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — newspaper advertisement published regarding the notice of loss of share certificates",
+    "doc_id": "106819825",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — completion of dispatch of Notice of Postal Ballot dated 15 October 2026 and remote e-voting details.",
+    "doc_id": "106826010",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106850042",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106874702",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — Transfer of Equity Shares from Tech Mahindra ESOP Trust to Stock Option grantees",
+    "doc_id": "106874762",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Amalgamation/Merger — Plan of Merger of wholly owned subsidiaries",
+    "doc_id": "106878431",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Other Restructuring — incorporation of a step down subsidiary",
+    "doc_id": "106884727",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — Transfer of Equity Shares from Tech Mahindra ESOP Trust to Stock Option grantees",
+    "doc_id": "106884794",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Tech Mahindra sells IT services and business process services (BPS) to large enterprises worldwide. In the September 2026 quarter IT was ₹13,612 crore (about 84% of revenue) and BPS ₹2,568 crore (about 16%), out of ₹16,180 crore. Communications (telecom) is its largest vertical, followed by manufacturing, BFSI, hi-tech, retail/travel/logistics and healthcare; Comviva (telecom software) and Pininfarina (design) are portfolio companies. Management is in the last year of a three-year turnaround targeting above-peer growth and a 15% EBIT margin for FY27; the AI Day deck shows 14.8% EBIT in Q2 FY27, which is a different measure from the data source's 18% operating margin.",
+  "new": [
+   {
+    "name": "AI-led services: Project Helix, TechM Orion agentic platform, agentic development and modernization services",
+    "kind": "technology",
+    "what": "The company has rebuilt its service lines around agentic AI. It has its own orchestration platform (TechM Orion), more than 350 deployable agents, and a relaunched application portfolio called agentic development and modernization services, all brought together under Project Helix. Management says all its large deals now include AI and 95% of top accounts have some GenAI work. It matters because AI both shrinks traditional work (productivity passed to clients) and opens modernization, data and AI-operations work.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Orion is dated July 2025 in the AI Day deck; Helix was named at the April 2026 analyst day; the agentic development and modernization portfolio was launched in Q1 FY27 (April-June 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "$1.2T opportunity in AI services by 2030 (Gartner, as cited in the AI Day deck)"
+    },
+    "numbers_note": "Management has explicitly declined to report AI revenue so far. The only company-wide targets are above-peer growth and 15% EBIT for FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no AI revenue, order value or target to size it by; management says every project uses some AI and it has not yet found a credible metric. The only hard figures are operational: 350+ agents, 7% AI-only productivity gain, 91% of associates AI-enabled.",
+    "earnings_effect": "Two-sided. The CFO shows revenue compression in application maintenance, testing and contact-centre work, with expansion from modernization and AI operations to follow. AI productivity in fixed-price projects is the main margin lever (fixed-price margins are about 8 points below time-and-material), but AI investment is rising and management expects productivity pressures from AI.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "A key milestone has been the launch of our agentic development and modernization services portfolio."
+     },
+     {
+      "doc": "T2",
+      "quote": "As you can notice, we have not reported a number that you might have been expecting, which is around the revenue from AI, but I think as we progress over the next year we will start making sure that we start thinking about it differently."
+     },
+     {
+      "doc": "P1",
+      "quote": "Four straight quarters of New Deal Wins above $1B; All our large deals now include AI"
+     }
+    ],
+    "watch": "There is no disclosed AI revenue, so it is unproven whether new AI-led scope outweighs the price deflation AI brings to existing fixed-price and BPS work."
+   },
+   {
+    "name": "AI operations and AI-training services inside BPS",
+    "kind": "business_line",
+    "what": "The BPS arm now works for technology and hi-tech companies that build AI models: data annotation, model fine-tuning, evaluation and running AI operations. In April 2026 management said this was close to one-tenth of BPS business. In Q1 FY27 the largest BPS deal was an AI engagement with a large hi-tech player, and AI operations made up the overwhelming majority of BPS deal value won. The December 2026 AI Day set this out as a 'new markets' pillar with six service lines to build.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "First quantified in April 2026 (about one-tenth of BPS); laid out as a formal strategy pillar on 7 December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "$11-14Bn current TAM growing at ~35% CAGR (AI Day deck)"
+    },
+    "numbers_note": "No revenue is stated for this line. BPS segment revenue as a whole was ₹9,048 crore in FY26 and ₹5,035 crore in H1 FY27 (up about 17% on H1 FY26), converted from Rs million.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "BPS is about 16% of company sales and management said close to one-tenth of BPS is AI-model work, which implies roughly 1.5% of sales today. With AI operations now most of BPS deal value won and a stated market growing about 35% a year, it could plausibly reach 2-5% of sales in three years; this is a judgement, not a company target.",
+    "earnings_effect": "Not stated for this line. The BPS segment as a whole earns a lower segment margin than IT (about 17.6% against 22.1% in Q2 FY27, from the segment table).",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "in BPS is working with technology players, high-tech players creating their AI models, continuously fine-tuning them and managing them over a period of time"
+     },
+     {
+      "doc": "T1",
+      "quote": "The largest this quarter was a marquee AI engagement with a large high-tech player, one of the largest AI-led BPS deals."
+     },
+     {
+      "doc": "T1",
+      "quote": "Across our wins this quarter, AI operations contributed an overwhelming majority of our total BPS deal TCV."
+     }
+    ],
+    "watch": "The work depends on a small number of hi-tech clients whose spending management itself calls volatile, and no deal value or margin is disclosed."
+   },
+   {
+    "name": "Two telecom mega deals: European telco (over $500 million) and Orange Business five-year partnership",
+    "kind": "order",
+    "what": "In the December 2025 quarter the company won a five-year application modernization deal worth over $500 million with a leading European telco, described as one of the largest wins in its history and entirely net new revenue. In March 2026 it added a five-year global partnership with Orange Business. These sit in its core telecom vertical, but they are large against sales and underpin FY27 growth; in July 2026 management said one of the two had not started ramping at all.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "European telco deal announced 16 January 2026; Orange Business partnership announced 2 March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 4470,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Order value is the European telco deal only, stated as 'exceeding $500 million', converted at about ₹89.4 per US$ (the rate implied by that call's ₹14,393 crore for $1,610 million). The Orange Business deal value is not stated.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "$500 million over five years is about $100 million a year, roughly 1.6% of FY26 revenue of $6,385 million; the CFO said the first-year contribution will be lower because the ramp is not linear. The second mega deal is unsized, so the two together are judged to fall in the 2-5% band.",
+    "earnings_effect": "Management says the as-sold margins of its large deals are accretive at portfolio level and that it has not signed a money-losing deal. Against that, transition costs are being absorbed and large-deal ramp-ups are onsite-heavy, some with rebadged staff, which limits the offshore margin lever this year.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "This is a strategic engagement with a leading European telco, one of the largest wins in the company's history, with a total contract value exceeding $500 million over five years."
+     },
+     {
+      "doc": "T1",
+      "quote": "Look, I think one of these deals will only start to ramp up, has not ramped up in Q1 at all, so we will see the impact in subsequent quarters only."
+     }
+    ],
+    "watch": "Ramp-up timing and execution on a multi-year modernization deal could dilute margins, and management flags volatility at a large US telecom client in the same vertical."
+   },
+   {
+    "name": "Aerospace and defence within manufacturing",
+    "kind": "customer_class",
+    "what": "Manufacturing at Tech Mahindra was historically auto-heavy. Over the two-year turnaround it built an aerospace and defence practice organically, which management says has been a huge growth driver and offset weak US auto. Recent wins include a European aircraft maker (support engineering across all programs) and a global aerospace and defence company (database administration).",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Built during the turnaround that began in April 2024; called out as a growth driver through FY26 and FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No aerospace revenue is disclosed. The manufacturing vertical as a whole grew 17.2% year on year in Q1 FY27, partly from a one-off early delivery on a European auto program.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give growth only for the whole manufacturing vertical (5.9% in FY26, 17.2% year on year in Q1 FY27) and never split out aerospace revenue or deal value.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In manufacturing, we opened up aerospace in a very significant way and it's been a huge growth driver for us, which has compensated for the somewhat slower movement that we've seen on the auto side."
+     },
+     {
+      "doc": "T2",
+      "quote": "despite that our manufacturing business has grown because we have diversified in a very significant way in aerospace and defense organically."
+     }
+    ],
+    "watch": "Part of recent manufacturing growth was a pulled-forward European auto delivery that the CFO said would cost 1% to 1.3% the following quarter, so aerospace's true contribution is not visible."
+   },
+   {
+    "name": "Acquisition of Avant Techno Solutions (Alluri Technologies Inc.), payments and wealth platforms",
+    "kind": "acquisition",
+    "what": "A step-down subsidiary agreed on 30 April 2026 to buy Alluri Technologies Inc. (Avant), a Canada-based firm specialising in payments modernization and wealth platforms. It is the first of the 'tuck-in' acquisitions management said it would start doing, and it deepens the BFSI sub-verticals (payments, wealth) the company has chosen to focus on. It is consolidated as a subsidiary in the September 2026 results.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Share purchase agreement signed 30 April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Neither the purchase price nor Avant's revenue appears in the documents provided.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "In Q1 FY27 constant-currency growth was 6.6% year on year in total and 6.2% organic, so all acquired revenue together added at most about 0.4 points of growth.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During the quarter, we also announced the acquisition of Avant Techno Solutions, a Canada-based firm specializing in payments modernization and wealth platforms."
+     },
+     {
+      "doc": "T1",
+      "quote": "Avant Techno Solutions adds capabilities and client relevance in areas where we see sustained long-term demand."
+     }
+    ],
+    "watch": "BFSI is still a small vertical for the company, and the deal's price, revenue and margins are undisclosed."
+   },
+   {
+    "name": "Domain-specific and sovereign AI models (Indus, telecom small language models)",
+    "kind": "product",
+    "what": "The company builds its own compact AI models: the Indus language model, an education model with NVIDIA, and a telecom model trained on an operator's own data that the AI Day deck shows in live production testing. It is building a small language model with an agent harness for one telco client and took part in India's national AI mission. It matters as a differentiator against generic large models, but the documents show no revenue from it.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Indus predates the period; client-specific telecom models and the sovereign-model offering are described through FY26 and FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, deal value or target is given. In January 2026 the CEO said revenue from building models for clients is 'a very small number'.",
+    "earnings_effect": "Investment phase; the CFO lists the company's own models and training infrastructure among R&D investments. Margin effect is not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are also investing in domain-specific and sovereign AI, with purpose-built models that understand industry terminology, operate securely, reduce inference cost, and provide stronger contextual accuracy than generic models in specialized environments."
+     },
+     {
+      "doc": "T1",
+      "quote": "For one of our telco clients, we're building out a small language model, but then the client also wanted us to fit a harness onto the small language model so that it could drive agent-based action."
+     }
+    ],
+    "watch": "It is unproven that clients will pay meaningfully for the company's own models rather than using frontier models directly."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-16",
+    "what": "Five-year modernization of a European telco's applications across CIO and CTO domains; all net new revenue, delivery starting in H1 FY27",
+    "customer": "A leading European telco (not named)",
+    "value_cr": 4470,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "This is a strategic engagement with a leading European telco, one of the largest wins in the company's history, with a total contract value exceeding $500 million over five years."
+   },
+   {
+    "date": "2026-03-02",
+    "what": "Five-year global partnership counted by management as its second mega deal; value not stated",
+    "customer": "Orange Business",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "Notably, we've secured two mega deals over consecutive quarters aimed at accelerating innovation, strengthening digital resilience, and delivering AI-led operational efficiencies."
+   },
+   {
+    "date": "2026-07-16",
+    "what": "Large-scale AI operations engagement in BPS, the largest BPS deal of Q1 FY27",
+    "customer": "A large high-tech player (not named)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "The largest this quarter was a marquee AI engagement with a large high-tech player, one of the largest AI-led BPS deals."
+   },
+   {
+    "date": "2026-07-16",
+    "what": "Multi-year engagement to build an AI-first private cloud platform",
+    "customer": "Telefonica Germany",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In Europe, we expanded our relationship with Telefonica Germany through a multi-year engagement to build an AI-first private cloud platform."
+   },
+   {
+    "date": "2026-07-16",
+    "what": "Integrated applications and infrastructure managed services, with pricing tied to outcomes",
+    "customer": "A leading regional healthcare system in the US (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "A leading regional healthcare system in the US selected Tech Mahindra as a strategic partner for an integrated applications and infra managed services engagement."
+   },
+   {
+    "date": "2026-07-16",
+    "what": "HD map development and maintenance for autonomous driving rollout",
+    "customer": "An American autonomous driving technology company (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We were selected by an American autonomous driving technology company to enhance the scale rollout of fully autonomous technology across US cities and global markets."
+   },
+   {
+    "date": "2026-07-16",
+    "what": "End-to-end database administration services",
+    "customer": "A leading global aerospace and defense company (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "A leading global aerospace and defense company selected TechM to provide end-to-end database administration services across a complex, mission-critical environment"
+   },
+   {
+    "date": "2026-04-22",
+    "what": "Sole strategic partner for infrastructure, cloud, service desk and end-user computing",
+    "customer": "A Fortune 500 energy major (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "A Fortune 500 energy major chose us as the sole strategic partner to run and manage infrastructure, cloud, service desk, end-user computing and allied services, while driving measurable efficiency across the technology estate."
+   },
+   {
+    "date": "2026-01-16",
+    "what": "Support engineering across all aircraft programs",
+    "customer": "A leading European aerospace manufacturer (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "We were selected by a leading European aerospace manufacturer as a strategic partner to provide support engineering across all aircraft programs."
+   },
+   {
+    "date": "2026-01-16",
+    "what": "Transformation and systems integration, consolidating operations under a single partner",
+    "customer": "A leading US-based communications provider (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "We were selected by a leading U.S.-based comps provider to lead its transformation and systems integration initiatives."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-02",
+    "kind": "partnership",
+    "with": "Orange Business",
+    "what": "Proposed five-year strategic partnership covering joint go-to-market and transformation of Orange Business's technology estate",
+    "opens": "Access to Orange Business's international enterprise customers for AI, automation, cloud and cybersecurity work",
+    "value_cr": null,
+    "doc": "F021",
+    "quote": "Orange Business and Tech Mahindra to forge strategic partnership to accelerate end-to-end digital transformation for enterprise customers worldwide, focusing on AI, automation and secure digital platforms"
+   },
+   {
+    "date": "2026-04-30",
+    "kind": "acquisition",
+    "with": "Avant Techno Solutions (Alluri Technologies Inc.), Canada",
+    "what": "Acquisition, in one or more tranches, of a payments modernization and wealth platforms specialist",
+    "opens": "Deeper capability in payments and wealth, the BFSI sub-verticals the company has prioritised",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "During the quarter, we also announced the acquisition of Avant Techno Solutions, a Canada-based firm specializing in payments modernization and wealth platforms."
+   },
+   {
+    "date": "2026-07-01",
+    "kind": "acquisition",
+    "with": "Alyis Serviços Técnicos LTDA (bought from Orange Business Services Brasil)",
+    "what": "Purchase of 100% of a small Brazilian services entity",
+    "opens": "A small Brazilian entity taken over from Orange Business; nothing further is stated",
+    "value_cr": 2.2,
+    "doc": "P2",
+    "quote": "On July 1, 2026, Tech Mahindra Servicos De Informatica S.A, a wholly-owned subsidiary of the Company, acquired 100% equity interest in Alyis Serviços Técnicos LTDA for a consideration of BRL 1.2 million (Rs. 22 million)."
+   },
+   {
+    "date": "2026-07-27",
+    "kind": "acquisition",
+    "with": "Midad Company Limited (minority holder in Tech Mahindra Arabia)",
+    "what": "Buyout of the remaining 20% of Tech Mahindra Arabia after the partner exercised a put option",
+    "opens": "Full ownership of the Saudi subsidiary; no new business",
+    "value_cr": 214.8,
+    "doc": "P2",
+    "quote": "acquired the remaining 20% equity interest in Tech Mahindra Arabia Limited for a consideration of SAR 83.7 million (Rs. 2,148 million)"
+   },
+   {
+    "date": "2026-11-06",
+    "kind": "acquisition",
+    "with": "Public shareholders of Pininfarina S.p.A",
+    "what": "Voluntary tender offer by subsidiary PF Holdings for the Pininfarina shares it does not own; a holder of 10.02% has committed to tender",
+    "opens": "Moves Pininfarina toward full ownership; no new business",
+    "value_cr": null,
+    "doc": "F057",
+    "quote": "acquisition of upto 13,700,787 ordinary shares (representing 17.42%) of Pininfarina S.p.A"
+   },
+   {
+    "date": "2026-07-16",
+    "kind": "technology_tie_up",
+    "with": "Microsoft",
+    "what": "Joint AI-driven 5G network digital twin solution for telecom operators",
+    "opens": "Autonomous network operations offering for communications service providers",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "One example is our collaboration with Microsoft on AI-driven 5G network digital twin solutions for autonomous network operations."
+   },
+   {
+    "date": "2026-04-22",
+    "kind": "technology_tie_up",
+    "with": "NVIDIA",
+    "what": "AI-powered reasoning agent for telecom network operations",
+    "opens": "A product aimed at telcos moving to autonomous networks",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "With NVIDIA, we partnered to introduce an industry-first AI-powered telco network operations reasoning agent."
+   },
+   {
+    "date": "2026-07-16",
+    "kind": "partnership",
+    "with": "Kitsa",
+    "what": "Agentic AI medical writing solutions",
+    "opens": "An AI offering for pharma and biotech clients",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Another example is our partnership with Kitsa, the AI operating system for clinical startups, to advance agentic AI-driven medical writing solutions for the global pharma and biotech industry."
+   },
+   {
+    "date": "2026-01-16",
+    "kind": "partnership",
+    "with": "Google",
+    "what": "Partnership to take Gemini Enterprise to enterprise clients",
+    "opens": "A channel for enterprise AI adoption work; Orion agents are also listed on Google's marketplace",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "In line with this, our partnership with Google, positions us well to accelerate enterprise adoption of Gemini Enterprise, levering Gemini 2.5 multimodal models to drive human-centered innovation and scale AI adoption across global enterprises."
+   },
+   {
+    "date": "2026-01-16",
+    "kind": "mou",
+    "with": "University of Texas at Dallas",
+    "what": "MoU for AI research and skills, alongside the first Makers Lab in the US at Dallas",
+    "opens": "US-based AI research and talent pipeline",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "We have also signed an MoU with the University of Texas at Dallas for AI-led innovation, skill development and research."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Enterprise AI is moving from pilots to production, creating demand for modernization, data and agentic operations work",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "AI adoption is moving beyond pilots into production ecosystems."
+   },
+   {
+    "condition": "AI makes traditional services work more productive, so revenue per unit of existing work compresses and pricing has to change",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Some traditional work will become more productive and require new commercial constructs."
+   },
+   {
+    "condition": "Clients, especially telcos in Europe and Asia, are consolidating their long tail of IT vendors",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "So, I feel consolidation will drive a lot of growth for us, and the software portfolio that we have, especially with Comviva, which is growing much, much faster than the rest of the company, is driving that differentiation."
+   },
+   {
+    "condition": "Competitors are bidding aggressively, including very high productivity commitments baked into multi-year deals",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Clearly, there is a ton of competition out and our competition at times is doing irrational things, but aside from that we remain as they would say cautiously optimistic about the demand environment for the rest of the year and our ability to execute."
+   },
+   {
+    "condition": "Memory and chip prices are rising sharply, which makes fixed-price infrastructure deals riskier",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "As you know, memory prices and chip prices are increasing significantly, and we are not willing to guarantee those for the customer, right?"
+   }
+  ],
+  "summary": "The main change at Tech Mahindra is a turnaround now showing in the numbers rather than a new business: constant-currency growth went from 0.6% in FY26 to 6.6% in Q1 FY27 and 7.2% in Q2 FY27, and EBIT margin from 12.6% in FY26 to 14.8% in Q2 FY27. What is genuinely new is the AI layer (Project Helix, the Orion agentic platform, relaunched agentic service lines), but management does not disclose any AI revenue, so its size cannot be set against the ₹61,361 crore of trailing sales. The one new line that can be sized is AI-model work in BPS, at roughly a tenth of BPS, or about 1.5% of company sales. It now makes up most BPS deal wins and could reach 2-5% of sales. Two telecom mega deals, one over $500 million for five years (about 1.6% of revenue a year at full run-rate), and last-twelve-month deal wins of $4,270 million give growth visibility in the existing business. Aerospace and defence is a fast-growing extension of manufacturing, and the Avant acquisition is small (under half a point of growth). On earnings, AI productivity in fixed-price work is the main lever to the 15% target, offset by wage hikes from Q2 FY27, heavier AI investment and onsite-heavy deal ramp-ups. Still unproven: whether new AI scope outweighs the price deflation AI causes in existing work, and whether the mega deals ramp on time at the margins promised.",
+  "nothing_new_because": null
+ }
+}

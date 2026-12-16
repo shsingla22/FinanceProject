@@ -1,0 +1,1706 @@
+{
+ "symbol": "NTPC",
+ "stamp": "503519df44b356de1fb953d3f1c7f252",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:27:41",
+ "usage": {
+  "input": 138526,
+  "output": 19042,
+  "seconds": 165
+ },
+ "cost_usd": 1.869888,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 200543.0,
+   "sales_prev_ttm_cr": 186751.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 54270.0,
+   "sales_growth_latest_quarter": 0.21181672025723475,
+   "opm_pct": 29.0,
+   "industry": "Power Generation",
+   "broad_industry": "Power",
+   "market_value_rank": 26
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850325",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106721247",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643856",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106520300",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-07-27",
+    "title": "Investor presentation",
+    "doc_id": "106711914",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106439243",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "General Updates — declaration of COD of part capacity of 75.50 MW out of 1255 MW Khavda-I Solar PV Project of NTPC Renewable Energy Limited",
+    "doc_id": "106449757",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — NCLT Approval of Resolution Plan submitted by Consortium of NTPC and MAHAGENCO in CIRP of Sinnar Thermal Power Limited.",
+    "doc_id": "106457135",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "General Updates — Notices Received From Stock Exchanges",
+    "doc_id": "106457482",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "General Updates — NTPC Limited has informed the Exchange that the Kerandari Coal Mine, located in North Karanpura Coalfields in Dist. Hazaribagh, Jharkhand has been transferred from NTPC to NML, w.e.f. 1st December 2025.",
+    "doc_id": "106458398",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — incorporation of subsidiary & joint venture company of NTPC Green Energy Limited",
+    "doc_id": "106462065",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — Intimation of ESG rating by NSE Sustainability Ratings & Analytics Limited",
+    "doc_id": "106464293",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — declaration of COD of part capacity of 6.6 MW (Wind) by a group company of our subsidiary NTPC Green Energy Limited",
+    "doc_id": "106464927",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — Declaration of COD of Unit III (250 MW) of Tehri PSP (4X250 MW) of THDC India Limited.",
+    "doc_id": "106466146",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "General Updates — Declaration of Commercial Operation of Second & Last Part Capacity of 78 MW out of 245 MW at Plot-1 of NTPC Nokh Solar PV Project (3x245 MW) under CPSU Scheme Phase II, Tranche III",
+    "doc_id": "106470114",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "General Updates — declaration of COD of part capacity of 243.66 MW out of 1255 MW Khavda-I Solar PV Project under CPSU scheme Phase-II Tranche-III in Gujarat of NTPC Renewable Energy Limited",
+    "doc_id": "106470193",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "General Updates — declaration of COD of the fifth part capacity of 37.925 MW out of 300 MW Khavda Solar Energy Project under 450 MW Hybrid Tranche V Project of NTPC Renewable Energy Limited",
+    "doc_id": "106470410",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106470457",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — formation of joint venture company with EDF Power Solutions of India Private Limited and formation of a wholly owned subsidiary in Mauritius",
+    "doc_id": "106475610",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — declaration of COD of eighth part capacity of 69.04 MW out of 1255 MW Khavda-I Solar PV Project under CPSU scheme Phase-II Tranche-III in Gujarat of NTPC Renewable Energy Limited",
+    "doc_id": "106476816",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — Declaration of Commercial Operation of Second & Last Part Capacity of 13 MW out of 23 MW of Solapur Solar PV Project at NTPC Solapur",
+    "doc_id": "106476979",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — declaration of COD of ninth part capacity of 13.98 MW out of 1255 MW Khavda-I Solar PV Project of NTPC Renewable Energy Limited",
+    "doc_id": "106482200",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106483940",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "News Verification — The Exchange has sought clarification from NTPC Limited with respect to recent news item captioned NTPC partners US firm to deploy thorium fuel in India s nuclear reactors : Report. The response from the Company is awaited.",
+    "doc_id": "106486028",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "News Verification — The Exchange has sought clarification from NTPC Limited with respect to recent news item captioned NTPC partners US firm to deploy thorium fuel in India s nuclear reactors : Report. The response from the Company is attached.",
+    "doc_id": "106486209",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Updates — 'Amendment to the Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information of NTPC'.",
+    "doc_id": "106491946",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Acquisition — execution of Shareholder Agreement between Maharashtra State Power Generation Company Limited and NTPC Limited",
+    "doc_id": "106493285",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Updates — 'Declaration of COD of First part Capacity of 300MW out of 500MW Bhadla Solar PV Project in Rajasthan of NTPC Renewable Energy Limited.'.",
+    "doc_id": "106498044",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Updates — 'Declaration of COD of first part capacity of 300MW out of 500MW Bhadla Solar PV Project in Rajasthan of NTPC Renewable Energy Limited.'.",
+    "doc_id": "106498144",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — ''Declaration of COD of third part capacity of 37.5 MW Solar, by a group company of NTPC Green Energy Limited, w.e.f. 17th January 2026.",
+    "doc_id": "106499145",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — 'declaration of COD of tenth partcapacity of 130.47 MW out of 1255 MW Khavda-I Solar PV Project of NTPC Renewable Energy Limited'.",
+    "doc_id": "106509667",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Change in Management — change in Senior Management- Cessation",
+    "doc_id": "106511549",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — NTPC Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106513290",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — Operational & Financial Snapshot for quarter and nine months ended 31 December 2025",
+    "doc_id": "106513371",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — 'Outcome of Meeting of the Board of Directors pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106513410",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — 'decleration of first part capacity of 210 MW out of 1200 MW Khavda-II Solar PV Project of NTPC Renewable Energy Limited'.",
+    "doc_id": "106514010",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Updates — ' Transfer of Coal Mines of NTPC Limited to NTPC Mining Limited '.",
+    "doc_id": "106514919",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Updates — 'Transfer of Coal Mines of NTPC Limited to NTPC Mining Limited w.e.f. 1st Febraury 2026'.",
+    "doc_id": "106515031",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'Declaration of COD of second partcapacity of 125 MW out of 500 MW Bhadla Solar PV Project of NTPC Renewable Energy Limited'.",
+    "doc_id": "106519220",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Updates — 'Declaration of COD of eleventh part capacity of 14.43 MW out of 1255 MW Khavda-I Solar PV Project under CPSU Scheme Phase-II Tranche-III of NTPC Renewable Energy Limited'.",
+    "doc_id": "106526564",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Updates — ' Declaration of Commercial Operation of additional 5 MW capacity of Maroda reservoir-I solar power project of NSPCL'.",
+    "doc_id": "106536932",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Updates — 'Intimation regarding waiver of fine levied under of SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106539129",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Updates — 'Decelartion of COD of second part capacity of 165 MW out of 1200 MW Khavda-II Solar PV Project of NTPC Renewable Energy Limited'.",
+    "doc_id": "106541005",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Updates — 'Declaration of COD of part capacity of 158.4 MW out of 250 MW Solar PV Project located in Andhra Pradesh, by a group company ofNTPC Green Energy Limited'.",
+    "doc_id": "106541323",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Updates — 'Completion of acquisition of Sinnar Thermal Power Limited by Consortium of NTPC Ltd and Maharashtra State Power Generation Company Limited (MAHAGENCO) on 24th February 2026.'.",
+    "doc_id": "106544170",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Updates — 'Declaration of COD of first part capacity of 50 MW out of 200 MW Dayapar Wind Energy Project Phase-II located in Gujarat of NTPC Renewable Energy Limited'.",
+    "doc_id": "106545288",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Press Release — a press release dated February 26, 2026, titled \"Press Release for signing of MoUs between NTPC and Gujarat Mineral Development Corporation Limited\".",
+    "doc_id": "106545837",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106546632",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106546858",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Updates — 'Notices received from Stock Exchanges for the quarter ended 31.12.2025'.",
+    "doc_id": "106547314",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Updates — 'Declaration of COD of second part capacity of 91.6 MW out of 250 MW Solar PV Project located in Andhra Pradesh by a group company of NGEL'.",
+    "doc_id": "106553543",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Updates — 'Declaration of COD of third partcapacity of 270 MW out of 1200 MW Khavda-II Solar PV Project located in Gujarat of NTPCRenewable Energy Limited'.",
+    "doc_id": "106553976",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Updates — 'Declaration of COD of fourth partcapacity of 165 MW out of 1200 MW Khavda-II Solar PV Project located in Gujarat of NTPCRenewable Energy Limited'.",
+    "doc_id": "106561085",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Press Release — a press release dated March 19, 2026, titled \"Signing of MoU between NTPC Limited and Octopus Energy Group\".",
+    "doc_id": "106561530",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — 'ESG rating by ESG Risk Assessments & Insights Limited'.",
+    "doc_id": "106565293",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106569056",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106572873",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Updates — 'Investment approval for Battery Energy Storage System'.",
+    "doc_id": "106572875",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Updates — 'Declaration of COD of NTPC Renewable Energy Limited, a stepdown subsidiary of NTPC Limited through its subsidiary NTPC Green Energy Limited'.",
+    "doc_id": "106573304",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Change in Management — change in Management- Cessation",
+    "doc_id": "106574193",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'Declaration Of COD Of NTPC Renewable Energy Limited, a stepdown subsidiary of NTPC Limited through its subsidiary NTPC Green Energy Limited.'.",
+    "doc_id": "106575331",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'Declaration of COD of Ayana Renewable Power Four Private Limited, a group company of NTPC Green Energy Limited'.",
+    "doc_id": "106576847",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'COD and Transfer of Coal Mine to NTPC Mining Ltd.'.",
+    "doc_id": "106577090",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'COD and Transfer of Coal Mine to NTPC Mining Ltd.'.",
+    "doc_id": "106577202",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'Declaration of COD of Ayana Renewable Power Four Private Limited, a group company of NTPC Green Energy Limited'.",
+    "doc_id": "106577569",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Press Release — a press release dated April 08, 2026, titled \"NTPC Signs Non-Binding MoU with Électricité de France (EDF) for Cooperation in Nuclear Power\".",
+    "doc_id": "106583867",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "General Updates — uprating of Dadri Thermal Power Station Unit no. 5 and 6 (from 2×490 MW to 2×500 MW) of NTPC Limited.",
+    "doc_id": "106583905",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "General Updates — Intimation of ESG rating by CARE ESG Ratings Limited",
+    "doc_id": "106586091",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-04-11",
+    "title": "Updates — 'Declaration of COD of Unit IV (250 MW) of Tehri PSP (4X250 MW) of THDC India Limited'.",
+    "doc_id": "106587433",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Cessation — Cessation of Mr Anil Kumar Trigunayat as Non- Executive Independent Director of the company w.e.f. April 15, 2026.",
+    "doc_id": "106591178",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Updates — 'Declaration of COD of capacity of 150 MW Solar out of the total installed capacity of 300 MW Solar Project located in Rajasthan, by a group company of NGEL'.",
+    "doc_id": "106592442",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Updates — 'Declaration of COD of capacity of 87.50 MW Solar out of the total installed capacity of 150 MW Solar Project located in Rajasthan, by a group company of NGEL'.",
+    "doc_id": "106593163",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — 'Declaration of COD of seventh part capacity of 90 MW out of 1200 MW Khavda-II Solar PV Project located in Gujarat of NTPC Renewable Energy Limited'.",
+    "doc_id": "106599714",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Updates — 'Clarification on Market Rumour pursuant to SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106601400",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Change in Management — change in Senior Management- Cessation",
+    "doc_id": "106605439",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Updates — 'Declaration of Commercial Operation of 100 MW out of 176 MW capacity of NTPC s Solar PV Project at Ramagundam'.",
+    "doc_id": "106607169",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Acquisition — execution of termination agreement and acquisition of MCD''s 26% shareholding by NTPC Limited.",
+    "doc_id": "106613162",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Updates — 'Declaration of COD by group companies of NTPC Green Energy Limited.'.",
+    "doc_id": "106622516",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Updates — 'Completion of Trial Operation of Unit-2 (800 MW) by Patratu Vidyut Utpadan Nigam Limited'.",
+    "doc_id": "106627415",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Change in Management — intimation regarding change in Senior Management- Cessation",
+    "doc_id": "106630091",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Outcome of Board Meeting — NTPC Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106637805",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106637825",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "General Updates — Operational & Financial Snapshot Of The Company For Quarter And Year Ended 31 March 2026",
+    "doc_id": "106637830",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Declaration of COD of eighth and the last part capacity of 105 MW out of 1200 MW Khavda-II Solar PV Project located in Gujarat of NTPC Renewable Energy Limited, a stepdown subsidiary of NTPC Limited'.",
+    "doc_id": "106644583",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Imposition of fine by BSE & NSE for the quarter ended 31st March 2026'.",
+    "doc_id": "106644588",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — 'Declaration of Commercial Operation of second part capacity of 34.4 MW out of 176 MW capacity of NTPC s Solar PV Project at Ramagundam'.",
+    "doc_id": "106646617",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Change in Management — Change in Senior Management- Cessation",
+    "doc_id": "106646626",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Press Release — a press release dated Jun 04, 2026, titled \"Signing of Supplementary Joint Venture Agreement for Meja Urja Nigam Private Limited\".",
+    "doc_id": "106655286",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106657905",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Updates — 'Declaration of COD of third part capacity of 50 MW Solar Capacity (Cumulative 250 MW Solar) out of 300 MW Solar component, as part of 200 MW RE Round The Clock (RTC) project capacity located in Rajasthan, by group company of NGEL'.",
+    "doc_id": "106662397",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Updates — 'Declaration of Commercial Operation of Unit#2 (800 MW) of Patratu STPP Phase-1 (3x800MW) of PVUNL'.",
+    "doc_id": "106670998",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106676927",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106680860",
+    "opened": false
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106680993",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — 'Declaration of Commercial Operation of balance 5 MW Bhilai Floating Solar Power Station of NSPCL'.",
+    "doc_id": "106682365",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Updates — 'Declaration of COD of first part capacity of 50.4 MW of Vanki Wind Energy Project located in Nakhatrana, Kutch, Gujarat of NTPC Renewable Energy Limited'.",
+    "doc_id": "106690444",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Updates — 'Investment approval for Lara Super Thermal Power Project, Stage-III (2x800 MW).",
+    "doc_id": "106694904",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Nomination of independent Director",
+    "doc_id": "106701828",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — 'Declaration of COD of 11 MWac Floating Solar Plant on the Raw Water Reservoir of Khurja STPP of THDC India Limited'.",
+    "doc_id": "106702195",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Appointment — Appointment of Mr Som Nath Sachdeva as Non- Executive Independent Director of the company w.e.f. July 18, 2026.",
+    "doc_id": "106702827",
+    "opened": false
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — 'Declaration of COD of first part capacity of 64.76 MW out of 225 MW GSECL RE Park, Khavda Solar PV Project located in Gujarat of NTPC Renewable Energy Limited'.",
+    "doc_id": "106709408",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — NTPC Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106710403",
+    "opened": false
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 24, 2026- Raising of funds through issue of Non-Convertible Debentures",
+    "doc_id": "106710437",
+    "opened": false
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106710465",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Updates — 'Date of 50th Annual General Meeting (AGM) and Record Date for the purpose of Final Dividend for the Financial Year 2025-26'.",
+    "doc_id": "106712362",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — the extension of tenure of the Chairman & Managing Director of NTPC Limited",
+    "doc_id": "106713854",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — 'Declaration of COD of third part capacity of 50 MW Solar Capacity out of cumulative 150 MW Solar component, as part of 100 MW RE Round The Clock (RTC) project capacity located in Rajasthan, by a group company of NGEL'.",
+    "doc_id": "106715977",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106718580",
+    "opened": false
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — 'Business Responsibility and Sustainability Reporting for the Financial Year 2025-26'.",
+    "doc_id": "106724839",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106757207",
+    "opened": false
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106762151",
+    "opened": false
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Intimation of ESG rating by ESG Risk Assessments and Insights Limited.",
+    "doc_id": "106767795",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — Appointment of Statutory/Joint Statutory Auditors by C&AG for Financial Year 2026-27",
+    "doc_id": "106774564",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-09-12",
+    "title": "General Updates — declaration of COD of second part capacity of 6.3 MW of Vanki Wind EnergyProject located in Nakhatrana, Kutch, Gujarat of NTPC Renewable Energy Limited, a stepdown subsidiary of NTPC Limited through NGEL",
+    "doc_id": "106779750",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — Intimation of ESG rating by Niche Ninety Nine Capability and Certifications (OPC) Private Limited",
+    "doc_id": "106784330",
+    "opened": true
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "General Updates — declaration of Commercial Operation of projects of NTPC Renewable Energy Limited, a stepdown subsidiary of NTPC Limited through NGEL",
+    "doc_id": "106785280",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — declaration of Commercial Operation of Projects of NTPC Renewable Energy Limited, A Stepdown Subsidiary of NTPC Limited through NGEL.",
+    "doc_id": "106787397",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — ESG rating by CRISIL ESG Ratings & Analytics Limited",
+    "doc_id": "106787404",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "General Updates — declaration of Commercial Operation of first part capacity of 81.34 MW of Kalasar Solar Energy Project at Bikaner, Rajasthan out of 650 MW of solar component under 500 MW REMCL RTC Project of NTPC Renewable Energy Limited, a stepdown subsidiary of NTPC Limited through NGEL.",
+    "doc_id": "106796092",
+    "opened": true
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — declaration of Commercial Operation of second and the third part capacity of 73.06 MW and 80.88 MW, respectively, of Kalasar Solar Energy Project, Bikaner, Rajasthan of NTPC Renewable Energy Limited, a step-down subsidiary of NTPC Limited through NGEL.",
+    "doc_id": "106802045",
+    "opened": true
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106802109",
+    "opened": false
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — declaration of Commercial Operation of fourth part capacity of 50 MW solar capacity out of cumulative 300 MW solar component, as part of 200 MW RE Round The Clock (RTC) project capacity located in Rajasthan by a group company of NGEL",
+    "doc_id": "106804794",
+    "opened": true
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Cessation — Cessation of Shri Piyush Singh as Non- Executive Director of the company w.e.f. October 05, 2026.",
+    "doc_id": "106807527",
+    "opened": false
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-10-10",
+    "title": "General Updates — declaration of Commercial Operation of fourth part capacity of 66.18 MW of Kalasar Solar Energy Project, Bikaner, Rajasthan, out of 650 MW of Solar component under 500 MW REMCL RTC Project of NTPC Renewable Energy Limited",
+    "doc_id": "106813697",
+    "opened": true
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — a press release dated October 15, 2026, titled \"NTPC partners with Africa50 to jointly develop power projects across Africa\".",
+    "doc_id": "106819034",
+    "opened": true
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "General Updates — Appointment of Shri Diwakar Nath Misra, Additional Secretary, Ministry of Power as Govt. Nominee Director on the Board of the Company.",
+    "doc_id": "106822022",
+    "opened": true
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-10-20",
+    "title": "Updates — ''Clarification on the news item published on the website of AD HOC NEWS dated 20th October 2026 captioned \"NTPC Posts 7.43 Percent Profit Growth; Buyback Sets Date for NTPC stock\".",
+    "doc_id": "106822810",
+    "opened": true
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Appointment — Appointment of Mr Shri Diwakar Nath Misra as Non- Executive Director of the company w.e.f. October 23, 2026.",
+    "doc_id": "106826678",
+    "opened": false
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Updates — 'NVVN s First BESS Project (250 MW / 500 MWh) Declared Commercial'.",
+    "doc_id": "106834923",
+    "opened": true
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — declaration of Commercial Operation of fifth part capacity of 95.6 MW of Kalasar Solar Energy Project, Bikaner, Rajasthan, out of 650 MW of Solar component under 500 MW REMCL RTC Project of NTPC Renewable Energy Limited.",
+    "doc_id": "106836058",
+    "opened": true
+   },
+   {
+    "id": "F126",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Outcome of Board Meeting — NTPC Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106838053",
+    "opened": false
+   },
+   {
+    "id": "F127",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "General Updates — General Updates- Operational & Financial Snapshot for Quarter & Half Year ended 30 September 2026",
+    "doc_id": "106838080",
+    "opened": true
+   },
+   {
+    "id": "F128",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — ESG Rating by SES ESG Research Private Limited.",
+    "doc_id": "106841702",
+    "opened": true
+   },
+   {
+    "id": "F129",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — updation of ESG rating by SES ESG Research Private Limited.",
+    "doc_id": "106849645",
+    "opened": true
+   },
+   {
+    "id": "F130",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106874192",
+    "opened": false
+   },
+   {
+    "id": "F131",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — ESG rating by NSE Sustainability Ratings & Analytics Limited",
+    "doc_id": "106875439",
+    "opened": true
+   },
+   {
+    "id": "F132",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Press Release — a press release dated December 02, 2026, titled \"NTPC Signs Landmark Technical Services and Support Agreement with ESKOM, South Africa Johannesburg, South Africa\".",
+    "doc_id": "106877089",
+    "opened": true
+   },
+   {
+    "id": "F133",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "General Updates — declaration of Commercial Operation of fifth part capacity of 6.3 MW of Vanki Wind Energy Project, Nakhatrana, Kutch, Gujarat of NTPC Renewable Energy Limited, a stepdown subsidiary of NTPC Limited through NGEL.",
+    "doc_id": "106885598",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "NTPC is India's largest power generator, with 91,506 MW of group installed capacity at 30 September 2026 and about 24% of the country's electricity generation from about 17% of its capacity. Coal is about 74% of operating capacity, sold mainly to state distribution companies under long-term cost-plus (regulated return) agreements. Around this sit gas and hydro stations, renewables held through the listed subsidiary NTPC Green Energy (NGEL, about 12 GW), captive coal mining (now in NTPC Mining Limited, about 18% of coal needs) and power trading through NVVN. The documents do not give segment shares of sales; standalone revenue from operations was ₹45,752 crore in Q2 FY27.",
+  "new": [
+   {
+    "name": "Renewables scale-up through NTPC Green Energy (NGEL)",
+    "kind": "business_line",
+    "what": "NGEL, the renewable subsidiary, is the fastest-growing part of the group: generation rose 60% and revenue 58% in H1 FY27, helped by the Ayana acquisition and Khavda, Bhadla and Kalasar commissioning. The group has about 16 GW of renewables under construction and targets 60 GW by FY32. Transmission delays are holding it back: FY27 group capacity addition guidance was cut on the latest call from about 9.5 GW to about 8 GW, and Khavda connectivity slipped from October 2026 to November 2027.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "NGEL operating capacity grew from 5.9 GW in FY25 to about 12 GW by mid-2026; Ayana was acquired in FY26",
+    "numbers": {
+     "revenue_cr": 2045,
+     "revenue_period": "H1 FY27 (NGEL consolidated revenue from operations)",
+     "share_of_sales_pct": 1.9,
+     "growth_pct": 58,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 35800,
+     "target": "Renewable portfolio of 60 GW by FY32 and 136 GW by FY37; around 8 GW a year in FY27, FY28 and FY29, with the FY27 commissioning now falling short",
+     "market": null
+    },
+    "numbers_note": "Share of sales is my arithmetic: ₹2,045 crore NGEL revenue against ₹1,05,857 crore group total income for H1 FY27. Capex is the FY27 NGEL figure given on the May 2026 call (₹46,000 crore for FY28, ₹48,000 crore for FY29).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "NGEL revenue is running at about ₹4,100 crore a year (₹2,045 crore in H1 FY27) against group sales of ₹200,543 crore, roughly 2%. Operating capacity of about 12 GW with around 8 GW a year planned for three years could roughly triple revenue, to about 4-5% of group sales that are themselves growing.",
+    "earnings_effect": "NGEL's EBITDA margin is 89%, far above the group's 29% operating margin, so its profit contribution is larger than its sales share. Curtailed projects sold on temporary connectivity cover O&M and interest but not depreciation, and a new unit's depreciation is booked for the full month.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "consolidated revenue from operation increased by 58% to INR2,045 crores in H1 FY27, while Operating EBITDA grew by 60% to INR1,818 crores as compared to H1 FY26."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, the NTPC Group, the earlier expectation was 9.5 gigawatts, which we are scaling it down, based on the dispensation on the renewable side. So it would be now close to 8 gigawatts."
+     }
+    ],
+    "watch": "Transmission connectivity (only 44% for FY27 capacity) keeps pushing commissioning out, and the company has missed its renewable addition targets two years running."
+   },
+   {
+    "name": "Battery energy storage (BESS) at thermal stations, in NGEL and in NVVN",
+    "kind": "business_line",
+    "what": "NTPC is building 5 GWh of batteries at its coal stations under the regulated cost-plus tariff, a framework it lobbied for, so that plants can store backed-down daytime power and release it at the evening peak. NGEL plans a further 40 GWh through an international tender that can now source directly from Chinese suppliers, and NVVN commissioned the group's first 250 MW / 500 MWh battery in October 2026. The overall plan has grown from 38.9 GWh in July 2026 to about 47 GWh on the latest call.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approved 4.70 GWh in March 2026; first NVVN battery declared commercial 27 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 5821.9,
+     "target": "Overall plan of close to 47 gigawatt hours; thermal co-located batteries expected to be commissioned by April; bulk of NGEL's night-connectivity batteries on the ground in FY29",
+     "market": "Green Energy Corridor Phase 3 provides for 50 gigawatt-hour of battery energy storage nationally"
+    },
+    "numbers_note": "Capex is the board-approved cost for 4.70 GWh at thermal stations only. The CMD separately indicated roughly ₹1 crore plus per megawatt hour; the documents give no cost for NGEL's 40 GWh.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The only costed block is ₹5,821.90 crore for 4.70 GWh, earning a regulated return, which is small against ₹200,543 crore of sales. The 40 GWh NGEL tender is not yet awarded and mostly lands in FY29.",
+    "earnings_effect": "Thermal co-located batteries are in the cost-plus framework with assured return on equity and fixed charges, so they add regulated equity rather than sales volume. Management says storage is upside on investment and return. Returns on NGEL's batteries are not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "To address this, we are already implementing 5 gigawatt hour of battery energy storage system at our thermal power stations alongside pursuing other long-duration storage opportunities."
+     },
+     {
+      "doc": "T1",
+      "quote": "NGEL has plans to implement 40 gigawatt-hours of battery for which proposals are under process."
+     },
+     {
+      "doc": "F124",
+      "quote": "commercial from 00:00 hrs on 27th October 2026, and power scheduling commenced on 28th October 2026."
+     }
+    ],
+    "watch": "Some battery contractors have already been terminated for non-performance, and the 40 GWh tender is still only a proposal."
+   },
+   {
+    "name": "Nuclear power (ASHVINI joint venture and NTPC Parmanu Urja Nigam)",
+    "kind": "business_line",
+    "what": "NTPC is entering nuclear generation. Its joint venture with NPCIL, ASHVINI, is building a 4x700 MW plant at Mahi Banswara in Rajasthan, with excavation awarded, regulator consent received and the nuclear island tender floated in July 2026. A wholly owned subsidiary is studying sites in about ten states, and a non-binding MoU with EDF covers reactor technology. The SHANTI Act opened the sector to wider participation.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Excavation package awarded 13 September 2025; AERB excavation consent 18 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "30 gigawatts of nuclear capacity by FY47, with 6 gigawatts by FY37; first unit synchronization planned in November 2032",
+     "market": "Nation's target of 100 GW nuclear capacity by 2047"
+    },
+    "numbers_note": "The only money figure stated is an ₹800 crore equity infusion into ASHVINI by the JV partners in January 2026. Nuclear is 27% of the ₹16.86 lakh crore corporate-plan capex to FY37, most of it after FY32.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "First concrete is expected in August 2027 and the first unit in November 2032, so there is no nuclear revenue within three years.",
+    "earnings_effect": "Not stated; it is an investment phase with no earnings until the next decade.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "With commencement of land acquisition process at one of our projects, our nuclear program has picked up speed."
+     },
+     {
+      "doc": "T3",
+      "quote": "The first pour of concrete is anticipated by August 2027. And first unit synchronization we are planning in November 2032."
+     },
+     {
+      "doc": "T2",
+      "quote": "we have an ambitious goal of installing 30 gigawatts of nuclear capacity by FY47."
+     }
+    ],
+    "watch": "Only Mahi Banswara is under execution; everything else is site studies and non-binding MoUs, and the SHANTI Act rules are still in draft."
+   },
+   {
+    "name": "Acquisition of Sinnar Thermal Power (1,350 MW) through insolvency",
+    "kind": "acquisition",
+    "what": "NTPC and MAHAGENCO bought the stalled 5x270 MW Sinnar coal plant in Maharashtra through the insolvency process, completing on 24 February 2026. The plant comes with about 1,600 acres of vacant land for expansion. Management is open to more such purchases and is in talks with states and a PSU about other plants.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "NCLT approval 28 November 2025; acquisition completed 24 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "First unit targeted by December 2026 or January 2027; units 3, 4 and 5 (810 MW) expected in FY29",
+     "market": null
+    },
+    "numbers_note": "The acquisition price is not in the excerpts provided.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "1,350 MW is about 1.5% of the group's 91,506 MW, and the plant is held with MAHAGENCO, so its share of group sales is at most of that order.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F040",
+      "quote": "STPL owns a coal based thermal power plant of 5X270 MW (1350MW) capacity at Sinnar, Nashik, Maharashtra."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are targeting by December this year or January next, as far as Sinnar is concerned."
+     }
+    ],
+    "watch": "The plant has not yet generated under NTPC, and the revival timeline for the first unit is a management target."
+   },
+   {
+    "name": "Thermal build-out: 17 GW under construction and 4.8 GW more to tender",
+    "kind": "capacity",
+    "what": "Record demand has led NTPC to enlarge its coal pipeline. Capacity under construction is 17.32 GW after Lara Stage III (1,600 MW) was awarded in Q2 FY27, and a further 4.8 GW (Jhabua, Talcher, Talcher Kaniha, Bhilai, BRBCL) is to be tendered mainly in Q1-Q2 of next year. All of it is brownfield and cost-plus with power purchase agreements.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Lara Stage III investment approved 11 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 67000,
+     "target": "Thermal additions of 1,070 MW in FY27 (already done), 1,460 MW in FY28 and 3,070 MW in FY29; group coal capacity to about 91 GW once the pipeline is built",
+     "market": "CEA estimates additional coal capacity requirement till 2036 at 86 GW, of which 68 GW is in pipeline"
+    },
+    "numbers_note": "₹67,000 crore is the estimated capex of the 4.8 GW still to be tendered; Lara Stage III alone is ₹20,456.70 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About 5.6 GW of thermal units are due across FY27-FY29 against roughly 67 GW of operating group coal capacity, about 8% more coal capacity. Much of the 17 GW under construction commissions after that, some beyond FY32.",
+    "earnings_effect": "Projects earn the regulated return, which the CMD put at around 15.50% after commissioning and around 12% to 13% in a nutshell. Earnings grow with regulated equity as units commission.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "our capacity under construction is already 17.32 gigawatts and moving ahead we have plans for tendering out close to 4.8 gigawatts further."
+     },
+     {
+      "doc": "F092",
+      "quote": "(2x800 MW) at current Estimated Cost of Rs.20,456.70 Crore."
+     }
+    ],
+    "watch": "Lara Stage III has only a limited notice to proceed pending environmental clearance, and NTPC is staying out of the competitive-bid tenders that states increasingly prefer."
+   },
+   {
+    "name": "Commercial and industrial customers through group captive",
+    "kind": "customer_class",
+    "what": "NTPC has so far sold almost entirely to distribution companies. It has issued an expression of interest offering 26% equity to commercial and industrial consumers under the group captive route, covering power and heat from thermal, renewable or hydro sources. Management confirmed this could include building coal plants for such partners.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Expression of interest issued before the 31 October 2026 call, closing end of November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity, customer or revenue figure; the response to the expression of interest was not known at the time of the call.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Recently, we have also issued expression of interest for offering 26% equity to commercial and industrial consumers under group captive route"
+     },
+     {
+      "doc": "T1",
+      "quote": "We are actively looking at C&I opportunities to look beyond DISCOMs."
+     }
+    ],
+    "watch": "Nothing is signed; it depends on who responds and on what terms."
+   },
+   {
+    "name": "Data centres",
+    "kind": "business_line",
+    "what": "On the latest call management said it has decided to set up a 100 MW data centre at a couple of locations as an initial phase and is exploring more. No site, cost or customer has been disclosed.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "First mentioned on the 31 October 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "100-megawatt data center at a couple of locations as an initial phase",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only the 100 MW size, with no investment or revenue figure.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have also decided to establish a 100-megawatt data center, at a couple of locations as part of our initial phase."
+     }
+    ],
+    "watch": "This is a stated decision with no visible step taken yet."
+   },
+   {
+    "name": "Coal gasification to synthetic natural gas",
+    "kind": "technology",
+    "what": "NTPC has applied under the Ministry of Coal's gasification incentive scheme to make 5 lakh tonnes a year of synthetic natural gas at its Talaipalli mine, up from the 4 lakh tonne pilot described in May 2026. The gas could fuel its idle gas stations at peak hours or be converted into chemicals. It also plans to bid in round 2 for methanol, dimethyl ether and urea, and has a gasification MoU with GMDC.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Pilot described in May 2026; scheme proposal submitted during H1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "5 lakh tonnes per annum synthetic natural gas at Talaipalli",
+     "market": "Government of India is earmarking about INR37,000 crores for coal gasification"
+    },
+    "numbers_note": "No project cost or revenue is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the tonnage is given, with no price, cost or timeline to size it against sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "submitted a proposal for producing 5 lakh tonnes per annum synthetic natural gas at Talaipalli."
+     },
+     {
+      "doc": "T2",
+      "quote": "we are quite confident that coal gasification is also going to be one of the significant business opportunity"
+     }
+    ],
+    "watch": "It is a proposal under an incentive scheme; no award, technology choice or plant order is reported."
+   },
+   {
+    "name": "Pumped storage hydro",
+    "kind": "capacity",
+    "what": "The group's first pumped storage plant, the 1,000 MW Tehri project of subsidiary THDC, became fully operational in April 2026. The group has 13.2 GW of state allocations and an 18 GW plan, and the board approved a 50:50 joint venture with EDF Power Solutions India for pumped storage. No further project has been ordered; the first detailed project reports are due in December 2026 and March 2027.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Tehri units commissioned through FY26; last unit April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "3 to 5 gigawatt of pumped storage capacity commissioned by FY33 and nearly 6 gigawatt by FY2037",
+     "market": "India net-zero scenario of 110 GW pumped storage by 2050"
+    },
+    "numbers_note": "THDC's H1 FY27 profit rose by ₹221 crore from the pumped storage and Khurja additions together; pumped storage revenue is not given separately.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Only 1 GW is operating against 91.5 GW of group capacity, and new projects take 6 to 7 years, so nothing more arrives within three years.",
+    "earnings_effect": "The Tehri plant and Khurja station together lifted THDC's H1 profit by ₹221 crore; margin relative to the core business is not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The last unit of 250 MW of TEHRI PSP was declared commercial operation in April 2026. With this, TEHRI PSP has become fully operational."
+     },
+     {
+      "doc": "T1",
+      "quote": "Coming to the pump storage, we will be completing our first DPR, that is in Maharashtra, by December."
+     }
+    ],
+    "watch": "An analyst pointed out that despite many allotted sites there is no ordering yet; awards wait on project reports and clearances."
+   },
+   {
+    "name": "Green hydrogen and green chemicals (Pudimadaka hub, green ammonia)",
+    "kind": "business_line",
+    "what": "NTPC is developing a green hydrogen hub on 1,200 acres at Pudimadaka, Andhra Pradesh, to make green ammonia, methanol, sustainable aviation fuel and urea, and work has started on the methanol and aviation fuel parts. NGEL also won a SECI bid to supply 70,000 tonnes a year of green ammonia. The CMD himself said commercial hydrogen is still far away.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Work at Pudimadaka reported as commenced on the May 2026 call; SECI green ammonia bid won in the nine months to December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100000,
+     "target": "About 1,400 tonnes a day of green hydrogen at Pudimadaka, with green ammonia 4,300 TPD, green methanol 1,500 TPD, SAF 600 TPD and green urea 1,000 TPD",
+     "market": null
+    },
+    "numbers_note": "₹1 lakh crore is the envisaged investment for the whole hub, not committed spending; no timeline is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give planned tonnages and an envisaged investment but no prices, dates or revenue.",
+    "earnings_effect": "Not stated; on the green ammonia bid management says it would maintain a healthy IRR as in other projects.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "work has commenced at Pudimadaka green hydrogen hub for development of green methanol and sustainable aviation fuel"
+     },
+     {
+      "doc": "T4",
+      "quote": "won a SECI bid for supply of 70,000 MT per annum of green ammonia"
+     }
+    ],
+    "watch": "An analyst called the green ammonia bid aggressive, and management concedes hydrogen is not yet commercial."
+   },
+   {
+    "name": "Overseas projects and services (Mauritius, Africa, Eskom)",
+    "kind": "geography",
+    "what": "NTPC incorporated a Mauritius subsidiary in June 2026 for a 15 MW floating solar project with battery, signed a cooperation agreement with Africa50 to develop power projects across Africa, and signed a technical services agreement with South Africa's Eskom. Its Bangladesh joint venture already operates and a Sri Lanka solar joint venture is under construction.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Mauritius subsidiary incorporated 26 June 2026; Africa50 agreement 15 October 2026; Eskom agreement 2 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 255,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capex is the Mauritius project cost of about US$30 million from the investor presentation, converted at ₹85 per US$ as no rate is given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The only sized new project is 15 MW costing about ₹255 crore, negligible against ₹200,543 crore of sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Recently, NTPC has incorporated a subsidiary company in Mauritius for developing its first floating solar PV project"
+     },
+     {
+      "doc": "F120",
+      "quote": "NTPC partners with Africa50 to jointly develop power projects across Africa"
+     }
+    ],
+    "watch": "The Africa and Eskom agreements carry no stated value or committed project."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "NGEL's first battery energy storage project, 80 MW / 320 MWh in Kerala, won through NHPC",
+    "customer": "NHPC",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "NGEL secured its maiden battery energy storage project of 80 MW/ 320 MWh in Kerala through NHPC"
+   },
+   {
+    "date": null,
+    "what": "SECI bid won for supply of 70,000 tonnes a year of green ammonia",
+    "customer": "SECI",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "won a SECI bid for supply of 70,000 MT per annum of green ammonia"
+   },
+   {
+    "date": null,
+    "what": "Ayana (NGEL group) won a 140 MW round-the-clock renewable project at ₹4.35 per kWh",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "Ayana secured 140-MW round-the-clock renewable project at a tariff of INR4.35 per kWh."
+   },
+   {
+    "date": "2026-12-02",
+    "what": "Technical Services and Support Agreement to advise South Africa's national utility",
+    "customer": "ESKOM Holdings SOC Ltd.",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F132",
+    "quote": "NTPC Signs Landmark Technical Services and Support Agreement with ESKOM, South Africa Johannesburg, South Africa"
+   },
+   {
+    "date": null,
+    "what": "Project management consultancy contracts for 6.6 GW of solar parks under the International Solar Alliance",
+    "customer": "International Solar Alliance",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "securing PMC contracts for 6.6 gigawatt of solar projects under the International Solar Alliance"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-24",
+    "kind": "acquisition",
+    "with": "Maharashtra State Power Generation Company (MAHAGENCO), as consortium partner",
+    "what": "Acquisition of Sinnar Thermal Power Limited, a 5x270 MW coal plant, out of insolvency",
+    "opens": "1,350 MW of coal capacity plus vacant land for expansion, and a template for further distressed-asset purchases",
+    "value_cr": null,
+    "doc": "F040",
+    "quote": "STPL owns a coal based thermal power plant of 5X270 MW (1350MW) capacity at Sinnar, Nashik, Maharashtra."
+   },
+   {
+    "date": "2026-04-08",
+    "kind": "mou",
+    "with": "Électricité de France (EDF)",
+    "what": "Non-binding MoU to explore cooperation on new nuclear projects in India, including EDF's EPR technology",
+    "opens": "Access to pressurised water reactor technology for NTPC's own nuclear projects",
+    "value_cr": null,
+    "doc": "F061",
+    "quote": "NTPC Signs Non-Binding MoU with Électricité de France (EDF) for Cooperation in Nuclear Power"
+   },
+   {
+    "date": "2025-12-23",
+    "kind": "joint_venture",
+    "with": "EDF Power Solutions India Private Limited",
+    "what": "Board approval for a 50:50 joint venture to develop pumped storage plants, subject to government approvals",
+    "opens": "A partner for the pumped storage pipeline",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "Formation of a Joint Venture Company with EDF Power Solutions India Private Limited (50:50) in India"
+   },
+   {
+    "date": "2026-03-28",
+    "kind": "joint_venture",
+    "with": "Uttar Pradesh Rajya Vidyut Utpadan Nigam Limited (UPRVUNL)",
+    "what": "Additional equity commitment to the Meja joint venture for Meja Stage-II (3x800 MW)",
+    "opens": "2,400 MW of new coal capacity in the joint venture",
+    "value_cr": 3173.67,
+    "doc": "F053",
+    "quote": "Additional equity commitment of Rs 3,173.67 Crore in Meja Urja Nigam Private Limited (MUNPL)"
+   },
+   {
+    "date": "2026-01-30",
+    "kind": "partnership",
+    "with": "PTC India Limited (with PFC, POWERGRID and NHPC stepping back)",
+    "what": "Ministry of Power memorandum under which NTPC may become sole promoter of PTC India, with NTPC's CMD as non-executive chairman",
+    "opens": "Management control of a second power trading company alongside NVVN",
+    "value_cr": null,
+    "doc": "F030",
+    "quote": "NTPC Limited (NTPC) may be the Sole Promoter of PTC India Limited (PTC)"
+   },
+   {
+    "date": "2026-02-26",
+    "kind": "mou",
+    "with": "Gujarat Mineral Development Corporation (GMDC)",
+    "what": "Two MoUs: use of GMDC coal at NTPC stations, and coal and lignite gasification",
+    "opens": "Additional fuel sources and a gasification partner",
+    "value_cr": null,
+    "doc": "F042",
+    "quote": "NTPC Limited and GMDC have signed two MoUs to explore strategic"
+   },
+   {
+    "date": "2026-10-15",
+    "kind": "partnership",
+    "with": "Africa50",
+    "what": "Cooperation agreement to identify and develop power generation and cross-border electricity trading projects in Africa",
+    "opens": "A project pipeline and financing partner in Africa",
+    "value_cr": null,
+    "doc": "F120",
+    "quote": "NTPC partners with Africa50 to jointly develop power projects across Africa"
+   },
+   {
+    "date": "2026-03-19",
+    "kind": "mou",
+    "with": "Octopus Energy Group, UK",
+    "what": "MoU for cooperation in the power and energy sector",
+    "opens": "Not specified in the documents",
+    "value_cr": null,
+    "doc": "F049",
+    "quote": "Signing of MoU between NTPC Limited and Octopus Energy Group"
+   },
+   {
+    "date": "2025-12-05",
+    "kind": "joint_venture",
+    "with": "Chhattisgarh State Power Generation Company Limited",
+    "what": "NGEL incorporated Chhattisgarh NTPC Green Energy Limited as a 74:26 joint venture",
+    "opens": "Renewable projects in Chhattisgarh",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "Generation Company Limited in the ratio of 74:26 respectively."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Electricity demand has surged in FY27: generation up about 11% and demand about 15% in the first half, with peak demand reaching 271 GW and peak shortages, after a weak FY26.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The power demand has seen a substantial growth during FY27."
+   },
+   {
+    "condition": "Coal supply is not keeping up with higher plant loading; NTPC's stock fell from about 18 days in May 2026 to 7 days, and it is tendering 13 million tonnes from alternative sources.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Presently, we have 5.2 MMT of coal stock at our stations, sufficient for 7 days of coal requirement."
+   },
+   {
+    "condition": "Transmission lines are running behind renewable build, causing curtailment and delaying commissioning; the government approved Green Energy Corridor Phase 3 on 30 September 2026 to address it.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "However, due to transmission constraint, NGEL is facing curtailment of power from RE projects, which is a phenomenon faced by other RE projects in the country too."
+   },
+   {
+    "condition": "The SHANTI Act opened nuclear power to wider participation, and draft rules have now been published.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The Government of India has published draft rules under the SHANTI Act for setting up nuclear power plants in the country."
+   },
+   {
+    "condition": "The regulator has brought batteries co-located at thermal stations into the regulated tariff, alongside a 55% technical-minimum protection for coal units backed down for solar.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "CERC has issued regulations for co-located battery energy storage system, which are crucial for renewable integration and peak management."
+   }
+  ],
+  "summary": "NTPC is a very large coal-based utility, and none of its new activities is yet big against ₹200,543 crore of sales. The largest by revenue is the renewable arm NGEL: revenue rose 58% to ₹2,045 crore in H1 FY27, about 2% of group sales, and could reach roughly 4-5% in three years if about 8 GW a year is commissioned. Its 89% EBITDA margin makes it more important to profit than to sales. The most immediate driver of earnings is not a new business but a new industry condition: a sharp demand surge lifted Q2 sales 21%, H1 consolidated profit 26% and coal plant loading to 75%, and prompted a larger thermal pipeline (17.3 GW under construction, 4.8 GW more to tender). Genuinely new lines are battery storage (5 GWh at coal stations on regulated returns, 40 GWh planned in NGEL, first 500 MWh operating), nuclear (first unit 2032), coal-to-gas, industrial customers through group captive, and a 100 MW data centre; the last three are at proposal stage with no figures. The Sinnar insolvency purchase adds 1,350 MW and signals an appetite for more acquisitions. Still unproven are transmission for renewables (guidance was cut again on the latest call), coal supply at seven days of stock, and whether the battery, nuclear and gasification plans turn into awarded projects.",
+  "nothing_new_because": null
+ }
+}

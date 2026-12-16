@@ -1,0 +1,603 @@
+{
+ "symbol": "UNITDSPR",
+ "stamp": "ce4619f882cd6a5f0bc2f9ba6c405308",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:48:33",
+ "usage": {
+  "input": 27010,
+  "output": 3880,
+  "seconds": 37
+ },
+ "cost_usd": 0.37128,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 12717.0,
+   "sales_prev_ttm_cr": 12573.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3264.0,
+   "sales_growth_latest_quarter": 0.028679483138985162,
+   "opm_pct": 20.0,
+   "industry": "Breweries & Distilleries",
+   "broad_industry": "Beverages",
+   "market_value_rank": 108
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106846400",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106717089",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106634900",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106508421",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-05-15",
+    "title": "Investor presentation",
+    "doc_id": "106624556",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "General Updates — receipt of ESG Rating",
+    "doc_id": "106453181",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — Intimation under regulation 30 of SEBI LODR-ESG Rating",
+    "doc_id": "106464441",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106476947",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Change in Management — change in management",
+    "doc_id": "106484268",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — United Spirits Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106502593",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Press Release — a press release dated January 20, 2026, titled \"Press release for quarter and nine months ended 31st December 2025\".",
+    "doc_id": "106502601",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Appointment — Appointment of Ms Julie Bramham as Non- Executive Non-Independent Director of the company w.e.f. January 21, 2026.",
+    "doc_id": "106502648",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "General Updates — further acquisition in V9 Beverages Private Limited (\"Sober\")",
+    "doc_id": "106502654",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — completion of further investment in V9 Beverages Private Limited ( Sober )",
+    "doc_id": "106510208",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Cessation — Change in Senior Management Personnel (SMP)",
+    "doc_id": "106513529",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106533298",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106539694",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106549135",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — sale of Royal Challengers Sports Private Limited (RCSPL), a wholly owned subsidiary of the Company.",
+    "doc_id": "106566255",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Agreements — Agreements",
+    "doc_id": "106566258",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Press Release — a press release dated March 24, 2026, titled \"Press Release\".",
+    "doc_id": "106566259",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — Quarterly update (Preview): Q4FY26",
+    "doc_id": "106610211",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Amendment(s) — amended and restated share purchase agreement in relation to sale of Royal Challengers Sports Private Limited.",
+    "doc_id": "106617387",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Amendment(s) — amended and restated share purchase agreement in relation to sale of Royal Challengers Sports Private Limited",
+    "doc_id": "106617773",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — United Spirits Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106623014",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 14, 2026.",
+    "doc_id": "106623039",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Press release for quarter and year ended 31st March 2026.\".",
+    "doc_id": "106623104",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Updates — 'Intimation under Regulation 8(2) of the SEBI PIT Regulations'.",
+    "doc_id": "106623125",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Updates — 'Annual Secretarial Compliance Report for year ended March 31, 2026'.",
+    "doc_id": "106623566",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Appointment — Appointment of Mr Amitabh Pande as Chief Strategy Officer of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106624060",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-17",
+    "title": "Updates — 'Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106626881",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Closure of operations — Closure of factory operations",
+    "doc_id": "106655269",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Appointment — Appointment of Mr. Vinod Rao as Non-Executive Independent Director of the company w.e.f. Jun 13, 2026.",
+    "doc_id": "106662350",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Appointment — Appointment of Mr. Daniel Mobley as Non-Executive Director of the company w.e.f. July 06, 2026.",
+    "doc_id": "106685866",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Closure of operations — Closure of operations",
+    "doc_id": "106691057",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — 'Submission of Business Responsibility and Sustainability Report for FY2025-26 '.",
+    "doc_id": "106694289",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — United Spirits Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106707082",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 22, 2026.",
+    "doc_id": "106707090",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — a press release dated July 22, 2026, titled \"Press Release for quarter ended June 30, 2026\".",
+    "doc_id": "106707106",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — acquisition in Nuvola Spirits Private Limited.",
+    "doc_id": "106707136",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Memorandum of Understanding/Agreements — Share Subscription and Shareholder Agreement in relation to acquisition in Nuvola Spirits Private Limited",
+    "doc_id": "106707143",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106722091",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106726525",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Appointment of Ms Archana Sasan as Interim General Counsel of the company w.e.f. February 23, 2026.",
+    "doc_id": "106743072",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Action(s) taken or orders passed — disclosure under Regulation 30 of SEBI Listing Regulations",
+    "doc_id": "106750172",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106752191",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI Listing Regulations - ESG Ratings'.",
+    "doc_id": "106757682",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI Listing Regulations - ESG Ratings'.'.",
+    "doc_id": "106768008",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — an intimation regarding completion of investment in Nuvola Spirits Private Limited",
+    "doc_id": "106785062",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Resignation — Resignation of Senior Management Personnel (SMP).",
+    "doc_id": "106799602",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106799629",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106812488",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Action(s) initiated or orders passed — a disclosure under Regulation 30 of SEBI Listing Regulations.",
+    "doc_id": "106821328",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — United Spirits Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106832618",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 28, 2026.",
+    "doc_id": "106832652",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Press Release for quarter and half year ended September 30, 2026\".",
+    "doc_id": "106832667",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106832696",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'Intimation under Regulation 8(2) of SEBI PIT Regulations, 2015'.",
+    "doc_id": "106832728",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106832793",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106837236",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106847561",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106880650",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Resignation — Resignation of Ms Preeti Arora as Non- Executive Director of the company w.e.f. December 31, 2026.",
+    "doc_id": "106880658",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106880666",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI Listing Regulations, 2015 - ESG Rating'.",
+    "doc_id": "106886512",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "United Spirits describes itself as \"one of the leading beverage alcohol companies in India\". It sells spirits, and the brands named in its presentation include Johnnie Walker, Black & White, Black Dog, Signature, Royal Challenge, Smirnoff, Godawan and McDowell's No.1. The Prestige & Above segment was 94.1% of standalone net sales in Q2 FY27 (₹3,065 crore of ₹3,258 crore), with the Popular segment making up the rest. The cricket franchise subsidiary, Royal Challengers Sports Private Limited, is being sold and has been shown as discontinued operations since the March 2026 announcement.",
+  "new": [],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-20",
+    "kind": "acquisition",
+    "with": "V9 Beverages Private Limited (\"Sober\")",
+    "what": "The board approved a further ₹3.2 crore investment through compulsory convertible preference shares, lifting the stake from 15% to 25% on a fully diluted basis. The allotment was completed on 28 January 2026.",
+    "opens": "The supplied text does not say what Sober makes or sells. It remains a minority stake in a very small company (a figure of INR 1.49 crore is given for FY25 turnover and net worth, in a truncated sentence).",
+    "value_cr": 3.2,
+    "doc": "F008",
+    "quote": "shareholding in Sober will increase from 15% to 25% of the equity share capital on a fully diluted basis."
+   },
+   {
+    "date": "2026-07-22",
+    "kind": "acquisition",
+    "with": "Nuvola Spirits Private Limited",
+    "what": "The board approved subscribing to 17,350 compulsory convertible preference shares and 10 equity shares, a 10.08% stake, for ₹2.69 crore. The allotment was completed by 18 September 2026.",
+    "opens": "The supplied text does not say what Nuvola Spirits makes or sells. It is a small minority stake.",
+    "value_cr": 2.69,
+    "doc": "F035",
+    "quote": "10 equity shares of NSPL aggregating to 10.08% of its issued and paid-up share capital on a fully diluted"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "This is a company-specific dispute rather than an industry-wide condition. Following a Bombay High Court direction, the Maharashtra Water Resources Department computed water charges of ₹441.95 crore payable for November 2018 to February 2026, after setting off a ₹66.50 crore deposit.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F026",
+    "quote": "due payable, within 30 days, of INR 441.95 crore towards water"
+   },
+   {
+    "condition": "This is also company-specific. The excise tribunal (CESTAT) upheld the company's valuation method in an old dispute covering FY 1997-2005 and deleted the whole excise duty demand.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "F013",
+    "quote": "excise duty demand raised against the Company stands deleted."
+   }
+  ],
+  "summary": "Nothing in these documents shows a new business, product or market that can be sized against United Spirits' sales of about ₹12,717 crore. All four earnings-call transcripts were supplied only as cover letters linking to the company website, and the investor presentation text is mostly slide headings without figures, so management's own commentary on new initiatives could not be read. The presentation names recent launches (Royal Challenge pocket packs, Smirnoff Flavours, Godawan 173, Johnnie Walker Blonde 200ml, refreshed Black & White and Black Dog), but these are variants and refreshes of existing brands and no sales figures are given. The two investments of the year are very small minority stakes: ₹3.2 crore to take Sober to 25%, and ₹2.69 crore for 10.08% of Nuvola Spirits. The largest event is a disposal, not an addition: on 24 March 2026 the board approved selling Royal Challengers Sports Private Limited for INR 166.6 bn (about ₹16,660 crore), subject to adjustments and conditions. The supplied text does not state whether the sale has completed or how the proceeds will be used. The core business is growing slowly: Q2 FY27 standalone net sales rose 2.8% and EBITDA fell 4.3%, with a ₹441.95 crore water-charges demand in Maharashtra outstanding.",
+  "nothing_new_because": "The documents show only variants of existing brands, two minority investments of under ₹4 crore each and the sale of the cricket franchise, and the call transcripts were supplied without their content, so nothing new can be identified or sized."
+ }
+}

@@ -1,0 +1,634 @@
+{
+ "symbol": "KROSS",
+ "stamp": "82b42f593b86abe930f04fc0daea8fa8",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:32:25",
+ "usage": {
+  "input": 102619,
+  "output": 12235,
+  "seconds": 108
+ },
+ "cost_usd": 1.310352,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 821.0,
+   "sales_prev_ttm_cr": 605.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 235.0,
+   "sales_growth_latest_quarter": 0.7938931297709924,
+   "opm_pct": 13.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 1236
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106824164",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106715509",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106626054",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106518188",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450851",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-17",
+    "title": "Investor presentation",
+    "doc_id": "106821331",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-25",
+    "title": "Investor presentation",
+    "doc_id": "106711144",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Kross Limited has submitted to the Exchange, the Unaudited Financial Result for the Quarter and Half Year ended on 30th September 2025 along with the Limited Review Report is submitted",
+    "doc_id": "106444774",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — the outcome of the Board meeting held on November 14, 2025.",
+    "doc_id": "106444800",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Product launch — launching of a New Product i.e. Tipping Jacks in the Trailer segment",
+    "doc_id": "106472439",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Updates — 'Rectification of the intimation about the re-constitution of Audit Committee'.",
+    "doc_id": "106500882",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Kross Limited has submitted to the Exchange, that Unaudited Financial Results for the quarter and nine months ended on 31st December 2025, duly reviewed by the Audit Committee and approved by the Board of the Directors at their meeting held today i.e. 29 January 2026 is submitted",
+    "doc_id": "106511780",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — the Outcome of the Board meeting held on January 29, 2026.",
+    "doc_id": "106511789",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Capacity addition — Capacity addition by commissioning its new Technology of Axle Beam Extrusion Plant on 27th February 2026.",
+    "doc_id": "106546822",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Updates — ''.commissioning its new Technology of Axle Beam Extrusion Plant on 27th February 2026.",
+    "doc_id": "106546828",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — 'Mrs Anita Rai, Promoter and Whole Time Director of the Company has acquired 89,027 equity shares on 27.03.2026 through Open market'.",
+    "doc_id": "106572063",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'Mrs Anita Rai, Promoter and Whole Time Director of the Company has acquired 30,000 equity shares on 30.03.2026 through Open market'.",
+    "doc_id": "106575501",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Kross Limited has submitted to the Exchange, that the Financial Results for the quarter and financial year ended on 31st March 2026, duly reviewed by the Audit Committee and approved by the Board of the Directors at their meeting held today i.e. 12 May 2026 is submitted",
+    "doc_id": "106619223",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 12, 2026.",
+    "doc_id": "106619240",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Kross Limited has submitted to the Exchange, the Unaudited Financial Result for the Quarter ended on June 30, 2026 duly reviewed by the audit commitee and approved by the Board of Directors at their meeting held today i.e. 24th July 2026",
+    "doc_id": "106710227",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 24, 2026 Regarding fixation of the AGM date time and Venue/ Appointment and Re-appointment of Independent Directors and other matters as submitted",
+    "doc_id": "106710253",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Appointment — Re-appointment and Appointment of Non- Executive Independent Director of the company w.e.f. July 24, 2026.",
+    "doc_id": "106710426",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106710433",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Resignation — Resignation of Mukesh Agarwal as Non- Executive Independent Director of the company w.e.f. July 24, 2026.",
+    "doc_id": "106710441",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Resignation — Resignation of Senior Management Personnel of the company effective from July 31, 2026.",
+    "doc_id": "106710448",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — '35th Annual General Meeting ( AGM ) of the Members/Shareholders of the Company at 11:00 AM (IST) on Wednesday, September 16, 2026, through Video Conferencing (VC) / Other Audio Visual Means (OAVM)'.",
+    "doc_id": "106710453",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"Q1 FY27 Press Release\".",
+    "doc_id": "106710456",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106710475",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — 'sending physical letter providing a web-link and exact path of the Annual Report FY 2025- 26 and AGM Notice to those shareholders who have not registered their email address'.",
+    "doc_id": "106754665",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 31, 2026.",
+    "doc_id": "106762123",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Issue of Securities — Board of the directors at their meeting held today i.e. 31st August 2026 has considered and approved the Preferential Issue details are submitted",
+    "doc_id": "106762130",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Outcome of Board Meeting — The Unaudited Financial Results for the quarter and half-year ended on 30th September 2026, duly reviewed by the Audit Committee and approved by the Board of the Directors at their meeting held today i.e. 17th October 2026 is submitted",
+    "doc_id": "106821267",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Press Release — a press release dated October 17, 2026, titled \"\"Q2 and H1 FY27 Press Release\".\".",
+    "doc_id": "106821320",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 30, 2026 for Allotment of 15,00,000 Equity shares on a Preferential Basis and Allotment of 15,00,000 fully Convertible equity warrants convertible into or exchangeable for One (1) fully paid-up equity share",
+    "doc_id": "106836798",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Allotment of 15,00,000 Equity shares on a Preferential Basis and Allotment of 15,00,000 fully Convertible equity warrants convertible into or exchangeable for One (1) fully paid-up equity share",
+    "doc_id": "106836818",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Updates — 'Disclosure under Regulation 29 (2) of Securities and Exchange Board of India (Substantial acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106852326",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Kross makes forged, cast and machined parts for medium and heavy commercial vehicles and tractors (axle shafts, flanges, anti-roll bars, gears), sold directly to OEMs and Tier-1 suppliers. It also makes its own-design trailer axles and suspensions, sold to about 200 trailer fabricators. In Q2 FY27 the trailer axle, suspension and tipping-jack segment was about 49% of revenue and the component business about 51%. Within components, tractor parts are roughly 10-11% of total sales and exports roughly 4-4.5%, and the largest customer is about 15-16% of sales.",
+  "new": [
+   {
+    "name": "Single-piece extruded axle beam (India's first axle beam extrusion plant)",
+    "kind": "technology",
+    "what": "Kross has replaced its welded four-piece trailer axle beam with a single-piece beam made by extrusion, which it says is the first such plant in India. The plant was commissioned on 27 February 2026 and mass rollout began in August 2026. On the October 2026 call management said 80% of axles leaving the plant use the new process and that all will within one or two quarters. It lifts axle capacity from 5,000 to about 7,500 a month, and management wants it to take trailer-axle market share from 26-28% to about 35%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Commissioned 27 February 2026; mass rollout from August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 25,
+     "target": "Reach about 35% market share in trailer axles from 26-28%, and use the full 7,500 axles a month capacity by the end of FY27 (current output about 4,400-4,500 a month).",
+     "market": null
+    },
+    "numbers_note": "No revenue is given for extruded axles alone. The whole trailer segment (axles, suspensions, tipping jacks) did about ₹115 crore in Q2 FY27 against about ₹58 crore a year earlier and ₹75 crore in Q1 FY27. Capacity is stated as 8,000 a month in the February 2026 filing and 7,500 a month in later presentations. The Q2 presentation gives extrusion utilisation as about 60-65%, while the call says 80% of current axle output.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The trailer segment was ₹115 crore of ₹235 crore of Q2 FY27 sales (49%), axles are roughly 70% of the axle-suspension mix, and management intends to make all trailer axles by extrusion within one or two quarters. This mostly converts an existing product line to a new process, so only the market-share gain and any exports are incremental.",
+    "earnings_effect": "Management puts the cost saving at about 2% of the axle's realisation value because the beam is lighter and needs no welding. The Q1 FY27 presentation expects EBITDA margins to improve significantly above 50% utilisation. No price premium is being charged at first.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have in -- you can say, at the moment, 80% of the axles that are rolling out of the plant are with the extrusion process with the single piece."
+     },
+     {
+      "doc": "T5",
+      "quote": "The cost saving in terms of making the trailer axle with the extruded beam is at approximately 2% to the existing realization value of the axle."
+     },
+     {
+      "doc": "F007",
+      "quote": "This plant is a first of its kind in India."
+     }
+    ],
+    "watch": "The market-share gain to 35% is a target, exports of extruded axles have not started, and the performance benefit to fleet owners will only show over a longer period."
+   },
+   {
+    "name": "Tipping jacks (hydraulic tipping kits for tip trailers and dumpers)",
+    "kind": "product",
+    "what": "A new product sold to the same trailer fabricators that buy Kross axles, in a market management says is served by large multinationals. It was launched on 19 December 2025. Kross sold 75-80 kits in Q4 FY26, 226 in Q1 FY27 and a similar number in Q2 FY27, against installed capacity of 800 kits a month. Management is ramping slowly because it is a safety item still under customer validation, and plans to pitch it to OEMs later.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched 19 December 2025; first sales in Q4 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "50-60% of the 800 kits a month capacity by Q4 FY27 (October 2026 call); earlier target of ₹45-50 crore revenue in FY27 (January 2026 call).",
+     "market": null
+    },
+    "numbers_note": "Realisation is stated as about ₹1.4 lakh a kit (₹0.014 crore). The documents give no revenue figure for tipping jacks, which is reported inside the trailer segment. Actual volumes of about 226 a quarter are well below the earlier plans of 300-500 a quarter rising to 300-400 a month.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Full capacity of 800 kits a month at about ₹1.4 lakh a kit is roughly ₹134 crore a year, against trailing sales of ₹821 crore. The Q4 FY27 target of 50-60% utilisation implies an annual rate of roughly ₹67-80 crore.",
+    "earnings_effect": "The Q1 FY27 presentation expects about 15% margins on this product, slightly above the company's 13% operating margin. Management ranks axles, suspensions and tipping jacks above the component business on margin.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We have sold 226 in Q1 of FY27 and we hope to further scale this in the subsequent quarters."
+     },
+     {
+      "doc": "T1",
+      "quote": "We've set a capacity of close to 800 numbers. We should be at at least 50%, 60% of that capacity by quarter 4."
+     },
+     {
+      "doc": "P2",
+      "quote": "Margin Potential: Expected ~15% margins on these safety-critical products."
+     }
+    ],
+    "watch": "Volumes have run behind every earlier target and were flat between Q1 and Q2 FY27, so the jump to 400-480 kits a month by Q4 is unproven."
+   },
+   {
+    "name": "Seamless tube plant (backward integration, later outside sales)",
+    "kind": "business_line",
+    "what": "Kross is building a seamless tube mill of 120,000 tonnes proposed capacity for tubes of 115-220 mm diameter. Phase 1, about 30% of capacity, will replace the tubes it now imports for trailer axles; surplus is meant for outside sale, including to oil and gas. About ₹120 crore of the roughly ₹170 crore budget had been spent by Q2 FY27, the mills are installed, and trials are planned for February-March 2027.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Construction through FY26; production trials planned for February-March 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 170,
+     "target": "Production trials in Q4 FY27; fully backward integrated by the end of H1 (FY28); own tubes about 8-10% cheaper than current buying prices; outside revenue from FY28.",
+     "market": null
+    },
+    "numbers_note": "The call gives the budget as about ₹170 crore and the presentation as about ₹167 crore; ₹110-120 crore is term loan and about ₹60 crore internal accruals. An analyst noted capital work-in-progress of only about ₹55 crore against the ₹120 crore said to be spent, and management said it would have to check.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give tonnage (120,000 tonnes, 30% in Phase 1 for captive use) but no price per tonne or revenue target for outside sales, so the share of sales cannot be sized.",
+    "earnings_effect": "Management expects own tubes to be about 8-10% cheaper than bought tubes and to add roughly 3-4% of margin on the axle business. No benefit is expected in FY27, and debt rises to about ₹165-170 crore including working capital.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The sizing mill and straightening mills have been received and installed, and we plan to undertake production trials in February or March of 2027."
+     },
+     {
+      "doc": "T1",
+      "quote": "on the overall business, we should be having a margin of approximately 3% to 4% once we use our own seamless tubes for it."
+     },
+     {
+      "doc": "P1",
+      "quote": "Surplus capacity to address demand from high-growth sectors, including Oil & Gas."
+     }
+    ],
+    "watch": "The plant has not yet produced a tube, some equipment was still in transit in October 2026, outside customers are unnamed, and the saving depends on volatile tube prices."
+   },
+   {
+    "name": "Cold drawn tubes (forward integration from the seamless mill)",
+    "kind": "business_line",
+    "what": "Kross proposes to add a cold drawing and metal treatment facility that turns its hot rolled seamless tubes into precision, stronger tubes. Its own tipping jacks need such tubes, and management says some sizes must be cold drawn to be sold outside. It is to be funded from the preferential issue; no construction step is reported yet.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "First set out in the Q2 FY27 presentation and call, October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 25,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management gave the spend loosely as about ₹20-25 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no volume, price or revenue target for cold drawn tubes.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The company further envisages expansion through strategic increase in axle shaft production, forward integration into manufacturing by making Cold Drawn Tubes and enhanced investment in robotic automation for forging operations as well as machining facilities."
+     },
+     {
+      "doc": "T1",
+      "quote": "But in Jamshedpur, there is none. So we have to have the facility in-house."
+     }
+    ],
+    "watch": "This is a stated intent that depends on the seamless mill working first, and no timeline or customer is given."
+   },
+   {
+    "name": "Exports to European Tier-1 customers",
+    "kind": "geography",
+    "what": "Exports were negligible a couple of years ago and are now about 8% of the component business, or roughly 4-4.5% of total sales, almost all to Europe. Most of it goes to one Swedish Tier-1 customer (Leax), where one product family is in mass production and three more were scheduled from H2 FY27; supplies to its South American plant have also begun. A second European customer for propeller shaft parts is under validation.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Bulk exports to Leax began in 2025-26; second European customer added in 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 4,
+     "growth_pct": 45,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Exports to grow 40-45% in FY27 and reach at least 8% of revenue in the next two years.",
+     "market": null
+    },
+    "numbers_note": "The 4% is 8% of the roughly 51% component share; management separately said 4-4.5% of the business. In January 2026 management expected ₹28-30 crore from Leax in FY26. An October 2025 statement of double-digit export share by FY27 was later moved to FY28, and the latest stated target is 8% in two years.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Exports are about 4-4.5% of sales growing about 45% a year, and management targets at least 8% of revenue within two years.",
+    "earnings_effect": "Management says export products carry the best margins of all its product lines, so a rising export share should lift overall margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Exports now contribute approximately 8% of our component business."
+     },
+     {
+      "doc": "T1",
+      "quote": "Secondly is we have added a new customer in Europe for the supply of propeller shaft parts. And that is not in mass production yet. It's under validation stage."
+     },
+     {
+      "doc": "T3",
+      "quote": "one of the product ranges that we have for the exports, that is where the margins are the best if you look into all of our product lines"
+     }
+    ],
+    "watch": "Exports rest largely on one customer, the second is still in validation, the target has already slipped once, and export receivables run above 120 days."
+   },
+   {
+    "name": "Foundry and axle-shaft capacity expansion (high-pressure mould line, robotic forging)",
+    "kind": "capacity",
+    "what": "Kross is adding a second high-pressure mould line to double casting capacity, mainly for trailer axle hubs and brake drums, and a robotic forging line for rear axle shafts. In October 2026 it raised money through a preferential issue (15 lakh shares at ₹212 plus 15 lakh warrants, about ₹63.6 crore in all) to fund more shaft capacity, robotic automation, machining and cold drawn tubes. These are more of what it already makes.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Announced May 2026; preferential issue approved 31 August 2026 and allotted 30 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 60,
+     "target": "About ₹60 crore of capex over the next two quarters funded by shares and warrants; the mould line to double casting capacity.",
+     "market": null
+    },
+    "numbers_note": "The ₹60 crore is the immediate capex management tied to the preferential issue. In July 2026 both lines were due by September-Q3 FY27; the October 2026 presentation says only that they are progressing as planned or on track.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state the capacity increase (casting doubled) but give no revenue figure for the added capacity.",
+    "earnings_effect": "The presentation says the robotic forging line should bring higher productivity and improved margins; no figure is given. Depreciation is already rising, up about 45% year on year in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "A high-pressure mold line for our foundry is expected to start in Q3. This will double our foundry capacity."
+     },
+     {
+      "doc": "T1",
+      "quote": "close to INR60 crores we are planning on an immediate capex via warrants and pref shares, which we would be spending between the next 2 quarters."
+     }
+    ],
+    "watch": "Commissioning dates have drifted and the benefit depends on the commercial vehicle upcycle continuing."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Purchase orders from a second leading European Tier-1 company across two product families; one family approved and trial orders received by January 2026.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "Purchase orders were secured from a leading Tier 1 company in Europe across two distinct product families."
+   },
+   {
+    "date": null,
+    "what": "New European customer for propeller shaft parts, still under validation and not in mass production.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Secondly is we have added a new customer in Europe for the supply of propeller shaft parts. And that is not in mass production yet. It's under validation stage."
+   },
+   {
+    "date": null,
+    "what": "A third large tractor OEM added as a customer, with revenue starting Q1 FY27; supports the aim of taking tractors to about 15% of revenue.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "We have now started with the third OEM."
+   },
+   {
+    "date": null,
+    "what": "Export orders for trailer components from the United States, to be executed in Q3 FY26.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "We've recently got some trailer components export orders as well from the U.S., which we are going to be doing in quarter three itself."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Commercial vehicle demand has recovered strongly since the GST rate rationalisation in late 2025, after about seven weak quarters; OEMs indicate Q3 and Q4 FY27 volumes above Q2.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Now we see that over the last 2, 3, 4 quarters since the time the GST rationalization has come in, demand from CV has been exceptionally good."
+   },
+   {
+    "condition": "Steel and consumable costs are rising every quarter and OEM compensation comes late and in part; gross margin fell to 43.9% in Q2 FY27 from 46.2% a year earlier, and management cannot say when the 14-15% EBITDA margin returns.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Steel has been increasing, you could say, every quarter."
+   },
+   {
+    "condition": "The government's Parivartan scheme, effective 30 October 2026, bars BS4 and older vehicles from Delhi NCR and gives tax, registration and price incentives for replacing old trucks.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "This scheme will not allow any BS4 or less vehicles to enter Delhi NCR region."
+   },
+   {
+    "condition": "The Middle East conflict caused an LPG shortage and pushed up commodity and consumable prices from March 2026; Kross altered its furnaces to reduce dependence on LPG.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "it has overall been a challenging Q4 with the Middle East conflict resulting in the shortage of LPG and a substantial increase in commodity prices and consumables."
+   },
+   {
+    "condition": "A heavy anti-dumping duty makes imported single-piece trailer axles unviable, leaving room for Kross's locally made extruded axle.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "Today, imports are allowed, but there is a huge anti-dumping duty."
+   }
+  ],
+  "summary": "What is new at Kross is mostly around its trailer business: a single-piece extruded axle beam (a first in India, now 80% of axle output), a tipping-jack product launched in December 2025, and a seamless tube mill due for trials in February-March 2027, with cold drawn tubes proposed after it. Exports to European Tier-1 customers, almost nil two years ago, are now about 4-4.5% of sales and growing about 45% a year. Today these are small or unproven in revenue terms: tipping jacks sell about 226 kits a quarter at about ₹1.4 lakh each, and the tube mill has no output. The trailer segment as a whole, however, doubled year on year to about ₹115 crore in Q2 FY27, in a strong commercial vehicle upcycle. Against trailing sales of ₹821 crore, tipping jacks at full capacity would be about ₹134 crore a year and exports are targeted at 8% of revenue; the tube mill's outside sales cannot be sized from the documents. On earnings, management points to a 2% cost saving on extruded axles, about 15% margins on tipping jacks, the best margins on exports, and 3-4% of margin on axles from own tubes, set against steel and consumable inflation that has cut gross margin. Still unproven are the tipping-jack ramp (behind every earlier target), the market-share gain to 35%, the tube mill's start-up and outside customers, and the return to a 14-15% EBITDA margin; debt is also rising to about ₹165-170 crore.",
+  "nothing_new_because": null
+ }
+}

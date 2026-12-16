@@ -1,0 +1,510 @@
+{
+ "symbol": "DELTACORP",
+ "stamp": "8245f71185fb522a3815770dfd417773",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:51:55",
+ "usage": {
+  "input": 90657,
+  "output": 13230,
+  "seconds": 114
+ },
+ "cost_usd": 1.254456,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 649.0,
+   "sales_prev_ttm_cr": 737.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 159.0,
+   "sales_growth_latest_quarter": -0.1311475409836066,
+   "opm_pct": 18.0,
+   "industry": "Amusement Parks/ Other Recreation",
+   "broad_industry": "Leisure Services",
+   "market_value_rank": 1167
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — Updates under Regulation 30",
+    "doc_id": "106444590",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Closure of operations — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106491699",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Outcome of Board Meeting — Board meeting held on January 15, 2026.",
+    "doc_id": "106498457",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Outcome of Board Meeting — Delta Corp Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106498461",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Press Release — a press release dated January 15, 2026, titled \"Delta Corp Ltd Business and Project Update\".",
+    "doc_id": "106498529",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 10, 2026.",
+    "doc_id": "106554064",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106560595",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106595916",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Outcome of Board Meeting — Delta Corp Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106597315",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106604906",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106605179",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106606883",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — 'Disclosure Regulation 30 '.",
+    "doc_id": "106613290",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Updates — 'Press Release'.",
+    "doc_id": "106646012",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Disclosure Under Regulation 30",
+    "doc_id": "106707243",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Delta Corp Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106737808",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — Proceedings of Unsecured Creditors Meeting",
+    "doc_id": "106743274",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — 'Business Responsibility Report 2026'.",
+    "doc_id": "106748127",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — 'Intimation under Regulation 36(1)(b) of Listing Regulations'.",
+    "doc_id": "106748222",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Updates — 'Communication to shareholders Final Dividend for FY 25-26 - Intimation on Tax Deduction at source (TDS) / withholding tax on Dividend'.",
+    "doc_id": "106750627",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106796115",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106818450",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Outcome of Board Meeting — Delta Corp Limited has submitted to the Exchange, the financial results for the period quarter and half year ended September 30, 2026.",
+    "doc_id": "106822429",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106834130",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 30, 2026.",
+    "doc_id": "106874625",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) read with SEBI Master Circular No. HO/49/14/14(7)2025-CFD-POD2/I/3762/2026 dated January 30, 2026 ( SEBI Master Circular ).",
+    "doc_id": "106883971",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Delta Corp runs licensed casinos in Goa under the Deltin brand and describes itself as the only listed company in India's regulated casino gaming sector. It has three offshore casino vessels (Deltin Royale, Deltin JAQK, King Casino) and one land-based casino at Deltin Suites, with 1,500+ gaming positions, plus hotels in Goa (about 106 keys) and Daman (about 176 rooms). In FY2025-26, casino gaming brought in ₹642.59 crore (about 93%) of gross revenue of ₹690.19 crore and hospitality ₹47.60 crore (about 7%). It also has an early real-estate investment platform around Mumbai and plans to demerge hospitality and real estate into a separate listed company.",
+  "new": [
+   {
+    "name": "New offshore casino vessel on the Mandovi River, Goa",
+    "kind": "capacity",
+    "what": "A large new floating casino with about 2,000 gaming positions, 250+ live gaming tables, 3 VVIP rooms and 43 slot machines, built by associate company Waterways Shipyard for a wholly owned subsidiary. Management calls it the company's most significant growth initiative and says it will nearly double gaming capacity. It is in advanced stages of completion, but the Bombay High Court has ordered that its permission is needed before the vessel sails into the Mandovi, and the company is still obtaining certificates.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Start date not stated; described as in advanced stages of completion in the FY2025-26 annual report, with exchange updates in January and May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 362.01,
+     "target": "Subject to regulatory approvals and final operational-readiness, commercial operations are expected to commence in FY 2026-27; the vessel is expected to nearly double gaming capacity.",
+     "market": "The annual report cites a third-party estimate that Indian casino tourism was US$ 8.3 billion in 2025 and may grow at 14.2% a year to US$ 31.4 billion by 2035."
+    },
+    "numbers_note": "The ₹362.01 crore is the amount paid as advances to the shipyard under the ship construction agreement, as disclosed in Form AOC-2; the total cost of the vessel is not stated. No revenue target is given.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The existing 1,500+ gaming positions produced casino revenue of ₹642.59 crore in FY2025-26, and the new vessel adds about 2,000 positions, which management says nearly doubles capacity. Even at half the revenue per position of the existing fleet it would exceed a quarter of the ₹649 crore of trailing sales, but the documents give no revenue figure and do not say whether an existing vessel will be retired.",
+    "earnings_effect": "So far it is a cost: management says hiring staff for the vessel raised employee costs and helped cut the EBITDA margin to 24.88% from 33.46%. Management expects operating leverage and better profitability once it is commissioned, but gives no figures.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Upon commencement of operations, the vessel is expected to nearly double our gaming capacity while materially enhancing the overall customer experience."
+     },
+     {
+      "doc": "R1",
+      "quote": "Subject to regulatory approvals and final operational-readiness, commercial operations are expected to commence in FY 2026-27."
+     },
+     {
+      "doc": "F013",
+      "quote": "As an update, please note that following a public interest litigation filed before the Hon’ble High Court of Bombay, the Hon’ble Court has passed an order that once all certificates and requirements for the new vessel have been obtained, permission of the Hon’ble Court will be required prior to the new vessel sailing into the River Mandovi."
+     }
+    ],
+    "watch": "The vessel cannot enter the river without the High Court's permission after a public interest litigation, so the start date is uncertain, and whether demand will fill double the capacity under 40% GST is unproven."
+   },
+   {
+    "name": "The Deltin - Tonca hotel and casino, Panaji, Goa",
+    "kind": "capacity",
+    "what": "A hotel of about 375 rooms in Goa's capital, described as the largest-inventory five-star hotel in Panaji, with an integrated casino whose gaming positions are not yet finalised. The chairman says it is approaching completion. It would more than double the company's roughly 282 operating hotel rooms.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Start date not stated; described as approaching completion in the FY2025-26 annual report.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Likely to be operational by the first quarter of FY 2027-28.",
+     "market": null
+    },
+    "numbers_note": "No capex or revenue figure is given for the project in the part of the annual report provided.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The existing roughly 282 rooms (106 in Goa, 176 in Daman) produced hospitality revenue of ₹47.60 crore in FY2025-26. Pro rata, 375 rooms would be about ₹63 crore, or roughly 10% of the ₹649 crore of trailing sales, before any casino revenue; this is a room-count comparison, not company guidance.",
+    "earnings_effect": "Not stated for this project specifically. Management says investments in the new Goa hotel are yet to yield returns and are weighing on return ratios, and expects the new hotels to improve operating leverage and profitability.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Deltin Tonca in Goa is approaching completion and is expected to emerge as one of the country’s premier integrated hospitality destinations."
+     },
+     {
+      "doc": "R1",
+      "quote": "In the hospitality sector, Delta Corp operates luxury properties including the ~106-key all-suite five star The Deltin Suites in Goa, the integrated 176-room The Deltin Hotel in Daman and the new upcoming ~375-key hotel and casino project in Panjim likely to be operational by the first quarter of FY 2027-28."
+     }
+    ],
+    "watch": "The casino component is not finalised, and the hotel is slated to move to the demerged hospitality company, so its contribution to the gaming company's shareholders is unclear."
+   },
+   {
+    "name": "Alibaug hotel (acquired by subsidiary Delta Penland)",
+    "kind": "acquisition",
+    "what": "In November 2025 the wholly owned subsidiary Delta Penland completed the purchase of a hotel of about 100 rooms in Alibaug, a coastal town south of Mumbai, on an as-is-where-is basis. It is being fitted out as a mid-segment hotel with no casino. It takes the company into a new location outside Goa and Daman.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Acquisition completed in November 2025, following a disclosure dated 4th August, 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expected to become operational by the first half of FY 2027-28.",
+     "market": null
+    },
+    "numbers_note": "The exchange filing says approximately 107 rooms; the annual report says about 100 keys. The purchase price is not stated in the documents provided.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About 100 rooms against the existing 282 rooms that earned ₹47.60 crore implies roughly ₹17 crore pro rata, or about 2.6% of the ₹649 crore of trailing sales. As a mid-segment hotel it may earn less per room than the existing luxury properties.",
+    "earnings_effect": "Not stated for this hotel; management groups it with projects that are yet to yield returns.",
+    "evidence": [
+     {
+      "doc": "F001",
+      "quote": "Delta Penland Limited, wholly owned subsidiary of the Company has completed the acquisition of approximately 107 Rooms Hotel in Alibagh, Maharashtra spread over approximately 2,239 square meter area."
+     },
+     {
+      "doc": "R1",
+      "quote": "The property is currently undergoing furnishing and fit-out activities and is expected to become operational by the first half of FY 2027-28."
+     }
+    ],
+    "watch": "The hotel needs a full renovation before opening, and the cost and expected returns are not disclosed."
+   },
+   {
+    "name": "Real estate development platform around Mumbai",
+    "kind": "business_line",
+    "what": "With Alpha Alternatives Fund Advisors LLP and Peninsula Land Limited, the company has set up a platform for residential and plotted-development projects around the Mumbai Metropolitan Region. The platform has bought land in Bhilavale, Karjat, Sogaon and the Alibaug region, and Delta Corp has an approved commitment of ₹90 crore. This is a business outside casinos and hotels and is to go to the demerged hospitality and real estate company.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Start date not stated; the company's debentures in Peninsula Land were allotted in December 2023 and converted to shares in April 2025, taking its stake to 6.87%.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 90,
+     "target": "Delta Corp has an approved commitment for investment in these projects to the tune of ₹90 crore in one or more tranches.",
+     "market": null
+    },
+    "numbers_note": "The ₹90 crore is Delta Corp's approved investment commitment; the ₹190 crore of land is the platform's total, not Delta Corp's alone. No sales or profit figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only the amounts invested (over ₹190 crore of land at platform level, ₹90 crore committed by Delta Corp). They do not give project sizes, sales values, timing, or whether results will be consolidated as sales or come as a share of profit.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "In partnership with Alpha Alternatives Fund Advisors LLP and Peninsula Land Limited, the Company has established real estate development platform for residential and plotted projects around Mumbai Metropolitan Region."
+     },
+     {
+      "doc": "R1",
+      "quote": "Under this platform, various land parcels aggregating to investments of over ` 190 crore have been acquired across Bhilavale, Karjat, Sogaon, and the Alibaug region."
+     },
+     {
+      "doc": "R1",
+      "quote": "Delta Corp has an approved commitment for investment in these projects to the tune of ` 90 crore in one or more tranches."
+     }
+    ],
+    "watch": "No project has been reported as launched or sold, and it is a minority co-investment in a business unrelated to the casino franchise."
+   },
+   {
+    "name": "DeltinOne mobile app",
+    "kind": "product",
+    "what": "A recently launched customer app with travel bookings, lifestyle privileges and personalised dashboards for casino guests. It is a guest-service tool, not a separate revenue line.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Described as recently launched in the FY2025-26 annual report.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no users, bookings or revenue for the app and present it as a way to improve guest experience, not as a source of sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company has recently launched DeltinOne, a new-age mobile app, offering one-of-its-kind digital experience in luxury gaming."
+     }
+    ],
+    "watch": "There is no evidence in the documents that the app raises footfall or spending."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-14",
+    "kind": "acquisition",
+    "with": "Seller not named (hotel property in Alibaug, bought through Delta Penland Limited)",
+    "what": "Purchase of a hotel of approximately 107 rooms in Alibaug, Maharashtra, to be renovated before opening.",
+    "opens": "A hotel presence in a new location near Mumbai, in the mid segment.",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "Delta Penland Limited, wholly owned subsidiary of the Company has completed the acquisition of approximately 107 Rooms Hotel in Alibagh, Maharashtra spread over approximately 2,239 square meter area."
+   },
+   {
+    "date": "2026-04-30",
+    "kind": "acquisition",
+    "with": "Easymile Parking Solutions & Management Private Limited and Shanta Infratech Private Limited",
+    "what": "Wholly owned subsidiary Marvel Resorts Private Limited acquired 74% of each company; Easymile's stated turnover is ₹71,74,799 (about ₹0.72 crore).",
+    "opens": "Not stated in the part of the filing provided.",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "has completed the process to acquire 74% equity shares of Easymile Parking Solutions & Management Private Limited (“EPSMPL”) and 74% equity shares of Shanta Infratech Private Limited (“SIPL”) on 30th April, 2026."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Alpha Alternatives Fund Advisors LLP and Peninsula Land Limited",
+    "what": "A real estate development platform for residential and plotted projects around the Mumbai Metropolitan Region; the ₹90 crore shown is Delta Corp's approved investment commitment.",
+    "opens": "Entry into real estate development, a business outside casinos and hotels.",
+    "value_cr": 90,
+    "doc": "R1",
+    "quote": "In partnership with Alpha Alternatives Fund Advisors LLP and Peninsula Land Limited, the Company has established real estate development platform for residential and plotted projects around Mumbai Metropolitan Region."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "GST on casino chips raised from 28% to 40% from 22 September 2025. Management says this materially hurt profitability, cut casino revenue and made two smaller casinos (Deltin Zuri in Goa, Deltin Denzong in Sikkim) unviable, leading to their closure.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Effective from 22nd September 2025, the applicable GST rate on the value of chips sold to players is 40%, thereby increasing the overall tax burden for both operators and players."
+   },
+   {
+    "condition": "Supreme Court judgment of 27 May 2026 on retrospective GST. The company understands the tax for July 2017 to September 2023 is to be computed on chips sold, not on gross bet value, which should sharply reduce show-cause demands that totalled ₹16,822.98 crore plus ₹1,752.39 crore; the final liability is still to be decided by the tax authorities.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "This clarification is of considerable importance, and we continue to engage constructively with the tax authorities towards the determination of the Company’s ultimate liability."
+   },
+   {
+    "condition": "The Promotion and Regulation of Online Gaming Act, 2025 banned online real-money games. The company had already divested its online business but took an impairment of about ₹460 crore on its investments in online gaming companies.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The enactment of the Promotion and Regulation of Online Gaming Act, 2025 effectively brought an end to the online real-money gaming industry."
+   },
+   {
+    "condition": "The Bombay High Court on 29 April 2026 dismissed the petition for a licence to install slot machines at the Daman hotel; the company has filed a Special Leave Petition in the Supreme Court.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Another development was that the Hon’ble Bombay High Court dismissed our licensing petition relating to the installation of casino-style amusement machines at Deltin Hotel, Daman."
+   },
+   {
+    "condition": "A third-party forecast cited in the annual report projects long-term growth in Indian casino tourism; the company's own sales are currently falling.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Over 2025-2035, the casino tourism sector is expected to grow at 14.2% CAGR, to reach US$ 31.4 billion."
+   }
+  ],
+  "summary": "Nothing new is in Delta Corp's sales yet: trailing four-quarter sales fell to ₹649 crore from ₹737 crore, and the latest quarter was down 13.1% with an 18% operating margin, mainly because GST on casino chips rose to 40% and two small casinos were closed. The one item that could change the company's size is a new offshore casino vessel of about 2,000 gaming positions, which management says will nearly double capacity; on capacity alone it could exceed a quarter of current sales, but no revenue target is given. It has absorbed ₹362.01 crore of advances and extra staff costs, and it cannot enter the Mandovi River without the Bombay High Court's permission. Two hotels are also being built or fitted out for FY2027-28: a roughly 375-room hotel and casino in Panaji (perhaps 5-10% of sales on a room-count basis) and a roughly 100-room hotel in Alibaug (perhaps 2-5%). A real-estate platform with Alpha Alternatives and Peninsula Land is new to the company but has only land purchases and a ₹90 crore commitment to show, and the hotels and real estate are due to be demerged into a separate listed company. The Supreme Court's May 2026 ruling removes much of the threat from very large retrospective GST demands, though the final liability is undetermined. Whether demand under 40% GST can fill the new capacity and when the vessel will be allowed to operate are both unproven. No call transcripts or presentations were among the documents, and several filings were given by title only (including the results filings and F002, F007, F010, F012, F015, F021, F022 and F024), so the latest quarters' commentary could not be checked.",
+  "nothing_new_because": null
+ }
+}

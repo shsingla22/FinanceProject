@@ -1,0 +1,142 @@
+December 02, 2026
+The Manager,
+Department of Corporate Services
+BSE Limited
+Floor 25, P.J. Towers,
+Dalal Street, Mumbai – 400 001
+BSE Scrip code – 532541
+Equity ISIN INE591G01025
+
+The General Manager,
+Department of Corporate Services
+The National Stock Exchange of India Limited
+Exchange Plaza,
+Plot No. C/1, G Block, Bandra Kurla Complex,
+Bandra, Mumbai – 400 051
+NSE Symbol – COFORGE
+
+Dear Sir/Ma’am,
+Sub: Press Release
+Pursuant to applicable provisions of SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015, as amended (“SEBI Listing Regulations”), please find enclosed press release of
+the Company announcing that “Coforge launches an Agent Development Lifecycle (ADLC)
+Platform Powered by Nuuron that takes Enterprise AI Agents from Pilot to Production.”
+We request you to take the above on record.
+For Coforge Limited
+signed by
+BARKHA Digitally
+BARKHA SHARMA
+Date: 2026.12.02
+SHARMA 11:15:11 +05'30'
+
+Barkha Sharma
+Company Secretary & Compliance Officer
+Encl.: As above
+
+Coforge Limited
+
+Special Economic Zone, Plot No. TZ-2& 2A
+Sector - Tech Zone, Greater Noida (UP) - 201308, India
+T: +91 120 4592300 | F: +91 120 4592 301
+
+Registered office:
+
+Plot No. 13, Udyog Vihar, Phase-IV, Sector-18,
+Palam Road, Gurugram - 122015, Haryana, India
+T: 0124-4627837
+
+www.coforge.com
+
+Secretarial@coforge.com
+CIN: L72100HR1992PLC128382
+
+
+Coforge Launches an Agent Development Lifecycle (ADLC)
+Platform Powered by Nuuron That Takes Enterprise AI Agents
+from Pilot to Production
+Evals-first engineering, zero-trust guardrails and a compounding flywheel
+at every stage of the agent lifecycle, inside Coforge Nuuron
+Princeton, NJ, USA | Greater Noida, India | December 2, 2026 – Coforge Limited
+(NSE: COFORGE), a global AI-native engineering services leader, today launched its Agent
+Development Lifecycle (ADLC) platform, powered by Nuuron. Part of the Coforge Nuuron
+enterprise autonomy enablement suite, the ADLC platform provides enterprises with a
+governed, end-to-end path from business intent to AI agents trusted to operate in production.
+It also enables every subsequent agent to be delivered faster and operated more efficiently.
+Enterprises are building AI agents at pace, but few have integrated them into core operations.
+Agents developed in silos often lack proof of performance, governance controls and visibility
+into operational costs. As a result, many never move beyond pilot programs.
+The ADLC platform addresses this challenge through a seven-stage lifecycle spanning intake,
+specification, design, build, validation, release and live operation. Every stage produces a
+defined artifact, has a named owner and must pass a governance gate before advancing.
+Business metrics are established before development begins, evaluation sets are defined
+ahead of implementation, agents are tested against human operators on live work, and
+promotion from recommendation to autonomous action occurs only with proven performance
+and rollback controls.
+At the center of the platform is the Agent Playground, which uses scenario-based evaluations
+on real work to identify drift, hallucinations and policy breaches before deployment. Zero-trust
+guardrails, scoped permissions and real-time observability are built into every stage. In
+production, telemetry and performance feedback continuously optimize model selection and
+token efficiency, creating a compounding flywheel in which each new agent becomes faster
+to deliver, less expensive to operate and easier to trust.
+"Organizations need agents grounded in deep enterprise context that they can trust to run
+business operations," said Anup Nair, Chief AI Commercial Officer, Coforge. "That trust is
+engineered, not assumed. It comes from capturing institutional knowledge, routing the right
+context to the agent at the moment it acts, and proving performance through rigorous
+evaluations rather than test cases written for deterministic software. The ADLC platform brings
+that discipline to every stage of an agent's life, from intake to operation, with governance
+designed in, so enterprises can scale agents with confidence."
+By standardizing how agents are engineered, the ADLC platform shortens the path from pilot
+to production, provides finance and risk teams visibility into cost and behavior, and makes
+Coforge Limited
+
+Special Economic Zone, Plot No. TZ-2& 2A
+Sector - Tech Zone, Greater Noida (UP) - 201308, India
+T: +91 120 4592300 | F: +91 120 4592 301
+
+Registered office:
+
+Plot No. 13, Udyog Vihar, Phase-IV, Sector-18,
+Palam Road, Gurugram - 122015, Haryana, India
+T: 0124-4627837
+
+www.coforge.com
+
+Secretarial@coforge.com
+CIN: L72100HR1992PLC128382
+
+
+outcomes predictable enough to contract on, while preserving multi-model and multi-cloud
+flexibility, including open-weight models deployed within enterprise environments.
+The ADLC platform is available immediately as part of Coforge Nuuron and is delivered by
+Coforge's Forward Deployed Engineers and hybrid human-agent delivery pods.
+About Coforge
+Coforge is an AI-native engineering services leader, where AI is the very foundation of how
+we design, build, and deliver intelligent solutions for our clients. We use AI and
+hyperspecialized industry expertise to engineer autonomous enterprises. We combine AI
+agents with our AI-enabled workforce, including specialized FDEs in hybrid pod-based delivery
+units. With a deep focus on trusted AI, our solutions are secure, governed, and enterprisegrade. We are outcome-led by design. Moving beyond AI experimentation, we deliver
+measurable business outcomes—lower operating costs, faster cycle times, higher conversion
+rates, and sustained margin growth.
+Learn more at www.coforge.com
+Media Contact:
+Santanu Bhattacharya (India)
+santanu.b@coforge.com
+
+Coforge Limited
+
+Special Economic Zone, Plot No. TZ-2& 2A
+Sector - Tech Zone, Greater Noida (UP) - 201308, India
+T: +91 120 4592300 | F: +91 120 4592 301
+
+Registered office:
+
+Plot No. 13, Udyog Vihar, Phase-IV, Sector-18,
+Palam Road, Gurugram - 122015, Haryana, India
+T: 0124-4627837
+
+www.coforge.com
+
+Secretarial@coforge.com
+CIN: L72100HR1992PLC128382
+
+

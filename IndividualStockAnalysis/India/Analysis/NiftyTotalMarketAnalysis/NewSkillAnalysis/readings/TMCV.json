@@ -1,0 +1,1114 @@
+{
+ "symbol": "TMCV",
+ "stamp": "02b5c63828d3ef60afe11dfec27b39c5",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:35:51",
+ "usage": {
+  "input": 113547,
+  "output": 17133,
+  "seconds": 153
+ },
+ "cost_usd": 1.593696,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 93950.0,
+   "sales_prev_ttm_cr": 76591.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 25338.0,
+   "sales_growth_latest_quarter": 0.3633575464083938,
+   "opm_pct": 10.0,
+   "industry": "Commercial Vehicles",
+   "broad_industry": "Agricultural, Commercial & Construction Vehicles",
+   "market_value_rank": 55
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106830983",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748001",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106629340",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106518030",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448464",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-23",
+    "title": "Investor presentation",
+    "doc_id": "106826666",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106739011",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — disclosure under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106439890",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Tata Motors Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106442110",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Intimation under Regulation 8 of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106445131",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Press Release — a press release dated December 01, 2025, titled \"Tata Motors Limited (formerly TML Commercial Vehicles Limited) total sales in November 2025\".",
+    "doc_id": "106458174",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Press Release — a press release dated January 01, 2026, titled \"Tata Motors Limited (formerly TML Commercial Vehicles Limited)( TMLCV ) total sales in Q3FY26\".",
+    "doc_id": "106485166",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "General Updates — SIAM Report October to December 2025",
+    "doc_id": "106489055",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106492042",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Tata Motors Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511418",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 29, 2026.",
+    "doc_id": "106511466",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106511477",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Press Release — a press release dated February 01, 2026, titled \"Tata Motors Limited (formerly TML Commercial Vehicles Limited) Monthly Sales - January 2026\".",
+    "doc_id": "106515021",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106526553",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \" PT Tata Motors Distribusi Indonesia, a wholly owned indirect subsidiary of Tata Motors Limited (formerly TML Commercial Vehicles Limited) secures order for 70,000 Yodha and Ultra T.7 Vehicles for deployment in Indonesia",
+    "doc_id": "106528191",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "News Verification — The Exchange has sought clarification from Tata Motors Limited with respect to recent news item captioned Tata Motors signs MoU with VOC Port Authority to deploy 40 green hydrogen-powered trucks.. The response from the Company is awaited.",
+    "doc_id": "106546763",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Press Release — a press release dated March 01, 2026, titled \"Tata Motors Limited (formerly TML Commercial Vehicles Limited) Monthly Sales - February 2026\".",
+    "doc_id": "106547624",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "News Verification — The Exchange has sought clarification from Tata Motors Limited with respect to recent news item captioned Tata Motors signs MoU with VOC Port Authority to deploy 40 green hydrogen-powered trucks.. The response from the Company is attached.",
+    "doc_id": "106547747",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "News Verification — The Exchange has sought clarification from Tata Motors Limited with respect to recent news item captioned Indonesia puts vehicle imports from Tata Motors and Mahindra & Mahindra on hold. The response from the Company is awaited.",
+    "doc_id": "106548059",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "News Verification — The Exchange has sought clarification from Tata Motors Limited with respect to recent news item captioned Indonesia puts vehicle imports from Tata Motors and Mahindra & Mahindra on hold. The response from the Company is attached.",
+    "doc_id": "106548676",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "General Updates — approval and adoption of Tata Motors Limited Share-based Long Term Incentive Scheme",
+    "doc_id": "106555145",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Press Release — a press release dated March 13, 2026, titled \"Tata Motors to power India s next era of mass mobility; wins pan-India orders of over 5,000 buses from multiple State Transport Undertakings\".",
+    "doc_id": "106556715",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Press Release — a press release dated March 16, 2026, titled \"Tata Motors Limited (formerly TML Commercial Vehicles Limited) to increase price of its Commercial Vehicles w.e.f. April 2026\".",
+    "doc_id": "106558303",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — a press release dated April 01, 2026, titled \"Tata Motors Limited (formerly TML Commercial Vehicles Limited) ( the Company ) total sales in Q4FY26\".",
+    "doc_id": "106577119",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — SIAM Report January to March 2026",
+    "doc_id": "106580597",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Press Release — a press release dated May 01, 2026, titled \"Tata Motors Limited (formerly TML Commercial Vehicles Limited) Monthly Sales - April 2026\".",
+    "doc_id": "106606772",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Acquisition — incorporation of a special Purpose Vehicle.",
+    "doc_id": "106619595",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Tata Motors Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106620565",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Change in Key Managerial Personnel and Senior Management Personnel of the Company",
+    "doc_id": "106620708",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — adoption of Tata Motors Limited Share based Long Term Incentive Scheme 2026\".",
+    "doc_id": "106621058",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106621236",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Acquisition — Acquisition in Freight Commerce Solutions Private Limited",
+    "doc_id": "106625838",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — the date of payment of Final Dividend",
+    "doc_id": "106644299",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — 'Intimation of date of Annual General Meeting'.",
+    "doc_id": "106644314",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "General Updates — Communication to Shareholders Intimation on Tax Deduction on Dividend",
+    "doc_id": "106649476",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Press Release — a press release dated Jun 01, 2026, titled \"Press Release Tata Motors Limited (formerly TML Commercial Vehicles Limited) Monthly Sales - May 2026\".",
+    "doc_id": "106650921",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — disclosure under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106651180",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the Financial Year 2025-26'.",
+    "doc_id": "106656988",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "General Updates — physical letters sent to the shareholders of the Company.",
+    "doc_id": "106656996",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Press Release — a press release dated June 18, 2026, titled \"Tata Motors Limited (formerly TML Commercial Vehicles Limited) to increase price of its Commercial Vehicles w.e.f. July 2026\".",
+    "doc_id": "106666445",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-21",
+    "title": "Press Release — a press release dated Jun 21, 2026, titled \"Tata Motors Limited (formerly TML Commercial Vehicles Limited) Strengthens eCV Leadership with over 3,400 Vehicle Orders Across Freight, Logistics and Passenger Mobility Segments\".",
+    "doc_id": "106669020",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Press Release — a press release dated July 01, 2026, titled \"Tata Motors Limited (formerly TML Commercial Vehicles Limited) total sales in Q1FY27\".",
+    "doc_id": "106683184",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — SIAM Report - April - June 2026",
+    "doc_id": "106687613",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "News Verification — The Exchange has sought clarification from Tata Motors Limited with respect to recent news item captioned Tata Motors partners with UCO Bank for commercial vehicle financing. The response from the Company is awaited.",
+    "doc_id": "106698696",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "News Verification — The Exchange has sought clarification from Tata Motors Limited with respect to recent news item captioned Tata Motors partners with UCO Bank for commercial vehicle financing. The response from the Company is attached.",
+    "doc_id": "106700131",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Press Release — a press release dated August 01, 2026, titled \"Tata Motors Limited (formerly TML Commercial Vehicles Limited) Monthly Sales - July 2026\".",
+    "doc_id": "106720709",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Tata Motors Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106738988",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Press Release — a press release dated September 01, 2026, titled \"Tata Motors Limited Monthly Sales - August 2026\".",
+    "doc_id": "106763756",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Press Release — a press release dated September 01, 2026, titled \"TML CV Holdings B.V., an Indirect Wholly Owned Subsidiary of Tata Motors Limited Voluntary Totalitarian Tender Offer for all the common shares of Iveco Group N.V.\".",
+    "doc_id": "106765167",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Press Release — a press release dated September 04, 2026, titled \"TML CV Holdings B.V., an Indirect Wholly Owned Subsidiary of Tata Motors Limited Voluntary Totalitarian Tender Offer for all the common shares of Iveco Group N.V.\".",
+    "doc_id": "106769114",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Press Release — a press release dated September 05, 2026, titled \"TML CV Holdings B.V., an Indirect Wholly Owned Subsidiary of Tata Motors Limited Voluntary Totalitarian Tender Offer for all the common shares of Iveco Group N.V.\".",
+    "doc_id": "106770848",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Press Release — a press release dated September 05, 2026, titled \"Tata Motors launches recommended all-cash Voluntary totalitariantender offer for IVECO Group Common shares .",
+    "doc_id": "106770850",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — notices to Shareholders and Creditors regarding Composite Scheme of Amalgamation amongst Tata Motors Limited, TMF Holdings Limited and TMF Business Services Limited.",
+    "doc_id": "106777141",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Press Release — a press release dated September 17, 2026, titled \" Tata Motors Limited (formerly TML Commercial Vehicles Limited) to increase price of its Commercial Vehicles w.e.f. October 2026 \".",
+    "doc_id": "106782873",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106791776",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106799141",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Press Release — a press release dated October 01, 2026, titled \"Tata Motors Limited (formerly TML Commercial Vehicles Limited) Sales in Q2 FY27\".",
+    "doc_id": "106804643",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — SIAM Report - July - September 2026",
+    "doc_id": "106808201",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Press Release — a press release dated October 09, 2026, titled \"TML CV Holdings B.V., an Indirect Wholly Owned Subsidiary of Tata Motors Limited (formerly TML Commercial Vehicles Limited) Voluntary TotalitarianTender Offer for all the common shares of Iveco Group N.V.\".",
+    "doc_id": "106813192",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106823442",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Tata Motors Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106826393",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"TML CV Holdings B.V., an Indirect Wholly Owned Subsidiary of Tata Motors Limited (formerly TML Commercial Vehicles Limited) ( the Company ) Voluntary Totalitarian Tender Offer for all the common shares of Iveco Group N.V. \".",
+    "doc_id": "106829494",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Amazon Collaborates with Tata Motors to Deploy 3,000 Electric Trucks in Its Transportation Network in India\".",
+    "doc_id": "106829917",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"TML CV Holdings B.V., an Indirect Wholly Owned Subsidiary of Tata Motors Limited (formerly TML Commercial Vehicles Limited) ( the Company ) Voluntary Totalitarian Tender Offer for all the common shares of Iveco Group N.V.\".",
+    "doc_id": "106831027",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Tata Motors completes the initial settlement of the Tender Offer for Iveco Group. Iveco Group has now become part of Tata Motors\".",
+    "doc_id": "106837455",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106837463",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 31, 2026 for change in Statutory Auditors.",
+    "doc_id": "106838025",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Press Release — a press release dated November 01, 2026, titled \"Tata Motors Limited (formerly TML Commercial Vehicles Limited) Monthly Sales - October 2026\".",
+    "doc_id": "106838770",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Press Release — a press release dated November 07, 2026, titled \"TML CV Holdings B.V., an Indirect Wholly Owned Subsidiary of Tata Motors Limited (formerly TML Commercial Vehicles Limited) ( the Company ) Voluntary Totalitarian Tender Offer for all the common shares of Iveco Group N.V.\".",
+    "doc_id": "106851978",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "Press Release — a press release dated November 09, 2026, titled \"TML CV Holdings B.V., an Indirect Wholly Owned Subsidiary of Tata Motors Limited Voluntary Totalitarian Tender Offer for all the common shares of Iveco Group N.V.\".",
+    "doc_id": "106853720",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "News Verification — The Exchange has sought clarification from Tata Motors Limited with respect to recent news item captioned Tata Sons IPO soon? Tata Chemicals, Tata Investment Corp shares rally up to 9% after RBI nudge to comply with listing norms. The response from the Company is awaited.",
+    "doc_id": "106863354",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "News Verification — The Exchange has sought clarification from Tata Motors Limited with respect to recent news item captioned Tata Sons IPO soon? Tata Chemicals, Tata Investment Corp shares rally up to 9% after RBI nudge to comply with listing norms. The response from the Company is attached.",
+    "doc_id": "106863934",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106872075",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Press Release — a press release dated December 01, 2026, titled \"Tata Motors Limited (formerly TML Commercial Vehicles Limited) Monthly Sales - November 2026\".",
+    "doc_id": "106875216",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Press Release — a press release dated December 11, 2026, titled \"Tata Motors Limited (formerly TML Commercial Vehicles Limited) to increase price of its Commercial Vehicles w.e.f. January 2027\".",
+    "doc_id": "106884571",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Tata Motors Ltd (formerly TML Commercial Vehicles) is a pure-play commercial vehicle maker, separated from the passenger vehicle business by a demerger effective 1 October 2025. It sells heavy trucks (HCV), intermediate/light/medium trucks (ILMCV), small commercial vehicles and pickups (SCV PU), buses and vans (CV Passenger) and exports. In Q2 FY27 it sold 135.1 thousand units: HCV 33.8K, ILMCV 20.8K, SCV PU 44.0K, CV Passenger 15.4K and international 21.1K. Management says the non-cyclical businesses (parts and services, digital, e-bus operations) are about 20% of revenue; the documents give no revenue split by vehicle segment.",
+  "new": [
+   {
+    "name": "Acquisition of Iveco Group N.V.",
+    "kind": "acquisition",
+    "what": "Through an indirect wholly owned subsidiary, the company made an all-cash tender offer for all common shares of Iveco Group, a commercial vehicle group that the CFO describes as having a strong global footprint. The offer price was raised from EUR 14.10 to EUR 14.40 per share and declared best and final. Initial settlement on 30 October 2026 gave 89.42%, and the reopened offer took the holding to 96.25%. Management says consolidation begins in Q3 FY27, so the company's reported sales will include a second, overseas business for the first time.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Bridge funding was tied up by November 2025; the offer opened 7 September 2026, settled 30 October 2026, and consolidation starts in Q3 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no rupee value for the deal and no Iveco revenue or profit. They state EUR 14.40 per share, 238,157,212 shares tendered in the main offer and 18,203,217 in the reopening; multiplying these gives roughly EUR 3.7 billion, which is my arithmetic and not a figure the documents state, and no exchange rate is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents do not state Iveco's sales, so its share of combined sales cannot be sized from them. Management referred analysts to Iveco's own published results instead of giving figures.",
+    "earnings_effect": "Not stated for Iveco's margins. The initial funding is a bridge loan to be refinanced with a mix of equity and debt not yet decided, so finance cost or dilution will follow; standalone net cash was ₹11,300 crore at September 2026, before the payment. Acquisition-related costs of ₹82 crore were booked as exceptional in Q3 FY26.",
+    "evidence": [
+     {
+      "doc": "F063",
+      "quote": "has acquired 89.42% equity stake in Iveco Group N.V."
+     },
+     {
+      "doc": "F068",
+      "quote": "Holdings B.V. has attained a shareholding of 96.25% of the Issuer's common share capital"
+     },
+     {
+      "doc": "T1",
+      "quote": "On IVECO, consolidation will begin next quarter, with immediate priority being to ensure a seamless transition."
+     }
+    ],
+    "watch": "Iveco's size, profitability, the final debt/equity funding mix and any cross-selling benefit are all undisclosed in these documents."
+   },
+   {
+    "name": "Indonesia order for 70,000 vehicles and the step-up in international business",
+    "kind": "order",
+    "what": "In February 2026 the company's Indonesian subsidiary won an order for 70,000 Yodha pickups and Ultra T.7 light trucks, described by management as its largest ever. Deliveries began in Q1 FY27 (about 2,000 units) and are now running at 4,500 to 5,000 a month. International volumes rose 177% year on year in Q2 FY27 to 21.1 thousand units, about 16% of total units. Management is using the order to build financing, distribution and service in Indonesia and to seed other segments there.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Order announced 10 February 2026; deliveries started in Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 177,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Indonesia order to a large extent will be delivered over two years, so this financial year and the next financial year.",
+     "market": null
+    },
+    "numbers_note": "The order is stated in units only (70,000); no rupee value is given. The 177% growth is Q2 FY27 international volume, which includes non-Indonesia markets.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "At 4,500 to 5,000 units a month the order is roughly 10% of the Q2 FY27 unit run-rate (135.1K a quarter), but these are light vehicles that management calls dilutive to average selling price, so the revenue share is lower. The order is due to finish in FY28, so the share three years out depends on repeat or new orders that are not yet visible.",
+    "earnings_effect": "Management says the international business overall is margin accretive, while the Indonesia vehicles lower the average selling price. An advance received on the order lifted consolidated free cash flow in Q4 FY26 and helped Q1 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The total order is almost of 70,000."
+     },
+     {
+      "doc": "T1",
+      "quote": "Indonesia order to a large extent will be delivered over two years, so this financial year and the next financial year."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, our international business is certainly margin accretive."
+     }
+    ],
+    "watch": "This is a single order ending in FY28 with no stated repeat, and a March 2026 news report (to which the company replied) said Indonesia had put vehicle imports on hold."
+   },
+   {
+    "name": "Electric commercial vehicles (Ace Pro EV, Intra EV, electric trucks, e-buses)",
+    "kind": "product",
+    "what": "The company launched the Ace Pro EV and Intra EV small vehicles and, in January 2026, electric trucks from 7 to 55 tonnes on a modular electric architecture. EV volumes grew 143% year on year in Q2 FY27, with over 4,400 small-vehicle EV retails. EVs were about 12% of its SCV pickup sales, held back by a shortage of imported battery cells. It has EV orders for over 3,400 vehicles, about 850 e-buses on order, and a collaboration with Amazon to deploy 3,000 electric trucks.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ace Pro EV was launched around mid-2025; electric trucks were launched on 20 January 2026; Intra EV production started around March-April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 143,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "So, I do see a potential of the EV salience reaching easily up to 20%.",
+     "market": null
+    },
+    "numbers_note": "No EV revenue is disclosed. The 143% is Q2 FY27 EV volume growth; the 12% and 20% figures are EV share within SCV pickups only, not of total company sales.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About 4,400 small EV retails in Q2 against 135.1K total units is roughly 3% of units, in the lowest-priced segment. A rise to 20% of the roughly 44K quarterly SCV pickup units would be about 9K units a quarter. Higher-priced electric trucks (3,000 for Amazon) and about 850 e-buses add to this, but no revenue figures are given.",
+    "earnings_effect": "Management says it is happy with the EV margin structure after production-linked incentive (PLI) benefits and is preparing for when those end. E-truck profitability is lower than diesel trucks because scale is small, and PLI certificates have been slow to come.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "EV volumes grew by 143% in Q2."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, I do see a potential of the EV salience reaching easily up to 20%."
+     },
+     {
+      "doc": "T2",
+      "quote": "The profitability will be different from ICE trucks because the scale is pretty low."
+     }
+    ],
+    "watch": "Margins depend on PLI incentives and supply depends on imported battery cells; the company has stayed out of large e-bus tenders because it regards current bids as unsustainable."
+   },
+   {
+    "name": "Next-generation truck range (17 new trucks, Azura ILMCV platform, higher-payload heavy trucks)",
+    "kind": "product",
+    "what": "In January 2026 the company launched 17 new trucks. They include the Azura series, a completely new platform for 7 to 19 tonne trucks, higher-payload and more fuel-efficient heavy trucks, and cabins meeting European safety standards. Management credits this range for market share gains in heavy trucks and for helping price increases stick. Truck volumes grew 34% year on year in Q2 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Launched 20 January 2026 (start of Q4 FY26).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 34,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 34% is Q2 FY27 volume growth for all trucks (HCV and ILMCV), not for the new models alone; no revenue for the new range is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The new range replaces and upgrades the existing truck line (HCV and ILMCV were 54.6K of 135.1K units in Q2 FY27), so it is not additive new revenue and the documents do not size its separate contribution.",
+    "earnings_effect": "Management says the better total cost of ownership of the new range helped stabilise the higher prices; no separate margin is stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "So, we introduced the Azura series, which is a completely new platform launch for ILMCV segment, right from 7-tons to 19-tons."
+     },
+     {
+      "doc": "T3",
+      "quote": "We launched 17 new next-generation trucks at the start of Q4"
+     },
+     {
+      "doc": "T1",
+      "quote": "In Heavy Commercial Vehicles, we continue to maintain a strong leadership position in H1 market share at 55.7%, improving by 50 basis points over FY26."
+     }
+    ],
+    "watch": "ILMCV market share actually fell 170 basis points in H1 FY27 because of supply constraints, so the new platform's benefit is not yet visible there."
+   },
+   {
+    "name": "New small commercial vehicles (Ace Pro mini truck, Ace Gold diesel with Lean NOx Trap)",
+    "kind": "product",
+    "what": "The Ace Pro mini truck was launched around June 2025 and a new Ace Gold diesel variant in Q3 FY26; management says both are driving the recovery in small commercial vehicles. SCV pickup volumes grew 27% in Q2 FY27 to 44.0 thousand units and registration market share rose to 27.6% in H1 FY27 from 26.3% in FY26.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Ace Pro around June 2025; Ace Gold diesel LNT in Q3 FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 27,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 27% is Q2 FY27 volume growth for the whole SCV pickup segment; no figure is given for the new models alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These models sit inside the existing SCV pickup segment (44.0K of 135.1K units in Q2 FY27, the lowest-priced vehicles) and the documents give no separate revenue or volume for them.",
+    "earnings_effect": "Not stated separately; financiers reported better asset quality on these vehicles, per management.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "In Q3 we launched the Ace Gold in the Lean NOx Trap technology."
+     },
+     {
+      "doc": "T1",
+      "quote": "Then coming to SCV pickups, the trajectory has been positive, with H1 market share improving to 27.6%."
+     }
+    ],
+    "watch": "Management expects SCV growth to slow to high single digits in Q3 FY27 as the base effect fades."
+   },
+   {
+    "name": "Freight Tiger subsidiary and the FleetEdge digital business",
+    "kind": "acquisition",
+    "what": "In May 2026 the company bought a further 18.1% of freight-technology firm Freight Tiger for about ₹96 crore, taking its holding to about 63.6% and making it a subsidiary. The aim is to join it with FleetEdge, the company's connected-vehicle platform installed on over a million vehicles, to form a digital logistics offering covering both the truck and the trip. FleetEdge subscription renewals have improved after new plans were introduced.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Freight Tiger became a subsidiary in May 2026; new FleetEdge subscription plans were introduced in FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The stake purchase cost ₹95.66 crore; total investment in Freight Tiger was stated as ₹284 crore in November 2025, before this purchase. No digital revenue is disclosed.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "No digital revenue is disclosed; a ₹96 crore purchase of 18.1% against trailing sales of ₹93,950 crore implies a very small business today.",
+    "earnings_effect": "Not stated for digital specifically; management describes the non-cyclical businesses as high margin and high return on capital and as a hedge against the truck cycle.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "we acquired an additional 18.1% equity stake in May 2026 for around ₹96 crore, taking our total holding to approximately 63.6%."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our digital business is also progressing well with FleetEdge renewal rates improving, thereby strengthening the recurring digital revenue opportunity."
+     }
+    ],
+    "watch": "No revenue, profit or subscriber-paying figures are disclosed, so the commercial value of the digital business is unproven."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-02-10",
+    "what": "Order for 70,000 Yodha pickups and Ultra T.7 light trucks for deployment in Indonesia, to be delivered over FY27 and FY28",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F013",
+    "quote": "secures order for 70,000 Yodha and Ultra T.7 Vehicles for deployment in Indonesia"
+   },
+   {
+    "date": "2026-03-13",
+    "what": "Orders for over 5,000 buses from several State Transport Undertakings",
+    "customer": "Multiple State Transport Undertakings",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F020",
+    "quote": "pan-India orders of over 5,000 buses from multiple State Transport Undertakings"
+   },
+   {
+    "date": "2026-06-21",
+    "what": "Over 3,400 electric commercial vehicle orders across freight, logistics and passenger mobility",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F039",
+    "quote": "Strengthens eCV Leadership with over 3,400 Vehicle Orders Across Freight"
+   },
+   {
+    "date": "2026-10-27",
+    "what": "Collaboration to deploy 3,000 electric trucks in Amazon's India transport network",
+    "customer": "Amazon",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F061",
+    "quote": "Amazon Collaborates with Tata Motors to Deploy 3,000 Electric Trucks in Its Transportation Network in India"
+   },
+   {
+    "date": null,
+    "what": "About 850 electric bus orders on hand, from private customers and tenders in Chennai, Ahmedabad, Hyderabad and Odisha",
+    "customer": "Private customers and city/state transport bodies",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We also now have around more than 850 electric buses orders."
+   },
+   {
+    "date": null,
+    "what": "Orders for 562 buses and vans won in Q1 FY27 across government, institutional and state transport customers",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "we also won orders for 562 units across multiple segments"
+   },
+   {
+    "date": null,
+    "what": "Orders for around 250 electric buses reported with FY26 results",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "additionally received orders for around 250 electric buses"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-30",
+    "kind": "acquisition",
+    "with": "Iveco Group N.V.",
+    "what": "All-cash tender offer at EUR 14.40 per share; 89.42% acquired at initial settlement, rising to 96.25% after the offer was reopened.",
+    "opens": "A second, overseas commercial vehicle business that will be consolidated from Q3 FY27.",
+    "value_cr": null,
+    "doc": "F063",
+    "quote": "has acquired 89.42% equity stake in Iveco Group N.V."
+   },
+   {
+    "date": "2026-05-15",
+    "kind": "acquisition",
+    "with": "Freight Commerce Solutions Private Limited (Freight Tiger)",
+    "what": "Bought a further 18.1% from existing shareholders, making it a subsidiary at about 63.6%.",
+    "opens": "A digital logistics platform to combine with FleetEdge, covering both the truck and the trip.",
+    "value_cr": 95.66,
+    "doc": "T2",
+    "quote": "we acquired an additional 18.1% equity stake in May 2026 for around ₹96 crore, taking our total holding to approximately 63.6%."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "acquisition",
+    "with": "Automobile Corporation of Goa Limited (ACGL)",
+    "what": "The company's holding rose from 48.98% to 50.17% after ACGL's share buyback, making this bus body builder a subsidiary.",
+    "opens": "Control and consolidation of an existing bus body-building associate, not a new business.",
+    "value_cr": null,
+    "doc": "F071",
+    "quote": "Accordingly, ACGL has become a subsidiary of the Company and has consequently ceased to be an associate company."
+   },
+   {
+    "date": "2026-10-27",
+    "kind": "partnership",
+    "with": "Amazon",
+    "what": "Collaboration to deploy 3,000 electric trucks in Amazon's transport network in India.",
+    "opens": "A large fleet customer for the new electric truck range.",
+    "value_cr": null,
+    "doc": "F061",
+    "quote": "Amazon Collaborates with Tata Motors to Deploy 3,000 Electric Trucks in Its Transportation Network in India"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Welspun Renewable Energy",
+    "what": "An 86 MW wind-solar hybrid power project; the company holds 26% of the special purpose vehicle Teesta Renewable Energy Private Limited, incorporated 12 May 2026.",
+    "opens": "Renewable power supply for the company's own operations, not a new revenue line.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "During the quarter, we also partnered with Welspun Renewable Energy to develop a 86-megawatt wind-solar hybrid project."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Drivn",
+    "what": "MoU for leasing and financing of the company's electric commercial vehicles.",
+    "opens": "Easier financing for fleet buyers of electric vehicles.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Signed MoU with Drivn to offer innovative leasing and financing solutions for our electric commercial vehicles"
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "V.O.C. Port Authority, Tamil Nadu",
+    "what": "MoU to supply and trial 40 hydrogen internal-combustion trucks.",
+    "opens": "A first trial deployment of hydrogen-engine trucks.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "the V.O.C port in Tamil Nadu for supplying and doing trials of 40 H2-ICE trucks"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "BillionE Mobility",
+    "what": "Agreement under which deliveries of the 55-tonne electric tractor began.",
+    "opens": "Early fleet deployment of heavy electric trucks.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "In Trucks, we signed an agreement with BillionE Mobility and initiated the deliveries of the 55-ton electric tractor"
+   },
+   {
+    "date": "2026-01-08",
+    "kind": "joint_venture",
+    "with": "Traveltime E-Mobility Chennai Private Limited",
+    "what": "The wholly owned subsidiary TML Smart City Mobility Solutions took a 26% stake for ₹3,51,350.",
+    "opens": "Not stated in the filing excerpt provided.",
+    "value_cr": 0.04,
+    "doc": "F007",
+    "quote": "Hence, pursuant to said investment, TECPL became an Associate of the Company."
+   },
+   {
+    "date": "2026-09-28",
+    "kind": "joint_venture",
+    "with": "Mateshwari E-Smart Mobility (Hyderabad) Private Limited",
+    "what": "TML Smart City Mobility Solutions took a 26% stake for ₹2,60,000.",
+    "opens": "Not stated in the filing excerpt provided.",
+    "value_cr": 0.03,
+    "doc": "F054",
+    "quote": "TML Smart City Mobility Solutions Limited (“TSCMSL”), the Company’s wholly owned"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Severe commodity inflation, led by steel (at a 52-week high, up almost 40% year on year) and rubber. It cost about 590 basis points of margin year on year in Q2 FY27, and price increases of about 1% (January), 2% (April), 2.5% (July) and 1-2% (October), with another announced for January 2027, do not fully cover it.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "We expect a further commodity cost increase in Q3 in the range of around maybe 150 to 200 bps"
+   },
+   {
+    "condition": "Strong commercial vehicle demand since the GST rate cut of September 2025: industry offtake grew 28.4% in Q2 FY27, though management expects growth to taper to high single or low double digits in Q3 on a tougher base.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Q2 saw healthy momentum in the Commercial Vehicle industry with industry offtake growing 28.4% year-on-year while our volumes grew at 30.5%."
+   },
+   {
+    "condition": "Supplier capacity shortages across the auto industry (castings, machining, sheet metal, some proprietary parts, imported battery cells) are costing the company sales.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But despite that, I think we have lost some demand, especially in the ILMCV and in electric small commercial vehicles."
+   },
+   {
+    "condition": "Delhi and NCR will allow only electric vehicles to be registered in the small commercial category from 1 January, and higher diesel prices have brought EV running-cost parity earlier.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "in lieu of the regulation introduced in Delhi and NCR region, where only EVs will be allowed"
+   },
+   {
+    "condition": "Higher diesel prices and a 25 basis point interest rate hike squeezed transporter profitability at the start of Q2 FY27; it has since been recovering as costs are passed on.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "diesel prices will continue to be a very important monitorable, as also the interest rates"
+   }
+  ],
+  "summary": "The biggest new thing is the acquisition of Iveco Group: the company now holds 96.25% and will consolidate it from Q3 FY27, but these documents give no Iveco sales or profit and no final funding mix, so its effect on sales and earnings cannot be sized from them. Second is the 70,000-vehicle Indonesia order, which lifted international volumes 177% in Q2 FY27 to about 16% of units; it is margin accretive at the international level but low-priced, and it ends in FY28 with no repeat order yet. Third is electric vehicles: volumes grew 143% and EVs are about 12% of small-vehicle sales with a stated potential of 20%, plus a 3,000 electric truck collaboration with Amazon, but this is still a low single-digit share of units and margins lean on PLI incentives. A new truck range launched in January 2026 and new small vehicles are helping market share and pricing but mostly replace existing models. Trailing sales rose to ₹93,950 crore from ₹76,591 crore, yet standalone EBITDA margin fell to 11.7% from 12.6% a year earlier because commodity costs have outrun five rounds of price increases. Unproven: Iveco's economics and integration, whether Indonesia continues beyond FY28, EV profitability without incentives, and whether margins recover while steel and rubber stay high.",
+  "nothing_new_because": null
+ }
+}

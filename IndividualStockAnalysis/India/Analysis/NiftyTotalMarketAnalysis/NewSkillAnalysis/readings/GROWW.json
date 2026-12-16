@@ -1,0 +1,782 @@
+{
+ "symbol": "GROWW",
+ "stamp": "a3da4cdfa0c74c837f03db3fb3173782",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:45:22",
+ "usage": {
+  "input": 108177,
+  "output": 17228,
+  "seconds": 151
+ },
+ "cost_usd": 1.554536,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5724.0,
+   "sales_prev_ttm_cr": 3699.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1502.0,
+   "sales_growth_latest_quarter": 0.47399411187438667,
+   "opm_pct": 64.0,
+   "industry": "Stockbroking & Allied",
+   "broad_industry": "Capital Markets",
+   "market_value_rank": 89
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106820304",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106701729",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106599368",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106502022",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106455002",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-14",
+    "title": "Investor presentation",
+    "doc_id": "106817079",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-04-20",
+    "title": "Investor presentation",
+    "doc_id": "106594096",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — 'Intimation under Reg 30(5) of SEBI (Listing Obligations and Disclosure requirements) Regulations, 2015'.",
+    "doc_id": "106439640",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — 'Intimation under Regulation 8(2) of the SEBI (Prohibition of Insider Trading) Regulations, 2015 '.",
+    "doc_id": "106439746",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Outcome of Board Meeting — Billionbrains Garage Ventures Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106451591",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Updates — 'Key Performance Indicators'.",
+    "doc_id": "106451654",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — further investment through rights issuance in the Wholly-owned subsidiary of the Company.",
+    "doc_id": "106456899",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "News Verification — The Exchange has sought clarification from Billionbrains Garage Ventures Limited with respect to recent news item captioned Cloudflare down: Brief outage hits trading platforms like Zerodha, Groww and others. The response from the Company is awaited.",
+    "doc_id": "106461995",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "News Verification — The Exchange has sought clarification from Billionbrains Garage Ventures Limited with respect to recent news item captioned Cloudflare down: Brief outage hits trading platforms like Zerodha, Groww and others. The response from the Company is attached.",
+    "doc_id": "106462687",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'This is with reference to your email dated December 10, 2025, for uploading the copy of financial results in a machine-readable and legible format for the period ended September 30, 2025. The same is annexed herewith.Kindly note that there are no changes to the financial results previously submitted vide our Board meeting outcome dated November 21, 2025.'.",
+    "doc_id": "106467058",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 19, 2025.",
+    "doc_id": "106472425",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Outcome of Board Meeting — Billionbrains Garage Ventures Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106497105",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — acquisition of shares in Groww Asset Management Limited.",
+    "doc_id": "106497113",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — investment by State Street Global Advisors, Inc. (State Street Investment Management) in Groww Asset Management Limited.",
+    "doc_id": "106497118",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — Key Performance Indicators.",
+    "doc_id": "106497156",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — 'Change of Corporate Identification Number (CIN) of the Company'.",
+    "doc_id": "106512636",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "General Updates — Incorporation of Wholly-Owned Subsidiary",
+    "doc_id": "106516692",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Updates — 'Submission of ESOP Trust Deed under Regulation 3(3) of SEBI (Share BasedEmployee Benefits and Sweat Equity) Regulations, 2021'.",
+    "doc_id": "106540842",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Updates — 'The CCI has considered the proposed transaction as mentioned in the attachment and approved the same'.",
+    "doc_id": "106568948",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Outcome of Board Meeting — Billionbrains Garage Ventures Limited has submitted to the Exchange, the audited financial results for the period ended March 31, 2026.",
+    "doc_id": "106594059",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Resignation — Resignation of Mr. Ashish Agrawal as Nominee Director (Non- Executive Director) of the company w.e.f. April 20, 2026.",
+    "doc_id": "106594068",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106594087",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "General Updates — Key Performance Indicators.",
+    "doc_id": "106594123",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — Billionbrains Garage Ventures Limited has informed the Exchange that SEBI has taken on record the Proposed Transaction as mentioned in the attachment.",
+    "doc_id": "106651232",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Outcome of Board Meeting — The Company has approved the unaudited financial results for the quarter ended June 30, 2026.",
+    "doc_id": "106698209",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Change in Management — appointment of Internal Auditors.",
+    "doc_id": "106698211",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — Key Performance Indicators.",
+    "doc_id": "106698285",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.",
+    "doc_id": "106700153",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'Clarification to our earlier letter dated July 16, 2026 with respect to Board comments on fine imposed'.",
+    "doc_id": "106700288",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Sale or disposal — the update on proposed investment by State Street Global Advisors, Inc. in Groww Asset Management Limited (Subsidiary) is annexed herewith.",
+    "doc_id": "106724195",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Updates — 'Receipt of requests for reclassification of promoter group category'.",
+    "doc_id": "106814802",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Outcome of Board Meeting — Billionbrains Garage Ventures Limited has submitted to the Exchange, the outcome of the Board Meeting for the quarter and half year ended September 30, 2026 is attached herewith.",
+    "doc_id": "106817023",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Updates — ' Outcome of the Board Meeting related to reclassification is attached herewith'.",
+    "doc_id": "106817025",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Updates — 'The KPI for the quarter ended September 30, 2026 is attached herewith'.",
+    "doc_id": "106817087",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Updates — 'Reporting of Violation relating to Code of Conduct under SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106817382",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Updates — 'Filing of application for reclassification of Promoter Group with stock exchanges'.",
+    "doc_id": "106817410",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Acquisition — Acquisition of further shares by Groww Invest Tech Private Limited, a wholly owned subsidiary of Billionbrains Garage Ventures Limited ( Company ), in Groww IFSC Private Limited, a step down wholly owned subsidiary of the Company.",
+    "doc_id": "106887856",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Billionbrains Garage Ventures (Groww) runs an online investing platform for Indian retail investors, earning mainly per-order brokerage on equity derivatives, stocks and commodity derivatives, plus interest on margin funding and loans, float income and distribution fees. In Q2 FY27 consolidated Total Income was ₹1,541 crore (+44% YoY), EBITDA ₹969 crore and PAT ₹725 crore, with 2.4 crore total transacting users and ₹3.9 lakh crore of customer assets. The Q2 FY27 shareholders' letter chart shows equity derivatives at about 45% of Total Income (down 12.2 percentage points YoY), stocks about 16%, margin trading facility (MTF) about 10% and commodity derivatives about 6%. The rest is float, credit, other operating income (IPO, demat-account and wealth fees) and other income.",
+  "new": [
+   {
+    "name": "Margin Trading Facility (MTF)",
+    "kind": "product",
+    "what": "Groww lends to its existing stock customers to buy shares on margin, charging a fixed 14.95% a year plus brokerage on the trades. The funded book rose from ₹1,668 crore at Q2 FY26 to ₹4,351 crore at Q2 FY27, and market share from 1.6% to 2.7%. It matters because it adds interest income and also lifts brokerage earned per cash order.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "On the November 2025 call management said MTF had been started almost more than a year back.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 10.1,
+     "growth_pct": 161,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Fair share is 'probably like a double digit number on the market side', taking at least three years (November 2025 call); management sees INR600-700 crore added to the book per quarter.",
+     "market": null
+    },
+    "numbers_note": "Share is of Q2 FY27 Total Income, read from the product-mix chart in the shareholders' letter and consistent with the stated +5.5pp YoY change. Growth is my calculation of the MTF book, ₹4,351 crore against ₹1,668 crore a year earlier. No rupee revenue figure for MTF is stated.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "MTF is already about 10% of Total Income on a ₹4,351 crore book at 14.95%. Adding ₹600-700 crore a quarter for three years would take the book to roughly ₹11,500-12,750 crore, so the share should stay in or above the low double digits even as total sales grow.",
+    "earnings_effect": "Management says cash yields rose about 5% YoY and should keep rising a percent or two a quarter as MTF penetration grows. Against that, Q4 FY26 carried one-time risk costs from MTF negative balances in a sharp market fall, and the book consumes cash (₹1,915 crore went into MTF, personal loans and loans against securities in H1 FY27).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But what we are seeing is on average we are able to add like INR600 crores, INR700 crores on a quarterly basis."
+     },
+     {
+      "doc": "P1",
+      "quote": "In Q2, we saw increased contribution from MTF (+5.5pp YoY), Commodity Derivatives (+6.0pp YoY), and Other Operating Income (facilitated by strong primary activity in the quarter), whereas Equity Derivatives activity was softer."
+     },
+     {
+      "doc": "T2",
+      "quote": "our pricing is fixed actually, it is 14.95% and which is charged on this."
+     }
+    ],
+    "watch": "The book moves with the market, a sharp fall can produce credit losses as in March 2026, and competitors offer much cheaper funding."
+   },
+   {
+    "name": "Commodity derivatives trading",
+    "kind": "product",
+    "what": "Groww launched commodity derivatives trading (gold, silver, crude, natural gas contracts) around September 2025, charging ₹20 per order. By the July 2026 call management said it had more than 28% retail market share by notional turnover. Its share of Total Income rose 6.0 percentage points YoY in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "About September 2025; in April 2026 management said it had not yet completed a year since launch.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 6.2,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management said in November 2025 that commodities should reach its fair share faster than MTF and would 'start contributing a significant part of our broking revenue'.",
+     "market": null
+    },
+    "numbers_note": "Share is of Q2 FY27 Total Income, read from the product-mix chart (0.2% in Q2 FY26 plus the stated +6.0pp). The letter calls this quarter's quantum 'outsized'. Active users were 393k at Q4 FY26 (+53.8% QoQ) and average daily orders grew 60.7% QoQ that quarter.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "It is already about 6% of Total Income with only a 2.4% attach rate among active users at Q4 FY26, and the letter expects under-penetrated products like this to grow faster than the rest. With retail share already above 28%, further gains depend more on user adoption and industry volumes.",
+    "earnings_effect": "Revenue is ₹20 per order on existing infrastructure. Margin versus other products is not stated, but February 2026 gold and silver swings caused negative-balance risk costs booked in Cost to Operate.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "the most recent one being commodities where we achieved like more than 28% market share, the retail market share in terms of notional ADTO."
+     },
+     {
+      "doc": "P2",
+      "quote": "For Q4, Active users trading Commodity Derivatives on Groww are now 393k active users (+53.8% QoQ), implying an attach rate of 2.4% in overall Active Users."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, every order is charged at INR20, same is with equity derivatives."
+     }
+    ],
+    "watch": "Activity depends heavily on gold and silver volatility, and the company itself described the latest quarter's contribution as outsized."
+   },
+   {
+    "name": "Wealth management (Fisdom acquisition, W, MF Prime)",
+    "kind": "business_line",
+    "what": "Groww acquired Fisdom (Finwizard Technology) in October 2025 to enter wealth management. It now offers W for affluent and HNI clients (mutual funds, insurance, AIF, PMS through wealth partners), MF Prime for mass-affluent users on Groww, and Fisdom through bank partners. Integration was completed in Q2 FY27 and wealth assets crossed ₹10,000 crore.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Fisdom was acquired in October 2025; MF Prime had been launched by January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Fisdom: 'We expect it to be profitable in FY28.'",
+     "market": null
+    },
+    "numbers_note": "Wealth assets were above ₹10,000 crore at Q2 FY27. Fisdom's run rate was roughly 3% of revenue at acquisition (November 2025 call), and Fisdom plus AMC together were under or close to 2% of income in Q1 FY27. Fisdom lost ₹102 million (₹10.2 crore) at EBITDA level in Q4 FY26. Wealth revenue sits in Other Operating Income.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Fisdom was about 3% of revenue at acquisition and under 2% with the AMC by Q1 FY27, and management said in July 2026 it had not yet seen significant revenue improvement. The CEO calls W potentially 'mammoth' but gives no target, so only the existing low-single-digit share supports the band.",
+    "earnings_effect": "Investment phase: Fisdom was loss-making in Q4 FY26, came with about 500 employees, and is expected to turn profitable in FY28. Management says acquiring existing Groww customers for wealth costs almost nothing.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "We completed the Fisdom integration during the quarter, which will now enable us to provide Wealth offerings across multiple platforms."
+     },
+     {
+      "doc": "P1",
+      "quote": "We continue to scale our new businesses, with our Wealth Assets crossing ₹10,000 crores and our AMC AUM expanding 145% YoY to ₹7,179 crores."
+     },
+     {
+      "doc": "P2",
+      "quote": "Fisdom, acquired in October 2025, is in early stages of integration and scale. We expect it to be profitable in FY28."
+     }
+    ],
+    "watch": "Management declines to give wealth revenue or a split of assets, and a tech-led wealth model with few relationship managers is unproven."
+   },
+   {
+    "name": "Groww AMC with State Street as investor",
+    "kind": "partnership",
+    "what": "Groww's mutual fund manufacturing arm, started about 2 to 2.5 years before January 2026, took an investment of about ₹580 crore from State Street Global Advisors. The deal was signed in January 2026 and completed in August 2026, giving State Street 22.94% economic interest and 4.85% voting rights. AUM grew 145% YoY to ₹7,179 crore, and the money funds growth and possible inorganic moves.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "AMC launched roughly 2 to 2.5 years before January 2026; State Street agreement dated 14 January 2026, completed by 4 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 131,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'For it to be profitable, we need to grow our AUM 5 - 6x and this is expected to be achieved over the next few years.'",
+     "market": null
+    },
+    "numbers_note": "Growth is AMC revenue YoY in Q2 FY27; AUM grew 145% to ₹7,179 crore. AMC revenue in Q2 FY26 was stated as 17.99 million (about ₹1.8 crore). The AMC lost ₹8.3 crore in Q2 FY27 and ₹214 million (₹21.4 crore) at EBITDA level in Q4 FY26. State Street's ₹580 crore is an equity investment, not revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "AMC revenue was about ₹1.8 crore in Q2 FY26 and grew 131% YoY, which is a tiny fraction of quarterly income above ₹1,500 crore. Even the 5-6x AUM growth needed for break-even would leave it well under 2% of sales.",
+    "earnings_effect": "Loss-making today and excluded from the platform unit economics; break-even needs AUM of 5-6 times the Q4 FY26 level.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Revenue for the AMC continued to grow in the quarter, up 131% YoY, while the bottom-line was -₹8.3 crores."
+     },
+     {
+      "doc": "F028",
+      "quote": "Pursuant to completion of the Proposed Transaction, SSGA holds voting rights aggregating to 4.85% and an economic interest aggregating to 22.94% of the fully diluted share capital of Groww AMC."
+     },
+     {
+      "doc": "P2",
+      "quote": "For it to be profitable, we need to grow our AUM 5 - 6x and this is expected to be achieved over the next few years."
+     }
+    ],
+    "watch": "The AMC is sub-scale and loss-making, and what State Street actually contributes beyond capital has not been spelled out."
+   },
+   {
+    "name": "US stocks investing through GIFT City",
+    "kind": "geography",
+    "what": "Groww obtained licences to offer US stocks to Indian customers through the GIFT City route and was testing the product with a growing set of customers as of October 2026. Management says it will start with US stocks and consider other geographies if demand appears.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Licences in hand by the July 2026 call; in testing with customers by October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, user count, pricing confirmed by management, or launch date for US stocks.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As for the US stocks, it's kind of very, very early. Just kind of started testing the water."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, on US stocks, I think we got the licenses, we I think are in kind of mode of testing the product."
+     }
+    ],
+    "watch": "There is no timeline for full launch and no evidence yet of demand or economics."
+   },
+   {
+    "name": "Bonds",
+    "kind": "product",
+    "what": "Groww launched bonds on its platform in FY26, first primary issues and then secondary trading. Management says the product is scaling very well but gives no figures.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched during FY26 (primary first, secondary being launched as of April 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declined to give any bond numbers, saying they would not yet give the right picture.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "we continued launching more products, the last one being bonds which is scaling really, really well."
+     },
+     {
+      "doc": "T3",
+      "quote": "We launched new products namely commodities and bonds, on bonds we had launched primary and now we are launching secondary."
+     }
+    ],
+    "watch": "There is no disclosed revenue or user data to confirm the claimed traction."
+   },
+   {
+    "name": "Loans against securities (LAS)",
+    "kind": "product",
+    "what": "Within its consumer credit arm, Groww added secured lending against customers' mutual funds and, more recently, against shares, alongside its unsecured personal loans. By Q1 FY27 LAS was 34% of disbursements. Management wants a healthy mix of secured and unsecured lending.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Loans against mutual funds were running by November 2025; loans against shares were launched in the two quarters before October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The LAS book was about ₹60 crore and the personal loan book ₹1,140 crore at September 2025; no later LAS book figure is given. The whole credit business contributed 4.1% of consolidated PAT in Q4 FY26. ₹1,057 million (about ₹106 crore) was deployed into LAS and personal loans in Q4 FY26.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The only stated LAS book is about ₹60 crore at September 2025, against trailing sales of ₹5,724 crore. Even with fast growth, and with all of credit at about 4% of PAT, LAS alone looks unlikely to pass 2% of sales in three years.",
+    "earnings_effect": "The credit business as a whole was profitable in Q4 FY26 (4.1% of consolidated PAT). Secured LAS should carry lower credit risk than personal loans, but the documents do not state its margin.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "LAS is showing good growth, now it constitutes 34% in our disbursement and very relevant for our investors."
+     },
+     {
+      "doc": "T5",
+      "quote": "Our personal book size is INR1,140 crores. And our LAS book is about INR60 crores."
+     },
+     {
+      "doc": "P2",
+      "quote": "During the quarter, the credit business contributed positively, with a contribution of 4.1% in consolidated PAT."
+     }
+    ],
+    "watch": "The book is small, no current size is disclosed, and it competes for the same balance-sheet cash as MTF."
+   },
+   {
+    "name": "915 platform for power traders",
+    "kind": "customer_class",
+    "what": "915 is a separate trading product aimed at winning heavy derivatives traders from other brokers, a customer class Groww has not served well. Management says it has not yet found product-market fit and is not a material contributor.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described as very early stage with limited users in January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management gives no numbers and says the product is unproven; it only says market share could grow faster if it finds product-market fit.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Basically, the 915 is not a significant contributor to the trading volume today."
+     },
+     {
+      "doc": "T1",
+      "quote": "That's why we are not even talking about 915 too much because that's not adding significantly to the revenue or to the turnover today."
+     }
+    ],
+    "watch": "A year after launch it has still not shown it can pull power traders away from other brokers."
+   },
+   {
+    "name": "In-house AI stack and GR1 research co-pilot",
+    "kind": "technology",
+    "what": "Groww is building its own AI stack to speed up product development and customer support, and has launched GR1, a research co-pilot for customers. So far it shows up as higher technology cost rather than as revenue.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "GR1 had been launched by the April 2026 call; AI-related costs began to show in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is attributed to AI; management frames it as improving customer experience and productivity.",
+    "earnings_effect": "It raised Cost to Serve in Q2 FY27 through AI-related and compute costs, which the letter expects to remain in the run rate. Management says its in-house stack keeps per-token cost well below commercial models and lets it launch more products with a similar team.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "we also launched GR1, is like a co-pilot customer can research and all."
+     },
+     {
+      "doc": "T1",
+      "quote": "One reason was basically there is the AI-related cost that started coming now because we started focusing a lot on AI."
+     }
+    ],
+    "watch": "The cost is visible now while any revenue or productivity gain is not quantified."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-04",
+    "kind": "partnership",
+    "with": "State Street Global Advisors, Inc.",
+    "what": "State Street invested about ₹580 crore in Groww Asset Management through primary subscription and secondary purchase; agreement signed 14 January 2026, CCI and SEBI clearances followed, completed by 4 August 2026.",
+    "opens": "Growth capital for the AMC and, per management, global practices, credibility and access to global products for Indian investors.",
+    "value_cr": 580,
+    "doc": "F028",
+    "quote": "Pursuant to completion of the Proposed Transaction, SSGA holds voting rights aggregating to 4.85% and an economic interest aggregating to 22.94% of the fully diluted share capital of Groww AMC."
+   },
+   {
+    "date": "2025-11-28",
+    "kind": "acquisition",
+    "with": "Finwizard Technology Private Limited (Fisdom)",
+    "what": "Fisdom was acquired in October 2025 and became a wholly owned subsidiary; Groww then put in further money through a rights issue (amount not given in the documents).",
+    "opens": "Wealth management: regular-plan mutual funds, PMS and AIF, insurance and unlisted securities distribution, bank-partner channel, and the base for W and MF Prime.",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "we would like to inform that the Company has made further investment through Rights issuance in Finwizard Technology Private Limited, the wholly owned subsidiary of the Company."
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "acquisition",
+    "with": "Groww IFSC Private Limited (step-down wholly owned subsidiary)",
+    "what": "An intra-group purchase of further shares in the IFSC subsidiary; the amount and purpose are not visible in the filing excerpt.",
+    "opens": "Not stated in the filing; management separately said US stocks are offered through the GIFT City route.",
+    "value_cr": null,
+    "doc": "F035",
+    "quote": "Acquisition of further shares by Groww Invest Tech Private Limited, a wholly owned subsidiary of Billionbrains Garage Ventures Limited"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "SEBI's Closing Auction System for F&O-eligible stocks, effective 3 August 2026, cut derivatives volumes across the industry; a SEBI consultation paper proposes delinking derivatives settlement from the auction price, which management expects to normalise activity.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "While our Equity Derivatives revenue declined 14.3% QoQ, the bulk of which we attribute to CAS, this was in-line with the decline that the industry has seen."
+   },
+   {
+    "condition": "A very active IPO market in Q2 FY27 (about 30 IPOs including large ones) drove new-user additions and Other Operating Income.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "42 lakh users applied for equity IPOs via Groww, resulting in a 22% market share in total allotments."
+   },
+   {
+    "condition": "Low capital-market penetration in India leaves a long runway of new investors, though additions come mostly in bull markets.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "While the Indian capital markets have expanded meaningfully over the past decade, penetration is still in the single digits."
+   },
+   {
+    "condition": "A proposed merchant fee (MDR) on UPI payments could add to Cost to Serve, depending on the rate and cap finally set for capital-market use.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Our expectation is it's not going to be a material change to our cost in any case, but obviously it will depend on how much actual number that comes out to be."
+   },
+   {
+    "condition": "AI adoption is inflating compute and technology costs in the cost base.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "We expect the inflation-driven costs to remain a part of the operational baseline run rate going forward."
+   }
+  ],
+  "summary": "Two products launched in the last two years, margin trading (MTF) and commodity derivatives, are what is genuinely new and already large at Groww. They were roughly 10% and 6% of Q2 FY27 Total Income, up 5.5 and 6.0 percentage points in a year, while equity derivatives fell to about 45%. The MTF book has grown to ₹4,351 crore and management expects to add ₹600-700 crore a quarter, so MTF can stay a low-to-mid-teens share of sales; commodities already holds over 28% retail share, so its growth now depends on adoption and volatility. Wealth management (Fisdom, W, MF Prime; assets above ₹10,000 crore) and the AMC with State Street's ₹580 crore are in an investment phase: both lose money, with Fisdom guided to profit in FY28 and the AMC needing 5-6x its AUM. US stocks, bonds, loans against securities and the 915 trader platform are early, with no revenue disclosed. Group margins remain high (EBITDA ₹969 crore on Total Income of ₹1,541 crore) because costs are largely fixed, but MTF and commodities both produced one-off risk costs in the volatile March 2026 quarter. Still unproven are whether wealth can become a meaningful revenue line, whether derivatives volumes recover once SEBI changes the closing-auction rules, and whether MTF credit quality holds in a sharp fall.",
+  "nothing_new_because": null
+ }
+}

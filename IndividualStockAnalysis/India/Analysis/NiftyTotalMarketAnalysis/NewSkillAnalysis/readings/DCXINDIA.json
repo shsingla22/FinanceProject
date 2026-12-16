@@ -1,0 +1,661 @@
+{
+ "symbol": "DCXINDIA",
+ "stamp": "635bee4248a5d7f6a2fe05ee36cebf51",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:39:02",
+ "usage": {
+  "input": 17121,
+  "output": 10280,
+  "seconds": 90
+ },
+ "cost_usd": 0.548168,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 571.63,
+   "sales_prev_ttm_cr": 1164.98,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 140.17,
+   "sales_growth_latest_quarter": -0.27316567280269644,
+   "opm_pct": -0.86,
+   "industry": "Aerospace & Defense",
+   "broad_industry": "Aerospace & Defense",
+   "market_value_rank": 1214
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106742082",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-05-27",
+    "title": "Investor presentation",
+    "doc_id": "106644282",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Dcx Systems Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106440050",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — 'Details of Key Managerial Personnel authorised to determine materiality of an event or information'.",
+    "doc_id": "106440101",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Press Release for the financial results for the quarter and half year ended September 30, 2025.\".",
+    "doc_id": "106442285",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Updates — 'Intimation of receipt of Purchase Orders in the normal course of business'.",
+    "doc_id": "106447696",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Resignation — Intimation regarding resignation of Statutory Auditors of Material Subsidiary",
+    "doc_id": "106461915",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106484661",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106487928",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Dcx Systems Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532430",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106532538",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 12, 2026, titled \"Press Release\".",
+    "doc_id": "106533090",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106539186",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Press Release — a press release dated March 03, 2026, titled \"Press Release\".",
+    "doc_id": "106549022",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106550605",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106560450",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106562429",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106564133",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106570437",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106589037",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106591965",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated May 05, 2026, titled \"Press Release\".",
+    "doc_id": "106610147",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Dcx Systems Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106643983",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Dcx Systems Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106644067",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 27, 2026, titled \"Press Release/Media Release for the audited financial results for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106644277",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106665801",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106677347",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106685661",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Updates — 'Intimation of investment in ELTX Systems Pvt Ltd., an Associate and Joint Venture (Joint Venture with ELTA Systems Limited, Israel) of the Company through a right issue.'.",
+    "doc_id": "106698415",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — 'Intimation of revision in official Website and Investor Relations webpage'.",
+    "doc_id": "106701343",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Dcx Systems Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106739799",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Press Release for the un-audited financial results for the quarter ended June 30, 2026\".",
+    "doc_id": "106740046",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — 'Updates on signing of MOU.",
+    "doc_id": "106742118",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106747016",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Outcome of Board Meeting — Dcx Systems Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106855396",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Updates — 'Press Release'.",
+    "doc_id": "106855668",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Updates — 'Investor Presentation '.",
+    "doc_id": "106855674",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106858210",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106886408",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "The documents supplied are exchange filings and presentation cover letters, with no call transcript and no presentation content, so the business is visible only through its order intimations. DCX Systems makes cable and wire harness assemblies, supplies electronic kits, and builds antennas, power supplies, transmitter-receiver modules and radar systems for airborne defence use. Its wholly owned subsidiary Raneal Advanced Systems makes printed circuit board assemblies. Named customers are Rafael Advanced Defence Systems and IAI-ELTA Systems of Israel and Hindustan Aeronautics; no segment shares of sales are stated, and sales of the last four quarters fell to ₹572 crore from ₹1,165 crore.",
+  "new": [
+   {
+    "name": "Maritime Patrol Radar Systems order (₹563.45 crore)",
+    "kind": "order",
+    "what": "In March 2026 the company received a purchase order of about ₹563.45 crore, including tax, from an unnamed domestic customer to manufacture and supply Maritime Patrol Radar Systems for airborne use. It is the largest order disclosed in the year and is about equal to the company's entire sales of the last four quarters (₹572 crore). The filings do not say whether complete radar systems are a new product for the company; this reading treats it as an extension of its existing defence electronics work.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Order intimated on 20 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 563.45,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹563.45 crore value includes tax, so the revenue value is lower by an amount the filing does not state. The delivery schedule is not stated.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The order of ₹563.45 crore (including tax) is about 98% of trailing four-quarter sales of ₹572 crore; spread evenly over three years it would be about ₹188 crore a year, roughly a third of that sales figure. The filing gives no delivery period or follow-on orders, so the share three years out depends on timing and repeats.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F015",
+      "quote": "about INR 563.45 Crores (Including Tax) in the normal course of business as mentioned below:"
+     },
+     {
+      "doc": "F015",
+      "quote": "INR 563.45 Crores"
+     }
+    ],
+    "watch": "The customer, delivery schedule and margin are not disclosed, and sales in the two quarters reported since the order have stayed weak (latest quarter ₹140 crore, down 27.3%, operating margin -1%)."
+   },
+   {
+    "name": "ELTX Systems joint venture with ELTA Systems – radar manufacturing facility in Tamil Nadu",
+    "kind": "partnership",
+    "what": "ELTX Systems Private Limited is the company's joint venture with ELTA Systems of Israel (part of Israel Aerospace Industries). In the last year it received a Tamil Nadu Government Order granting an incentive scheme (February 2026) and broke ground on a radar manufacturing facility at Shoolagiri (4 May 2026). DCX put in further money through a rights issue (July 2026), and ELTX signed an additional non-binding MoU widening its scope to electronic intelligence, communications intelligence and communication systems (13 August 2026). It would take the group from building to a partner's design towards design, development and manufacture of radar and electronic warfare systems.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Earlier disclosures dated April 21, 2025 and September 12, 2025 are referred to; ground was broken on May 4, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The amount of the rights-issue investment, the project cost and the incentive value are not in the excerpts supplied. ELTX is described as an Associate and Joint Venture, so its sales may not appear in the company's consolidated sales line.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order book, capacity or target for ELTX, and the facility has only just broken ground. Nothing in the documents allows it to be sized against sales of ₹572 crore.",
+    "earnings_effect": "Not stated; it is in an investment phase, with the company putting in further money through a rights issue and the facility still to be built.",
+    "evidence": [
+     {
+      "doc": "F020",
+      "quote": "Israel Aerospace Industries' (IAI) ELTA Systems, in partnership with DCX Systems Ltd., on May 4, 2026, marked a significant milestone for the Company’s joint venture, ELTX Systems Pvt. Ltd. with the break ground of a new radar manufacturing facility at the Shoolagiri Industrial Area in Tamil Nadu, India."
+     },
+     {
+      "doc": "F031",
+      "quote": "The expanded scope will additionally cover Electronic Intelligence (ELINT), Communications Intelligence (COMINT) and Communication Systems"
+     },
+     {
+      "doc": "F009",
+      "quote": "Government Order (GO) from the Government of Tamil Nadu in granting the incentive scheme for"
+     }
+    ],
+    "watch": "The MoUs are non-binding, the plant is only at ground-breaking, and no orders, capacity, investment size or timeline for ELTX are disclosed."
+   },
+   {
+    "name": "Oversized PCB assembly capacity at Raneal Advanced Systems",
+    "kind": "capacity",
+    "what": "In March 2026 the wholly owned subsidiary Raneal added capacity to assemble and test large-format printed circuit boards up to 55 inches long, including backplane applications. The company says this lets it take boards beyond conventional size limits for defence, aerospace, industrial electronics and power systems. Raneal's disclosed orders remain small, between about ₹1.4 crore and ₹14.2 crore per intimation.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Announced 3 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue, capex or order figure is given for the oversized PCB capability itself.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity value or orders tied to the oversized PCB line. Raneal's order intimations in the year (₹6.44, 2.52, 1.42, 9.95, 14.19, 4.02, 12.79, 3.09 and 2.47 crore) are small against sales of ₹572 crore and are not attributed to this capability.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F012",
+      "quote": "Capability to handle oversized PCB assemblies upto 55 Inches in length."
+     },
+     {
+      "doc": "F012",
+      "quote": "the expansion of the manufacturing capabilities with the addition of oversized PCB"
+     }
+    ],
+    "watch": "No customer or order has been disclosed for the oversized boards, so demand for the new capability is unproven."
+   },
+   {
+    "name": "Large export orders for electronic kits (₹409.40 crore and ₹53.55 crore)",
+    "kind": "order",
+    "what": "In June 2026 the company received an export order of ₹409.40 crore for the supply of electronic kits, followed by a further ₹53.55 crore export order in December 2026. The filings describe these as orders in the normal course of business, so this is not a new business. The June order alone is about 72% of trailing four-quarter sales.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "Orders intimated on 26 June 2026 and 14 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 462.95,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹462.95 crore is the sum of the two stated electronic-kit orders (₹409.40 crore and ₹53.55 crore). The customer and delivery period are not stated.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The two kit orders total ₹462.95 crore, about 81% of trailing sales of ₹572 crore; spread over three years that is about ₹154 crore a year, roughly 27% of that figure. This is borderline, and it relies on today's depressed sales base and an unstated delivery schedule.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F025",
+      "quote": "about INR 431.83 Crores in the normal course of business as mentioned below:"
+     },
+     {
+      "doc": "F025",
+      "quote": "INR 409.40 Crores"
+     },
+     {
+      "doc": "F037",
+      "quote": "INR 53.55 Crores"
+     }
+    ],
+    "watch": "The documents give neither the execution period nor the margin on kit supply, and the quarter reported after the June order still showed falling sales and a -1% operating margin."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-03-20",
+    "what": "Manufacture and supply of Maritime Patrol Radar Systems for airborne application; value includes tax. The filing does not say whether this is a new segment.",
+    "customer": "Domestic customer (unnamed)",
+    "value_cr": 563.45,
+    "new_segment": false,
+    "doc": "F015",
+    "quote": "about INR 563.45 Crores (Including Tax) in the normal course of business as mentioned below:"
+   },
+   {
+    "date": "2026-06-26",
+    "what": "Export order for supply of electronic kits, part of total intimated orders of ₹431.83 crore.",
+    "customer": "Export customer (unnamed)",
+    "value_cr": 409.4,
+    "new_segment": false,
+    "doc": "F025",
+    "quote": "INR 409.40 Crores"
+   },
+   {
+    "date": "2026-03-05",
+    "what": "Manufacture and supply of custom-made antenna and power supplies for airborne application; value includes GST.",
+    "customer": "Hindustan Aeronautics Limited",
+    "value_cr": 68.05,
+    "new_segment": false,
+    "doc": "F013",
+    "quote": "about INR 68.05 Crores (Including GST) in the normal course of business as mentioned below:"
+   },
+   {
+    "date": "2026-12-14",
+    "what": "Export order for supply of electronic kits, part of total intimated orders of ₹61.50 crore that also include cable and wire harness assemblies.",
+    "customer": "Export customer (unnamed)",
+    "value_cr": 53.55,
+    "new_segment": false,
+    "doc": "F037",
+    "quote": "INR 53.55 Crores"
+   },
+   {
+    "date": "2025-12-31",
+    "what": "Manufacture and supply of cable and wire harness assemblies.",
+    "customer": "Rafael Advanced Defence Systems Limited, Israel",
+    "value_cr": 52.42,
+    "new_segment": false,
+    "doc": "F006",
+    "quote": "INR 52.42 Crores"
+   },
+   {
+    "date": "2026-02-18",
+    "what": "Manufacture and supply of cable and wire harness assemblies.",
+    "customer": "Domestic and international customers (unnamed)",
+    "value_cr": 44.06,
+    "new_segment": false,
+    "doc": "F011",
+    "quote": "about INR 44.06 Crores in the normal course of business as mentioned below:"
+   },
+   {
+    "date": "2026-07-03",
+    "what": "Manufacture and supply of cable and wire harness assemblies.",
+    "customer": "Domestic and export customers (unnamed)",
+    "value_cr": 34.79,
+    "new_segment": false,
+    "doc": "F026",
+    "quote": "about INR 34.79 Crores in the normal course of business as mentioned below:"
+   },
+   {
+    "date": "2026-11-13",
+    "what": "Manufacture and supply of cable and wire harness assemblies.",
+    "customer": "Domestic and export customers (unnamed)",
+    "value_cr": 23.06,
+    "new_segment": false,
+    "doc": "F036",
+    "quote": "about INR 23.06 Crores in the normal course of business as mentioned below:"
+   },
+   {
+    "date": "2026-04-14",
+    "what": "Manufacture and supply of cable and wire harness assemblies.",
+    "customer": "Domestic and international customers (unnamed)",
+    "value_cr": 17.45,
+    "new_segment": false,
+    "doc": "F018",
+    "quote": "about INR 17.45 Crores in the normal course of business as mentioned below:"
+   },
+   {
+    "date": "2026-04-16",
+    "what": "Manufacture and supply of Transmitter Receiver Module.",
+    "customer": "IAI-ELTA Systems Limited, Israel",
+    "value_cr": 9.3,
+    "new_segment": false,
+    "doc": "F019",
+    "quote": "about INR 9.30 Crores in the normal course of business as mentioned below:"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-04",
+    "kind": "joint_venture",
+    "with": "ELTA Systems Ltd., Israel (Israel Aerospace Industries)",
+    "what": "The joint venture ELTX Systems Pvt. Ltd. broke ground on a new radar manufacturing facility at the Shoolagiri Industrial Area, Tamil Nadu.",
+    "opens": "A centre for manufacturing, integration and testing of advanced radar systems for domestic and international defence requirements.",
+    "value_cr": null,
+    "doc": "F020",
+    "quote": "Israel Aerospace Industries' (IAI) ELTA Systems, in partnership with DCX Systems Ltd., on May 4, 2026, marked a significant milestone for the Company’s joint venture, ELTX Systems Pvt. Ltd. with the break ground of a new radar manufacturing facility at the Shoolagiri Industrial Area in Tamil Nadu, India."
+   },
+   {
+    "date": "2026-07-15",
+    "kind": "joint_venture",
+    "with": "ELTX Systems Private Limited (joint venture with ELTA Systems Limited, Israel)",
+    "what": "The company made a further investment in ELTX through a rights issue; the amount is not in the excerpt supplied.",
+    "opens": "Funding for the joint venture's planned radar facility.",
+    "value_cr": null,
+    "doc": "F027",
+    "quote": "further investment in ELTX Systems Private Limited, an Associate and Joint Venture (Joint Venture"
+   },
+   {
+    "date": "2026-08-13",
+    "kind": "mou",
+    "with": "Government of Tamil Nadu",
+    "what": "ELTX signed an additional non-binding MoU to expand the scope of its proposed operations in Tamil Nadu.",
+    "opens": "Adds electronic intelligence, communications intelligence and communication systems to the baseline radar and electronic warfare scope.",
+    "value_cr": null,
+    "doc": "F031",
+    "quote": "The expanded scope will additionally cover Electronic Intelligence (ELINT), Communications Intelligence (COMINT) and Communication Systems"
+   },
+   {
+    "date": "2026-02-12",
+    "kind": "partnership",
+    "with": "Government of Tamil Nadu",
+    "what": "ELTX received a Government Order granting an incentive scheme for establishing a defence manufacturing facility in Tamil Nadu; the incentive value is not stated.",
+    "opens": "State incentives for the joint venture's planned facility.",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "Government Order (GO) from the Government of Tamil Nadu in granting the incentive scheme for"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "India's policy push for self-reliance in defence manufacturing (Atmanirbhar Bharat / Make in India), which the ELTX radar facility is positioned to serve.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F020",
+    "quote": "The new facility represents a major step in advancing India’s Atmanirbhar Bharat (“Make in India”) vision, reinforcing the country’s strategic shift toward self-reliance in defense manufacturing."
+   },
+   {
+    "condition": "State-level incentives for defence manufacturing in Tamil Nadu, granted to the joint venture.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "F009",
+    "quote": "Government Order (GO) from the Government of Tamil Nadu in granting the incentive scheme for"
+   },
+   {
+    "condition": "Customer demand for larger, integrated and high-density electronic assemblies, cited as the reason for Raneal's oversized PCB capacity.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "F012",
+    "quote": "meeting growing customer demand for integrated and high-density electronic"
+   }
+  ],
+  "summary": "The documents supplied contain no call transcript and no presentation content, so this reading rests on exchange filings alone, and none of them gives revenue, margin, order book or guidance for anything new. What stands out is order inflow that is large against a shrunken sales base: a ₹563.45 crore (including tax) Maritime Patrol Radar Systems order from a domestic customer in March 2026, and export electronic-kit orders of ₹409.40 crore in June 2026 and ₹53.55 crore in December 2026. Sales of the last four quarters were ₹572 crore, down from ₹1,165 crore. The new item in the fuller sense is ELTX Systems, the joint venture with ELTA Systems of Israel, which won a Tamil Nadu incentive order, broke ground on a radar plant in May 2026, received further investment from DCX and widened its intended scope to electronic and communications intelligence through a non-binding MoU. Raneal's oversized PCB assembly capacity is a smaller, adjacent addition with no orders disclosed against it. If the large orders are executed over about three years they could each exceed a quarter of today's sales, but delivery schedules, margins and the size of the ELTX project are all unstated. The earnings effect is unproven: the latest quarter still showed sales down 27.3% and a -1% operating margin, ELTX is an associate still at the building stage, and the statutory auditors of a material subsidiary resigned in December 2025.",
+  "nothing_new_because": null
+ }
+}

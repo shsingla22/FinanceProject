@@ -1,0 +1,862 @@
+{
+ "symbol": "EPACK",
+ "stamp": "2a527a99835b2955e4507734a86a18dc",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:34:03",
+ "usage": {
+  "input": 131497,
+  "output": 19398,
+  "seconds": 176
+ },
+ "cost_usd": 1.827896,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2344.0,
+   "sales_prev_ttm_cr": 1895.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 439.0,
+   "sales_growth_latest_quarter": 1.0610328638497655,
+   "opm_pct": 0.9,
+   "industry": "Household Appliances",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 1233
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106845060",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748389",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643305",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106509266",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106437660",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106835337",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106738217",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — Disclosure under Regulation 30",
+    "doc_id": "106444891",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "General Updates — Intimation of Outcome for participation in Investors Conference -Anand Rathi's G200 Summit",
+    "doc_id": "106446288",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Updates — Intimation Of Outcome For Participation In Investors Conference- JM Financial - India Exchange Conference 2025'.",
+    "doc_id": "106451855",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Change in Management — Change in Senior Management Personnel",
+    "doc_id": "106469577",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held on December 23, 2025",
+    "doc_id": "106475522",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Initiation of Legal Proceedings against Customer by Company for default in payments.",
+    "doc_id": "106475526",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 20, 2026, with regards to Unaudited financial results for the Quarter and nine months ended December 31, 2025",
+    "doc_id": "106502667",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Press Release — a press release dated January 20, 2026, titled \"EPACK Durable Limited Reports 3rd Quarter FY 2025-26 Results\"",
+    "doc_id": "106502690",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Updates — 'Unaudited financial results for the Quarter and nine months ended December 31, 2025 in Machine Readable Form'.",
+    "doc_id": "106503815",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — Intimation - Participation in Investor Conference",
+    "doc_id": "106519192",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — Update W.R.T. Intimation Of Receipt Of Incentive Under \"M-SIPS\"",
+    "doc_id": "106524111",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Capacity addition — Intimation Of Inauguration Of New Manufacturing Facility At Sri City, Andhra Pradesh By EMTPL - Wholly Owned Subsidiary",
+    "doc_id": "106528138",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"EPACK Durable Limited commissions dedicated Hisense s first manufacturing facility in India at Sri City, Andhra Pradesh \".",
+    "doc_id": "106528148",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Updates — 'General Update'.",
+    "doc_id": "106554840",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Resignation — Resignation of Ms. Jyoti Verma as Company Secretary & Compliance Officer of the company w.e.f. March 23, 2026.",
+    "doc_id": "106556027",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI Listing Regulations, 2015.",
+    "doc_id": "106564103",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — receipt of sanction letter under Production Linked Incentive Scheme for FY 2024-25.",
+    "doc_id": "106574048",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106574181",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106579633",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "General Updates — Receipt of disbursement under Production Linked Incentive Scheme for FY 2024-25.",
+    "doc_id": "106587014",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Resignation — Resignation of Mr Narayan Lodha as Executive Director of the company w.e.f. April 30, 2026.",
+    "doc_id": "106598097",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106598133",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — update on pending litigation.",
+    "doc_id": "106605357",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — General Updates - Receipt of Entitlement Certificates under RIPS 2024 for Turnover Linked Incentive",
+    "doc_id": "106629342",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — EPACK Durable Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106632550",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Appointment — Appointment of Ms. Esha Gupta as Company Secretary & Compliance Officer of the company w.e.f. May 20, 2026.",
+    "doc_id": "106632571",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106632577",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106632581",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — a press release dated May 20, 2026, titled \"Press release on the Audited Standalone & Consolidated Financial Statements/ Results ( Financial Results ) of the Company for the Quarter and Financial Year ended March 31, 2026\".",
+    "doc_id": "106632617",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — Pursuant to Regulation 30(5) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed disclosure regarding authorized Key Managerial Personnel to determine materiality of an event or information and its disclosure.",
+    "doc_id": "106632624",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106662270",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106663368",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106663385",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Updates — Clarification regarding CRISIL Rating.",
+    "doc_id": "106679849",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — receipt of order from the Government of Andhra Pradesh approving incentives including land allotment in the state of Andhra Pradesh.",
+    "doc_id": "106681747",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Press Release — a press release dated July 01, 2026, titled \"EPACK Durable Limited receives Andhra Pradesh Government approval for &#8377;1,084.31 crore combined investment under Electronics Manufacturing Policy 4.0\".",
+    "doc_id": "106682788",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106702712",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106702714",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Agreements — agreement for investor relations services.",
+    "doc_id": "106720832",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"Press release on the Standalone and Consolidated Unaudited Financial Results of the Company for the Quarter ended June 30, 2026\".",
+    "doc_id": "106737538",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — EPACK Durable Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106737570",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106752764",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — Business Responsibility and Sustainability Report of FY 2025-26.",
+    "doc_id": "106758240",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — EPACK Durable Limited has informed the Exchange that, pursuant to Regulation 36(1)(b) of the SEBI Listing Regulations, the Company has dispatched physical communication to shareholders who have not registered their email addresses.",
+    "doc_id": "106759674",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — EPACK Durable Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106835148",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Change in Management — resignation of Mr. Rajesh Kumar Mittal from the position of Chief Financial Officer of the Company.",
+    "doc_id": "106835216",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Sale or disposal — Divestment of entire stake in EPAVO Electricals Private Limited - Joint Venture Company",
+    "doc_id": "106835228",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Closure of operations — Initiation of Voluntary strike-off of two non-operational wholly owned subsidiaries of the Company i.e., Bumjin India Audio Products Private Limited; and EPACK Electronic Component Private Limited.",
+    "doc_id": "106835236",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Agreements — Share Purchase Agreement with RRWL for sale of its entire stake held in EPAVO Electricals Private Limited - Joint Venture Company.",
+    "doc_id": "106835242",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106835265",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"EPACK DURABLE LIMITED REPORTS Q2 FY27 FINANCIAL RESULTS\".",
+    "doc_id": "106835351",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Rescission/termination(s) — Rescission/termination(s)",
+    "doc_id": "106847788",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Rescission/termination(s) — In continuation to the intimation dated October 29, 2026, EPACK Durable Limited hereby informs the Exchange about completion of sale of stake in Epavo Electricals Private Limited and termination of Joint Venture Agreement.",
+    "doc_id": "106874698",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "EPACK Durable designs and makes appliances for other brands (ODM/OEM): room air conditioners (RAC), small and large domestic appliances (SDA and LDA) such as induction cooktops, mixer grinders, air fryers, air coolers and washing machines, and components such as heat exchangers, copper tubing, PCBs, cross-flow fans and moulded parts. It serves 72 brand customers across 19 product categories from plants at Dehradun, Bhiwadi and Sri City; the top two customers were 32% of revenue in H1 FY27. In H1 FY27 (revenue ₹1,325 crore, up 51.3%) RAC was about 59% of revenue, SDA and LDA about 23%, components about 10% and others about 8%. In the off-season September 2026 quarter (revenue ₹439 crore) non-RAC was 63% of revenue and SDA and LDA (₹169 crore) overtook RAC (₹161 crore).",
+  "new": [
+   {
+    "name": "Hisense manufacturing tie-up and dedicated Sri City plant (EMTPL)",
+    "kind": "partnership",
+    "what": "EPACK built a plant at Sri City, in its wholly owned subsidiary EPACK Manufacturing Technologies (EMTPL), dedicated to making Hisense-designed appliances under a technology transfer; EPACK made the whole investment. Mass production of split air conditioners began on 30 March 2026 with installed capacity of 0.75 million sets a year. Hisense bought about 60,000 air conditioners (about ₹120 crore) between January and June 2026 and gave about ₹90 crore of revenue in H1 FY27. The next step is front-load washing machines; exports to the Middle East and Africa and televisions were also described as plans.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Plant inaugurated February 2026; mass production of split ACs for Hisense from 30 March 2026.",
+    "numbers": {
+     "revenue_cr": 90,
+     "revenue_period": "H1 FY27 (April-September 2026), approximate figure given on the call",
+     "share_of_sales_pct": 6.8,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": "expected revenue from Hisense was INR8,000 crores in 5 years (cumulative, FY26-27 being the first year, ACs, washing machines and other appliances together)",
+     "market": null
+    },
+    "numbers_note": "Share of sales is ₹90 crore against H1 FY27 revenue of ₹1,325 crore. Capex is the ₹1,000 million planned for EMTPL Sri City in the presentation (₹803 million spent in FY26 and ₹274 million in H1 FY27); the February 2026 filing separately gives the investment required as approx. USD 30 million (about ₹255 crore at 85 per US$, my conversion). On the Q1 call management gave ₹65 crore for Q1 FY27 and ₹120 crore for January-June 2026.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management's target of ₹8,000 crore cumulative over five years averages ₹1,600 crore a year, which would be well over 25% of today's ₹2,344 crore of sales. Against that, actual revenue is running at about ₹90 crore a half-year (about 7% of sales), so I place it at 10-25% three years out, with more than 25% only if the stated target is met.",
+    "earnings_effect": "Not stated for Hisense specifically; an analyst asked whether the Hisense margin is low and management did not answer directly. Management says the new capacity's depreciation and interest are holding back reported profit now, and that better use of the Sri City assets as Hisense adds products will improve asset utilisation.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Approximately for H1, it is close to INR90 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "Mr. Ganesh, yes, expected revenue from Hisense was INR8,000 crores in 5 years."
+     },
+     {
+      "doc": "F018",
+      "quote": "an installed capacity of 0.75 million sets per annum."
+     }
+    ],
+    "watch": "Revenue so far is tiny against the ₹8,000 crore five-year target, the plant is under-used, Hisense's AC business in India is in its first year as a mass player, and some production for West Asia was temporarily stopped in March 2026 because of gas supply constraints."
+   },
+   {
+    "name": "Washing machines (top-load in production; front-load for Hisense from December 2026)",
+    "kind": "product",
+    "what": "EPACK began making fully automatic top-load washing machines in FY26; approvals took about three quarters longer than planned, and it now supplies three large multinational brands. It is adding front-load machines under a technology transfer from Hisense: pilot production was to finish by end of November 2026, with mass production from December. Management says it would be among the first ODM/OEM makers of front-load machines in India and calls the category higher-priced and more lucrative.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Top-load production began around the start of FY26 (2025); front-load mass production is scheduled from December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 50,
+     "target": "Washing machine business \"is expected to be a meaningful contributor to both revenue and margin over the coming years\"; no figure given.",
+     "market": null
+    },
+    "numbers_note": "The company does not disclose washing-machine revenue separately. The SDA and LDA segment that contains it (with air fryers, cooktops, coolers and others) was ₹168.6 crore in Q2 FY27 (up 57.1%) and ₹300 crore in H1 FY27 (up 62.1%). Capex is the roughly ₹50 crore management said in November 2025 was going into washing-machine capacity at Sri City; installed capacity was shown as 0.65 million units in the August 2026 presentation.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "No washing-machine revenue or target is given, so this is a judgement rather than arithmetic. It rests on SDA and LDA together being 23% of H1 FY27 sales and growing about 60% with washing machines named as a lead driver, on 0.65 million units of capacity, and on medium-term guidance of SDA/LDA at 25% of revenue.",
+    "earnings_effect": "Positive on mix: management puts SDA and LDA gross margins at about 16-17% against 14-15% for air conditioners, and washing machines sell in the AC off-season, which is meant to cut the losses of the September and December quarters over the next 4-6 quarters.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "In terms of washing machine, we are currently manufacturing the top load fully automatic, which is already under production, and we are serving 3 large national brands, multinational brands in this category."
+     },
+     {
+      "doc": "T1",
+      "quote": "We'll complete all the pilot production by end of November. And then from December onwards, the mass production will start."
+     },
+     {
+      "doc": "T1",
+      "quote": "The Hisense washing machine we are talking about is the front load washing machine, which is a tech transfer done from Hisense."
+     }
+    ],
+    "watch": "The front-load start date has slipped repeatedly (mid-Q2 FY27 in May, end of October in August, December in the latest call), and the September 2026 quarter still made a loss despite washing-machine growth."
+   },
+   {
+    "name": "Air fryers and other newly launched small appliances",
+    "kind": "product",
+    "what": "Air fryers were added in FY26 and the company now calls itself a leading air-fryer ODM. It has since launched nutri blenders, infrared cooktops, vacuum cleaners and tower fans, with oil-filled radiators, air purifiers, coffee makers and a slushie machine in the FY27 pipeline. It added 17 customers in FY26, several of them among the top small-appliance brands. Air fryers and washing machines led the 57% growth of SDA and LDA in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Air fryers and nutri blenders introduced in FY26 (2025); vacuum cleaners and tower fans launched during 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we believe that each of these categories could ramp up to be 150 to 200 categories in a medium horizon three to five years",
+     "market": "INR800 crores to INR1,000 crores categories each in terms of market potential"
+    },
+    "numbers_note": "No revenue is given for air fryers or the other new products on their own. The SDA and LDA segment was ₹168.6 crore in Q2 FY27 (up 57.1%) and ₹300 crore in H1 FY27 (up 62.1%). The target quote gives no unit; from context it appears to mean ₹150-200 crore of revenue per category.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management said in January 2026 that each new small-appliance category could reach 150-200 (apparently ₹ crore) in three to five years, against category markets of ₹800-1,000 crore each. One or two categories at that level would be roughly 6-17% of today's ₹2,344 crore of sales, and I take the lower end at three years.",
+    "earnings_effect": "Management describes SDA and LDA as its fastest-growing and most margin-accretive categories, with gross margins of about 16-17% against 14-15% for air conditioners, and with better payment terms that ease working capital.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Washing machines and air fryers led the growth and non-RAC business contributed 63% of the revenue for this quarter."
+     },
+     {
+      "doc": "T4",
+      "quote": "Each of these smaller appliances like the air fryers, infrared, coffee maker, Nutri blender, these each are in 3-digit categories. So they are INR800 crores to INR1,000 crores categories each in terms of market potential."
+     },
+     {
+      "doc": "T1",
+      "quote": "During the year, we launched vacuum cleaners, tower fan, nutri blenders and added newer customers."
+     }
+    ],
+    "watch": "No product-level revenue is disclosed, the small-appliance ODM space is competitive, and company-wide EBITDA margin in the September 2026 quarter was only 1.62% despite the richer mix."
+   },
+   {
+    "name": "New capacity from the ₹470 crore capex programme (Sri City and Bhiwadi)",
+    "kind": "capacity",
+    "what": "Over about 18 months EPACK has spent roughly ₹370 crore of a ₹470 crore programme on Sri City (its own plant and the Hisense plant), Bhiwadi and Dehradun, covering washing-machine lines, component backward integration and the Hisense plant. RAC capacity is now about 2.3 million sets. Sri City utilisation rose to about 50% in Q1 FY27 from under 25% in FY26. The remaining ₹100 crore is to be spread over the next 6-12 months.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Programme announced at the start of FY26 (about 18 months before October 2026); most assets in use by September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 470,
+     "target": "Vision of achieving Rs. 5,000 crores of revenue in the next two to three years (stated May 2026); asset turn of 4 in the medium to longer term; overall utilisation of all three plants above 60% in FY27.",
+     "market": null
+    },
+    "numbers_note": "₹470 crore is the planned total; about ₹370 crore (₹3,745 million in the presentation) was spent by 30 September 2026. This capacity overlaps with the Hisense and washing-machine items above and is not additional to them.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management's ₹5,000 crore revenue vision for two to three years out compares with ₹2,344 crore over the last four quarters, so the growth the new capacity is meant to carry is more than 25% of future sales. A fixed-asset turn of 4 on about ₹370 crore spent would imply roughly ₹1,480 crore of added revenue.",
+    "earnings_effect": "Negative so far: depreciation rose 32% and finance cost 12% in H1 FY27, and H1 ended in a loss of ₹13.3 crore; gross debt is about ₹775 crore (0.8x equity). Management expects fixed-cost absorption to lift margins as utilisation rises.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In terms of the overall capex, the announcement we made almost 18 months ago was that we are looking at a capex of close to INR470 crores, of which sale is INR370 crores is what has been actualized till end of September."
+     },
+     {
+      "doc": "T1",
+      "quote": "Reported profitability is being held back by depreciation and interest for new capacity, the lag in passing through commodity costs, the absence of PLI income and seasonality, not by any weakness in demand for competitiveness."
+     },
+     {
+      "doc": "T2",
+      "quote": "Closer to 50% is what we have seen the utilization of Sri City."
+     }
+    ],
+    "watch": "The capacity was built ahead of demand; if Hisense and washing-machine volumes ramp slowly, depreciation and interest on ₹775 crore of debt will keep the company near break-even or in loss."
+   },
+   {
+    "name": "Components sold to non-AC end-markets (energy meters, washing machines, coolers)",
+    "kind": "customer_class",
+    "what": "EPACK sells components it makes in-house to other manufacturers. In FY26 it began supplying moulded cases for energy meters, and it also sells components for coolers and washing machines. Component revenue grew 45.5% in Q2 FY27 but fell 7.5% in H1, and in August 2026 management said component sales were still largely AC components.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Energy-meter component supply discussed as started by November 2025 (FY26).",
+    "numbers": {
+     "revenue_cr": 132.8,
+     "revenue_period": "H1 FY27, whole components segment (AC and non-AC together)",
+     "share_of_sales_pct": 10,
+     "growth_pct": -7.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Medium-term revenue mix guidance of components at about 20-25% of revenue (stated January 2026).",
+     "market": null
+    },
+    "numbers_note": "Figures are for the whole components segment (₹1,328 million in H1 FY27; ₹47.5 crore in Q2 FY27, up 45.5%). The non-AC part is not disclosed separately.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or target for non-AC components on their own. The whole components segment is about 10% of H1 FY27 sales against earlier guidance of 20-25%.",
+    "earnings_effect": "Management put component gross margins at about 16-18% against 14-15% for room air conditioners.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "So for the energy meters sector, we started supplying the molded parts, the cases and the casings to certain large manufacturers in Jaipur and all."
+     },
+     {
+      "doc": "T2",
+      "quote": "Currently, the components catered are largely AC components, controllers and cross flow fans and copper tubing."
+     }
+    ],
+    "watch": "The latest calls say components remain largely AC-linked and seasonal, and the separate electronic-components subsidiaries meant to widen this business are being wound up without ever operating."
+   },
+   {
+    "name": "Andhra Pradesh incentive package and land for a further ₹1,084 crore of investment",
+    "kind": "capacity",
+    "what": "After a non-binding MoU in November 2025, the Andhra Pradesh government in June 2026 approved tailor-made incentives for a combined ₹1,084.31 crore investment by EPACK and its Hisense subsidiary, including 36.41 acres of land. Management says the state scheme returns close to 50% of capex as subsidy over 10 years, with investment counted from January 2024. It describes further capacity here as longer-term.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "MoU 14 November 2025; government order dated 29 June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1084.31,
+     "target": "Investment of INR1,085 crores committed over five years, recognised from the beginning of January 2024.",
+     "market": null
+    },
+    "numbers_note": "The ₹1,084.31 crore is a committed investment over several years that includes capex already made at Sri City since January 2024; it is not new spending approved for the near term.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, product or timing is attached to the additional investment; management calls it longer-term and says no significant investment is planned in the medium term beyond the remaining ₹100 crore.",
+    "earnings_effect": "Potentially positive through an investment subsidy of about 50% of capex spread over 10 years, as management describes it; no amount has been recognised in the documents.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So there is a state government scheme, which refunds closer to 50% of the total capex as investment subsidy over 10 years."
+     },
+     {
+      "doc": "T2",
+      "quote": "So there's something in the pipeline, not in the immediate term future, more of a longer-term future."
+     },
+     {
+      "doc": "T1",
+      "quote": "But there are no significant investment plans in any medium term."
+     }
+    ],
+    "watch": "This is a commitment and an incentive approval, not built capacity, and after the PLI reversal management itself urges caution before counting government incentives."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Supply of about 60,000 room air conditioners to Hisense in January-June 2026 from the Sri City plants, worth about ₹120 crore; about ₹90 crore of Hisense revenue in H1 FY27.",
+    "customer": "Hisense",
+    "value_cr": 120,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We have already sold close to 60,000 ACs to them."
+   },
+   {
+    "date": null,
+    "what": "Two new multinational customers won for fully automatic top-load washing machines, a product new to the company; no value stated.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "and now we see significant ramp-up happening with the acquisition of two key new multinational customers with whom the demand outlook is extremely good."
+   },
+   {
+    "date": null,
+    "what": "17 new customers added in FY26 (five in Q4 with supplies started), taking active customers to 72; names withheld under non-disclosure agreements and no values stated.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "During the fourth Quarter, we added five new customers with supplies already commenced, taking our overall customer additions to 17 during FY26, and our total active customer base to 72."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": "T4",
+   "quote": "So for this industry, the order book is not confirmed. It's always six, 12 months of projections received from the customer."
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-30",
+    "kind": "technology_tie_up",
+    "with": "Hisense",
+    "what": "Manufacturing tie-up with technology transfer: EPACK's wholly owned subsidiary EMTPL built and funds a dedicated Sri City plant making Hisense-designed air conditioners (mass production from 30 March 2026), with front-load washing machines next.",
+    "opens": "A new anchor customer with a stated ₹8,000 crore five-year revenue expectation, front-load washing-machine technology, and possible exports to the Middle East and Africa.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "Relationship with Hisense, we can call it like a strategic tie-up, wherein all the investments in the manufacturing facility currently has been done by EPACK Durable."
+   },
+   {
+    "date": "2026-10-29",
+    "kind": "joint_venture",
+    "with": "Ram Ratna Group (RRWL)",
+    "what": "Exit from the Epavo Electricals BLDC-motor joint venture: EPACK sold its 50% stake to the partner for ₹15 crore; the sale was completed and the JV agreement terminated by 30 November 2026. This reverses the May 2026 call, when management expected the JV to turn profitable from FY27-28.",
+    "opens": "Nothing new; it ends EPACK's share of JV losses (₹6.5 crore in FY26 and ₹5.5 crore in H1 FY27) and frees it to buy motors from other suppliers.",
+    "value_cr": 15,
+    "doc": "T1",
+    "quote": "Consideration it is that 50% stake is INR15 crores."
+   },
+   {
+    "date": "2025-11-14",
+    "kind": "mou",
+    "with": "Andhra Pradesh Economic Development Board / Government of Andhra Pradesh",
+    "what": "Non-binding MoU to invest about ₹1,083 crore in Andhra Pradesh, followed by a government order of 29 June 2026 approving tailor-made incentives and 36.41 acres of land for a combined ₹1,084.31 crore investment.",
+    "opens": "Land and a capex subsidy for future expansion at Sri City; management calls further capacity here longer-term.",
+    "value_cr": 1084.31,
+    "doc": "F001",
+    "quote": "non-binding Memorandum of Understanding (MOU) with the Andhra Pradesh Economic"
+   },
+   {
+    "date": "2026-10-29",
+    "kind": "partnership",
+    "with": "Bumjin India Audio Products Private Limited and EPACK Electronic Component Private Limited (subsidiaries)",
+    "what": "Voluntary strike-off of the two subsidiaries set up for audio products and electronic components under the ECMS scheme; neither ever operated a facility.",
+    "opens": "Nothing; it closes the planned entry into audio and electronic components that was described in November 2025.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We are also winding up 2 subsidiaries, namely Bumjin India Audio Products and EPACK Electronic Components Private Limited."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Room AC demand has recovered after a weak FY26: channel inventory is estimated 40-50% lower than a year ago and management expects the industry to grow 20-25% in FY27.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "And our estimation is that for the complete year, the AC industry is looking at a definite growth of anywhere between 20% to 25% compared to last year."
+   },
+   {
+    "condition": "FY27 is the last year of the PLI scheme for EPACK and no PLI income is being accrued; ₹32.42 crore accrued in the first nine months of FY26 was reversed after a shortfall against the incremental-revenue condition. The company is rolling back PLI discounts it had passed to brands.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Shreyans, yes, this is the last year for the PLI for EPACK Durable. And for last year and this year, currently, we are not accruing any income in terms of the PLI."
+   },
+   {
+    "condition": "Sharp rises in copper, aluminium and plastics and rupee depreciation have pushed AC prices up 15-20%. Commodity costs pass through to brands with a one-quarter lag, but forex losses (about ₹10 crore in H1 FY27) cannot be passed on in real time.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So here, like I shared earlier, the biggest dent for us has been the forex fluctuation, which definitely is an area of concerns, and we are working on it."
+   },
+   {
+    "condition": "Compressor import restrictions (BIS/QCO) forced a large inventory build in March 2026 (inventory of ₹837 crore), raising working capital and debt; management now says domestic compressor capacity is adequate for next season.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "Hence, to keep manufacturing for the entire season and the peak season of April, May, June, Q1 of this year, a lot of inventory has to be created since the local ecosystem is not or the local manufacturing capacity is still not enough to meet the industry demand."
+   },
+   {
+    "condition": "Washing machines are growing faster than the wider appliance market as buyers move to fully automatic and front-load models, and brands are increasingly sourcing small kitchen appliances from contract manufacturers.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In large appliances, washing machines continue to grow ahead of broader market, driven by shift to fully automatic and front load models and by rising penetration beyond the top cities."
+   }
+  ],
+  "summary": "The most important new thing at EPACK Durable is the Hisense tie-up: a dedicated Sri City plant began making Hisense air conditioners on 30 March 2026 and brought about ₹90 crore of revenue in H1 FY27 (about 7% of sales), against management's expectation of ₹8,000 crore cumulative over five years. Alongside it, washing machines (top-load now, front-load for Hisense from December 2026) and air fryers and other new small appliances lifted SDA and LDA revenue 62% to ₹300 crore in H1 FY27, or 23% of sales. These sit on about ₹370 crore of new capacity whose depreciation and interest, together with the loss of PLI income and forex losses, produced a ₹25.1 crore loss in the September 2026 quarter and a ₹13.3 crore loss for the half despite revenue rising 51%. If the Hisense target and the ₹5,000 crore revenue vision are met, the new businesses would be well over a quarter of sales, with a richer mix (gross margins of about 16-17% against 14-15% for ACs) and better fixed-cost absorption. Two things changed for the worse: the company sold out of its Epavo motor joint venture for ₹15 crore and is closing two never-operational electronics subsidiaries. Still unproven are the Hisense ramp (the front-load start has slipped three times), whether brands accept the roll-back of PLI discounts, and whether growth turns into profit while gross debt stays near ₹775 crore; no confirmed order book is disclosed.",
+  "nothing_new_because": null
+ }
+}

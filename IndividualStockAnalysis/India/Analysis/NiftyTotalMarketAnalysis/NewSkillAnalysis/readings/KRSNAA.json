@@ -1,0 +1,872 @@
+{
+ "symbol": "KRSNAA",
+ "stamp": "40b8f21640ea7bce374d9702b6e3146f",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:36:34",
+ "usage": {
+  "input": 126797,
+  "output": 17382,
+  "seconds": 150
+ },
+ "cost_usd": 1.709656,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 881.0,
+   "sales_prev_ttm_cr": 760.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 271.0,
+   "sales_growth_latest_quarter": 0.31553398058252435,
+   "opm_pct": 26.0,
+   "industry": "Healthcare Service Provider",
+   "broad_industry": "Healthcare Services",
+   "market_value_rank": 1226
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852736",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106749754",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106647453",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106529554",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106445751",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106840390",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-14",
+    "title": "Investor presentation",
+    "doc_id": "106743362",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'Submission of revised Investor Presentation for quarter and half year ended September 30, 2025'.",
+    "doc_id": "106434468",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 12, 2025.",
+    "doc_id": "106466951",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Outcome of Board Meeting — Board meeting held on December 12, 2025.",
+    "doc_id": "106466953",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Updates — 'Intimation regarding conversion of Statutory Auditors Firm into an LLP'.",
+    "doc_id": "106497560",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Resignation — Resignation of Mr Mr. Pawan Daga as Chief Financial Officer of the company w.e.f. January 19, 2026.",
+    "doc_id": "106498454",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Krsnaa Diagnostics Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106522114",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Board meeting held on February 05, 2026.",
+    "doc_id": "106522121",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Operationally Resilient Quarter with Seasonal Revenue Softness; Rajasthan Rollout to Drive Revenue Growth from Next Year\".",
+    "doc_id": "106522186",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106522226",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106542023",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106542024",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106542425",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106572116",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106592772",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106592782",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106592787",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106632320",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Krsnaa Diagnostics Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106640125",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106640291",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"Press Release on the audited (standalone and consolidated) financial results for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106640513",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106643032",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106708613",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Krsnaa Diagnostics Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106743291",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 13, 2026.",
+    "doc_id": "106743299",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106743308",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106743338",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"Promoters Back the Platform: Krsnaa Approves Preferential Warrant Issue as Revenue Grows 22% and Rajasthan Goes Live\".",
+    "doc_id": "106743357",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106750891",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106758092",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106777062",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106778791",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106782004",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106798715",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106802085",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106811738",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106811747",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106813059",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106817145",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"Krsnaa Diagnostics Announces Strategic AI Collaboration with Global Radiology AI Innovator AZmed, Creating a Platform for Greater Reporting Efficiency and Scalable Growth\".",
+    "doc_id": "106824162",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Krsnaa Diagnostics Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106839534",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a press release dated November 02, 2026, titled \"Krsnaa Records Highest Ever Quarterly Revenue of Rs 2,710 Mn\".",
+    "doc_id": "106840363",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106841676",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106842410",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — the Shifting of Corporate Office of Registrar And Share Transfer Agent of The Company w.e.f. 1st December, 2026",
+    "doc_id": "106842630",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Resignation — Resignation of Sujoy Sudipta Bose as Company Secretary & Compliance Officer of the company w.e.f. November 30, 2026.",
+    "doc_id": "106868946",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106868962",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Krsnaa Diagnostics runs radiology (CT/MRI), pathology and tele-radiology services, mostly inside government hospitals under long-term public-private partnership (PPP) contracts with state governments, at prices far below private market rates. At September 2026 it reported 196 CT/MRI centres, 259 pathology labs and 8,400+ patient touch points across 19 states and union territories. In Q1 FY27 the revenue split was 41% radiology and 59% pathology; retail (direct-to-consumer) was about 9% of group revenue in Q2 FY27, and cash-paying business overall was 35-38% of revenue. Sales for the four quarters to September 2026 were ₹881 crore, with ₹271 crore in the latest quarter.",
+  "new": [
+   {
+    "name": "Rajasthan state-wide pathology PPP",
+    "kind": "order",
+    "what": "A state-wide pathology contract in Rajasthan, which the company calls India's largest diagnostics PPP, built on mother labs, hub labs and over 1,200 collection centres. It earned nothing in FY26, started billing in Q1 FY27 and is the main reason revenue growth jumped to 32% in Q2 FY27. Management says 75-80% of the labs are implemented and most of the cost and depreciation is already in the accounts.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Revenue began in Q1 FY27 (April-June 2026); roll-out started in late 2025",
+    "numbers": {
+     "revenue_cr": 26,
+     "revenue_period": "Q1 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 300,
+     "target": "₹100-150 crore for FY27 as conservative guidance; about ₹250 crore on an annualised basis, mostly in the next full financial year",
+     "market": null
+    },
+    "numbers_note": "Q1 FY27 revenue of about ₹26 crore is 11% of that quarter's ₹235.5 crore; Q2 FY27 Rajasthan revenue was not disclosed on the call. Capex is management's 'about INR300-odd crores'.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The FY27 guidance of ₹100-150 crore is 11-17% of trailing sales of ₹881 crore. The ₹250 crore annualised aspiration would be about 28% of today's sales, but less against a larger base three years out.",
+    "earnings_effect": "Dilutive so far. EBITDA margin before CSR and ESOP fell to 25% in Q1 FY27 and 27% in Q2 FY27 (from 27% and 29% a year earlier) because fixed costs came ahead of volumes. Fees to channel partners rose to ₹50.7 crore in Q2 FY27 from ₹17 crore, and higher depreciation and finance cost kept H1 FY27 profit after tax at ₹41 crore against ₹45 crore. Management expects margins to rise from here as revenue ramps.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Rajasthan revenue, I think we have reported around INR26 crores. And from an annualized basis, I think even if you just multiply this by 4, what number we are expecting is about INR100 crores to INR150 crores of Rajasthan for the full year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, on an annualized basis, Rajasthan has the potential to deliver those numbers, and we are working towards it."
+     },
+     {
+      "doc": "T3",
+      "quote": "So the INR500 crores capex is a combination of Rajasthan, the MRI projects put together. So Rajasthan, about INR300-odd crores."
+     }
+    ],
+    "watch": "The revenue target has been pushed back repeatedly (₹200 crore for FY27 in February 2026, then ₹100-150 crore, with ₹250 crore now a next-year figure), the work is at low PPP prices through revenue-sharing partners, and it adds to government receivables that have already risen to about ₹470 crore."
+   },
+   {
+    "name": "Retail (direct-to-consumer) diagnostics",
+    "kind": "business_line",
+    "what": "A consumer-facing, cash-paying diagnostics business built on the labs, radiologists and logistics already in place for PPP work, sold through franchisees, collection centres, home collection and wellness packages. It began about a year before FY26 ended and went from roughly ₹10 crore in FY25 to ₹60 crore in FY26. It matters because it is the company's first sizeable revenue that does not depend on government payment.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Started in FY25; FY26 was its first full year",
+    "numbers": {
+     "revenue_cr": 23.5,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 9,
+     "growth_pct": 35,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Double-digit share of group revenue by the end of FY27; higher teens going towards 20-plus per cent in two to three years",
+     "market": null
+    },
+    "numbers_note": "Q1 FY27 retail revenue was ₹19.3 crore (up 64%), so H1 FY27 was about ₹42.8 crore. Growth slowed from 64% in Q1 to 35% in Q2.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Retail is already about 9% of group revenue, and management's latest target is a higher-teens to 20-plus per cent share in two to three years. Earlier calls gave larger, longer-dated aspirations (25-30% in 3-5 years; 40-50% in five years), so the stated ambition has been narrowed.",
+    "earnings_effect": "Still a small drag. It had negative EBITDA in FY26 and Q1 FY27, reached operational breakeven around September 2026, and management expects full breakeven including marketing by Q3 or early Q4 FY27. Being cash-based, it lowers working capital needs.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During quarter 2 FY '27, generated revenue of around INR23.5 crores, registering year-on-year growth of approximately 35%"
+     },
+     {
+      "doc": "T1",
+      "quote": "And we are hoping and we're going to end the FY '27 by a double-digit contribution of the retail."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, the overall traction and the positive encouragement coming out from the market, we are operationally breakeven in the month of September more or less."
+     }
+    ],
+    "watch": "The breakeven date has slipped three times (Q4 FY26, then Q2 FY27, now Q3 or early Q4 FY27), and it is unproven whether the business stays profitable once brand and marketing spending is included."
+   },
+   {
+    "name": "Shift to cash-collection PPP contracts",
+    "kind": "customer_class",
+    "what": "The company is deliberately choosing PPP contracts where the patient pays at the counter, not the state government paying later. The Himachal Pradesh CT, Punjab PET-CT and Delhi CT/MRI awards of 2026 are all cash-based. Together with retail, this is meant to shorten the collection cycle that has strained the balance sheet.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Described as a deliberate management strategy on the FY27 calls",
+    "numbers": {
+     "revenue_cr": 400,
+     "revenue_period": "FY27 (management expectation, cash-based revenue including retail)",
+     "share_of_sales_pct": 38,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "40% to 45% of the overall revenue mix by the end of FY27, about ₹400 crore for the year; initial aspiration 50%, and working towards more than 60% over three years",
+     "market": null
+    },
+    "numbers_note": "The ₹400 crore is a management expectation for FY27, not a reported figure. The current share is stated as 35% to 38%; the upper end is shown. These figures overlap with the retail business and the cash-based contracts listed separately.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Cash-based revenue is already 35-38% of the mix, and management expects 40-45% (about ₹400 crore) by the end of FY27, with an aspiration of 50% or more.",
+    "earnings_effect": "Project-level margins are said to be similar to non-cash projects. The benefit is at company level, through lower finance cost and a target of bringing working capital back to 90-100 days.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "By the end of FY '27, we expect our cash-based revenues to contribute almost 40% to 45% of the overall revenue mix, aggregating to approximately INR400 crores for the year, further strengthening cash flows and working capital efficiency."
+     },
+     {
+      "doc": "T1",
+      "quote": "So currently, the share is around 35% to 38%."
+     }
+    ],
+    "watch": "The new cash contracts are not yet earning, while receivables rose from ₹296 crore in March 2026 to ₹475 crore in September 2026, so the improvement in cash flow is still a promise."
+   },
+   {
+    "name": "Himachal Pradesh CT contract expanded from 12 to 34 centres",
+    "kind": "order",
+    "what": "A new PPP agreement to set up and run CT scan facilities at 34 government health institutions across Himachal Pradesh, up from the 12 centres where the company began its PPP work about 12 years ago. It runs seven years, extendable by three, and is mostly cash-paying. Management has not yet given the revenue or investment.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "Agreement disclosed on 23 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no contract value, revenue estimate or capex for the 34 centres; management said it would share details in coming quarters.",
+    "earnings_effect": "Not stated, beyond being a majority cash-basis project.",
+    "evidence": [
+     {
+      "doc": "F022",
+      "quote": "The project shall be implemented on a PPP basis for an initial period of seven (7) years, extendable by a further period of three (3) years on mutually agreed terms and conditions. This project will also be on majority cash basis."
+     },
+     {
+      "doc": "T2",
+      "quote": "On the same lines, I'm also pleased to share that Krsnaa has recently been awarded the Himachal Pradesh CT project for 34 CT scans across the entire state."
+     }
+    ],
+    "watch": "Himachal Pradesh is one of the states where the company's dues have been delayed, and the size of the contract has not been disclosed."
+   },
+   {
+    "name": "PET-CT diagnostics (Punjab PPP)",
+    "kind": "business_line",
+    "what": "The company's first entry into PET-CT scanning, a specialised imaging segment it says it had avoided until now. It has completed the formalities for a concession to develop, operate and maintain PET-CT facilities at four government hospitals in Punjab. The project is cash-based.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Letter of Award dated 14 August 2026; disclosed 16 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No contract value, revenue estimate or capex is given; the scope is four hospitals.",
+    "earnings_effect": "Not stated, beyond being a cash-based project.",
+    "evidence": [
+     {
+      "doc": "F032",
+      "quote": "The Company has historically taken a measured approach towards the PET-CT segment and had not pursued opportunities in this segment earlier."
+     },
+     {
+      "doc": "T1",
+      "quote": "Beyond our existing portfolio, our entry into specialized PET/CT diagnostics through the PPP route is an important milestone and step towards expanding our capabilities in specialized diagnostics."
+     }
+    ],
+    "watch": "Nothing is built yet and the company has no operating record in PET-CT."
+   },
+   {
+    "name": "Delhi municipal hospitals CT and MRI contract",
+    "kind": "geography",
+    "what": "A Letter of Award from the Municipal Corporation of Delhi to finance, set up and run CT and MRI facilities at three public hospitals. It brings the company's PPP model to Delhi and is a cash-collection project with a ten-year concession, extendable by up to five years.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Letter of Award dated 2 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value, revenue estimate or capex is given; the scope is three hospitals.",
+    "earnings_effect": "Not stated, beyond being a cash-collection project.",
+    "evidence": [
+     {
+      "doc": "F042",
+      "quote": "The award has been made for a concession period of ten years from the Commercial Operation Date, extendable by upto five years as per the Tender Document."
+     },
+     {
+      "doc": "F042",
+      "quote": "for financing, establishment, operation and maintenance of CT Scan and MRI facilities on Public Private Partnership (PPP) basis at three hospitals in Delhi."
+     }
+    ],
+    "watch": "It is only a Letter of Award so far, and the company's earlier radiology roll-out in Maharashtra was delayed by site handovers and clearances."
+   },
+   {
+    "name": "Apulki Healthcare cancer and cardiac hospitals (exclusive diagnostics rights)",
+    "kind": "partnership",
+    "what": "Krsnaa holds a strategic investment in Apulki Healthcare, which builds PPP cancer and cardiac hospitals, and has exclusive rights to all radiology and pathology in Apulki's hospitals for 30-plus years. The first hospital, in Pune, has started operating; others are planned in Borivali, PCMC, KDMC and Chembur-Govandi. It takes the company into oncology and cardiac diagnostics.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First Apulki hospital in Pune launched around Q3 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Mature revenue of around ₹20-odd crore from the 150-bed Pune hospital, in two to three years",
+     "market": "A hospital platform of approximately 2,000 beds across the planned projects"
+    },
+    "numbers_note": "Krsnaa booked a fair-value gain of about ₹22.2 crore on its Apulki investment in FY26; that is a one-off item in other income, not operating revenue. Apulki is no longer treated as an associate in the accounts.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The only sized figure is about ₹20 crore a year at maturity from the Pune hospital, roughly 2% of trailing sales of ₹881 crore. The other hospitals are under construction and no revenue is given for them, so anything above that rests on unbuilt beds.",
+    "earnings_effect": "Not stated for operations; the FY26 profit included a ₹22.2 crore fair-value gain on the investment.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "As regards Apulki, the Apulki, considering it's a 150-bedded hospital, so we expect the revenues -- mature level revenues to be in the range of around INR20-odd crores, which we believe it will take around between 2 to 3 years to come to a mature level."
+     },
+     {
+      "doc": "T1",
+      "quote": "Together, these projects represent a hospital platform of approximately 2,000 beds."
+     },
+     {
+      "doc": "T2",
+      "quote": "Under this partnership, Krsnaa has exclusive diagnostic rights for both radiology and pathology, including super specialty segments such as oncology, cardiology, alongside from basic routine diagnostic services to genetics."
+     }
+    ],
+    "watch": "Only one hospital is open, and the revenue depends on Apulki, a separate company, building and filling the remaining hospitals."
+   },
+   {
+    "name": "Maharashtra MRI centres",
+    "kind": "capacity",
+    "what": "A pipeline of 17 new MRI centres in Maharashtra government hospitals, delayed for more than a year by site handovers and clearances. Eight opened in Q1 FY27 and the rest are expected by the end of Q3 FY27. They are an expansion of the existing radiology business.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "First eight centres operational in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 150,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capex is management's 'about INR150-odd crores' for the MRI projects.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declined to give a revenue figure for the new MRI centres on the call.",
+    "earnings_effect": "Adds depreciation and finance cost ahead of utilisation; management says revenue per test should rise as these centres ramp up.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "In radiology, we continue to make strong presence and progress against the pipeline order of 17 MRI centers, 8 MRI centers in Maharashtra have been inaugurated and made operationalized during the quarter."
+     }
+    ],
+    "watch": "Maharashtra is one of the states where government payments to the company are delayed."
+   },
+   {
+    "name": "Preventive diagnostics bundled with financial protection",
+    "kind": "product",
+    "what": "Management said in August 2026 that it would shortly launch a consumer product combining preventive health tests with financial protection, which it believes is a first in India. The November 2026 call did not report a launch.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Announced on the Q1 FY27 call, August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no price, partner, volume or revenue for it.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Very shortly, we will be launching what we believe is the first-of-a-kind proposition in India, bringing together preventive diagnostics and financial protection in a single offering."
+     }
+    ],
+    "watch": "It is a stated intention only; no launch, partner or terms have been disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-02",
+    "what": "Letter of Award to finance, set up and run CT scan and MRI facilities at three public hospitals in Delhi; ten-year concession extendable by up to five years; cash-collection project.",
+    "customer": "Municipal Corporation of Delhi",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F042",
+    "quote": "for financing, establishment, operation and maintenance of CT Scan and MRI facilities on Public Private Partnership (PPP) basis at three hospitals in Delhi."
+   },
+   {
+    "date": "2026-09-16",
+    "what": "Concession for PET-CT diagnostic facilities at four government hospitals in Punjab; the company's first PET-CT project; cash-based.",
+    "customer": "Department of Health & Family Welfare, Government of Punjab, through Punjab Health Systems Corporation",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F032",
+    "quote": "development, operation and maintenance of PET-CT Diagnostic Facilities at 4 (four) selected Government Hospitals in Punjab."
+   },
+   {
+    "date": "2026-07-23",
+    "what": "PPP agreement for CT scan facilities at 34 government health institutions in Himachal Pradesh (up from 12); seven years, extendable by three; majority cash basis.",
+    "customer": "Director Health Services, Government of Himachal Pradesh",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F022",
+    "quote": "The project shall be implemented on a PPP basis for an initial period of seven (7) years, extendable by a further period of three (3) years on mutually agreed terms and conditions. This project will also be on majority cash basis."
+   }
+  ],
+  "order_book": {
+   "value_cr": 6000,
+   "as_of": "May 2026 (Q4 FY26 call). Stated as revenue visibility of ₹6,000-7,000 crore over the next 5 to 7 years from existing and newly secured business; it is not a formal order book, and the lower end is shown.",
+   "doc": "T3",
+   "quote": "Against this, the company now has a long-term revenue visibility, both from the existing operations and the newly secured business, aggregating to nearly INR6,000 crores to INR7,000 crores over the next 5 to 7 years."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Apulki Healthcare Private Limited",
+    "what": "Strategic investment and exclusive diagnostics tie-up with a builder of PPP cancer and cardiac hospitals; the first hospital, in Pune, is operating.",
+    "opens": "Oncology and cardiac diagnostics inside a planned platform of about 2,000 hospital beds, with exclusive rights for 30-plus years.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "We have exclusive rights for all the diagnostics, both in the cardiology and oncology space for the next 30-plus years across all the hospitals that Apulki will be coming in."
+   },
+   {
+    "date": "2026-10-22",
+    "kind": "technology_tie_up",
+    "with": "AZmed",
+    "what": "Collaboration to evaluate AZmed's AI tool for detecting and triaging fractures, joint effusions and dislocations on X-rays.",
+    "opens": "AI-assisted X-ray reporting, aimed at faster reporting across the company's X-ray network; it is an evaluation, not a commercial roll-out.",
+    "value_cr": null,
+    "doc": "F039",
+    "quote": "today announced a collaboration with AZmed, a globally recognised medical imaging company specialising in artificial intelligence (AI) solutions for radiology."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Delayed fund allocation and payment by some state governments (management names Maharashtra, Karnataka and Himachal Pradesh), which has stretched the company's collection cycle.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Our receivables have increased to approximately INR470 crores as of September 30. primarily reflecting the expansion in our business as well as attributable to certain delays in fund allocation and payment disbursements from certain government authorities."
+   },
+   {
+    "condition": "Some governments now prefer PPP tenders where the patient pays, because they lack budget allocations of their own.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And there are certain governments which prefer the cash because when they don't have certain government allocations, they are preferring the cash."
+   },
+   {
+    "condition": "Revised government (CGHS) reference rates: no benefit on existing contracts, which are at fixed tender rates, but future tenders may be benchmarked to the higher rates.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "But the forthcoming tenders still will be benchmarked to the new rates, that is how -- there might be a possibility of getting the upside, but not for the current business."
+   },
+   {
+    "condition": "Higher central government health spending, with continued use of the PPP model.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "The Ministry of Health and Family Welfare allocation almost INR1 lakh crore, reflecting a stronger national commitment to healthcare infrastructure, preventive care and capacity building."
+   },
+   {
+    "condition": "More competitors are bidding for PPP diagnostics tenders, and the company has passed on some tenders because of pricing.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "The competition intensity continues to increase. People are also looking PPP as a model."
+   }
+  ],
+  "summary": "The two new things that are large against Krsnaa's ₹881 crore of trailing sales are the Rajasthan state-wide pathology contract and the retail (direct-to-consumer) business. Rajasthan went from nothing in FY26 to about ₹26 crore in Q1 FY27 and is guided at ₹100-150 crore for FY27, with about ₹250 crore annualised as the aspiration for next year. Retail went from about ₹10 crore in FY25 to ₹60 crore in FY26 and ₹23.5 crore in Q2 FY27 (9% of revenue), with a target of a high-teens to 20-plus per cent share in two to three years. Smaller and still unsized are three cash-paying PPP awards in 2026 (34 CT centres in Himachal Pradesh, a first PET-CT project in Punjab, CT/MRI at three Delhi hospitals) and the Apulki hospital tie-up, sized at only about ₹20 crore a year for the first hospital. So far the new business has lifted sales, not profit: Q2 FY27 revenue rose 32% but profit after tax rose 3%, and H1 FY27 profit fell to ₹41 crore from ₹45 crore as Rajasthan's costs, depreciation and interest arrived ahead of volumes. Still unproven are the margin recovery management promises, retail's full breakeven (its date has slipped three times), and above all cash collection, with receivables at about ₹470 crore against a promise of roughly ₹200 crore of collections in Q3 FY27. The company is leaning on promoter warrants of about ₹92 crore, ₹430 crore of debentures placed with the Asian Development Bank and a planned equipment sale of up to ₹120 crore to fund itself.",
+  "nothing_new_because": null
+ }
+}

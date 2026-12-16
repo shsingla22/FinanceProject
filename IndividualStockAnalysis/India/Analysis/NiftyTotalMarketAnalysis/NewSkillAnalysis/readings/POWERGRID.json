@@ -1,0 +1,1678 @@
+{
+ "symbol": "POWERGRID",
+ "stamp": "927d4971b68b5aea499597ef75cfb3be",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:30:20",
+ "usage": {
+  "input": 168116,
+  "output": 19061,
+  "seconds": 166
+ },
+ "cost_usd": 2.107368,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 47374.0,
+   "sales_prev_ttm_cr": 46180.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 11816.0,
+   "sales_growth_latest_quarter": 0.029627047751829894,
+   "opm_pct": 82.0,
+   "industry": "Power - Transmission",
+   "broad_industry": "Power",
+   "market_value_rank": 35
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854363",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106745220",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106639154",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-04-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106577515",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106527224",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106841718",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106730405",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Outcome of Board Meeting — Raising of Unsecured, Non-convertible, Non-cumulative, Redeemable, Taxable POWERGRID Bonds - LXXXIII (83rd) Issue 2025-26 on Private Placement.",
+    "doc_id": "106447461",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106452517",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015.",
+    "doc_id": "106457512",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "General Updates — POWERGRID declared as successful bidder under TBCB.",
+    "doc_id": "106468706",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "General Updates — Investment approval by the Board of POWERGRID.",
+    "doc_id": "106470302",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "General Updates — POWERGRID has successfully commissioned the Project.",
+    "doc_id": "106470306",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — POWERGRID Khavda II-B Transmission Limited has successfully commissioned the Project.",
+    "doc_id": "106471599",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106473240",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — POWERGRID declared as successful bidder under TBCB.",
+    "doc_id": "106482909",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106485353",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — POWERGRID declared as successful bidder under TBCB.",
+    "doc_id": "106491948",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — POWERGRID Bhadla Sikar Transmission Limited has successfully commissioned the Project.",
+    "doc_id": "106499646",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "General Updates — Investment approval by \"Committee of Directors on Investment on Projects\" of POWERGRID.",
+    "doc_id": "106502661",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 25, 2026.",
+    "doc_id": "106507500",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-25",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106507501",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Power Grid Corporation of India Limited has submitted to the Exchange the Outcome of the Board Meeting held on 30th January, 2026.",
+    "doc_id": "106513980",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "General Updates — Investment approval by Committee of Directors on Investment on Projects of POWERGRID.",
+    "doc_id": "106514188",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "General Updates — disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106514189",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "General Updates — POWERGRID Khavda II-C Transmission Limited has successfully commissioned the Project",
+    "doc_id": "106516278",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Acquisition — Acquisition of SR and ER Power Transmission Limited by POWERGRID under TBCB route.",
+    "doc_id": "106518266",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106520381",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — POWERGRID declared as successful bidder under TBCB",
+    "doc_id": "106530855",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Acquisition — Acquisition of Bellary Davanagere Power Transmission Limited by POWERGRID under TBCB route.",
+    "doc_id": "106533034",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — POWERGRID Narela Transmission Limited has successfully commissioned the Project.",
+    "doc_id": "106543687",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — \"Cabinet approves enhanced delegation to POWERGRID from the extant guidelines on delegation of powers to Maharatna CPSEs\".",
+    "doc_id": "106543863",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106547515",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "General Updates — Relaxation received under Regulation 102 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106548461",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting.",
+    "doc_id": "106553111",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Acquisition — Acquisition of NES Pune East New Transmission Limited by POWERGRID under TBCB route.",
+    "doc_id": "106556124",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "General Updates — Investment approval by the Board of POWERGRID",
+    "doc_id": "106561827",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106561845",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — POWERGRID has successfully commissioned the Project.",
+    "doc_id": "106572241",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Management — change in Senior Management (Cessation).",
+    "doc_id": "106576381",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106576767",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 01, 2026.",
+    "doc_id": "106576768",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106577048",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106577477",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — POWERGRID declared as successful bidder under TBCB.",
+    "doc_id": "106577706",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106581097",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106591296",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Cessation — Cessation of Mr Shiv Tapasya Paswan as Independent Director of the company w.e.f. April 15, 2026.",
+    "doc_id": "106591302",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Cessation — Cessation of Mr Rohit Vaswani as Independent Director of the company w.e.f. April 15, 2026.",
+    "doc_id": "106591306",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106597423",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 30, 2026.",
+    "doc_id": "106605204",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Power Grid Corporation of India Limited has submitted to the Exchange, the financial results recommendation of Final Dividend for the period ended March 31, 2026.",
+    "doc_id": "106625556",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Investment approval by Committee of Directors on Investment on Projects of POWERGRID.",
+    "doc_id": "106625746",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106626303",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106626305",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Cessation — Cessation of Mrs Sajal Jha as Non- Executive Independent Director of the company w.e.f. May 16, 2026.",
+    "doc_id": "106626312",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106645638",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Acquisition — Acquisition of Tumkur II RE Transmission Limited by POWERGRID under TBCB route.",
+    "doc_id": "106647801",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-05-31",
+    "title": "Change in Management — change in Sr. Management (Cessation).",
+    "doc_id": "106650388",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106651637",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — POWERGRID has successfully commissioned the Project",
+    "doc_id": "106654200",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 10, 2026.",
+    "doc_id": "106660210",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Outcome of Board Meeting — Fund Raising.",
+    "doc_id": "106660214",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Cessation — Cessation of Mr Satyaprakash Dash as Company Secretary & Compliance Officer of the company w.e.f. Jun 10, 2026.",
+    "doc_id": "106660224",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106661148",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — POWERGRID declared as successful bidder under TBCB.",
+    "doc_id": "106662344",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — POWERGRID declared as successful bidder under TBCB.",
+    "doc_id": "106664989",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — Prior Intimation of Board Meeting of POWERGRID",
+    "doc_id": "106671426",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 26, 2026.",
+    "doc_id": "106676994",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Outcome of Board Meeting — Investment approved by the Board of Directors of POWERGRID.",
+    "doc_id": "106677060",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Outcome of Board Meeting — Outcome of meeting of Committee of Directors for Bonds held on Jun 26, 2026 regarding approval of General Information Document ( GID ).",
+    "doc_id": "106677158",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "General Updates — Commissioning of project namely Transmission scheme for Solar Energy Zone in Ananthpuram (Ananthapur) (2500 MW) and Kurnool (1000 MW), Andhra Pradesh",
+    "doc_id": "106678096",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Acquisition — Acquisition of Kakinada I Transmission Limited by POWERGRID under TBCB route.",
+    "doc_id": "106680158",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Acquisition — Acquisition of WR ER Part A Power Transmission Limited by POWERGRID under TBCB route.",
+    "doc_id": "106682442",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Change in Management — Change in Senior Management (Cessation).",
+    "doc_id": "106682445",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106682976",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Cessation — Cessation of Mr Ravisankar Ganesan as Director (Finance) and CFO of the company w.e.f. July 01, 2026.",
+    "doc_id": "106682988",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Appointment — Appointment of Mr Shri Venkata Subrahamanayam Vallurie as Chief Financial Officer of the company w.e.f. July 01, 2026.",
+    "doc_id": "106683131",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106683133",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106683839",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — POWERGRID declared as successful bidder under TBCB.",
+    "doc_id": "106692340",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — POWERGRID declared as successful bidder under TBCB",
+    "doc_id": "106693697",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — POWERGRID has successfully commissioned the Project",
+    "doc_id": "106697898",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — POWERGRID declared as successful bidder under TBCB.",
+    "doc_id": "106702074",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 22, 2026.",
+    "doc_id": "106707285",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — appointment of Cost Auditors for FY 2026-27.",
+    "doc_id": "106707288",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106708188",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Acquisition — Acquisition of Bhadla Ramgarh Power Transmission Limited by POWERGRID under TBCB route.",
+    "doc_id": "106716153",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Change in Management — change in Senior Management (Cessation).",
+    "doc_id": "106720277",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Acquisition — Acquisition of Krishnagiri REZ Transmission Limited by POWERGRID under TBCB route.",
+    "doc_id": "106722792",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — Commissioning of project namely Transmission System for evacuation of Power from REZ in Rajasthan (20 GW) under Phase-III Part-H .",
+    "doc_id": "106724781",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Power Grid Corporation of India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106727632",
+    "opened": false
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — amended Code of Practices & Procedures for Fair Disclosure of Unpublished Price Sensitive Information and Conduct for Regulating, Monitoring & Reporting of Trading in Securities of Power Grid Corporation of India Limited",
+    "doc_id": "106727705",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — Investment approval by Committee of Directors on Investment on Projects of POWERGRID",
+    "doc_id": "106727706",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106740561",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 18, 2026.",
+    "doc_id": "106748296",
+    "opened": false
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Appointment — Appointment of Mr Amol Babulal Taori as Director (Finance) of the company w.e.f. August 18, 2026.",
+    "doc_id": "106748308",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 20, 2026.",
+    "doc_id": "106750828",
+    "opened": false
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Cessation — Cessation of Mr Venkata Subrahamanayam Vallurie as Chief Financial Officer of the company w.e.f. August 20, 2026.",
+    "doc_id": "106750843",
+    "opened": false
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — POWERGRID declared as successful bidder under TBCB.",
+    "doc_id": "106753052",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106757528",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Acquisition — Acquisition of Fatehgarh II Transmission Limited by POWERGRID under TBCB route.",
+    "doc_id": "106760714",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Change in Management — Change in Senior Management (Cessation).",
+    "doc_id": "106763008",
+    "opened": false
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — POWERGRID declared as successful bidder under TBCB",
+    "doc_id": "106766682",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — POWERGRID declared as successful bidder under TBCB.",
+    "doc_id": "106768030",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 18, 2026 for Raising of Funds by way of issuance of Unsecured, Non-convertible, Non-cumulative, Redeemable, Taxable POWERGRID Bonds - LXXXIV (84th) Issue 2026-27 on Private Placement.",
+    "doc_id": "106784134",
+    "opened": false
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Acquisition — Acquisition of Barmer HVDC Power Transmission Limited by POWERGRID under TBCB route.",
+    "doc_id": "106789964",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "General Updates — POWERGRID declared as successful bidder under TBCB",
+    "doc_id": "106795779",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 26, 2026.",
+    "doc_id": "106795834",
+    "opened": false
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 30, 2026.",
+    "doc_id": "106803700",
+    "opened": false
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Appointment — Appointment of Mr Akhilesh Pathak as Director (Projects) of the company w.e.f. September 30, 2026.",
+    "doc_id": "106803721",
+    "opened": false
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106803732",
+    "opened": false
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "General Updates — Commissioning of project namely Transmission Scheme for Solar Energy Zone in Bidar (2500 MW), Karnataka (TBCB) .",
+    "doc_id": "106811791",
+    "opened": true
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-10-11",
+    "title": "General Updates — Commissioning of project namely Transmission system for evacuation of power from REZ in Rajasthan (20 GW) under phase-III Part-C1 .",
+    "doc_id": "106813788",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Acquisition — Acquisition of Lakadia II Power Transmission Limited by POWERGRID under TBCB route.",
+    "doc_id": "106814671",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Acquisition — Acquisition of Lakadia C Power Transmission Limited by POWERGRID under TBCB route.",
+    "doc_id": "106815066",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Acquisition — Acquisition of Jam Khambhaliya REZ Transmission Limited by POWERGRID under TBCB route.",
+    "doc_id": "106815067",
+    "opened": true
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106820310",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — Commissioning of project namely Transmission Scheme for integration of Renewable Energy Zone (Phase-II) in Koppal-II (Phase-A & B) and Gadag-II (Phase- A) in Karnataka .",
+    "doc_id": "106826598",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106837508",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Outcome of Board Meeting — Power Grid Corporation of India Limited has submitted to the Exchange, the unaudited financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106838847",
+    "opened": false
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements Regulations, 2015",
+    "doc_id": "106838857",
+    "opened": true
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Regional Director, Northern Region Directorate I, Ministry of Corporate Affairs, confirmed the respective schemes of merger of Wholly owned subsidiaries of POWERGRID.",
+    "doc_id": "106841356",
+    "opened": true
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Cessation — Cessation of Mr Abhay Bakre as Govt. Nominee Director on the Board of the company w.e.f. November 03, 2026.",
+    "doc_id": "106843024",
+    "opened": false
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106843027",
+    "opened": false
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Appointment — Appointment of Mr Anupam Kumar as Non- Executive (Govt. Nominee) Director of the company w.e.f. November 06, 2026 (I.e. Date of allotment of DIN).",
+    "doc_id": "106851828",
+    "opened": false
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "General Updates — POWERGRID declared as successful bidder under TBCB",
+    "doc_id": "106855806",
+    "opened": true
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "General Updates — Investment approved by Committee of Directors on Investment on Projects of POWERGRID",
+    "doc_id": "106863071",
+    "opened": true
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — Share Purchase Agreement has been executed on 19th November, 2026 between POWERGRID, GRID-INDIA and CTUIL.",
+    "doc_id": "106866502",
+    "opened": true
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106873492",
+    "opened": true
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Change in Management — change in Senior Management (Cessation)",
+    "doc_id": "106874600",
+    "opened": false
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — Change in Corporate Office address of Registrar and Share Transfer Agent (RTA)",
+    "doc_id": "106874603",
+    "opened": true
+   },
+   {
+    "id": "F126",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 30, 2026.",
+    "doc_id": "106874672",
+    "opened": false
+   },
+   {
+    "id": "F127",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Cessation — Cessation of Mr Naveen Srivastava as Director (Operations) of the company",
+    "doc_id": "106875379",
+    "opened": false
+   },
+   {
+    "id": "F128",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "General Updates — POWERGRID has successfully commissioned the Project.",
+    "doc_id": "106876414",
+    "opened": true
+   },
+   {
+    "id": "F129",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — Investment approval by Committee of Directors on Investment on Projects of POWERGRID.",
+    "doc_id": "106881969",
+    "opened": true
+   },
+   {
+    "id": "F130",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — ISTS Scheme allotted to POWERGRID under Regulated Tariff Mechanism",
+    "doc_id": "106882593",
+    "opened": true
+   },
+   {
+    "id": "F131",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — Incorporation of Joint Venture Company India-Nepal Cross Border Transmission Company Limited .",
+    "doc_id": "106884246",
+    "opened": true
+   },
+   {
+    "id": "F132",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Acquisition — Acquisition of Pune West Power Transmission Limited by POWERGRID under TBCB route.",
+    "doc_id": "106887897",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Power Grid Corporation of India owns and operates India's main inter-state power transmission network: 1,87,576 circuit km of lines and 293 substations, with gross fixed assets of about ₹3.29 lakh crore at 30 September 2026. It is paid a fixed annual transmission charge, not a charge on power flow, either under regulated cost-plus tariffs (RTM) or under tariffs it bids for (TBCB). In Q2 FY27 transmission charges were ₹11,191 crore of ₹12,055 crore consolidated total income (about 93%), with consultancy including smart metering at ₹396 crore and telecom at ₹229 crore. Almost all growth now comes from TBCB projects, while income from older regulated assets is falling.",
+  "new": [
+   {
+    "name": "Record FY27 TBCB project wins (11 projects, about ₹8,107 crore annual tariff)",
+    "kind": "order",
+    "what": "In FY27 to mid-November 2026 the company won eleven competitively bid transmission projects, nine inter-state and two intra-state, with combined annual transmission charges of about ₹8,107 crore. Transmission works in hand rose from about ₹1.75 lakh crore at June 2026 to about ₹2.20 lakh crore at September 2026, of which TBCB is ₹1.95 lakh crore. This is the same business the company already runs, but the size of the wins is large against sales of ₹47,374 crore.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "FY 2026-27 (wins from April to November 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 195000,
+     "order_value_cr": 8106.97,
+     "capex_cr": null,
+     "target": "FY27 capex ₹37,000 to ₹40,000 crore and capitalisation ₹25,000 to ₹30,000 crore; capex beyond FY27 to stay 'much beyond ₹40,000 Crore'",
+     "market": "TBCB bidding pipeline of ₹67,233 crore at 31 October 2026; Green Energy Corridor III adds ₹1.36 lakh crore of intra-state transmission and ₹50,000 crore of BESS"
+    },
+    "numbers_note": "The ₹8,106.97 crore is annual transmission charges once the projects are commissioned, not project cost. The ₹1.95 lakh crore is TBCB works in hand at 30 September 2026 and includes capital work in progress.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Annual tariff of ₹8,107 crore is about 17% of trailing sales of ₹47,374 crore once every project is commissioned. Excluding the Barmer HVDC project (₹3,244 crore, likely beyond three years), the remaining ₹4,863 crore is about 10% of sales.",
+    "earnings_effect": "Management says operating income from new assets, mainly TBCB, grew 7.7% in Q2 FY27, but the falling tariff on old regulated assets and one-off items cut net income growth to about 3%. It does not disclose TBCB margins and has said equity returns could be better than the 11 to 13% range an analyst cited.",
+    "evidence": [
+     {
+      "doc": "F120",
+      "quote": "With this project, POWERGRID has secured eleven (11) transmission system projects under TBCB in FY 2026-27 till date, with cumulative Annual Transmission Charges of Rs. 8,106.97 Crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "Looking into the order pipeline: The TBCB stands about ₹1.95 lakh crore, RTM about ₹0.25 lakh crore, and with the total standing as ₹2.20 lakh crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, effectively, the growth stands about 3%, while the operating income, as you see, stands at about 7.7%."
+     }
+    ],
+    "watch": "Revenue starts only on commissioning; right-of-way delays have already led management to lower FY27 capitalisation guidance from ₹30,000 crore to a ₹25,000 to ₹30,000 crore range, and returns on the new bids are not disclosed."
+   },
+   {
+    "name": "Barmer-II to South Kalamb 6,000 MW HVDC project",
+    "kind": "order",
+    "what": "In September 2026 the company won the Rajasthan REZ Phase-IV Barmer complex HVDC project: 6,000 MW, ±800 kV terminals, a roughly 1,000 km bipole line and two synchronous condensers. Its quoted annual transmission charge of ₹3,244.33 crore is by far the largest single tariff among the year's wins. The company already builds one HVDC project under TBCB (Khavda to Nagpur), so this is a much larger repeat of an existing capability.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Letter of Intent received 2 September 2026; project company acquired 23 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 3244.33,
+     "capex_cr": 24974,
+     "target": null,
+     "market": "About 22 HVDC projects (about 127 GW) envisaged, domestic and cross-border"
+    },
+    "numbers_note": "Order value is the quoted annual transmission charge. The capex figure is the NCT cost estimate of ₹24,974 crore shown for the project in the August 2026 presentation, not the company's own cost.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹3,244.33 crore a year is about 6.8% of trailing sales of ₹47,374 crore once commissioned. The company's other HVDC project has a four-year timeline, so most of this is likely to arrive later than three years out.",
+    "earnings_effect": "Not stated for this project; management declined to give project cost or returns and said only that returns are protected.",
+    "evidence": [
+     {
+      "doc": "F097",
+      "quote": "at quoted Annual Transmission Charges of Rs. 3,244.33 Crore"
+     },
+     {
+      "doc": "F097",
+      "quote": "The Project comprises establishment of 6000 MW, ± 800 kV HVDC terminals at Barmer-II (Rajasthan) & South Kalamb S/s (Maharashtra) along with augmentation of South Kalamb S/s."
+     }
+    ],
+    "watch": "A long-gestation project crossing three states, with no tariff until commissioning and with cost exposure to land compensation and commodity prices over several years."
+   },
+   {
+    "name": "Leh 7.5 GW renewable evacuation scheme allotted under the regulated route",
+    "kind": "order",
+    "what": "On 8 December 2026 the Ministry of Power approved the Leh renewable evacuation scheme for the company to build under the regulated tariff mechanism, at an NCT cost estimate of about ₹31,427.54 crore. The scheme was earlier planned as the Pang to Kaithal HVDC link and has been redesigned as an AC system. It had been kept out of the ₹2.20 lakh crore works in hand, so it is an addition to them.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Allotted by the Ministry of Power on 8 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 31427.54,
+     "capex_cr": 31427.54,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The figure is the estimated project cost in the NCT minutes, not an annual tariff; the documents give no tariff or timeline for it.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only the ₹31,427.54 crore cost estimate, with no tariff or commissioning schedule. The cost is about 14% of the ₹2.20 lakh crore works in hand.",
+    "earnings_effect": "Not stated; as a regulated project it would earn a cost-plus tariff set by the regulator.",
+    "evidence": [
+     {
+      "doc": "F130",
+      "quote": "As per the minutes of 44th meeting of the National Committee on Transmission (NCT) held on 29th October, 2026, estimated cost of the aforesaid scheme is about ₹31,427.54 Crore."
+     }
+    ],
+    "watch": "The scheme has changed design once already, is in very high-altitude terrain, and no investment approval, schedule or tariff has been disclosed."
+   },
+   {
+    "name": "Synchronous condensers (new grid-stability asset class)",
+    "kind": "product",
+    "what": "In July 2026 the company won India's first competitively bid synchronous condenser scheme, two units at the Fatehgarh-II pooling station in Rajasthan. Further units are bundled into the Barmer HVDC and Lakadia-II projects, and management now speaks of about eight units. These machines support voltage and inertia on a grid with heavy renewable input, and are an asset type the company did not own before.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Letter of Intent 17 July 2026; project company acquired 28 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No separate tariff or cost is given for the synchronous condenser schemes.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no tariff or cost for the standalone scheme, and the other units are inside larger project tariffs.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And a new element added to the asset class in the country, and POWERGRID was the first in securing this project, that is the Synchronous Condenser, the first of its kind in the country itself."
+     },
+     {
+      "doc": "F077",
+      "quote": "The project comprises installation & commissioning of 2 number of Synchronous Condensers (SynCon) at Fatehgarh-II PS along with associated bays."
+     }
+    ],
+    "watch": "The company has not yet built or operated one, and the size of the opportunity is not quantified."
+   },
+   {
+    "name": "Battery energy storage (BESS)",
+    "kind": "business_line",
+    "what": "The company won its first battery storage project in December 2025, a 150 MW / 300 MWh build-own-operate system at Kalikiri in Andhra Pradesh, with an estimated cost of about ₹250 crore and an annual tariff of ₹29.52 crore. Separately, a March 2026 regulatory amendment lets transmission providers build storage under regulated tariffs; the company has regional clearances in the North and West and has filed petitions with the regulator. Management calls this a new window into storage.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "First award received 29 December 2025; regulatory amendment dated 20 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 250,
+     "order_value_cr": 29.52,
+     "capex_cr": 250,
+     "target": null,
+     "market": "₹50,000 crore for BESS under Green Energy Corridor III (50 GWh of deployment)"
+    },
+    "numbers_note": "Order value is the annual tariff of the Kalikiri project. The February 2026 call gave its size as 350 megawatt hours, while the exchange filing says 300 MWh.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The only sized project has an annual tariff of ₹29.52 crore against sales of ₹47,374 crore. The regulated storage route has no capacity or value stated yet.",
+    "earnings_effect": "Not stated. An earlier chairman said the company was losing most storage bids to smaller players.",
+    "evidence": [
+     {
+      "doc": "F009",
+      "quote": "The project comprises 150 MW/300 MWh Battery Energy Storage system at 400/220kV SS Kalikiri in Chittoor District, Andhra Pradesh."
+     },
+     {
+      "doc": "T5",
+      "quote": "The estimated cost is about ₹250 crores and annual tariff is ₹29.52 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "These systems, that is, the storage systems, can also be developed by the transmission service provider under the Section 62 route, that is, under the RTM mode."
+     }
+    ],
+    "watch": "Regulated storage depends on regulator orders not yet issued, and the company has won only one competitive storage bid."
+   },
+   {
+    "name": "Commercial data centre at Manesar",
+    "kind": "business_line",
+    "what": "The company has built its first commercial data centre, a pilot of about 1,000 racks and 14 MW on its own substation land at Manesar, positioned as a government-owned sovereign cloud facility. Management said in November 2026 that it was fully ready and would start operating within weeks. Land for a second data centre in southern India has been secured.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Described as a pilot begun 4 to 5 years ago; commissioning expected in FY2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 714,
+     "target": "Expected Commissioning: FY2027",
+     "market": null
+    },
+    "numbers_note": "₹714 crore is the data centre amount listed under other businesses in works in hand at 30 September 2026; no revenue figure is given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The documents give no revenue. The stated investment of ₹714 crore and 14 MW of capacity is small against sales of ₹47,374 crore.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Capacity: 1000 racks, 14 MW"
+     },
+     {
+      "doc": "T1",
+      "quote": "So, as far as the other projects, we are also ready with another data centre in the southern part of the country to have a different location."
+     }
+    ],
+    "watch": "No customers, pricing or revenue have been disclosed, and the company has no track record in running a commercial data centre."
+   },
+   {
+    "name": "Intra-state transmission projects under competitive bidding",
+    "kind": "customer_class",
+    "what": "The company has begun winning transmission projects tendered by states, not only the central inter-state grid. It won Pune East in Maharashtra in February 2026 (tariff about ₹368.5 crore), then Pune West (₹199.55 crore) and Humnabad in Karnataka (₹243.34 crore) in FY27. Earlier management said it was not aggressive on small state projects; the latest call says state tenders are picking up and each is judged on merit.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First large intra-state win, Pune East, Letter of Intent 11 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 811.39,
+     "capex_cr": null,
+     "target": null,
+     "market": "₹1.36 lakh crore of intra-state transmission under Green Energy Corridor III; ₹17,466 crore of intra-state projects (18) under bidding at 31 October 2026"
+    },
+    "numbers_note": "₹811.39 crore is the sum of the three stated annual tariffs (368.5 + 199.55 + 243.34). An intra-state Bidar project mentioned in August 2026 has no stated tariff.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Stated annual tariffs of about ₹811 crore are about 1.7% of sales of ₹47,374 crore once commissioned. Further wins from the ₹1.36 lakh crore state pipeline would raise this.",
+    "earnings_effect": "Not stated. Management notes that payment security for state projects is less established than for inter-state ones.",
+    "evidence": [
+     {
+      "doc": "F111",
+      "quote": "at quoted Annual Transmission Charges of Rs. 199.55 Crore"
+     },
+     {
+      "doc": "F120",
+      "quote": "at quoted Annual Transmission Charges of Rs. 243.34 Crore"
+     },
+     {
+      "doc": "T1",
+      "quote": "For us, Intrastate, yes, it is picking up in terms of the number of tenders, but then Interstate is also quite a good number of tenders in the Interstate as well."
+     }
+    ],
+    "watch": "State utilities are weaker payers than the central pool, and analysts say road and construction contractors are bidding heavily for these projects."
+   },
+   {
+    "name": "Kenya transmission PPP with Africa50",
+    "kind": "geography",
+    "what": "The company's first overseas ownership of transmission assets is a public-private partnership in Kenya with Africa50, covering 400 kV and 220 kV lines and four substations. The project company, Mwanga Transmission Company Limited, was incorporated on 21 April 2026 with the company holding 40%. Management is discussing the same model with Uganda, Zimbabwe, Mozambique and other countries.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Project company incorporated 21 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2643.5,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Estimated project cost of US$311 million converted at ₹85 per US$ (rate assumed, not stated). This is the whole project; the company holds 40% of the equity.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The whole project costs about ₹2,644 crore and the company owns 40%, against sales of ₹47,374 crore.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F043",
+      "quote": "The project is being undertaken with POWERGRID holding 40 percent equity and Africa50 holding 60 percent equity in the SPV."
+     },
+     {
+      "doc": "T5",
+      "quote": "The estimated cost is about $311 million."
+     }
+    ],
+    "watch": "First overseas asset ownership, with foreign-country and currency risk and no stated returns."
+   },
+   {
+    "name": "Smart metering (through subsidiary PESL)",
+    "kind": "business_line",
+    "what": "The company's subsidiary PESL is installing smart meters for two Gujarat distribution companies and now reports revenue from it: ₹220 crore in Q1 FY27 and ₹202 crore in Q2 FY27. About 20.4 lakh of 36.5 lakh meters at UGVCL and 16.4 lakh of 33.6 lakh at MGVCL have been installed. Smart metering is the largest item in other businesses in hand, at ₹2,796 crore.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Not stated; revenue first shown separately in the Q1 FY27 presentation",
+    "numbers": {
+     "revenue_cr": 422,
+     "revenue_period": "H1 FY27 (Q1 ₹220 crore plus Q2 ₹202 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 2796,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The H1 figure is the sum of the two quarterly contributions stated in the presentations.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹422 crore in H1 FY27 is about 1.8% of H1 consolidated total income of ₹23,752 crore, and only ₹2,796 crore remains in hand with no new metering awards disclosed.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Smart-meter business at PESL contributed ₹202 Crore in Q2 FY 2026-27"
+     },
+     {
+      "doc": "P2",
+      "quote": "Smart-meter business at PESL contributed ₹220 Crore in Q1 FY 2026-27"
+     }
+    ],
+    "watch": "No new metering contracts are disclosed, so the revenue may fade once the two Gujarat roll-outs finish."
+   },
+   {
+    "name": "Indigenous silicon carbide power modules for VSC-HVDC",
+    "kind": "technology",
+    "what": "With the Ministry of Power and the Ministry of Electronics and IT, the company is developing Indian-made silicon carbide power modules for voltage-source HVDC converters. About 13,000 modules are to be developed and deployed by 2030-31, with the pilot being the upgrade of its 1,000 MW Pusauli back-to-back station. This is technology development, not a revenue line.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Disclosed in the November 2026 presentation",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About 13,000 SiC power modules to be developed and deployed by 2030-31",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no cost, revenue or tariff for this programme.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, about 13,000 SiC power modules are expected to be developed, which will be deployed in a given substation of POWERGRID."
+     }
+    ],
+    "watch": "It is a multi-year development effort with no commercial terms disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-02",
+    "what": "Barmer-II to South Kalamb 6,000 MW, ±800 kV HVDC transmission project (Rajasthan REZ Phase-IV Part 5) under TBCB; value is the quoted annual transmission charge",
+    "customer": null,
+    "value_cr": 3244.33,
+    "new_segment": false,
+    "doc": "F097",
+    "quote": "at quoted Annual Transmission Charges of Rs. 3,244.33 Crore"
+   },
+   {
+    "date": "2026-12-09",
+    "what": "Leh 7.5 GW renewable evacuation transmission scheme allotted under the regulated tariff mechanism; value is the NCT estimated project cost, not a tariff",
+    "customer": "Ministry of Power (conveyed through CTUIL)",
+    "value_cr": 31427.54,
+    "new_segment": false,
+    "doc": "F130",
+    "quote": "As per the minutes of 44th meeting of the National Committee on Transmission (NCT) held on 29th October, 2026, estimated cost of the aforesaid scheme is about ₹31,427.54 Crore."
+   },
+   {
+    "date": "2026-09-03",
+    "what": "Lakadia REZ Phase-II (7,500 MW) transmission system in Gujarat, including a synchronous condenser, under TBCB; value is annual transmission charge",
+    "customer": null,
+    "value_cr": 1152.49,
+    "new_segment": false,
+    "doc": "F098",
+    "quote": "at quoted Annual Transmission Charges of Rs. 1,152.49 Crore"
+   },
+   {
+    "date": "2026-08-21",
+    "what": "Jam Khambhaliya REZ Phase-II (5,500 MW) and Jamnagar Phase-I (1,000 MW) transmission system in Gujarat under TBCB; value is annual tariff",
+    "customer": null,
+    "value_cr": 822.91,
+    "new_segment": false,
+    "doc": "F093",
+    "quote": "at a discovered tariff of Rs. 822.91 crore per annum"
+   },
+   {
+    "date": "2026-09-26",
+    "what": "Common transmission system for Lakadia, Jam Khambhaliya and Jamnagar, Part-C (new Alephata substation in Maharashtra) under TBCB; value is annual transmission charge",
+    "customer": null,
+    "value_cr": 430.67,
+    "new_segment": false,
+    "doc": "F101",
+    "quote": "at quoted Annual Transmission Charges of Rs. 430.67 Crore"
+   },
+   {
+    "date": "2026-02-11",
+    "what": "Pune East 765/400 kV intra-state transmission project in Maharashtra under TBCB; value is the annual tariff management stated",
+    "customer": null,
+    "value_cr": 368.5,
+    "new_segment": true,
+    "doc": "T5",
+    "quote": "It is 765kV/400kV substation in Pune East, the tariff of which is about ₹368.5 crores."
+   },
+   {
+    "date": "2026-11-11",
+    "what": "Humnabad 400/220 kV substation and lines, an intra-state project in Karnataka under TBCB; value is annual transmission charge",
+    "customer": null,
+    "value_cr": 243.34,
+    "new_segment": true,
+    "doc": "F120",
+    "quote": "at quoted Annual Transmission Charges of Rs. 243.34 Crore"
+   },
+   {
+    "date": "2026-10-16",
+    "what": "765 kV GIS Pune West, an intra-state project in Maharashtra under TBCB; value is annual transmission charge",
+    "customer": null,
+    "value_cr": 199.55,
+    "new_segment": true,
+    "doc": "F111",
+    "quote": "at quoted Annual Transmission Charges of Rs. 199.55 Crore"
+   },
+   {
+    "date": "2026-07-17",
+    "what": "Two synchronous condenser units at Fatehgarh-II pooling station, India's first such scheme under TBCB",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F077",
+    "quote": "The project comprises installation & commissioning of 2 number of Synchronous Condensers (SynCon) at Fatehgarh-II PS along with associated bays."
+   },
+   {
+    "date": "2025-12-30",
+    "what": "150 MW / 300 MWh standalone battery energy storage system at Kalikiri, Andhra Pradesh, on build-own-operate basis",
+    "customer": "At an APTRANSCO substation, Andhra Pradesh",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F009",
+    "quote": "The project comprises 150 MW/300 MWh Battery Energy Storage system at 400/220kV SS Kalikiri in Chittoor District, Andhra Pradesh."
+   }
+  ],
+  "order_book": {
+   "value_cr": 220000,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "~₹2.20 lakh crore transmission works in hand"
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-21",
+    "kind": "joint_venture",
+    "with": "Africa50 (with Kenya Electricity Transmission Company as counterparty to the project agreement)",
+    "what": "Mwanga Transmission Company Limited incorporated in Kenya to build the Kenya transmission PPP project; the company holds 40% and Africa50 60%.",
+    "opens": "First overseas ownership of transmission assets and a template for other African countries.",
+    "value_cr": null,
+    "doc": "F043",
+    "quote": "The project is being undertaken with POWERGRID holding 40 percent equity and Africa50 holding 60 percent equity in the SPV."
+   },
+   {
+    "date": "2025-10-29",
+    "kind": "joint_venture",
+    "with": "Nepal Electricity Authority",
+    "what": "Joint venture agreements for two companies, one in India and one in Nepal, to build two 400 kV cross-border links; the Indian company was incorporated on 2 December 2026.",
+    "opens": "Ownership of India to Nepal cross-border transmission links.",
+    "value_cr": null,
+    "doc": "F002",
+    "quote": "These agreements are for the incorporation of two Joint Venture Companies (JVC), one in India and one in Nepal, for the development of high-capacity cross-border power transmission infrastructure."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Ministry of Power and Ministry of Electronics and Information Technology (MeitY)",
+    "what": "Joint programme to design and develop Indian-made silicon carbide MOSFET power modules for VSC-HVDC systems.",
+    "opens": "Domestic HVDC converter technology, to be piloted at the Pusauli back-to-back station.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "POWERGRID, under the aegis of the Ministry of Power, along with MeitY i.e. Ministry of Electronics and Information Technology, came together, and we are going ahead and trying to indigenously design and develop a silicon carbide MOSFET."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Japan Bank for International Cooperation (JBIC)",
+    "what": "Green loan of JPY 80 billion signed to fund the capex programme.",
+    "opens": "A new source of foreign-currency green funding.",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "POWERGRID and JBIC Partner on Landmark Green Loan of JPY 80 billion"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Tariffs on older regulated assets step down after 12 years and regulatory interest income has faded, offsetting much of the income from new projects.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "So, it would be about Rs. 560 crore the drag on account of the regulatory characteristic."
+   },
+   {
+    "condition": "Right-of-way: states are moving to market-rate land compensation, which should ease access over time but is slow to adopt and raises project cost; FY27 capitalisation guidance was lowered to ₹25,000 to ₹30,000 crore.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But having said that, there cannot be one magic wand which is going to say that there is not going to be any more ROW in the country."
+   },
+   {
+    "condition": "Renewable integration is driving a large pipeline of transmission tenders, now including state-level projects under Green Energy Corridor III.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Added to this, with the Green Energy Corridor III, which is about ₹1.36 lakh crore for the Intra-state."
+   },
+   {
+    "condition": "The earlier shortage of transformers and reactors has eased as manufacturers added capacity and the company moved to bulk procurement.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We are not finding much of challenge as far as the transformers go there."
+   },
+   {
+    "condition": "Bid timelines for new transmission projects have been lengthened from about 18 months, which reduces delay risk on new bids but not on projects already won.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So now, Government of India has revisited these timelines and improved upon, which now stands about 26 to 30 months plus."
+   }
+  ],
+  "summary": "The main new development at Power Grid is the scale of the work it has won, not a new business. In FY27 so far it has won eleven competitively bid projects carrying about ₹8,107 crore of annual tariff, roughly 17% of trailing sales of ₹47,374 crore once all are commissioned, led by the Barmer HVDC project at ₹3,244 crore a year. Works in hand rose to ₹2.20 lakh crore at September 2026, and the ₹31,428 crore Leh scheme was allotted on top of that in December. Today this shows up weakly: sales grew about 3% because falling tariffs on old regulated assets offset the 7.7% rise in operating income from new projects. The businesses that are new to the company — battery storage, a 14 MW data centre, synchronous condensers, state-level projects, the Kenya project and smart metering — each look likely to stay under 2% of sales on the figures given. Still unproven are the returns on the new bids, which management does not disclose, and the pace of commissioning; right-of-way delays led it to lower FY27 capitalisation guidance from ₹30,000 crore to ₹25,000 to ₹30,000 crore while raising capex guidance to ₹37,000 to ₹40,000 crore.",
+  "nothing_new_because": null
+ }
+}

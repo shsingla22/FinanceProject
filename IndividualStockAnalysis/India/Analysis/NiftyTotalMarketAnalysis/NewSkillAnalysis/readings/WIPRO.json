@@ -1,0 +1,1823 @@
+{
+ "symbol": "WIPRO",
+ "stamp": "99e0c39dfb572db29ca8ee65dbf116be",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:35:35",
+ "usage": {
+  "input": 102444,
+  "output": 15662,
+  "seconds": 136
+ },
+ "cost_usd": 1.4460319999999998,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 97024.0,
+   "sales_prev_ttm_cr": 89655.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 24753.0,
+   "sales_growth_latest_quarter": 0.09058465876547572,
+   "opm_pct": 20.0,
+   "industry": "Computers - Software & Consulting",
+   "broad_industry": "IT - Software",
+   "market_value_rank": 56
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106820253",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106701598",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106592922",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106501218",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-01-16",
+    "title": "Investor presentation",
+    "doc_id": "106499563",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — Allotment of 47,152 equity shares under ADS Restricted Stock Unit Plan 2004 and 1,12,393 equity shares under the Restricted Stock Unit Plan 2007 on November 12, 2025, pursuant to exercise of ESOPs.",
+    "doc_id": "106440476",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — 'Grant of Restricted Stock Units'.",
+    "doc_id": "106441751",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Updates — 'Grant of Restricted Stock Units'.",
+    "doc_id": "106449943",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Updates — Allotment of 13,916 equity shares under ADS Restricted Stock Unit Plan 2004 and 94,182 equity shares under the Restricted Stock Unit Plan 2007 on November 20, 2025, pursuant to exercise of ESOPs.",
+    "doc_id": "106451005",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Press Release — a press release dated November 26, 2025, titled \"Wipro and IISc Forge Strategic Alliance to Advance Innovation in Frontier Technologies\".",
+    "doc_id": "106454960",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Press Release — a press release dated November 27, 2025, titled \"Wipro to Power Odido s Digital Future through AI-enabled End-to-End IT Modernization\".",
+    "doc_id": "106455888",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Updates — Allotment of 1,278,034 equity shares under ADS Restricted Stock Unit Plan 2004 and 53,274 equity shares under the Restricted Stock Unit Plan 2007 on December 1, 2025, pursuant to exercise of ESOPs.",
+    "doc_id": "106458268",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Updates — that in compliance with Regulation 8(2) of the SEBI (Prohibition of Insider Trading) Regulations, 2015, the Company has amended the Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information ( Code ), inter alia incorporating the recent amendments to SEBI (Prohibition of Insider Trading) Regulations, 2015, which will be effective from December 1, 2025.",
+    "doc_id": "106458454",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "General Updates — Wipro Limited has informed the Exchange that pursuant to our letter dated August 21, 2025, informing that Wipro (through its subsidiaries) had signed a definitive agreement to acquire 100% shareholding in Harman Connected Services Inc. and its subsidiaries and certain other assets (collectively, DTS ) from Harman International Industries, Inc.It is hereby informed that the transaction has been com",
+    "doc_id": "106458783",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Amalgamation/Merger — Wipro Limited has informed the Exchange that pursuant to Regulation 30 read with Para A of Part A of Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, it is informed that merger of Wipro Digital Inc., (wholly-owned subsidiary) with Harman Connected Services, Inc. (step-down subsidiary) is completed and is effective from December 1, 2025.",
+    "doc_id": "106458786",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Press Release — a press release dated December 02, 2025, titled \"Wipro Completes Acquisition of HARMAN's Digital Transformation Solutions (DTS) Business Unit\".",
+    "doc_id": "106458787",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Updates — 'Grant of Restricted Stock Units'.",
+    "doc_id": "106460990",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Updates — Allotment of 2,19,846 equity shares under ADS Restricted Stock Unit Plan 2004 and 3,47,932 equity shares under the Restricted Stock Unit Plan 2007 on December 9, 2025, pursuant to exercise of ESOPs.",
+    "doc_id": "106464304",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Press Release — a press release dated December 12, 2025, titled \"Accelerating the AI-Powered Future: Wipro & Microsoft to Empower Enterprises to Transform as Frontier Firms\".",
+    "doc_id": "106467079",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Press Release — a press release dated December 12, 2025, titled \"Wipro and Google Cloud Expand their Strategic Partnership to Advance Enterprise Productivity\".",
+    "doc_id": "106467293",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — Allotment of 2,52,134 equity shares under ADS Restricted Stock Unit Plan 2004 and 1,43,740 equity shares under the Restricted Stock Unit Plan 2007 on December 15, 2025, pursuant to exercise of ESOPs.",
+    "doc_id": "106468562",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Updates — 'Grant of Restricted Stock Units'.",
+    "doc_id": "106469685",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Updates — Allotment of 21,126 equity shares under ADS Restricted Stock Unit Plan 2004 and 73,687 equity shares under the Restricted Stock Unit Plan 2007 on December 22, 2025, pursuant to exercise of ESOPs.",
+    "doc_id": "106474264",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "General Updates — Wipro Limited has informed the Exchange that pursuant to our letter dated November 3, 2025 informing that Wipro Limited has signed an agreement to transfer its entire holding in Drivestream India Private Limited to Drivestream Inc. It is hereby informed that the aforesaid transfer was executed on December 23, 2025 and confirmation of its completion was received on January 6, 2026.",
+    "doc_id": "106489319",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — Allotment of 33,332 equity shares under ADS Restricted Stock Unit Plan 2004 and 41,236 equity shares under the Restricted Stock Unit Plan 2007 on January 7, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106490796",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Updates — 'Grant of Restricted Stock Units'.",
+    "doc_id": "106496142",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106498353",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Updates — Allotment of 86,854 equity shares under ADS Restricted Stock Unit Plan 2004 and 2,23,510 equity shares under the Restricted Stock Unit Plan 2007 on January 15, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106498385",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Outcome of Board Meeting — Wipro Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106499045",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Outcome of Board Meeting — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Change in Composition of Committee of the Board",
+    "doc_id": "106499055",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Press Release — a press release dated January 16, 2026, titled \"Wipro announces results for the Quarter ended December 31, 2025\".",
+    "doc_id": "106499062",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — 'Auditor's Report on financial statements for the quarter ended December 31, 2025 with UDIN'.",
+    "doc_id": "106499527",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "General Updates — Wipro Limited has informed the Exchange that pursuant to Regulation 30 read with Para A of Part A of Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, it is informed that Wipro Business Services LLC has been incorporated as a step-down subsidiary of Wipro Limited (the Company ) with effect from January 20, 2026. The Company received intimation to this ef",
+    "doc_id": "106503887",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'Grant of Restricted Stock Units'.",
+    "doc_id": "106506403",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Wipro and Factory Partner to Accelerate Agent-Native Software Development For Enterprises Globally\".",
+    "doc_id": "106509675",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Wipro Launches a New Operating Model for Enterprise Functions, Combining Advisory, AI, and Enterprise Transformation Services\".",
+    "doc_id": "106511729",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Press Release — a press release dated January 31, 2026, titled \"Wipro earthian Awards 2025 Felicitate Excellence in Sustainability Education\".",
+    "doc_id": "106514266",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Updates — Allotment of 56,908 equity shares under ADS Restricted Stock Unit Plan 2004 and 97,641 equity shares under the Restricted Stock Unit Plan 2007 on January 31, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106514630",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"Wipro Joins MIT s Industrial Liaison Program to Accelerate Frontier Tech Innovation\".",
+    "doc_id": "106519586",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — Allotment of 1,88,122 equity shares under ADS Restricted Stock Unit Plan 2004 and 1,90,063 equity shares under the Restricted Stock Unit Plan 2007 on February 6, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106524529",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — Wipro Limited has informed the Exchange that pursuant to to our earlier letters dated November 8, 2024, and June 23, 2025, respectively, informing about the signing of definitive agreement by Wipro Limited ( Company ) for subscribing to the equity share capital of AMPIN Energy C&I One Private Limited and that the transaction was expected to be complete by March 31, 2026.It is hereby informed that ",
+    "doc_id": "106526935",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Updates — Allotment of 34,300 equity shares under ADS Restricted Stock Unit Plan 2004 and 1,02,619 equity shares under the Restricted Stock Unit Plan 2007 on February 17, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106539236",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Updates — Allotment of 19,762 equity shares under ADS Restricted Stock Unit Plan 2004 and 1,09,812 equity shares under the Restricted Stock Unit Plan 2007 on February 25, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106544538",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Updates — 'Grant of Restricted Stock Units'.",
+    "doc_id": "106548247",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Appointment — Appointment of Ms Laura Marie Miller as Non- Executive Independent Director of the company w.e.f. April 01, 2026.",
+    "doc_id": "106550430",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Press Release — a press release dated March 05, 2026, titled \"Wipro Limited Appoints Laura Miller to its Board\".",
+    "doc_id": "106550440",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Updates — Allotment of 11,222 equity shares under ADS Restricted Stock Unit Plan 2004 and 38,848 equity shares under the Restricted Stock Unit Plan 2007 on March 5, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106550755",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Press Release — a press release dated March 11, 2026, titled \"Wipro Enters into a Deal with TruStage® to Transform its Retirement Services Business\".",
+    "doc_id": "106554859",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Updates — 'Grant of Restricted Stock Units'.",
+    "doc_id": "106556924",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Updates — Allotment of 2,760 equity shares under ADS Restricted Stock Unit Plan 2004, 67,291 equity shares under the Restricted Stock Unit Plan 2007 and 6,588 under Employee Stock Options, Performance Stock Unit and Restricted Stock Unit Scheme 2024 on March 13, 2026, pursuant to exercise of ESOPs",
+    "doc_id": "106557083",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Press Release — a press release dated March 17, 2026, titled \"Wipro and Harness Announce Strategic Collaboration to Accelerate AI-Native Software Delivery for Global Enterprises\".",
+    "doc_id": "106559408",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Press Release — a press release dated March 19, 2026, titled \"Wipro Launches GIFT City Hub to Accelerate AI-Powered BFSI Transformation\".",
+    "doc_id": "106561582",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Press Release — a press release dated March 20, 2026, titled \"Wipro Launches Wipro AI-DC Solution to Accelerate Enterprise-Scale AI Adoption and Transform Customer Experience\".",
+    "doc_id": "106562272",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Updates — Allotment of 14,716 equity shares under ADS Restricted Stock Unit Plan 2004 and 2,73,307 equity shares under the Restricted Stock Unit Plan 2007 on March 20, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106562502",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Press Release — a press release dated March 23, 2026, titled \"Wipro Expands Strategic Presence in South Korea, Launches Innovation Lab in Seoul\".",
+    "doc_id": "106563930",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — 'Grant of Restricted Stock Units'.",
+    "doc_id": "106565917",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Retirement — Wipro Limited has informed the Exchange that pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, it is informed that Dr. Patrick J. Ennis (DIN: 07463299) and Mr. Patrick Dupuis (DIN: 07480046), Independent Directors will retire from the Company''s Board of Directors, with effect from close of business hours on March 31, 2026, after completion of t",
+    "doc_id": "106575930",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106575954",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Amalgamation/Merger — Wipro Limited has informed that pursuant to Regulation 30 read with Para A of Part A of Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, merger of Rizing Consulting USA, LLC (step-down subsidiary) with Rizing LLC (step-down subsidiary) is completed and is effective from March 31, 2026 (Eastern Time).",
+    "doc_id": "106576331",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Appointment — Wipro Limited has informed the Exchange that Mr. Nagendra Bandaru who is currently the President and Managing Partner of Technology Services Global Business Lines(GBLs), is being transitioned to a new role as Chief Executive Officer for AI-Native Business & Platforms Unit w.e.f April 1, 2026 and would continue to be a Senior Managerial Personnel (SMP) of the Company.",
+    "doc_id": "106577412",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Appointment — Appointment of Mr Kanwar Singh as President and Managing Partner of Technology Services GBLs of the company w.e.f. April 01, 2026.",
+    "doc_id": "106577413",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Resignation — Resignation of Ms Suzanne Dann as Chief Executive Officer for Americas-2 Strategic Market Unit of the company w.e.f. May 03, 2026.",
+    "doc_id": "106577414",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — a press release dated April 01, 2026, titled \"Wipro Announces AI-Native Business & Platforms Unit toComplement Core Services and Drive Next Phase of Growth\".",
+    "doc_id": "106577422",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — Wipro Limited has informed the Exchange that pursuant to Regulation 30 read with Para A of Part A of Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Cardinal US Holdings, Inc. (step-down subsidiary) has transferred its entire shareholding in Capco Consulting Services LLC (step-down subsidiary) to The Capital Markets Company, LLC (step-down subsidiary),",
+    "doc_id": "106577538",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Amalgamation/Merger — Wipro Limited has informed the Exchange that pursuant to Regulation 30 read with Para A of Part A of Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, the following mergers of step-down subsidiaries have been completed: 1. Capco RISC Consulting LLC has merged with The Capital Markets Company, LLC, effective March 30, 2026 (Eastern Time). 2. Cardinal US H",
+    "doc_id": "106577597",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Acquisition — Wipro Limited has informed the Exchange that pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and para 202.05 read with para 202.06 of the NYSE Listed Company Manual, Wipro (through its subsidiaries) has signed a definitive agreement to acquire 100% shareholding in Mindsprint Pte. Ltd. and its subsidiaries on April 5, 2026.",
+    "doc_id": "106579807",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Press Release — a press release dated April 06, 2026, titled \"Wipro Wins One of its Largest Strategic Transformation Engagements from Food and Agri-Business Leader Olam Group\".",
+    "doc_id": "106579808",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Updates — 'Grant of Restricted Stock Units'.",
+    "doc_id": "106582408",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Updates — Allotment of 66,880 equity shares under ADS Restricted Stock Unit Plan 2004 and 35,646 equity shares under the Restricted Stock Unit Plan 2007 on April 7, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106582514",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Acquisition — Wipro Limited has informed the Exchange that Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and para 202.05 read with para 202.06 of the NYSE Listed Company Manual, that Wipro Limited, through its subsidiaries has signed a definitive agreement on April 14, 2026 to acquire select customer contracts of Alpha Net Consulting LLC and its subsid",
+    "doc_id": "106589648",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Outcome of Board Meeting — Wipro Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106591641",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 16, 2026.",
+    "doc_id": "106591648",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 16, 2026- Re-appointment of Ms. Tulsi Naidu (DIN: 03017471) as an Independent Director of the Company for a second term of 5 years w.e.f. July 1, 2026, to June 30, 2031, subject toapproval of the shareholders of the Company",
+    "doc_id": "106591652",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Press Release — a press release dated April 16, 2026, titled \"Wipro announces results for the Quarter and Year ended March 31, 2026\".",
+    "doc_id": "106591657",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Appointment — re-appointment of Ms. Tulsi Naidu (DIN: 03017471) as an Independent Director of the Company for a second term of 5 years w.e.f. July 1, 2026, to June 30, 2031, subject to approval of the shareholders of the Company",
+    "doc_id": "106591678",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Updates — 'Auditor's Report on financial statements for the quarter and year ended March 31, 2026 with UDIN'.",
+    "doc_id": "106591971",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Updates — Allotment of 3,41,897 equity shares under ADS Restricted Stock Unit Plan 2004 and 37,984 equity shares under the Restricted Stock Unit Plan 2007 on April 21, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106595847",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Updates — 'Grant of Restricted Stock Units'.",
+    "doc_id": "106598473",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Press Release — a press release dated April 24, 2026, titled \"Wipro Partners with Kongsberg Digital to Transform the Energy & Utilities Sector with Advanced AI-Powered Digital Twins\".",
+    "doc_id": "106599520",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Updates — Allotment of 38,24,940 equity shares under ADS Restricted Stock Unit Plan 2004, 1,59,198 equity shares under the Restricted Stock Unit Plan 2007 and 14,65,258 under Employee Stock Options, Performance Stock Unit and Restricted Stock Unit Scheme 2024 on May 5, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106610668",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Updates — 'Grant of Restricted Stock Units'.",
+    "doc_id": "106611570",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — Allotment of 14,89,948 equity shares under ADS Restricted Stock Unit Plan 2004, 5,02,241 equity shares under the Restricted Stock Unit Plan 2007 and 6,77,423 under Employee Stock Options, Performance Stock Unit and Restricted Stock Unit Scheme 2024 on May 13, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106620522",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Wipro Limited has informed the Exchange that pursuant to our letter dated April 6, 2026, informing that Wipro (through its subsidiaries) had signed a definitive agreement to acquire 100% shareholding in Mindsprint Pte. Ltd. and its subsidiaries, with the transaction expected to be completed by June 30, 2026.It is hereby informed that the transaction has been completed on May 15, 2026.",
+    "doc_id": "106624684",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — a press release dated May 15, 2026, titled \"Wipro Completes Acquisition of Olam Group s IT and Digital Services Business, Mindsprint\".",
+    "doc_id": "106624710",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Updates — 'Grant of Restricted Stock Units'.",
+    "doc_id": "106632064",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — Allotment of 25,50,116 equity shares under ADS Restricted Stock Unit Plan 2004, 13,36,012 equity shares under the Restricted Stock Unit Plan 2007 and 13,70,386 under Employee Stock Options, Performance Stock Unit and Restricted Stock Unit Scheme 2024 on May 22, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106636768",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Public Announcement - Buyback of Shares — public Announcement - Buyback of Shares",
+    "doc_id": "106639407",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"Wipro issues Public Announcement Regarding Buyback Offer\".",
+    "doc_id": "106639565",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Press Release — a press release dated May 28, 2026, titled \"Wipro Expands ServiceNow Partnership to Embed Agentic AI Workflows Across Core Enterprise Functions\".",
+    "doc_id": "106644915",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Acquisition — Wipro Limited has informed the Exchange to please refer the letter dated February 15, 2024, wherein it was informed that Wipro Limited and Wipro IT Services, LLC (step-down subsidiary) had acquired 60% stake in Aggne Global IT Services Private Limited and Aggne Global Inc., respectively and that the said transaction was completed on February 14, 2024.In continuation to the aforesaid letter, it is ",
+    "doc_id": "106651220",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 02, 2026.",
+    "doc_id": "106652734",
+    "opened": false
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Acquisition — Wipro Limited has informed the Exchange to please refer to the letter dated June 1, 2026 informing that Wipro IT Services, LLC (step-down subsidiary) would acquire an additional 20% stake in Aggne Global Inc. and that the transaction was expected to be completed by June 5, 2026.In continuation to the aforesaid letter, it is hereby informed that the said transaction has been completed on June 1, 20",
+    "doc_id": "106652855",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Press Release — a press release dated Jun 03, 2026, titled \"Wipro Annual Report 2026 on Form 20-F Available Online for ADS Holders\".",
+    "doc_id": "106653118",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Updates — 'Grant of Restricted Stock Units'.",
+    "doc_id": "106657786",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — Wipro Limited has informed the Further to our letter dated May 25, 2026, we are enclosing herewith copy of the Letter of Offer and Tender Form in relation to the Buyback. The Letter of Offer and Tender Form will also be available on the website of the Company at https://www.wipro.com/investors/buy-back/.",
+    "doc_id": "106658141",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Updates — Allotment of 3,25,166 equity shares under ADS Restricted Stock Unit Plan 2004, 86,666 equity shares under the Restricted Stock Unit Plan 2007 and 3,30,086 (including ADSs and RSUs) equity shares under Employee Stock Options, Performance Stock Unit and Restricted Stock Unit Scheme 2024 on June 9, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106659904",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Press Release — a press release dated Jun 16, 2026, titled \"Wipro Advances Enterprise AI Leadership with an Applied AI Center of Excellence for Claude Models, Powered by Anthropic\".",
+    "doc_id": "106664487",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Press Release — a press release dated Jun 18, 2026, titled \"METRO AG Achieves Major Milestone in Partnership with Wipro Towards AI-Led Transformation\".",
+    "doc_id": "106666820",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Acquisition — Wipro Limited has informed the Exchange to please refer to the letter dated February 15, 2024, wherein it was informed that Wipro Limited and Wipro IT Services, LLC (step-down subsidiary) had acquired 60% stake in Aggne Global IT Services Private Limited, and Aggne Global Inc., respectively and that the said transaction was completed on February 14, 2024.In continuation to the aforesaid letter, it",
+    "doc_id": "106666911",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Updates — Allotment of 73,450 equity shares under ADS Restricted Stock Unit Plan 2004, 2,71,068 equity shares under the Restricted Stock Unit Plan 2007 and 1,92,974 (including ADSs and RSUs) equity shares under Employee Stock Options, Performance Stock Unit and Restricted Stock Unit Scheme 2024 on June 19, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106667824",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Acquisition — Wipro Limited has informed the Exchange to please refer to the letter dated June 18, 2026 informing that Wipro Limited would acquire an additional 20% stake in Aggne Global IT Services Private Limited and that the transaction was expected to be completed by June 30, 2026.In continuation to the aforesaid letter, it is hereby informed that the said transaction has been completed on June 18, 2026. Th",
+    "doc_id": "106667998",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Press Release — a press release dated Jun 23, 2026, titled \"Wipro Partners with Palo Alto Networks to Deliver AI-Powered Cyber Defense\".",
+    "doc_id": "106670903",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Acquisition — Wipro Limited has informed the Exchange to please refer to our letter dated April 15, 2026 informing that Wipro Limited, through its subsidiaries, had signed a definitive agreement on April 14, 2026 to acquire select customer contracts of Alpha Net Consulting LLC and its subsidiaries and that the transaction was expected to be completed by June 30, 2026. In continuation to the aforesaid letter, it",
+    "doc_id": "106671362",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Updates — 'Grant of Restricted Stock Units'.",
+    "doc_id": "106673249",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Press Release — a press release dated Jun 26, 2026, titled \"Capco recognized by OpenAI for innovation and responsible AI leadership\".",
+    "doc_id": "106677048",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Post Buyback Public Announcement — post Buyback Public Announcement",
+    "doc_id": "106677712",
+    "opened": false
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Completion of extinguishment of 60,00,00,000 (Sixty Crore) Equity Shares of Wipro Limited (the Company ) pursuant to Buyback",
+    "doc_id": "106681813",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'Grant of Restricted Stock Units'.",
+    "doc_id": "106686050",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — Allotment of 18,176 equity shares under ADS Restricted Stock Unit Plan 2004, 2,14,376 equity shares under the Restricted Stock Unit Plan 2007 and 1,01,298 (including ADSs and RSUs) equity shares under Employee Stock Options, Performance Stock Unit and Restricted Stock Unit Scheme 2024 on July 7, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106689446",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Updates — Allotment of 40,896 equity shares under ADS Restricted Stock Unit Plan 2004, 1,69,299 equity shares under the Restricted Stock Unit Plan 2007 and 44,748 (including ADSs and RSUs) equity shares under Employee Stock Options, Performance Stock Unit and Restricted Stock Unit Scheme 2024 on July 15, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106699128",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Outcome of Board Meeting — Wipro Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106700151",
+    "opened": false
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Press Release — a press release dated July 16, 2026, titled \"Wipro announces results for the Quarter ended June 30, 2026\".",
+    "doc_id": "106700161",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'Auditor's Report on financial statements for the quarter ended June 30, 2026 withUDIN'.",
+    "doc_id": "106700663",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106705563",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106707035",
+    "opened": true
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Press Release — a press release dated July 27, 2026, titled \"Wipro partners with Databricks to Enable Enterprises to Modernize Data and Deploy AI at Scale\".",
+    "doc_id": "106711883",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — Allotment of 20,176 equity shares under ADS Restricted Stock Unit Plan 2004, 72,857 equity shares under the Restricted Stock Unit Plan 2007 and 25,250 (including ADSs and RSUs) equity shares under Employee Stock Options, Performance Stock Unit and Restricted Stock Unit Scheme 2024 on July 29, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106715541",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — 'Grant of Restricted Stock Units'.",
+    "doc_id": "106715760",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026, titled \"Wipro and Rubrik Launch Enterprise Resilience as a Service to Deliver Continuous Cyber Resilience\".",
+    "doc_id": "106726358",
+    "opened": true
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — Allotment of 40,504 equity shares under ADS Restricted Stock Unit Plan 2004, 78,396 equity shares under the Restricted Stock Unit Plan 2007 and 19,911 (including ADSs and RSUs) equity shares under Employee Stock Options, Performance Stock Unit and Restricted Stock Unit Scheme 2024 on August 5, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106726845",
+    "opened": true
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106731243",
+    "opened": true
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Updates — 'Grant of Restricted Stock Units'.",
+    "doc_id": "106739403",
+    "opened": true
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Updates — Allotment of 57,552 equity shares under the Restricted Stock Unit Plan 2007 and 84,163 (including ADSs and RSUs) equity shares under Employee Stock Options, Performance Stock Unit and Restricted Stock Unit Scheme 2024 on August 14, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106744306",
+    "opened": true
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — 'Grant of Restricted Stock Units'.",
+    "doc_id": "106754221",
+    "opened": true
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — Allotment of 1,09,581 equity shares under the Restricted Stock Unit Plan 2007 and 24,240 equity shares under Employee Stock Options, Performance Stock Unit and Restricted Stock Unit Scheme 2024 on August 27, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106758836",
+    "opened": true
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Press Release — a press release dated August 27, 2026, titled \"Wipro and Google Cloud Expand Partnership to Scale AI into Core Enterprise Operations\".",
+    "doc_id": "106758887",
+    "opened": true
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Press Release — a press release dated September 01, 2026, titled \"ABB Extends Engagement with Wipro to Deliver and Enhance Global Digital Workplace Services\".",
+    "doc_id": "106764240",
+    "opened": true
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106768923",
+    "opened": true
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Updates — Allotment of 1,14,031 equity shares under the Restricted Stock Unit Plan 2007 and 1,50,112 (including ADSs and RSUs) equity shares under Employee Stock Options, Performance Stock Unit and Restricted Stock Unit Scheme 2024 on September 9, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106776363",
+    "opened": true
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Press Release — a press release dated September 09, 2026, titled \"Wipro and CrowdStrike Launch CISO Command Center to Transform Enterprise Cybersecurity Operations\".",
+    "doc_id": "106776522",
+    "opened": true
+   },
+   {
+    "id": "F126",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Press Release — a press release dated September 17, 2026, titled \"Wipro Collaborates with Aramco and SAP to Launch Wipro STO360 Solution for Efficient Shutdown, Turnaround, and Outage Management\".",
+    "doc_id": "106783158",
+    "opened": true
+   },
+   {
+    "id": "F127",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Updates — 'Grant of Restricted Stock Units'.",
+    "doc_id": "106783266",
+    "opened": true
+   },
+   {
+    "id": "F128",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Updates — Allotment of 23,876 equity shares under ADS Restricted Stock Unit Plan 2004, 82,899 equity shares under the Restricted Stock Unit Plan 2007 and 2,03,594 (including ADSs and RSUs) equity shares under Employee Stock Options, Performance Stock Unit and Restricted Stock Unit Scheme 2024 on September 18, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106784616",
+    "opened": true
+   },
+   {
+    "id": "F129",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Acquisition — Wipro Limited has informed the Exchange to please refer to our earlier letters dated April 15, 2026, and June 23, 2026, respectively informing that Wipro Limited, through its subsidiaries, had signed a definitive agreement to acquire select customer contracts of Alpha Net Consulting LLC and its subsidiaries and that the transaction was expected to be completed by September 30, 2026.In continuation",
+    "doc_id": "106802368",
+    "opened": true
+   },
+   {
+    "id": "F130",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Wipro Limited has informed the Exchange to please refer to our earlier letters dated April 15, 2026, June 23, 2026, and September 30, 2026, respectively informing that Wipro Limited, through its subsidiaries, had signed a definitive agreement to acquire select customer contracts of Alpha Net Consulting LLC and its subsidiaries and that the transaction was expected to be completed by December 31, 2",
+    "doc_id": "106804869",
+    "opened": true
+   },
+   {
+    "id": "F131",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — Allotment of 90,686 equity shares under the Restricted Stock Unit Plan 2007 and 6,418 equity shares under Employee Stock Options, Performance Stock Unit and Restricted Stock Unit Scheme 2024, respectively, on October 1, 2026.",
+    "doc_id": "106805290",
+    "opened": true
+   },
+   {
+    "id": "F132",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Amalgamation/Merger — Wipro Limited has informed the Exchange that pursuant to Regulation 30 read with Para A of Part A of Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, it is informed that merger of Wipro VLSI Design Services, LLC (step-down subsidiary) into Wipro IT Services, LLC (step-down subsidiary) is completed and is effective from October 1, 2026 (Eastern Time). Th",
+    "doc_id": "106806255",
+    "opened": true
+   },
+   {
+    "id": "F133",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Updates — 'Grant of Restricted Stock Units'.",
+    "doc_id": "106808765",
+    "opened": true
+   },
+   {
+    "id": "F134",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Updates — 'Grant of Restricted Stock Units'.",
+    "doc_id": "106814554",
+    "opened": true
+   },
+   {
+    "id": "F135",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "General Updates — Company statement on the U.S. Permanent Labor Certification Program",
+    "doc_id": "106816026",
+    "opened": true
+   },
+   {
+    "id": "F136",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Updates — Allotment of 18,832 equity shares under ADS Restricted Stock Unit Plan 2004, 52,075 equity shares under the Restricted Stock Unit Plan 2007 and 17,373 equity shares under Employee Stock Options, Performance Stock Unit and Restricted Stock Unit Scheme 2024 on October 14, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106817679",
+    "opened": true
+   },
+   {
+    "id": "F137",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — Wipro Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106818649",
+    "opened": false
+   },
+   {
+    "id": "F138",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — a press release dated October 15, 2026, titled \"Wipro announces results for the Quarter ended September 30, 2026\".",
+    "doc_id": "106818656",
+    "opened": true
+   },
+   {
+    "id": "F139",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Updates — 'Auditor's Report on financial statements for the quarter and half year endedSeptember 30, 2026 with UDIN'.",
+    "doc_id": "106819262",
+    "opened": true
+   },
+   {
+    "id": "F140",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Acquisition — Wipro Limited has informed the Exchange that pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and para 202.05 read with para 202.06 of the NYSE Listed Company Manual, it is hereby informed that Wipro Limited through its step-down subsidiary - Wipro IT Services, LLC has signed a definitive agreement to acquire 20% shareholding in FLARRE.AI, I",
+    "doc_id": "106819545",
+    "opened": true
+   },
+   {
+    "id": "F141",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Updates — Allotment of 84,758 equity shares under ADS Restricted Stock Unit Plan 2004, 21,168 equity shares under the Restricted Stock Unit Plan 2007 and 1,20,070 equity shares under Employee Stock Options, Performance Stock Unit and Restricted Stock Unit Scheme 2024 on October 27, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106830234",
+    "opened": true
+   },
+   {
+    "id": "F142",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — Wipro Limited has informed the Exchange to please refer to our earlier letter dated October 16, 2026, informing that Wipro Limited through its step-down subsidiary - Wipro IT Services, LLC had signed a definitive agreement to acquire 20% shareholding in FLARRE.AI, Inc. and that the transaction was expected to be completed by October 31, 2026.In continuation to the aforesaid letter, it is hereby in",
+    "doc_id": "106834348",
+    "opened": true
+   },
+   {
+    "id": "F143",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Updates — 'Grant of ADS-RSUs'.",
+    "doc_id": "106835369",
+    "opened": true
+   },
+   {
+    "id": "F144",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106840141",
+    "opened": true
+   },
+   {
+    "id": "F145",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — Allotment of 72,728 equity shares under ADS Restricted Stock Unit Plan 2004, 11,298 equity shares under the Restricted Stock Unit Plan 2007 and 11,477 equity shares under Employee Stock Options, Performance Stock Unit and Restricted Stock Unit Scheme 2024 on November 4, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106845198",
+    "opened": true
+   },
+   {
+    "id": "F146",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Appointment — Appointment of Mr. Angan Guha as President and Chief Executive Officer for Americas 2 Strategic Market Unit of the company w.e.f. December 08, 2026.",
+    "doc_id": "106851464",
+    "opened": false
+   },
+   {
+    "id": "F147",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Wipro Appoints Angan Guha as President and Chief Executive Officer forAmericas 2 Strategic Market Unit\".",
+    "doc_id": "106851504",
+    "opened": true
+   },
+   {
+    "id": "F148",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — 'Grant of Restricted Stock Units'.",
+    "doc_id": "106859120",
+    "opened": true
+   },
+   {
+    "id": "F149",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Updates — 'Change in address of Registrar and Share Transfer Agent'.",
+    "doc_id": "106865016",
+    "opened": true
+   },
+   {
+    "id": "F150",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Updates — Allotment of 60,056 equity shares under ADS Restricted Stock Unit Plan 2004, 97,023 equity shares under the Restricted Stock Unit Plan 2007 and 26,155 equity shares under Employee Stock Options, Performance Stock Unit and Restricted Stock Unit Scheme 2024 on November 18, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106865259",
+    "opened": true
+   },
+   {
+    "id": "F151",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Press Release — a press release dated November 25, 2026, titled \"bp signs strategic partnership with Wipro to build best-in-class finance operations\".",
+    "doc_id": "106870436",
+    "opened": true
+   },
+   {
+    "id": "F152",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Updates — Allotment of 54,562 equity shares under ADS Restricted Stock Unit Plan 2004, 40,260 equity shares under the Restricted Stock Unit Plan 2007 and 27,229 (including ADSs and RSUs) equity shares under Employee Stock Options, Performance Stock Unit and Restricted Stock Unit Scheme 2024 on November 26, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106871853",
+    "opened": true
+   },
+   {
+    "id": "F153",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Updates — Allotment of 61,540 equity shares under ADS Restricted Stock Unit Plan 2004, 1,06,968 equity shares under the Restricted Stock Unit Plan 2007 and 33,379 (including ADSs and RSUs) equity shares under Employee Stock Options, Performance Stock Unit and Restricted Stock Unit Scheme 2024 on December 4, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106878870",
+    "opened": true
+   },
+   {
+    "id": "F154",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Updates — 'Grant of Restricted Stock Units'.",
+    "doc_id": "106879178",
+    "opened": true
+   },
+   {
+    "id": "F155",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106882615",
+    "opened": true
+   },
+   {
+    "id": "F156",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Press Release — a press release dated December 11, 2026, titled \"Wipro Expands Designit as a Global Marketing and Experience Business\".",
+    "doc_id": "106884916",
+    "opened": true
+   },
+   {
+    "id": "F157",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Updates — 'Grant of Restricted Stock Units'.",
+    "doc_id": "106885350",
+    "opened": true
+   },
+   {
+    "id": "F158",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "General Updates — Wipro Limited has informed the Exchange that Wipro Hungary Ltd. has been incorporated as a step-down subsidiary of Wipro Limited (the Company ) with effect from December 10, 2026. The Company received intimation to this effect on December 14, 2026.",
+    "doc_id": "106886455",
+    "opened": true
+   },
+   {
+    "id": "F159",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Press Release — a press release dated December 15, 2026, titled \"Wipro s AI Proof Research: AI Moves Beyond Pilots, Enterprise Transformation Remains Work in Progress\".",
+    "doc_id": "106887449",
+    "opened": true
+   },
+   {
+    "id": "F160",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "General Updates — Wipro Limited has informed the Exchange that Wipro CRM Services B.V., Netherlands, step-down subsidiary of Wipro Limited (Company), has been voluntarily de-registered as an entity with effect from December 15, 2026.",
+    "doc_id": "106887659",
+    "opened": true
+   },
+   {
+    "id": "F161",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Updates — Allotment of 19,122 equity shares under ADS Restricted Stock Unit Plan 2004, 2,44,376 equity shares under the Restricted Stock Unit Plan 2007 and 47,376 (including ADSs and RSUs) equity shares under Employee Stock Options, Performance Stock Unit and Restricted Stock Unit Scheme 2024 on December 15, 2026, pursuant to exercise of ESOPs.",
+    "doc_id": "106887692",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Wipro sells IT services and consulting to large enterprises worldwide, with IT services revenue of $2.61 billion in the September 2026 quarter. It reports five sectors (BFSI, Consumer, Energy/Manufacturing/Resources, Technology & Communications, Health) and four market units (Americas 1, Americas 2, Europe, APMEA); the documents do not give each one's share of sales. Capco is its BFSI consulting arm. Underlying growth is weak: IT services revenue was flat sequentially and up 0.6% year-on-year in constant currency, the IT services margin was 16.5% against a stated band of 17% to 17.5%, and the December quarter is guided at -1.5% to +0.5%.",
+  "new": [
+   {
+    "name": "AI-Native Business & Platforms Unit",
+    "kind": "business_line",
+    "what": "A separate unit, with its own chief executive and operating model, that builds AI-native industry platforms and small language models (SLMs) and sells them as platform plus service instead of services alone. It has over 2,000 engineers and has built SLMs for wealth management, insurance, healthcare, aviation and asset-intensive industries. Named deployments include a US retail bank, a Middle East petrochemical company and a US healthcare payer. It matters because it is Wipro's attempt at outcome-based revenue that does not grow in line with headcount.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Announced 1 April 2026 (press release); described on the October 2026 call as launched in April.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue, bookings or investment figure is disclosed for the unit; the only number is over 2,000 engineers.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only a headcount (over 2,000 engineers) and three named deployments. There is no revenue, order value or target to set against sales of ₹97,024 crore.",
+    "earnings_effect": "Investment phase and currently a drag: management attributes part of the margin shortfall to this unit and says it will keep investing. It expects better margins on net-new AI work, but gives no figure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In April, if you recollect, we launched our AI native unit to help clients transition from traditional delivery models to AI native enterprises."
+     },
+     {
+      "doc": "T1",
+      "quote": "With over 2,000 engineers, including FDEs, forward deployed engineers, we are seeing growing success in outcome-based deals and driving nonlinear growth."
+     },
+     {
+      "doc": "T2",
+      "quote": "In fact, some of the margin dilution that you talk -- the question that was asked, we are investing in this."
+     }
+    ],
+    "watch": "No revenue is disclosed, so the claims of traction and nonlinear growth cannot be checked, while the cost is already visible in margins below the target band."
+   },
+   {
+    "name": "Olam Group deal and Mindsprint acquisition (food and agriculture)",
+    "kind": "acquisition",
+    "what": "Wipro won a multi-year transformation deal with Olam Group, a Singapore food and agri-business, and as part of it acquired Olam's IT and digital services business, Mindsprint. The acquisition closed on 15 May 2026 and has been fully in revenue since the September quarter. Management says it brings capabilities in the food and agriculture sector, supply chain and the farm-to-fork process, and is opening opportunities with other clients in that sector.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Definitive agreement signed 5 April 2026; acquisition completed 15 May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 8500,
+     "capex_cr": null,
+     "target": "expected to exceed $1 billion in contract value with a committed spend of $800 million",
+     "market": null
+    },
+    "numbers_note": "Contract value of over US$1 billion converted at ₹85 per US$ (about ₹8,500 crore); the committed US$800 million is about ₹6,800 crore. The contract term in years and Mindsprint's revenue are not stated in the text provided.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The committed ₹6,800 crore is about 7% of one year's sales (₹97,024 crore) in total. Spread over any term of four years or more it is under 2% of sales a year. The term is not stated, so this band is an inference.",
+    "earnings_effect": "Dilutive at first: management says these strategic investments create near-term margin headwinds, and that acquisitions moving into execution contributed to the 120 basis point margin drop in the June quarter.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "A strong example is the strategic deal we announced recently with the Olam Group, expected to exceed $1 billion in contract value with a committed spend of $800 million."
+     },
+     {
+      "doc": "T1",
+      "quote": "Mindsprint has strengthened our position in food and agriculture, opening new market opportunities."
+     },
+     {
+      "doc": "T1",
+      "quote": "We will continue to make these investments even when they create near-term margin headwinds."
+     }
+    ],
+    "watch": "The revenue is largely one captive customer's committed spend; wins from other food and agriculture clients are described but not quantified."
+   },
+   {
+    "name": "HARMAN Digital Transformation Solutions (DTS) acquisition",
+    "kind": "acquisition",
+    "what": "Wipro bought HARMAN's DTS business (Harman Connected Services and subsidiaries), which adds engineering, design-to-manufacture and connected-services capabilities. It closed on 1 December 2025 and has been fully consolidated since the March 2026 quarter. Management says it is helping win new clients and deepen existing ones in engineering.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Agreement signed August 2025; completed 1 December 2025.",
+    "numbers": {
+     "revenue_cr": 1900,
+     "revenue_period": "Calendar 2024 turnover of Harman Connected Services, Inc. only (one of the acquired entities)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "US$223.5 million turnover of Harman Connected Services, Inc. (F010) converted at ₹85 per US$. This is one legal entity, not necessarily the whole acquired business; the purchase price is not in the documents provided.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "One month of HARMAN DTS added 0.8% to quarterly revenue in the December 2025 quarter, which implies roughly 2.4% of IT services revenue for a full quarter. The entity turnover of about ₹1,900 crore is also about 2% of sales of ₹97,024 crore.",
+    "earnings_effect": "Margin-dilutive: management said the acquisition is putting pressure on margins and flagged incremental dilution when it was consolidated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Our constant currency revenue growth numbers included 0.8% as contribution from the HARMAN DTS acquisition that was closed in Quarter 3, '26."
+     },
+     {
+      "doc": "T1",
+      "quote": "HARMAN DTS has boosted our engineering capabilities, helping us win new logos and deepening existing client engagements."
+     },
+     {
+      "doc": "T3",
+      "quote": "We've acquired the DTS HARMAN connected services fees, which is also putting pressure on margins."
+     }
+    ],
+    "watch": "Its growth since acquisition is not disclosed, and it lowers margins while the company is already below its target band."
+   },
+   {
+    "name": "New AI services: AI data centers, AI foundry, physical AI, AI devices, frontier-model operations",
+    "kind": "business_line",
+    "what": "Wipro is investing in services that management says did not exist a few quarters ago: designing and running AI data centers (an AI-DC solution was launched in March 2026), AI foundry services, physical AI and robotics, AI devices, design-to-manufacturing, sovereign AI, and training and evaluating AI models for technology companies. Early wins include running a global technology company's frontier AI models and a robotics strategy for an energy company. Management calls this group 'Reimagine AI' and expects it to carry better pricing than traditional work.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Wins described from the March 2026 quarter; AI-DC solution launched 20 March 2026; the five growth themes were named on the October 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue or deal value is given for any of these services.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents describe traction and individual wins but give no revenue, bookings or target for these services.",
+    "earnings_effect": "Management expects net-new AI work to earn premium pricing and be accretive to margins, unlike large traditional deals; for now the area is absorbing accelerated investment.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Based on growing traction in AI, we also accelerated investments in AI services and solutions across five emerging AI growth themes: AI data centers, AI foundry services, physical AI, AI devices, and design-to-manufacturing."
+     },
+     {
+      "doc": "T1",
+      "quote": "these are the services that were not existent a few quarters back, but they are really picking up, because AI is also evolving."
+     },
+     {
+      "doc": "T2",
+      "quote": "The Reimagine AI that Srini spoke about, the parts which are newer, where you are going to be seeing newer spends on account of AI, there we are very confident we will drive a premium in rate realization."
+     }
+    ],
+    "watch": "Overall revenue is flat, so these services are not yet large enough to offset the squeeze on traditional work, and their size is undisclosed."
+   },
+   {
+    "name": "Wipro Intelligence platforms (WINGS, WeGA and industry platforms)",
+    "kind": "product",
+    "what": "Wipro Intelligence is a set of AI platforms: WINGS for running applications, infrastructure and business processes, WeGA for software development, and industry platforms such as Payer AI, NetOxygen and AutoCortex. Several large deals in the last year were won using WINGS and WeGA. It is mainly a new way of delivering existing services at higher productivity.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Introduced in the quarter before the January 2026 call (the September 2025 quarter).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue is attributed to the platforms.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The platforms are used inside services deals, and the documents give no separate revenue or target for them.",
+    "earnings_effect": "Mixed: the platforms are meant to cut delivery cost on fixed-price work, but management says large deals have forward productivity baked into their pricing and that the platforms need continued investment.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Last quarter, I introduced Wipro Intelligence. It is a unified approach to delivering AI-powered transformation across industries."
+     },
+     {
+      "doc": "T2",
+      "quote": "And in the future, the consumption will be platform plus service, not just pure play service."
+     }
+    ],
+    "watch": "Productivity gains may largely be passed to clients through lower prices, shrinking revenue from existing work."
+   },
+   {
+    "name": "Mid-market clients",
+    "kind": "customer_class",
+    "what": "Management said for the first time on the October 2026 call that it sees strong deal wins and pipeline among mid-market companies, beyond its usual large enterprises. The one example given is a global mid-market consumer products company for which Wipro will set up an AI capability center in India.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First called out on the October 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "One example deal and a qualitative statement on pipeline; no figures are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Beyond large enterprises, we also see strong traction in deal wins and pipeline in the mid-market segment."
+     }
+    ],
+    "watch": "This rests on one remark and one example, with no numbers."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-04-06",
+    "what": "Multi-year strategic transformation deal that included taking over Olam's IT and digital services business, Mindsprint. Value is over US$1 billion (about ₹8,500 crore at ₹85 per US$), of which US$800 million is committed.",
+    "customer": "Olam Group",
+    "value_cr": 8500,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "A strong example is the strategic deal we announced recently with the Olam Group, expected to exceed $1 billion in contract value with a committed spend of $800 million."
+   },
+   {
+    "date": "2026-11-25",
+    "what": "Strategic partnership to build finance operations for bp; value not stated.",
+    "customer": "bp",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F151",
+    "quote": "bp signs strategic partnership with Wipro to build best-in-class finance operations"
+   },
+   {
+    "date": null,
+    "what": "Running and improving a technology company's frontier AI models, from training and governance to evaluation (March 2026 quarter); value not stated.",
+    "customer": "A leading global technology company (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "In my first example, a leading global technology company has engaged Wipro to help run and improve its frontier AI models."
+   },
+   {
+    "date": null,
+    "what": "Engineering services across product development and manufacturing for a semiconductor company (March 2026 quarter); value not stated.",
+    "customer": "A leading global semiconductor company (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "In my second example, we have been selected by a leading global semiconductor company to provide engineering services that accelerate product development and manufacturing across its complex hardware platforms at locations distributed globally."
+   },
+   {
+    "date": null,
+    "what": "Consulting-led transformation deal built on an AI-enabled operating model (September 2026 quarter); value not stated.",
+    "customer": "A global financial institution (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "A global financial institution engaged Wipro to accelerate its transformation through an AI-enabled operating model."
+   },
+   {
+    "date": null,
+    "what": "Modernising and managing digital operations across a global network of animal hospitals and clinics (June 2026 quarter); value not stated.",
+    "customer": "A leading global animal healthcare provider (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "A leading global animal healthcare provider selected us to modernize and manage digital operations across their global network of hospitals and clinics."
+   },
+   {
+    "date": "2026-03-11",
+    "what": "Deal to transform TruStage's retirement services business; value not stated.",
+    "customer": "TruStage",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F043",
+    "quote": "Wipro Enters into a Deal with TruStage® to Transform its Retirement Services Business"
+   },
+   {
+    "date": "2025-11-27",
+    "what": "AI-enabled end-to-end IT modernisation for telecom operator Odido; value not stated.",
+    "customer": "Odido",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F006",
+    "quote": "Wipro to Power Odido s Digital Future through AI-enabled End-to-End IT Modernization"
+   },
+   {
+    "date": "2026-09-01",
+    "what": "Extension of global digital workplace services engagement; value not stated.",
+    "customer": "ABB",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F122",
+    "quote": "ABB Extends Engagement with Wipro to Deliver and Enhance Global Digital Workplace Services"
+   },
+   {
+    "date": null,
+    "what": "Setting up an AI capability center in India for a mid-market client (September 2026 quarter); value not stated.",
+    "customer": "A global mid-market consumer products company (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "As an example, a global mid-market consumer products company selected us to accelerate their technology transformation by establishing an AI capability center in India."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-01",
+    "kind": "acquisition",
+    "with": "Harman International Industries (Harman Connected Services Inc. and subsidiaries, 'DTS')",
+    "what": "Acquisition of 100% of HARMAN's Digital Transformation Solutions business.",
+    "opens": "Engineering, design-to-manufacture and connected-services capabilities, plus new regions and industries.",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "It is hereby informed that the transaction has been completed on December 1, 2025."
+   },
+   {
+    "date": "2026-05-15",
+    "kind": "acquisition",
+    "with": "Olam Group (Mindsprint Pte. Ltd. and subsidiaries)",
+    "what": "Acquisition of 100% of Mindsprint, Olam's IT and digital services business, as part of the Olam deal.",
+    "opens": "A position in the food and agriculture sector and its supply chain.",
+    "value_cr": null,
+    "doc": "F078",
+    "quote": "It is hereby informed that the transaction has been completed on May 15, 2026."
+   },
+   {
+    "date": "2026-10-01",
+    "kind": "acquisition",
+    "with": "Alpha Net Consulting LLC and subsidiaries",
+    "what": "Acquisition of select customer contracts; management calls it a tuck-in within a large client that is consolidating vendors, and not very material.",
+    "opens": "A larger share of work at an existing large client; nothing new.",
+    "value_cr": null,
+    "doc": "F130",
+    "quote": "In continuation to the aforesaid letters, it is hereby informed that the said transaction has been completed on October 1, 2026."
+   },
+   {
+    "date": "2026-10-16",
+    "kind": "acquisition",
+    "with": "FLARRE.AI, Inc.",
+    "what": "Purchase of a 20% shareholding, completed 28 October 2026.",
+    "opens": "AI capabilities for the global insurance sector.",
+    "value_cr": null,
+    "doc": "F140",
+    "quote": "Services, LLC has signed a definitive agreement to acquire 20% shareholding in FLARRE.AI, Inc. on October 15, 2026."
+   },
+   {
+    "date": "2026-06-16",
+    "kind": "technology_tie_up",
+    "with": "Anthropic",
+    "what": "Applied AI Center of Excellence for Claude models.",
+    "opens": "Helping clients adopt frontier AI models with enterprise controls and governance.",
+    "value_cr": null,
+    "doc": "F092",
+    "quote": "Wipro Advances Enterprise AI Leadership with an Applied AI Center of Excellence for Claude Models, Powered by Anthropic"
+   },
+   {
+    "date": "2025-12-12",
+    "kind": "partnership",
+    "with": "Microsoft",
+    "what": "Partnership to help enterprises adopt AI.",
+    "opens": "Joint AI offerings for enterprise clients; no figures stated.",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "Accelerating the AI-Powered Future: Wipro & Microsoft to Empower Enterprises to Transform as Frontier Firms"
+   },
+   {
+    "date": "2026-08-27",
+    "kind": "partnership",
+    "with": "Google Cloud",
+    "what": "Expanded partnership (also expanded in December 2025) to put AI into core enterprise operations.",
+    "opens": "Joint AI deployment work with Google Cloud; no figures stated.",
+    "value_cr": null,
+    "doc": "F121",
+    "quote": "Wipro and Google Cloud Expand Partnership to Scale AI into Core Enterprise Operations"
+   },
+   {
+    "date": "2026-04-24",
+    "kind": "partnership",
+    "with": "Kongsberg Digital",
+    "what": "Partnership on AI-powered digital twins for energy and utilities clients.",
+    "opens": "Digital-twin offerings for the energy and utilities sector.",
+    "value_cr": null,
+    "doc": "F074",
+    "quote": "Wipro Partners with Kongsberg Digital to Transform the Energy & Utilities Sector with Advanced AI-Powered Digital Twins"
+   },
+   {
+    "date": "2026-09-17",
+    "kind": "partnership",
+    "with": "Aramco and SAP",
+    "what": "Collaboration to launch the Wipro STO360 solution for shutdown, turnaround and outage management.",
+    "opens": "A packaged solution for asset-intensive energy clients.",
+    "value_cr": null,
+    "doc": "F126",
+    "quote": "Wipro Collaborates with Aramco and SAP to Launch Wipro STO360 Solution for Efficient Shutdown, Turnaround, and Outage Management"
+   },
+   {
+    "date": "2026-01-28",
+    "kind": "partnership",
+    "with": "Factory",
+    "what": "Partnership on agent-native software development for enterprises.",
+    "opens": "AI-agent-based software development tooling for clients.",
+    "value_cr": null,
+    "doc": "F030",
+    "quote": "Wipro and Factory Partner to Accelerate Agent-Native Software Development For Enterprises Globally"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "AI is compressing client budgets for traditional IT, BPO and support work, and productivity gains are being priced into large deals. The CFO said contracts have largely been refreshed and expects an inflection in a few quarters.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "So what that means is from a client perspective, the traditional IT, the traditional BPO that we do and the support aspects of it, those budgets are getting compressed."
+   },
+   {
+    "condition": "Clients are redirecting savings into AI adoption, data, AI data centers, sovereign AI and physical AI, creating new categories of spending.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "AI will expand new growth avenues and accelerate demand for higher-value transformation."
+   },
+   {
+    "condition": "US healthcare policy changes are cutting payer budgets and enrolment-related work; Wipro's Health sector fell 6.5% year-on-year in the September 2026 quarter.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "However, healthcare in US continues to be affected by policy changes."
+   },
+   {
+    "condition": "Client demand is dominated by cost optimisation and vendor consolidation, which produces large deals but in an intensely competitive market with lower starting margins.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So if you look at large traditional deals, cost optimization, vendor consolidation, there will be margin pressures"
+   },
+   {
+    "condition": "The US Department of Labor suspended new PERM (permanent residency) applications for certain companies; Wipro says it expects no material impact because over 80% of its US workforce is locally hired.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F135",
+    "quote": "The recent announcement by the U.S. Department of Labor regarding the suspension of new PERM applications for certain companies, relates to a specific permanent residency pathway"
+   }
+  ],
+  "summary": "The new things at Wipro are an AI-native platforms unit launched in April 2026, a group of new AI services (AI data centers, physical AI, frontier-model operations), and two acquisitions: HARMAN DTS in engineering and Mindsprint, which came with a US$1 billion-plus Olam deal in food and agriculture. Only the acquisitions can be sized: HARMAN DTS runs at roughly 2% to 2.5% of sales, and Olam's committed US$800 million is about 7% of one year's sales spread over an unstated number of years. No revenue is disclosed for the AI unit or the new AI services, so their potential against sales of ₹97,024 crore is unclear. Underlying revenue is flat in constant currency (up 0.6% year-on-year), so the 9.1% rupee growth in the latest quarter is not organic volume growth; the calls point to acquisitions and rupee depreciation. For earnings, all of this is currently a cost: the IT services margin was 16.5% against a 17% to 17.5% band, and management will not give a date for returning to it. Reported net income also fell 5% sequentially after the ₹15,000 crore buyback reduced other income, though earnings per share rose 0.9%. Still unproven are whether the new AI work can outgrow the AI-driven squeeze on traditional services, and whether deals delayed from the September quarter close and lift the March quarter as management expects.",
+  "nothing_new_because": null
+ }
+}

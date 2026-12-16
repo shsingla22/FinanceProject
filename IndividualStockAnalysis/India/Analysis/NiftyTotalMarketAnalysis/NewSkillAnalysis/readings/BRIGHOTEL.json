@@ -1,0 +1,586 @@
+{
+ "symbol": "BRIGHOTEL",
+ "stamp": "a398a0c232ae887a43e4900f84a956a7",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:55:06",
+ "usage": {
+  "input": 95577,
+  "output": 13948,
+  "seconds": 123
+ },
+ "cost_usd": 1.322536,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 540.0,
+   "sales_prev_ttm_cr": 508.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 138.0,
+   "sales_growth_latest_quarter": 0.09523809523809534,
+   "opm_pct": 35.0,
+   "industry": "Hotels & Resorts",
+   "broad_industry": "Leisure Services",
+   "market_value_rank": 1158
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106839628",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106737660",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106735426",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106609201",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106517955",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-26",
+    "title": "Investor presentation",
+    "doc_id": "106828720",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-05",
+    "title": "Investor presentation",
+    "doc_id": "106726847",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-13",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106467873",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106469623",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Appointment — Appointment of Ms ASR & Co. as Secretarial Auditors of the Company as Other of the company w.e.f. April 01, 2025.",
+    "doc_id": "106469631",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 16, 2025.",
+    "doc_id": "106469634",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Brigade Hotel Ventures Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509998",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Brigade Hotel Ventures Ltd. Revenue Grows 14% in Q3FY26: PAT Surges 126%\".",
+    "doc_id": "106510008",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Change in Management — appointment of M/s. Deloitte Touche Tohmatsu India LLP as the Internal Auditors of the Company for the Financial Year 2026-27.",
+    "doc_id": "106510095",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Change in Management — appointment of M/s. ASR & Co. as Secretarial Auditors of the Company for a period of five years",
+    "doc_id": "106510102",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"BHVL Sign MoU with Tamil Nadu Government to invest &#8377;1100 Crore in Chennai, to add 500+ Keys across three new hotels in Chennai\".",
+    "doc_id": "106516643",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'entering into Registrar and Transfer Agent Agreement with M/s Kfin Technologies Limited'.",
+    "doc_id": "106577528",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Press Release — a press release dated April 06, 2026, titled \"Brigade Group and Hyatt Announce Plans for Grand Hyatt Chennai ECR and Hyatt House Bengaluru Devanahalli \".",
+    "doc_id": "106580850",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — Brigade Hotel Ventures Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106603038",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Press Release — a press release dated April 28, 2026, titled \"Brigade Hotel Ventures Ltd. Total Revenue Grows 8% in Q4 FY26: Profit After Tax (PAT) Surges 92%\".",
+    "doc_id": "106603078",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Cessation — Cessation of Manoj Agarwal as Senior Management Personnel of the company w.e.f. July 16, 2026.",
+    "doc_id": "106603110",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Press Release — a press release dated May 08, 2026, titled Brigade Hotel Ventures Limited and Marriott International Open Courtyard by Marriott Kochi Infopark.",
+    "doc_id": "106614542",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Press Release — a press release dated May 09, 2026, titled \"Brigade Hotel Venture Limited's (BHVL) Grand Mercure Celebrates 10 years of Operations in Mysuru\".",
+    "doc_id": "106615832",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — Letter to Shareholders pursuant to Regulation 36(1) (b) of SEBI (LODR) Regulations 2015 providing weblink of Annual Report FY 2025-26",
+    "doc_id": "106697773",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Brigade Hotel Ventures Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106726779",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026, titled \"Brigade Hotel Ventures Ltd. Q1 FY27 Profit After Tax (PAT) Surges 140% YoY\".",
+    "doc_id": "106726814",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Change in Management — appointment of Mr. Vinay Gupta as Chief Executive Officer and Key Managerial Personnel of the Company",
+    "doc_id": "106726869",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Updates — 'Transcript of the Tenth Annual General Meeting'.",
+    "doc_id": "106735426",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Press Release — a press release dated August 24, 2026, titled \"Brigade Hotel Ventures Limited appoints Vinay Gupta as CEO\".",
+    "doc_id": "106754253",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Brigade Hotel Ventures Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106828694",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"Brigade Hotel Ventures Ltd. Total Revenue Grows 10% in Q2FY27: Profit After Tax (PAT) more than double\".",
+    "doc_id": "106828705",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Brigade Hotel Ventures owns and develops chain-branded hotels, mainly in South India, and is a subsidiary of the property developer Brigade Enterprises. It has nine operating hotels with about 1,600 keys in Bengaluru, Chennai, Kochi, Mysuru and GIFT City (Ahmedabad), run under Marriott, Accor and IHG brands. In Q2 FY27 total income was ₹142 crore, of which rooms were ₹87 crore and food and beverage ₹46 crore (management puts F&B at about 32% of the top line). The portfolio ran at 75% occupancy with an average room rate of ₹7,876, and has no luxury hotel today.",
+  "new": [
+   {
+    "name": "Luxury hotel pipeline (Grand Hyatt Chennai, InterContinental Hyderabad, Ritz-Carlton Vaikom, JW Marriott Chennai)",
+    "kind": "business_line",
+    "what": "The company has no luxury hotel today and is building four: Grand Hyatt Chennai ECR (211 keys), InterContinental Hyderabad (300 keys), The Ritz-Carlton Vaikom Island (70 keys) and JW Marriott Chennai OMR (250 keys). The first three are slated for FY29, and the JW Marriott is still in planning and approvals. They take the company into the luxury and leisure segment and into Hyderabad, where it has no hotel. Hyderabad construction has started, but Grand Hyatt has slipped from FY28 to FY29 on a coastal-zone approval.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Preparatory spend began in FY24-FY25; first luxury openings are slated for FY29.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Luxury and upper upscale mix to rise from 14% of keys today to 31% by FY29 and 38% by FY31; portfolio ARR to exceed ₹10,000 by FY29 and ₹14,000 by FY31.",
+     "market": null
+    },
+    "numbers_note": "The documents give capex only for the whole nine-hotel pipeline: about ₹3,600 crore, of which ₹484 crore was invested by September 2026. No revenue figure is given for the luxury hotels.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The presentation says the three FY29 luxury hotels (581 keys) will be about 22% of total keys at expected room rates of ₹30,000–40,000, against a portfolio rate of ₹7,876 today. At rates four to five times the current average, their share of sales should exceed their share of keys, but they would still be ramping up three years out.",
+    "earnings_effect": "Management expects higher rates to lift margins, but this is an investment phase. About 60% of the capex is to be debt-funded, and net debt to EBITDA is guided to peak at 3.5 to 4 times in FY28-FY29, from net cash of ₹29 crore now.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have a clear growth runway with 1,700 keys under development, set to expand our portfolio to 3,300 keys by FY31, anchored by brands like Grand Hyatt, InterContinental and JW Marriott and the Ritz-Carlton across markets of Chennai, Hyderabad, Kochi and Bangalore."
+     },
+     {
+      "doc": "T4",
+      "quote": "Our operating portfolio ARR stands at approx. INR 7,500, and as we commission more luxury properties through FY '29 and beyond, we project this to exceed INR10,000 for an average ADR by FY '29 and surpass INR14,000 by FY31, nearly double of what it is today."
+     },
+     {
+      "doc": "T2",
+      "quote": "We had mentioned that there would be a slight delay in the Grand Hyatt which we had originally slated for FY28 but there is going to be a slight delay in the Grand Hyatt because we’re waiting a few approvals there."
+     }
+    ],
+    "watch": "None of the luxury hotels is open, one has already slipped a year on approvals, land documentation for JW Marriott is still being finalised, and the company has never run a luxury hotel at ₹30,000–40,000 rates."
+   },
+   {
+    "name": "Two Fairfield by Marriott hotels in Bengaluru (airport and Brigade Valencia)",
+    "kind": "capacity",
+    "what": "Two upper-midscale hotels are under construction in Bengaluru: 224 keys at the international airport and 151 keys at Brigade Valencia near Electronic City. Together they add 375 keys to a 1,602-key portfolio, in the company's strongest market. Management says they will open towards the end of FY28.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Construction was under way by January 2026; opening is planned for late FY28.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Both hotels to open in FY28, back-ended towards the end of the year.",
+     "market": null
+    },
+    "numbers_note": "No separate capex or revenue figure is given for these two hotels. Company-wide capex is guided at about ₹400 crore in H2 FY27 and ₹700 crore in FY28.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The two hotels add 375 keys, about 23% more than the 1,602 operating keys, and about 14% of the roughly 2,600 keys the company would have once the FY29 hotels open. The documents give no revenue figure, so this band rests on key count alone.",
+    "earnings_effect": "Not stated for these hotels. They will be in ramp-up in their first year, and the company's own example of a new hotel (ibis Styles Mysuru) ran at about 40% occupancy in its first half-year.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For next year, we allocated the two Fairfields, which is Fairfield by Marriott in BIAL and Fairfield by Marriott in Brigade Valencia."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, it's towards the end, yes, yes, it's back-ended."
+     }
+    ],
+    "watch": "Openings are back-ended to late FY28, so any slippage pushes their contribution into FY29, and H1 FY27 capex ran well behind plan (₹84 crore against about ₹450 crore budgeted for the year)."
+   },
+   {
+    "name": "Courtyard by Marriott Chennai World Trade Centre (45 keys)",
+    "kind": "capacity",
+    "what": "This is a small 45-key upscale hotel inside the World Trade Centre campus in Chennai, the first of the nine pipeline hotels to open. Management expects a starting room rate of at least ₹9,000 and stabilised occupancy of about 80%, helped by captive demand from office tenants. The opening has moved from October/Q3 FY27 (said in August) to the end of Q3 or early Q4 FY27 (said in October).",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Opening expected at the end of Q3 or early Q4 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 50,
+     "target": "Starting ADR of at least ₹9,000 and stabilised occupancy of about 80%.",
+     "market": null
+    },
+    "numbers_note": "Capex is management's figure of about ₹50 crore for the 45-key hotel (January 2026 call).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "45 keys at ₹9,000 and 80% occupancy give about ₹11.8 crore of room revenue a year, about 2.2% of trailing sales of ₹540 crore, before any food and beverage income. This uses management's stated rate and occupancy targets.",
+    "earnings_effect": "Not stated; management says it will be in a ramp-up stage in FY27 and is too small to change guidance.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Courtyard by Marriott Chennai at World Trade Center, a 45-key hotel in one of Chennai's key business districts is well on track to open in H2 of FY27."
+     },
+     {
+      "doc": "T2",
+      "quote": "We do expect a minimum of a INR9,000 as a starting ADR and then we expect that to grow in the coming months."
+     },
+     {
+      "doc": "T1",
+      "quote": "Even the Courtyard by Marriott, which we are adding, it will come into the market in the end of Q3 or early Q4, and it's only 45 keys, and it will be in a ramp-up stage."
+     }
+    ],
+    "watch": "The hotel is not yet open and is too small to matter much to group sales even if it hits its targets."
+   },
+   {
+    "name": "Rebranding of the Kochi hotel from Four Points by Sheraton to Courtyard by Marriott",
+    "kind": "product",
+    "what": "The 218-key Kochi Infopark hotel was upgraded and reopened under the Courtyard by Marriott brand in May 2026 to earn higher room rates. Rates rose 17% in Q2 FY27, but occupancy fell from the mid-80s to about 40% and had recovered only to 66% by Q2. Management expects it to return to the 80s in the next two quarters.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "May 2026 (Q1 FY27)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 17,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Occupancy to return to the 80s in the next two quarters; at least 10% ADR growth this year.",
+     "market": null
+    },
+    "numbers_note": "The 17% is growth in the hotel's room rate in Q2 FY27, not revenue growth. The hotel's revenue and the cost of the upgrade are not disclosed.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "218 keys at the Q1 FY27 rate of ₹4,650 and a mid-80s occupancy give roughly ₹31 crore of room revenue a year, about 6% of trailing sales of ₹540 crore. This is an existing hotel, so the truly incremental part is only the rate uplift, which is far smaller.",
+    "earnings_effect": "Management expects better rates and profitability over time; for now the occupancy drop has dragged portfolio occupancy and RevPAR growth.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Courtyard by Marriott Kochi Infopark completed its first full quarter after rebranding with ARR growing by 17%."
+     },
+     {
+      "doc": "T1",
+      "quote": "And in the first half of the year, because of the rebranding, it fell to 40%. And then in the second quarter, it's gone up to 66%."
+     }
+    ],
+    "watch": "Higher rates displaced low-paying accounts and airline crew business, and occupancy has not yet returned to its earlier mid-80s level."
+   },
+   {
+    "name": "Planned acquisition of an operating hotel in a market where the company is not present",
+    "kind": "acquisition",
+    "what": "The company set aside ₹90 crore of IPO proceeds for an acquisition not yet identified and says it is a top priority. It is looking at business or leisure markets where it does not already operate, possibly outside South India. No target has been finalised; in August management hoped to close in FY27, and in October it said the deal may roll over by a quarter or two.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Funds earmarked at the July 2025 IPO; still unidentified as of October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 90,
+     "target": "Finalise an acquisition as a top priority in the next two to three quarters.",
+     "market": null
+    },
+    "numbers_note": "₹90 crore is the IPO amount earmarked for the acquisition (presentation); the actual deal size is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No target, size or revenue is given; only the ₹90 crore earmarked from IPO proceeds is stated.",
+    "earnings_effect": "Not stated; management notes that buying costs more per key than building and that well-priced assets are hard to find.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are still actively looking. Yet to finalize on this unidentified opportunity, but hopefully we can do that."
+     },
+     {
+      "doc": "T1",
+      "quote": "Of course, because we are doing a lot of development in the markets where we already operate, we are looking to buy something or look at an opportunity in markets where we don't already exist."
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect to deploy a further INR400 to INR450 crores in H2 FY27, including capital earmarked for unidentified acquisition."
+     }
+    ],
+    "watch": "No deal exists yet and the timeline has already slipped once."
+   },
+   {
+    "name": "Parent-built hotels that may later move to the company (two Hyatt Regency hotels and one with Bain Capital)",
+    "kind": "capacity",
+    "what": "The parent, Brigade Enterprises, is building hotels inside its mixed-use townships in separate entities: a roughly 350-room and a 250-key Hyatt Regency in Bengaluru, and a 250-key hotel in a venture with Bain Capital. Management says the intention is to bring these under the company once its current pipeline is built and it has spare cash flow. Construction of the two Hyatt Regency hotels has not started, and no transfer terms or dates are given.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Announced 26 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Construction of the two Hyatt Regency hotels to start within the next two to three quarters.",
+     "market": null
+    },
+    "numbers_note": "These hotels are not owned by the company and are not in its 1,700-key pipeline or ₹3,600 crore capex.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The hotels are being built by the parent with no date, price or commitment for transfer, so nothing in the documents sizes a contribution within three years.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, the strategy is that we will be building a lot of mixed-use townships under Brigade Enterprises. It will have hotels, but at a future date, these hotels will come under BHVL."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are looking to start construction for these two hotels within the next two to three quarters."
+     }
+    ],
+    "watch": "This is a statement of intent only; the hotels sit with the parent and the price at which they would transfer is unknown."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-02",
+    "kind": "mou",
+    "with": "Government of Tamil Nadu",
+    "what": "A memorandum of understanding committing ₹1,100 crore of investment for more than 500 keys across three new hotels in Chennai.",
+    "opens": "State backing for the Chennai part of the pipeline, including the company's first luxury hotels there.",
+    "value_cr": 1100,
+    "doc": "F009",
+    "quote": "BHVL Sign MoU with Tamil Nadu Government to invest ₹1100 Crore in Chennai"
+   },
+   {
+    "date": "2026-04-06",
+    "kind": "partnership",
+    "with": "Hyatt",
+    "what": "A management agreement for Grand Hyatt Chennai ECR, a beachfront luxury hotel planned to open in 2029.",
+    "opens": "A first hotel with Hyatt and a first luxury beachfront property; existing hotels are with Marriott, Accor and IHG.",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "Ventures Limited (BHVL) had earlier signed with Hyatt for Grand Hyatt Chennai ECR."
+   },
+   {
+    "date": "2026-05-08",
+    "kind": "partnership",
+    "with": "Marriott International",
+    "what": "The Kochi Infopark hotel was upgraded and rebranded from Four Points by Sheraton to Courtyard by Marriott.",
+    "opens": "A higher brand tier and room rate at an existing 218-key hotel.",
+    "value_cr": null,
+    "doc": "F015",
+    "quote": "The 218-room hotel is the upgraded and rebranded Four Points by Sheraton Kochi Infopark"
+   },
+   {
+    "date": "2026-10-26",
+    "kind": "partnership",
+    "with": "Hyatt (through parent Brigade Enterprises' project entities)",
+    "what": "The parent announced two Hyatt Regency hotels in Bengaluru, of about 350 rooms and 250 keys, to be built in its own entities.",
+    "opens": "A possible future pipeline for the company if the hotels are later transferred to it; nothing is committed.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Yes, we made two hotel announcements yesterday, both with Hyatt Regency brand, not Grand Hyatt."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Hotel demand is growing faster than new room supply in the company's cities, which lets it raise room rates.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T5",
+    "quote": "So, for Bangalore as well, the supply is growing only at 7.3% for the next 5 years, whereas demand is growing at 10.1%."
+   },
+   {
+    "condition": "Under GST 2.0, rooms sold at ₹7,500 or below carry 5% tax but the hotel loses the matching input tax credit, which cuts margins until rates cross that level.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "GST 2.0 had an impact of 1.4% on our EBITDA margin for the quarter."
+   },
+   {
+    "condition": "The West Asia conflict cut foreign travel and led to cancelled conferences and events in Q4 FY26 and Q1 FY27, hitting food and beverage revenue most.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "We had an impact of almost INR14 crores which was about 10% of our overall revenue."
+   },
+   {
+    "condition": "Conference and event demand recovered in Q2 FY27 on domestic business, and management expects a stronger second half on weddings and large conferences.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "However, Q2, we've seen, as Vinay mentioned, the bounce back of the F&B business and the MICE business."
+   }
+  ],
+  "summary": "What is new at Brigade Hotel Ventures is not yet in its sales: a ₹3,600 crore plan to add about 1,700 keys to its 1,600, of which ₹484 crore had been spent by September 2026. The genuinely new part is a move into luxury hotels (Grand Hyatt, InterContinental, Ritz-Carlton, JW Marriott) and into Hyderabad, with the first three luxury hotels due in FY29 at expected rates of ₹30,000–40,000 against ₹7,876 today. Nearer term there is only a 45-key Chennai hotel opening around the end of Q3 FY27 (roughly 2% of sales on management's targets) and two Bengaluru Fairfields with 375 keys at the end of FY28. If built on time, the new hotels could be well over a quarter of sales about three years out, and management projects the portfolio room rate above ₹10,000 by FY29 and ₹14,000 by FY31. The cost is a move from net cash of ₹29 crore to net debt of 3.5 to 4 times EBITDA at the peak in FY28-FY29. Still unproven are execution (Grand Hyatt has slipped a year, FY27 capex is behind plan, and portfolio completion is now put at FY31, not FY30), the company's ability to run luxury hotels, and an acquisition for which ₹90 crore is set aside but no target is finalised. Today's growth is rate-led on the existing nine hotels, with management holding its mid-teens growth guidance for FY27.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,138 @@
+November 30, 2026
+The Manager,
+Department of Corporate Services
+BSE Limited
+Floor 25, P.J. Towers,
+Dalal Street, Mumbai – 400 001
+BSE Scrip code – 532541
+Equity ISIN INE591G01025
+
+The General Manager,
+Department of Corporate Services
+The National Stock Exchange of India Limited
+Exchange Plaza,
+Plot No. C/1, G Block, Bandra Kurla Complex,
+Bandra, Mumbai – 400 051
+NSE Symbol – COFORGE
+
+Dear Sir/Madam,
+Subject: Press Release
+Pursuant to applicable provisions of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015,
+as amended, (“SEBI Listing Regulations”) please find enclosed press release of the Company announcing that
+“Coforge Achieves AWS Forward Deployed Engineering Competency.”
+We request you to take the above on record.
+For Coforge Limited
+Digitally signed
+
+BARKHA
+BARKHA by
+SHARMA
+SHARMA Date: 2026.11.30
+09:23:12 +05'30'
+
+Barkha Sharma
+Company Secretary & Compliance Officer
+Encl.: As above
+
+Coforge Limited
+
+Special Economic Zone, Plot No. TZ-2& 2A
+Sector - Tech Zone, Greater Noida (UP) - 201308, India
+T: +91 120 4592300 | F: +91 120 4592 301
+
+Registered office:
+
+Plot No. 13, Udyog Vihar, Phase-IV, Sector-18,
+Palam Road, Gurugram - 122015, Haryana, India
+T: 0124-4627837
+
+www.coforge.com
+
+Secretarial@coforge.com
+CIN: L72100HR1992PLC128382
+
+
+Coforge Achieves AWS Forward Deployed Engineering Competency
+Princeton, NJ, USA | Greater Noida, India | November 30, 2026 – Coforge Limited (NSE:
+COFORGE), a global AI-native engineering services leader, today announced that it has achieved the
+Amazon Web Services (AWS) Forward Deployed Engineering (FDE) Competency.
+Achieving the AWS FDE competency differentiates Coforge as an AWS Partner with validated expertise
+and proven customer success in running agentic AI systems at scale. The designation recognizes
+Coforge’s validated expertise and proven customer success in running agentic systems in production
+through AWS-credentialed engineers and a repeatable delivery practice.
+Coforge's Forward Deployed Engineering model is delivered through Momentuum blue, a Coforge
+company specializing in enterprise AI execution. Momentuum blue embeds small teams of FDEs directly
+alongside stakeholders, where they work within the client’s business and technology environment to
+translate AI initiatives into production systems tied to measurable business outcomes. The company’s
+AWS FDE practice is built on Amazon Bedrock and Amazon Bedrock AgentCore.
+“Enterprise AI delivers value only when it makes the leap from experimentation to enabling enterprise
+autonomy,” said Lalit Wadhwa, Coforge Chief Technology Officer. “Achieving the AWS FDE
+competency strengthens our ability to bridge the gap between ideas and production and helps us move
+clients from AI pilots to production systems that keep delivering value. Momentuum blue activates
+enterprise autonomy by putting expertise where clients need it most, embedded directly within business
+and technical teams to accelerate execution and realize measurable outcomes.”
+Momentuum blue helped a large consumer products company turn its written architecture policies into
+automated checks that flag issues during design and give architects evidence for their decisions. In
+controlled testing, the architecture center detected 35 of 39 policy violations, an 89.7% detection rate
+against an 80% target. The solution is now in user acceptance testing on live data in the client’s AWS
+environment.
+Leveraging an AI-native delivery approach, Momentuum blue teams design, build, integrate, and scale
+AI applications and autonomous AI agents while working closely with client teams throughout the
+implementation lifecycle. Momentuum blue currently employs 25 Forward Deployed Engineers holding
+validated and advanced AWS accreditations.
+Momentuum blue is supported by Coforge Nuuron, the company's AI enablement suite, which connects
+enterprise knowledge, workflows, decisions, and action to quickly operationalize business context and
+accelerate the delivery of production-ready AI solutions.
+Through a pod-based structure that combines experienced FDEs, AI specialists, and AI-enabled delivery
+capabilities, Coforge helps enterprises establish repeatable patterns for deploying and governing AI at
+Coforge Limited
+
+Special Economic Zone, Plot No. TZ-2& 2A
+Sector - Tech Zone, Greater Noida (UP) - 201308, India
+T: +91 120 4592300 | F: +91 120 4592 301
+
+Registered office:
+
+Plot No. 13, Udyog Vihar, Phase-IV, Sector-18,
+Palam Road, Gurugram - 122015, Haryana, India
+T: 0124-4627837
+
+www.coforge.com
+
+Secretarial@coforge.com
+CIN: L72100HR1992PLC128382
+
+
+scale. In addition to delivering production systems, the teams work closely with client teams to transfer
+knowledge, strengthen internal capabilities, and support long-term adoption of AI-driven workflows.
+About Coforge
+Coforge is an AI-native engineering services leader, where AI is the very foundation of how we design,
+build, and deliver intelligent solutions for our clients. We use AI and hyperspecialized industry expertise
+to engineer autonomous enterprises. We combine AI agents with our AI-enabled workforce, including
+specialized FDEs in hybrid pod-based delivery units. With a deep focus on trusted AI, our solutions are
+secure, governed, and enterprise-grade. We are outcome-led by design. Moving beyond AI
+experimentation, we deliver measurable business outcomes—lower operating costs, faster cycle times,
+higher conversion rates, and sustained margin growth.
+Learn more at www.coforge.com
+Media Contact:
+Santanu Bhattacharya (India) santanu.b@coforge.com
+Paresh Vankar (US) paresh.vankar@coforge.com
+
+Coforge Limited
+
+Special Economic Zone, Plot No. TZ-2& 2A
+Sector - Tech Zone, Greater Noida (UP) - 201308, India
+T: +91 120 4592300 | F: +91 120 4592 301
+
+Registered office:
+
+Plot No. 13, Udyog Vihar, Phase-IV, Sector-18,
+Palam Road, Gurugram - 122015, Haryana, India
+T: 0124-4627837
+
+www.coforge.com
+
+Secretarial@coforge.com
+CIN: L72100HR1992PLC128382
+
+

@@ -1,0 +1,1458 @@
+{
+ "symbol": "TVSMOTOR",
+ "stamp": "361ea5049b899efc53b207068e4c2433",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:33:17",
+ "usage": {
+  "input": 112924,
+  "output": 18131,
+  "seconds": 163
+ },
+ "cost_usd": 1.628632,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 65579.0,
+   "sales_prev_ttm_cr": 48838.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 19474.0,
+   "sales_growth_latest_quarter": 0.3859511778521101,
+   "opm_pct": 14.0,
+   "industry": "2/3 Wheelers",
+   "broad_industry": "Automobiles",
+   "market_value_rank": 45
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106844913",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106713501",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106630073",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106517447",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Press Release — a press release dated November 17, 2025, titled \"TVS MOTOR COMPANY LAUNCHES WORLD S FAVOURITE RACING MACHINE TVS APACHE IN KENYA\".",
+    "doc_id": "106447695",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Press Release — a press release dated November 21, 2025, titled \"TVS MOTOR COMPANY LAUNCHES ALL NEW TVS KING 3 WHEELER PORTFOLIO IN GHANA \".",
+    "doc_id": "106452162",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Press Release — a press release dated November 27, 2025, titled \"TVS MOTOR COMPANY & BMW MOTORRAD SURPASS 2 LAKH UNITS MILESTONE IN STRATEGIC PARTNERSHIP\".",
+    "doc_id": "106455857",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of November 2025",
+    "doc_id": "106458094",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Press Release — a press release dated December 05, 2025, titled \"TVS MOTOR COMPANY CELEBRATES THE SPIRIT OF COMMUNITY, CAMARADERIE AND INNOVATION AT MOTOSOUL 5.0\".",
+    "doc_id": "106462010",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Press Release — a press release dated December 06, 2025, titled \"INNOVATION, DESIGN, TECHNOLOGY AND RIDER EXPERIENCES TAKE CENTERSTAGE ON DAY 2 OF TVS MOTOSOUL 5.0\".",
+    "doc_id": "106462528",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106468197",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — 'Postal ballot as per Section 110 of the Companies Act, 2013'.",
+    "doc_id": "106468206",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Press Release — a press release dated December 30, 2025, titled \"TVS MOTOR COMPANY PARTNERS WITH MANBA FINANCE LIMITED TO STRENGTHEN FINANCING SOLUTIONS FOR COMMERCIAL MOBILITY CUSTOMERS\".",
+    "doc_id": "106482367",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of December 2025",
+    "doc_id": "106485343",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — intimation under Regulation 30 read with Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106506719",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — TVS Motor Company Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509384",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Un-Audited Financial Results (Limited Reviewed) for the quarter ended 31st December 2025\".",
+    "doc_id": "106509406",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of January 2026",
+    "doc_id": "106515039",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"TVS MOTOR COMPANY ROLLS OUT TVS KING KARGO HD CNG\".",
+    "doc_id": "106521360",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Appointment — Appointment of Ms Madhu Manral Srivastava as President & Group Head Human Resources of the company w.e.f. February 06, 2026.",
+    "doc_id": "106523606",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Press Release — a press release dated February 07, 2026, titled \"TVS MOTOR STRENGTHENS ITS PRESENCE IN EGYPT WITH TVS RONIN AND TVS NTORQ RACE EDITION LAUNCH\".",
+    "doc_id": "106525486",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"TVS MOTOR DELIVERS TWO iQUBES TO THE GOVERNORATE OF VATICAN CITY STATE \".",
+    "doc_id": "106529855",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"TVS Motor Ignites Landmark Second Year At Rann Utsav, Powering India s Experiential Tourism Through Motorcycling\".",
+    "doc_id": "106534588",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "General Updates — Compliance under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106538320",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Press Release — a press release dated February 18, 2026, titled \"TVS MOTOR COMPANY HITS MILLION UNIT PRODUCTION MILESTONE IN INDONESIA, REINFORCING ITS GLOBAL FOOTPRINT\".",
+    "doc_id": "106539135",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "General Updates — Intimation and disclosures under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( Listing Regulations )",
+    "doc_id": "106540243",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — about Compliance under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106544691",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Press Release — a press release dated February 26, 2026, titled \"TVS MOTOR COMPANY ANNOUNCES STRATEGIC EXPANSION INTO SOUTH AFRICA; LAUNCHES 7 HIGH-PERFORMANCE MODELS\".",
+    "doc_id": "106545409",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of February 2026",
+    "doc_id": "106547632",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "General Updates — receipt of listing and trading approval from National Stock Exchange of India Limited and BSE Limited for listing and trading of 190,03,48,456 6% Cumulative Non-Convertible Redeemable Preference Shares ( NCRPS ) of INR 10 each bearing dist. nos 1 to 1900348456 issued by the Company pursuant to Scheme of Arrangement between the Company and its shareholders sanctioned by the Hon'ble National Company",
+    "doc_id": "106551814",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Press Release — a press release dated March 12, 2026, titled \"TVS Orbiter V1 launched; Now Available From Rs 49,999 with BaaS\".",
+    "doc_id": "106555748",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Press Release — a press release dated March 28, 2026, titled \"TVS MOTOR COMPANY IGNITES AFRICA S PREMIUM MOTORCYCLE ARENA WITH THE LAUNCH OF TVS APACHE RTR 310 IN MOROCCO\".",
+    "doc_id": "106573190",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Press Release — a press release dated March 30, 2026, titled \"All-New 2026 TVS Apache RTR 160 4V - India s Most Powerful 160cc Motorcycle, Now Gets Projector Headlamp Across Variants\".",
+    "doc_id": "106574272",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of March 2026",
+    "doc_id": "106577476",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Press Release — a press release dated April 08, 2026, titled \"TVS MOTOR LAUNCHES THE ARMADO 200, BUILT FOR THE TOUGH TERRAIN IN INDONESIA \".",
+    "doc_id": "106582952",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106591896",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Signing of Joint Development Agreement with Hyundai Motor Company",
+    "doc_id": "106594529",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Press Release — a press release dated April 20, 2026, titled \"TVS MOTOR COMPANY ACCELERATES AFRICA EXPANSION WITH MULTI-PRODUCT ENTRY INTO ZAMBIA\".",
+    "doc_id": "106594650",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of April 2026",
+    "doc_id": "106607167",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Press Release — a press release dated May 06, 2026, titled \"TVS Motor Company Strengthens Its TVS iQube Portfolio With A New S 4.7 kWh Variant\".",
+    "doc_id": "106610817",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Amalgamation/Merger — Compliance under Regulation 30 and 51(1) of the Securities and Exchange Board of India (LODR) Regulations, 2015 - Hon ble NCLT order sanctioning the scheme of amalgamation of Sundaram Auto Components Limited with the Company.",
+    "doc_id": "106614785",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Updates — 'Grant of stock options by the Company under TVS Motor Company Employee Stock Option Plan'.",
+    "doc_id": "106615764",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Press Release — a press release dated May 09, 2026, titled \"EXPERIENCE THE UNSCRIPTED LIFE - TVS MOTOR COMPANY UNVEILS NEW TVS RONIN IN SRI LANKA\".",
+    "doc_id": "106615974",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — TVS Motor Company Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106620212",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 13, 2026- Appointment of Mr Ravindran Shanmugam as an Independent Director.",
+    "doc_id": "106620231",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Appointment — Appointment of Mr Ravindran Shanmugam as Independent Director of the company w.e.f. May 13, 2026.",
+    "doc_id": "106620244",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"Press release on Audited Financial Results for the year ended 31st March 2026\".",
+    "doc_id": "106620263",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — 'Postal Ballot as per Section 110 of the Companies Act, 2013'.",
+    "doc_id": "106620283",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"TVS MOTOR COMPANY INDUCTS RAVINDRAN SHANMUGAM AS INDEPENDENT DIRECTOR\".",
+    "doc_id": "106622378",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Disclosure in terms of Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106624618",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — a press release dated May 15, 2026, titled \"TVS MOTOR COMPANY STRENGTHENS EV PORTFOLIO IN NEPAL WITH THE LAUNCH OF TVS KING EV MAX\".",
+    "doc_id": "106624709",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106627230",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Acquisition — update on acquisition",
+    "doc_id": "106636702",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"TVS Motor Company Ranked #1 Globally For Shareholder Value Creation In Durable Consumer Goods By WirtschaftsWoche And Boston Consulting Group\".",
+    "doc_id": "106638814",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — 'Annual Secretarial Compliance Report for the year ended 31st March 2026'.",
+    "doc_id": "106646641",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Press Release — a press release dated May 30, 2026, titled \"TVS MOTOR COMPANY UNLEASHES RONIN MONOTONE AND AGONDA VARIANTS IN NEPAL INTRODUCING A BOLD NEW EXPRESSION OF STYLE, INDIVIDUALITY, AND MODERN CRUISING\".",
+    "doc_id": "106649845",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of May 2026",
+    "doc_id": "106650758",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Press Release — a press release dated Jun 05, 2026, titled \"TVS HLX CROSSES 5 MILLION IN GLOBAL SALES\".",
+    "doc_id": "106656015",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "Press Release — a press release dated Jun 06, 2026, titled \"TVS Motor Company Announces Its Premium Bespoke Experience Channel - TVS Paddock\".",
+    "doc_id": "106656729",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Press Release — a press release dated Jun 25, 2026, titled \"One Millionth TVS iQube Rolled out: Reflects TVS Motor s Role In Shaping India's EV Transformation\".",
+    "doc_id": "106673941",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Press Release — a press release dated Jun 26, 2026, titled \"TVS Motor Company Launches The Fresh TVS NTORQ Lineup \".",
+    "doc_id": "106676364",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Press Release — a press release dated Jun 27, 2026, titled \"TVS MOTOR COMPANY LAUNCHES NEPAL S MOST POWERFUL TVS APACHE RTR 160 4V\".",
+    "doc_id": "106678441",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — Business Responsibility and Sustainability Report for the Financial Year 2025-26",
+    "doc_id": "106679301",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of June 2026",
+    "doc_id": "106684050",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Press Release — a press release dated July 02, 2026, titled \"TVS LAUNCHES THE ALL-NEW CALLISTO 110 IN JAKARTA, A MODERN SCOOTER DELIVERING EXCEPTIONAL COMFORT FOR URBAN COMMUTERS\".",
+    "doc_id": "106684224",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — Update to our earlier disclosure dated 15th May 2026 under Regulation 30 read with Schedule III of the SEBI (LODR) Regulations, 2015",
+    "doc_id": "106685382",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Press Release — a press release dated July 06, 2026, titled \"From Track to Road, Across 7 Million Journeys: TVS Apache Launches Tu Race Laga \".",
+    "doc_id": "106688053",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Press Release — a press release dated July 08, 2026, titled \"TVS MOTOR COMPANY AND INDIAN OIL CORPORATION LIMITED JOIN HANDS TO ACCELERATE SUSTAINABLE LAST-MILE LPG DISTRIBUTION ACROSS INDIA\".",
+    "doc_id": "106690655",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Updates — 'AGM updates - Intimation of One-Way Live Webcast Link of the proceedings of 34th Annual General Meeting'.",
+    "doc_id": "106704562",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — TVS Motor Company Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106704842",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 21, 2026.",
+    "doc_id": "106704848",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — a press release dated July 21, 2026, titled \"Press release on Un-audited Financial Results (Limited Reviewed) and presentation on financial performance for the quarter ended 30th June 2026\".",
+    "doc_id": "106704854",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — a press release dated July 22, 2026, titled \"TVS MOTOR LAUNCHES TVS RAIDER IN EGYPT, SET TO REDEFINE THE PREMIUM COMMUTER SEGMENT FOR YOUNG AND URBAN RIDERS\".",
+    "doc_id": "106706645",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — a press release dated July 23, 2026, titled \"TVS MOTOR COMPANY LAUNCHES TVS ORBITER IN NEPAL A SMART, SUSTAINABLE, URBAN EV COMMUTE SOLUTION\".",
+    "doc_id": "106707951",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Press Release — a press release dated July 27, 2026, titled \"TVS RACING: THE APACHE LEGACY STARTS YOUNG\".",
+    "doc_id": "106712160",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106712629",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"TVS Motor Expands TVS Raider Super Squad Edition with New Marvel Doctor Doom-Inspired Variant\".",
+    "doc_id": "106717995",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of July 2026",
+    "doc_id": "106721312",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Amalgamation/Merger — Composite Scheme of Amalgamation amongst Home Credit India Finance Private Limited and STPL Trading and Services Private Limited and TVS Housing Finance Private Limited and TVS Credit Services Limited and their respective shareholders",
+    "doc_id": "106726321",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"TVS MOTOR ACCELERATES GLOBAL EV EXPANSION WITH TVS IQUBE LAUNCH IN KENYA, THE FIRST INDIAN OEM TO INTRODUCE A PREMIUM ELECTRIC SCOOTER IN AFRICA\".",
+    "doc_id": "106729362",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — record date under Regulation 60 of SEBI (LODR) Regulations, 2015 for payment of coupon rate and redemption of Non Convertible Redeemable Preference Shares",
+    "doc_id": "106737163",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"TVS MOTOR COMPANY ACCELERATES EV TRANSITION IN SRI LANKA WITH THE LAUNCH OF TVS KING EV MAX\".",
+    "doc_id": "106742490",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Press Release — a press release dated August 14, 2026, titled \"TVS MOTOR COMPANY LAUNCHES TVS ORBITER IN SRI LANKA A SMART, SUSTAINABLE, URBAN EV COMMUTE SOLUTION\".",
+    "doc_id": "106745100",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Press Release — a press release dated August 25, 2026, titled \"TVS Motor Celebrates One Million TVS iQube Families With The MillionR Special Edition\".",
+    "doc_id": "106755320",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Press Release — a press release dated August 27, 2026, titled \"TVS Motor Launches TVS Jupiter Dual Tone Spectral Range\".",
+    "doc_id": "106758483",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Appointment — Appointment of Mr Peyman as Other of the company w.e.f. January 27, 2027.",
+    "doc_id": "106760149",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106760150",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Press Release — a press release dated August 28, 2026, titled \"TVS Motor Company Appoints Peyman Kargar as Director and Chief Executive Officer of the Company.\".",
+    "doc_id": "106760156",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of August 2026",
+    "doc_id": "106763986",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — redemption of 190,03,48,456 bonus NCRPS in terms of Regulation 57(1) of the SEBI (Listing Obligations and Disclosure Requirements), 2015",
+    "doc_id": "106764791",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Press Release — a press release dated September 07, 2026, titled \"TVS MOTOR COMPANY BRINGS FLAGSHIP ADVENTURE TECHNOLOGY TO THE A2 CLASS WITH RTX 300\".",
+    "doc_id": "106773569",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Press Release — a press release dated September 11, 2026, titled \"TVS MOTOR COMPANY BRINGS THE NEXT GENERATION OF APACHE PERFORMANCE TO SRI LANKA WITH THE WHOLE RANGE\".",
+    "doc_id": "106779148",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Press Release — a press release dated September 17, 2026, titled \"TVS Motor Company Raises the Bar this Festive Season with Enhancements to its Premium Motorcycle Portfolio\".",
+    "doc_id": "106783012",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Press Release — a press release dated September 26, 2026, titled \"TVS MOTOR COMPANY LAUNCHES NEPAL S FIRST 150CC HYPER SPORT SCOOTER TVS NTORQ 150\".",
+    "doc_id": "106795457",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Press Release — a press release dated September 30, 2026, titled \"TVS MOTOSOUL 6.0: THE ULTIMATE CELEBRATION OF MOTORCYCLING RETURNS THIS DECEMBER\".",
+    "doc_id": "106802767",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of September 2026",
+    "doc_id": "106804764",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — TVS Motor Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106832066",
+    "opened": false
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 28, 2026.",
+    "doc_id": "106832075",
+    "opened": false
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106832096",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106832102",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106832114",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Press release on Un-audited Financial Results (Limited Reviewed) and presentation on financial performance for the quarter ended 30th September 2026\".",
+    "doc_id": "106832140",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Press release on the Composite Scheme of Arrangement \".",
+    "doc_id": "106833087",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"TVS STRENGTHENS ITS MODERN-RETRO LINE WITH THE LAUNCH OF THE LATEST RONIN SERIES, INSPIRED BY AGONDA BEACH\".",
+    "doc_id": "106834573",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of October 2026",
+    "doc_id": "106838791",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"TVS MOTOR COMPANY STRENGTHENS ITS EUROPEAN PRESENCE WITH FOUR PRODUCTION-READY MODELS AT EICMA 2026\".",
+    "doc_id": "106841670",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Press Release — a press release dated November 11, 2026, titled \"TVS MOTOR EXPANDS ITS GLOBAL PORTFOLIO WITH TVS CALLISTO 110 LAUNCH IN ISTANBUL\".",
+    "doc_id": "106855115",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"TVS MOTOR COMPANY STRENGTHENS ITS PRESENCE IN MAURITIUS LAUNCH OF TVS RONIN AND TVS NTORQ XP\".",
+    "doc_id": "106857606",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"TVS MOTOR EXPANDS BRAZIL OPERATIONS AND REINFORCES LONG-TERM COMMITMENT\".",
+    "doc_id": "106858013",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Resignation — Resignation of Mr Gaurav Gupta as President India Two Wheeler Business of the company w.e.f. December 24, 2026.",
+    "doc_id": "106858691",
+    "opened": false
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106858722",
+    "opened": false
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Press Release — a press release dated November 24, 2026, titled \"TVS Jupiter: The Scooter of India, Trusted By One Crore Indians\".",
+    "doc_id": "106869589",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Memorandum of Understanding/Agreements — Signing of Non- Binding Memorandum of Understanding with Government of Tamil Nadu",
+    "doc_id": "106870339",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Press Release — a press release dated November 27, 2026, titled \"TVS MOTOR COMPANY INTRODUCES TVS ARMADO, A NEW CARGO TRICYCLE\".",
+    "doc_id": "106872716",
+    "opened": true
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Press Release — a press release dated November 27, 2026, titled \"TVS MOTOR LAUNCHES ARMADO TRICYCLE IN ANGOLA, BUILT FOR TOUGH LAST MILE COMMERCIAL CARGO APPLICATIONS\".",
+    "doc_id": "106873216",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of November 2026",
+    "doc_id": "106875357",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Press Release — a press release dated December 02, 2026, titled \"TVS Motor Takes Its Android AutoTM First-Mover Advantage Further With New TVS iQube\".",
+    "doc_id": "106876519",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Diversification/Disinvestment — Diversification/Disinvestment",
+    "doc_id": "106877771",
+    "opened": true
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Press Release — a press release dated December 03, 2026, titled \"TVS MOTOR MARKS ITS EV ENTRY INTO WEST AFRICA WITH TVS IQUBE 3.5KWH IN SIERRA LEONE\".",
+    "doc_id": "106878111",
+    "opened": true
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Press Release — a media release dated December 04, 2026, titled \"Media Release INVESTMENTS IN INDONESIA .\".",
+    "doc_id": "106878697",
+    "opened": true
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Press Release — a press release dated December 07, 2026, titled \"TVS Jupiter Sets a New Benchmark in Safety For Family Mobility\".",
+    "doc_id": "106880103",
+    "opened": true
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Diversification/Disinvestment — Update on Diversification/Disinvestment",
+    "doc_id": "106881685",
+    "opened": true
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106884046",
+    "opened": true
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Press Release — a press release dated December 11, 2026, titled \"TVS MOTOSOUL 6.0: DAY 1 KICKS OFF A SPECTACULAR CONVERGENCE OF CULTURE, CREATIVITY AND COMMUNITY\".",
+    "doc_id": "106885154",
+    "opened": true
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "Press Release — a press release dated December 12, 2026, titled \"TVS MOTOSOUL 6.0 WRAPS UP AN UNFORGETTABLE EDITION, CELEBRATING THE SPIRIT OF MOTORCYCLING\".",
+    "doc_id": "106885703",
+    "opened": true
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106887294",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "TVS Motor makes and sells two-wheelers (motorcycles, scooters, mopeds and electric scooters) and three-wheelers in India and abroad. In the September 2026 quarter the company's own (standalone) revenue was ₹17,103 crore on 1.9 million units, with exports of ₹4,378 crore (about 26% of turnover) and spare parts of ₹1,314 crore. It also owns about 85% of TVS Credit Services, a consumer lender with a loan book of ₹33,818 crore, which the board has now decided to demerge. Other subsidiaries include Norton (super-premium motorcycles, UK) and PT TVS Indonesia.",
+  "new": [
+   {
+    "name": "Electric two-wheelers (iQube and the newer Orbiter)",
+    "kind": "product",
+    "what": "TVS sells the iQube electric scooter, which passed one million cumulative units in June 2026, and the lower-priced Orbiter, launched about a year ago and now also exported. Domestic electric two-wheeler volumes grew 86% in the June 2026 quarter and 129% in the September 2026 quarter, and management says demand is running ahead of supply. Monthly EV output has been raised from about 30,000-32,000 in FY26 to 60,000-65,000, with the next step to about 80,000 planned.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "iQube is several years old; Orbiter was a recent launch as of the January 2026 call, with a lower-priced V1 version added in March 2026.",
+    "numbers": {
+     "revenue_cr": 1780,
+     "revenue_period": "Q1 FY27 (April-June 2026), total EV revenue",
+     "share_of_sales_pct": 12.8,
+     "growth_pct": 129,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we have already planned for the next level of capacity expansion to about 80,000",
+     "market": "EV penetration of two-wheelers reached 11.6% in September 2026, and almost 22% of scooters."
+    },
+    "numbers_note": "The ₹1,780 crore is management's approximate 'EV total' for Q1 FY27 and appears to include electric three-wheelers. The 12.8% share is my division of it by standalone Q1 revenue of ₹13,896 crore, not a company figure. FY26 EV revenue was stated as about ₹5,000 crore. The 129% growth is domestic two-wheeler EV units in Q2 FY27 year on year.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "EV revenue of about ₹1,780 crore in Q1 FY27 annualises to roughly ₹7,100 crore, about 11% of the ₹65,579 crore trailing consolidated sales. Units are growing 86-129% and monthly capacity is going from 60,000-65,000 to about 80,000.",
+    "earnings_effect": "Management says EV margin is improving quarter after quarter and contribution is positive, but declines to give EV gross or EBITDA margins. The PLI incentive has risen to about 1.3-1.4% of turnover from 0.6-0.7% a quarter earlier as EV volumes grew.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And fortunately, you know we have already planned for the next level of capacity expansion to about 80,000."
+     },
+     {
+      "doc": "T2",
+      "quote": "INR 1,780 crores, approximately something around that."
+     },
+     {
+      "doc": "T3",
+      "quote": "EV Revenue. You have to give me a minute. Just let me look at it. About 5,000 crores."
+     }
+    ],
+    "watch": "EV profitability without the PLI incentive is not disclosed, and supply (rare-earth magnets earlier, capacity now) has repeatedly limited sales."
+   },
+   {
+    "name": "Electric and cargo three-wheelers (King EV Max, King Kargo HD EV and CNG, Hyundai co-development)",
+    "kind": "product",
+    "what": "TVS has moved from passenger three-wheelers into electric passenger, electric cargo and (from February 2026) CNG cargo three-wheelers. Total three-wheeler volumes grew 47% in the September 2026 quarter and domestic volumes 65%, in a market where EVs are now about 44% of three-wheeler sales. In April 2026 it signed a joint development agreement with Hyundai Motor to develop and commercialise an electric three-wheeler. Three-wheeler capacity is being raised from 0.25 million to about 0.4 million a year.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Passenger EV first, then cargo EV, then King Kargo HD CNG in February 2026; the Hyundai agreement was signed on 20 April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 47,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "And in 3-wheeler, we are going from 0.25 million capacity to about 0.42 million.",
+     "market": "EV penetration of three-wheelers was almost 44% in Q2 FY27 and almost 48% in September 2026."
+    },
+    "numbers_note": "No three-wheeler revenue is given. Volumes were 220,000 units in FY26 and 67,000 in Q1 FY27; domestic volume was about 26,300 units in Q2 FY27. The 47% is total three-wheeler unit growth in Q2 FY27. The latest call says capacity will reach 'almost 0.4 million' against 0.42 million stated in July.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give unit volumes and a capacity rise of about 60-70% but no three-wheeler revenue or price per vehicle, so the share of sales cannot be sized from them.",
+    "earnings_effect": "Not stated separately. Management says three-wheelers, along with premium products and exports, raise realisation per vehicle.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As you know, in Q2, EV penetration of 3-wheelers has come to almost 44%."
+     },
+     {
+      "doc": "T1",
+      "quote": "the domestic 3-wheeler ICE plus EV, we grew by 65%."
+     },
+     {
+      "doc": "F033",
+      "quote": "The JDA is being entered into for the development, manufacturing, and commercialisation of electric micromobility 3-wheelers (including its versions or variants)."
+     }
+    ],
+    "watch": "The Hyundai product has no stated launch date, and three-wheeler revenue and margins are not disclosed."
+   },
+   {
+    "name": "Norton super-premium motorcycles",
+    "kind": "business_line",
+    "what": "Norton is a British super-premium motorcycle brand that TVS has been rebuilding since about 2021. Four new models (Manx R, Manx, Atlas, Atlas GT) were unveiled at EICMA 2025; Atlas production began at TVS's Hosur plant in June 2026 and the Manx is made at Solihull in the UK. Launches are under way in the UK and Europe with dealers in the UK, Italy and France, and India and later the US are to follow.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Investment began around 2021; the first Atlas units rolled out at Hosur in June 2026 and European launches were in progress in October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2500,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹2,500 crore is cumulative investment over four to five years as stated in July 2026 ('about INR 2,000 crores, about INR 2,500 crores'), not plant capex alone. The additional Singapore-entity investment in Q2 FY27 was said to be entirely for Norton, without an amount.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no Norton volumes, prices, revenue or targets; management says the volume plan is internal.",
+    "earnings_effect": "It is in the investment phase and loss-making: subsidiary losses reflect Norton brand-building and launch costs, which management describes as investments.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So far, we have invested about INR 2,000 crores, about INR 2,500 crores in the last 4, 5 years."
+     },
+     {
+      "doc": "T1",
+      "quote": "The loss is again because of the brand-related expenses incurred for Norton and the launch-related costs have slightly gone up from the previous reported quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "India launch is expected to be in the forthcoming months."
+     }
+    ],
+    "watch": "No sales, volumes or break-even point are disclosed, so there is no evidence yet that the investment earns a return."
+   },
+   {
+    "name": "Large capacity expansion in two- and three-wheelers, including doubling Indonesia",
+    "kind": "capacity",
+    "what": "Management says demand is running ahead of supply and is adding capacity on a scale it calls a first for the company. Two-wheeler capacity is going from about 6.8 million to about 8.3 million units a year by the fourth quarter of FY27, and three-wheeler capacity from 0.25 million to about 0.4 million. In December 2026 the Chairman also announced doubling Indonesian capacity to half a million units to serve Africa and Latin America.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Work started in the last quarter of FY26; the Indonesia doubling was announced on 4 December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3500,
+     "target": "we are going for 8.3 million from the current capacity of about 6.8 million",
+     "market": null
+    },
+    "numbers_note": "The ₹3,500 crore is FY27 capex for new products, capacity and R&D together; capacity alone was put at ₹1,000 crore plus in May 2026. Indonesia adds 'over US$ 50 million', about ₹425 crore at 85 per US$ (my conversion). The latest call says only 'more than 8 million' for two-wheelers.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Two-wheeler capacity rises by 1.5 million units on 6.8 million, about 22%, and three-wheeler capacity by about 60-70%. If filled, that is roughly a fifth more volume than the present base.",
+    "earnings_effect": "Management expects scale benefits and spreading fixed costs over more units to support EBITDA margin; no separate figure is given.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "we are investing about INR 3,500 crores, new products plus all the capacity expansion"
+     },
+     {
+      "doc": "T3",
+      "quote": "Immediately, we are looking at increasing the capacity by another 1.5 million, to go to somewhere around 8.3 million"
+     },
+     {
+      "doc": "F116",
+      "quote": "Building on this I am pleased to announce a doubling of our manufacturing capacity to half a million units this year."
+     }
+    ],
+    "watch": "Management now guides to only single-digit growth for the domestic petrol two-wheeler industry in the second half, so new capacity depends on continued market-share gains and exports."
+   },
+   {
+    "name": "International push: Latin America, new African markets and EV exports",
+    "kind": "geography",
+    "what": "Exports are an existing business, but TVS is opening new markets and sending new products abroad. It entered South Africa with seven models in February 2026 and Zambia in April 2026, expanded Brazil operations in November 2026, and has named Latin America and the Middle East as the next focus after Africa and Asia. Electric scooter exports began last year and reached 6,930 units in the September 2026 quarter, with iQube launched in Kenya and Sierra Leone.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "South Africa in February 2026, Zambia in April 2026; EV exports started in FY26.",
+    "numbers": {
+     "revenue_cr": 4378,
+     "revenue_period": "Q2 FY27 (July-September 2026), total export revenue",
+     "share_of_sales_pct": 26,
+     "growth_pct": 35,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we want to grow this 26%, much, much higher level going forward",
+     "market": null
+    },
+    "numbers_note": "The revenue and share are for all exports, not the new markets alone, which are not sized in the documents. The 35% is international unit growth in Q2 FY27 (5.39 lakh units). Export revenue was ₹2,909 crore in Q3 FY26, ₹2,999 crore in Q4 FY26 and ₹3,634 crore in Q1 FY27.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Exports as a whole are already about 26% of turnover and are growing faster in units (35%) than the company (27%), and management wants the share much higher. The contribution of the new markets and EV exports alone cannot be sized from the documents.",
+    "earnings_effect": "Management says international business, along with premium products and three-wheelers, raises realisation per vehicle; no separate margin is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "highest ever international business sales of 5.39 lakh units, reflecting 35% year-on-year growth."
+     },
+     {
+      "doc": "T2",
+      "quote": "Today, as we speak, the contribution from exports is about 26%."
+     },
+     {
+      "doc": "T1",
+      "quote": "Now in Q2, we have done about 6,930 units."
+     }
+    ],
+    "watch": "Management itself says building distributors and brand in Latin America will take two to three years, and export markets have fallen sharply before (2021-23)."
+   },
+   {
+    "name": "Ronin modern-retro motorcycle becoming a volume brand",
+    "kind": "product",
+    "what": "Ronin is TVS's first classic-style motorcycle. It is an older launch that has only recently become a meaningful seller, rising from about 2,000 a month to 8,000, and management now expects more than 15,000 a month. It is also being launched in export markets such as Sri Lanka, Nepal, Egypt and Mauritius.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched some years ago; volumes built up over the last three years.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are now confident that it will go beyond 15,000",
+     "market": null
+    },
+    "numbers_note": "Figures are units per month; no Ronin revenue or price is given.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "15,000 a month is about 180,000 units a year, roughly 2-3% of the company's current run-rate of about 1.9 million units a quarter. It is a premium product, so its revenue share would be somewhat higher, but no revenue is stated.",
+    "earnings_effect": "Not stated for Ronin itself; management says premiumisation improves product mix and supports EBITDA margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Last time I told you, we are now confident that it will go beyond 15,000."
+     },
+     {
+      "doc": "T3",
+      "quote": "We started with 2,000, went to 4,000, 8,000, okay?"
+     }
+    ],
+    "watch": "Management gives no volume guidance beyond the 15,000 marker and no pricing, so its contribution to sales is an inference from units."
+   },
+   {
+    "name": "Demerger of the consumer finance business (TVS Credit) into a separately listed company",
+    "kind": "business_line",
+    "what": "On 28 October 2026 the board approved demerging the consumer finance undertaking, including the stake in TVS Credit Services and some non-core investments, into a separate company. Shareholders get the same number of shares in it as they hold in TVS Motor, and TVS Motor will then own none of it. Before that, TVS Credit is to absorb Home Credit India and TVS Housing Finance, and TVS Motor may put in up to a further ₹1,200 crore.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval on 28 October 2026; appointed date July 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 22,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "It will take another 8 to 10 months' time.",
+     "market": null
+    },
+    "numbers_note": "The 22% is loan book growth to ₹33,818 crore. TVS Credit's profit before tax was ₹330 crore in Q2 FY27 (up 19%) and ₹1,248 crore in FY26, and its net worth is ₹6,500 crore. TVS Credit's revenue is not stated in the documents.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This removes a business from consolidated sales rather than adding one. The documents do not state TVS Credit's revenue, so the size of the reduction cannot be given.",
+    "earnings_effect": "Consolidated profit will lose TVS Credit's contribution (PBT ₹1,248 crore in FY26), while shareholders hold it directly; TVS Motor's future investment is then to go mainly to new products and Norton.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The shareholders of TVS Motor will receive equal number of shares in the resulting company as in TVS Motor"
+     },
+     {
+      "doc": "T1",
+      "quote": "The book size of TVS Credit grew by 22% at INR33,818 crores as against last year's INR27,807 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes. The net worth is INR6,500 crores."
+     }
+    ],
+    "watch": "The scheme still needs shareholder, regulatory and NCLT approvals, and the NBFC consolidation must complete first (expected March or April 2027)."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-27",
+    "kind": "acquisition",
+    "with": "Lucas-TVS Limited (seller of TVS Credit Services shares)",
+    "what": "TVS Motor bought a further 4.39% of its subsidiary TVS Credit Services, taking its holding from 80.76% to 85.15%.",
+    "opens": "Nothing new; it raises ownership of the finance arm ahead of the demerger.",
+    "value_cr": 711,
+    "doc": "F072",
+    "quote": "constituting 4.39% of the paid-up share capital in TVSCS for an aggregate consideration of Rs. 711 Cr."
+   },
+   {
+    "date": "2026-10-28",
+    "kind": "acquisition",
+    "with": "STPL Trading and Services Private Limited",
+    "what": "The board approved buying the entire stake of STPL, which is one of the companies in the scheme that merges Home Credit India into TVS Credit Services.",
+    "opens": "Part of consolidating the group's lending businesses before the demerger.",
+    "value_cr": 530.08,
+    "doc": "F097",
+    "quote": "Upon completion of the aforesaid acquisitions, STPL will become a wholly owned subsidiary of the Company."
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "acquisition",
+    "with": "Times Cricket LLP",
+    "what": "TVS Motor signed an agreement to invest ₹500 crore and become a partner with about 44.64% of Times Cricket LLP.",
+    "opens": "A holding outside vehicles and finance; the excerpt provided does not state what the LLP does or the purpose.",
+    "value_cr": 500,
+    "doc": "F122",
+    "quote": "The Company will hold approximately 44.64% (forty four point six four per cent) stake in Times LLP through its direct capital contribution in Times LLP"
+   },
+   {
+    "date": "2026-05-22",
+    "kind": "acquisition",
+    "with": "Jana Small Finance Bank Limited (shares bought from Jana Holdings Limited)",
+    "what": "TVS Motor bought 4.90% of Jana Small Finance Bank in a secondary purchase.",
+    "opens": "A minority stake in a bank; the price is not stated in the excerpt provided.",
+    "value_cr": null,
+    "doc": "F049",
+    "quote": "We are pleased to confirm that the aforesaid acquisition has been completed today, i.e., 22nd May 2026, and the Company now holds 4.90% stake in Jana Small Finance Bank."
+   },
+   {
+    "date": "2026-04-20",
+    "kind": "technology_tie_up",
+    "with": "Hyundai Motor Company",
+    "what": "Joint development agreement to develop, make and commercialise an electric three-wheeler; Hyundai leads design and TVS brings its electric platform and three-wheeler engineering.",
+    "opens": "A new co-developed electric three-wheeler product; no launch date or value is stated.",
+    "value_cr": null,
+    "doc": "F033",
+    "quote": "The JDA is being entered into for the development, manufacturing, and commercialisation of electric micromobility 3-wheelers (including its versions or variants)."
+   },
+   {
+    "date": "2026-08-05",
+    "kind": "acquisition",
+    "with": "Home Credit India Finance Private Limited (merging into TVS Credit Services)",
+    "what": "A composite scheme to amalgamate STPL Trading and Services, Home Credit India Finance and TVS Housing Finance into TVS Credit Services was approved by all the boards involved.",
+    "opens": "A larger consolidated lender ahead of the demerger; approvals are pending and expected by March or April 2027.",
+    "value_cr": null,
+    "doc": "F075",
+    "quote": "has been approved by the respective board of directors of all entities involved in the Scheme."
+   },
+   {
+    "date": "2026-07-08",
+    "kind": "partnership",
+    "with": "Indian Oil Corporation Limited",
+    "what": "Partnership to use TVS cargo three-wheelers for last-mile LPG cylinder distribution.",
+    "opens": "A fleet customer class for cargo three-wheelers; no volume or value is stated.",
+    "value_cr": null,
+    "doc": "F064",
+    "quote": "TVS MOTOR COMPANY AND INDIAN OIL CORPORATION LIMITED JOIN HANDS TO ACCELERATE SUSTAINABLE LAST-MILE LPG DISTRIBUTION ACROSS INDIA"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "acquisition",
+    "with": "REDS S.r.l., Italy",
+    "what": "The Singapore subsidiary bought 50% of REDS S.r.l. for Euro 1.2 million, making it an associate.",
+    "opens": "Not stated in the excerpt provided; the amount is small (no rupee conversion given).",
+    "value_cr": null,
+    "doc": "F119",
+    "quote": "has today acquired 50% corporate capital of REDS S.r.l."
+   },
+   {
+    "date": "2026-11-25",
+    "kind": "mou",
+    "with": "Government of Tamil Nadu (through its nodal agency Guidance)",
+    "what": "A non-binding memorandum of understanding; the purpose and size are not visible in the excerpt provided.",
+    "opens": "Not stated in the excerpt provided.",
+    "value_cr": null,
+    "doc": "F109",
+    "quote": "entered into a Non-Binding Memorandum of Understanding (MoU) with Government of Tamil Nadu"
+   },
+   {
+    "date": "2025-12-30",
+    "kind": "partnership",
+    "with": "Manba Finance Limited",
+    "what": "Financing tie-up for buyers of TVS commercial (three-wheeler) vehicles.",
+    "opens": "More retail finance for three-wheeler customers; no value is stated.",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "TVS MOTOR COMPANY PARTNERS WITH MANBA FINANCE LIMITED TO STRENGTHEN FINANCING SOLUTIONS FOR COMMERCIAL MOBILITY CUSTOMERS"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Fast adoption of electric two- and three-wheelers in India: EVs were 11.6% of two-wheelers and almost 22% of scooters in September 2026, and about 44% of three-wheelers in Q2 FY27.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "If you look at only scooters, it is almost 22%."
+   },
+   {
+    "condition": "Buyers are shifting from commuter motorcycles to scooters (petrol plus electric), now about 41% of the two-wheeler market, where TVS has Jupiter, NTORQ, iQube and Orbiter.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "I won't be surprised next year, you will see 45% scooters, and it can even go up to 50% in a couple of years."
+   },
+   {
+    "condition": "The GST cut of September 2025 lifted two-wheeler demand, but the high base means management now expects only single-digit growth for the petrol two- and three-wheeler industry in the second half of FY27. This is a step down from the double-digit growth it expected in July 2026.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "That is the reason I said single-digit growth, okay."
+   },
+   {
+    "condition": "Commodity cost inflation linked to the West Asia conflict: material costs rose about 3.5-4% in Q1 FY27 and a further 1.9% in Q2, only partly recovered through price increases. Management expects little further increase in Q3 and Q4.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the material cost increase was almost 1.9%, and we have increased selling prices by 1.6%."
+   },
+   {
+    "condition": "Government PLI incentive on electric vehicles, now about 1.3-1.4% of turnover against 0.6-0.7% in the previous quarter. About ₹600 crore of PLI was still receivable as of July 2026.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I think it's about 1.3%, 1.4% of the turnover."
+   }
+  ],
+  "summary": "The newest and largest change at TVS Motor is electric vehicles: EV revenue was about ₹5,000 crore in FY26 and about ₹1,780 crore in the June 2026 quarter alone (roughly 13% of the company's own revenue), with domestic electric two-wheeler units up 129% in the September 2026 quarter and monthly capacity being raised from 60,000-65,000 to about 80,000. Alongside this, three-wheelers (electric, cargo and CNG, plus a Hyundai co-development) are growing 47-65%, exports are about 26% of turnover and expanding into Latin America and new African markets, and total two-wheeler capacity is being lifted by about a fifth with ₹3,500 crore of capex this year. On this evidence EVs can be 10-25% of sales within three years, and exports more than a quarter. Norton, the super-premium motorcycle brand on which about ₹2,000-2,500 crore has been spent, has only just started selling in Europe and is still loss-making, with no volumes disclosed. The board has also approved demerging the consumer finance business (TVS Credit, loan book ₹33,818 crore, FY26 PBT ₹1,248 crore) into a separately listed company by about mid-2027, which will take that profit out of TVS Motor. The company has also made non-core investments such as ₹500 crore in Times Cricket LLP. Still unproven are EV profitability without incentives, any return on Norton, whether the new capacity fills now that management guides to single-digit domestic industry growth, and the approvals for the demerger.",
+  "nothing_new_because": null
+ }
+}

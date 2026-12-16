@@ -1,0 +1,925 @@
+{
+ "symbol": "POWERINDIA",
+ "stamp": "e266c2c88a79ede844622ed129382367",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:41:36",
+ "usage": {
+  "input": 97141,
+  "output": 22007,
+  "seconds": 202
+ },
+ "cost_usd": 1.657408,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 10327.0,
+   "sales_prev_ttm_cr": 6816.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2997.0,
+   "sales_growth_latest_quarter": 0.635024549918167,
+   "opm_pct": 14.0,
+   "industry": "Heavy Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 71
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106864797",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106744439",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106651436",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106532366",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106443109",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-16",
+    "title": "Investor presentation",
+    "doc_id": "106862190",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-16",
+    "title": "Investor presentation",
+    "doc_id": "106782185",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106446861",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106466385",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106469327",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106482714",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106482723",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106489171",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — Disclosure on ESG Rating",
+    "doc_id": "106499565",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106507147",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Hitachi Energy India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521837",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Hitachi Energy India Limited announces Q3FY26 results:Continued growth momentum with strong execution and a solid order backlog drives Q3 performance\".",
+    "doc_id": "106521876",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Board meeting held on February 05, 2026.",
+    "doc_id": "106521878",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Press Release — a press release dated April 14, 2026, titled \"Hitachi and Adani switch on HVDC city center infeed for morethan 20 million people in Mumbai\".",
+    "doc_id": "106589636",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Hitachi Energy India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106640017",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"Hitachi Energy India Limited announces Q4FY26 results: The Company closes the quarter on a high note with a focused strategic approach and robust execution\".",
+    "doc_id": "106640076",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — To convene the Seventh AGM of the Company on Friday, August 28, 2026, at 11:00 a.m. (IST) atSheraton Grand Bangalore Hotel at Brigade Gateway, 26/1 Dr. Rajkumar Road, Malleswaram-Rajajinagar, Bengaluru 560055.",
+    "doc_id": "106640268",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Press Release — a press release dated Jun 12, 2026, titled \"Hitachi Energy secures India s grid future with major manufacturing expansion\".",
+    "doc_id": "106661760",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Updates — 'Communication to Shareholders in respect of deduction of Tax at source on Dividend'.",
+    "doc_id": "106680111",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Updates — 'Communication to Shareholders holding securities in physical mode for furnishing of KYC details'.",
+    "doc_id": "106694977",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the financial year 2025-26'.",
+    "doc_id": "106719034",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — General Updates that pursuant to the Regulation 36(1)(b) of the SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015, we hereby inform you that the Company has sent a letter providing a web-link including the exact path for accessing the Integrated Annual Report for the financial year 2025-26 along with Notice of the 7th Annual General Meeting of the Company, to those Shareholder",
+    "doc_id": "106719318",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Hitachi Energy India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106731465",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"Hitachi Energy India Limited announces Q1FY27 results:Robust order inflows and strong order execution drive growth momentum in Q1FY27\".",
+    "doc_id": "106731582",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Pursuant to the provisions of Regulation 8(2) of the SEBI (Prohibition of Insider Trading) Regulations, 2015, as amended, we wish to inform you that the Board of Directors of the Company, at their Meeting held today i.e., on August 07, 2026, approved amendments to Code of Conduct for Prevention of Insider Trading and Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensit",
+    "doc_id": "106731704",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — Chairman' Speech of the 7th Annual General Meeting of the Company held today i.e., on August 28, 2026",
+    "doc_id": "106760801",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — Proceedings of the 7th Annual General Meeting of the Company held today i.e., on August 28, 2026",
+    "doc_id": "106760802",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 28, 2026.",
+    "doc_id": "106760873",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — Pursuant to the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ), a Meeting of the Board of Directors of the Company was held as scheduled today i.e., August 28, 2026, inter-alia, have considered and approved the issuance of Postal Ballot Notice for approval of Material Related Party Transactions with Hitachi Energy Sweden AB, Hitachi Energy USA",
+    "doc_id": "106760876",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015 read with the SEBI Master Circular No. SEBI/HO/49/14/14(7)2025-CFDPOD2/I/3762/2026 dated January 30, 2026, as amended, this is to inform that Crisil ESG Ratings &Analytics Ltd ( the Rating Agency ), a SEBI registered Category I - ESG Rating Provider, hasindependently assigned rating of Crisil E",
+    "doc_id": "106766502",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Hitachi Energy India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106856820",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"Hitachi Energy India Limited delivers strong Q2FY27 performance: Strong market momentum drives orders, revenue growth and record backlog\".",
+    "doc_id": "106856855",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Updates — 'Intimation regarding change in the corporate office/ correspondence address of the Company s Registrar & Share Transfer Agent KFin Technologies Limited'.",
+    "doc_id": "106872796",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with the SEBI Master Circular No. SEBI/HO/49/14/14(7)2025-CFD-POD2/I/3762/2026 dated January 30, 2026, as amended, this is to inform that NSE Sustainability Ratings and Analytics Limited ( the Rating Agency ), a SEBI registered Category I - ESG Rating Provider, has independently assigned ",
+    "doc_id": "106875532",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Hitachi Energy India makes and installs power-grid equipment and systems: power and traction transformers, high-voltage switchgear (GIS/AIS), grid automation, power-quality products (STATCOM), HVDC links and substations, plus services on its installed base. It sells to transmission utilities, renewable developers, industries, rail and metro, and data centres. In Q2 FY27 orders were 60% products, 34% projects and about 7% service; by sector, utilities were 52%, industries 24% and transport and infrastructure 23%. Exports are stated at 25-30% of revenues, and the order backlog was Rs 33,335.4 crore at 30 September 2026.",
+  "new": [
+   {
+    "name": "Battery energy storage systems (BESS) - first order",
+    "kind": "business_line",
+    "what": "In Q1 FY27 the company won its first BESS project, a 165 MW / 330 MWh system in Andhra Pradesh for a commercial and industrial customer. It supplies everything except the batteries: design, power conversion (PCS), automation, grid connection and the software integration of the battery. Management says batteries are about 60% of a storage project and the rest is within its scope. It will validate the technology on this first project before scaling.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "First order in Q1 FY27 (April-June 2026); the modular solution was unveiled at the May 2026 Investor Day",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management cites about 80 GW of battery storage over the next 5-6 years (CEA), and cabinet approvals that include 50 GWh of battery storage; batteries are about 60% of a project and the remainder is within the company's scope"
+    },
+    "numbers_note": "The value of the first order is not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give the size of the first project in MW/MWh but no rupee value, revenue or target. Management only says the order pipeline is robust and that it will scale slowly after validating the technology.",
+    "earnings_effect": "Margins are not disclosed. Management says the technology needs to mature, the PCS is not yet localised, and margins will reach desired levels only gradually.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We do everything except the batteries."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, you remove the batteries, and the remainder is within our scope."
+     },
+     {
+      "doc": "T2",
+      "quote": "We need to do a lot of localization in this segment."
+     }
+    ],
+    "watch": "Only one order has been won, nothing has been executed yet, and key content is still imported, so both volume and margin are unproven."
+   },
+   {
+    "name": "Data centre customers (India and Asia Pacific)",
+    "kind": "customer_class",
+    "what": "Data centres have become a fast-growing source of orders for transformers, GIS, substations and automation. The company reports multiple hyperscaler orders in both Q1 and Q2 FY27, including a 40 x 2500 kVA project in Hyderabad. It supplies India, South-East Asia and Asia Pacific, and has no US data-centre orders in its backlog. Management calls it a positive surprise that has only just started.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Visible in orders from FY26; described in November 2026 as having only just started",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "India data-centre capacity of 1.57 GW in August 2026 is projected at 5-8 GW by 2030; the company's addressable share is stated as 15% (earlier 15-20%) of data-centre capex"
+    },
+    "numbers_note": "The only size indicator is the February 2026 statement that data centres were a high single-digit share of orders; the company does not split backlog or revenue by segment.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Data centres were a high single-digit share of order intake in February 2026 and management expects them to grow faster than the rest. The market projections of 5-8 GW by 2030 are stated to be market estimates, not company guidance.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As I said, data center has come as a positive surprise, it is only just started."
+     },
+     {
+      "doc": "T4",
+      "quote": "Contribution from the data center and overall our order is still a single digit,"
+     },
+     {
+      "doc": "T3",
+      "quote": "for every data center, 15% of data center capex is Hitachi Energy."
+     }
+    ],
+    "watch": "The company gives no rupee figures, data-centre orders fell 50% year on year in Q2 FY26, and management says government support is needed for the pipeline to materialise."
+   },
+   {
+    "name": "Grid-to-rack pre-engineered solution for data centres",
+    "kind": "product",
+    "what": "This is a new pre-engineered package covering power from the grid connection down to rack level, meant to cut the time needed to power a data centre. It has been launched and is under discussion with customers, but no order is reported. Management says it will be manufactured in India when orders come.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Shown at the investor meet in Mumbai in May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figures are given; the stage is 'launched' in the sense of being offered, with no sales yet.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no orders, revenue or target for this product.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Grid-to-rack solutions we have already launched. We are discussing with the customers."
+     }
+    ],
+    "watch": "No customer has yet ordered it."
+   },
+   {
+    "name": "Rs 4,000 crore capacity programme, including the Karjan large power transformer plant",
+    "kind": "capacity",
+    "what": "The board approved a further Rs 2,000 crore in May 2026, on top of Rs 2,000 crore announced in October 2024. The new money mainly funds a greenfield plant at Karjan, Vadodara for large power and HVDC converter transformers, adding 30-40 GVA and roughly doubling that capacity. Construction began in June 2026 with commissioning targeted for December 2028. Most of the earlier projects (transformers, high-voltage products, grid automation, two more power-quality lines) are targeted for completion by the end of next year.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "First Rs 2,000 crore announced October 2024; second Rs 2,000 crore approved 25 May 2026; Karjan construction began June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 4000,
+     "target": "Karjan plant targeted for commissioning by December 2028; majority of other projects targeted for completion by the end of next year",
+     "market": null
+    },
+    "numbers_note": "Rs 4,000 crore is the cumulative programme; Rs 2,000 crore of it is the May 2026 approval, which covers Karjan among other initiatives.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capacity is given in GVA (30-40 GVA, doubling large transformer capacity), but the documents give no revenue per GVA or asset-turn figure. Karjan only starts producing at the end of 2028, and no orders have yet been booked for it.",
+    "earnings_effect": "Depreciation is already rising with the capex, and interest income on the QIP cash will fall as it is deployed. Management expects volume leverage and more localisation to help over time.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "With this, our total cumulative capex stands close to Rs. 4,000 Crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "would be in the range of 30 GVA. Additionally doubling the capacity."
+     },
+     {
+      "doc": "T1",
+      "quote": "Majority of these projects are targeted for completion by the end of next year"
+     }
+    ],
+    "watch": "Early spending ran well behind plan (Rs 155 crore used against about Rs 700 crore envisaged for FY26, per an analyst in February 2026), and the big plant adds nothing before late 2028."
+   },
+   {
+    "name": "Two large domestic HVDC projects moving into execution (Bhadla-Fatehpur and Khavda-Nagpur)",
+    "kind": "order",
+    "what": "HVDC is an existing business, but two very large domestic links won earlier are only now starting to feed revenue. Management says about 10% of one and 4-5% of the other has been recognised cumulatively. HVDC revenue was about Rs 1,100 crore in FY26, roughly 15% of sales. Management expects at least four to five more HVDC projects in the next 12-24 months and claims a 50% market share.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Bhadla-Fatehpur contracts signed April 2025; revenue recognition began in FY26-FY27",
+    "numbers": {
+     "revenue_cr": 1100,
+     "revenue_period": "FY26 (approximate, all HVDC)",
+     "share_of_sales_pct": 15,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "At least four to five HVDC projects expected in the next 12 to 24 months, including an approved 800 kV VSC project"
+    },
+    "numbers_note": "The company does not disclose the HVDC backlog. In November 2025 it put the non-HVDC backlog at close to Rs 10,000 crore out of Rs 29,412.6 crore, which implies roughly Rs 19,400 crore of HVDC at that time. The documents are inconsistent on which project is further along: T1 says Bhadla is at 10% and Khavda at 4-5%, while T2 said Khavda was picking up and Bhadla starting.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "An implied HVDC backlog of about Rs 19,400 crore (November 2025), executed over the stated 48-54 months, is roughly Rs 4,300-4,900 crore a year. That is over 40% of trailing sales of Rs 10,327 crore, though the share would be lower if total sales keep growing.",
+    "earnings_effect": "Management calls HVDC margin-accretive. However, material cost has risen with the project mix, and HVDC contract assets cut H1 FY27 operating cash flow to Rs 91 crore from Rs 874 crore.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The first one is the Bhadla, which is 10% of revenue, and the last one, Khavda, is in the range of"
+     },
+     {
+      "doc": "T1",
+      "quote": "In our view, the next 12 to 24 months, at least four to five projects are coming in."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have reported Rs 91 crores vs Rs 874 crores last year."
+     }
+    ],
+    "watch": "Execution over four-plus years ties up working capital, and the CFO would not explain the margin mix of HVDC revenue."
+   },
+   {
+    "name": "European grid-expansion order (TenneT), about Rs 1,700 crore",
+    "kind": "order",
+    "what": "In Q1 FY27 the company booked about Rs 1,700 crore for work on three European transmission links that together deliver 6 GW of clean power. Management describes its role as mainly services and support from India. It is the largest single order of the year, equal to about 16% of trailing sales. Analysts treated it as an HVDC order.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Q1 FY27 (April-June 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1700,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The value is management's approximate figure for a combination of three orders. The documents describe it both as a 2 GW wind evacuation project and as three links delivering 6 GW. The execution period is not stated.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Rs 1,700 crore is about 16% of trailing sales of Rs 10,327 crore; spread over an assumed three to four years it would be roughly 4-5% of current annual sales. The spread is an assumption, as the documents give no execution period.",
+    "earnings_effect": "Not stated for this order; management says exports overall carry margins 3-4% higher than domestic.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The approximate value of order is around INR 1,700 crs."
+     },
+     {
+      "doc": "T2",
+      "quote": "these three links will deliver 6 GW of clean electricity to the grid"
+     }
+    ],
+    "watch": "Execution timing is undisclosed, and management did not confirm that more such global orders will follow."
+   },
+   {
+    "name": "Dedicated Service business unit",
+    "kind": "business_line",
+    "what": "The company has set up a separate Service business unit to sell upgrades, extensions, service-level agreements and digital monitoring to its large installed base in India. Service orders grew 77.1% year on year in Q2 FY27 and were about 7% of orders. The focus is domestic for now, with more field staff and productised and digital offerings.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Separate global Service business unit described in February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 77.1,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Growth is in Q2 FY27 service order intake, not revenue; the 7% is service's share of Q2 FY27 orders.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Service was about 7% of Q2 FY27 orders and growing faster than the total; no revenue figure or target is given.",
+    "earnings_effect": "Management says rising service and export orders will work in favour of margins over time; no margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Service represented approximately 7% of orders."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our Service business is demonstrating strong momentum, with order intake growing 77.1% YoY in"
+     },
+     {
+      "doc": "T4",
+      "quote": "so we created the separate global BU Service including in India"
+     }
+    ],
+    "watch": "One quarter's growth came off a small base, and service was only a high single-digit share of orders a year earlier."
+   },
+   {
+    "name": "Exports at 25-30% of revenue",
+    "kind": "geography",
+    "what": "Exports are not new, but they have risen from about 15% to 25-30% of revenue and carry better margins. Export orders grew 41% year on year in Q2 FY27, with wins across Asia, Africa, the Middle East, Europe and the USA. They come through allocated markets, global feeder factories and component supply to group plants. Management says exports will not be pursued at the cost of the domestic market.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Built up over recent years from about 15% of the business",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 25,
+     "growth_pct": 41,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Exports to stay in a 25%-30% range of revenues, excluding large HVDC orders",
+     "market": null
+    },
+    "numbers_note": "Share is management's run-rate figure (about 25%, range 25-30%), stated excluding large HVDC orders; the 41% growth is Q2 FY27 export orders.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management repeatedly states exports at 25-30% of revenues and intends to stay in that band.",
+    "earnings_effect": "Exports earn about 3-4 percentage points more margin than domestic business overall.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Export contribution on the revenues is around 25%."
+     },
+     {
+      "doc": "T1",
+      "quote": "Overall basis, yes. Some products may vary here and there, but overall basis, yes. 3% - 4%"
+     },
+     {
+      "doc": "T1",
+      "quote": "The export orders in Q2 FY27 grew 41%"
+     }
+    ],
+    "watch": "Part of the exports are related-party sales to group companies, and unrealised forex swings (Rs 88.1 crore loss in Q2 FY27) grow with foreign-currency exposure."
+   },
+   {
+    "name": "1150 kV ultra-high-voltage AC readiness",
+    "kind": "technology",
+    "what": "India has approved its first 1150 kV AC transmission system. The company says it designed, built and fully tested a 1150 kV transformer in India about seven years ago, and that the transformer, hybrid switchgear and automation are fully localised. No order has been won yet; management confirms the newly approved projects are in its prospective pipeline.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Technology tested about seven years ago; system approved by government in 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "An analyst cited three recently approved projects totalling more than Rs 75,000 crore; management said it does not yet know its addressable share"
+    },
+    "numbers_note": "The Rs 75,000 crore figure is an analyst's statement on the call, not the company's.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says it does not know the addressable market because the form in which the projects will be tendered is not known.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "first-ever 1150 kV AC system to strengthen inter-regional connectivity."
+     },
+     {
+      "doc": "T1",
+      "quote": "From a readiness standpoint, we are ready."
+     }
+    ],
+    "watch": "The projects have not been tendered and their scope and timing are unknown."
+   },
+   {
+    "name": "Grid-forming STATCOM",
+    "kind": "product",
+    "what": "The company delivered what it describes as India's first grid-forming STATCOM project, a 400 kV, 2 x 550 MVAR installation at Fatehgarh, and won a further STATCOM order in Q2 FY27. It is adding two more power-quality production lines in Bengaluru. Management says synchronous condensers recently ordered in the market do not replace STATCOMs.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First grid-forming project delivered in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value, revenue or target for STATCOM is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "first grid-forming STATCOM projects, 400 kV, 2x"
+     },
+     {
+      "doc": "T1",
+      "quote": "SYNCON is not replacing STATCOMs."
+     }
+    ],
+    "watch": "The documents give no figures to show how large this product line is."
+   },
+   {
+    "name": "Semiconductor and precision-manufacturing customers",
+    "kind": "customer_class",
+    "what": "Industries doubled to 24% of Q2 FY27 orders. Management points to precision manufacturing and semiconductor plants that need very high power reliability, and reports a service order from a semiconductor customer. It layers digital predictive-maintenance services on top of equipment for these customers.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Called out in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 24% is the share of all industries in Q2 FY27 orders, not semiconductors alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value is given for semiconductor orders; customer names are withheld.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "the breadth of our service orders, including an order from a semiconductor customer, reflecting"
+     }
+    ],
+    "watch": "Only one semiconductor order is specifically mentioned and it is unsized."
+   },
+   {
+    "name": "EconiQ SF6-free switchgear technology",
+    "kind": "product",
+    "what": "The company booked its first order in India for EconiQ, the group's SF6-free technology, in Q2 FY26. Management cites it as an example of what the royalty paid to the parent buys.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First India order in Q2 FY26 (July-September 2025)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value or target is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "AIS extensions and repair & retrofitting, and the first EconiQorder in"
+     }
+    ],
+    "watch": "A single first order with no follow-up mentioned in later calls."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Three orders for European grid-expansion transmission links (TenneT), mainly services and support from India, booked in Q1 FY27",
+    "customer": "TenneT",
+    "value_cr": 1700,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "The approximate value of order is around INR 1,700 crs."
+   },
+   {
+    "date": null,
+    "what": "First BESS project, 165 MW / 330 MWh in Andhra Pradesh, end to end excluding batteries, booked in Q1 FY27",
+    "customer": "A commercial and industrial customer (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "The second project marks a major milestone for Hitachi Energy India."
+   },
+   {
+    "date": null,
+    "what": "56 bays of 400 kV GIS and 12.8 km of 400 kV gas-insulated busbar for pooling stations, booked in Q1 FY27",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "The project will support a 100 GW solar park"
+   },
+   {
+    "date": null,
+    "what": "Four TBCB transmission orders including a STATCOM order, booked in Q2 FY27",
+    "customer": "Two leading EPC players (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "orders were four TBCB orders from two leading EPC players, including a STATCOM order."
+   },
+   {
+    "date": null,
+    "what": "40 x 2500 kVA data centre project in Hyderabad, booked in Q1 FY27",
+    "customer": "A leading Indian multinational conglomerate (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "notable project among these is a 40 × 2500 kVA data center project in Hyderabad, awarded by"
+   },
+   {
+    "date": null,
+    "what": "Multiple data centre orders from global hyperscalers in Q2 FY27",
+    "customer": "Global hyperscalers (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "with multiple orders from global hyperscalers."
+   },
+   {
+    "date": null,
+    "what": "Service upgrade of HVDC control and protection, booked in Q4 FY26",
+    "customer": "MSETCL",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "No. The service upgrade is from India. It is for our customers in MSETCL, upgrade of control"
+   },
+   {
+    "date": null,
+    "what": "Service order from a semiconductor customer in Q2 FY27",
+    "customer": "A semiconductor customer (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "the breadth of our service orders, including an order from a semiconductor customer, reflecting"
+   }
+  ],
+  "order_book": {
+   "value_cr": 33335.4,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "As a result, we closed the quarter with a strong order backlog of Rs 33,335.4 crores, representing"
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-16",
+    "kind": "partnership",
+    "with": "Bharat Heavy Electricals Limited (BHEL), consortium partner; customer Adani Energy Solutions group",
+    "what": "Consortium to design and execute the Bhadla III to Fatehpur HVDC link; the customer proposed moving its contract obligations from one Adani Energy Solutions subsidiary (RPPTL) to another (AESL Projects Limited) by a novation agreement.",
+    "opens": "Execution of one of the two very large domestic HVDC projects in the backlog.",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "from Rajasthan Part I Power Transmission Limited (RPPTL ), by the consortium of Hitachi Energy India Limited (INHE)"
+   },
+   {
+    "date": "2026-08-28",
+    "kind": "partnership",
+    "with": "Hitachi Energy Sweden AB, Hitachi Energy USA Inc. and Hitachi Energy Ltd., Switzerland (group companies)",
+    "what": "The board approved a postal ballot seeking shareholder approval for material related-party transactions with these group companies.",
+    "opens": "Continued large-scale trade with the parent group, which underlies export supply and technology sourcing; the notice text and amounts are not in the documents.",
+    "value_cr": null,
+    "doc": "F027",
+    "quote": "Ballot Notice for approval of Material Related Party Transactions with Hitachi Energy Sweden AB,"
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Hitachi Energy parent group",
+    "what": "The company pays royalty to the parent for technology and does no R&D spending of its own; new offerings for data centres and energy storage are sourced this way.",
+    "opens": "Access to the group's new products (grid-to-rack, BESS solution, SF6-free switchgear) for localisation in India.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "Our R&D spend is all managed centrally."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Government approvals are turning grid plans into funded investment: recent cabinet approvals including PM-DHARA and Green Energy Corridor Phase III cover about Rs 1.86 lakh crore, including 50 GWh of battery storage.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "with around Rs 1.86 lakh crores of investments moving forward"
+   },
+   {
+    "condition": "Data centre build-out in India and Asia Pacific is adding concentrated new power demand and equipment orders.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Electricity demand from data centers could reach anywhere between 15- 17 GW by 2032."
+   },
+   {
+    "condition": "Energy storage is being required alongside renewable projects, creating a domestic BESS market.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "It has been mandated that every renewable energy needs to have energy storage."
+   },
+   {
+    "condition": "Supply-chain pressure, raw-material inflation and higher freight costs; 60-65% of orders have commodity pass-through but freight inflation cannot be passed on.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "But some other things where we cannot pass are like inflated freight, we are just looking at how to manage it."
+   },
+   {
+    "condition": "Reported entry of Chinese transformer and GIS makers into the Indian market with local-content conditions; management does not see a material impact.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "No, we do not see any major threat now."
+   }
+  ],
+  "summary": "Most of what is driving Hitachi Energy India is more of its existing grid business, not something new. Sales rose 63.5% in the latest quarter as two very large HVDC projects and a record Rs 33,335 crore backlog moved into execution. HVDC was about 15% of FY26 sales and could exceed a quarter of sales at peak execution. The genuinely new items are battery energy storage (a first order in Q1 FY27, unsized), data centre customers (a high single-digit share of orders early in 2026), a grid-to-rack data centre product with no orders yet, and a Rs 1,700 crore European order. Around these sit a Rs 4,000 crore capacity programme, whose biggest plant doubles large transformer capacity only from December 2028, and a new Service unit whose orders grew 77% in Q2 FY27. On earnings, management says exports earn 3-4 points more margin and HVDC is margin-accretive. Against that, material cost has risen with the project mix, profit before tax grew only 22% in Q2 FY27 after an Rs 88.1 crore notional forex loss, and H1 operating cash flow fell to Rs 91 crore as HVDC contract assets built up. Still unproven are BESS margins and scale, any sales of grid-to-rack, orders for the 1150 kV system, and whether the capex is delivered on time; the company gives no rupee figures for any of the new segments.",
+  "nothing_new_because": null
+ }
+}

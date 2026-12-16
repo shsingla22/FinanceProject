@@ -1,0 +1,1152 @@
+{
+ "symbol": "LLOYDSME",
+ "stamp": "591fa6c28312d16d82ecb8ac863a13ef",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:52:43",
+ "usage": {
+  "input": 152274,
+  "output": 25020,
+  "seconds": 221
+ },
+ "cost_usd": 2.218992,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 23901.0,
+   "sales_prev_ttm_cr": 8904.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 5673.0,
+   "sales_growth_latest_quarter": 0.553395399780942,
+   "opm_pct": 31.0,
+   "industry": "Industrial Minerals",
+   "broad_industry": "Minerals & Mining",
+   "market_value_rank": 110
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853497",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106747015",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106617373",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526615",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448829",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106842800",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106735672",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on 12th November, 2025",
+    "doc_id": "106439936",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on 12th November, 2025",
+    "doc_id": "106439954",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — Intimation of subscribing upto 20% Equity Stake in LT Gondwana Skill Hub Private Limited",
+    "doc_id": "106440188",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — 'Disclosure under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations )'.",
+    "doc_id": "106440232",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on 10th December, 2025.",
+    "doc_id": "106465349",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Outcome of Board Meeting — Outcome of the Board meeting held on 10th December, 2025.",
+    "doc_id": "106465352",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — Approval to acquire upto 50% Equity Stake in Nexus Holdco FZCO by Lloyds Global Resources FZCO, Wholly Owned Subsidiary of the Company",
+    "doc_id": "106465362",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Press Release — Press Release dated 10th December 2025 - Lloyds Metals and Energy Limited and Tata Steel Limited have entered into a non- binding Memorandum of Understanding",
+    "doc_id": "106465390",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on 31st December, 2025",
+    "doc_id": "106483778",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on 31st December, 2025",
+    "doc_id": "106483782",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Conversion — Allotment of Equity Shares upon Conversion of Preferentially Issued Convertible Warrants to Promoter and Non-Promoters",
+    "doc_id": "106483798",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Updates — Intimation for Operational Update for 9MFY26",
+    "doc_id": "106485179",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Agreements — Intimation for entering into Sale of Shares and Claims Agreement by Lloyds Global Resources FZCO , Wholly-owned Subsidiary of the Company.",
+    "doc_id": "106499351",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Updates — Informed the Exchange regarding Update on Acquisition of Equity Stake in Hexa Energy W2 Private Limited",
+    "doc_id": "106503879",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "General Updates — Intimation about clarification in disclosure made under Regulation 30 dated 16th January,2026, for entering into Sale of Shares and Claims Agreement by Lloyds Global Resources FZCO, Wholly-owned Subsidiary of the Company.",
+    "doc_id": "106505156",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Agreements — Intimation for termination of Monitoring Agency Agreement by Monitoring Agency forpreferential issue of warrants.",
+    "doc_id": "106518167",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on 03rd February, 2026 under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106518415",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on 03rd February, 2026 under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106518417",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Acquisition — Intimation of incorporation of wholly owned subsidiary in Maharashtra, India",
+    "doc_id": "106518445",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Capacity addition — Intimation of approval of Second Slurry Pipeline Project",
+    "doc_id": "106518452",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Appointment — Intimation of designation of Mr. Ashit Patni, Chief Marketing Officer, as Senior Managerial Personnel of the Company with effect from 03rd February, 2026.",
+    "doc_id": "106518457",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Capacity addition — Intimation of Approval of increase in capacity of Pellet Plants at Konsari",
+    "doc_id": "106518464",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Acquisition — Intimation of Investments by Lloyds Global Resources FZCO, Wholly Owned Subsidiary of the Company.",
+    "doc_id": "106518472",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Acquisition — Intimation for Incorporation of step down subsidiary.",
+    "doc_id": "106539022",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Acquisition — Intimation for Acquisition of shares by Lloyds Steel Private Limited, wholly owned subsidiary Company.",
+    "doc_id": "106545753",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — Intimation for Appointment of Monitoring Agency.",
+    "doc_id": "106545757",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Acquisition — Intimation for incorporation of a wholly owned subsidiary Company.",
+    "doc_id": "106547372",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on 13th March, 2026",
+    "doc_id": "106557114",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Acquisition — Intimation for approval to acquire equity stake in an entity in Cayman Islands by Lloyds Global Resources FZCO, wholly owned subsidiary of the Company",
+    "doc_id": "106557135",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "General Updates — Intimation of Release dated 16th March, 2026",
+    "doc_id": "106557882",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Acquisition — Intimation of Completion of acquisition of the CHEMAF Group of companies by Virtus Lloyds Minerals Holding, a step-down subsidiary of the Company",
+    "doc_id": "106574020",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — Intimation for Operational Update for FY26",
+    "doc_id": "106576989",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "General Updates — Intimation of successfully commissioning of Second 4 MTPA Pellet Plant at Konsari in record time of 16 months from the date of commencement of construction.",
+    "doc_id": "106607700",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Lloyds Metals And Energy Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106610232",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on 05th May, 2026 to consider and approve: issuance of security, Acquisition of equity stake by wholly owned subsidiary Company, re-appointment of directors and Alteration of Articles of Association.",
+    "doc_id": "106610258",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Updates — Intimation of Book Closure",
+    "doc_id": "106640348",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — Intimation regarding dispatch of letters to those Shareholders whose email addresses are not registered with Company/RTA/DPs.",
+    "doc_id": "106643914",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Acquisition — Intimation for subscription of shares by Lloyds Steel Private Limited, wholly owned subsidiary of the Company.",
+    "doc_id": "106664656",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — Intimation for Operational Update for Q1FY27",
+    "doc_id": "106683261",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "General Updates — Update on Acquisition of Equity Stake In Hexa Energy MH3 Private Limited",
+    "doc_id": "106686692",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Action(s) taken or orders passed — Intimation under Regulation 30 of Securities and Exchange Board of India (Listing Obligation and Disclosure requirements) Regulations, 2015",
+    "doc_id": "106712444",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Lloyds Metals And Energy Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106735216",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 10, 2026. to consider and approved appointment of Director and Acquisitions.",
+    "doc_id": "106735292",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Action(s) taken or orders passed — Intimation Under Regulation 30 Of Securities And Exchange Board Of India (Listing Obligation And Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106778958",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-13",
+    "title": "Acquisition — Intimation for Incorporation of step down subsidiary",
+    "doc_id": "106779865",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on 21st September, 2026",
+    "doc_id": "106786130",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Capacity addition — Intimation of increase in capacity of DRI Plants at Ghugus and Konsari.",
+    "doc_id": "106786148",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — Update on Acquisition of Equity Stake in Thriveni Earthmovers and Infra Private Limited",
+    "doc_id": "106798333",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — Intimation for Operational Update for H1FY27",
+    "doc_id": "106804599",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "General Updates — Update on Acquisition of Equity Stake in Thriveni Earthmovers and Infra Private Limited.",
+    "doc_id": "106811571",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on 14th October, 2026.",
+    "doc_id": "106817281",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "General Updates — Update on Acquisitions",
+    "doc_id": "106830760",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on 03rd November, 2026",
+    "doc_id": "106842666",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Capacity addition — Approval for Setting up of 360 MW Thermal Power Plant by the Company at Konsari, Maharashtra",
+    "doc_id": "106842871",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Acquisition — Approval for further investment in Thriveni Earthmovers and Infra Private Limited, subsidiary of the company, by way of subscription to rights issue / further issue of capital.",
+    "doc_id": "106842872",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Issue of Securities — Approval for Raising of Funds through Issuance of Foreign Currency Denominated Notes) and/or INR Non-Convertible Debentures ( INR NCDs ) and/or Other Debt Securities in one or more tranches.",
+    "doc_id": "106842875",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Acquisition — Intimation for Incorporation of Step down subsidiary",
+    "doc_id": "106869788",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Acquisition — Intimation for Incorporation of Step down subsidiary",
+    "doc_id": "106874102",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Lloyds Metals and Energy mines iron ore at Surjagarh in Gadchiroli, Maharashtra (about 26 million tonnes a year of saleable ore) and sells ore, pellets, sponge iron (DRI) and power, mainly to steel makers in central and southern India, with 29% of pellet sales exported. Since FY26 it also consolidates Thriveni Earthmovers, a contract miner (mine developer and operator) for iron ore, coal, manganese, baryte and gold, and since March 2026 copper operations in the Democratic Republic of Congo. In H1 FY27 standalone revenue was ₹9,545 crore, Thriveni's revenue was ₹4,608 crore (part of it earned from Lloyds itself) and consolidated revenue was ₹12,823 crore. Value-added products (pellets, DRI, power) were 61% of standalone revenue in Q2 FY27, against 43% a year earlier.",
+  "new": [
+   {
+    "name": "Merchant pellets (two 4 mtpa plants at Konsari)",
+    "kind": "product",
+    "what": "The company had no pellet business until the first 4 million tonne plant started commercial production at the end of Q2 FY26; the second 4 million tonne plant was commissioned in May 2026. Both run above rated capacity, fed by captive ore through an 85 km slurry pipeline, and are being debottlenecked while a third plant is added. Pellets are the main reason the standalone margin rose to 38% in H1 FY27, and exports now reach Kenya, South Korea, Indonesia and China.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "First plant began commercial production at the end of Q2 FY26; second plant commissioned May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY27 pellet production of 7.75-8 million tonnes; \"This year, our volume should touch about 8 million tons. And next year, it should be around 9.5 million tons.\"; long-term 12 million tonnes with a third plant",
+     "market": null
+    },
+    "numbers_note": "The documents give no separate rupee revenue for pellets. Production was 2.11 million tonnes in Q2 FY27 and 3.81 million tonnes in H1 FY27, at a realisation of ₹11,348 and ₹11,520 per tonne and EBITDA of ₹4,604 and ₹4,988 per tonne. Value-added products as a group (pellets, DRI, power) were 61% of standalone revenue in Q2 FY27.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "About 8 million tonnes a year at the Q2 FY27 realisation of ₹11,348 per tonne is roughly ₹9,100 crore a year, against trailing consolidated sales of ₹23,901 crore, and volume is guided to about 9.5 million tonnes next year. Roughly 1 million tonnes or more will be used internally once the steel plant runs.",
+    "earnings_effect": "Higher margin than the company average: pellet EBITDA was ₹4,604 per tonne in Q2 FY27 on a realisation of ₹11,348, and management names the richer mix as a structural cause of the 542 basis point rise in the H1 standalone EBITDA margin to 38.33%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We remain among the most competitive and largest merchant pellet producers in the country."
+     },
+     {
+      "doc": "T1",
+      "quote": "Realization stood at INR11,348 per ton in quarter Q2 and INR11,520 for H1 with EBITDA of INR4,604 and INR4,988 per ton, respectively."
+     },
+     {
+      "doc": "T1",
+      "quote": "products now contribute 61% of stand-alone revenue and 67% of EBIT in quarter 2 versus 43% and 49% a year ago."
+     }
+    ],
+    "watch": "Pellet prices are cyclical (EBITDA per tonne fell from ₹5,803 in Q1 to ₹4,604 in Q2 FY27) and extra volume has had to go to more distant and export markets at lower realisations."
+   },
+   {
+    "name": "Thriveni Earthmovers – contract mining (MDO) business",
+    "kind": "acquisition",
+    "what": "Thriveni is a mine developer and operator for iron ore, coal, manganese, baryte and gold, consolidated for the first time in FY26. It mines Lloyds' own Surjagarh deposit and works for third parties such as NTPC and Odisha mine owners. Lloyds raised its holding to 71.89% in September 2026 through a ₹606.76 crore rights subscription, and approved a further investment in November 2026.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Consolidated from FY26 (nine months consolidated in FY26)",
+    "numbers": {
+     "revenue_cr": 4608,
+     "revenue_period": "H1 FY27 (Thriveni consolidated, including work done for Lloyds)",
+     "share_of_sales_pct": null,
+     "growth_pct": 43,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1000,
+     "target": "\"And FY '27 revenue guidance of INR10,000 plus.\" FY27 EBITDA \"should be close to INR3,000 crores\" (February 2026); full-year EBITDA margin guidance of 28% to 30% was restated in August 2026, while H1 FY27 margin came in at 19.18%",
+     "market": null
+    },
+    "numbers_note": "Thriveni's revenue includes mining done for Lloyds itself, which is eliminated on consolidation, so its share of consolidated sales cannot be read off directly. The capex figure is the roughly ₹1,000 crore management cited for FY27 on the May 2026 call. H1 FY27 EBITDA was ₹884 crore; Q2 FY27 margin fell to 11.65%.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "FY27 revenue guidance is ₹10,000 crore plus, but a large part is captive work for Lloyds that is netted out; third-party growth is guided from Odisha iron ore (34-35 million tonnes in FY27), NTPC coal and Tata Steel equipment rental. The external portion is not stated, so this band is a judgement.",
+    "earnings_effect": "Lower margin than the core business and the least EBITDA-accretive segment by management's own description: H1 FY27 EBITDA margin was 19.18% against 38.33% standalone. Management calls it a steady business and says margins are weakest in the monsoon quarter and were hit further by diesel and explosives prices.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "EBITDA for H1 came at INR884 crores, up 85% year-on-year with margins at 19.18%, an expansion of 436 basis points over the last year."
+     },
+     {
+      "doc": "T4",
+      "quote": "Yes, so FY '26 we are looking at a revenue guidance of around INR7,500 plus crores. And FY '27 revenue guidance of INR10,000 plus."
+     },
+     {
+      "doc": "T1",
+      "quote": "Q2 always being rainy season, it has been historically that Q2 is always low."
+     }
+    ],
+    "watch": "The 28-30% full-year margin guidance looks hard to meet after an 11.65% Q2, fuel cost pass-through with clients is still being negotiated, and a disputed NTPC wage receivable of about ₹300 crore carries no provision."
+   },
+   {
+    "name": "Copper and cobalt in the DRC (Surya Mines and Chemaf)",
+    "kind": "business_line",
+    "what": "Lloyds entered copper by taking 50% of Nexus Holdco (Surya Mines, a 12,000 tonne a year cathode plant that began commercial production in March 2026) and 49% of a joint venture with US-based Virtus that bought the Chemaf group in March 2026. Chemaf's two complexes, Etoile and Mutoshi, have captive ore, captive sulphuric acid plants and power allocations, and are to be completed by end FY27 and produce in FY28. Chemaf is fully consolidated because Lloyds has operational control.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Surya stake approved December 2025, commercial production March 2026; Chemaf acquisition completed March 2026",
+    "numbers": {
+     "revenue_cr": 168,
+     "revenue_period": "Q2 FY27 (copper segment total income US$19.78 million)",
+     "share_of_sales_pct": 3,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2550,
+     "target": "\"At full potential, these operations will produce 74,000 tons of copper and 20,000 tons of cobalt a year.\" FY27 copper production target is 5,850 tonnes, cut from 8,000 tonnes a quarter earlier",
+     "market": null
+    },
+    "numbers_note": "Converted at ₹85 per US$, as the documents give no rate. Revenue is US$19.78 million total income for Q2 FY27 on 1,636 tonnes of copper, about 3% of the quarter's ₹5,673 crore consolidated sales. Capex is the roughly US$300 million plus that management said in August 2026 was needed to complete the Chemaf plants. Chemaf carries about US$800 million of debt, which management expects to settle at around US$500 million long term.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "74,000 tonnes of copper at the US$14,500 per tonne management quoted is about US$1.07 billion, or roughly ₹9,100 crore at ₹85, before cobalt. That is about 38% of today's ₹23,901 crore sales, but full potential is not dated and group sales will be larger by then; the documents give no cobalt price.",
+    "earnings_effect": "Management says copper at current prices is very profitable at EBITDA and PAT level, but gave no margin for Chemaf. Q1 FY27 showed an EBITDA loss of US$2.63 million and Q2 an EBIT of US$4.86 million. Because Lloyds owns 49% of Chemaf, 51% of its profit goes to minority shareholders even though sales and debt are consolidated in full.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "At full potential, these operations will produce 74,000 tons of copper and 20,000 tons of cobalt a year."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are confident of completing them by the end of this financial year and have them in production in FY28."
+     },
+     {
+      "doc": "T1",
+      "quote": "So I think 5,850 is the target that we are looking for the full year."
+     }
+    ],
+    "watch": "Surya is running below plan on third-party ore, costly sulphuric acid and diesel; Chemaf is unfinished, its debt restructuring is promised but not closed, and the country carries political risk."
+   },
+   {
+    "name": "Entry into steel making – 1.2 mtpa wire rod plant",
+    "kind": "capacity",
+    "what": "The company is building its first steel plant: a blast furnace, coke oven, arc furnace and rolling mill to make 1.2 million tonnes a year of wire rod. It is in pre-commissioning, and marks the move from selling ore, pellets and sponge iron to selling finished steel. On the latest call the steel plant and wire rod mill slipped by about a quarter.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Under construction; blast furnace and coke oven due in Q4 FY27, steel plant and wire rod mill in \"Q1 2027\" as stated on the November 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"FY28 our steel plant would be operational fully. So we'll be having a production of 1 million tons which is 75%, 80% of the capacity.\"",
+     "market": null
+    },
+    "numbers_note": "No revenue, price or project cost is given for the wire rod plant on its own. The May 2026 guidance of about 150,000 tonnes of wire rod in FY27 looks unlikely after the delay stated in November 2026.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About 1 million tonnes in FY28 on 1.2 million tonnes of capacity. No wire rod price is stated; even at the sponge iron realisation of ₹31,040 per tonne that is about ₹3,100 crore, partly replacing pellets and sponge iron now sold outside.",
+    "earnings_effect": "Not stated for steel specifically. Management says each step must be EBITDA-accretive to get capital and that about 2.4 million tonnes of ore and pellets will be consumed internally by FY28.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Blast furnace and coke oven should get started in Q4. And steel plant and wire rod mill should get started in Q1 2027."
+     },
+     {
+      "doc": "T1",
+      "quote": "It delayed by a quarter or so, the steel plant particularly, but it's a huge plant."
+     },
+     {
+      "doc": "T3",
+      "quote": "FY28 our steel plant would be operational fully. So we'll be having a production of 1 million tons which is 75%, 80% of the capacity."
+     }
+    ],
+    "watch": "The company has never made steel, the plant has already slipped a quarter, and no margin or price has been given."
+   },
+   {
+    "name": "BHQ (low-grade ore) beneficiation",
+    "kind": "technology",
+    "what": "The company is building a large plant to upgrade banded hematite quartzite, a low-grade ore most Indian mines treat as waste, into 66-67% iron concentrate. A pilot plant gave a 38% yield, equipment is ordered, forest land is secured and BHQ is already being mined and stockpiled. It extends the life and quality of the ore base (706 million tonnes of BHQ against 157 million tonnes of direct-shipping ore).",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Pilot plant completed; first 30 million tonne throughput phase to be commissioned by March 2028, with benefits from FY29",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "30 million tonnes throughput in the first phase, 45 million tonnes after expansion; output of 16 to 17 million tonnes \"in 2 phases\"",
+     "market": null
+    },
+    "numbers_note": "No separate project cost is given. Commissioning has moved from December 2027 (May 2026 call) to March 2028 (August 2026 call), with benefits now placed in FY29.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says usable iron ore stays at 26 million tonnes a year throughout, so the beneficiated ore mainly replaces and upgrades existing volume instead of adding tonnes; no revenue figure is given.",
+    "earnings_effect": "Management expects higher ore EBITDA per tonne: extra cost of about ₹200-300 per tonne against a selling price or usage benefit of ₹700-800, helped by lower royalty on low-grade ore.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "In BHQ, we hope to commission it by March '28 as per our original schedule."
+     },
+     {
+      "doc": "T2",
+      "quote": "The recovery of 38% against original 35% is more or less confirmed"
+     },
+     {
+      "doc": "T1",
+      "quote": "FY29. Volumes of iron ore remains at 26 million tons throughout the period."
+     }
+    ],
+    "watch": "This scale of BHQ beneficiation is new in India, the timetable has slipped, and the economics rest on royalty treatment and a grade premium that are not yet proven at scale."
+   },
+   {
+    "name": "Slurry pipelines (85 km running; second 195 km line approved)",
+    "kind": "capacity",
+    "what": "The first 85 km, 10 million tonne slurry pipeline from Hedri to Konsari is at full capacity and has cut freight cost by about ₹500-600 per tonne. The board approved a second line in February 2026, running 195 km from Hedri to Ghugus via a new Chandrapur stockyard with a rail siding, sized at 16 million tonnes so that nearly all ore leaves the mine by pipe. It is a cost and logistics project, not a new source of sales.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "First pipeline commissioned in FY26; second pipeline approved by the board on 3 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 8000,
+     "capex_cr": 8000,
+     "target": "Freight saving of ₹800-1,000 per tonne on the 195 km line; total annual savings from logistics and energy initiatives \"expected to surpass INR 2,000 crore per annum as initiatives mature\"",
+     "market": null
+    },
+    "numbers_note": "₹8,000 crore is the total cost envisaged for the second pipeline project across phases (February 2026 call), with the first phase to Chandrapur put at ₹2,000-2,500 crore. The November 2026 presentation gives the slurry pipeline cost saving for Q2 FY27 as about ₹89 crore (INR ~890 Mn).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The pipelines add essentially no sales; their value is cost savings, which management puts at over ₹2,000 crore a year from 2028 across all logistics and sustainability initiatives.",
+    "earnings_effect": "Directly raises margins: the first pipeline is named as the first of three causes of the record standalone margin, and the second is expected to save ₹800-1,000 per tonne on the ore it carries.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The first pipeline is already running at full capacity and has actually lowered our freight cost for iron ore."
+     },
+     {
+      "doc": "T4",
+      "quote": "So the total cost envisaged is around INR8,000 crores on this particular project, but we will be doing it on phase wise."
+     },
+     {
+      "doc": "P1",
+      "quote": "Annual savings building up over time and expected to surpass INR 2,000 crore per annum as initiatives mature"
+     }
+    ],
+    "watch": "The second line still needs right-of-way approval and is a multi-year build, so the ₹2,000 crore savings figure is a target, not a result."
+   },
+   {
+    "name": "Panguna copper-gold project, Bougainville (Papua New Guinea)",
+    "kind": "partnership",
+    "what": "The Autonomous Bougainville Government approved a Lloyds company as preferred developer of the old Panguna mine in November 2025, and a partnership agreement for preparatory work was signed with the government's mining company in July 2026. The presentation shows a resource of 1,838 million tonnes at 0.30% copper and 0.34 g/t gold, and the mine once produced about 175,000 tonnes of copper a year. So far the work is community building, a hospital, training and exploration drilling.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Preferred developer approval November 2025; partnership agreement 29 July 2026; commencement certificate 7 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management explicitly gives no target, investment figure or timeline; capex guidance excludes Panguna.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management refuses to give any volume, value or timing: \"We have no projections for PNG.\" The 175,000 tonnes a year is what the mine produced about 40 years ago, not a company target.",
+    "earnings_effect": "Not stated; at present it is spending on community and preparatory work with no revenue.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So I have not made any target. We have not signed any contract. Let's not jump ahead. We have no projections for PNG."
+     },
+     {
+      "doc": "P1",
+      "quote": "ABG approves LPMEL as preferred developer and strategic partner"
+     }
+    ],
+    "watch": "No final agreement is signed, the operating model with the government and landowners is undecided, and the capital needed is unknown."
+   },
+   {
+    "name": "Tata Steel partnership – BRPL pellets, equipment rental and possible pipelines",
+    "kind": "partnership",
+    "what": "Lloyds and Tata Steel signed a non-binding memorandum in December 2025 and are joint venture partners in Brahmani River Pellets (BRPL), which runs a slurry pipeline and pellet plant in Odisha under a take-or-pay conversion contract with Tata Steel. BRPL has begun equipment rental and mining work at Tata's Joda West manganese mine, more Tata mines are under discussion, and slurry pipelines for Tata's mines on a build-operate-transfer model are being studied.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "MoU signed 10 December 2025; Joda West operations began 1 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"12 million to 14 million tons of iron ore and around 1.5 million to 1.8 million tons of manganese from next year onwards\" through equipment contracting; pipeline investment decision targeted for early FY28",
+     "market": null
+    },
+    "numbers_note": "The November 2026 presentation gives BRPL EBITDA of about ₹89 crore for H1 FY27 as Lloyds' share. No revenue or rates are stated for the Tata mining work.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Volumes of 12-14 million tonnes of iron ore are expected but the rates are not finalised, so revenue cannot be sized from the documents.",
+    "earnings_effect": "BRPL gives a steady take-or-pay income (about ₹89 crore of EBITDA as Lloyds' share in H1 FY27); margins on the new mining work are not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And we are expecting that at equipment contracting would help 12 million to 14 million tons of iron ore and around 1.5 million to 1.8 million tons of manganese from next year onwards."
+     },
+     {
+      "doc": "T1",
+      "quote": "The negotiations are on. The rates have not yet been finalized, but we are in the advanced stage."
+     },
+     {
+      "doc": "F008",
+      "quote": "Press Release dated 10th December 2025 - Lloyds Metals and Energy Limited and Tata Steel Limited have entered into a non- binding Memorandum of Understanding"
+     }
+    ],
+    "watch": "The memorandum is non-binding, rates are not agreed and the current Joda West work is described by management as very small."
+   },
+   {
+    "name": "Gold mining and processing contract (Geomysore / Thriveni Lloyds Swarnagiri)",
+    "kind": "business_line",
+    "what": "Thriveni began mining, exploration and processing-plant operations for a private gold mine in January 2026; the plant was inaugurated in July 2026. The mining plan has been approved for 1.5 million tonnes a year of opencast and underground mining with matching processing capacity. Management said in August 2026 that the gold company is a group company not owned by Lloyds Metals, so Lloyds' exposure is as contractor through Thriveni.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "MDO and exploration contract began January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"we have a targeted EBITDA contribution of approximately INR60 crores in FY27\"",
+     "market": null
+    },
+    "numbers_note": "Only an EBITDA target is given; no revenue. Run-of-mine production was 0.17 million tonnes in the first quarter of operation.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The only figure is a targeted EBITDA of about ₹60 crore in FY27, which is very small against ₹23,901 crore of trailing sales.",
+    "earnings_effect": "A small addition: about ₹60 crore of targeted EBITDA in FY27, with upside mentioned as exploration progresses.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "we have a targeted EBITDA contribution of approximately INR60 crores in FY27"
+     },
+     {
+      "doc": "T1",
+      "quote": "has been approved for opencast and underground operations for 1.5 million tons per annum with a processing capacity of 1.5 million tons per annum."
+     }
+    ],
+    "watch": "It is small, at an early stage, and the mine itself belongs to a group company, not to Lloyds Metals."
+   },
+   {
+    "name": "Captive power – 360 MW thermal plant at Konsari and group-captive renewables",
+    "kind": "capacity",
+    "what": "The board approved a 360 MW thermal power plant at Konsari on 3 November 2026 to power the beneficiation and pellet plants, and the company has signed group-captive solar and wind agreements (minority stakes in three Amplus vehicles). The aim is lower power cost and a greener mix, not outside sales.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Thermal plant approved 3 November 2026; Amplus agreements signed 27 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No cost is given for the thermal plant in the documents provided. The August 2026 presentation shows savings of about ₹62 crore (INR ~620 Mn) in year one from the renewable vehicles.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says the revenue \"may not come from outside\"; the benefit is lower cost, so it adds little or nothing to sales.",
+    "earnings_effect": "Intended to lower power cost and so support margins; no figure is given for the thermal plant.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For example, now we are putting money into power because power rates by the government are pretty high, and we are trying to lower our overall costs."
+     },
+     {
+      "doc": "F054",
+      "quote": "Approval for Setting up of 360 MW Thermal Power Plant by the Company at Konsari, Maharashtra"
+     }
+    ],
+    "watch": "Cost, funding and timing of the thermal plant are not disclosed, and it adds to an already heavy capex programme."
+   },
+   {
+    "name": "Large integrated steel plant at Konsari (3 million tonnes or more)",
+    "kind": "capacity",
+    "what": "A second, much larger flat-steel plant is planned at Konsari. About 1,200 acres of land are acquired and an environment clearance for 4.5 million tonnes is in hand, but the configuration is being restudied with Chinese consultants and the board has not approved a final plan.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Land acquired and clearance in hand; final configuration to be decided \"in the next couple of months\" as of November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No capacity decision, cost or timeline has been approved; capex guidance of about ₹13,000 crore for FY27 excludes most of this plant.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capacity, product mix and timing are undecided, and no revenue is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "number one is that we have got land acquired of around 1,200 acres. Number two, we have an EC, the environment clearance of 4.5 million tons in hand."
+     },
+     {
+      "doc": "T2",
+      "quote": "Right now, there is no pukka plan made that we can have any announcement on."
+     }
+    ],
+    "watch": "It is still a plan without board approval, and it would need a large amount of capital on top of the current programme."
+   },
+   {
+    "name": "Iron ore mining limit raised to 26 mtpa saleable (55 mtpa handling)",
+    "kind": "capacity",
+    "what": "The environment clearance for Surjagarh was raised from 10 million tonnes to 55 million tonnes of handling including BHQ, giving 26 million tonnes of saleable ore a year. Production rose from about 10 million tonnes in FY25 to 21.96 million tonnes in FY26 and is guided at 26 million tonnes for FY27. This is the base that made the jump in sales and the pellet business possible.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Higher clearance received in June 2025; full 26 million tonne rate reached in FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 35,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY27 iron ore production of 26 million tonnes; no further volume increase beyond that",
+     "market": null
+    },
+    "numbers_note": "Growth is H1 FY27 iron ore production of 10 million tonnes, up 35% year on year. Merchant ore sales were 7.59 million tonnes in H1 FY27 at about ₹6,070 per tonne; more ore is now used internally for pellets.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Iron ore is the base of the whole standalone business, but volume is capped at 26 million tonnes, so from here the growth comes from converting ore into pellets and steel, not from more ore.",
+    "earnings_effect": "Ore EBITDA was ₹2,082 per tonne in Q2 FY27; as more ore is used internally the margin moves into value-added products.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "we have completed our mine capacity increase from 3 million to 55 million tons with a sellable output of 26 million tons over the last 4 years."
+     },
+     {
+      "doc": "T3",
+      "quote": "There is no increase in volume. This is the maximized volume that we have."
+     }
+    ],
+    "watch": "Ore volume has reached its ceiling, so the ore business itself can no longer drive growth."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Equipment rental and mining at Tata Steel's Joda West manganese mine through BRPL and Thriveni, with further Tata mines under discussion",
+    "customer": "Tata Steel (through Brahmani River Pellets)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In Odisha, the equipment rental operations commenced at Tata Joda West Manganese Mine."
+   },
+   {
+    "date": null,
+    "what": "Two new Odisha iron ore mining contracts for Thriveni: Laserda-Pacheri (1.5 million tonnes a year) and Dalpahar (3 million tonnes), which management says carry better margins than its other Odisha mines",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "the Laserda-Pacheri mining operation commenced in Q1 FY '27 with a target of 1.5 million tons per annum, and the Dalpahar mines is expected to commence in Q2 FY '27 with a target of 3 million tons."
+   },
+   {
+    "date": null,
+    "what": "NTPC coal mining contract at PB North West, 3 million tonnes",
+    "customer": "NTPC",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "There is another PB Northwest, which has just started production last year only. That is again of 3 million tons."
+   },
+   {
+    "date": null,
+    "what": "Gold mine developer-operator and exploration contract at Geomysore (now Thriveni Lloyds Swarnagiri)",
+    "customer": "Geomysore India Private Limited (a group company)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "We have commenced MDO and exploration activities at Geomysore India Private Limited from January 26."
+   },
+   {
+    "date": null,
+    "what": "Take-or-pay pellet conversion contract at BRPL's Odisha slurry pipeline and pellet plant",
+    "customer": "Tata Steel",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "because this is a take-or-pay contract that we have with Tata Steel as a captive consumer."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-30",
+    "kind": "acquisition",
+    "with": "Virtus Minerals Group, USA (51%) – joint acquisition of the Chemaf group, DRC",
+    "what": "Virtus Lloyds Minerals Holding, in which Lloyds' subsidiary holds 49%, bought 100% of the Chemaf group with about US$804 million of borrowings that are non-recourse to Lloyds.",
+    "opens": "Two near-complete copper-cobalt complexes with captive ore and acid plants, and a place in the US-DRC critical minerals partnership.",
+    "value_cr": null,
+    "doc": "F031",
+    "quote": "Intimation of Completion of acquisition of the CHEMAF Group of companies by Virtus Lloyds Minerals Holding, a step-down subsidiary of the Company"
+   },
+   {
+    "date": "2025-12-10",
+    "kind": "acquisition",
+    "with": "Nexus Holdco FZCO (holder of Surya Mines SARL and eight other DRC companies)",
+    "what": "Lloyds' wholly owned subsidiary acquired 50% of Nexus; the agreement size was US$90.8 million, of which US$53.6 million was for shares and the rest a loan to the operating company.",
+    "opens": "First entry into copper: mining concessions and a 12,000 tonne a year copper cathode plant in the DRC.",
+    "value_cr": 772,
+    "doc": "F007",
+    "quote": "Approval to acquire upto 50% Equity Stake in Nexus Holdco FZCO by Lloyds Global Resources FZCO, Wholly Owned Subsidiary of the Company"
+   },
+   {
+    "date": "2025-12-10",
+    "kind": "mou",
+    "with": "Tata Steel Limited",
+    "what": "Non-binding memorandum to examine co-operation in raw material mining, logistics, pellets and steel making, alongside the BRPL shareholder and conversion agreements.",
+    "opens": "Contract mining and equipment rental at Tata Steel's Odisha mines, possible slurry pipelines for Tata, and a possible joint steel facility.",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "Press Release dated 10th December 2025 - Lloyds Metals and Energy Limited and Tata Steel Limited have entered into a non- binding Memorandum of Understanding"
+   },
+   {
+    "date": "2026-07-29",
+    "kind": "partnership",
+    "with": "Bougainville Minerals Ltd / Autonomous Bougainville Government",
+    "what": "Partnership agreement for preparatory activities at the Panguna copper-gold mine, with Lloyds' company as preferred developer providing funding and technical resources.",
+    "opens": "A possible route into a very large copper-gold deposit, subject to a final agreement and feasibility study.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Signed with BML for preparatory activities pending the Final Agreement"
+   },
+   {
+    "date": "2026-09-28",
+    "kind": "acquisition",
+    "with": "Thriveni Earthmovers and Infra Private Limited (subsidiary)",
+    "what": "Subscription to a rights issue of 3.5 crore shares for ₹606.76 crore, taking Lloyds' holding to 71.89%; a further investment was approved on 3 November 2026.",
+    "opens": "Greater ownership of the contract mining arm, and funds for Thriveni to cut costly debt and convert its fleet to electric equipment.",
+    "value_cr": 606.76,
+    "doc": "F048",
+    "quote": "Update on Acquisition of Equity Stake in Thriveni Earthmovers and Infra Private Limited"
+   },
+   {
+    "date": "2026-08-10",
+    "kind": "partnership",
+    "with": "Amplus (three group-captive renewable power vehicles)",
+    "what": "Minimum 26% stakes in three Amplus vehicles under the group captive scheme, with share subscription and power purchase agreements signed on 27 October 2026.",
+    "opens": "Captive wind and solar power at a tariff fixed for 25 years.",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Proposed investment in three dedicated Special Purpose Vehicles 66 MW wind and solar portfolio."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A large share of India's iron ore mines comes up for auction by 2030 at high premiums, raising competitors' ore costs while Lloyds' allocated lease runs to 2057 without that premium.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "More than 80 MTPA of Iron ore mining capacity due for auction till CY 30"
+   },
+   {
+    "condition": "Sulphuric acid is short and costly in the landlocked DRC, cutting output at Surya Mines; the Chemaf plants have their own acid plants.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So that's a great advantage in the current market because sulphuric acid is in shortage and has impacted a lot of miners, including our plant at Surya Mines."
+   },
+   {
+    "condition": "Diesel and explosives prices rose with the geopolitical crisis, hitting contract mining margins until costs are passed on to clients.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And this Q2, particularly due to the geopolitical when the prices of HSD and explosives went up, the profitability got extra hit."
+   },
+   {
+    "condition": "Copper is trading at around US$14,500 a tonne, which management says makes the copper business very profitable at that price.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The copper business, depending on the pricing, if we take today that $14,500-odd."
+   },
+   {
+    "condition": "A revised government notification lowers royalty on low-grade iron ore, reducing the cost of feed for the BHQ beneficiation plant.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "So the royalty is paid on material going out of the mine and the lower grade of less than 45 or less than 35 would be going out of the mine and paying a royalty at the rate of 50% or 75%, respectively."
+   }
+  ],
+  "summary": "Much is new at Lloyds Metals: in about eighteen months it has gone from an iron ore and sponge iron company to one with a large pellet business, a consolidated contract-mining arm (Thriveni) and a first foothold in copper in the DRC. Pellets and Thriveni already show in the numbers — trailing sales rose from ₹8,904 crore to ₹23,901 crore, Thriveni's H1 FY27 revenue was ₹4,608 crore, and value-added products were 61% of standalone revenue in Q2 FY27. Copper is still small (about ₹168 crore of income in Q2 FY27) but could reach roughly ₹9,000 crore a year at the stated 74,000 tonnes and today's price once the Chemaf plants run in FY28; the first 1.2 million tonne steel plant should add about 1 million tonnes of wire rod in FY28. On earnings, pellets and the slurry pipeline lifted the standalone EBITDA margin to 38% in H1 FY27, while Thriveni (19% in H1) and loss-prone early copper dilute the consolidated margin, and 51% of Chemaf's profit will go to minority holders. Since the previous call the FY27 copper target was cut from 8,000 tonnes to 5,850, the steel plant slipped a quarter, and Thriveni's margin came in far below its 28-30% full-year guidance. Still unproven are Chemaf's completion and debt restructuring (consolidated net debt is about ₹19,900 crore against FY27 capex of about ₹13,000 crore), the company's first steel making, BHQ beneficiation at scale (benefits from FY29), and Panguna and the large Konsari steel plant, for which there are no agreed terms or numbers.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,915 @@
+{
+ "symbol": "BPCL",
+ "stamp": "f203d5df044b086fa6ca8700512b97be",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:41:32",
+ "usage": {
+  "input": 21738,
+  "output": 13782,
+  "seconds": 118
+ },
+ "cost_usd": 0.725184,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 538087.0,
+   "sales_prev_ttm_cr": 441893.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 149080.0,
+   "sales_growth_latest_quarter": 0.42054008728298364,
+   "opm_pct": 6.0,
+   "industry": "Refineries & Marketing",
+   "broad_industry": "Petroleum Products",
+   "market_value_rank": 76
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106836249",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106713664",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106640747",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-23",
+    "title": "Investor presentation",
+    "doc_id": "106827243",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-22",
+    "title": "Investor presentation",
+    "doc_id": "106707155",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106435186",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Updates — 'Intimation under Regulation 7 of SEBI (Listing Obligations & DisclosureRequirements) Regulations, 2015 - Tripartite Agreement entered between Old RTA,New RTA and the Company'.",
+    "doc_id": "106457258",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106459125",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106471628",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106484983",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "News Verification — The Exchange has sought clarification from Bharat Petroleum Corporation Limited with respect to recent news item captioned Technip Energies wins two major BPCL contracts for Bina, Mumbai refineries. The response from the Company is awaited.",
+    "doc_id": "106491606",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "News Verification — The Exchange has sought clarification from Bharat Petroleum Corporation Limited with respect to recent news item captioned Technip Energies wins two major BPCL contracts for Bina, Mumbai refineries. The response from the Company is attached.",
+    "doc_id": "106491738",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106496869",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Bharat Petroleum Corporation Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106506593",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Updates — 'Intimation on communication to members regarding Tax Deduction at Source (TDS) for second Interim Dividend'.",
+    "doc_id": "106507139",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106515017",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "News Verification — The Exchange has sought clarification from Bharat Petroleum Corporation Limited with respect to recent news item captioned BPCL, Trafigura ink crude oil supply agreement.. The response from the Company is awaited.",
+    "doc_id": "106515132",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "News Verification — The Exchange has sought clarification from Bharat Petroleum Corporation Limited with respect to recent news item captioned BPCL, Trafigura ink crude oil supply agreement.. The response from the Company is attached.",
+    "doc_id": "106516102",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106542480",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106545623",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106547609",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106553491",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Press Release — a press release dated March 24, 2026, titled \"BPCL and Sembcorp JV (NeuEn Green Energy) secures 10KTPA Green Hydrogen Contract from Numaligarh Refinery\".",
+    "doc_id": "106565711",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — ' commissioning of 2G Bioethanol Refinery'.",
+    "doc_id": "106565719",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106572781",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106576993",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106577000",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106584073",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106585022",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106591509",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106591511",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106606725",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106616836",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Bharat Petroleum Corporation Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106629942",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106643642",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106650527",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106651668",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106673784",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106679305",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106682407",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106682838",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106683530",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106684944",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Bharat Petroleum Corporation Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106706416",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — extension of Additional Charge of Director (Refineries)",
+    "doc_id": "106716739",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106720478",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — the Business Responsibility and Sustainability Report for FY 2025-26",
+    "doc_id": "106722769",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 18, 2026.",
+    "doc_id": "106748354",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106751485",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106757020",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Chairman's Statement delivered at the 73rd Annual General Meeting of the Company.'.",
+    "doc_id": "106759049",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Updates — 'Tenure of Director (Finance)'.",
+    "doc_id": "106764629",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106779376",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Bharat Petroleum Corporation Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106826933",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — formation of subsidiary",
+    "doc_id": "106826951",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106844073",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Updates — change in Corporate Office Address of Registrar and Share Transfer Agent",
+    "doc_id": "106849868",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106864164",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106868832",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106873403",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106873426",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106875156",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "News Verification — The Exchange has sought clarification from Bharat Petroleum Corporation Limited with respect to recent news item captioned BPCL explores sale of up to 40% stake in Andhra refinery, in talks with Saudi Aramco to sell 20% stake. The response from the Company is awaited.",
+    "doc_id": "106876577",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "News Verification — The Exchange has sought clarification from Bharat Petroleum Corporation Limited with respect to recent news item captioned BPCL explores sale of up to 40% stake in Andhra refinery, in talks with Saudi Aramco to sell 20% stake. The response from the Company is attached.",
+    "doc_id": "106876749",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bharat Petroleum is a Government of India enterprise that refines crude oil at three refineries (shown as MR, KR and BR) and sells petroleum products, almost all in India. In 2025-26 it processed 41.15 MMT of crude and sold 55.72 MMT of products, of which 54.18 MMT was domestic: diesel (HSD) 23.35 MMT, petrol (MS) 11.38 MMT, LPG 9.14 MMT and aviation fuel 2.19 MMT, with exports of 1.54 MMT. It also explores for oil and gas abroad through its wholly owned subsidiary Bharat PetroResources Ltd. The documents give no split of sales in rupees by segment.",
+  "new": [
+   {
+    "name": "Ramayapatnam greenfield refinery and petrochemical complex",
+    "kind": "capacity",
+    "what": "The board approved on 28 November 2026 a new refinery and petrochemical complex at Ramayapatnam, Andhra Pradesh, to be built through a wholly owned subsidiary. The estimated gross capital expenditure is ₹1,26,656 crore (plus or minus 20%), with equity of up to ₹44,330 crore from BPCL, subject to Cabinet Committee on Economic Affairs and other approvals. It is by far the largest commitment in the documents, but the filings shown give no capacity, product mix or completion date.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Earlier intimations dated 24th December 2024 and 28th October 2025; project subsidiary approved 23 October 2026; board approval of the project 28 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 126656,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capex is the board's gross estimate with a stated +/- 20% range. Equity infusion of up to ₹44,330 crore includes ₹4,900 crore approved earlier.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state the cost (₹1,26,656 crore against trailing sales of ₹538,087 crore) but no refining capacity, output or commissioning date. Nothing in them shows the plant selling within three years.",
+    "earnings_effect": "Not stated. It is an investment phase: debt excluding lease liabilities was ₹15,246 crore at 30 September 2026, small against the planned capex.",
+    "evidence": [
+     {
+      "doc": "F055",
+      "quote": "approval for setting up of Greenfield Refinery & Petrochemical Complex and Associated Facilities at Ramayapatnam, Andhra Pradesh through a Wholly Owned Subsidiary (WOS) of the Company, at an estimated gross capital expenditure of Rs. 1,26,656 crores (+/- 20% estimate), subject to receipt of the applicable Government, Statutory and Regulatory approvals."
+     },
+     {
+      "doc": "F055",
+      "quote": "the Board has approved equity infusion of up to Rs. 44,330 crores in the WOS, in one or more tranches, inclusive of the equity contribution of up to Rs. 4,900 crores approved earlier"
+     },
+     {
+      "doc": "F050",
+      "quote": "The detailed feasibility reports are under finalisation and accordingly the financial investment decision and financial commitments will be considered separately by the competent authorities at the appropriate stage."
+     }
+    ],
+    "watch": "Government approval is still pending, and the exchange sought clarification on a news report that BPCL is exploring a sale of up to 40% of the project, the company's reply to which is not reproduced in the documents."
+   },
+   {
+    "name": "Brazil BM-SEAL-11 oil and gas development (SEAP-I), now 100% owned",
+    "kind": "capacity",
+    "what": "Petrobras, the operator, took the final investment decision on 13 April 2026 for the SEAP-I project in Brazil, and the contract for the production vessel was signed on 29 May 2026. BPCL's Brazilian company (IBV, since renamed BPRL Brasil Limitada) holds a 40% participating interest in the concession. BPCL raised its stake in that company from 65.40% to 100% by buying out Videocon's share through the insolvency process. This would give BPCL its own share of crude production, described as equity oil.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Final investment decision 13th April 2026; FPSO contract signed 29th May 2026; definitive agreements for the Videocon stake executed around 1 July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 23800,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The filing gives IBV's total investment as about USD 2.8 billion; converted at ₹85 per US$ (assumed, the document gives no rate) this is about ₹23,800 crore. The figure was stated when BPCL held 65.40% of IBV; it now holds 100%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The vessel is planned for 120 thousand barrels a day of oil/condensate and 10 million m³ a day of gas, and IBV holds 40% of the concession. The documents give no first-oil date, price or revenue figure to size it against sales of ₹538,087 crore.",
+    "earnings_effect": "Not stated. It is an investment phase with no production yet.",
+    "evidence": [
+     {
+      "doc": "F025",
+      "quote": "IBV’s total investment in the project is expected to be ~ USD 2.8 Bn."
+     },
+     {
+      "doc": "F025",
+      "quote": "A Floating Production Storage and Offloading vessel (P-81 FPSO) with the capacity to produce 120 thousand barrels of oil/condensate and to process 10 million m³ of gas per day is planned to serve the SEAP I project."
+     },
+     {
+      "doc": "F037",
+      "quote": "on completion of the aforesaid acquisition, IBV Brazil Petroleo Limitada shall become a wholly owned subsidiary of BPRL Ventures BV."
+     }
+    ],
+    "watch": "No date for first production is given, and the project is run by Petrobras, not BPCL."
+   },
+   {
+    "name": "Oil discovery in Abu Dhabi Onshore Block 1",
+    "kind": "geography",
+    "what": "Urja Bharat Pte Limited, a 50:50 special purpose vehicle of BPCL's exploration subsidiary, announced an oil discovery on 13 January 2026 in Onshore Block 1, Abu Dhabi, where it holds 100% concession rights. The first discovery is unconventional oil in the Shilaif formation. The next step is an appraisal phase to establish whether the wells are economic.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Concession awarded March 2019; discovery announced 13.01.2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1411,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Nearly USD 166 million was invested in the exploration phase; converted at ₹85 per US$ (assumed) this is about ₹1,411 crore. This is past spend by the 50:50 vehicle, not a future budget.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no reserves, production rate or development plan, so there is nothing to size it by.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F008",
+      "quote": "The successful testing results have established the presence of unconventional oil resources in Onshore Block 1."
+     },
+     {
+      "doc": "F008",
+      "quote": "This follows the award of the exploration concession to UBPL in March 2019, and the successful completion of the exploration phase, during which the company invested nearly USD 166 million."
+     }
+    ],
+    "watch": "Economic deliverability of the wells is not yet established; that is what the appraisal phase is for."
+   },
+   {
+    "name": "Green hydrogen through NeuEN Green Energy (JV with Sembcorp)",
+    "kind": "business_line",
+    "what": "NeuEN Green Energy, a 50:50 joint venture of BPCL and a Sembcorp subsidiary, won a contract to supply 10,000 tonnes a year of green hydrogen to Numaligarh Refinery. The press release calls it BPCL's foray into renewable energy and large-scale green hydrogen. No contract value or start date is given in the text shown.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Contract announced March 24, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Only the volume (10 KTPA) is stated; no price, value or capex.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give 10,000 tonnes a year but no price or contract value, and the business sits in a 50:50 joint venture.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F018",
+      "quote": "NeuEN Green Energy Pvt. Ltd. (NeuEN) securing a contract to supply 10,000 tonnes per annum (10KTPA) of green hydrogen to Numaligarh Reﬁnery Ltd. (NRL)."
+     },
+     {
+      "doc": "F018",
+      "quote": "represents BPCL’s strategic foray into renewable energy and large-scale green hydrogen development."
+     }
+    ],
+    "watch": "This is one contract with no stated value, and nothing in the documents shows the plant built or hydrogen delivered."
+   },
+   {
+    "name": "Coal gasification joint venture with Coal India",
+    "kind": "partnership",
+    "what": "The board approved on 18 December 2025 forming a joint venture company with Coal India to set up a coal gasification project at Western Coal fields, Maharashtra, subject to regulatory approvals. Project cost and each partner's investment will be known only after the feasibility study and detailed project report.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval 18th December 2025, in continuation of an intimation dated 2nd December 2024.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The filing says project cost and investment are not yet available, so there is nothing to size it by.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "has approved formation of Joint Venture Company with M/s. Coal India Limited for setting up Coal Gasiﬁcation Project at Western Coal ﬁelds, Maharashtra, subject to regulatory approvals."
+     },
+     {
+      "doc": "F004",
+      "quote": "The terms and conditions of definitive agreements and other details viz the total project cost, investment by JV partners etc. would be available only after the completion of project feasibility study and Detailed Project Report."
+     }
+    ],
+    "watch": "No feasibility study, cost or timeline has been disclosed, so this is intent only."
+   },
+   {
+    "name": "Singapore trading desk subsidiary",
+    "kind": "business_line",
+    "what": "BPCL incorporated a wholly owned subsidiary in Singapore on 26 February 2026 to set up a trading desk for crude oil, natural gas, petroleum and petrochemical products. The filing gives no size or turnover for it.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Incorporated 26th February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The filing states Size/Turnover as NA.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No trading volume, capital or target is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F015",
+      "quote": "the Company has incorporated a wholly owned subsidiary, named Bharat Petroleum Global Energy Services (Singapore) Pte. Ltd., on 26th February 2026, in Singapore, for setting up trading desk for trading in Crude Oil, Natural gas, Petroleum and other Petrochemical products, and for carrying out associated activities."
+     }
+    ],
+    "watch": "Only the company has been incorporated; no trading activity is reported."
+   },
+   {
+    "name": "Wind power supply: 100 MW allocation in Madhya Pradesh",
+    "kind": "business_line",
+    "what": "BPCL secured an allocation of 100 MW in a Madhya Pradesh Power Management Company tender for purchase of wind power, at ₹4.12 per unit, in a reverse auction on 30 June 2026. This makes BPCL a seller of wind electricity to a state power buyer.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Reverse auction conducted on 30.6.2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Only capacity (100 MW) and tariff (₹4.12 per kWh) are stated; no revenue, capex or commissioning date.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Even if 100 MW ran every hour of the year (876 million units) at ₹4.12, revenue would be about ₹361 crore, under 0.1% of trailing sales of ₹538,087 crore. Actual output would be lower.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F035",
+      "quote": "BPCL has secured an allocation of 100 MW in the tender issued by the Madhya Pradesh Power Management Company Limited (MPPMCL) for purchase of wind power, at a competitive tariff of ₹4.12 per kWh (unit), through reverse auction conducted on 30.6.2026"
+     }
+    ],
+    "watch": "It is an auction allocation only, and it is too small to matter against BPCL's sales."
+   },
+   {
+    "name": "2G bioethanol refinery at Bargarh",
+    "kind": "capacity",
+    "what": "The company told the exchange in March 2026 of a social media post about the commissioning of its second-generation (2G) bioethanol refinery at Bargarh. No capacity, cost or output figure is given in the text shown.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commissioning reported 24 March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity or revenue figure for the plant.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F019",
+      "quote": "Sub: Social Media post regarding commissioning of 2G Bioethanol Refinery at Bargarh"
+     }
+    ],
+    "watch": "Nothing in the documents shows the plant's size or whether it is producing at scale."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-03-24",
+    "what": "Contract won by NeuEN Green Energy (BPCL's 50:50 joint venture with Sembcorp) to supply 10,000 tonnes a year of green hydrogen. No value is stated.",
+    "customer": "Numaligarh Refinery Ltd.",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F018",
+    "quote": "NeuEN Green Energy Pvt. Ltd. (NeuEN) securing a contract to supply 10,000 tonnes per annum (10KTPA) of green hydrogen to Numaligarh Reﬁnery Ltd. (NRL)."
+   },
+   {
+    "date": "2026-06-30",
+    "what": "Allocation of 100 MW in a wind power purchase tender at ₹4.12 per unit. No contract value is stated.",
+    "customer": "Madhya Pradesh Power Management Company Limited (MPPMCL)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F035",
+    "quote": "BPCL has secured an allocation of 100 MW in the tender issued by the Madhya Pradesh Power Management Company Limited (MPPMCL) for purchase of wind power, at a competitive tariff of ₹4.12 per kWh (unit), through reverse auction conducted on 30.6.2026"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-18",
+    "kind": "joint_venture",
+    "with": "Coal India Limited",
+    "what": "Board approval to form a joint venture company for a coal gasification project at Western Coal fields, Maharashtra, subject to regulatory approvals.",
+    "opens": "Coal gasification, which BPCL is not shown doing today.",
+    "value_cr": null,
+    "doc": "F004",
+    "quote": "has approved formation of Joint Venture Company with M/s. Coal India Limited for setting up Coal Gasiﬁcation Project at Western Coal ﬁelds, Maharashtra, subject to regulatory approvals."
+   },
+   {
+    "date": "2026-03-24",
+    "kind": "joint_venture",
+    "with": "Sembcorp Green Hydrogen India Private Limited (Sembcorp Industries)",
+    "what": "NeuEN Green Energy, a 50:50 joint venture, won its green hydrogen supply contract from Numaligarh Refinery.",
+    "opens": "Renewable energy and large-scale green hydrogen.",
+    "value_cr": null,
+    "doc": "F018",
+    "quote": "represents BPCL’s strategic foray into renewable energy and large-scale green hydrogen development."
+   },
+   {
+    "date": "2026-04-13",
+    "kind": "partnership",
+    "with": "Petrobras (operator, 60% participating interest)",
+    "what": "Final investment decision for the SEAP-I project in the BM-SEAL-11 concession in Brazil, where BPCL's Brazilian company holds 40%. Its total investment is expected to be about USD 2.8 billion, roughly ₹23,800 crore at an assumed ₹85 per US$.",
+    "opens": "Access to equity oil from a producing development.",
+    "value_cr": 23800,
+    "doc": "F025",
+    "quote": "IBV’s total investment in the project is expected to be ~ USD 2.8 Bn."
+   },
+   {
+    "date": "2026-07-01",
+    "kind": "acquisition",
+    "with": "Videocon Energy Brazil Limited (through the insolvency resolution of VOVL Ltd.)",
+    "what": "BPRL Ventures BV executed definitive agreements to buy Videocon's entire holding in IBV Brazil Petroleo Limitada, taking its stake from 65.40% to 100%. No price is stated in the text shown.",
+    "opens": "Full ownership of the 40% interest in the Brazil concession.",
+    "value_cr": null,
+    "doc": "F037",
+    "quote": "on completion of the aforesaid acquisition, IBV Brazil Petroleo Limitada shall become a wholly owned subsidiary of BPRL Ventures BV."
+   },
+   {
+    "date": "2026-06-29",
+    "kind": "acquisition",
+    "with": "Tiki Tar Group and Shell Gas B.V.",
+    "what": "Agreement signed to acquire a 40% equity stake in Tiki Tar and Shell India Private Limited, an oil and gas company. No price is stated in the text shown.",
+    "opens": "Not stated in the text shown beyond the target being in oil and gas.",
+    "value_cr": null,
+    "doc": "F034",
+    "quote": "BPCL has signed the agreement on 29th June 2026 to acquire 40% equity stake in Tiki Tar and Shell India Private Limited (TTSIPL), a joint venture company of Tiki Tar Group and Shell Gas B.V."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Gross refining margins have jumped: US$32.53 a barrel in July-September 2026 against US$10.78 a year earlier, and US$41.41 in April-June 2026 against US$4.88. These figures are stated before the new duty and cess.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P2",
+    "quote": "The above GRMs are weighted average of three refineries & before factoring the impact of Special"
+   },
+   {
+    "condition": "A Special Additional Excise Duty and Road & Infrastructure Cess were levied from 27 March 2026. The documents do not quantify their cost, but despite the high margins the company reported a loss after tax of ₹3,962 crore in April-June 2026, and half-year profit after tax of ₹1,031 crore against ₹12,566 crore a year earlier.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "The above GRMs are before factoring the impact of Special Additional Excise Duty and Road & Infrastructure Cess, levied w.e.f. 27th March 2026."
+   }
+  ],
+  "summary": "None of the new items contributes visible revenue yet, and the three call transcripts supplied contain only web links, so there is no management commentary to draw on. The largest new commitment is the Ramayapatnam refinery and petrochemical complex, approved by the board in November 2026 at an estimated ₹1,26,656 crore with up to ₹44,330 crore of equity, but it still needs government approval and the documents give no capacity or completion date. In oil and gas production, the Brazil SEAP-I project reached a final investment decision (about USD 2.8 billion for BPCL's now wholly owned Brazilian company) and an oil discovery was announced in Abu Dhabi; neither is producing. Green hydrogen, wind power, coal gasification, a Singapore trading desk and a 2G bioethanol plant are genuinely new but small or unsized, and the wind allocation is under 0.1% of sales even on generous arithmetic. What moved the numbers this year was industry conditions: sales for the last four quarters rose about 22% to ₹538,087 crore while half-year sales volume rose only about 4% (28.19 against 27.06 MMT), and refining margins were three to eight times the year-earlier level. Even so, half-year profit after tax fell to ₹1,031 crore from ₹12,566 crore, with a new excise duty and cess in force since 27 March 2026 whose cost the documents do not state. Still unproven are the approvals, funding and returns on the large projects, and why earnings fell so far while margins rose.",
+  "nothing_new_because": null
+ }
+}

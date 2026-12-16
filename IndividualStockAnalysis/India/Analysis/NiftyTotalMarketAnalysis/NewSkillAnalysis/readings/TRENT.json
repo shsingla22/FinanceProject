@@ -1,0 +1,603 @@
+{
+ "symbol": "TRENT",
+ "stamp": "6a11f8deed6ddba9c4d1a7c677c2b788",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:38:03",
+ "usage": {
+  "input": 32572,
+  "output": 8090,
+  "seconds": 72
+ },
+ "cost_usd": 0.584176,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 22001.0,
+   "sales_prev_ttm_cr": 18575.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 5873.0,
+   "sales_growth_latest_quarter": 0.21897052718970533,
+   "opm_pct": 18.0,
+   "industry": "Speciality Retail",
+   "broad_industry": "Retailing",
+   "market_value_rank": 67
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106834446",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106728381",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "General Updates — Disclosure under Regulation 30 read with Schedule III of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106451873",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Amalgamation/Merger — Disclosure under Regulation 30 read with Schedule III of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106458493",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "General Updates — Clarification on volume movement in the Company's shares",
+    "doc_id": "106487523",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "General Updates — Reminder letter to shareholders to Dematerialise the Shares",
+    "doc_id": "106487536",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "General Updates — Update for Q3FY26 and 9MFY26",
+    "doc_id": "106487922",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Amalgamation/Merger — Disclosure under Regulation 30 read with Schedule III of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106515032",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Trent Limited has submitted to the Exchange, Outcome of Board Meeting held today i.e., 4th February 2026.",
+    "doc_id": "106519719",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"Press Release on Unaudited Financial Results (Standalone and Consolidated) for the third quarter and nine-months ended 31st December 2025\".",
+    "doc_id": "106519739",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Press Release on the Wesness Fun Run Mumbai\".",
+    "doc_id": "106528072",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 26, 2026.",
+    "doc_id": "106570234",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — Update for Q4FY26 and FY26",
+    "doc_id": "106579813",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Outcome of Board Meeting — Trent Limited has submitted to the Exchange about Outcome of Board Meeting held today i.e. 22nd April 2026",
+    "doc_id": "106596930",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Press Release — a press release dated April 22, 2026, titled \"Press Release on Audited Financial Results (Standalone and Consolidated) for the year ended 31st March 2026\".",
+    "doc_id": "106596957",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Appointment — Appointment of Mr Bahram Vakil as Non- Executive Director of the company w.e.f. April 23, 2026.",
+    "doc_id": "106596983",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106596984",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Bonus — Issuance of Bonus shares",
+    "doc_id": "106596995",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106596996",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — Communication to shareholders Intimation about Tax Deduction at Source on dividend",
+    "doc_id": "106602790",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "General Updates — Intimation to the shareholders of physical shares to furnish KYC details.",
+    "doc_id": "106607261",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "General Updates — Integrated Annual Report 2025-26",
+    "doc_id": "106648872",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — Update for Q1 FY27",
+    "doc_id": "106687955",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Rumour Verification - Regulation 30(11) — Clarification on recent media coverage",
+    "doc_id": "106704749",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106719040",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Trent Limited has submitted to the Exchange about Outcome of Board Meeting held today i.e. 6th August 2026",
+    "doc_id": "106728367",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106728369",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Press Release on Unaudited Financial Results (Standalone and Consolidated) for the quarter ended 30th June 2026\".",
+    "doc_id": "106728399",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — Grant of stock options under Trent Limited - Employee Stock Option Plan 2026 .",
+    "doc_id": "106729099",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Press Release — Press Release - Zudio crosses 1,000 stores",
+    "doc_id": "106779544",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Press Release — Update for Q2FY27 and H1FY27.",
+    "doc_id": "106807380",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-18",
+    "title": "Resignation — Intimation of resignation of Non-Executive Non-Independent Director of the Company.",
+    "doc_id": "106821444",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106822132",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — Reminder letter for transfer of equity shares to the Investor Education and Protection Fund ( IEPF )",
+    "doc_id": "106826524",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Sale or disposal — Nahar Retail Trading Services Limited ( Nahar ), a wholly owned subsidiary of the Company, has entered into a binding term sheet dated 22nd October 2026 with TreBits Investment Trust, a Small and Medium Real Estate Investment Trust registered with the Securities and Exchange Board of India (the Trust ), in relation to the proposed divestment of its entire shareholding (100%) in its wholly owned su",
+    "doc_id": "106826976",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Trent Limited has submitted to the Exchange about Outcome of Board Meeting held today i.e. 29th October 2026",
+    "doc_id": "106834418",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Press Release on Unaudited Financial Results (Standalone and Consolidated) for thesecond quarter and half-year ended 30th September 2026\".",
+    "doc_id": "106834466",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Appointment — Appointment of Mr Rajiv Dube as Non- Executive Director of the company w.e.f. October 30, 2026.",
+    "doc_id": "106834503",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106834504",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Retirement — Retirement of Mr. Noel N Tata as the Chairman",
+    "doc_id": "106834505",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Appointment — Appointment of Mrs Kalpana Merchant as Non- Executive Independent Director of the company w.e.f. October 30, 2026.",
+    "doc_id": "106834506",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — Reminder letter to shareholders to Dematerialise the Shares",
+    "doc_id": "106858223",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Trent is a fashion retailer that sells its own brands through its own stores, mainly Westside (311 stores) and the value-fashion chain Zudio (999 stores, including 7 in the UAE), plus 32 stores of other lifestyle concepts. At 30 September 2026 it had 1,342 stores in 339 cities and about 18.57 million sq. ft. of retail area. It also runs Star, a food and grocery chain of 87 stores in 13 cities, whose revenue was ₹1,006 crore in Q2 FY27. Q2 FY27 revenue from operations was ₹5,788 crore standalone and ₹5,873 crore consolidated; the documents give no revenue split by brand.",
+  "new": [
+   {
+    "name": "Emerging categories: beauty and personal care, innerwear, footwear",
+    "kind": "product",
+    "what": "Trent sells beauty and personal care, innerwear and footwear inside its fashion stores, alongside apparel, and calls these its emerging categories. They contributed over 21% of revenues in both Q1 FY27 and Q2 FY27. This is the only new item that is already a large part of sales, but the stated share did not rise between the two quarters.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Not stated in the documents.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 21,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents say 'over 21%' of revenues for Q1 FY27 and Q2 FY27; no rupee figure or growth rate is given for these categories.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The categories already contribute over 21% of revenues, and the share was the same 'over 21%' in Q1 FY27 and Q2 FY27, so they are growing roughly in line with the company. No target is given that would take them above 25%.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "The emerging categories, including beauty & personal care, innerwear and footwear contributed over 21% of our revenues."
+     },
+     {
+      "doc": "P1",
+      "quote": "Product elevation and premiumization across select categories enables us to broaden our offerings and expand addressable markets."
+     }
+    ],
+    "watch": "The share was flat at over 21% across two quarters, and the documents give no margin or growth figure for these categories."
+   },
+   {
+    "name": "Zudio in the UAE (Middle East)",
+    "kind": "geography",
+    "what": "Trent has taken Zudio outside India into the UAE. The UAE store count rose from 4 at December 2025 to 6 at March 2026 and 7 at June 2026, and stayed at 7 in 3 cities at September 2026. Management describes the Middle East as being at an early stage of evolution.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Start date not stated; 4 UAE stores were operating by 31 December 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue, capex or store target is stated for the UAE; only store and city counts are given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The UAE has 7 of 999 Zudio stores and 7 of 1,342 stores in total (about 0.5%), and no stores were added there in Q2 FY27. With no revenue or opening target stated, the store count is the only basis, and it points to well under 2% of sales.",
+    "earnings_effect": "Not stated in figures; management says only that it sees 'improving viability' across its newer initiatives, which include the Middle East.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "As of 30th September 2026, our store portfolio included 311 Westside, 999 Zudio (including 7 stores in the UAE) and 32 stores across other lifestyle concepts and we operated with a footprint of over 18.5 million sqft. across our fashion brands."
+     },
+     {
+      "doc": "P1",
+      "quote": "Our newer brands (Burnt Toast and Samoh), emerging categories and new geographies including Zudio in the Middle East market are at varying stages of evolution."
+     },
+     {
+      "doc": "F005",
+      "quote": "As of 31st December 2025, our store portfolio included 278 Westside, 854 Zudio (including 4 in UAE) and 32 stores across other lifestyle concepts."
+     }
+    ],
+    "watch": "Store additions in the UAE have slowed to none in the latest quarter, and the documents give no sales or profit figures to show the format works abroad."
+   },
+   {
+    "name": "Newer brands: Burnt Toast and Samoh",
+    "kind": "product",
+    "what": "Trent names Burnt Toast and Samoh as its newer brands, separate from Westside and Zudio. The documents do not say how many stores each has or what they sell; they appear to sit within the 32 stores of 'other lifestyle concepts'. Management says they are at varying stages of evolution and that it is still calibrating the economic model.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated in the documents.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figures are given for either brand. The 32 'other lifestyle concepts' stores are not broken down by brand.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, store count or target for Burnt Toast or Samoh. The whole 'other lifestyle concepts' group is 32 of 1,342 stores, which suggests a small base, but nothing sizes the brands themselves.",
+    "earnings_effect": "Not stated in figures; management speaks of 'improving viability' and of 'calibrating the economic model', which implies the brands are still in an investment phase.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "We are generally encouraged by the positive traction, improving viability and the exciting growth possibilities afforded by these initiatives."
+     },
+     {
+      "doc": "P2",
+      "quote": "We remain focused on building consumer relevance and calibrating the economic model as we pursue accelerated growth from these opportunities."
+     }
+    ],
+    "watch": "There is no disclosed store count, revenue or profit for these brands, so their traction cannot be checked from the documents."
+   },
+   {
+    "name": "Westside online and the Tata Neu platform",
+    "kind": "customer_class",
+    "what": "Westside sells online through its own channel and through the Tata Neu platform. In H1 FY27 online revenues grew 20% and were over 6% of Westside revenues, and management says the channel is growing profitably. The growth rate is about the same as the company's overall growth, so the channel is not gaining share quickly.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated in the documents.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": 20,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 'over 6%' is a share of Westside revenues, not of Trent's total sales; Westside's revenue is not disclosed, so no share of total sales can be stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Online is over 6% of Westside revenues, but Westside's own share of Trent's sales is not disclosed, so the share of total sales cannot be computed. It must be below 6% of the total, and at 20% growth it is not outpacing the company.",
+    "earnings_effect": "Management says the channel continues to 'grow profitably'; no margin figure is given.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "In H1FY27, online revenues grew by 20% and contributed to over 6% of Westside revenues."
+     },
+     {
+      "doc": "P2",
+      "quote": "In Q1FY27, online revenues contributed to over 6% of Westside revenues."
+     }
+    ],
+    "watch": "The online share of Westside was the same 'over 6%' in both quarters, and nothing is said about online sales for Zudio, the larger chain by store count."
+   },
+   {
+    "name": "AI and digital tools across operations",
+    "kind": "technology",
+    "what": "Trent is deploying AI tools and analytical models across product design, logistics, warehousing and store operations. It says several of these initiatives are starting to yield results on revenue, cost and capital, and that it is stepping up its commitment over the near to medium term. This is an internal efficiency programme, not a product that is sold.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Not stated; described as progressive deployment in the Q1 FY27 and Q2 FY27 presentations.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No spend, saving or revenue figure is attached to the AI initiatives.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is not a revenue line and the documents give no figure for its effect on sales or costs.",
+    "earnings_effect": "Management says the initiatives are starting to yield encouraging results across revenue, cost and capital optimisation; no figure is given, and the related investment is being increased.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Across the business, we are progressively deploying AI tools and analytical models that seek to amplify our performance."
+     },
+     {
+      "doc": "P1",
+      "quote": "Over the near to medium term, we are accelerating our commitment to forward deployment and integration of several AI/digital initiatives."
+     },
+     {
+      "doc": "P2",
+      "quote": "For example, leveraging generative AI, our teams gain sharper insights into emerging fashion intelligence, trends & fabric direction and deliver improved results."
+     }
+    ],
+    "watch": "The benefits are described only in general terms, with no measured saving or sales gain to set against the rising investment."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Input and cost inflation remains elevated, linked to geopolitics, interest rates and supply-chain disruption; Trent is trying to hold prices steady for customers and offset costs through sourcing.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "The inflation levels across line items remains elevated."
+   },
+   {
+    "condition": "Organised fashion retail is gaining from formalisation and rising aspirations, including in non-metro towns.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Structurally the outlook for organised fashion retail remains encouraging, supported by formalisation, higher consumer aspirations, and increased consumption propensity."
+   },
+   {
+    "condition": "Consumer sentiment was broadly positive in Q2 FY27, an improvement on the more cautious 'calibrated' tone of Q1 FY27; like-for-like growth moved from low single digits to mid-single digits.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "The consumer sentiment was broadly positive and resonated well across our product offerings, brands and categories."
+   },
+   {
+    "condition": "Competition in Indian fashion and lifestyle retail is intense but has not changed materially of late.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Given the size and attractiveness of the fashion/ lifestyle market in India, the competitive intensity has been high over the past few years, with no material recent shift."
+   },
+   {
+    "condition": "Disruption in the Middle East could feed through to supply chains, commodity prices and inflation (flagged in the Q1 FY27 presentation).",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P2",
+    "quote": "However, the duration and intensity of disruptions in the Middle East along with its second order effect on supply chain, commodity prices and inflation in general has potential near term implications."
+   }
+  ],
+  "summary": "Little at Trent is truly new: growth still comes mainly from more Westside and Zudio stores (1,342 at September 2026, with Zudio's 1,000th store opened in the quarter), which does not count as new. No call transcript was among the documents, so this rests on the two presentations and the filings. The one new item of real size is the emerging categories (beauty and personal care, innerwear, footwear), already over 21% of revenues, though that share was flat between Q1 and Q2 FY27. Zudio's move into the UAE is new to the company but tiny at 7 stores, with none added in the latest quarter. The newer brands Burnt Toast and Samoh, Westside online (over 6% of Westside revenues, up 20% in H1 FY27) and the AI programme come with no figures that would size them against trailing sales of ₹22,001 crore. The documents give no margin for any of these, so their effect on earnings is unproven; management says only that viability is improving and that online is growing profitably. Separately, a subsidiary signed a binding term sheet in October 2026 to sell Netria Property Holdings to a small and medium REIT, and Trent tendered shares in an Inditex Trent buyback for ₹146.35 crore in November 2025; neither opens a new business.",
+  "nothing_new_because": null
+ }
+}

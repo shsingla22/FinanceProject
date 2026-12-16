@@ -1,0 +1,787 @@
+{
+ "symbol": "SHK",
+ "stamp": "445b6f65d20deebe7f2c215d5b7ecd97",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:47:25",
+ "usage": {
+  "input": 109692,
+  "output": 16077,
+  "seconds": 147
+ },
+ "cost_usd": 1.520616,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2532.0,
+   "sales_prev_ttm_cr": 2244.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 636.0,
+   "sales_growth_latest_quarter": 0.1480144404332131,
+   "opm_pct": 12.0,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 1187
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106849558",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106723802",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106634228",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106532499",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106445541",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-26",
+    "title": "Investor presentation",
+    "doc_id": "106871941",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-28",
+    "title": "Investor presentation",
+    "doc_id": "106714246",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — Press Release in respect of Unaudited (Standalone & Consolidated) Financial Results for the quarter and half year ended September 30, 2025",
+    "doc_id": "106435987",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Incorporation — Incorporation of Keva Middle East FZE",
+    "doc_id": "106460255",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — Business Update for Q3 FY 2025-26",
+    "doc_id": "106492833",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Outcome of Board Meeting — appointment of Mr. Avik Ghosh as Executive Vice President HR, Asia and Senior Management Personnel",
+    "doc_id": "106500840",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Outcome of Board Meeting — appointment of Mr. Avik Ghosh as Executive Vice President HR, Asia and Senior Management Personnel",
+    "doc_id": "106500843",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Change in Management — appointment of Mr. Avik Ghosh as Executive Vice President HR, Asia and Senior Management Personnel",
+    "doc_id": "106500846",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held on February 06, 2026.",
+    "doc_id": "106524435",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 06, 2026",
+    "doc_id": "106524443",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — financial results for Q3 FY 2026.",
+    "doc_id": "106524451",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Acquisition — the approval of an additional equity investment of an amount not exceeding AED 5 Million by Keva Fragrances Private Limited, wholly-owned subsidiary of the Company in Keva Middle East FZE, wholly-owned subsidiary of Keva Fragrances Private Limited and in turn that of the Company.",
+    "doc_id": "106524459",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-08",
+    "title": "Press Release — Press Release in respect of Unaudited (Standalone & Consolidated) Financial Results for the quarter and nine months ended December 31, 2025",
+    "doc_id": "106525505",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — Communication to Shareholders: Interim Dividend for FY 2025-26 Intimation on Tax Deduction at Source (TDS) / withholding tax on Interim Dividend for FY 2025-26",
+    "doc_id": "106528450",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Outcome of Board Meeting — Sale of entire 17% equity stake of CFF Keva Italy S.p.A. held by the Company to Keva Italy Srl.",
+    "doc_id": "106557122",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Sale or disposal — Sale of entire 17% equity stake of CFF Keva Italy S.p.A. held by the Company to Keva Italy Srl",
+    "doc_id": "106557130",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "General Updates — Business Update for Q4 FY 2025-26",
+    "doc_id": "106579138",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — S H Kelkar and Company Limited has submitted financial results for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106625599",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 15, 2026.",
+    "doc_id": "106625614",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Appointment of Auditors",
+    "doc_id": "106625651",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Appointment — Appointment of Ernst & Young LLP as Internal Auditors.",
+    "doc_id": "106625668",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Appointment — Appointment of Kishore Bhatia & Associates as Cost Auditors.",
+    "doc_id": "106625680",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Appointment — Appointment of B S R & Co. LLP as Statutory Auditors subject to approval of shareholders of the Company at 70th Annual General Meeting.",
+    "doc_id": "106625692",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — Earnings Presentation and Press Release in respect of Audited Standalone and Consolidated Financial Results for the quarter and financial year ended March 31, 2026",
+    "doc_id": "106625756",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — Business Responsibility and Sustainability Report for FY 2025-26",
+    "doc_id": "106683639",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — Letter sent to shareholders pursuant to Regulation 36(1)(b) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106683693",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — Business Update for Q1 FY 2026-27",
+    "doc_id": "106690549",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — S H Kelkar and Company Limited has submitted to the Exchange Unaudited Standalone and Consolidated Financial Results of the Company for the quarter ended June 30, 2026",
+    "doc_id": "106714167",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 28, 2026 - Divestment of entire equity stake held in Keva Ventures Private Limited, wholly owned subsidiary.",
+    "doc_id": "106714180",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Sale or disposal — divestment of entire equity stake held in Keva Ventures Private Limited, wholly owned subsidiary.",
+    "doc_id": "106714192",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — Press Release in respect of Unaudited (Standalone & Consolidated) Financial Results for the quarter ended June 30, 2026",
+    "doc_id": "106714244",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Outcome of Board Meeting — Appointment of Mr. Ranjeet Agrawal as Executive Vice President - Sales (India Subcontinent) and Senior Management Personnel of the Company with effect from August 20, 2026",
+    "doc_id": "106749938",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Appointment — Appointment of Mr. Ranjeet Agrawal as Executive Vice President - Sales (India Subcontinent) and Senior Management Personnel of the Company w.e.f. August 20, 2026.",
+    "doc_id": "106749951",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Press Release — a press release dated September 15, 2026, titled \"Intimation of Sad Demise of Mr. Ramesh Vaze (DIN: 00509751), Chairman of the Company\".",
+    "doc_id": "106780808",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Outcome of Board Meeting — Changes in Senior Management Personnel of the Company",
+    "doc_id": "106802228",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Resignation — Resignation of Vivek Kulkarni, Executive Vice President Ingredients Division and Senior Management Personnel of the Company, with effect from the close of business hours of September 30, 2026.",
+    "doc_id": "106802240",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Appointment — Appointment of Rajeev Mishra as Other of the company w.e.f. October 01, 2026.",
+    "doc_id": "106802252",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106802281",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "General Updates — Business Update for Q2 FY 2026-27",
+    "doc_id": "106812784",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Action(s) initiated or orders passed — S H Kelkar and Company Limited has informed the Exchange that the Company has received Exchange Letters (Cautionary) from BSE Limited and National Stock Exchange of India Limited today i.e. October 27, 2026 vide e-mails.",
+    "doc_id": "106830846",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — S H Kelkar and Company Limited has submitted to the Exchange Unaudited Standalone and Consolidated Financial Results of the Company for the quarter and half year ended September 30, 2026",
+    "doc_id": "106840532",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 02, 2026 - Appointment / Re-appointment of Directors",
+    "doc_id": "106840564",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106840571",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a press release dated November 02, 2026, in respect of Unaudited (Standalone & Consolidated) Financial Results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106840648",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 01, 2026 - Incorporation of a Wholly Owned Subsidiary",
+    "doc_id": "106875490",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 01, 2026 - Incorporation of a Wholly Owned Subsidiary.",
+    "doc_id": "106875492",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Acquisition — Incorporation of a Wholly Owned Subsidiary",
+    "doc_id": "106875497",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "S H Kelkar (Keva) makes fragrances and flavours and sells them to FMCG, personal-care, food, beverage, dairy and pharmaceutical companies; management says it serves more than 5,000 clients worldwide. In the first half of FY27 fragrances brought in Rs 1,088 crore of the Rs 1,299 crore of revenue (about 84%) and flavours Rs 184 crore (about 14%). A small aroma-ingredients business supplies its own fragrance unit and outside fragrance houses (Rs 8 crore in Q1 FY27). Within fragrances in Q1 FY27, India was 56% of revenue, Europe 27% and the rest of the world 17%.",
+  "new": [
+   {
+    "name": "Creative Development Centres in the USA, Germany and the UK",
+    "kind": "geography",
+    "what": "Over roughly the last two years the company has opened and fully staffed fragrance development and sales centres in New Jersey, Hamburg and Manchester, plus a leased manufacturing facility in the USA. These are markets where it had no fragrance customers. All three have now recorded first sales, and the US did its budgeted sales in the first half of FY27, though management says the numbers are small. The centres cost about Rs 80 crore a year and do not yet earn meaningful revenue.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "US centre operational from about FY25 and first US customer order in Q3 FY26; Germany set up in 2024-25; Manchester came on stream in FY26-27; first sales in Germany and the UK reported in November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 8.5,
+     "capex_cr": null,
+     "target": "US: 'We expect to do about 1.5 million to 2 million minimum revenue for the year in the U.S.' (T2). Break-even in these markets in 'a good three to four years' and 'seven, eight years before these businesses are then generating a good return on investment' (T1).",
+     "market": "About USD 10 billion of fragrance formulations in the USA and Europe; management calls about USD 100 million of it easily addressable over the next 2-3 years (T1, T2)."
+    },
+    "numbers_note": "The Rs 8.5 crore is the US business 'upwards of 1 million' contracted (T3), taken as US$ and converted at Rs 85 per US$ (assumed rate). The US revenue target of US$1.5-2 million is about Rs 13-17 crore at the same rate. The Rs 80 crore a year is operating cost, not capex; the US centre itself took about US$1.5-2 million (T4).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The documents give no three-year revenue target, so this band is a judgement. Stated US revenue is only about Rs 13-17 crore this year (under 1% of Rs 2,532 crore sales), but management aims to cover a cost base of about Rs 80 crore a year within three to four years and says revenues become meaningful in 12 to 18 months.",
+    "earnings_effect": "A drag today: about Rs 80 crore a year of cost with little revenue, which holds fragrance segment margins and group return on capital down. Management says the fixed costs are now fully in, so each rupee of new sales should lift EBITDA margin from about 13% towards its 15% target in 12 to 18 months.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We also have our first sales in Germany and the first sales in the U.K. market."
+     },
+     {
+      "doc": "T1",
+      "quote": "Having said that, if you want to do a quick assessment, we have roughly Rs.80 crore of spend in our CDCs, which are not generating any meaningful revenue yet."
+     },
+     {
+      "doc": "T1",
+      "quote": "It will take at least 12 to 18 months for these revenues to be meaningful in the overall revenues of the company."
+     }
+    ],
+    "watch": "The break-even timeline has slipped: in July 2026 management spoke of Germany breaking even between this year and next, while in November 2026 it said it had not promised break-even and that three to four years is needed."
+   },
+   {
+    "name": "Flavours business growing fast, led by exports",
+    "kind": "business_line",
+    "what": "Flavours is an older segment that has become a fast-growing and much more profitable part of the company. Revenue rose 47% in the first half of FY27, helped by exports and by customers stocking up because of shipping and supply uncertainty. Management treats about Rs 15-20 crore of Q1 sales as one-off stocking and puts sustainable growth at about 20% a year.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "An existing segment; management says growth 'kicked in' during FY26 after investments made a couple of years earlier.",
+    "numbers": {
+     "revenue_cr": 184,
+     "revenue_period": "H1 FY27 (April-September 2026)",
+     "share_of_sales_pct": 14.2,
+     "growth_pct": 47,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'I think probably Rs.90 crore per quarter is the correct run rate' and 'we expect to continue to grow at 20% or thereabout year-on-year' (T1).",
+     "market": null
+    },
+    "numbers_note": "Share of sales is Rs 184 crore divided by H1 FY27 revenue of Rs 1,299 crore. Quarterly revenue was Rs 112 crore in Q1 and Rs 72 crore in Q2; the CFO also said 'H1 is Rs. 180 crore' at one point in the call.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "A run rate of Rs 90 crore a quarter is about Rs 360 crore a year, roughly 14% of the last four quarters' sales of Rs 2,532 crore. Growing at about 20% against company growth of 12-13% would raise that share modestly over three years.",
+    "earnings_effect": "Much higher margin than fragrances: in Q1 FY27 flavours earned EBITDA of Rs 35 crore on Rs 112 crore of revenue, against Rs 56 crore on Rs 539 crore in fragrances (P2). Management says the higher revenue base improved segment profitability.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Flavour business continued to perform well, recording strong growth of 47% during the first half."
+     },
+     {
+      "doc": "T1",
+      "quote": "Apart from that, I think 20% plus is a sustainable Flavour growth."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think probably Rs.90 crore per quarter is the correct run rate. Q2 has been below the run rate."
+     }
+    ],
+    "watch": "Q2 revenue fell to Rs 72 crore from Rs 112 crore in Q1 once customer stocking ended, so the Rs 90 crore quarterly run rate is not yet proven."
+   },
+   {
+    "name": "New Almere (Netherlands) factory",
+    "kind": "capacity",
+    "what": "A new fragrance factory at Almere has been in use since May 2026 and was fully operational in the second quarter of FY27. The European business had been running at about 85-90% of capacity and was turning away business; management says capacity is now doubled (earlier described as at least 1.5 times). It started with about 10 million of annual sales moved from the old Netherlands site.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Put to use in May 2026.",
+    "numbers": {
+     "revenue_cr": 128,
+     "revenue_period": "Q1 FY27, European market segment (CFF and Holland Aromatics), not the plant alone",
+     "share_of_sales_pct": 19.3,
+     "growth_pct": 21.3,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Restore 'double-digit plus growth rates' in Europe (T3); long-term European return on capital of 'around 17% to 18%' (T2).",
+     "market": "'more than $4 billion to $5 billion of new areas where we are operating in Europe' (T2)."
+    },
+    "numbers_note": "Revenue, share and growth are for the whole European segment in Q1 FY27 (P2) and include currency gains. Capex was stated as EUR 7-8 million committed (T4), with about Rs 25 crore spent in Q1 FY27 (T2); no rupee total is given. The European business was put at about EUR 45-50 million a year (T4).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The European segment the plant serves was Rs 128 crore of Rs 662 crore in Q1 FY27, about 19% of sales. The plant removes the constraint on that business; the documents do not state the extra sales it will add.",
+    "earnings_effect": "Management says more sales in euros help protect margins and that Europe should earn a 17-18% return on capital in the long run, but it will take three to four years of growth to get back to the normal trend after the investment. Depreciation and interest are higher meanwhile.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The capex in Europe is almost all done. So, the factory is put to use since May. We have seen second quarter it is fully operational."
+     },
+     {
+      "doc": "T3",
+      "quote": "We have now the new capacity in Europe that will allow us to grow rapidly and restore the double-digit plus growth rates that we want to achieve in the next few years because we have doubled our capacity and I think we can grow that business aggressively."
+     }
+    ],
+    "watch": "Underlying European growth was only about 3% in euro terms in Q3 FY26, so filling the doubled capacity depends on demand that has yet to show up."
+   },
+   {
+    "name": "New Vanavate factory and Vashivali rebuild in India",
+    "kind": "capacity",
+    "what": "The company is building a new fragrance factory at Vanavate and rebuilding the Vashivali plant that was damaged by fire two years ago. The two will replace the older Mulund factories and the subsidiary plants it has used since the fire. Vanavate is to be put to use in Q4 FY27 and the second factory in Q4 FY28, which management says completes its large capex.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Rebuilding followed the fire incident about two years ago; first factory due in Q4 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'first factory put to use in quarter 4 this year and the second one put to use in quarter 4 next year' (T1).",
+     "market": null
+    },
+    "numbers_note": "Remaining capex was put at Rs 30-35 crore for FY27; for FY28 the CFO said Rs 75-80 crore while the CEO said Rs 50 crore (T1). India capacity was stated as about 20,000 tons, with 9,000 tons and then 15,000 tons to be added (T4). The insurance claim still pending was Rs 50-60 crore in July 2026, expected by March 2027.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These plants mainly replace fire-damaged and older capacity; the documents give tonnage (9,000 and 15,000 tons on top of 20,000 tons) but no revenue figure for the added capacity.",
+    "earnings_effect": "Management expects lower logistics and operating costs once production is consolidated (about one percentage point of margin, per T5) and Rs 3-4 crore of lease savings when Mulund closes. Depreciation and amortisation rise to about Rs 145-150 crore a year.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The capex projects in India, particularly the Fragrance factory renewal is expected to complete by end of this year, kind of put to use in quarter 4."
+     },
+     {
+      "doc": "T4",
+      "quote": "In India, we have about let us say, 20,000 tons of current capacity. We will expand by another 9,000 tons in the first quarter next year and build another 15,000 tons thereafter."
+     }
+    ],
+    "watch": "The start date has slipped repeatedly (first quarter of FY27 in February 2026, third quarter in July 2026, fourth quarter in November 2026), and two factories will overlap during the transition."
+   },
+   {
+    "name": "Newer products and proprietary molecules",
+    "kind": "product",
+    "what": "Management says older products in mature markets grow only 5-6% a year, while new products and new categories grow at about 25%. Products launched in the last three to five years make up about 10-11% of revenue. The research team has developed 12 captive molecules in four years and filed 23 patent applications, of which 13 are used commercially.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Products launched in the last three to five years.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 10,
+     "growth_pct": 25,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'effectively, the 12% is 25% on the new business and having a mass of existing business, which is steady state' (T1).",
+     "market": null
+    },
+    "numbers_note": "Share of sales is stated as 'About 10% to 11%' (T2). The 25% growth is management's round figure for 'new business', which mixes new products, new categories and new markets. The July 2026 presentation gave 10 molecules, 20 patent applications and 6 commercialised; the November 2026 one gives 12, 23 and 13.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About 10-11% of revenue today, growing at about 25% against 12-13% for the company, would become a mid-teens share of sales in three years.",
+    "earnings_effect": "Not stated directly; management says 85% of its products are proprietary, which gives it pricing power to pass on cost increases.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, the business growth comes from the new products and new categories, which are growing at 25%. So, the composite comes to 12%."
+     },
+     {
+      "doc": "T2",
+      "quote": "About 10% to 11%."
+     },
+     {
+      "doc": "P1",
+      "quote": "The research team has developed 12 captive molecules over the last four years."
+     }
+    ],
+    "watch": "The first US patents run out in 2030, leaving only a few years to earn from them in the new markets."
+   },
+   {
+    "name": "Jakarta (Indonesia) factory for Southeast Asia",
+    "kind": "capacity",
+    "what": "A factory in Jakarta has been in full operation since September 2025. Supplying locally has cut lead times, where earlier supply from India was slow, and mid-size and larger Southeast Asian customers are giving more business.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "In full operation since September 2025 (the company timeline lists commissioning under 2024).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'We talk about 2 million, 3 million increase per annum. So, we are very confident we can do that or exceed that.' (T1)",
+     "market": null
+    },
+    "numbers_note": "The currency of the '2 million, 3 million' is not stated. Capacity was given as 3,600 tons, supporting 'another 5 million to 7 million of turnover' (T4), also without a currency.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management speaks of 2-3 million of extra sales a year and 5-7 million of extra turnover from the capacity; even in US dollars at Rs 85 that is under Rs 60 crore, less than 2% of a three-year-out sales base above Rs 2,532 crore.",
+    "earnings_effect": "Management said in May 2026 that the Southeast Asian business has reached break-even; nothing further is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are now operating since last year, our factory in Jakarta, which is doing exceedingly well. It is in full operation since September last year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our absolute growth numbers are not that big. We talk about 2 million, 3 million increase per annum."
+     }
+    ],
+    "watch": "The absolute sums are small against group sales, so this cannot move group results on its own."
+   },
+   {
+    "name": "Middle East subsidiary (Keva Middle East FZE)",
+    "kind": "geography",
+    "what": "The company incorporated a wholly owned subsidiary in Sharjah in September 2025 and in February 2026 approved up to AED 5 million of further equity for it. The Middle East, Africa and Central Asia have been its fastest-growing fragrance region, though management said the Middle East was 'low-key' in the first half of FY27 because of the regional crisis.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Incorporated on September 19, 2025.",
+    "numbers": {
+     "revenue_cr": 140,
+     "revenue_period": "Q1 FY27, rest-of-world sales excluding global ingredients (not the Middle East alone)",
+     "share_of_sales_pct": null,
+     "growth_pct": 44.1,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The Rs 140 crore and 44.1% growth are for all rest-of-world sales in Q1 FY27 (P2); the documents give no figure for the Middle East alone. The AED 5 million investment is not converted because no rate is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give neither Middle East revenue nor what the new subsidiary will do, so its size cannot be judged.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F002",
+      "quote": "In this regard, we would like to update that Keva ME has been incorporated in Sharjah, United Arab Emirate"
+     },
+     {
+      "doc": "T4",
+      "quote": "So strong double-digit growth is happening in the Middle East area."
+     },
+     {
+      "doc": "T1",
+      "quote": "First half of the year, the Middle East market has been low-key."
+     }
+    ],
+    "watch": "Management names the ongoing situation in the Middle East as the biggest risk to its second-half demand outlook."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Assured annual business of more than US$10 million under the global-account contract, stated in November 2025 for FY26; management said in July 2026 that there were no large new additions since.",
+    "customer": "A global MNC account, not named by management in the quoted passage",
+    "value_cr": 85,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "On the global contract, yes, we have more than $10 million assured business for this year, and we are continuing to submit and make, let is say, make inroads in newer projects."
+   },
+   {
+    "date": null,
+    "what": "First contracted business in the USA, 'upwards of 1 million' (taken as US$, converted at Rs 85); the first US customer order was secured in Q3 FY26.",
+    "customer": null,
+    "value_cr": 8.5,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "We have also already seen business in the US upwards of 1 million contracted, so we are on track for these markets."
+   },
+   {
+    "date": null,
+    "what": "First fragrance sales in Germany and the UK from the new development centres; no value stated.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "We also have our first sales in Germany and the first sales in the U.K. market."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Raw-material and freight inflation and supply disruption from the Middle East crisis since March 2026; about 40% of raw materials are directly linked to crude. The company has carried extra inventory, which pushed net debt to Rs 911 crore at September 2026.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "I think the biggest risk factor to this is the ongoing situation in the Middle East."
+   },
+   {
+    "condition": "The company has been able to raise prices to pass on cost inflation, keeping gross margin at about 43%.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "I think almost 95% plus of the clients, we were able to get reasonable price corrections."
+   },
+   {
+    "condition": "Consolidation among the largest fragrance houses and the rise of small direct-to-consumer brands leave room for a mid-sized supplier in Europe and America.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, there is a wide space, open space for midsized and smaller company clients, which we are looking to undertake."
+   },
+   {
+    "condition": "Indian food consumption is shifting to packaged and processed food, raising flavour usage.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Every aspect of food industry and food consumption in India is getting more and more into processed food and factory production."
+   },
+   {
+    "condition": "In high inflation larger brands gain share from small and mid-sized ones, which slowed domestic fragrance growth to about 9% in H1 FY27 (about 12% like-for-like); management calls this transient.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "We have seen lesser growth with the smaller clients."
+   }
+  ],
+  "summary": "The genuinely new thing at S H Kelkar is its organic entry into the USA, Germany and the UK through three development centres: all have made first sales, but they cost about Rs 80 crore a year and stated US revenue is only about US$1.5-2 million this year, well under 1% of sales. The item already visible in the numbers is flavours, an older segment that grew 47% in H1 FY27 to Rs 184 crore (about 14% of sales) at far higher margins than fragrances; part of that was one-off customer stocking, and management puts sustainable growth at about 20%. New capacity in the Netherlands (in use since May 2026), Indonesia and, from Q4 FY27, India removes constraints and replaces fire-damaged plant rather than opening new businesses. Management guides to 12-13% revenue growth, slightly faster EBITDA growth, and EBITDA margin rising from about 13% to 15% in 12 to 18 months; its November 2026 presentation projects sales of Rs 3,400 crore and a 14% EBITDA margin by FY29. On that basis the overseas centres look like a low-single-digit share of sales in three years, with break-even three to four years away and good returns seven to eight years away. Still unproven are whether the new markets scale, whether the Rs 911 crore of net debt falls as promised, and whether raw-material inflation eases; return on capital was 5.7% in FY26. The board also approved a new wholly owned ingredients subsidiary in December 2026, but the documents do not say what it is for.",
+  "nothing_new_because": null
+ }
+}

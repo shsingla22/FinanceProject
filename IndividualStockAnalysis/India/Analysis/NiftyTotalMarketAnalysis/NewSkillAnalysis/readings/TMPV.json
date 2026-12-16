@@ -1,0 +1,1033 @@
+{
+ "symbol": "TMPV",
+ "stamp": "44a7a6457bcd9cbf835dc724e2088141",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:49:21",
+ "usage": {
+  "input": 141281,
+  "output": 15569,
+  "seconds": 142
+ },
+ "cost_usd": 1.753008,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 368274.0,
+   "sales_prev_ttm_cr": 352875.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 96920.0,
+   "sales_growth_latest_quarter": 0.33961768649186586,
+   "opm_pct": 5.0,
+   "industry": "Passenger Cars & Utility Vehicles",
+   "broad_industry": "Automobiles",
+   "market_value_rank": 104
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106866640",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106749722",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106632516",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106530787",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451094",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106858964",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106741790",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — the listing of equity shares of Tata Motors Limited (formerly TML Commercial Vehicles Limited) pursuant to the Composite Scheme of Arrangement.",
+    "doc_id": "106435986",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — 'Apportionment of cost of acquisition of Equity Shares of Tata Motors Passenger Vehicles Limited (formerly Tata Motors Limited) and Tata Motors Limited (formerly TML Commercial Vehicles Limited)'.",
+    "doc_id": "106440742",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Tata Motors Passenger Vehicles Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106444201",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106444212",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — disclosure under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106444853",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — Intimation under Regulation 8 of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015''.",
+    "doc_id": "106445064",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Press Release — a press release dated December 01, 2025, titled \"Tata Motors Passenger Vehicles Limited (formerly Tata Motors Limited) total sales in November 2025\".",
+    "doc_id": "106458158",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Press Release — a press release dated January 01, 2026, titled \"Tata Motors Passenger Vehicles Limited (formerly Tata Motors Limited) total sales in Q3FY26\".",
+    "doc_id": "106485160",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Press Release — a press release dated January 05, 2026, titled \"Jaguar Land Rover Automotive plc ( JLR ) Reports its Wholesale and Retail Sales for Q3FY26\".",
+    "doc_id": "106488053",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "General Updates — SIAM Report October to December 2025",
+    "doc_id": "106489042",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106491997",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106499191",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Press Release — a press release dated February 01, 2026, titled \"Tata Motors Passenger Vehicles Limited (formerly Tata Motors Limited) Monthly Sales - January 2026\".",
+    "doc_id": "106514999",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Tata Motors Passenger Vehicles Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521639",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Press Release — a press release dated March 01, 2026, titled \"Tata Motors Passenger Vehicles Limited (formerly Tata Motors Limited) Monthly Sales - February 2026\".",
+    "doc_id": "106547630",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-08",
+    "title": "Cessation — Cessation of Mr Om Prakash Bhatt as Non- Executive Independent Director of the company w.e.f. March 08, 2026.",
+    "doc_id": "106552361",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Press Release — a press release dated March 20, 2026, titled \"Tata Motors Passenger Vehicles Limited (formerly Tata Motors Limited) to increase price of its Passenger Vehicles w.e.f. April 1, 2026\".",
+    "doc_id": "106562335",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "News Verification — The Exchange has sought clarification from Tata Motors Passenger Vehicles Limited with respect to recent news item captioned Tata-owned Jaguar Land Rover halts output at UK plant amid supplier disruption. The response from the Company is awaited.",
+    "doc_id": "106570979",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "News Verification — The Exchange has sought clarification from Tata Motors Passenger Vehicles Limited with respect to recent news item captioned Tata-owned Jaguar Land Rover halts output at UK plant amid supplier disruption. The response from the Company is attached.",
+    "doc_id": "106571836",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — a press release dated April 01, 2026, titled \"Tata Motors Passenger Vehicles Limited (formerly Tata Motors Limited) total sales in Q4FY26\".",
+    "doc_id": "106577132",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Press Release — a press release dated April 02, 2026, titled \"Press Release Jaguar Land Rover Automotive plc ( JLR ) reports its Wholesale and Retail Sales for Q4FY26\".",
+    "doc_id": "106578395",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — SIAM Report January to March 2026",
+    "doc_id": "106580577",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Press Release — a press release dated May 01, 2026, titled \"Tata Motors Passenger Vehicles Limited (formerly Tata Motors Limited) Monthly Sales - April 2026\".",
+    "doc_id": "106606780",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Tata Motors Passenger Vehicles Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106622576",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — re-appointment of Mr Al-Noor Ramji as a Non-Executive Independent Director of Tata Motors Passenger Vehicles Limited (formerly Tata Motors Limited).",
+    "doc_id": "106622617",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Change in Senior Management Personnel.",
+    "doc_id": "106622686",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — adoption of Tata Motors Passenger Vehicles Limited Share-based Long Term Incentive Scheme 2026 .",
+    "doc_id": "106622792",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106622964",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — 'Intimation of date of Annual General Meeting'.",
+    "doc_id": "106645369",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — the date of payment of Final Dividend.",
+    "doc_id": "106645378",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Press Release — a press release dated Jun 01, 2026, titled \"Tata Motors Passenger Vehicles Limited (formerly Tata Motors Limited) Monthly Sales - May 2026\".",
+    "doc_id": "106650964",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Press Release (Revised) — a revised press release dated Jun 01, 2026, titled \"Tata Motors Passenger Vehicles Limited (formerly Tata Motors Limited) Monthly Sales - May 2026\".",
+    "doc_id": "106651038",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — Communication to Shareholders Intimation on Tax Deduction on Dividend.",
+    "doc_id": "106658291",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Press Release — a press release dated Jun 12, 2026, titled \"Tata Motors Passenger Vehicles Limited (formerly Tata Motors Limited) to increase price of its Passenger Vehicles, w.e.f., July 1, 2026\".",
+    "doc_id": "106661823",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the Financial Year 2025-26'.",
+    "doc_id": "106663783",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "General Updates — the physical letters sent to the shareholders of the Company.",
+    "doc_id": "106663784",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Press Release — a press release dated June 17, 2026, titled \"JLR sets out path to Double Digit Revenue Growth through greater propulsion flexibility and increased focus on North America\".",
+    "doc_id": "106665536",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "News Verification — The Exchange has sought clarification from Tata Motors Passenger Vehicles Limited with respect to recent news item captioned Tata Motors, Stellantis on verge of finalising partnership. The response from the Company is awaited.",
+    "doc_id": "106674597",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "News Verification — The Exchange has sought clarification from Tata Motors Passenger Vehicles Limited with respect to recent news item captioned Tata Motors, Stellantis on verge of finalising partnership. The response from the Company is attached.",
+    "doc_id": "106676026",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Press Release — a press release dated July 01, 2026, titled \"Tata Motors Passenger Vehicles Limited (formerly Tata Motors Limited) total sales in Q1FY27\".",
+    "doc_id": "106683195",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Press Release — a press release dated July 02, 2026, titled \"Jaguar Land Rover Automotive plc ( JLR ) reports its Wholesale and Retail Sales for Q1FY27\".",
+    "doc_id": "106684672",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — SIAM Report April to June 2026.",
+    "doc_id": "106687504",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106698477",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Disruption of Operations — Temporary Disruption of Operations at Sanand Plants, Gujarat",
+    "doc_id": "106712360",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Press Release — a press release dated August 01, 2026, titled \"Tata Motors Passenger Vehicles Limited (formerly Tata Motors Limited) Monthly Sales - July 2026\".",
+    "doc_id": "106720531",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Tata Motors Passenger Vehicles Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106741736",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Disruption of Operations — an update on the Temporary Disruption of Operations at Sanand Plants, Gujarat",
+    "doc_id": "106751203",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Press Release — a press release dated August 21, 2026, titled \"Tata Motors Passenger Vehicles Limited (formerly Tata Motors Limited) to increase prices of its Cars & SUVs w.e.f. September 1, 2026\".",
+    "doc_id": "106751868",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Action(s) taken or orders passed — Compounding Order received from the Reserve Bank of India.",
+    "doc_id": "106752992",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Press Release — a press release dated August 25, 2026, titled \"Tata Motors Passenger Vehicles, Tata Communications join forces to accelerate Software-Defined Vehicle Deployment in India Introduces in-built 5G cellular connectivity in the Sierra.ev\".",
+    "doc_id": "106755885",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Press Release — a press release dated September 01, 2026, titled \"Tata Motors Passenger Vehicles Limited (formerly Tata Motors Limited) Monthly Sales - August 2026\".",
+    "doc_id": "106763981",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Press Release — a press release dated September 07, 2026, titled \"JLR update on strategic Transformation Programme\" issued by Jaguar Land Rover Automotive PLC, Wholly Owned Subsidiary of Tata MotorsPassenger Vehicles Limited (formerly Tata Motors Limited).",
+    "doc_id": "106772693",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — the ESG Rating assigned to the Company.",
+    "doc_id": "106772739",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106786373",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "News Verification — The Exchange has sought clarification from Tata Motors Passenger Vehicles Limited with respect to recent news item captioned Tata Chemicals, TMPV shares fall up to 3% after Trusts' proposal dims Tata Sons' listing hopes. The response from the Company is awaited.",
+    "doc_id": "106799919",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "News Verification — The Exchange has sought clarification from Tata Motors Passenger Vehicles Limited with respect to recent news item captioned Tata Chemicals, TMPV shares fall up to 3% after Trusts' proposal dims Tata Sons' listing hopes. The response from the Company is attached.",
+    "doc_id": "106801290",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Press Release — a press release dated October 01, 2026, titled \"Tata Motors Passenger Vehicles Limited (formerly Tata Motors Limited) total sales in Q2 FY27\".",
+    "doc_id": "106804615",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Press Release — a press release dated October 03, 2026, titled \"Jaguar Land Rover Automotive plc ( JLR ) reports its Wholesale and Retail Sales for Q2 FY27\".",
+    "doc_id": "106806278",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — SIAM Report July to September 2026.",
+    "doc_id": "106808336",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Press Release — a press release dated October 12, 2026, titled \"Stellantis and Tata Motors Passenger Vehicles Broaden Strategic Partnership to include Advanced Technology and Product Collaboration\".",
+    "doc_id": "106814433",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Press Release — a press release dated November 01, 2026, titled \"Tata Motors Passenger Vehicles Limited (formerly Tata Motors Limited) Monthly Sales - October 2026\".",
+    "doc_id": "106838767",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Tata Motors Passenger Vehicles Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106858871",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Press Release — a press release dated November 24, 2026, titled \"Tata Motors Passenger Vehicles Limited (formerly Tata Motors Limited) to increase prices of its Cars & SUVs from December 2026\".",
+    "doc_id": "106869586",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Press Release — a press release dated December 01, 2026, titled \"Tata Motors Passenger Vehicles Limited (formerly Tata Motors Limited) Monthly Sales - November 2026\".",
+    "doc_id": "106875360",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Tata Motors Passenger Vehicles Ltd. (formerly Tata Motors, after the commercial-vehicle business was demerged in 2025) has two businesses. Jaguar Land Rover (JLR) sells Range Rover, Defender, Discovery and Jaguar luxury cars worldwide and brought in ₹75,420 crore of the ₹96,920 crore consolidated revenue in Q2 FY27, about 78%. Tata Passenger Vehicles sells petrol, diesel, CNG and electric cars and SUVs in India (Punch, Nexon, Sierra, Harrier, Tiago and others) and brought in ₹20,423 crore, about 21%; it is the number-two player in India with a 14.3% registration share. The small remainder is mainly Tata Technologies' IT services.",
+  "new": [
+   {
+    "name": "India electric cars scaling up (Punch.ev, Harrier.ev, Sierra.ev, Tiago.ev)",
+    "kind": "product",
+    "what": "Electric cars are an existing Tata line that has roughly doubled in a year after refreshes and new models. Average monthly offtake reached 16,000 units in Q2 FY27, 23% of Tata's India volumes and more than a third of India revenue, with a 43% share of India's EV market. Demand exceeds capacity: EVs are 40-45% of pending bookings and dealers hold only 10 days of EV stock, so management is raising production towards 20,000 a month.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "An older line; the step-up dates from the second half of FY26 (Harrier.ev, enhanced Punch.ev) and accelerated after the Middle East crisis from February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 90,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Raise EV production from roughly 16,000 a month towards 20,000 in the next two to three months; EV penetration of Tata's India volumes '25% plus for sure' next year",
+     "market": "India EV penetration around 8% of a passenger vehicle industry of 1.36 million units in the quarter; industry EV volumes up about 70% year on year"
+    },
+    "numbers_note": "Growth of 90% is Q2 FY27 EV volume year on year. The documents give EV revenue only as 'greater than a third' of India revenue (₹20,423 crore in Q2 FY27), not as a rupee figure, and not as a share of group sales.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "EVs are stated as more than a third of India revenue, and India is about 21% of consolidated revenue (₹20,423 crore of ₹96,920 crore), which puts EVs at roughly 7% of group sales today. Production is planned to rise from 16,000 to 20,000 a month and penetration to 25% plus.",
+    "earnings_effect": "Management called EV profitability 'quite strong' in May 2026 but said it is supported by PLI incentives (₹830 crore accrued in H1 FY27, about 40% of the portfolio covered). The scheme expires in 2028, and management plans steep cost cuts and price rises to replace it. Overall India EBITDA margin is only 4.0% and profit before tax about breakeven because commodity costs absorbed the gains.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On EVs, we delivered our highest-ever quarterly volumes. Average monthly offtake was 16,000 units, nearly double of levels since last year."
+     },
+     {
+      "doc": "T1",
+      "quote": "For revenue, this would be now greater than a third of the overall revenue for EV."
+     }
+    ],
+    "watch": "Growth is limited by supply rather than demand, competition is intensifying, and profitability leans on PLI incentives that end in 2028."
+   },
+   {
+    "name": "Tata Sierra and Sierra.ev (new nameplate, new segment)",
+    "kind": "product",
+    "what": "The Sierra SUV was launched in November 2025 with petrol and diesel engines, and the electric Sierra.ev followed in Q1 FY27. Management says it took Tata into a segment it was not in. It drew 70,000 bookings on the first day and has sold over 70,000 units in 2026, held back by engine-casting and sheet-metal supply; capacity is being added.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched November 2025, deliveries from January 2026; Sierra.ev launched in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Scale capacity further to meet demand; in May 2026 the immediate milestone was to cross 10,000 units a month",
+     "market": null
+    },
+    "numbers_note": "The documents give units only (over 70,000 since January 2026) and no revenue or price for the model.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About 70,000 units in roughly ten months compares with Tata's India run-rate of about 200,000 units a quarter, so Sierra is around a tenth of India volumes, and India is about 21% of group revenue. That puts it at 2-5% of group sales depending on price, which the documents do not state.",
+    "earnings_effect": "Management said in February 2026 that Sierra 'has enhanced our margin' and listed it as a richer-mix lever. Against that, depreciation rose with its start of production and the India margin stayed flat at about 4% because of commodity costs.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The launch of Sierra was a major milestone for us and with the Sierra.ev taking the proposition further, it marked our entry into a new segment across both ICE and EV, and customer response has been very encouraging."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have sold over 70,000 units of Sierra this year and now working to scale capacity further to meet the demand."
+     }
+    ],
+    "watch": "Supplier capacity has repeatedly capped Sierra output, and the documents do not show its revenue or margin separately."
+   },
+   {
+    "name": "JLR's first electric cars: Range Rover Electric, Range Rover Sport Electric and Range Rover GT",
+    "kind": "product",
+    "what": "JLR launched the Range Rover Electric and Range Rover Sport Electric in Q2 FY27, its first entry into battery-electric cars; cars reach showrooms from December 2026 and deliveries start in early 2027. The smaller, BEV-only Range Rover GT follows early in 2027. These are the first returns on an investment programme of which £11.5 billion has already been spent.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Launched in Q2 FY27 (July-September 2026); Range Rover GT early 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About 12,000 electric cars in FY27 (said in August 2026); JLR targets 10% a year top-line growth, double-digit EBITDA and cash generation in FY28, and net cash by end of FY30",
+     "market": null
+    },
+    "numbers_note": "Orders are given in units: 'nearly 5,000' on the call and 'c. 4,300' in the presentation, with no rupee value. The investment programme is stated in pounds (£15-18 billion over five years, £11.5 billion spent) and covers all five new vehicles, so it is not converted here.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About 12,000 EVs in FY27 compares with JLR wholesales of 161,800 in the first half, so about 4% of JLR units in the first part-year, before the Range Rover GT and Jaguar Type 01 arrive in FY28. JLR is about 78% of group sales and average price is above £72,000 a car. The documents give no volume target beyond FY27, so the band is a judgement.",
+    "earnings_effect": "Management expects the electric models to be at least margin-neutral, and neutral to accretive where they replace old low-margin cars. The bigger effect is that investment peaks and falls as the cars start earning, which is the basis for the FY28 targets. For now JLR's EBIT margin is 1.1% and FY27 free cash outflow is guided at about £1.25 billion.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Range Rover - we have started the BEV launch. Even without seeing the car or driving it, we have nearly 5,000 orders."
+     },
+     {
+      "doc": "T2",
+      "quote": "I think we are tentatively penciling about 12,000 cars this year on the EV space."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, we're not pricing these at a discount. We expect to price them to be at least margin neutral."
+     }
+    ],
+    "watch": "No customer deliveries had been made at the time of the call, the production ramp is deliberately slow, and it is unproven whether electric buyers are additional or simply replace petrol Range Rover sales."
+   },
+   {
+    "name": "Jaguar relaunch as an electric luxury brand (Type 01)",
+    "kind": "product",
+    "what": "JLR has wound down all old Jaguar models (800 wholesales in Q2 FY27) and revealed the Jaguar Type 01, a four-door electric GT on a new Jaguar architecture, in Q2 FY27. Production starts early in 2027. The presentation reports about 370,000 web configurations since the reveal.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Revealed in Q2 FY27; production from early 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No orders, price or volume plan for the Type 01 are stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no volume, price or revenue target for the new Jaguar; they say only that it has no material effect in FY27 and comes through in FY28.",
+    "earnings_effect": "Not stated for the Type 01 itself. The run-out of old Jaguars cut volumes by several thousand units a quarter during FY26 and FY27.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "It is not going to have any material impact on wholesales for us in FY 27. It will come through in FY 28, along with the biggest impact of the Range Rover GT."
+     },
+     {
+      "doc": "P1",
+      "quote": "c. 370,000 web configurations since reveal"
+     }
+    ],
+    "watch": "Web configurations are not orders, and the brand currently sells almost nothing, so the relaunch is entirely unproven commercially."
+   },
+   {
+    "name": "Tata Aeris compact sedan (new nameplate)",
+    "kind": "product",
+    "what": "Aeris is a new nameplate in the personal compact-sedan segment, launched in Q2 FY27. It sold over 4,000 units in its first month, limited by production, and draws buyers from premium hatchbacks as well as sedans. Capacity is being raised to 5,000 a month and beyond.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in Q2 FY27; first full month October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Increase supply from about 4,000 to 5,000 a month, and more based on demand",
+     "market": null
+    },
+    "numbers_note": "Units only; no revenue or price is stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "At 5,000 units a month against Tata's roughly 67,000-75,000 monthly India volume, it is about 7% of India units in a lower-priced segment. India is about 21% of group revenue, so Aeris stays under 2% of group sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Demand has been ahead of our current capacity with Aeris selling over 4,000 units in its first month actually limited by its production."
+     },
+     {
+      "doc": "T1",
+      "quote": "First month, we supplied about 4,000 numbers. We are trying to now increase it to 5,000, and we have to increase it more basis the demand that we are seeing."
+     }
+    ],
+    "watch": "There is only one month of sales, and the car is priced attractively in a small-car segment while commodity costs are rising."
+   },
+   {
+    "name": "India car exports, led by the newly opened South Africa market",
+    "kind": "geography",
+    "what": "Tata opened the South Africa market in FY26 and its exports rose four times to over 10,000 units that year. Q2 FY27 international sales were 5,049 units against 4,208 a year earlier, and October 2026 was 1,532 units against 161.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "South Africa entry announced in Q2 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY27 exports growth of 70% to 100% (May 2026), later put as 'more closer to 2x' (August 2026)",
+     "market": null
+    },
+    "numbers_note": "Units only; no export revenue is stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About 10,000 units in FY26, targeted to roughly double, compares with over 640,000 India units a year. That is 2-3% of India volume, and India is about a fifth of group sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So last year, we had a 4 times jump in exports to 10,000 plus units."
+     },
+     {
+      "doc": "T2",
+      "quote": "As you know, that last year, we opened the South Africa market and that has really helped us significantly grow our export."
+     }
+    ],
+    "watch": "The base is tiny and export growth depends on spare production that is currently short even for India."
+   },
+   {
+    "name": "Freelander brand licensed to Chery in China",
+    "kind": "partnership",
+    "what": "JLR has licensed its dormant Freelander brand and design to its Chinese partner Chery, which will build Chery-engineered cars in the jointly owned CJLR factory after local JLR production ended in June 2026. JLR earns a royalty plus its half share of the factory's contract-manufacturing income. It is JLR's way of staying in the mainstream Chinese market while its own imports there fall sharply.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Described in February 2026 as due to start production during 2026, for China first",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management declined to disclose the royalty terms.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Freelander sales are not consolidated; JLR books only licence income and its share of the joint venture, against group sales of about ₹368,000 crore. The royalty rate is not disclosed.",
+    "earnings_effect": "It would appear as licence income, not as revenue across the profit and loss lines. The China joint venture is currently loss-making (£38 million loss before tax in Q2 FY27).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Freelander for us is not consolidated. It's a license fee income that we receive from Chery, that license being in relation to the brand that they have licensed for us and the design of the brand world and the vehicles that they have licensed for us."
+     },
+     {
+      "doc": "T3",
+      "quote": "Freelander is our JLR brand, and it has been licensed to Chery for manufacturing their car."
+     }
+    ],
+    "watch": "The income terms are undisclosed and the China market is shrinking, with JLR saying it will defend its intellectual property."
+   },
+   {
+    "name": "JLR-Stellantis plan to build US-specific Defender-brand vehicles in North America",
+    "kind": "partnership",
+    "what": "JLR signed a memorandum of understanding with Stellantis in mid-2026 to develop and produce new vehicles specific to the US market in North America, putting some production inside the US tariff wall and giving a natural currency hedge. It is part of a wider push on North America, where H1 FY27 wholesales rose 20%. Only the MoU is signed; a definitive agreement was targeted for the end of 2026.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "MoU signed around Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Definitive agreement by the end of the year; JLR goal of 10% revenue growth a year with a significant part from the US",
+     "market": "The US has 40% of the world's millionaires, per management"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no vehicle, volume, timing or investment figure for the Stellantis project.",
+    "earnings_effect": "Not stated beyond avoiding US tariffs and reducing JLR's large long-dollar currency exposure.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We signed an MoU a couple of months ago. We are aiming to get that to a formal and definitive agreement by the end of the year."
+     },
+     {
+      "doc": "P2",
+      "quote": "Signing of MoU with Stellantis to collaborate on product development in the US"
+     }
+    ],
+    "watch": "For JLR this is still an MoU with no product, plant or date announced."
+   },
+   {
+    "name": "Avinya premium electric brand (India)",
+    "kind": "product",
+    "what": "Avinya is a planned premium electric line positioned well above the Safari. Its launch has slipped from the end of 2026 to 2027 because Tata moved it onto the Freelander platform of the China joint venture.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Launch now expected in 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Launch in 2027",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volume, price or revenue expectation is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And that is going to delay the project a bit, but in 2027, we should be able to launch the product."
+     }
+    ],
+    "watch": "The project has already been delayed once by a change of platform."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Customer orders for the Range Rover Electric and Range Rover Sport Electric before cars reached showrooms (nearly 5,000 per the call; about 4,300 per the presentation). These are retail orders, not a contract.",
+    "customer": "Retail customers",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "Even without seeing the car or driving it, we have nearly 5,000 orders."
+   },
+   {
+    "date": null,
+    "what": "Customer bookings for the Tata Sierra on the first day of booking; later described as in six digits. These are retail bookings, not a contract.",
+    "customer": "Retail customers",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "It secured 70,000 bookings on the first day and continues to see strong booking momentum."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-12",
+    "kind": "partnership",
+    "with": "Stellantis India",
+    "what": "Definitive agreement between Stellantis India, TMPV and Tata Passenger Electric Mobility, expanding their existing partnership into advanced technology and product collaboration; it builds on an MoU of February 2026.",
+    "opens": "Joint use of Tata's technology and vehicle architectures with Stellantis' product development, with India positioned for vehicle development, manufacturing and exports.",
+    "value_cr": null,
+    "doc": "F060",
+    "quote": "Sign definitive agreement bringing together Tata Motors Passenger Vehicles' technology and vehicle architecture capabilities with Stellantis' global product development expertise."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Stellantis (with JLR)",
+    "what": "MoU to produce US-specific, Defender-brand vehicles in North America.",
+    "opens": "Local US production inside the tariff barrier and new vehicle segments in JLR's largest market.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "So our approach to North America, I think we announced earlier, is we've signed an MoU with Stellantis looking at producing vehicles which are specific to the U.S. market in North America."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Chery (China joint venture partner)",
+    "what": "Licence of the Freelander brand and design to Chery, with the cars built in the jointly owned CJLR factory.",
+    "opens": "Royalty income and use of an otherwise idle China factory; participation in the mainstream Chinese market.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "Freelander is our JLR brand, and it has been licensed to Chery for manufacturing their car."
+   },
+   {
+    "date": "2026-08-25",
+    "kind": "technology_tie_up",
+    "with": "Tata Communications",
+    "what": "Tie-up on software-defined vehicles, introducing built-in 5G connectivity in the Sierra.ev.",
+    "opens": "In-car 5G connectivity for Tata's electric cars in India.",
+    "value_cr": null,
+    "doc": "F050",
+    "quote": "Tata Motors Passenger Vehicles, Tata Communications join forces to accelerate Software-Defined Vehicle Deployment in India"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Agratas (Tata group sister company)",
+    "what": "Battery-cell supply for JLR's electric cars, to follow the current outside cell supplier.",
+    "opens": "An in-group source of battery cells, first from India and then the UK.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "At that point in time, our sister company Agratas should start production of cells initially in India and then in the UK."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Steep commodity and currency cost inflation in India (steel, rubber, copper), only partly recovered through three price rises averaging 1.7% in total and cost cuts; further price rises are announced for December 2026 and Q4.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Year-to-date our calibrated price increases, cost actions have offset roughly 40% of the commodity increase, while we have absorbed the balance."
+   },
+   {
+    "condition": "China's market for imported luxury cars is shrinking fast under local competition, overcapacity and a new luxury tax; this caused JLR's cut to FY27 guidance (EBIT margin now 2-3%, cash outflow about £1.25 billion).",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Our wholesales were down 45% year-over-year in that quarter and 36% down year-to-date."
+   },
+   {
+    "condition": "Indian buyers are shifting to electric and CNG cars, which are now about a third of industry volumes, helped by the Middle East fuel situation and emission rules; Tata leads in EVs.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "EVs in particular continue to significantly outpace the broader industry, with volumes growing by about 70% year-on-year."
+   },
+   {
+    "condition": "Strong Indian car demand since the GST 2.0 tax cut of September 2025; management expects growth rates to moderate in the second half on a high base.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The passenger vehicle industry continued its strong momentum during the quarter with volumes at 1.36 million units, growing by approximately 29% year-on-year."
+   },
+   {
+    "condition": "A surge in Chinese car exports is pressuring established makers in Europe, the UK and other export markets, alongside tariffs and the Middle East conflict.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Exports are up nearly 4 million units year-over-year, and that increase alone is circa 10% of the total global car market, if you exclude China exporting them, and the U.S., which is protected."
+   }
+  ],
+  "summary": "The newest things at this company are in the smaller India business: electric cars have about doubled in a year to 16,000 a month and more than a third of India revenue, the new Sierra has sold over 70,000 units in 2026, and the new Aeris sedan sold 4,000 in its first month, all held back by supply. India is only about 21% of group sales, so these add up to perhaps a tenth of consolidated revenue, and they have not yet lifted profit: India's EBITDA margin is 4% and pre-tax profit about breakeven because commodity costs absorbed the gains. At JLR, about 78% of sales, the new things are its first electric Range Rovers (about 5,000 orders, deliveries from early 2027, about 12,000 cars pencilled for FY27), the relaunched electric Jaguar Type 01 and the Range Rover GT, which matter mainly from FY28. JLR is earning little now (1.1% EBIT margin, FY27 guidance cut to 2-3% with about £1.25 billion cash outflow, a £530 million exceptional charge and about 4,000 salaried job cuts) as China collapses. Management targets double-digit EBITDA and positive cash flow at JLR in FY28 and £1.7 billion of savings over two years, which would be the real earnings swing if the new cars sell. The Stellantis tie-ups, the Freelander licence to Chery and exports through South Africa are early or small and carry no disclosed figures. Still unproven are whether JLR's electric models add volume instead of replacing petrol sales, whether India can turn record volumes into margin once PLI incentives end in 2028, and how far China falls.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,691 @@
+{
+ "symbol": "VIDYAWIRES",
+ "stamp": "0ed76935f6dbc9ba9f409f23b915be27",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:44:19",
+ "usage": {
+  "input": 71028,
+  "output": 11562,
+  "seconds": 101
+ },
+ "cost_usd": 1.030704,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2178.0,
+   "sales_prev_ttm_cr": 1520.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 581.0,
+   "sales_growth_latest_quarter": 0.5249343832020998,
+   "opm_pct": 3.5,
+   "industry": "Aluminium, Copper & Zinc Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 1195
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852044",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106627852",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2025-12-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106478445",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-02-05",
+    "title": "Investor presentation",
+    "doc_id": "106521870",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Outcome of Board Meeting — Financial Results for the Quarter and Half Year Ended September 30, 2025",
+    "doc_id": "106473794",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Updates — 'Authorised Person for Determining Materiality of Event'.",
+    "doc_id": "106473800",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106475600",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Updates — 'Investor Presentation'.",
+    "doc_id": "106475606",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Updates — 'Submission of Financials along with Limited Review Reports of Auditors with UDINs'.",
+    "doc_id": "106476262",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Postponement of commercial production/operations — Postponement of commercial production/operations",
+    "doc_id": "106495960",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'Website Disclosures under Regulation 46 of SEBI (LODR) Regulations, 2015 & Other SEBI Regulations'.",
+    "doc_id": "106518960",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Vidya Wires Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521821",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — 'Media Interaction'.",
+    "doc_id": "106521924",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Updates — 'Production'.",
+    "doc_id": "106525349",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Press Release — a press release dated April 08, 2026, titled \"Press Release on Sales Number for Q4 and FY 2026\".",
+    "doc_id": "106582966",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106615851",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Vidya Wires Limited has submitted to the Exchange, the audited financial results for the period ended March 31, 2026.",
+    "doc_id": "106619164",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Resignation — Resignation of Mr Alpesh as Company Secretary & Compliance Officer of the company w.e.f. May 12, 2026.",
+    "doc_id": "106619179",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — General Updates for Updated List of Signatories under Regulation 30 (5) of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106619198",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Utilisation of Funds — Utilisation of Funds",
+    "doc_id": "106619229",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106619292",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106619853",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Disclosure of material issue — Vidya Wires Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106646846",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Disclosure of material issue — Vidya Wires Limited has informed regarding Disclosure of material event",
+    "doc_id": "106651294",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Vidya Wires Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106737198",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106737539",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"Enclosed herewith attached is Press Release for the first quarter 30.06.2026\".",
+    "doc_id": "106737935",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106737982",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106737983",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106737985",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106737986",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106737991",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106737993",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106737997",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106738000",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — General Updates for Investment in Wholly Owned Subsidiary Company",
+    "doc_id": "106738004",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — 'Reply to your email dated 26-08-2026 seeking Clarification and Submission of Financial Results for the Quarter Ended June 30, 2026, in Machine-Readable Form'.",
+    "doc_id": "106757513",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — Vidya Wires Limited has informed the Exchange Enclosed Notice of the 44th Annual General Meeting (AGM) and Annual Report 2025-26 of Vidya Wires Limited.",
+    "doc_id": "106759040",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "General Updates — Intimation of Post-Advertisement-Notice of 44th Annual General Meeting and Information to the Members regarding for e-voting",
+    "doc_id": "106761155",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — Voting Results along with Scrutiniser''s Report of the 44th Annual General Meeting held on 18th September, 2026",
+    "doc_id": "106787352",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Enclosed herewith the intimation pertaining to the media interaction scheduled with Zee Business on Thursday 05th November 2026.",
+    "doc_id": "106841634",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Vidya Wires Limited has submitted to the Exchange, the Outcome of Board Meeting of financial results for the period ended September 30, 2026.",
+    "doc_id": "106844586",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Una-audited Financial Results for the Second Quarter and Half year ended 30.09.2026.",
+    "doc_id": "106844696",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Financial Results: Q2 FY27\".",
+    "doc_id": "106844722",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — submission of Monitoring Agency Report for the quarter ended 30.09.2026",
+    "doc_id": "106844759",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Una-audited Financial Results for the Second Quarter and Half year ended 30.09.2026.",
+    "doc_id": "106845000",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "General Updates — Submission of Transcript of Earnings call held on 05th November 2026",
+    "doc_id": "106852044",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "General Updates — Regarding The Commissioning Of A New Continuous Transposed Conductors (CTC) Manufacturing Line And Commencement Of Trial Production.",
+    "doc_id": "106887076",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Vidya Wires makes copper and aluminium winding and conductivity products (enamelled wires and strips, paper-insulated conductors, busbars, PV ribbon) at Anand, Gujarat, and sells them mainly to makers of transformers, motors and other electrical equipment. In FY26 management gave the revenue split as about 51% power and transmission, 27% electricals, 13% general engineering, 7% renewables and EV, and 3% consumer durables. About 96% of FY26 revenue was copper and 4% aluminium, and exports were about 12%. FY26 revenue was ₹1,839.6 crore on 18,024 tonnes, with EBITDA margin of 4.66%; copper cost is passed through back-to-back, so reported sales move with the copper price.",
+  "new": [
+   {
+    "name": "ALCU Industries plant at Narsanda (capacity 19,680 to 37,680 tonnes a year)",
+    "kind": "capacity",
+    "what": "A second plant in a wholly owned subsidiary, 15 km from the existing units, adds 18,000 tonnes a year and takes the product range from 12 categories to about 20. Commercial production began on 7 February 2026. By the November 2026 call 10,000 to 11,000 tonnes were installed, with the rest due by mid-December or January, later than the 'before Diwali' date given in May. An analyst on the call put ALCU sales at ₹60 crore in Q1 and ₹110 crore in Q2 FY27 and management did not dispute it.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Commercial production from 7 February 2026 (subsidiary incorporated 2022)",
+    "numbers": {
+     "revenue_cr": 110,
+     "revenue_period": "Q2 FY27 (July-September 2026)",
+     "share_of_sales_pct": 19,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 140,
+     "target": "In May 2026: use 50% to 60% of the new capacity in FY27 and reach optimum (about 80%) utilisation of the full 36,000-tonne base in FY28. In November 2026 management declined to give any volume number.",
+     "market": "Indian winding and conductivity products market of about 3.43 lakh tonnes; company share of installed capacity expected to rise from 5.7% to 11.3% after expansion"
+    },
+    "numbers_note": "The ₹60 crore and ₹110 crore ALCU revenue figures were stated by an analyst on the T1 call, not by management. The 19% share is ₹110 crore over Q2 sales of ₹581 crore; the analyst said 'close to 20%'. Capex of ₹140 crore is the IPO allocation; in August 2026 the board also approved ₹125 crore of preference shares in ALCU (F032). ALCU did about 800 tonnes in FY26.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "ALCU was already about 19% of Q2 FY27 sales (₹110 crore of ₹581 crore) with only 10,000 to 11,000 of its 18,000 tonnes installed. At full size it is 18,000 of 37,680 tonnes, or about 48% of group capacity.",
+    "earnings_effect": "Management says the new products carry higher EBITDA per tonne than the old range, and half-year EBITDA per kg rose to ₹59 from about ₹44. But Q2 EBITDA per tonne fell from Q1 because ALCU's fixed costs came in before volumes, and the latest quarter's operating margin is about 4%. The CFO expects ₹60 to ₹65 per kg. A Gujarat GST subsidy is expected to return 45% to 50% of the investment over 10 years.",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "commenced commercial production of winding and conductivity products in a phased manner from today i.e. February 07, 2026"
+     },
+     {
+      "doc": "T1",
+      "quote": "ALCU is now contributing close to 20% of our Q2 revenues it was Rs.60 Crores in Q1, Rs.110 Crores in Q2"
+     },
+     {
+      "doc": "T1",
+      "quote": "We have not been able to install the entire capacity, so, we are progressing and currently, we believe around 10,000 to 11,000 metric tons have been already installed and by January or somewhere close to that we will be able to do the remaining one."
+     }
+    ],
+    "watch": "Group volume grew only about 4% to 5% while sales rose 52.5%, so most of the sales growth is copper price; the 26,000 to 27,000 tonne volume indicated for FY27 at the December 2025 call was not reaffirmed, and installation has slipped twice."
+   },
+   {
+    "name": "Continuously transposed conductors (CTC) for power transformers",
+    "kind": "product",
+    "what": "CTC is a conductor used only in transformers, up to large high-voltage units, and the company did not make it before. ALCU commissioned the CTC line and began trial production on 14 December 2026, against a start first guided for September or October. Phase one is 3,000 tonnes a year. Sales will start with mid-size power transformers; HVDC approval is expected to take a further 6 to 9 months.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Trial production from 14 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "CTC to start contributing to revenue from the fourth quarter of FY27; phase-one capacity 3,000 tonnes a year, with more expansion possible",
+     "market": "Management's estimate of Indian CTC demand is 30,000 to 40,000 tonnes a year, growing fast"
+    },
+    "numbers_note": "No revenue, price or capex figure is given for CTC alone; it sits inside the ALCU plant.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Phase-one capacity of 3,000 tonnes is about 8% of the planned 37,680-tonne group capacity; the documents give no revenue or price for CTC, so the band rests on tonnage share alone.",
+    "earnings_effect": "Management says CTC margins will be better than general enamelled copper wire or paper-insulated copper conductors; no figure is given.",
+    "evidence": [
+     {
+      "doc": "F044",
+      "quote": "has successfully commissioned its new Continuous Transposed Conductors (CTC) Manufacturing Line and commenced trial production on December 14, 2026"
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect CTC to start contributing to revenue from the fourth quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, in the Phase 1, we are planning to add 3,000 tons per annum capacity and looking to the future demand, we can definitely move for more expansion."
+     }
+    ],
+    "watch": "Only trial production has begun; customer and Power Grid-linked approvals are still to be won and no CTC order has been disclosed."
+   },
+   {
+    "name": "Aluminium winding products (enamelled aluminium wires and strips, paper-covered aluminium strips)",
+    "kind": "product",
+    "what": "ALCU has installed lines for enamelled aluminium wires and strips and paper-covered aluminium strips, a metal that was only 4% of FY26 revenue. Paper-covered aluminium is already being supplied on regular orders. The other aluminium lines are still in testing and customer approval, with volumes expected to build from the end of Q3 FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Launched at ALCU in February 2026; volumes expected to build from the end of Q3 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 4,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Revenue mix to move to approximately 90% copper and 10% aluminium 'in coming time'",
+     "market": null
+    },
+    "numbers_note": "The 4% is aluminium's share of revenue to March 2026, before the ALCU aluminium lines contributed. Management cautions the percentage moves with copper and aluminium prices.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management expects aluminium to go from 4% of revenue to about 10%; because aluminium is about three times cheaper than copper, its revenue share stays below its tonnage share.",
+    "earnings_effect": "Management says EBITDA per tonne on aluminium should be a good deal higher than on copper because it needs about 3.5 times more processing; no figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On aluminium, testing of the lines is ongoing, customers are approving our products and more approvals are in process."
+     },
+     {
+      "doc": "T1",
+      "quote": "As these approvals turn into regular orders, aluminium volumes will build up from the end of the third quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "But going further our capacity addition is also towards aluminum, so we expect in coming time it would be like 90% copper approx. and 10% of aluminum."
+     }
+    ],
+    "watch": "Approvals have not yet turned into steady orders, and the 10% target has no date."
+   },
+   {
+    "name": "EV enamelled strips and PV round ribbon for solar modules",
+    "kind": "product",
+    "what": "ALCU launched special enamelled copper strips for electric vehicles and PV round ribbon for solar modules in February 2026. Both are now supplied on regular orders, and PV ribbon has gone to one customer in the USA. Flat PV ribbon and PV busbar were already in the range, so the round ribbon is an extension; the EV strip is a new application.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched at ALCU in February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "India targets 365 GW of installed solar capacity by FY2032 (from the company's presentation)"
+    },
+    "numbers_note": "No figure is given for these products alone. The whole renewables and EV segment was about 7% of FY26 revenue (9.51% in FY25), which includes older products.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity or target for EV strips or PV round ribbon; the only pointer is that the wider renewables and EV segment was about 7% of FY26 revenue.",
+    "earnings_effect": "Management says value addition on the new product categories is better than on the traditional range; no figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "EV, round ripple and aluminum paper-covered are now being supplied to customers on regular orders."
+     },
+     {
+      "doc": "T1",
+      "quote": "for export also we have been trying and we also in between started exports to one of the clients in USA as well."
+     }
+    ],
+    "watch": "Management said solar module demand slowed for some months in 2026, and no volumes are disclosed."
+   },
+   {
+    "name": "Copper busbars and foils for data centres and switchgear",
+    "kind": "customer_class",
+    "what": "ALCU now has lines for copper busbars and copper foils; the foils are for transformers, switchgear and other electrical uses, not batteries or electronics. Management says it has started getting a few orders from data-centre customers, a customer class not named before.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First data-centre orders mentioned on the November 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents say only that a few data-centre orders have come; no value, volume or capacity is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Besides this, we have also started getting few orders from the data center applicators."
+     },
+     {
+      "doc": "T2",
+      "quote": "Sir, this copper foil particularly will go into switchgear industry, transformer industry, and other applications."
+     }
+    ],
+    "watch": "This is a handful of orders with no size disclosed, and copper busbars were already an existing product."
+   },
+   {
+    "name": "First exports from ALCU (Israel, Nepal) toward a 25% export share",
+    "kind": "geography",
+    "what": "ALCU has made its first export shipments, to Israel and Nepal. Group exports were about 12% of business in FY26, down from 18% to 19% in an earlier year, and management aims for 25% once the expansion is complete. The marketing team has been enlarged for overseas sales.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "First ALCU export shipments reported in November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 12,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Exports to make up a quarter of revenue once the expansion is complete",
+     "market": null
+    },
+    "numbers_note": "The 12% is total group exports in FY26, not ALCU exports; no value is given for the Israel and Nepal shipments.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The 25% target is for all exports against about 12% today; the documents give nothing to size the new countries or ALCU's exports on their own.",
+    "earnings_effect": "Management says export margins are always better than domestic ones; no figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The first shipments have gone to Israel and Nepal."
+     },
+     {
+      "doc": "T1",
+      "quote": "This is an early step towards our aim of exports making up a quarter of our revenue once the expansion is complete."
+     },
+     {
+      "doc": "T2",
+      "quote": "So Ayush, currently we are at 12% of exports of the total business volume."
+     }
+    ],
+    "watch": "The export share has fallen, not risen, in the last two years, and the Middle East conflict has raised freight costs and cut vessel availability."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Copper prices have risen sharply, lifting reported sales far more than volumes; cost is passed through back-to-back, so absolute margins hold while percentage margins look thinner.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So mainly I would say the revenue increase is because of the copper price increased and second is a better capacity utilization, the order flow is very good and this made the revenue on a better side."
+   },
+   {
+    "condition": "Strong demand from transformer and power transmission customers, the company's largest segment at about 51% of revenue.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "So of course the power and transmission segment which includes transformers, so that has really performed well."
+   },
+   {
+    "condition": "The Middle East conflict since late February 2026 has raised ocean freight and packing costs and reduced vessel availability; management said Q1 FY27 was affected.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "the Middle East crisis which is going on, so everyone to some extent will get affected."
+   },
+   {
+    "condition": "Renewable energy installations slowed for a few months in 2026 because of transmission delays, though management describes the order outlook as very bullish.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "There was some stagnancy in the renewable energy installations."
+   },
+   {
+    "condition": "Competitors are also adding capacity in winding wires as demand improves.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "Whenever there will be a better demand in the industry, so everybody would try to rise increase their capacities."
+   }
+  ],
+  "summary": "What is new at Vidya Wires is one thing with several parts: the ALCU plant, which nearly doubles capacity from 19,680 to 37,680 tonnes a year and adds CTC, aluminium winding products, EV strips, PV round ribbon and copper foils. ALCU is already about 19% of sales (₹110 crore of ₹581 crore in Q2 FY27, on an analyst's figures) and at full size is about 48% of group capacity, so it can exceed a quarter of sales; the product items listed sit inside ALCU and should not be added on top of it. CTC began only trial production on 14 December 2026, and most aluminium lines are still in customer approval. On earnings, half-year EBITDA per kg rose to ₹59 from about ₹44 and the CFO expects ₹60 to ₹65, but Q2 EBITDA per tonne fell from Q1 as ALCU's fixed costs arrived ahead of volumes, and the operating margin is still about 4%. The 52.5% sales growth is mostly copper price: management put volume growth at about 4% to 5% and will not give a volume number. Still unproven are the conversion of audits and approvals into steady orders, the volume ramp (installation and the CTC start both slipped by a few months), and the export target of 25% against 12% today. The documents disclose no order book, no individual order values and no partnerships; separately, the company and ALCU received income-tax block assessment orders in mid-2026 that management says will come down to almost nothing.",
+  "nothing_new_because": null
+ }
+}

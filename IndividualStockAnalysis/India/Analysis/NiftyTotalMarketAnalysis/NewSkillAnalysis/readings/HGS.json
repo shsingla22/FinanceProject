@@ -1,0 +1,858 @@
+{
+ "symbol": "HGS",
+ "stamp": "c55395d647cff2d2fc60490bf372fb99",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:34:18",
+ "usage": {
+  "input": 116220,
+  "output": 18436,
+  "seconds": 162
+ },
+ "cost_usd": 1.6672000000000002,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4286.0,
+   "sales_prev_ttm_cr": 4372.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1076.0,
+   "sales_growth_latest_quarter": -0.013748854262144783,
+   "opm_pct": 1.9,
+   "industry": "Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO)",
+   "broad_industry": "Commercial Services & Supplies",
+   "market_value_rank": 1232
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106868801",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106744885",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106661021",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540233",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448694",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-16",
+    "title": "Investor presentation",
+    "doc_id": "106862329",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106734633",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Hinduja Global Solutions Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435436",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 10, 2025.",
+    "doc_id": "106435462",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a press release dated November 10, 2025, titled \"Press release announcing quarterly financial results\".",
+    "doc_id": "106435500",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106435621",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106473178",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Press Release — a press release dated January 12, 2026, titled \"HGS Introduces AMLens: Accelerating AML Investigations with Explainable AI\".",
+    "doc_id": "106494156",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Board meeting held on February 10, 2026.",
+    "doc_id": "106528695",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Hinduja Global Solutions Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528775",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Press release for the un-audited financial results for the quarter ended December 31, 2025\".",
+    "doc_id": "106528795",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Press Release — a press release dated March 09, 2026, titled \"Uttar Pradesh s STC signs MoU with Hinduja Global Solutions broadband vertical underProject GANGA to connect 2 Million Homes\".",
+    "doc_id": "106552884",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Press Release — Press release related to Uttar Pradesh Government Signs MoU with Hinduja Global Solutions Broadband Vertical to Skill One Lakh Youth",
+    "doc_id": "106558989",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Press Release — a press release dated March 25, 2026, titled \"HGS Brings Certainty to AI Led Transformationwith Intelligent Experience\".",
+    "doc_id": "106567361",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — Assessment Orderunder Section 143(3) of the Income Tax Act, 1961 passed by the Office of the Assistant Commissioner ofIncome Tax, Central Circle 2(3), Mumbai for AY 2021-22",
+    "doc_id": "106578794",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Press Release — a press release dated April 13, 2026, titled \"HGS Named as a Leader in NelsonHall's 2025 NEAT Evaluation for Transforming BusinessOperations with GenAI\".",
+    "doc_id": "106588022",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Updates — 'Annual Secretarial Compliance Report for the year ended March 31, 2026'.",
+    "doc_id": "106617198",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Hinduja Global Solutions Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106648172",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Press Release — a press release dated May 29, 2026, titled \"HGS REPORTS RS. 4,857 CRORE REVENUE FOR FY2026\".",
+    "doc_id": "106648193",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Appointment — Appointment of M/s. ABK & Associates, Cost Accountants as Cost Auditor of the company for the financial year 2026-27",
+    "doc_id": "106648230",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — Hinduja Global Solutions Limited has informed the Exchange that Q4 & FY 2025-26 earnings call scheduled to be held on June 2, 2026 at 17:00 hrs IST has been postponed. Please note that the said earnings call of Q4 & FY 2025-26 will now be held on Friday, June 5, 2026 at 17:00 hrs IST which will be group meet.",
+    "doc_id": "106651657",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Press Release — a press release dated Jun 09, 2026, titled \"Uttar Pradesh Chief Minister Shri. Yogi Adityanath flags off Project GANGA initiativein association with HGS s broadband vertical to connect 20 lakh households\".",
+    "doc_id": "106658958",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — Intimation to Members - Furnishing of PAN, KYC details and Nomination.",
+    "doc_id": "106660993",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — HGS International, Mauritius, a wholly owned subsidiary ( WOS ) of Hinduja Global Solutions Limited ( the Company ) has formed a WOS named HGS MENA IT Consulting L.L.C in Dubai, UAE, on July 03, 2026.",
+    "doc_id": "106686007",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — Intimation Under Regulation 30 - Service Tax Order For FY 2016-17.",
+    "doc_id": "106726567",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Hinduja Global Solutions Limited has submitted to the Exchange, Outcome of the Board Meeting including the financial results for the quarter ended June 30, 2026.",
+    "doc_id": "106731968",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"HGS REPORTS Q1 FY2027 RESULTS\".",
+    "doc_id": "106731988",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Change in Management — Re-appointment of Mr. Amit Saharia, as Non-Executive Non-Independent Director, who retires by rotation and being eligible, offers himself for re-appointment.",
+    "doc_id": "106732041",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — the Closure Register of Members and Share Transfer Books of the Company from Saturday, September 19, 2026 to Monday, September 21, 2026 (both days inclusive) for the purposes of the 31st Annual General Meeting of the Company.",
+    "doc_id": "106732110",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — Record date for the purpose of payment of final dividend for FY 2025-26",
+    "doc_id": "106736832",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Hinduja Global Solutions Limited has informed the Exchange that pursuant to Regulation 36(1)(b) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, communication providing QR code and the weblink from where the Annual Report for FY 2025-26 and notice convening 31st Annual General Meeting of Hinduja Global Solutions Limited ('the Company') can be accessed, are being sent to",
+    "doc_id": "106764778",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — General Updates regarding Communication to Shareholders - Intimation on Tax Deduction on Dividend",
+    "doc_id": "106768057",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — General Updates about Regulation 36(1)(b) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, the Company has completed the dispatch of the communication providing QR code and the weblink from where the Annual Report for FY 2025-26 and notice convening 31st Annual General Meeting of Hinduja Global Solutions Limited ('the Company') can be accessed, to those Shareholders who",
+    "doc_id": "106769916",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — We have to inform you that the Board of Directors of IndusInd Media & Communications Limited ( IMCL ), a subsidiary of the Hinduja Global Solutions Limited has approved the divest/ sell of it s (i.e. IMCL) entire shareholding in Bhima Riddhi Infotainment Private Limited and Vinsat Digital Private Limited. Detailed disclosure in this regard is attached please.",
+    "doc_id": "106776402",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — Please find attached herewith the presentations being made at the 31st Annual General Meeting of theCompany commencing at 5:00 p.m. IST today.",
+    "doc_id": "106793907",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Update - Intimation under Regulation 30 of Securities and Exchange Board of India(Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106842063",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Intimation regarding change in the Corporate Office of Registrar and Share Transfer Agent (RTA) of Company with effect from December 01, 2026.",
+    "doc_id": "106842205",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Hinduja Global Solutions Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106857314",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"Press release pertaining to HGS Q2 FY 2026 results attached.\".",
+    "doc_id": "106857319",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"Press release pertaining to HGS Q2 FY 2026-27 results attached.\".",
+    "doc_id": "106857344",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Press Release — a press release dated November 16, 2026, titled \"Rackspace Technology selects HGS to expand global engineering and digital capabilities.\".",
+    "doc_id": "106861667",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "General Updates — Intimation regarding change in the Corporate Office of the Registrar and Share Transfer Agent",
+    "doc_id": "106868888",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "HGS sells outsourced customer-experience (contact centre and back-office) services, technology and digital services, and, in India, cable TV and broadband through its NXTDIGITAL / OneOTT media arm. In the September 2026 quarter, CX services were 54% of operating revenue of ₹1,076.2 crore and Digital & Media services 46%. By client industry, technology-media-telecom was 45%, consumer goods and retail 21%, BFSI 15% and public sector 10%; by where the work is sold, India was 39%, the USA 29% and the UK 17%. Reported 'total EBITDA' of 13.1% includes ₹138.3 crore of other income from a treasury of over ₹5,000 crore net; the operating business itself earns very little and the company is loss-making after tax.",
+  "new": [
+   {
+    "name": "Project GANGA (Uttar Pradesh rural broadband through local entrepreneurs)",
+    "kind": "business_line",
+    "what": "The broadband arm (OneOTT Intertainment) signed an MoU with the Uttar Pradesh government's State Transformation Commission in March 2026 and launched the project on 9 June 2026. It selects and trains local entrepreneurs to become Digital Service Providers (DSPs), who build their own last-mile networks with interest-free state loans of up to ₹5 lakh, while HGS acts as knowledge partner and as the internet service provider. As of 14 November 2026 there were 4,088 applications, 1,221 people trained, over 40 loans approved, 16 DSPs live and over 200 paying customers. It matters because the stated aim is 2 million households, against a customer count that is tiny today.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "MoU signed March 2026; launched 9 June 2026; first networks live by November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "8,000 to 10,000 digital service providers over the next 2 years; nearly 20 lakh (2 million) households connected over the next 2 to 3 years; 50 to 100 new DSPs a month",
+     "market": "2 million households in Uttar Pradesh; plans priced from ₹399 to ₹1,179 per month including GST"
+    },
+    "numbers_note": "The documents give no revenue for the project and do not say what share of the customer's monthly bill comes to HGS as opposed to the DSP.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "If all 2 million households were connected at the ₹399 entry price, retail billing would be about ₹958 crore a year including GST (2,000,000 × ₹399 × 12), against company sales of ₹4,286 crore. But that billing belongs to the DSPs; HGS earns as the ISP and its share is not stated, and only about 200 customers are active so far.",
+    "earnings_effect": "Management describes the hand-holding and roll-out support as 'no profit, no loss' and says it is not a negative cash flow, because it uses in-house staff and the DSPs' capital spending is funded by the state loan scheme. Profit is meant to come from the ISP model, and no margin is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And 40 such loans have already been approved, with 16 digital service providers are already live."
+     },
+     {
+      "doc": "T1",
+      "quote": "The idea is, over the next 2 years, to have about 8,000 to 10,000 such digital service providers."
+     },
+     {
+      "doc": "T3",
+      "quote": "Effectively the entire capital expenditure and expenditure investments will be funded by the CM Yuva Scheme, while we in the capacity of an enabler and knowledge partner will provide all the other aspects."
+     }
+    ],
+    "watch": "Only 16 of a targeted 8,000-10,000 DSPs are live, growth depends on bank loan processing and on first-time entrepreneurs winning customers, and HGS's own revenue per household has not been disclosed."
+   },
+   {
+    "name": "Shift to technology-led and AI-embedded services ('Intelligent Experience')",
+    "kind": "business_line",
+    "what": "HGS is repositioning from a labour-priced contact-centre provider to a technology and AI services partner, a space the CEO says it was not typically a player in. It rebranded around 'Intelligent Experience' in March 2026, offers a 90-day proof-of-value model, and signed 79 new clients in FY2026 and 27 more in Q1 FY2027, many for digital and technology work. Legacy contracts are running off at the same time, so reported sales are down 1.4% year on year even though management says the continuing business grew at a high single-digit rate.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Strategy set out in November 2025; new positioning unveiled 25 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "EBITDA margin to reach the mid-20s over the next five years (stated November 2025); Digital driving an incremental 5% to 10% shift in revenue mix over time, with no timeline",
+     "market": null
+    },
+    "numbers_note": "Digital & Media services were 46% of sales in Q2 FY2027, but that figure includes the cable TV and broadband business; technology and AI revenue is not reported separately. New clients are said to start at about US$150,000 to US$300,000 each (about ₹1.3 to ₹2.6 crore at 85 per US$).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The CFO said Digital could drive an incremental 5% to 10% shift in the revenue mix over time. New clients start small, at US$150,000 to US$300,000 each, and take 6 to 8 months to scale, so the band rests on management's statement, not on reported revenue.",
+    "earnings_effect": "Management says the new work carries higher margins than labour-priced contracts but smaller revenue per client. It hurts margins at first through ramp and training costs: total EBITDA margin fell to 9.7% in Q1 FY2027, then recovered to 13.1% in Q2. The latest-quarter operating margin excluding other income is about 2%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On a comparable basis, the continuing business delivered high single-digit growth, with newer engagements ramping up, and we continue to improve our delivery efficiency."
+     },
+     {
+      "doc": "T2",
+      "quote": "Initially, it starts off as a small amount of work around $150,000 to $300,000 and then eventually it scales up."
+     },
+     {
+      "doc": "T2",
+      "quote": "The impact on margins is immediate because of ramp and training costs."
+     }
+    ],
+    "watch": "A year ago management expected more pronounced top-line growth in FY2027, yet first-half sales are down 1% and the 'non-recurring' client run-offs are still flowing through; new logos have not yet replaced the lost revenue."
+   },
+   {
+    "name": "Agent X platform and packaged AI solutions (AMLens, Interaction Intelligence, LoanFlow, KYCVision, Case Assist, DaVinci)",
+    "kind": "product",
+    "what": "Agent X is HGS's own AI platform for customer operations, positioned as its default delivery platform. On top of it the company has built packaged, industry-specific solutions such as AMLens (anti-money-laundering investigations, launched January 2026) and Interaction Intelligence (automated quality review of calls). By June 2026 Agent X had 23 active customers and 21 AI assistants in production, and eight packaged solutions were in the market. These are sold bundled with people as a service, not as stand-alone software.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Agent X rolled out across about 20 clients by November 2025; AMLens launched 12 January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue is disclosed for Agent X or any packaged solution; management says it will track AI-influenced revenue rather than AI-specific revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give customer counts (23 active customers, 21 AI assistants, eight solutions) but no revenue, pricing totals or targets, and management says AI will be a component of all work, not a separate revenue line.",
+    "earnings_effect": "Management said in November 2025 that Agent X lifts gross margin by around 30% where deployed and that the gain is being reinvested in sales and solution development. In February 2026 it cited margin improvement of 15% to 20% onshore and about 10% offshore from AI-infused delivery.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We now have 23 active customers and 21 AI assistants in production."
+     },
+     {
+      "doc": "T5",
+      "quote": "In fact, it delivers an uplift of around 30% in gross margins."
+     },
+     {
+      "doc": "T2",
+      "quote": "It is less about AI specific revenue because technically, every piece of work we should be doing in the future should have AI as a component of it."
+     }
+    ],
+    "watch": "The claimed margin uplift is not visible in group results, where operating expenses still nearly equal revenue, and clients are slow to accept outcome-based pricing."
+   },
+   {
+    "name": "Rackspace Technology three-year engineering engagement (sovereign AI infrastructure services)",
+    "kind": "order",
+    "what": "On 16 November 2026 HGS announced a three-year, multi-million-dollar engagement with Rackspace Technology covering site reliability engineering, cybersecurity and product development. HGS will run and migrate dedicated infrastructure on which Rackspace's clients host their own AI models. It takes HGS into global technology delivery well beyond a single-service contact-centre contract.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Announced 16 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The value is described only as 'multi-million-dollar'; no figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The contract value is stated only as multi-year and multi-million-dollar, so it cannot be sized against sales of ₹4,286 crore.",
+    "earnings_effect": "Not stated; the CEO expects site reliability engineering and managed services to be the recurring revenue part.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Earlier today, we announced a multi-year, multi-million-dollar engagement with Rackspace Technology, a global cloud and AI infrastructure company."
+     },
+     {
+      "doc": "T1",
+      "quote": "I believe out of the different categories, site reliability engineering and managed services will be the recurring revenue and drive long-term growth."
+     },
+     {
+      "doc": "F039",
+      "quote": "Three-year collaboration combines HGS's engineering and delivery capabilities with Rackspace's cloud and AI expertise to support enterprise transformation and innovation at scale."
+     }
+    ],
+    "watch": "No contract value or ramp schedule is disclosed, and growth depends on enterprises actually moving AI workloads to dedicated infrastructure."
+   },
+   {
+    "name": "Middle East entry (HGS MENA IT Consulting L.L.C, Dubai)",
+    "kind": "geography",
+    "what": "HGS formed a wholly owned subsidiary in Dubai to build technology and consulting capability across the Middle East and North Africa. It has won its first digital operations client there. Revenue is still reported within the 'Others' geography bucket.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Subsidiary formed 3 July 2026 per the exchange filing (the August 2026 call described it as a Q1 FY2027 development)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "UAE BPO/IT market of USD 8.2 billion (about ₹69,700 crore), expected to grow 12% a year until 2030"
+    },
+    "numbers_note": "The market figure is converted at 85 per US$ because the document gives no rate. No revenue or investment figure is given for the region.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only one client has been won and the region sits inside 'Others', which is 5% of sales in total; the documents give no revenue, target or order value for it.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have already won our first digital operations client and are seeing healthy early interest in the market."
+     },
+     {
+      "doc": "T1",
+      "quote": "UAE is an USD 8.2 billion BPO/IT market, expected to grow 12% a year until 2030."
+     },
+     {
+      "doc": "F022",
+      "quote": "HGS International, Mauritius, a wholly owned subsidiary ( WOS ) of Hinduja Global Solutions Limited ( the Company ) has formed a WOS named HGS MENA IT Consulting L.L.C in Dubai, UAE, on July 03, 2026."
+     }
+    ],
+    "watch": "One client in a new market with no disclosed revenue is a start, not a business."
+   },
+   {
+    "name": "Canadian public-sector technology work (Canoe framework and embedded consulting)",
+    "kind": "customer_class",
+    "what": "HGS has been appointed an approved supplier for ERP implementation under Canoe, a Canadian public-sector procurement framework. It has also been selected for an embedded consulting engagement within an existing Canadian public-sector relationship, and is listed on the UK's G-Cloud 15. Public-sector work was previously concentrated in the UK and in contact-centre services; this opens municipal technology projects in Canada.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Canadian public-sector interest first cited February 2026; framework appointment reported November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Canada in total is 3% of Q2 FY2027 revenue and public sector in total is 10%; the new framework itself has no stated revenue.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Canada as a whole is 3% of sales today (4% in the prior quarter), and a framework gives access to buyers, not committed orders; the band is a judgement from that base because no target is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have also been appointed as an approved supplier under a leading Canadian public sector procurement framework, Canoe, for ERP implementation services."
+     },
+     {
+      "doc": "T1",
+      "quote": "Canada is small today, 3%, but the approved supply framework for Canadian public services is a meaningful door opener."
+     }
+    ],
+    "watch": "A procurement framework guarantees no orders, and public sector's share of sales fell from 12% to 10% between the June and September 2026 quarters."
+   },
+   {
+    "name": "CelerityX enterprise broadband",
+    "kind": "business_line",
+    "what": "CelerityX is the enterprise arm of the broadband business, set up to sell connectivity, managed Wi-Fi, cybersecurity and related services to banks, corporates and government using the existing network. Management says its revenue doubled and total contract value rose five times in FY2026, and that it is winning repeat, longer-duration contracts. It is named as one of the two growth engines of the media business.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Developed about a year and a half before June 2026, as the June 2026 call puts it",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 100,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Growth of 100% is the '2x' revenue increase management stated for FY2026; no rupee revenue is given. In February 2026 enterprise was said to be about 14% of the broadband vertical's revenue, not of group sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Enterprise was about 14% of broadband revenue in Q3 FY2026 and doubled in the year, but the documents do not state broadband revenue in rupees, so it cannot be set against group sales of ₹4,286 crore.",
+    "earnings_effect": "Not stated for CelerityX itself; the media business as a whole remains loss-making, and management says repeat enterprise contracts improve the quality of the revenue mix.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "CelerityX, which is the enterprise broadband business that we developed barely a year and a half ago, revenues have increased for the enterprise business by 2x in this year."
+     },
+     {
+      "doc": "T3",
+      "quote": "The total contract value, which is the TCV, has increased by 5x."
+     },
+     {
+      "doc": "T4",
+      "quote": "Today, 46% of our revenue comes from organic and enterprise business, with enterprise alone contributing about 14%."
+     }
+    ],
+    "watch": "Growth is from an undisclosed and apparently small base, and it has not yet offset losses in cable TV."
+   },
+   {
+    "name": "One IPTV (television over broadband)",
+    "kind": "product",
+    "what": "In September 2025 the media arm launched One IPTV, which delivers 650 live TV channels over a broadband connection and is sold in combination plans with broadband. It is meant to hold on to cable TV customers who are moving online. Later calls mention it only in passing and give no subscriber numbers.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "September 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No subscriber or revenue figures are disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state only that it was available in 100 cities at launch; there are no subscriber, revenue or target figures to size it by.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "We launched it in September, and we are quite proud of it because it provides customers with 650 television channels over the internet."
+     },
+     {
+      "doc": "T5",
+      "quote": "We are already available in 100 cities, and even as we speak today, we are rolling out in another 12 cities by tonight."
+     }
+    ],
+    "watch": "There has been no reported uptake in the year since launch, and it may simply replace the company's own cable TV revenue."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-16",
+    "what": "Three-year engagement covering site reliability engineering, cybersecurity and product development",
+    "customer": "Rackspace Technology",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "Earlier today, we announced a multi-year, multi-million-dollar engagement with Rackspace Technology, a global cloud and AI infrastructure company."
+   },
+   {
+    "date": null,
+    "what": "Embedded consulting and forward-deployed engineering engagement within an existing Canadian public-sector relationship",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In Canada, we have been selected for an embedded consulting and FDE engagement within a longstanding public sector relationship."
+   },
+   {
+    "date": null,
+    "what": "Approved supplier for ERP implementation under the Canoe public-sector procurement framework in Canada (access to buyers, not a committed order)",
+    "customer": "Canoe Procurement Group",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "We have also been appointed as an approved supplier under a leading Canadian public sector procurement framework, Canoe, for ERP implementation services."
+   },
+   {
+    "date": null,
+    "what": "Commercial AI agent initiative expanded from an existing technology relationship",
+    "customer": "A global packaging manufacturer (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "For a global packaging manufacturer, we have expanded an existing technology relationship into a commercial AI agent initiative that helps teams access trusted business information and insights more easily."
+   },
+   {
+    "date": null,
+    "what": "First digital operations client in the Middle East",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "We have already won our first digital operations client and are seeing healthy early interest in the market."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-16",
+    "kind": "partnership",
+    "with": "Rackspace Technology",
+    "what": "Three-year collaboration in which HGS supplies engineering and delivery for Rackspace's cloud and AI infrastructure clients",
+    "opens": "Global technology delivery and dedicated 'sovereign' AI infrastructure services that HGS can also offer its own customers",
+    "value_cr": null,
+    "doc": "F039",
+    "quote": "Three-year collaboration combines HGS's engineering and delivery capabilities with Rackspace's cloud and AI expertise to support enterprise transformation and innovation at scale."
+   },
+   {
+    "date": "2026-03-09",
+    "kind": "mou",
+    "with": "State Transformation Commission, Government of Uttar Pradesh",
+    "what": "MoU for Project GANGA, under which HGS's broadband arm trains and supports local digital service providers and supplies internet service",
+    "opens": "Access to up to 2 million rural and semi-urban households in Uttar Pradesh through 8,000 to 10,000 state-financed entrepreneurs",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "Project GANGA to develop 8,000 to 10,000 Digital Service Providers – who will provide services including wired broadband to homes and enterprises"
+   },
+   {
+    "date": "2026-03-17",
+    "kind": "mou",
+    "with": "Government of Uttar Pradesh",
+    "what": "MoU for the broadband arm to give digital skills training to one lakh (100,000) youth",
+    "opens": "A trained workforce to support Project GANGA and related digital services; no revenue is stated",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "OneOTT Intertainment Ltd. (OIL), the broadband vertical of Hinduja Global Solutions Ltd. (HGS), part of the Hinduja Group, has signed a Memorandum of Understanding"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Microsoft",
+    "what": "Microsoft Fabric partner status for data and analytics work",
+    "opens": "Credibility for data and AI projects with clients on Microsoft platforms",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "As an example, we are among a select group of vendors globally to have achieved Microsoft Fabric Feature Partner status."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Microsoft and Databricks (and unnamed specialist AI start-ups)",
+    "what": "Investment in deeper skills on the cloud, data and AI platforms that enterprise clients already use",
+    "opens": "The ability to bid for broader digital transformation programmes",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We are investing in deeper capabilities around these technologies so that we can support clients across cloud, data, and AI as they undertake broader digital transformation programs."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Cable and other linear TV is losing subscribers to online streaming and free services, which keeps the media business under profit pressure",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "traditional digital cable TV is, in fact, a declining industry globally, not just in India."
+   },
+   {
+    "condition": "AI is changing outsourced customer operations; management sees it as an opening to combine technology with process work, though it also says AI-era contracts are smaller in revenue",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I think the intersection of the traditional BPO and the technology services is where the value and growth is going to be."
+   },
+   {
+    "condition": "Clients are taking longer to decide on large deals because of macro uncertainty and the pace of technology change",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "We continue to see elongated decision cycles, and there has not been a dramatic change on that front."
+   },
+   {
+    "condition": "Large clients have cut volumes by spreading work across vendors and taking some in-house, causing the contract run-offs that are holding down reported sales",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T4",
+    "quote": "This was largely driven by vendor diversification by these customers and certain in-house transitions, where they chose to internalize some work."
+   },
+   {
+    "condition": "Wired broadband reaches only a small part of Indian households, leaving room for growth in the broadband business",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "with over 300 million households, barely just over 50 million households are connected with wired broadband."
+   }
+  ],
+  "summary": "Several things are new at HGS, but none is yet large enough to show in group sales, which fell to ₹4,286 crore in the last four quarters from ₹4,372 crore. The most concrete is Project GANGA, which targets 2 million households in two to three years but today has 16 live networks and about 200 paying customers, and HGS's own revenue per household is not disclosed. The second is the shift from labour-priced contact-centre work to technology and AI-embedded services (the Agent X platform, packaged solutions, the Rackspace engagement, a Dubai subsidiary and Canadian public-sector frameworks); it has produced 79 new clients in FY2026 and 27 more in Q1 FY2027, but each starts at only US$150,000 to US$300,000. CelerityX enterprise broadband doubled revenue in FY2026 from an undisclosed base. Management says the new work carries higher margins and has spoken of mid-20s EBITDA margins in five years and a 5 to 10 point shift in mix towards digital. Against that, the latest operating margin is about 2%, reported EBITDA leans on ₹138 crore a quarter of other income, and the company lost ₹78.7 crore after tax in the first half. Still unproven are whether new clients scale faster than legacy contracts run off, whether GANGA yields meaningful revenue, and whether the media business's losses narrow; the growth management expected for FY2027 a year ago has not yet appeared in reported numbers.",
+  "nothing_new_because": null
+ }
+}

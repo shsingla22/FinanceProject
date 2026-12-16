@@ -1,0 +1,1292 @@
+{
+ "symbol": "HINDZINC",
+ "stamp": "93f46e87529d679390353cf07407a41d",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:30:35",
+ "usage": {
+  "input": 132864,
+  "output": 15898,
+  "seconds": 139
+ },
+ "cost_usd": 1.698832,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 53364.0,
+   "sales_prev_ttm_cr": 34021.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 15093.0,
+   "sales_growth_latest_quarter": 0.7654696455725816,
+   "opm_pct": 61.0,
+   "industry": "Zinc",
+   "broad_industry": "Non - Ferrous Metals",
+   "market_value_rank": 37
+  },
+  "left_out": [
+   "1 older transcripts of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106868831",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-10-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106826367",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106713859",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-07-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106685760",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-04-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106602906",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-16",
+    "title": "Investor presentation",
+    "doc_id": "106862121",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-24",
+    "title": "Investor presentation",
+    "doc_id": "106709659",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Declaration of Preferred Bidder of Critical Mineral Blocks under Critical Mineral Auctions Tranche V conducted by the Ministry of Mines, Government of India'.",
+    "doc_id": "106444980",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Declaration of Successful Bidder of Critical Mineral Blocks under Critical Mineral AuctionsTranche V conducted by the Ministry of Mines, Government of India'.",
+    "doc_id": "106445294",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Updates — 'Hindustan Zinc Limited (HZL) has achieved outstanding recognition at the prestigious LACP (League of American Communications Professionals) Spotlight Awards 2025'.",
+    "doc_id": "106447724",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106462530",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — Intimation under the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) ESG Rating(s)",
+    "doc_id": "106466916",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-14",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106467891",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106470691",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — Intimation under the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) ESG Rating(s)",
+    "doc_id": "106474722",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-28",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106480048",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106482669",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106483100",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Agreements — Agreements",
+    "doc_id": "106486252",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Updates — 'Production release for the Third Quarter and Nine months ended December 31, 2025'.",
+    "doc_id": "106486317",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Outcome of Board Meeting — Board meeting held on January 19, 2026.",
+    "doc_id": "106500792",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Press Release — a press release dated January 19, 2026, titled \"Hindustan Zinc Limited, the World's Largest Integrated Zinc Producer, announcesResults for the Third Quarter and Nine Months ended December 31, 2025\".",
+    "doc_id": "106500810",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106501091",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Updates — 'Change in Government Nominee Directors'.",
+    "doc_id": "106501100",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Outcome of Board Meeting — Hindustan Zinc Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106501137",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Updates — 'Intimation of Meeting of Committee of Directors proposed to be held on Friday, January 23, 2026, to consider the proposal for issuance of Non-Convertible Debentures'.",
+    "doc_id": "106502114",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106504546",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 23, 2026.",
+    "doc_id": "106505716",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106505804",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Offer for sale — an announcement with respect to offer for sale through Stock Exchange Mechanism for sale upto 3,35,00,000 Equity shares of face value of INR 2/- each of Hindustan Zinc Limited. Date and time of the opening of the offer for Non-Retail Investors: January 28, 2026 at 9:15 a.m.; Date and time of the closing of the offer for Non-Retail Investors: January 28, 2026 at 3:30 p.m.; Date and time of the open",
+    "doc_id": "106508332",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Offer for sale — its intention to exercise over-subscription option for 1,40,77,066 Equity Shares",
+    "doc_id": "106509818",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106515772",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Agreements — Agreements",
+    "doc_id": "106516672",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"Hindustan Zinc wins ICAI Sustainability Award for India s Best BRSR Report in Large-Cap Manufacturing\".",
+    "doc_id": "106516704",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"Hindustan Zinc and Jawaharlal Nehru Centre for Advanced Scientific Research Advance Zinc-Ion Battery Technology for Large-Scale Energy Storage\".",
+    "doc_id": "106524260",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "General Updates — Disclosure Under Regulation 30 Of Securities And Exchange Board Of India ('SEBI') (Listing Obligations And Disclosure Requirements) Regulations, 2015 ('Listing Regulations'), As Amended - ESG Ratings",
+    "doc_id": "106535579",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Press Release — a press release dated February 19, 2026, titled \"Hindustan Zinc Limited Secures Top 1% Ranking in S&P Global Sustainability Yearbook 2026\".",
+    "doc_id": "106540307",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Updates — 'Hindustan Zinc Signs Strategic MoU with Tripura Group to FasttrackZinc Park Development in Rajasthan'.",
+    "doc_id": "106542245",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Press Release — a press release dated March 05, 2026, titled \"Hindustan Zinc Limited signs MoU with Virginia Tech forAdvanced Research on Silver Recovery\".",
+    "doc_id": "106550113",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Press Release — a press release dated March 10, 2026, titled \"Hindustan Zinc Limited partners with CMR Green Technologies Ltd. for Zinc Alloy Manufacturing at Zinc Park in Rajasthan\".",
+    "doc_id": "106554066",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Press Release — a press release dated March 23, 2026, titled \"Hindustan Zinc and Tata Steel Partner to Scale Low-Carbon ZincSolutions with EcoZen\".",
+    "doc_id": "106563645",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — General Updates - Production Release for the fourth quarter and year ended March 31, 2026",
+    "doc_id": "106578399",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106588289",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Outcome of Board Meeting — Hindustan Zinc Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106599370",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 24, 2026.",
+    "doc_id": "106599374",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Outcome of Board Meeting — Hindustan Zinc Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106599378",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Press Release — a press release dated April 24, 2026, titled \"Hindustan Zinc Limited, the World's Largest Integrated Zinc Producer, announces Results for the Fourth Quarter and Full Year ended March 31, 2026\".",
+    "doc_id": "106599388",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — 'TDS Communication to Shareholders on 1st Interim Dividend for the FY 2026-27'.",
+    "doc_id": "106599583",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Press Release — a press release dated April 29, 2026, titled \"Hindustan Zinc s Chanderiya Lead Zinc SmelterBecomes India s First Zinc Mark Site\".",
+    "doc_id": "106604459",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106605251",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Appointment — Appointment of Dr Aruna Sharma (DIN: 06515361) as Independent Director of the company w.e.f. May 01, 2026.",
+    "doc_id": "106605266",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Resignation — Resignation of Ms. Pallavi Joshi Bakhru (DIN: 01526618) as Independent Director of the company w.e.f. April 30, 2026.",
+    "doc_id": "106605275",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Cessation — Cessation of Ms. Pallavi Joshi Bakhru (DIN: 01526618) as Independent Director of the company w.e.f. April 30, 2026.",
+    "doc_id": "106605311",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106605595",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106606867",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106608278",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Resignation — Resignation of Mr Sandeep Modi as Chief Financial Officer of the company w.e.f. May 30, 2026.",
+    "doc_id": "106608285",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106608477",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release — a press release dated May 12, 2026, titled \"Hindustan Zinc partners with Group Nirmal to set up Zinc Wire facility at Zinc Industrial Park in Rajasthan \".",
+    "doc_id": "106618331",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Amendment(s) — Intimation under Regulations 30 and 30A of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended from time to time ( LODR ) read with Clause 5A, Para A, Part A, Schedule III of the LODR and relevant SEBI Master Circular",
+    "doc_id": "106625184",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"Hindustan Zinc s Rampura Agucha Becomes First Zinc Mark Certified Mine, Strengthening Global Customer Trust\".",
+    "doc_id": "106638776",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 29, 2026.",
+    "doc_id": "106647549",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Appointment — Appointment of Mr Amit Gupta as Chief Financial Officer of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106647577",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Updates — '9th Tax Transparency Report for FY 2025-26'.",
+    "doc_id": "106648862",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106653513",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106655949",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "News Verification — The Exchange has sought clarification from Hindustan Zinc Limited with respect to recent news item captioned Hindustan Zinc stock crashes over 4% today on report of possible government stake sale; among top largecap losers. The response from the Company is awaited.",
+    "doc_id": "106656016",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "News Verification — The Exchange has sought clarification from Hindustan Zinc Limited with respect to recent news item captioned Hindustan Zinc stock crashes over 4% today on report of possible government stake sale; among top largecap losers. The response from the Company is attached.",
+    "doc_id": "106656194",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "Press Release — a press release dated Jun 06, 2026, titled \"Hindustan Zinc Signs MoU with TERI for 250-Hectare EcologicalRestoration Project in Rajasthan\".",
+    "doc_id": "106656817",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106657360",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Press Release — a press release dated Jun 10, 2026, titled \"Hindustan Zinc Partners with Sulfozyme Agro Under Zinc Park Initiative to Advance Sustainable Metal Recovery\".",
+    "doc_id": "106659596",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106667840",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Press Release — a press release dated Jun 22, 2026, titled \"Hindustan Zinc Limited signs MoU with Advantek Associates LLP & Aero Eagle Automobiles Private Limited to explore Hydrogen Fuel solutions\".",
+    "doc_id": "106669611",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Press Release — a press release dated Jun 25, 2026, titled \"Hindustan Zinc Limited has deployed India s first 250 Metric Tonne capacity electric crane at Zinc Smelter Debari in Rajasthan\".",
+    "doc_id": "106674800",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Updates — 'Grant of Composite licence'.",
+    "doc_id": "106678661",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'Production Release for the first quarter ended June 30, 2026'.",
+    "doc_id": "106684572",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'Transcript of the 60th Annual General Meeting ( AGM )'.",
+    "doc_id": "106685760",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — Intimation under the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Rating(s)",
+    "doc_id": "106694030",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Agreements — Agreements",
+    "doc_id": "106702693",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106706605",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Agreements — Agreements",
+    "doc_id": "106708508",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Hindustan Zinc Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106709610",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 24, 2026.",
+    "doc_id": "106709623",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106709629",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106709634",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"Hindustan Zinc Limited, the World's Largest Integrated Zinc Producer, announcesResults for the First Quarter ended June 30, 2026\".",
+    "doc_id": "106709658",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106709970",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Cessation — Cessation of Mr. Arun Misra as CEO and Whole-time Director of the company w.e.f. July 31, 2026.",
+    "doc_id": "106719706",
+    "opened": false
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — ZINQUEST",
+    "doc_id": "106729036",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-08-09",
+    "title": "Rescission/termination(s) — Rescission/termination(s)",
+    "doc_id": "106733622",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106745376",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 15, 2026.",
+    "doc_id": "106746160",
+    "opened": false
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106746163",
+    "opened": false
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Press Release — a press release dated August 18, 2026, titled \"Hindustan Zinc increases renewable power consumption to 22%; Targets 70% by FY28\".",
+    "doc_id": "106748373",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Rescission/termination(s) — Rescission/termination(s)",
+    "doc_id": "106755649",
+    "opened": false
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'Issuance of Letter of Intent in favor of the Preferred Bidder'.",
+    "doc_id": "106767828",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Intimation under the Securities and Exchange Board of India (Listing Obligations and DisclosureRequirements) Regulations, 2015 (SEBI Listing Regulations)-ESG Rating(s)",
+    "doc_id": "106767845",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Press Release — a press release dated September 09, 2026, titled \"Hindustan Zinc Limited has signed a six-year transportation agreement with MFL India Limited for the deployment of 30 electric trucks for concentrate transportation, reinforcing the Company's ongoing mine-to-smelter decarbonisation initiative\".",
+    "doc_id": "106776432",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106784701",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Updates — 'Production Release for the second quarter and half year ended September 30, 2026'.",
+    "doc_id": "106806219",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — 'Climate Action Report for the financial year 2025-26'.",
+    "doc_id": "106809696",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Updates — 'Sustainability Report For The Financial Year 2025-26'.",
+    "doc_id": "106819930",
+    "opened": false
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Outcome of Board Meeting — Hindustan Zinc Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106821930",
+    "opened": false
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Press Release — a press release dated October 19, 2026, titled \"Hindustan Zinc Limited, the World's Largest Integrated Zinc Producer, announces Results for the Second Quarter and Half Year ended September 30, 2026\".",
+    "doc_id": "106821953",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Product launch — Product launch",
+    "doc_id": "106842387",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Hindustan Zinc Expands Value-Added Zinc Product Offerings with Next-Gen Alloys VedAZ and VedAyush for the Galvanizing Industry \".",
+    "doc_id": "106842422",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 16, 2026.",
+    "doc_id": "106862110",
+    "opened": false
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106862115",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Press Release — a press release dated November 17, 2026, titled \"Hindustan Zinc to be World s Largest Zinc & Silver Producer with Rs. 80,000 crore expansion\".",
+    "doc_id": "106863584",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Press Release — a press release dated November 26, 2026, titled \"Hindustan Zinc Limited has collaborated with IIT Madras to advance Zinc-Air Battery Technology for next-generation electric mobility\".",
+    "doc_id": "106871381",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Updates — the change in the Corporate Office address of the Company s Registrar and Share Transfer Agent (RTA)",
+    "doc_id": "106876604",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Press Release — a press release dated December 03, 2026, titled \"Hindustan Zinc Limited has been recognised on the CDP A List for Climate Change, reinforcing its global ESG leadership\".",
+    "doc_id": "106877441",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Hindustan Zinc mines and smelts zinc, lead and silver in Rajasthan, with refined metal capacity of about 1.1 million tonnes a year and silver refining capacity of 800 tonnes a year. In the June 2026 quarter, revenue of ₹13,747 crore came from zinc (₹7,304 crore, about 53%), silver (₹3,839 crore, about 28%), lead (₹1,086 crore, about 8%) and others, mainly by-products such as sulphuric acid (₹1,518 crore, about 11%). It states a domestic primary zinc market share of about 74% and says all its silver is sold within India. Vedanta owns 60.71% and the Government of India 27.92%.",
+  "new": [
+   {
+    "name": "HZL 2.0: doubling capacity to 2.0 MTPA metal and 1,500 TPA silver",
+    "kind": "capacity",
+    "what": "On 16 November 2026 the Board approved about ₹80,000 crore over three to five years to take refined metal capacity from 1.1 to 2.0 million tonnes a year, silver refining from 800 to 1,500 tonnes a year, and ore mining from about 19 to 35 million tonnes a year. It covers a 765 KTPA zinc smelter (including the 265 KTPA Debari smelter already under construction and due by 2QFY29), a 200 KTPA lead smelter and a 700 TPA silver refinery, all brownfield in Rajasthan. The cost has risen sharply: the CEO indicated roughly ₹24,000-25,000 crore for the second phase in July 2026 and ₹40,000-50,000 crore in total at the June 2026 AGM, whereas the approved figure is ₹80,000 crore, of which about ₹30,000 crore of the new money is for mines. Management plans to fund it from internal accruals and had net cash of ₹11,268 crore at September 2026.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "First phase (Debari smelter) approved June 2025; full programme approved 16 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 80000,
+     "target": "Refined metal capacity of 2.0 MTPA (zinc 1.6, lead 0.4) and silver 1,500 TPA in 3 to 5 years; 265 KTPA Debari zinc smelter by 2QFY29; zinc cost of production excluding royalty to stay below $1,000 per ton; return 'under mid-teen range' on conservative assumptions",
+     "market": "Management expects Indian zinc demand to double in 5-10 years and global zinc demand to grow at 1.4% a year over the next decade"
+    },
+    "numbers_note": "The ₹80,000 crore includes about ₹14,000 crore approved earlier (₹12,000 crore for the Debari smelter and about ₹2,000 crore for exploration and other facilities). The ₹3,823 crore tailings plant is stated as additional. Management has not yet given a year-by-year capex schedule.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About three years out only the 265 KTPA Debari smelter (due 2QFY29) is scheduled to be running, which is roughly 24% more refined metal capacity than today's 1.1 MTPA. The rest of the 0.9 MTPA addition (about 80% more capacity) and the 700 TPA silver refinery are due in 3 to 5 years, so the full effect, well over 25% of sales at constant prices, falls later.",
+    "earnings_effect": "Management says cost of production should stay below $1,000 per ton because fixed costs (35% of total cost today) are spread over almost double the volume, offsetting lower ore grades and deeper mines. The project return is stated as under mid-teens on conservative price assumptions, and no permanent net debt is expected.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Today, I am excited to share that the Board has approved an investment of around INR80,000 crores for completion of this integrated refined metal capacity."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our refined metal capacity will go from 1.1 million tons per annum to 2.0 million tons per annum, and silver refining capacity will increase from current 800 tons per annum to 1,500 tons per annum."
+     },
+     {
+      "doc": "T1",
+      "quote": "On a very conservative assumption, we have made our assumptions based on the conceptual design, which comes to under mid-teen range of return from this project."
+     }
+    ],
+    "watch": "About two-thirds of the mining assets (Rampura Agucha, Dariba, Zawar) come up for lease renewal in 2030, environmental and mining approvals are still in process, and the cost estimate rests only on conceptual design."
+   },
+   {
+    "name": "Silver as a profit driver",
+    "kind": "product",
+    "what": "Silver is an existing by-product, but higher prices have made it about 45-46% of profit. Silver revenue was ₹3,839 crore in the June 2026 quarter, up 169% on a year earlier, with the silver price averaging about $73 an ounce against $33.7. Production was 173 tonnes in the September 2026 quarter, up 20%, and the company is adding recovery from smelter waste (fumers, and a hot acid leaching plant with potential for 27 tonnes a year) ahead of the 1,500 TPA refinery.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "An existing product; management reports its profit contribution at about 45% for FY26 and 46% for the June 2026 quarter",
+    "numbers": {
+     "revenue_cr": 3839,
+     "revenue_period": "Quarter ended June 2026 (Q1 FY27)",
+     "share_of_sales_pct": 28,
+     "growth_pct": 169,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY27 refined silver guidance of 680 tons; management said it 'can hope' for 730-750 tons in FY28; silver refining capacity of 1,500 TPA after the expansion",
+     "market": "Silver is expected to be in deficit for the sixth consecutive year in 2026, with a shortfall of about 1.44 thousand tons"
+    },
+    "numbers_note": "The 28% share is silver revenue of ₹3,839 crore divided by revenue from operations of ₹13,747 crore in Q1 FY27, both from the company's presentation. Stated sensitivity: each $1 per ounce change in silver moves annual EBITDA by ₹200-225 crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Silver was already about 28% of revenue in Q1 FY27 (₹3,839 crore of ₹13,747 crore), and volume guidance rises from 627 tonnes in FY26 to 680 tonnes in FY27. The share depends mainly on the silver price, which has been volatile.",
+    "earnings_effect": "Silver contributed about 46% of overall profitability in Q1 FY27 and about 45% of first-half profitability. Each $1 per ounce moves annual EBITDA by ₹200-225 crore.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Silver continues to be a key earning driver during the quarter, contributing approximately 46% of overall profitability and reinforcing its strategic importance to our portfolio."
+     },
+     {
+      "doc": "T2",
+      "quote": "Similarly, saleable silver production has risen 20% year-on-year. This stands at 173 tons in this quarter."
+     }
+    ],
+    "watch": "The gain is largely price: silver fell from $84.3 an ounce in the March 2026 quarter to about $73 in the June quarter, an analyst on the November call referred to a sharp fall in prices, and the fumers were not running at full capacity until recent months."
+   },
+   {
+    "name": "Critical mineral blocks (tungsten, potash, rare earths, yttrium)",
+    "kind": "business_line",
+    "what": "The company has won four critical mineral blocks in government auctions: tungsten in Andhra Pradesh, potash and halite in Rajasthan, rare earths in Uttar Pradesh (composite licence signed June 2026) and a rare earth and yttrium mining lease at Gundlupet, Karnataka. Three are exploration blocks and one is a mining lease. This would take the company beyond zinc, lead and silver for the first time, but nothing is being produced.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Tungsten block won November 2025; potash April 2026; Uttar Pradesh rare earth licence June 2026; Gundlupet lease in the June 2026 quarter",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Exploration programme to finish in the third quarter of FY29; first production from the Gundlupet block 'maybe 2031-32'; strategic aim to add about three new metals to the portfolio in five years",
+     "market": null
+    },
+    "numbers_note": "No revenue, capex or resource value is given. Stated existing resources are 0.07 MnT (tungsten block), 18.07 MnT (potash), 0.182 MnT (Uttar Pradesh rare earths) and 11.48 MnT rare earths plus 7.18 MnT yttrium (Gundlupet).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Exploration is guided to finish only in the third quarter of FY29 and first production from Gundlupet is put at 2031-32, so no sales are expected within three years.",
+    "earnings_effect": "Not stated; it is in the exploration spending phase with no revenue.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So, we have a guidance of -- we'll be finishing our exploration program in the third quarter of FY29."
+     },
+     {
+      "doc": "T3",
+      "quote": "So that means maybe 2031-32 would be the first time the production will come to the market."
+     }
+    ],
+    "watch": "The blocks are at early exploration levels, so whether they hold economic ore is unknown, and the company has never mined or processed these minerals."
+   },
+   {
+    "name": "510 KTPA DAP fertilizer plant at Chanderiya",
+    "kind": "business_line",
+    "what": "Through its subsidiary Hindustan Zinc Fertilizers, the company is building a 510 KTPA fertilizer plant at Chanderiya that uses its own sulphuric acid to make phosphoric acid and then DAP. In July 2026 management said the phosphoric acid section would be commissioned in the September 2026 quarter and the fertilizer plant by the first quarter of the next financial year. The October and November calls gave no update on whether the phosphoric acid section started.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Under construction; about ₹500 crore had been spent by the June 2026 quarter",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 500,
+     "target": "Fertilizer plant 'should come in place by quarter 1 of next financial year'; phosphoric acid plant expected in Q2 FY27",
+     "market": null
+    },
+    "numbers_note": "The ₹500 crore is the amount spent to Q1 FY27, not the total project cost, which the documents do not state.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give the capacity (510 KTPA) but no selling price, volume ramp-up or revenue target to size it against sales of ₹53,364 crore.",
+    "earnings_effect": "Management says only that converting sulphuric acid into phosphoric acid should give better realisation and that the plant fetches the right margins; no figures are given.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So as of now, in Q2, you can expect phosphoric acid plant to be completed and maybe some of that sulfuric acid will be converted to phosphoric acid for better realization in the market."
+     },
+     {
+      "doc": "T3",
+      "quote": "Fertilizer plant should come in place by quarter 1 of next financial year."
+     },
+     {
+      "doc": "T3",
+      "quote": "Around INR500 crores we had already spent."
+     }
+    ],
+    "watch": "Environmental clearance and other regulatory approvals for the fertilizer section were still pending in July 2026, and sulphuric acid diverted to it currently sells at very high prices."
+   },
+   {
+    "name": "10 MTPA zinc tailings reprocessing plant at Rampura Agucha",
+    "kind": "technology",
+    "what": "The company is building what it calls India's first zinc tailings reprocessing plant, which recovers metal from old mine waste and feeds it to the smelters. Major orders are placed and construction has begun. The CEO said only one mine in Australia has done this at such scale.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approved in FY26; construction started by the June 2026 quarter",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3823,
+     "target": "Target completion 4QFY28; about 30 to 35 kt of zinc a year; ramp-up of 6 to 8 months",
+     "market": null
+    },
+    "numbers_note": "The ₹3,823 crore is stated as additional to the ₹80,000 crore expansion.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "30 to 35 kt of zinc compares with about 851 kt of refined zinc produced in FY26, which is roughly 4% of zinc volume; zinc is about half of revenue, so this is about 2% of sales at the top end.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "And we expect about 30, 35 kt of zinc to be produced out of that."
+     },
+     {
+      "doc": "T2",
+      "quote": "Similarly, the 10 million tons per annum tailing reprocessing plant is also progressing as per plan."
+     }
+    ],
+    "watch": "Reprocessing at this scale is largely untried, and the company's fumer plants took about a year of debottlenecking to reach capacity."
+   },
+   {
+    "name": "Value-added zinc alloys (VedAZ, VedAyush, EcoZen) and the Zinc Park",
+    "kind": "product",
+    "what": "On 3 November 2026 the company launched two galvanizing alloys, VedAZ (zinc-aluminium) and VedAyush (zinc-aluminium-magnesium), for domestic and international markets. It is also building a Zinc Park in Rajasthan where partners will make zinc alloys, zinc wire and recover metals. Value-added products were about 24% of volume in FY26, and the November 2026 presentation cites about 700 KTPA of value-added products as part of its growth vision.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Alloys launched 3 November 2026; Zinc Park agreements signed from February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "c.700 KTPA value-added products (November 2026 presentation); the July 2026 presentation referred to enhancing VAP share to 458 KT",
+     "market": null
+    },
+    "numbers_note": "No revenue is given for the new alloys. The 24% figure is management's stated value-added share for FY26.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These alloys replace plain zinc sales rather than add new volume, and the documents give no revenue for them; the stated premium is only $50 to $60 per ton.",
+    "earnings_effect": "Small: management says value-added zinc earns only about $50 to $60 per ton over standard zinc and is pursued mainly to hold domestic market share.",
+    "evidence": [
+     {
+      "doc": "F098",
+      "quote": "The product is launched in India and will be available worldwide."
+     },
+     {
+      "doc": "T5",
+      "quote": "But in our in zinc case, VAP hardly commands $50 to $60 per ton over and above the normal what you say the SHG zinc."
+     },
+     {
+      "doc": "T4",
+      "quote": "Zinc-aluminium-magnesium alloy which is very important for the steel industry and we want to be a pioneer and market leader in producing these alloys and that will add to our bottom line as well."
+     }
+    ],
+    "watch": "The premium over ordinary zinc is thin, so this changes the product mix more than the profit."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-27",
+    "kind": "licence",
+    "with": "Government of Uttar Pradesh",
+    "what": "Composite licence for the Nawatola Laband rare earth elements block in Sonbhadra district",
+    "opens": "Exploration for rare earths, with eligibility for a mining lease if exploration succeeds",
+    "value_cr": null,
+    "doc": "F068",
+    "quote": "The execution of the Composite Licence entitles the Company to undertake reconnaissance/prospecting and exploration activities in accordance with the terms and conditions of the licence and the applicable statutory provisions."
+   },
+   {
+    "date": "2026-02-23",
+    "kind": "mou",
+    "with": "Tripura Group",
+    "what": "Agreement to speed up development of the Zinc Park in Rajasthan",
+    "opens": "A downstream zinc manufacturing cluster next to the company's smelters",
+    "value_cr": null,
+    "doc": "F031",
+    "quote": "Hindustan Zinc Signs Strategic MoU with Tripura Group to Fasttrack Zinc Park Development in Rajasthan"
+   },
+   {
+    "date": "2026-03-10",
+    "kind": "partnership",
+    "with": "CMR Green Technologies Ltd.",
+    "what": "Zinc alloy manufacturing at the Zinc Park",
+    "opens": "Local downstream alloy production using the company's zinc",
+    "value_cr": null,
+    "doc": "F033",
+    "quote": "We are pleased to inform you that Hindustan Zinc Limited partners with CMR Green Technologies Ltd. for Zinc Alloy Manufacturing at Zinc Park in Rajasthan."
+   },
+   {
+    "date": "2026-05-12",
+    "kind": "partnership",
+    "with": "Group Nirmal",
+    "what": "Zinc wire facility at the Zinc Industrial Park",
+    "opens": "A downstream zinc wire customer located at the park",
+    "value_cr": null,
+    "doc": "F052",
+    "quote": "We are pleased to inform you that Hindustan Zinc Limited partners with Group Nirmal to set up Zinc Wire facility at Zinc Industrial Park in Rajasthan."
+   },
+   {
+    "date": "2026-06-10",
+    "kind": "partnership",
+    "with": "Sulfozyme Agro",
+    "what": "Metal recovery under the Zinc Park initiative",
+    "opens": "Recovery of metals from the company's residues by a partner",
+    "value_cr": null,
+    "doc": "F064",
+    "quote": "We are pleased to inform you that Hindustan Zinc Partners with Sulfozyme Agro Under Zinc Park Initiative to Advance Sustainable Metal Recovery."
+   },
+   {
+    "date": "2026-03-23",
+    "kind": "partnership",
+    "with": "Tata Steel",
+    "what": "Supply of EcoZen low-carbon zinc",
+    "opens": "A large steel customer for the low-carbon zinc brand",
+    "value_cr": null,
+    "doc": "F034",
+    "quote": "Hindustan Zinc and Tata Steel Partner to Scale Low-Carbon"
+   },
+   {
+    "date": "2026-03-05",
+    "kind": "mou",
+    "with": "Virginia Tech",
+    "what": "Research on recovering more silver",
+    "opens": "Possible improvement in silver recovery; research stage only",
+    "value_cr": null,
+    "doc": "F032",
+    "quote": "We are pleased to inform you that Hindustan Zinc Limited signs MoU with Virginia Tech for Advanced Research on Silver Recovery."
+   },
+   {
+    "date": "2026-02-06",
+    "kind": "technology_tie_up",
+    "with": "Jawaharlal Nehru Centre for Advanced Scientific Research",
+    "what": "Zinc-ion battery pouch cell prototypes for grid storage",
+    "opens": "A possible new use of zinc in energy storage; prototype stage only",
+    "value_cr": null,
+    "doc": "F028",
+    "quote": "We are pleased to inform you that Hindustan Zinc Limited, in collaboration with the Jawaharlal Nehru Centre for Advanced Scientific Research, has developed stable and reliable zinc-ion battery pouch cell prototypes for large-scale renewable energy storage."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "technology_tie_up",
+    "with": "IIT Madras",
+    "what": "Zinc-air battery used as a range extender in an electric three-wheeler prototype",
+    "opens": "A possible new use of zinc in electric mobility; prototype stage only",
+    "value_cr": null,
+    "doc": "F103",
+    "quote": "We are pleased to inform you that Hindustan Zinc Limited has collaborated with IIT Madras to advance Zinc-Air Battery Technology for next-generation electric mobility."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Refined zinc is forecast to be in deficit in 2026 (demand 13.87 million tons against supply of 13.69 million tons), with mine closures and few new projects; the zinc price averaged $3,466 per ton in the June 2026 quarter against $2,641 a year earlier.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "That means there's almost a 180 KT deficit in the market."
+   },
+   {
+    "condition": "Silver is in a multi-year supply deficit and its price more than doubled year on year in the June 2026 quarter, though it has since been volatile and fell from the March quarter peak.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "Silver, again, is expected to remain in deficit for the sixth consecutive year in 2026."
+   },
+   {
+    "condition": "Sulphuric acid, a by-product, is selling at much higher prices, cutting the reported zinc cost of production to $703 per ton in the September 2026 quarter and the full-year guidance to $825-850, while geopolitics is raising input costs by about $50 per ton.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "So, you're right. From the cost point of view, we have a positive surprise on the byproduct realization, which is sulfuric, and there are cost escalations also because of the geopolitical issues."
+   },
+   {
+    "condition": "Mining leases for about two-thirds of the company's mining assets come up for renewal or re-auction in 2030, which could raise royalty or premium payments just as the expansion is being built; management relies on a right of first refusal.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In this backdrop, we are pretty confident of continuing with these mines because legally, we have the first right of refusal with us for these mines."
+   },
+   {
+    "condition": "Indian zinc demand is expected to double as steel capacity rises towards 300 million tons and government capital spending grows.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Together, all these factors are expected to double the Indian zinc demand in next 5-10 years."
+   }
+  ],
+  "summary": "The biggest new thing is the ₹80,000 crore HZL 2.0 programme approved on 16 November 2026, which is meant to take refined metal capacity from 1.1 to 2.0 million tonnes a year and silver from 800 to 1,500 tonnes a year in three to five years. That is far above the ₹40,000-50,000 crore indicated at the June 2026 AGM. It is more of the same business, but on a scale that could add well over a quarter to sales once complete; about three years out only the 265 KTPA Debari smelter (roughly 24% more capacity) is scheduled to be running. The sharp rise in current sales and profit (latest-quarter revenue up about 77%, EBITDA margin about 62%) comes mostly from industry conditions rather than new businesses: higher zinc and silver prices and very high sulphuric acid by-product prices. Silver alone is about 28% of revenue and about 45% of profit. The genuinely new businesses are small or distant: the fertilizer plant has no stated revenue, the tailings plant adds about 30-35 kt of zinc from FY28-29, and the critical mineral blocks will not produce before about 2031-32. Management guides to cost of production staying below $1,000 per ton after expansion and a return under mid-teens on conservative assumptions, funded from internal cash. Still unproven are the 2030 lease renewals for about two-thirds of the mining assets, pending environmental and mining approvals, a cost estimate based only on conceptual design, falling ore grades, and how long silver and acid prices hold.",
+  "nothing_new_because": null
+ }
+}

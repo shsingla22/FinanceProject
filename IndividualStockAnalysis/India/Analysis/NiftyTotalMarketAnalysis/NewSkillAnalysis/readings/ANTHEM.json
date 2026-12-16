@@ -1,0 +1,738 @@
+{
+ "symbol": "ANTHEM",
+ "stamp": "ce880426413ddcf6e94dfdabe8db0a15",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:17:29",
+ "usage": {
+  "input": 107246,
+  "output": 18629,
+  "seconds": 163
+ },
+ "cost_usd": 1.6031279999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2046.0,
+   "sales_prev_ttm_cr": 2071.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 594.0,
+   "sales_growth_latest_quarter": 0.08000000000000007,
+   "opm_pct": 46.0,
+   "industry": "Biotechnology",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 203
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850634",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106711416",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106636083",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526394",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106439986",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106842350",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-21",
+    "title": "Investor presentation",
+    "doc_id": "106705568",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Intimation of violation under Company s Code of Conduct to Regulate, Monitor and Report Trading by Designated Persons as required under SEBI (Prohibition of Insider Trading) Regulations 2015 ( SEBI PIT Regulations )'.",
+    "doc_id": "106436657",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Anthem Biosciences Limited has submitted to the Exchange, the financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106521208",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — Press release for the financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106521292",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release (Revised) — Revised press release for the financial results for the quarter and nine months ended December 31, 2025 due to inadvertent missing out on the complete press release.",
+    "doc_id": "106521373",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — Allotment of 1,03,800 equity shares, of face value Rs. 2 each, pursuant to the exercise of ESOP Options under Anthem Employee Stock Option Plan 2024",
+    "doc_id": "106521433",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release (Revised) — Submission of Press Release for the Financial Results for the quarter and nine months ended December 31, 2025 in machine readable format.",
+    "doc_id": "106522345",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Agreements — Anthem Biosciences Limited hereby informs the Exchange of the First Amendment to the Loan Agreement dated April 15, 2024, entered into with Neaonathem Lifesciences Private Limited (the Wholly Owned Subsidiary Company).",
+    "doc_id": "106542723",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Resignation — Resignation of Mr K. Ramakrishnan as Other of the company w.e.f. March 31, 2026.",
+    "doc_id": "106557119",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Updates — 'Outcome of the Board Meeting held on April 22, 2026'.",
+    "doc_id": "106597176",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Anthem Biosciences Limited has submitted to the Exchange, the outcome of the Board Meeting dated May 19, 2026 declaring the financial results for the quarter and the financial year ended March 31, 2026 along with other matters.",
+    "doc_id": "106630030",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — Anthem Biosciences Limited has updated the Exchange about Key Performance Indicators for the financial year ended March 31, 2026",
+    "doc_id": "106630261",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release for the quarter and the financial year ended March 31, 2026.",
+    "doc_id": "106630303",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release (Revised) — a revised press release for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106630350",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Change in Management — Anthem Biosciences Limited has informed the Exchange of a change in management, subject to the approval of the Shareholders in the ensuing Annual General Meeting, arising from (i) the proposed re-appointment of Mr. K Ravindra Chandrappa, director retiring by rotation, and (ii) the continuation of Mr. Ravikant Uppal, Independent Director for the remainder of the tenure approved in the 19th AGM date",
+    "doc_id": "106630388",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — BRSR.",
+    "doc_id": "106682397",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Updates — the Letter to Shareholders providing the weblink and navigation path for accessing the Annual Report for the FY 2025-26 pursuant to Regulation 36(1)(b) of LODR.",
+    "doc_id": "106690269",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Anthem Biosciences Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106705066",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — a press release dated July 21, 2026, titled \"Press Release on the Unaudited Financial Results for the quarter ended June 30, 2026\".",
+    "doc_id": "106705127",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release (Revised) — a revised press release dated July 21, 2026, titled \"Press Release on Unaudited Financial Results for the Quarter ended June 30, 2026\".",
+    "doc_id": "106705573",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Updates — 'Settlement of Upside Sharing Arrangement '.",
+    "doc_id": "106775549",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Anthem Biosciences Limited has submitted to the Exchange, the unaudited standalone and consolidated financial results for the period ended September 30, 2026.",
+    "doc_id": "106842317",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Press Release on the Unaudited Consolidated Financial Results for the quarter and half year ended September 30, 2026 \".",
+    "doc_id": "106842333",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Anthem Biosciences is a contract research, development and manufacturing company (CRDMO) that discovers, develops and makes drug substances (APIs and advanced intermediates) for emerging biotech and big pharma innovators. It also has a smaller Specialty Ingredients business (enzymes, probiotics, vitamin K2, serratiopeptidase and similar fermentation products) sold mainly in India. In H1 FY27 CRDMO was 84% of revenue from operations (₹850 crore) and Specialty Ingredients 16% (₹162 crore); commercial molecules were 65.3% of revenue and R&D services 8.1%. About 84% of revenue is exports, the top five customers are about 50% of the business and the top ten about 80%.",
+  "new": [
+   {
+    "name": "Five newly commercialised customer molecules (15 commercial, up from 10 at IPO)",
+    "kind": "product",
+    "what": "Five molecules Anthem developed with emerging biotech customers have won approval in about 18 months: four in FY26 and one more in Q2 FY27. That takes commercial molecules to 15, with 9 in late stage. Anthem supplies an equal mix of APIs and advanced intermediates for them and says it is currently the only supplier. Several of the biotech owners have since been bought by big pharma, which management expects to drive volume ramp-up.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Four approved during FY26 (two by Q1 FY26, two more in Q2 FY26); the fifth approved in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 8.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"I think these will make meaningful contributions in the next three to four years\"; ramp-up of each molecule takes two to three years",
+     "market": "Innovators' combined peak end-market sales estimated at in excess of US$10 billion (individual molecules US$1 billion to US$5 billion); this is the customers' drug sales, not Anthem's revenue"
+    },
+    "numbers_note": "The share of sales is the midpoint of management's '8% to 9% of our revenues' for the first four molecules in FY26 (FY26 revenue from operations ₹2,124 crore); no rupee figure is given. The US$10 billion is the end-market for the drugs and has not been converted.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Four of the five already gave 8-9% of FY26 revenue from launch quantities, and management says FY27 orders for them are higher. Management says average revenue per new molecule should be similar to the older ones (ten older molecules gave roughly 51-52% of FY26 revenue), but full ramp-up takes two to three years or more.",
+    "earnings_effect": "Not stated separately for these molecules. Commercial manufacturing carries the company's overall margin (EBITDA margin including other income 43.4% in FY26, 46.2% in H1 FY27), and more volume through existing plants adds operating leverage.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The program was approved in this current quarter, Q2 FY27, because of which the number of commercial molecules have been now 15, and late-stage molecules 9."
+     },
+     {
+      "doc": "T3",
+      "quote": "Ballpark, the current contribution from these four molecules will be in the range of closer to about 8% to 9% of our revenues."
+     },
+     {
+      "doc": "T1",
+      "quote": "At the moment, we enjoy the only supplier status."
+     }
+    ],
+    "watch": "Volumes depend entirely on how well the innovators sell the drugs, and management says big pharma acquirers will bring in a second supplier, so sole-supplier status will not last."
+   },
+   {
+    "name": "Unit 4 greenfield plant (Phase 1)",
+    "kind": "capacity",
+    "what": "A new 30-acre site whose first phase adds 365 KL of custom synthesis and 100 KL of fermentation, against 425 KL and 142 KL today. It will also house a dedicated food and nutra plant, larger oligonucleotide capacity and biologics investment. Civil work was almost done in July 2026 and equipment ordering was starting; commissioning is targeted for around March 2028. A second phase of similar size is planned but not yet board-approved.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Ground broken in 2025; commissioning targeted for about March 2028 (end of FY28)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1200,
+     "target": "Phase 1 capex of close to ₹1,200 crore over FY27 and FY28 (about ₹700 crore in FY27, about ₹500 crore after); company-wide aspiration of about 1.5x asset turns, but for Unit 4 'it is going to be a longer-term horizon to get to that level'",
+     "market": null
+    },
+    "numbers_note": "Earlier calls (November 2025, February 2026) put Phase 1 at ₹1,000 crore and about 400 KL of custom synthesis; from May 2026 the figures are ₹1,200 crore and 365 KL.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "At the 1.5x asset turn management aspires to, ₹1,200 crore of capex would support about ₹1,800 crore of revenue at maturity, against ₹2,046 crore of trailing sales. But the plant starts only around March 2028 and needs regulatory approvals, and Unit 3 was only about 15% utilised in its first full year, so only a small part can show within three years.",
+    "earnings_effect": "Investment phase: no revenue until FY29, with depreciation and start-up costs once commissioned. Management says that when new units kick in 'there is some depression in the PAT'. The capex is funded from net cash of ₹1,534 crore at 30 September 2026.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our capex guidance for the next two years, largely on account of Unit four, which is a large-scale facility which we are building across 30 acres, is close to about INR1,200 crores, and we continue to have that guidance."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, in Phase 1 itself, we'll be adding about 365 kiloliters of custom synthesis, 100 kiloliters of fermentation."
+     },
+     {
+      "doc": "T1",
+      "quote": "But please also note that next year we will also start our Unit four as well, March 2028 or so."
+     }
+    ],
+    "watch": "The plant is being built ahead of demand while Units 2 and 3 are still only partly used, and management declined to give Unit 4 asset turns or a timeline to reach them."
+   },
+   {
+    "name": "Unit 3 (Neo Anthem) ramp-up: peptides, high-potent/oncology and pilot plant",
+    "kind": "capacity",
+    "what": "The third unit, held in the wholly owned subsidiary Neoanthem Lifesciences, has a 16 KL commercial-scale peptide facility, high-potent (oncology) manufacturing, a modern pilot plant and fermentation blocks. Utilisation rose from about 15% in FY26 to 30-35% in Q1 FY27, mostly from new projects rather than shifted production. The site still needs US FDA inspection before it can supply commercial quantities to regulated markets.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Commissioned during FY26; described as 'fully up and running' in May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 450,
+     "target": "About ₹650 crore of revenue on a long-term basis on a ₹450 crore capital base (1.4x-1.5x asset turn); Neo Anthem to break even and possibly turn profitable in FY27",
+     "market": null
+    },
+    "numbers_note": "The ₹450 crore is the expected gross block including fermentation blocks then still to be commissioned (stated November 2025). Work in progress at Unit 3 was about ₹55 crore at that time; no revenue figure for the unit is disclosed.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management's long-term revenue potential of about ₹650 crore is roughly 32% of trailing sales of ₹2,046 crore. With utilisation at 30-35% and FDA approval still pending, only part of that is reachable within three years on a growing sales base.",
+    "earnings_effect": "The subsidiary made losses in FY26, which raised the group tax rate; management expects break-even or a profit in FY27 and a normalised tax rate of about 25-25.5%.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Unit 3 has been picking up from a utilization point of view, roughly about 30% to 35% is the utilization for Q1 FY27."
+     },
+     {
+      "doc": "T5",
+      "quote": "On Rs. 450 Cr capital base, we can generate close to about Rs. 650 Cr of revenues on a long-term basis."
+     },
+     {
+      "doc": "T2",
+      "quote": "Hopefully, Neo Anthem will be something which will turn break-even this year and maybe profitable as well in the full year basis."
+     }
+    ],
+    "watch": "The unit has not yet been inspected by the US FDA, and the large step-up in revenue depends on that approval and on customer programmes reaching commercial stage."
+   },
+   {
+    "name": "Unit 2 expansion (CP6 and CP7 blocks, 130 KL)",
+    "kind": "capacity",
+    "what": "Two new custom synthesis blocks at the already FDA-approved Unit 2 lifted its capacity from 246 KL to about 376 KL, a 50% addition. The expanded unit ran at only about 50% utilisation in the soft Q1 FY27 quarter, leaving headroom for growth until Unit 4 arrives.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "CP6 commissioned in Q1 FY26; CP7 inaugurated around early November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 182,
+     "target": "Revenue potential of 'close to about Rs. 300 plus Cr' from CP6 and CP7 at a 1.6x-1.7x asset turn",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management's stated revenue potential of over ₹300 crore from the two blocks is about 15% of trailing sales of ₹2,046 crore. The unit is already FDA-approved, so filling it depends only on demand.",
+    "earnings_effect": "Higher utilisation brings operating leverage because employee and other costs are largely fixed; depreciation on the new blocks is already in the numbers.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Based on our asset turnover which is roughly about 1.6x - 1.7x, we feel the revenue potential will be similar from here, close to about Rs. 300 plus Cr is what we can look at generating from CP 6, CP 7."
+     },
+     {
+      "doc": "T2",
+      "quote": "This quarter being a slightly softer quarter, our Unit 2 utilization was about 50% for Unit 2 across the expanded capacity on custom synthesis side."
+     }
+    ],
+    "watch": "H1 FY27 revenue was down 7.2% on a year earlier, so the added capacity is not yet being absorbed."
+   },
+   {
+    "name": "Generic semaglutide (GLP-1) API for Indian formulators",
+    "kind": "product",
+    "what": "Anthem has developed semaglutide API with its own fermentation fragment and synthesis, which it says makes it the most backward-integrated Indian maker and cost-competitive with China. It has run validation batches and sampled almost all large Indian players and some overseas customers. As of July 2026 it had not started supplying because it was awaiting approval from the Indian regulator, CDSCO; the November 2026 call gave no update on the approval.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Process validation under way since about November 2025; CDSCO approval pending as of July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "CDSCO approval expected 'in a quarter or two' (said July 2026); management does not think it will be 20%-30% of turnover but expects 'a major contributor'",
+     "market": null
+    },
+    "numbers_note": "The 16 KL peptide facility it would use cost roughly ₹200 crore including shared utilities, but that is part of Unit 3 and not specific to semaglutide.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or volume figure is given. The only sizing is management's remark that it will be a significant part of turnover but not 20%-30%.",
+    "earnings_effect": "Management says it can earn its historical EBITDA margin on GLP-1 because it is integrated from fermentation to finished API, even at API prices of US$100 per gram or lower.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We certainly have not started supplying. That's something that is still in the works. We are awaiting approval from CDSCO."
+     },
+     {
+      "doc": "T4",
+      "quote": "Will it be 20%-30%? I do not think so. But it still will be a major contributor to our topline as well as the bottom-line."
+     },
+     {
+      "doc": "T4",
+      "quote": "If you take the whole manufacture of, say, GLP-1, right from fermentation to the finished product, we will be able to get the EBITDA that we have been historically been used to."
+     }
+    ],
+    "watch": "There are no sales yet, the regulatory approval was still pending at the last update, and most Indian launches already use Chinese API, so Anthem must displace incumbents on price."
+   },
+   {
+    "name": "Microbial biosimilar drug substance for a US customer",
+    "kind": "product",
+    "what": "Anthem has repurposed an idle plant, without significant new investment, to make an already-marketed microbial biosimilar for a US company that wants to shift production out of the US to Anthem. Batches for the site filing were under way in May 2026. A second, more advanced biosimilar project (mammalian-cell based) is also in development and would need new capacity at Unit 3.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Development disclosed in November 2025; site-transfer batches and refiling under way in May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expected to 'hit our P&L next year' (FY28) after about a year for approval of the new site; the second biosimilar expected in the market within two years (said February 2026)",
+     "market": null
+    },
+    "numbers_note": "Capacity is two trains of 200 litres of fermentation each. In February 2026 management listed this under Specialty Ingredients; in May 2026 it said the revenue will be classified under CRDMO.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or contract value. Management says only that the customer already has a 'fairly decent business' in the US and that the product is 'massive'.",
+    "earnings_effect": "Not stated; the plant was retooled without significant investment.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We are working on the development of a biosimilar product for a particular US customer, which is an approved biosimilar drug."
+     },
+     {
+      "doc": "T3",
+      "quote": "Typically, the lead times in approval of another site tends to be one year or so. I think, which will hit our P&L next year."
+     },
+     {
+      "doc": "T4",
+      "quote": "We have two trains, one is each of 200 liter fermentation, and that can produce a lot of product."
+     }
+    ],
+    "watch": "Revenue depends on the regulator approving Anthem as a new manufacturing site, and the size of the business is undisclosed."
+   },
+   {
+    "name": "Direct big pharma customers and lateral (second-source) supply",
+    "kind": "customer_class",
+    "what": "Anthem historically reached big pharma only when its biotech customers were acquired. In FY26 two big pharma companies came directly, and one more was added in Q1 FY27 with a multi-part engagement (R&D, new projects and existing products it wants to dual-source). Anthem now works with eight to nine big pharma companies and is supplying samples and being qualified as a second supplier on already-commercial products.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Two direct big pharma relationships in FY26; a third added in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expects the newest big pharma customer 'to yield significant numbers going forward'; these relationships mature over 3 or 4 years",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or contract value is given. Management says some numbers have 'already kicked in, but it's just the beginning', and that there has been no mass switch to Anthem on lateral contracts so far.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "In terms of adding customers, we have one new Big Pharma customer which has been added. We expect that to yield significant numbers going forward."
+     },
+     {
+      "doc": "T2",
+      "quote": "It's the agreement hasn't yet been signed, but it's in the works."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, I think we have mentioned in the last few conference calls that two of the big pharma customers came in directly, not through the acquisition route."
+     }
+    ],
+    "watch": "As of July 2026 the agreement with the newest big pharma customer was unsigned, and management admits second-supplier entry is a slow process."
+   },
+   {
+    "name": "New modalities: innovator peptides, oligonucleotides, ADCs and RNAi",
+    "kind": "technology",
+    "what": "Anthem has worked on these since 2014-15 and has now moved from lab scale to commercial-scale capacity for peptides, oligonucleotides and high-potent ADC payloads. It has some commercial RNAi molecules, a couple of ADC molecules in late phase, and eight to ten non-GLP innovator peptide programmes at early stage. Unit 4 will add larger oligonucleotide capacity.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Lab-scale work since 2014-15; commercial-scale capacity set up with Unit 3 in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management said at least 30%-35% of the planned capex will go to biology and the rest to chemistry, but gave no split by modality.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Asked what share of FY31 revenue new technologies could provide, management said it had not done the calculation and could not predict it. It added that these molecules take six to eight years to reach Phase 3.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have set up capacities in the so-called new tech on peptides or on the oligonucleotides or on the high potent as well on the ADC side."
+     },
+     {
+      "doc": "T1",
+      "quote": "We cannot be making a prediction on what percentage of our revenues comes from this new-age technology."
+     }
+    ],
+    "watch": "Most programmes are early stage and subject to clinical-trial failure, so commercial revenue from them is years away and unsized."
+   },
+   {
+    "name": "Biologics manufacturing scale-up and drug product (fill-finish)",
+    "kind": "business_line",
+    "what": "Anthem has so far made only drug substance. Management now says it will ramp up biologics manufacturing and add a biologics fill-finish (drug product) facility, with investments 'lined up'. It is the development partner on four to five large-molecule projects and was negotiating with vendors for mammalian-cell fermentation equipment at Unit 3 in February 2026.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Drug product capability described as being added in the November 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capex, capacity, revenue or timeline for the fill-finish facility or the biologics scale-up.",
+    "earnings_effect": "Not stated. Management notes that large-molecule capacity needs large upfront investment and that Korean and Chinese players are ahead on capacity.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "One is that we will definitely ramp up our biologics manufacturing capability and also the drug product capability, which we are now adding."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, we have confined ourselves to drug substance till now, but if you are going to do more and more biologics, it is prudent to have your biologics fill-finish, which is a drug product facility."
+     }
+    ],
+    "watch": "This is stated intent with no disclosed budget or date, in a field where management concedes larger overseas rivals have far more capacity."
+   },
+   {
+    "name": "Specialty Ingredients: probiotics import substitution and a dedicated plant",
+    "kind": "capacity",
+    "what": "Specialty Ingredients has been flat to down (H1 FY27 ₹162 crore, down 5.6%) partly because it shares plants with CRDMO and loses capacity when CRDMO is busy. Anthem has tied up with a large Indian customer to supply probiotics that are currently imported, and is building a dedicated food and nutra plant in Unit 4 so the segment has its own capacity.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Probiotics tie-up disclosed February 2026; dedicated plant is part of Unit 4, due about March 2028",
+    "numbers": {
+     "revenue_cr": 162,
+     "revenue_period": "H1 FY27 (whole Specialty Ingredients segment)",
+     "share_of_sales_pct": 16,
+     "growth_pct": -5.6,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management would like Specialty Ingredients to be 'over 20% of our sales at least'",
+     "market": null
+    },
+    "numbers_note": "The revenue, share and growth figures are for the whole existing segment, not for the new probiotics supply or the new plant, for which no figures are given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Nothing is given to size the probiotics tie-up or the dedicated plant. The only marker is management's wish to take the whole segment from 16% of sales to at least 20%.",
+    "earnings_effect": "Management says segment margins are 'very much in line' with the company overall and does not disclose a split.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "we have tied up with a fairly large Indian customer where we are looking at, from an import substitution point of view, we'd be supplying that probiotics to them going forward"
+     },
+     {
+      "doc": "T3",
+      "quote": "Now, we are also adding in Unit 4 a dedicated facility, this is something, which has been lacking."
+     },
+     {
+      "doc": "T1",
+      "quote": "See, again, we'd like to have our business Specialty Ingredients over 20% of our sales at least."
+     }
+    ],
+    "watch": "The segment shrank in H1 FY27 and its share fell to 14.3% in Q2 FY27, so the 20% aim is moving away, not closer."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-07-22",
+    "what": "A new big pharma customer added in Q1 FY27 for a multi-part engagement covering R&D, new projects and existing products it wants to dual-source; the agreement was not yet signed at that date.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "In terms of adding customers, we have one new Big Pharma customer which has been added."
+   },
+   {
+    "date": "2026-05-20",
+    "what": "Two big pharma customers won directly during FY26, not through acquisition of a biotech client; one has begun sending enquiries for registered starting materials and advanced intermediates.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "However, last year we've had two direct contacts and two direct relationships, which are now, I'm glad to say, growing healthily."
+   },
+   {
+    "date": "2026-07-22",
+    "what": "An additional purchase order from an existing customer for extra material in FY27.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "However, some of the existing customers, like very recently one of our customers came back and said, can you supply us extra material this year?"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "22 July 2026 (after Q1 FY27); stated only as about 60% of the full-year requirement, with no rupee value",
+   "doc": "T2",
+   "quote": "We have very high degree of visibility because 60% of what we need to do, we already have order book."
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-05",
+    "kind": "partnership",
+    "with": "A fairly large Indian customer (not named)",
+    "what": "A tie-up to supply probiotic strains that are currently imported, for India and rest-of-world markets.",
+    "opens": "An import-substitution route for growing the Specialty Ingredients segment.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "we have tied up with a fairly large Indian customer where we are looking at, from an import substitution point of view, we'd be supplying that probiotics to them going forward"
+   },
+   {
+    "date": "2026-02-05",
+    "kind": "partnership",
+    "with": "A US customer with an approved biosimilar (not named)",
+    "what": "Development work to shift manufacture of an already-marketed microbial biosimilar from the US to Anthem's repurposed plant in India.",
+    "opens": "Anthem's first commercial biosimilar drug-substance supply, expected to reach the P&L in FY28 after site approval.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We are working on the development of a biosimilar product for a particular US customer, which is an approved biosimilar drug."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Customers deferring deliveries and rebalancing stock made revenue lumpy: Q1 FY27 revenue fell 22.6% and H1 FY27 was down 7.2%, after destocking had already cut FY26 growth to about 15%.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Our Q1 FY27 results reflect timing shifts in deliveries to key customers."
+   },
+   {
+    "condition": "Biotech funding is recovering and bringing more requests for proposals, though management calls the revival mixed because of geopolitical uncertainty.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "certainly we are seeing a better inflow of queries, but this revival in biotech funding has been a mixed bag"
+   },
+   {
+    "condition": "Big pharma is buying emerging biotechs with approved or late-stage assets, including owners of Anthem's newly commercial molecules, which brings bigger launch plans and gives Anthem a way into new big pharma accounts.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "There have also been acquisitions around that. So, they have been bought by big pharma who have paid significant, serious sums of money to buy these assets."
+   },
+   {
+    "condition": "Raw-material supply disruption linked to the war put pressure on the India-focused Specialty Ingredients business.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "there's been a lot of turmoil in raw materials because of the war and everything as this business is more focused on in the domestic market"
+   },
+   {
+    "condition": "Artificial intelligence in drug discovery is expected to produce more drug candidates, which management believes means more development and manufacturing work for it, though it calls the effect a great unknown.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "We expect that there will be more molecules that will come out of the AI pipeline, but at the same time, which will mean there will be more work for us"
+   }
+  ],
+  "summary": "The most concrete new thing at Anthem is five customer molecules that turned commercial in about 18 months, taking the commercial count from 10 to 15. Four of them already gave 8-9% of FY26 revenue from launch quantities, Anthem is the sole supplier for now, and they could reach 10-25% of sales in three years if the innovators' launches succeed. The second is capacity: the Unit 2 expansion (potential over ₹300 crore) and Unit 3 (long-term potential about ₹650 crore) are in place but only partly used, and the ₹1,200 crore Unit 4 will roughly double custom synthesis capacity from about March 2028. Further out and unsized are generic semaglutide API (not yet selling, awaiting CDSCO approval), a microbial biosimilar for a US customer (expected in FY28), direct big pharma accounts, new modalities and a planned move into biologics fill-finish. On earnings, backward integration that ended Chinese intermediate outsourcing has lifted gross margin, and Q2 FY27 EBITDA margin including other income reached 50.6%, but management commits only to sustaining FY26's roughly 43%. What is unproven is growth itself: H1 FY27 revenue was down 7.2% and trailing four-quarter sales (₹2,046 crore) are slightly below the prior four (₹2,071 crore). The second half must deliver the promised catch-up toward double-digit growth, and none of the newer products beyond the commercial molecules has a disclosed revenue figure.",
+  "nothing_new_because": null
+ }
+}

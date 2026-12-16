@@ -1,0 +1,893 @@
+{
+ "symbol": "EMUDHRA",
+ "stamp": "b3a53e0a98554847a93d2435b9149c42",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:19:07",
+ "usage": {
+  "input": 103396,
+  "output": 17997,
+  "seconds": 162
+ },
+ "cost_usd": 1.547048,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 779.0,
+   "sales_prev_ttm_cr": 606.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 207.0,
+   "sales_growth_latest_quarter": 0.19653179190751446,
+   "opm_pct": 24.0,
+   "industry": "IT Enabled Services",
+   "broad_industry": "IT - Services",
+   "market_value_rank": 806
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853703",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106723402",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106618941",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526072",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106523157",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-02",
+    "title": "Investor presentation",
+    "doc_id": "106876546",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106846307",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Updates — 'Financial Results for the period ended September 30, 2025'.",
+    "doc_id": "106456786",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Updates — 'Change in contact details of Registrar and Share Transfer Agent ( RTA ) of the company'.'.",
+    "doc_id": "106485853",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Board meeting held on February 02, 2026.",
+    "doc_id": "106516293",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — eMudhra Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106516304",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106516395",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106516506",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"Press Release on the unaudited financial results of the company for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106516518",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106520035",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled eMudhra enables Foreign Portfolio Investors to securely obtain Digital Signature Certificates, accelerating on-boarding and access to India s capital markets.\".",
+    "doc_id": "106526513",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — a press release dated February 12, 2026, titled \"eMudhra and LankaPay Partner to Enable National Digital Signatures and Accelerate Sri Lanka's Paperless Transformation.\".",
+    "doc_id": "106532199",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Press Release — a press release dated February 16, 2026, titled \"eMudhra achieves MOSIP certification, Powering Population- Scale Digital Infrastructure in Africa.\"",
+    "doc_id": "106537012",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Press Release — a press release dated February 20, 2026, titled \"eMudhra Expands into Central Asia with Almaty Office to Support Digital Identity and Trust Infrastructure.\"",
+    "doc_id": "106541428",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Press Release — a press release dated February 23, 2026, titled \"Quantum Risk Moves to the Boardroom as eMudhra Advises Global Enterprises on Post-Quantum Cryptography Strategy\".",
+    "doc_id": "106542455",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106545413",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Press Release — a press release dated February 26, 2026, titled \"eMudhra Introduces Trust Infrastructure for AI Economy .",
+    "doc_id": "106546024",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Press Release — a press release dated March 05, 2026, titled \"eMudhra Calls for Strong Authentication as NIS2 and DORA Expand Enterprise Cybersecurity Obligations.\".",
+    "doc_id": "106550555",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Press Release — a press release dated March 11, 2026, titled \"eMudhra Highlights Emerging Behavioral Trust Risks in Autonomous AI Systems.\".",
+    "doc_id": "106554974",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Press Release — a press release dated March 18, 2026, titled \"Is Post- Quantum Cryptography the Next Y2K Moment for Global Digital Infrastructure ?\".",
+    "doc_id": "106560366",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Press Release — a press release dated March 25, 2026, titled \"eMudhra Calls for Trust Infrastructure to Secure Digital Public Infrastructure at National Scale\".",
+    "doc_id": "106568586",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Press Release — a press release dated April 17, 2026, titled \"eMudhra Launches emSigner for SMEs to Accelerate Digital Workflows Across India: New offering enables Chartered Accountants and Company Secretaries to drive SME digitalization with integrated eSignatures and workflow automation.\"",
+    "doc_id": "106592875",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Press Release (Revised) — a revised press release dated April 17, 2026, titled \"eMudhra Launches emSigner for SMEs to Accelerate Digital Workflows Across India.\".",
+    "doc_id": "106593056",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 06, 2026.",
+    "doc_id": "106611788",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — eMudhra Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106611791",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Updates — ''Board of directors has decided that the 18Th Annual General Meeting (AGM) Of The Company Will Be Held On Thursday, June 25, 2026\".",
+    "doc_id": "106611828",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Updates — Re-appointment of Mrs. Chandra Lakshminarayan Iyer (DIN:08111743) as an Independent Director for a second term of five years, i.e., from August 13, 2026 to August 12, 2031 subject to the approval of shareholders in the ensuing AGM andRe-appointment of Mr. Chandrasekar Padmanabhan (DIN:00503673) as an IndependentDirector for a second term of five years, i.e., from November 03, 2026 to November 02, ",
+    "doc_id": "106611833",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Updates — ''Re-Appointment of Internal Auditor\" of the Company at the meeting of the Board of Directors held on May 06, 2026",
+    "doc_id": "106611835",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Press Release — a press release dated May 06, 2026, titled \"Press Release on the audited financial results of the company for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106611837",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — Business Responsibility and Sustainability Report for the FY 2025-26",
+    "doc_id": "106640358",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — ESG Rating assigned by CRISIL Ratings",
+    "doc_id": "106680183",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — SES ESG Rating",
+    "doc_id": "106688047",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — eMudhra Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106715737",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Press Release on the un-audited financial results of the company for the quarter ended June 30, 2026\".",
+    "doc_id": "106715815",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — Closure of complaint by the Economic Offence Wing, Navi Mumbai Police Commissionerate in relation to allegations made by 3i Infotech Limited",
+    "doc_id": "106748370",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-13",
+    "title": "Press Release — a press release dated September 13, 2026, titled \" GLEIF Welcomes eMudhra as a Validation Agent, Expanding LEI Access Through its Digital Trust Ecosystem \".",
+    "doc_id": "106779887",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Press Release — a press release dated October 21, 2026, titled \"eMudhra Statement on distrust of select Global TLS Intermediate and one Root CA\".",
+    "doc_id": "106823051",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"eMudhra to Exit global SSL/TLS Certificate Business; Will Sharpen Focus on Core Enterprise Solutions and trust services other than SSL/TLS\".",
+    "doc_id": "106824975",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — Revision in SES ESG Rating",
+    "doc_id": "106833182",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106835866",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — eMudhra Limited has submitted to the Exchange, the unaudited financial results for the period ended September 30, 2026.",
+    "doc_id": "106845578",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press release on the unaudited financial results of the company for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106845608",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "eMudhra sells digital-trust and cybersecurity software and services: digital signature certificates and eSign in India (Trust Services, 16% of Q2 FY27 revenue), its own five enterprise platforms emCA, CertiNext, SecurePass, emSigner and PrivaTrust (Enterprise Solutions, 66%, up 36% year on year), and IT consulting mainly in the US (Services, 18%, flat). Customers are banks, governments and defence agencies, and large enterprises; international markets are 66% of revenue. For FY27 management now guides to about ₹800 crore revenue and about ₹125 crore profit after tax, cut from ₹825 crore and ₹137 crore after an October 2026 certificate security incident.",
+  "new": [
+   {
+    "name": "Cryptas / PrimeSign (Europe) acquisition and cross-sell of eMudhra products",
+    "kind": "acquisition",
+    "what": "eMudhra bought Cryptas, an Austrian trust-services and PKI company with a German-speaking customer base and the eIDAS-qualified PrimeSign signing service. It is replacing the third-party (competitor) software Cryptas used to resell with eMudhra's own CertiNext, emCA and emSigner; the first such sales were to a German data-centre operator and an Austrian city, and three more large European clients were added in Q2 FY27. It gives eMudhra a European base of about 12% of revenue.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Acquired during FY26; first cross-sales of eMudhra products through Cryptas reported in Q1 FY27 (July 2026 call).",
+    "numbers": {
+     "revenue_cr": 85,
+     "revenue_period": "FY26 (period since acquisition); Q1 FY27 ₹20 crore, Q2 FY27 about ₹30 crore",
+     "share_of_sales_pct": 12,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "This year we are estimating almost over a million dollar of profit from the Cryptas.",
+     "market": null
+    },
+    "numbers_note": "The 12% is Europe's share of FY26 revenue as stated in the investor day deck; ₹85 crore against FY26 income of ₹713 crore gives the same figure. The deck shows ₹74.5 crore of FY26 acquisition spend for 'Cryptas and others' combined.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Cryptas did ₹85 crore in FY26 and management calls it roughly a ₹100 crore business, against ₹779 crore of trailing sales, which is about 11-13% already. Growth beyond that depends on cross-selling eMudhra software to Cryptas customers.",
+    "earnings_effect": "Roughly break-even in FY26 (₹1-2 crore profit). Management expects a little over US$1 million of EBITDA this year, with margins improving as eMudhra's own software replaces purchased third-party software.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Last year, Cryptas revenue was 85 crores for the whole year."
+     },
+     {
+      "doc": "T1",
+      "quote": "This quarter, it was around INR 30 crores."
+     },
+     {
+      "doc": "P1",
+      "quote": "Cryptas posted the best quarter in its history in Q2 FY27 with a strong pipeline looking forward."
+     }
+    ],
+    "watch": "Profit is still thin, European sales cycles are long, and the margin gain depends on customers accepting eMudhra's software in place of the incumbent American product."
+   },
+   {
+    "name": "US product business (CertiNext certificate lifecycle management and private PKI)",
+    "kind": "geography",
+    "what": "eMudhra's own-product sales in the US grew from about US$7 million to over US$9.5 million in FY26, helped by a local data centre, a separate CertiNext brand and a win with the InCommon federation of about 700 universities. After the October 2026 incident the company is leaving public TLS certificates, walked away from two or three TLS-linked US deals worth about US$0.6-0.7 million, and now leads with private PKI for enterprises and connected devices. The university federation has chosen to stay on CertiNext, with certificates sourced from another provider.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "US data centre went live in FY26; the university federation win was reported in the May 2026 call.",
+    "numbers": {
+     "revenue_cr": 81,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": 30,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "I feel next year also, we can see 25%-30% growth definitely in the US product segment, if not more.",
+     "market": null
+    },
+    "numbers_note": "US$9.5 million converted at ₹85 per US$ (the documents give no rate). Growth was stated as 'almost 30%-35%'. The 25%-30% target was given in May 2026, before the incident. In November the chairman put the US solution business at about US$9 million.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About ₹81 crore in FY26 is roughly 11% of FY26 income of ₹713 crore. If it grows at the 25%-30% management targeted while the company grows about 18%, it stays in the low-to-mid teens of sales three years out.",
+    "earnings_effect": "Management says own-product business carries 70-75% gross margin against about 18-20% for services, so growth here lifts margins. Senior US sales hires at US$200,000-300,000 each weigh on costs until volume builds.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "From there, it has come to more than 9.5 million kind of level."
+     },
+     {
+      "doc": "T1",
+      "quote": "We had to walk away from a couple of deals that were directly tied to TLS"
+     },
+     {
+      "doc": "T1",
+      "quote": "In the US TLS business, our total TLS business was around INR 8 crore."
+     }
+    ],
+    "watch": "Management itself says the reputational damage from the browser distrust is concentrated in the US and, to a lesser extent, the Middle East, so the pre-incident growth target is unproven."
+   },
+   {
+    "name": "PrivaTrust data privacy and consent platform (India DPDP Act)",
+    "kind": "product",
+    "what": "PrivaTrust is a fifth platform covering consent management, discovery and classification of personal data, data protection, retention, vendor governance and data-subject requests, built for compliance with India's DPDP Act. Consent management was launched commercially in Q1 FY27 and the first deal, with an NBFC, was won in Q2 FY27. The rest of the stack is being completed with part of this year's remaining capex.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Commercial launch of the consent management modules in Q1 FY27 (April-June 2026); first deal in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The idea is next year, how do we capture, let's say, 40 to 50 clients with the kind of value that we had, you know, ascribed earlier?",
+     "market": "Data privacy ~$2.8B (platforms only, 2030, per the investor day deck)"
+    },
+    "numbers_note": "Deal sizes were stated as ₹40-50 lakh for mid-sized entities and ₹1-2 crore for larger ones. The ₹23 crore of incremental FY27 capex is mainly, but not only, for this stack, so no capex figure is attributed to it.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management's first-year aim of 40-50 clients at ₹0.4-1 crore each implies roughly ₹16-50 crore, which is about 2-6% of the ₹800 crore FY27 revenue guidance. Rollout beyond that is described as phased over two to three years.",
+    "earnings_effect": "Not stated specifically; it is an own-IP product, a category management says earns higher gross margins than services or trust services, and it is still in the investment phase.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We already won a deal in the last quarter itself for DPDP. This is for a NBFC."
+     },
+     {
+      "doc": "T1",
+      "quote": "These are typically in the range of INR 40-50 lakhs to INR 1 crore, INR 2 crore for larger entities"
+     },
+     {
+      "doc": "T1",
+      "quote": "The INR 23 crore incremental CapEx is mainly on completing the data privacy stack."
+     }
+    ],
+    "watch": "Only one deal is won so far, management says the consent layer is already commoditised with many players, and the 40-50 client aim is a target rather than an order book."
+   },
+   {
+    "name": "Post-quantum cryptography (PQC) migration offerings",
+    "kind": "technology",
+    "what": "emCA and CertiNext now issue hybrid post-quantum certificates and include a cryptographic bill of materials (CBOM) to inventory where cryptography is used. Several proofs of concept are running with large banks, defence and government agencies, and one has turned into an order. Management expects buying to start from next year as 2029-2030 migration deadlines approach.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "CBOM analysis added to CertiNext in Q1 FY27; proofs of concept reported since the February 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Device identity & PQC ~$11B (platforms only, 2030, per the investor day deck)"
+    },
+    "numbers_note": "No revenue, order value or target is given for post-quantum work on its own; it is sold through the existing CertiNext and emCA platforms.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give one order, several proofs of concept and a market size, but no revenue, order value or target specific to post-quantum work.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Quite a few POCs are ongoing. Some of those will materialize."
+     },
+     {
+      "doc": "T1",
+      "quote": "PQC adoption and migration. Basically, 2029."
+     }
+    ],
+    "watch": "Deadlines are years away and conversions so far amount to a single order, so timing and size of spending are unproven."
+   },
+   {
+    "name": "Identity and governance for AI agents (Agentic AI Security Platform)",
+    "kind": "product",
+    "what": "In February 2026 eMudhra announced a platform that gives AI agents cryptographic identities, policy-based authorisation and audit trails, built on CertiNext and SecurePass. It has been shown on a finance-agent test bed and is in early pilots and partner discussions in Europe. Management says a bolt-on acquisition of a small US company in this area is possible but nothing is under evaluation.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Platform launch announced 26 February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management said in July 2026 that it is hard to quantify the opportunity and that it may be able to do so in about a year once pilots start.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F015",
+      "quote": "announced the launch of its Agentic AI Security Platform"
+     },
+     {
+      "doc": "T2",
+      "quote": "But we are still in pretty early stage."
+     },
+     {
+      "doc": "P1",
+      "quote": "New in FY27: demonstrated on a finance-agent test bed"
+     }
+    ],
+    "watch": "There are no paying customers or revenue disclosed, and enterprise adoption of AI agents is itself described as early."
+   },
+   {
+    "name": "SecurePass identity and privileged access management",
+    "kind": "product",
+    "what": "SecurePass is eMudhra's identity, single sign-on and privileged access platform, which is older but is now winning large Indian bank, insurer and defence mandates driven by regulator requirements. It is being taken abroad for the first time, with a privileged-access win at a Philippine state bank and a first Kazakhstan order from a defence entity. It has not been taken to the US.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Early versions were built in 2014-20; overseas selling began in FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "User identity & access management ~$2.5B (platforms only, 2030, per the investor day deck)"
+    },
+    "numbers_note": "Management gives a typical deal size of ₹4-6 crore to start for a large bank or government entity, and says ₹10 crore-plus is possible per large bank, but gives no product revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only typical deal sizes (₹4-6 crore, up to ₹10 crore or more for a large bank) are stated; there is no revenue, order book or target for SecurePass on its own.",
+    "earnings_effect": "Not stated specifically; it is part of the own-product business that management says earns 70-75% gross margin.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The second is the deal values are much larger than even CertiNext."
+     },
+     {
+      "doc": "T3",
+      "quote": "The identity access management, we have not taken to the US"
+     }
+    ],
+    "watch": "Overseas sales are a handful of first wins, and the documents give no number showing how fast the product is actually growing."
+   },
+   {
+    "name": "New markets: Nigeria national PKI and Central Asia (Kazakhstan, Uzbekistan)",
+    "kind": "geography",
+    "what": "In Q2 FY27 eMudhra won the national PKI for Nigeria's certifying-authority regulator, its entry into that country, and its first Central Asian order, SecurePass for a defence entity in Kazakhstan. It opened an Almaty office in February 2026. The stated approach is to become a country's root of trust and then sell signing, certificate management and identity to the banks and ministries that rely on it.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Almaty office opened February 2026; both first wins in Q2 FY27 (July-September 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "DPI: PKI & paperless signing ~$1.9B (platforms only, 2030, per the investor day deck)"
+    },
+    "numbers_note": "No order values are disclosed. The Middle East and Africa region as a whole was 11% of FY26 revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no value for either win and no target for these countries.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In Africa, we won the national PKI for Nigeria's certifying authority regulator; our entry into that market."
+     },
+     {
+      "doc": "P2",
+      "quote": "Market opening in CIS countries through the first deal in Kazakhstan"
+     }
+    ],
+    "watch": "These are single first orders of undisclosed size, and follow-on sales to banks and ministries are a plan, not yet a record."
+   },
+   {
+    "name": "UAE qualified trust services (local eSign-type service)",
+    "kind": "business_line",
+    "what": "eMudhra has built a data centre and disaster-recovery site in the UAE, at about ₹15 crore, to run an in-country signing service similar to India's Aadhaar eSign, sold to banks and other enterprises alongside emSigner. The licence was expected around September-October 2026 but was still awaited in November and December 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Data centre build reported in February 2026 after the UAE required trust services to run from local infrastructure.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 15,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, pipeline value or target is given for the UAE service.",
+    "earnings_effect": "Not stated; the data centre cost has been incurred ahead of any revenue.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "UAE Trust Services pipeline continues to build as we await the licence"
+     },
+     {
+      "doc": "T5",
+      "quote": "That is around INR 15 crores."
+     }
+    ],
+    "watch": "The licence has slipped past the timing management gave in July 2026, and bank onboarding is described as a gradual process."
+   },
+   {
+    "name": "Legal Entity Identifier (LEI) issuance as an add-on to the certificate channel",
+    "kind": "product",
+    "what": "In September 2026 eMudhra became a Validation Agent of Legal Entity Identifier India Limited, so it can sell LEI applications and renewals to the small businesses that already buy its digital signature certificates. Management says the service is launched but was not seriously marketed because attention went to the incident. Demat of unlisted shares is planned as a second add-on.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Appointment announced 10-13 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The investor day deck shows '~3.5 lakh LEIs issued every year' without giving a price or eMudhra's share.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No price, volume target or revenue is stated for LEI.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F034",
+      "quote": "eMudhra will work as a Validation Agent of LEIL, a GLEIF-accredited LEI Issuer"
+     },
+     {
+      "doc": "T1",
+      "quote": "LEI, we launched, but we did not, you know, seriously start"
+     }
+    ],
+    "watch": "Marketing has barely begun and nothing in the documents sizes the revenue."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "TLS certificate processing and CertiNext for the InCommon US university federation of about 700 universities; after the October 2026 incident the federation stays on CertiNext with certificates sourced from another provider",
+    "customer": "InCommon (US university federation)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "we have got a good order from a university consortium called InCommon and they have almost 700 universities enrolled."
+   },
+   {
+    "date": null,
+    "what": "National PKI, the company's entry into Nigeria (Q2 FY27)",
+    "customer": "Nigeria's certifying authority regulator",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "In Africa, we won the national PKI for Nigeria's certifying authority regulator; our entry into that market."
+   },
+   {
+    "date": null,
+    "what": "SecurePass, the first order in Kazakhstan and Central Asia (Q2 FY27)",
+    "customer": "A defence entity in Kazakhstan",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P2",
+    "quote": "Market opening in CIS countries through the first deal in Kazakhstan"
+   },
+   {
+    "date": null,
+    "what": "First sale of eMudhra's CertiNext through Cryptas, and first emSigner deployment with PrimeSign (Q1 FY27)",
+    "customer": "A large German data centre operator; an Austrian city municipality",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "Through Cryptas, we achieved our first sale of eMudhra's CertiNext certificate lifecycle management platform to a large German data center customer, while also securing the first mSigner deployment integrated with PrimeSign Trust Services for an Austrian city municipality."
+   },
+   {
+    "date": null,
+    "what": "First data privacy (DPDP) deal for PrivaTrust (Q2 FY27)",
+    "customer": "An NBFC (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "We already won a deal in the last quarter itself for DPDP. This is for a NBFC."
+   },
+   {
+    "date": null,
+    "what": "Larger-than-usual defence deal in India for certificate lifecycle and identity and access management (Q3 FY26)",
+    "customer": "Indian defence agencies",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "And in Q3, we had a deal from defense which was slightly larger."
+   },
+   {
+    "date": null,
+    "what": "First eSignature workflow rollout at a bank in Oman (Q3 FY26)",
+    "customer": "A large bank in Oman",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "First, eSignature workflow rollout for a large bank in Oman."
+   }
+  ],
+  "order_book": {
+   "value_cr": 238,
+   "as_of": "FY26 year-end (31 March 2026); Enterprise Solutions product business only",
+   "doc": "T3",
+   "quote": "Got it. And with the 238 crores order book that we have called out, wanted to get a sense on"
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Cryptas (with its subsidiary PrimeSign), Austria",
+    "what": "Acquisition of a European PKI and trust-services company, now being integrated and used to sell eMudhra's own platforms.",
+    "opens": "A customer base in Austria, Germany and Switzerland and an eIDAS-qualified signing service inside the EU.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "Cryptas contributed approximately INR 200 million of revenue during what is typically a seasonally weak quarter in Europe."
+   },
+   {
+    "date": "2026-02-02",
+    "kind": "acquisition",
+    "with": "AI Cyber Forge Inc (USA)",
+    "what": "Acquired for its secrets-management engine, which has been built into emCA and CertiNext; the company was merged into eMudhra Inc on 2 February 2026.",
+    "opens": "Secrets management inside the certificate lifecycle and identity products.",
+    "value_cr": 29.5,
+    "doc": "T5",
+    "quote": "So, that secret engine is also combined with"
+   },
+   {
+    "date": "2026-02-12",
+    "kind": "partnership",
+    "with": "LankaPay (Sri Lanka)",
+    "what": "Partnership to enable legally trusted digital signatures across Sri Lanka's financial and public sectors.",
+    "opens": "A national digital signature role in Sri Lanka.",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "eMudhra and LankaPay Partner to Enable National Digital Signatures"
+   },
+   {
+    "date": "2026-09-13",
+    "kind": "licence",
+    "with": "Legal Entity Identifier India Limited (LEIL) / GLEIF",
+    "what": "Appointment as a Validation Agent so LEI application and renewal can be folded into eMudhra's onboarding.",
+    "opens": "LEI issuance as an add-on sale to the digital signature customer base.",
+    "value_cr": null,
+    "doc": "F034",
+    "quote": "eMudhra will work as a Validation Agent of LEIL, a GLEIF-accredited LEI Issuer"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Fixed deadlines for migrating to post-quantum cryptography (2029-2030) and for machine and AI-agent identity are pushing banks and regulated firms to buy PKI and certificate management.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The market is moving in our direction. Customers now face fixed deadlines on post-quantum migration,"
+   },
+   {
+    "condition": "India's DPDP Act requires every organisation handling personal data to put privacy and consent systems in place.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Immediately, the focus is India because there's a DPDP Act, and people have to comply."
+   },
+   {
+    "condition": "AI models that find vulnerabilities are widening the attack surface and raising enterprise cybersecurity budgets.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "that they will ramp up their cybersecurity spends by 50%."
+   },
+   {
+    "condition": "Browser programmes distrusted one of eMudhra's public TLS roots after weak keys were found in October 2026. The company has exited public TLS (about 1% of revenue) and cut FY27 guidance by ₹20-25 crore of income and ₹10-12 crore of profit.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As a precaution, the browser programs have distrusted the related route."
+   },
+   {
+    "condition": "A new security standard for digital signature tokens cut token sales in the first half of FY27, and Indian digital signature volumes are growing slowly; Trust Services revenue fell 6% year on year in Q2 FY27.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So that's where the token revenue got affected."
+   }
+  ],
+  "summary": "The largest new thing already in the numbers is the Cryptas acquisition in Europe, at ₹85 crore of FY26 revenue (about 12% of sales) and roughly break-even; it is now starting to sell eMudhra's own software, which is what would lift its profit. The US product business, at about US$9.5 million, is the other sizeable growth area, but it took the direct hit from the October 2026 certificate incident. That incident led eMudhra to exit public TLS and to cut FY27 guidance to about ₹800 crore revenue and ₹125 crore profit. The genuinely new products are PrivaTrust for data privacy (one deal won; a target of 40-50 clients implies roughly 2-6% of sales), post-quantum migration tools (one order, several proofs of concept) and identity for AI agents (pilots only). None of these three has disclosed revenue. First orders in Nigeria and Kazakhstan, a pending UAE trust-services licence and LEI issuance open new markets, but the documents give no values for them. On earnings, management says own-product revenue carries 70-75% gross margin against about 20% for services, holds EBITDA margin guidance at about 25% and aims to double profit in three years. What is unproven is how long the reputational damage lasts in the US and Middle East, whether Cryptas turns properly profitable, and whether the new products convert pilots into orders of meaningful size.",
+  "nothing_new_because": null
+ }
+}

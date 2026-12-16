@@ -1,0 +1,649 @@
+{
+ "symbol": "BHAGERIA",
+ "stamp": "e50e53af797efc642be79155e0352b34",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:31:05",
+ "usage": {
+  "input": 108054,
+  "output": 10492,
+  "seconds": 93
+ },
+ "cost_usd": 1.284112,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1255.0,
+   "sales_prev_ttm_cr": 714.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 456.0,
+   "sales_growth_latest_quarter": 1.2352941176470589,
+   "opm_pct": 19.0,
+   "industry": "Dyes And Pigments",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 1239
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106456790",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106482967",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106483886",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106486670",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106491764",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Board meeting held on February 02, 2026.",
+    "doc_id": "106516397",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106516470",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Bhageria Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106516521",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106519162",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106519171",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106545802",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106548868",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106548947",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106556009",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106561258",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106563852",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106572999",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106575404",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106576785",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Outcome of Board Meeting — Bhageria Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106607278",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106607293",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "General Updates — decleration of Dividend @ 2.50/- per share",
+    "doc_id": "106607297",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "General Updates — Newspaper Publication.",
+    "doc_id": "106607882",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106622432",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106624484",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106626195",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106639309",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106656722",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Updates — ''. Clarification on spurt in volume",
+    "doc_id": "106658293",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "General Updates — General Updates regarding intimation to shareholder for transfer to IEPF in Newspaper",
+    "doc_id": "106659635",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — General Updates regarding trading window closer",
+    "doc_id": "106666490",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — General Updates regarding intimation of book closure, AGM date & Record date",
+    "doc_id": "106685583",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — Intimation in Newspaper regarding 37th Annual General Meeting.",
+    "doc_id": "106685594",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — 'Notice of 37th Annual General Meeting along with Integrated Annual Report of the Company for the Financial Year 2025-26'.",
+    "doc_id": "106692092",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — Intimation for publication of post advertisement of 37th Annual General Meeting of the Company",
+    "doc_id": "106693275",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — Letter sent to Shareholders Pursuant to Regulation 36(1)(B)of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106693280",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — Intimation of Board Meeting",
+    "doc_id": "106699987",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Bhageria Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106707003",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106707757",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106717150",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "General Updates — General Updates regarding trading window closure from 1 October 2026 till 48 hours after declaration of Unaudited Financial result for Quarter ended 30 September, 2026 for all designated person and their immediate Relative.",
+    "doc_id": "106785368",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106787145",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106824450",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Bhageria Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106832963",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — General Updates regarding Newspaper Publication of Financial result for September 30, 2026",
+    "doc_id": "106836009",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106860881",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bhageria Industries makes dye intermediates (H-Acid, Gamma Acid and Vinyl Sulphone) for textile, leather, paper, food and pharmaceutical customers in India and abroad. It also sells solar power under long-term agreements and has a small pharmaceutical ingredients unit at Vapi. In the year to March 2026 chemicals brought in ₹829.56 crore of ₹873.96 crore consolidated revenue (about 95%), solar ₹27.13 crore (about 3%) and pharma ₹6.45 crore (under 1%). No earnings-call transcript or investor presentation was supplied, so this reading rests on the annual report and exchange filings.",
+  "new": [
+   {
+    "name": "Plasticizers product line at Tarapur",
+    "kind": "product",
+    "what": "The company began making plasticizers at its Tarapur plant in December 2025. It calls this a fourth specialty chemical alongside H-Acid, Gamma Acid and Vinyl Sulphone. The documents give no capacity, revenue, customers or target for it.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Production commenced in December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no figure of any kind for plasticizers.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The annual report states only that production has started; it gives no capacity, sales or guidance to size the line against sales of ₹1,255 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "We also opened an entirely new product line at Tarapur — plasticizers — adding a fourth specialty chemical to a portfolio that has historically centred on H-Acid, Gamma Acid and Vinyl Sulphone."
+     },
+     {
+      "doc": "R1",
+      "quote": "our entry into the plasticizers segment, with production commencing at our Tarapur facility in December 2025."
+     }
+    ],
+    "watch": "There is no disclosed volume, customer or margin, so the line could be anything from trivial to meaningful."
+   },
+   {
+    "name": "H-Acid capacity expansion from 400 to 500 tonnes a month",
+    "kind": "capacity",
+    "what": "The company is raising capacity for H-Acid, its largest-volume product, by a quarter at Tarapur. The chairman's letter speaks of the expansion as a decision taken, while the timeline page lists the plant as under development. It matters because the chemical plants ran at 95-97% utilisation through much of the year, so more sales need more capacity.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Listed under 2025 in the company's timeline as a plant under development",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "an incremental ₹50-75 crore to annual revenue once fully ramped",
+     "market": null
+    },
+    "numbers_note": "The ₹50-75 crore is management's expected incremental annual revenue once fully ramped, not a reported figure. The chairman's letter prints it as '₹5075 crore', which is a typographical run-together of the same range.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management's ₹50-75 crore of extra annual revenue is 4% to 6% of the last four quarters' sales of ₹1,255 crore. That is 6% to 9% of the ₹881 crore total income of the year to March 2026.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "lifted our H-Acid capacity from 400 to 500 metric tons per month, a move expected to contribute an incremental ₹50-75 crore to annual revenue once fully ramped."
+     },
+     {
+      "doc": "R1",
+      "quote": "H-Acid capacity from 400 to 500 MT/month at Tarapur."
+     }
+    ],
+    "watch": "The sulphonation section of this same H-Acid unit was shut by the pollution regulator in March 2026 after an oleum leak and restarted only on conditions."
+   },
+   {
+    "name": "32 MW solar build-out under Maharashtra's MSKVY 2.0 scheme",
+    "kind": "capacity",
+    "what": "The wholly owned subsidiary Rahuri Cleantech is building 32 MW of solar plants under a Maharashtra government scheme. Three 7 MW plants were commissioned in February, March and May 2026, making 21 MW so far. This roughly doubles a solar business whose main asset has been a 30 MW plant commissioned in 2017.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "First 7 MW commissioned on 25 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "21 MW commissioned out of an aggregate 32 MW",
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue, tariff or capital cost for these plants. The whole existing solar segment had turnover of ₹27.13 crore and EBIT of ₹11.39 crore (consolidated) in the year to March 2026.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "No revenue is stated for the new plants. As a rough yardstick, the existing solar business (a 30 MW plant plus rooftop units) earned ₹27.13 crore, about 2% of the ₹1,255 crore of sales, so a further 32 MW would be of that order at most.",
+    "earnings_effect": "Not stated for the new plants. The existing solar segment earned EBIT of ₹11.39 crore on ₹27.13 crore of turnover, a far higher margin than chemicals (₹69.26 crore on ₹829.56 crore), so the effect on profit could exceed the effect on sales.",
+    "evidence": [
+     {
+      "doc": "F027",
+      "quote": "The commissioning forms part of the aggregate 32 MW capacity under the Mukhyamantri Saur Krushi Vahini Yojana (MSKVY) 2.0."
+     },
+     {
+      "doc": "R1",
+      "quote": "followed by the commissioning of an additional 7 MW in May 2026, taking the total installed capacity to 21 MW."
+     }
+    ],
+    "watch": "The remaining 11 MW is not yet commissioned and the tariff, cost and funding of the scheme plants are not disclosed in these documents."
+   },
+   {
+    "name": "European GMP attestation for Dexamethasone at the Vapi pharma plant",
+    "kind": "product",
+    "what": "In November 2026 the company reported that the European medicines quality body (EDQM) attested that its Vapi facility meets EU manufacturing standards for the steroid Dexamethasone. The inspection took place in February 2026. Pharma has been a small, loss-making business since the 2021 acquisition, and this is the first regulatory step in the documents towards regulated-market sales.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Inspection 4-6 February 2026; attestation reported 14 November 2026",
+    "numbers": {
+     "revenue_cr": 6.45,
+     "revenue_period": "FY2025-26 (consolidated pharma segment)",
+     "share_of_sales_pct": 0.7,
+     "growth_pct": 15.8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The revenue is for the whole pharma segment, not Dexamethasone alone. Growth is computed from ₹6.45 crore against ₹5.57 crore the year before, and share from ₹873.96 crore consolidated revenue. Standalone pharma turnover fell to ₹4.20 crore from ₹8.12 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Pharma turnover was ₹6.45 crore, under 1% of sales, and the documents give no capacity, order or target for Dexamethasone or the wider vitamins and steroids plan.",
+    "earnings_effect": "The pharma segment is in an investment phase and loses money: consolidated EBIT was a loss of ₹7.54 crore in FY2025-26 against a loss of ₹7.97 crore the year before.",
+    "evidence": [
+     {
+      "doc": "F046",
+      "quote": "The inspection was conducted from February 4, 2026 to February 6, 2026, in connection with the manufacture of Dexamethasone under Certificate of Suitability (CEP) No. 2024-138."
+     },
+     {
+      "doc": "R1",
+      "quote": "The contribution of this segment to this year’s results remains modest and I would not wish to overstate where we are in that journey."
+     }
+    ],
+    "watch": "The attestation covers one product and no European customer or sale is disclosed; management itself says the timeline requires continued patience."
+   },
+   {
+    "name": "Bhageria Rare Earth Minerals Private Limited",
+    "kind": "business_line",
+    "what": "On 14 May 2026 the company incorporated a wholly owned subsidiary with rare earth minerals in its name. It has authorised capital of only ₹1 lakh and has not started business. The filing excerpt states no plan, investment or product for it.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Incorporated on 14 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Authorised share capital is ₹1,00,000 (₹0.001 crore); no other figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The subsidiary has no turnover and the documents state no project, capacity or investment to size it by.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F024",
+      "quote": "we hereby inform you that the Company has incorporated Wholly Owned Subsidiary Company by name of “Bhageria Rare Earth Minerals Private Limited” on May 14, 2026."
+     },
+     {
+      "doc": "F024",
+      "quote": "Turnover: Not Applicable since it is a newly incorporated company and is yet to commence its business operations."
+     }
+    ],
+    "watch": "This is a shell company with a name and nothing built or sold; it may never become a business."
+   },
+   {
+    "name": "Export sales to Southeast Asia and Europe",
+    "kind": "geography",
+    "what": "Foreign exchange earned more than tripled in the year to March 2026, to ₹303.72 crore from ₹91.10 crore. Management names demand from Southeast Asian and European customers as a driver of the 95-97% plant utilisation and of the 64% rise in chemical turnover to ₹829.56 crore. These are existing products sold into export markets at much larger scale, not a new business.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": 303.72,
+     "revenue_period": "FY2025-26 (foreign exchange earned)",
+     "share_of_sales_pct": 34.9,
+     "growth_pct": 233.4,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Converted from ₹30,371.92 lakh and ₹9,109.94 lakh. Foreign exchange earned is used as a stand-in for export sales; the share is computed against standalone revenue from operations of ₹871.43 crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Foreign exchange earned of ₹303.72 crore was already about 35% of the ₹871.43 crore revenue for the year to March 2026. No forward export target is stated.",
+    "earnings_effect": "Not stated for exports specifically. Company-wide, standalone EBITDA rose to ₹102.25 crore from ₹90.82 crore but the EBITDA margin fell to 11.61% from about 15%, so the added sales came at a lower margin.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "supported by plant utilisation that held at 95-97% through much of the year and sustained export demand from our customers in Southeast Asia and Europe."
+     }
+    ],
+    "watch": "The documents do not say whether the export demand is contracted or spot, and dye-intermediate demand and prices have swung sharply before (total income fell from ₹605 crore in FY2022 to ₹505 crore in FY2023)."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Strong export demand for dye intermediates from Southeast Asian and European buyers kept the chemical plants almost full.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Demand from Southeast Asian and European buyers kept our plants operating at 95-97% utilisation through much of FY 2025-26"
+   },
+   {
+    "condition": "Pollution-control enforcement: after an oleum leak on 2 March 2026 the state regulator shut the sulphonation section of the H-Acid unit at Tarapur, then allowed a conditional restart on 18 March 2026.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F013",
+    "quote": "issuing Voluntary Closure Direction of the Sulphonation section of H Acid Product manufacturing unit situated at Plot No. D-17, MIDC Tarapur Boisar Industrial Area Boisar, Palghar – 401506."
+   },
+   {
+    "condition": "Rising cost pressures, which the company cites while its EBITDA margin fell to 11.61% from about 15% despite much higher sales.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The company is actively enhancing processes, providing ongoing workforce training, and enhancing customer services to address rising cost pressures."
+   }
+  ],
+  "summary": "Little here is a genuinely new business: the growth has come from selling more of the existing dye intermediates, especially abroad, where foreign exchange earned rose to ₹303.72 crore from ₹91.10 crore in the year to March 2026. The documents do not explain the further jump in sales to ₹1,255 crore over the last four quarters, or the 19% operating margin in the latest quarter, because the quarterly results filings carry no commentary and no call transcript was supplied. The only sized new item is the H-Acid expansion, which management expects to add ₹50-75 crore a year, about 4% to 6% of current sales. Plasticizers (production from December 2025) and the rare-earth subsidiary (a shell incorporated in May 2026) have no numbers at all. The 32 MW solar build-out, 21 MW of it commissioned, is small against sales (the existing solar business is about ₹27 crore) but solar earns a much higher margin than chemicals. Pharma gained a European GMP attestation for Dexamethasone in November 2026 but remains under 1% of sales and lost ₹7.54 crore at the EBIT level. Still unproven are whether export demand lasts, whether margins hold (the FY2025-26 EBITDA margin fell to 11.61%), and whether the Tarapur H-Acid unit runs without further regulatory stoppage. A 2.25 MW captive solar plant for the Vapi factory is also being built, which would cut power cost but adds no sales.",
+  "nothing_new_because": null
+ }
+}

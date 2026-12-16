@@ -1,0 +1,818 @@
+{
+ "symbol": "ABCAPITAL",
+ "stamp": "3926ffccb5d3e4f13c78dcd56d1084f7",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:51:49",
+ "usage": {
+  "input": 59778,
+  "output": 16289,
+  "seconds": 147
+ },
+ "cost_usd": 1.129784,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 51594.0,
+   "sales_prev_ttm_cr": 41693.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 14003.0,
+   "sales_growth_latest_quarter": 0.32166116092496466,
+   "opm_pct": 13.0,
+   "industry": "Investment Company",
+   "broad_industry": "Finance",
+   "market_value_rank": 112
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106845180",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106729571",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106615546",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106527039",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-04",
+    "title": "Investor presentation",
+    "doc_id": "106879041",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106836244",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — the Scheme of Amalgamation between its two wholly owned subsidiaries",
+    "doc_id": "106445807",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106454347",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Resignation — resignation of Ms. Vijayalakshmi Iyer as Non-Executive Independent Director of the company w.e.f. November 27, 2025.",
+    "doc_id": "106456303",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106458293",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — 'the update on tax litigation of subsidiary company'.",
+    "doc_id": "106466171",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — receipt of Certificate of Registration as Non-Banking Financial Company-Investment and Credit Company ( NBFC-ICC )",
+    "doc_id": "106466179",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106481206",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — its subsidiary, Aditya Birla Housing Finance Limited raising Rs. 2,750 Crore of growth capital.",
+    "doc_id": "106516940",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Aditya Birla Capital Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106517707",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Updates — Credit Rating of Aditya Birla Sun Life Insurance Company Limited, subsidiary of the Company.'.",
+    "doc_id": "106541436",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Updates — Credit Rating of Aditya Birla Sun Life Insurance Company Limited, subsidiary of the Company",
+    "doc_id": "106546786",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Updates — 'the update on tax litigation of subsidiary company'.",
+    "doc_id": "106547606",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106547710",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106553991",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106574767",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — Aditya Birla Capital Limited has informed the Exchange that Regional Director (North-Western Region), Ahmedabad vide its order dated 31 March 2026 has sanctioned the Scheme of Amalgamation of Wholly Owned Subsidiaries of the Company.",
+    "doc_id": "106577332",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "General Updates — its subsidiary, Aditya Birla Housing Finance Limited raising Rs. 2,750 Crore of growth capital.",
+    "doc_id": "106582649",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — its subsidiary, Aditya Birla Housing Finance Limited raising Rs. 2,750 Crore of growth capital.",
+    "doc_id": "106592574",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Outcome of Board Meeting — Aditya Birla Capital Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106608107",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106625777",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+    "doc_id": "106629855",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting dated May 20, 2026 approving the preferential allotment on private placement basis aggregating upto Rs. 4,000 Crore",
+    "doc_id": "106631524",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-31",
+    "title": "Resignation — change in Management",
+    "doc_id": "106650389",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-31",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106650399",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015- Update on Preferential Issue of equity shares.'.",
+    "doc_id": "106657807",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for Financial Year 2025-26'.",
+    "doc_id": "106701302",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106701814",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106705143",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Updates — Letter to the Members pursuant to Regulation 36(1)(b) and 58(1)(b) of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106705499",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Aditya Birla Capital Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106718966",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Appointment — Appointment of Mr. Subhash Subramaniam as Chief Technology Officer of the company w.e.f. August 03, 2026.",
+    "doc_id": "106718982",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Press Release — a press release dated August 20, 2026, titled \"Aditya Birla Capital Enters Gold Loan Business; To Open 1,000 Gold Loan Branches in the Next Three Years\".",
+    "doc_id": "106750482",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — 'Letter to Shareholders for KYC updation'.",
+    "doc_id": "106803108",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Aditya Birla Capital Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836223",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Updates — ' the change in the Corporate Office address of the Registrar to an Issue and Share Transfer Agent of the Company.'",
+    "doc_id": "106851247",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"Aditya Birla Capital Inaugurates its 100th Dedicated Gold Loan Branch; Marks Entry into Mumbai\".",
+    "doc_id": "106856672",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — 'divestment of the Company's GDRs by Promoter Group entities'.",
+    "doc_id": "106874569",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — intimation under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106883866",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Aditya Birla Capital is a diversified financial services group, now itself registered as an NBFC after merging its lending arm into the parent. It lends to consumers, small businesses and corporates (NBFC AUM ₹1,76,557 crore) and makes home loans through Aditya Birla Housing Finance (AUM ₹57,373 crore). It also sells life insurance (FY26 gross premium ₹24,779 crore), mutual funds through Aditya Birla Sun Life AMC (QAAUM ₹4,41,787 crore) and health insurance (FY26 GWP ₹7,292 crore); the AMC and health insurer are equity-accounted, so they are not in reported sales. Of Q2 FY27 aggregate pre-tax profit of ₹2,046 crore, NBFC lending gave ₹1,352 crore, housing ₹335 crore, AMC ₹296 crore, life ₹85 crore and health ₹27 crore.",
+  "new": [
+   {
+    "name": "Gold loan business",
+    "kind": "business_line",
+    "what": "The NBFC announced its entry into gold loans on 20 August 2026 as an addition to its secured lending. It had opened 100 dedicated gold loan branches by 12 November 2026, including its first two in Mumbai. It matters because it is a new secured retail product with its own branch network, alongside 485 existing NBFC branches.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Announced 20 August 2026; 100th branch opened 12 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "200-300 dedicated Gold Loan branches by March 2027 and a network of around 1,000 Gold Loan branches over the next three years",
+     "market": "Not sized; the company cites a TransUnion CIBIL report that Maharashtra recorded 40% year-on-year growth in gold loan origination volumes in 2025"
+    },
+    "numbers_note": "The documents give branch counts only; no gold loan book, disbursement, yield or cost figure is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only figures are branches: 100 opened, 200-300 targeted by March 2027 and about 1,000 in three years. With no loan book or per-branch figure, it cannot be sized against sales of ₹51,594 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F032",
+      "quote": "The Company has planned a phase-wise rollout of 200-300 dedicated Gold Loan branches by March 2027 across high-potential markets."
+     },
+     {
+      "doc": "P1",
+      "quote": "➢ Ventured into gold loan business; opened 100 branches till date"
+     },
+     {
+      "doc": "F036",
+      "quote": "~ On track to build a nationwide gold loan franchise with 1,000+ branches over the next three years~"
+     }
+    ],
+    "watch": "A 1,000-branch build-out carries upfront operating cost, and the documents give no loan book, yield or break-even figure to show it pays back."
+   },
+   {
+    "name": "Large managed mandates in the AMC's alternate assets",
+    "kind": "order",
+    "what": "The AMC's alternate assets jumped to ₹6,57,609 crore in Q2 FY27 from ₹30,250 crore a year earlier, almost entirely from mandates of ₹6,52,762 crore. This took total AMC quarterly average assets to ₹11,05,605 crore, up 140% year on year. The client behind the mandates and the fees earned are not disclosed in these documents.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Appears in the FY27 figures; alternate 'others' assets were ₹26,970 crore in Q2 FY26, ₹1,91,542 crore in Q1 FY27 and ₹6,27,945 crore in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 2074,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Focus on scaling alternative assets business including AIF, PMS and Real Estate",
+     "market": null
+    },
+    "numbers_note": "The figures are assets under management, not revenue or order value. The 2074% is the stated growth in PMS/AIF assets including mandates.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The AMC is equity-accounted and not in consolidated sales, so only a share of its profit reaches the group. Despite total assets rising 140%, AMC operating revenue was ₹484 crore in Q2 FY27, up 5%, against group quarterly sales of ₹14,003 crore.",
+    "earnings_effect": "Little visible so far: AMC operating revenue rose 5% to ₹484 crore and profit after tax fell 8% to ₹221 crore in Q2 FY27 despite the jump in assets. The fee rate on the mandates is not stated.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "*Mutual Fund Debt includes ETF ; Alternate Assets - Others includes mandate QAAUM of Rs 6,52,762 Cr as on Sep 2026"
+     },
+     {
+      "doc": "P1",
+      "quote": "➢ Alternate AUM* at ₹6.58 trillion as of September 30, 2026"
+     }
+    ],
+    "watch": "The mandates look very low-fee, since revenue barely moved, and the documents do not name the client, the tenure or the fee."
+   },
+   {
+    "name": "Udyog Plus B2B digital lending platform for MSMEs",
+    "kind": "product",
+    "what": "Udyog Plus is a fully digital platform, launched in 2023, offering business loans, supply chain finance and other services to small businesses. It has about 2.45 million registrations and a loan book of ₹7,262 crore, about 53% of the NBFC's unsecured business loan book. About 34% of its sourcing comes from the Aditya Birla Group's own ecosystem of dealers and suppliers.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched in 2023",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "AUM is ₹7,262 crore (₹72.62 billion) at 30 September 2026; no revenue is stated. The NBFC's whole unsecured business book grew 53% year on year to ₹20,910 crore; the platform's own growth rate is not given.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Its ₹7,262 crore AUM is about 3% of the ₹2,33,930 crore lending portfolio and 4% of NBFC AUM. Applying the NBFC's stated average yield of 12.55% (my arithmetic, not a company figure) gives under 2% of sales of ₹51,594 crore today, so a low single-digit share in three years if it keeps outgrowing the book.",
+    "earnings_effect": "Not stated for the platform. For the unsecured business segment it feeds, gross stage 3 was 1.0% at September 2026, with 46% of stage 3 covered by government guarantee schemes.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "• ₹72.62 Bn AUM with ~ 34%"
+     },
+     {
+      "doc": "P2",
+      "quote": "Contribution to NBFC’s unsecured business loan book"
+     },
+     {
+      "doc": "P1",
+      "quote": "• Fully digital and paperless journey for business loans, supply chain finance and other services"
+     }
+    ],
+    "watch": "This is unsecured small-business lending growing above 50% a year, and its asset quality leans on government guarantee cover."
+   },
+   {
+    "name": "ABCD direct-to-customer app",
+    "kind": "product",
+    "what": "ABCD is a direct-to-customer omnichannel platform launched in 2024, offering 26+ product categories across loans, insurance, investments and payments. It has acquired 1.32 crore customers and created about 59 lakh UPI addresses. The parent keeps funding it, with ₹40 crore, ₹40 crore and ₹53 crore put into Aditya Birla Capital Digital between November 2025 and March 2026.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in 2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue or profit is given for the platform. The ₹133 crore total is equity put into the digital subsidiary through rights issues, not capital expenditure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give customer counts (13.2 million) and UPI addresses but no revenue, loans sourced or premium sold through the app, so it cannot be sized against sales.",
+    "earnings_effect": "Investment phase. The digital subsidiary's result is not shown separately; it sits in 'Others', which lost ₹50 crore before tax in Q2 FY27 against a ₹84 crore loss a year earlier.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "• 13.2 Mn+ customer acquisitions"
+     },
+     {
+      "doc": "F002",
+      "quote": "investment of Rs. 40 Crores (Rupees Forty Crores Only) on rights basis, in the equity"
+     }
+    ],
+    "watch": "Customer acquisition numbers are large, but the documents show no evidence yet of how much business or profit the app generates."
+   },
+   {
+    "name": "Housing finance scale-up funded by Advent's ₹2,750 crore",
+    "kind": "capacity",
+    "what": "Housing finance is an existing business, but it took in ₹2,750 crore of primary equity from an Advent International entity in April 2026 for 14.286%. Net worth rose to ₹9,188 crore and capital adequacy to 23.48%, which funds much faster growth. AUM grew 50% year on year to ₹57,373 crore and management targets ₹1 lakh crore within 6-8 quarters.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Board approval 3 February 2026; shares allotted 17 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 50,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Achieve ₹1 tn AUM over next 6-8 quarters with sustainable RoE of 15%",
+     "market": "246 branches covering ~85% of TAM; industry AUM growth stated as 17%"
+    },
+    "numbers_note": "Housing revenue is not stated separately. Net interest income including fees was ₹641 crore in Q2 FY27 and ₹1,213 crore in H1 FY27. ₹1 tn is ₹1,00,000 crore. The parent also invested ₹300 crore and ₹750 crore by rights issues before the Advent deal.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Housing AUM of ₹57,373 crore is about a quarter of the ₹2,33,930 crore lending portfolio, and the target is ₹1,00,000 crore in 6-8 quarters. At the stated effective interest rate of about 10.2% (my arithmetic), a ₹1 lakh crore book would earn roughly ₹10,000 crore of interest, above 10% of a larger group sales base.",
+    "earnings_effect": "Housing pre-tax profit rose 73% to ₹335 crore in Q2 FY27 and return on assets improved to 2.12% from 1.82%. Return on equity fell to 11.47% from 13.95% because of the new capital, against a 15% target, and about 14.5% of the profit now belongs to the minority holder.",
+    "evidence": [
+     {
+      "doc": "F018",
+      "quote": "ABHFL has ceased to be a wholly owned subsidiary of the Company, and the Company now holds 85.505% of the paid-up equity share capital of ABHFL on a fully diluted basis."
+     },
+     {
+      "doc": "P1",
+      "quote": "Achieve ₹1 tn AUM over next 6-8 quarters with sustainable RoE of 15%"
+     }
+    ],
+    "watch": "Growing a home loan book at 50% a year towards ₹1 lakh crore tests underwriting, and return on equity must climb from 11.5% to the 15% target."
+   },
+   {
+    "name": "₹4,000 crore preferential equity raise at the parent",
+    "kind": "capacity",
+    "what": "The board approved a preferential allotment of up to ₹4,000 crore on 20 May 2026, and the December 2026 presentation lists a ₹40 billion equity raise at the parent in June 2026. It adds lending headroom to the NBFC, whose net worth was ₹35,182 crore with a Tier 1 ratio of 15.63% at September 2026. The investor is not named in the filings provided.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Board approval 20 May 2026; listed as raised in June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Grow the portfolio at 25% CAGR with sustainable RoA of 2.5%",
+     "market": null
+    },
+    "numbers_note": "₹40.00 billion is ₹4,000 crore, through a proposed issue of 11,23,53,236 equity shares. This is capital, not revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is equity that supports the existing NBFC book (AUM ₹1,76,557 crore, target growth 25% a year) rather than a revenue line, so no separate sales share can be given.",
+    "earnings_effect": "It supports loan growth but adds shares. Standalone return on equity was 15.9% in Q2 FY27 against 16.2% in Q1 FY27.",
+    "evidence": [
+     {
+      "doc": "F022",
+      "quote": "Outcome of Board Meeting dated May 20, 2026 approving the preferential allotment on private placement basis aggregating upto Rs. 4,000 Crore"
+     },
+     {
+      "doc": "F025",
+      "quote": "issue of 11,23,53,236 equity shares on a preferential allotment on private placement basis, in"
+     }
+    ],
+    "watch": "The documents provided do not name the investor or the issue price, and the new shares dilute existing holders."
+   },
+   {
+    "name": "Factoring licence",
+    "kind": "business_line",
+    "what": "The company received a Reserve Bank of India certificate of registration dated 19 May 2026 permitting it to carry on the business of factoring. This lets the NBFC buy receivables, which sits next to its existing supply chain finance. The documents show no factoring volume or plan yet.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Certificate of registration dated 19 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the licence is disclosed; there is no volume, target or revenue figure to size it.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F021",
+      "quote": "dated 19 May 2026 from Reserve Bank of India (“RBI”) permitting the Company to carry on the business of factoring."
+     }
+    ],
+    "watch": "A licence is not a business; nothing in the documents shows factoring has started."
+   },
+   {
+    "name": "Group-wide AI deployment in underwriting, sales and service",
+    "kind": "technology",
+    "what": "The company is rolling out AI agents across lending, insurance and asset management for document extraction, underwriting summaries, voice bots, email bots and software development. It attributes ₹1,597 crore of top-line impact in H1 FY27 to AI across sales, premium, disbursement and AUM measures. It also reports a 30-35% gain in underwriting productivity.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Results reported for H1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹1,597 crore is a mix of gross sales, premium, disbursement, GMV and AUM, not accounting revenue, so it is not entered as revenue. The December presentation also shows cost save plus avoidance of ₹1.20 billion (₹120 crore), though the slide layout is garbled.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "AI is an enabler of existing businesses rather than a revenue line. The ₹1,597 crore mixes disbursements, premium and AUM, so it cannot be set against sales of ₹51,594 crore.",
+    "earnings_effect": "Positive through cost and productivity: 30-35% better underwriting productivity and stated cost savings of about ₹120 crore in H1 FY27. NBFC cost-to-income fell to 30.44% in Q2 FY27 from 33.06% a year earlier, though the documents do not attribute that to AI.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "AI is moving from point solutions to reusable operating capabilities, improving productivity, turnaround time and control"
+     },
+     {
+      "doc": "P2",
+      "quote": "1597 Cr Top line impact across"
+     },
+     {
+      "doc": "P2",
+      "quote": "30-35% improvement in underwriting"
+     }
+    ],
+    "watch": "The impact figures are the company's own attribution and are not tied to reported revenue or profit."
+   },
+   {
+    "name": "Life insurance: Smart Wealth Pension Plan",
+    "kind": "product",
+    "what": "The life insurer launched a market-linked retirement plan in September 2026 that brought in ₹99 crore. It is a new variant inside an existing product range, not a new business. It sits within individual first-year premium of ₹2,342 crore for H1 FY27, up 25%.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Launched in September 2026",
+    "numbers": {
+     "revenue_cr": 99,
+     "revenue_period": "since launch in September 2026, as reported with H1 FY27 results",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Grow Ind. FYP at 20%+ CAGR in next 3 years with VNB margin of 18-20%+",
+     "market": null
+    },
+    "numbers_note": "The ₹99 crore is premium contributed by the product; the target is for the whole life insurance business, not this product.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹99 crore of premium is about 4% of H1 FY27 individual first-year premium of ₹2,342 crore and well under 1% of group sales of ₹51,594 crore.",
+    "earnings_effect": "Not stated for the product. The life business's VNB margin was 16.1% in H1 FY27, up 447 basis points year on year.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Smart Wealth Pension Plan - Launched in Sep’26 contributed Rs. 99 Cr"
+     }
+    ],
+    "watch": "It is a single product launch; one month of sales does not show a sustained run-rate."
+   },
+   {
+    "name": "Health insurance: Activ Yuva product for young customers",
+    "kind": "product",
+    "what": "The health insurer presents a product aimed at young customers that returns up to 100% of premium for staying active, with unlimited sum insured and outpatient benefits. No launch date or sales figure is given. The health insurer is a 45%-odd associate and is not in consolidated sales.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Continue to be one of the fastest growing in industry on GWP and achieve 100% combined ratio in next 3-4 quarters",
+     "market": null
+    },
+    "numbers_note": "The target is for the whole health insurance business. Its H1 FY27 gross written premium was ₹4,543 crore, up 48%.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "No figure is given for the product, and health insurance is equity-accounted rather than consolidated, so it adds nothing to reported sales.",
+    "earnings_effect": "Not stated for the product. The health business's combined ratio worsened to 106.5% in H1 FY27 from 103.1%, and its pre-tax profit fell to ₹46 crore from ₹76 crore.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "First of its kind product for YOUNG India"
+     },
+     {
+      "doc": "P2",
+      "quote": "IFRS has been adopted from 1st April 2026, and previous period numbers have been restated"
+     }
+    ],
+    "watch": "Paying back up to 100% of premium could hurt a combined ratio that is already above 100%."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Managed mandates in the AMC's alternate assets, with quarterly average assets of ₹6,52,762 crore at September 2026. This is an asset figure, not an order value, and the fee is not disclosed.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "38 ^Includes mandates QAAUM of INR 6,52,762 Cr as on Sep 2026"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-17",
+    "kind": "partnership",
+    "with": "Indriya Limited, an entity of Advent International, L.P.",
+    "what": "Primary equity investment of about ₹2,750 crore in Aditya Birla Housing Finance for 14.286% on a fully diluted basis.",
+    "opens": "Growth capital for the housing finance book and an outside institutional shareholder; the parent's stake falls to 85.505%.",
+    "value_cr": 2750,
+    "doc": "F017",
+    "quote": "03 February 2026 had approved a primary capital investment of ~ INR 2,750 crores in Aditya"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "acquisition",
+    "with": "DCB Bank Limited",
+    "what": "The life insurance subsidiary proposes to invest up to ₹250 crore in DCB Bank equity shares on a preferential basis.",
+    "opens": "Not stated in the text provided; DCB is listed among the life insurer's bank distribution tie-ups.",
+    "value_cr": 250,
+    "doc": "F038",
+    "quote": "10, 2026 informed the Company about the proposed investment of up to Rs. 2.5 billion in equity shares of"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Indian Overseas Bank",
+    "what": "The health insurer added Indian Overseas Bank as a bank distribution partner in H1 FY27.",
+    "opens": "An additional bank channel for health insurance; banks were 24% of retail health premium in H1 FY27.",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Onboarded Indian Overseas Bank"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Gold loan demand is growing fast in organised lending, by the company's citation of a credit bureau report for Maharashtra.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F036",
+    "quote": "Maharashtra recorded 40% year-on-year growth in gold loan origination volumes in 2025"
+   },
+   {
+    "condition": "The company is growing well ahead of its industries in lending, with NBFC AUM compounding at 30% against 18% for the industry.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "➢ AUM grew by 30% CAGR (Industry: 18% CAGR)"
+   },
+   {
+    "condition": "AI tools are being applied across underwriting, service and sales in financial services.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "AI is moving from point solutions to reusable operating capabilities, improving productivity, turnaround time and control"
+   },
+   {
+    "condition": "Government guarantee schemes cover a large part of the stressed unsecured small-business loans, cushioning credit losses.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "*Unsecured business - 46% of Stage 3 book is covered under Govt."
+   }
+  ],
+  "summary": "The four call transcripts provided contain only the cover letters, so this reading rests on the two presentations and the exchange filings. The clearest new business is gold loans, entered in August 2026 with 100 branches open by November and about 1,000 planned in three years, but no loan book or revenue is disclosed, so its size against sales of ₹51,594 crore cannot be judged. A factoring licence was received in May 2026, with no activity shown yet. The largest jump in any number is at the AMC, where mandates of ₹6,52,762 crore lifted total assets 140%, yet AMC revenue rose only 5% and profit fell 8%. The digital platforms are building: Udyog Plus has a ₹7,262 crore loan book, about 3% of lending, while the ABCD app has 1.32 crore customers and no disclosed revenue. What moves earnings most is more of the same, funded by new capital: ₹2,750 crore from Advent into housing finance (AUM up 50%, target ₹1 lakh crore in 6-8 quarters) and a ₹4,000 crore equity raise at the parent. Still unproven are gold loan economics, housing return on equity reaching 15% from 11.5%, and whether the AI gains the company claims show up in reported profit.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,695 @@
+{
+ "symbol": "BGRENERGY",
+ "stamp": "8774e29ae1d7903cdb2f46ac51856ef1",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:40:12",
+ "usage": {
+  "input": 117909,
+  "output": 7141,
+  "seconds": 69
+ },
+ "cost_usd": 1.228912,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 160.0,
+   "sales_prev_ttm_cr": 368.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 16.0,
+   "sales_growth_latest_quarter": -0.8072289156626506,
+   "opm_pct": -6189.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 1207
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — BGR Energy Systems Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106445393",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106445461",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Updates — 'Monthly Report on Special Window Re-lodgement of Shares'.",
+    "doc_id": "106452039",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — BGR Energy Systems Limited has informed the Exchange under Regulation 30A of SEBI LODR 2015",
+    "doc_id": "106461216",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106461217",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Updates — 'Monthly Report on Special Window Re-lodgement of Shares'.",
+    "doc_id": "106466188",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "General Updates — the company has received demand order",
+    "doc_id": "106481172",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "General Updates — that the company has received the Order-in-Appeal No. 1153 1155 (SCM) CGST/JDR/2025, passed by the Commissioner (Appeals), Central Goods & Service Tax and Central Excise, Jodhpur",
+    "doc_id": "106481221",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — BGR Energy Systems Limited has informed the Exchange that the company has received Demand Order",
+    "doc_id": "106482396",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — BGR Energy Systems Limited has informed that the company has received demand order.",
+    "doc_id": "106482945",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — BGR Energy Systems Limited has informed the Exchange that the company has received the demand order under GST",
+    "doc_id": "106484002",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — 'Quarterly Disclosures by listed entities of defaults on payment of interest/ repayment of principal amount on loans from banks / financial institutions and unlisted debt securities for the quarter ended on 31st December 2025",
+    "doc_id": "106490542",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — 'Monthly Report on Special Window Re-lodgement of Shares'.",
+    "doc_id": "106492925",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — that company has received termination letter from TANTRANSCO",
+    "doc_id": "106517939",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — that company has received order under TNGST Act 2017",
+    "doc_id": "106519274",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — BGR Energy Systems Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106534014",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "General Updates — Intimation regarding settlement of outstanding VAT demands under Rajasthan Amnesty Scheme.",
+    "doc_id": "106539464",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Updates — Quarterly Disclosures by listed entities of defaults on payment of interest/ repayment of principal amount on loans from banks / financial institutions and unlisted debt securities for the quarter ended on 31st March 2026",
+    "doc_id": "106582343",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Corporate Insolvency Resolution Process — Admission of the application under Section 7 of Insolvency and Bankruptcy Code, 2016.",
+    "doc_id": "106597186",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Corporate Insolvency Resolution Process — Corporate Insolvency Resolution Process",
+    "doc_id": "106598275",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Corporate Insolvency Resolution Process — Public Announcement - Corporate Insolvency Resolution Process",
+    "doc_id": "106602551",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Corporate Insolvency Resolution Process — CIRP proceedings- Stay granted by Hon'ble NCLAT, Chennai Bench.",
+    "doc_id": "106606307",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — that the company has received GST Order under Section 74 of CGST Act 2017",
+    "doc_id": "106617162",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — BGR Energy Systems Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106640207",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — 'Declaration on Unmodified opinion on Standalone financial results for FY 31st March 2026'.",
+    "doc_id": "106648306",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "General Updates — that the company has received rectification order under Section 161 of TNGST Act 2017.",
+    "doc_id": "106648873",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "General Updates — the company has received Modification of GST order",
+    "doc_id": "106660010",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Corporate Insolvency Resolution Process — the Intimation of Adjournment of Appeal Proceedings before Hon'ble NCLAT",
+    "doc_id": "106663588",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — that the Company has received GST Order",
+    "doc_id": "106666925",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Corporate Insolvency Resolution Process — receipt of copy of Adjournment Order",
+    "doc_id": "106667841",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Corporate Insolvency Resolution Process — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015 Update on Insolvency Proceedings before Hon ble NCLAT",
+    "doc_id": "106671108",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106688111",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — ''.Disclosures by listed company of defaults on payment of interest/ repayment of principal amount in loans from banks/ financial institutions for the quarter ended on 30th June 2026",
+    "doc_id": "106688786",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — BGR Energy Systems Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106716214",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106716215",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Agreements — Loan Agreements",
+    "doc_id": "106716231",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Corporate Insolvency Resolution Process — Corporate Insolvency Resolution Process",
+    "doc_id": "106717807",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Press Release — a press release dated September 01, 2026, titled \"Copy of the Newspaper Publication - Notice of 40th Annual General Meeting \".",
+    "doc_id": "106764298",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106778754",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106786286",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Change in Management — change in Management - Reappointment of Managing Director",
+    "doc_id": "106789743",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Updates — 'Proposal'.",
+    "doc_id": "106794699",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Corporate Insolvency Resolution Process — Corporate Insolvency Resolution Process",
+    "doc_id": "106800693",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Resignation — Resignation of Resignation of Mrs. Sasikala Raghupathy. as Chairperson and Non- Executive Director of the company w.e.f. September 30, 2026.",
+    "doc_id": "106802380",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Resignation — Resignation of Mrs.Sasikala Raghupathy as Chairperson and Non Executive Non Independent Director of the company w.e.f. September 30, 2026.",
+    "doc_id": "106802396",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Corporate Insolvency Resolution Process — Corporate Insolvency Resolution Process - NCLAT - Receipt of Copy of Adjournment Order",
+    "doc_id": "106804979",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Agreements — Execution and Signing of Master Restructuring Agreement.",
+    "doc_id": "106807447",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Corporate Insolvency Resolution Process — Corporate Insolvency Resolution Process - Updates on Insolvency Proceeding - Order dated 07.10.2026.",
+    "doc_id": "106811381",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — -Disclosures by listed company of defaults on payment of interest/ repayment of principal amount in loans from banks/ financial institutions for the quarter ended on 30th September 2026",
+    "doc_id": "106817176",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Updates — ''R.eceipt of request for Reclassification from the Promoters to the Public category in accordance with Regulation 31A of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106828334",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Appointment — Appointment of Mr Ram Naresh Singh Tomar as Executive Director of the company w.e.f. October 26, 2026. subject to shareholder approval",
+    "doc_id": "106828871",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Appointment — Appointment of Mr Harish Gupta as Other of the company w.e.f. October 26, 2026. Senior Management Personnel",
+    "doc_id": "106828881",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Updates — 'Disclosure on Board Approval for re-classification requests under Regulation 31A of SEBI Listing Regulations'.",
+    "doc_id": "106828919",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Updates — 'Submission of Reclassification application with Stock Exchange as per Regulation 31A'.",
+    "doc_id": "106837865",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"Newspaper Publication pertaining to Postal Ballot Notice of the Company\".",
+    "doc_id": "106859082",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — BGR Energy Systems Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106860772",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Press Release — a press release dated November 16, 2026, titled \"Newspaper Publication of un-audited Financial Results for the Quarter and Half year ended 30th September 2026.\".",
+    "doc_id": "106862178",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Corporate Insolvency Resolution Process — Corporate Insolvency Resolution Process - Update on Insolvency Proceedings in NCLAT",
+    "doc_id": "106863842",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Corporate Insolvency Resolution Process — Corporate Insolvency Resolution Process - Receipt of NCLAT Order dated 16.11.2026",
+    "doc_id": "106870588",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Company receiving GST order under Section 73 of the CGST/GGST Act 2017",
+    "doc_id": "106875819",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — General Updates Company receiving GST order under Section 107 of the TNGST/CGST Act 2017",
+    "doc_id": "106875822",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-12-05",
+    "title": "General Updates — Disposal of Recovery Applications by the Hon ble Debts Recovery Tribunal-I (DRT-I), Chennai.",
+    "doc_id": "106879551",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "General Updates — General Updates on Receipt of New Orders Aggregating to Rs. 48.96 crores from MEIL and NTPC.",
+    "doc_id": "106880370",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — General Updates - Order-in-Appeal passed by the Additional Commissioner, CGST & CX, Appeals-III, Mumbai.",
+    "doc_id": "106882802",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Updates — ''.Update on Insolvency Proceedings in NCLAT",
+    "doc_id": "106885190",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Change in Management — change in Management - Postal Ballot Results -12.12.2026",
+    "doc_id": "106886514",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "BGR Energy Systems is an engineering, procurement and construction (EPC) and Balance of Plant contractor for thermal power stations, and it also executes electrical and control packages for nuclear plants and substations. A smaller Product Business Division makes air coolers, finned tubes and related equipment for power, oil and gas and process industries. The business is shrinking and financially distressed: FY2025-26 standalone income from operations was ₹300 crore against ₹451 crore a year earlier, with a net loss of ₹1,279.82 crore and net worth of minus ₹2,599.88 crore, and sales of the last four quarters were ₹160 crore. The documents give no split of sales by segment.",
+  "new": [
+   {
+    "name": "Engineering Services business",
+    "kind": "business_line",
+    "what": "The company has started selling engineering design, detailed engineering, technical documentation and project engineering support as a stand-alone service, using its existing engineers. In FY2025-26 it won its first such assignments from international customers for power-sector projects. Management presents it as part of its diversification and revival strategy, because it needs far less working capital than EPC contracts, which the company can no longer fund.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FY2025-26 (the annual report says assignments were secured \"during the financial year\")",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue, order value or target for this business. Foreign exchange earnings for the whole company in FY2025-26 were only ₹2.46 crore (Rs. 246 lakhs), which caps how much international service income can have been booked so far.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value, revenue or target is stated. The only sizing clue is company-wide foreign exchange earnings of ₹2.46 crore in FY2025-26, against ₹300 crore of standalone income from operations.",
+    "earnings_effect": "Margins are not stated. The annual report describes it as asset-light with lower capital requirements than EPC, and expects it to give stable service-based revenue.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During the financial year, the Company secured engineering services assignments from"
+     },
+     {
+      "doc": "R1",
+      "quote": "The Engineering Services business operates on an asset-light model with relatively lower"
+     }
+    ],
+    "watch": "No customer, value or revenue is disclosed, so there is no evidence yet that this is more than a handful of small assignments."
+   },
+   {
+    "name": "First disclosed new orders after the order freeze: ₹48.96 crore from MEIL and NTPC",
+    "kind": "order",
+    "what": "On 7 December 2026 the company announced two domestic orders totalling ₹48.96 crore. As the filing's table reads, ₹38.50 crore is from MEIL for air coolers (air-cooled heat exchangers), to be delivered within 10 months, and ₹10.46 crore is from NTPC for design, engineering, supply and erection of one stream of a system, within 12 months. This is existing product and project work, not a new business. It matters because the annual report said the company had stopped taking new Balance of Plant orders, and the orders came two months after the debt restructuring agreement was signed.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "Announced 7 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 48.96,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The split of ₹38.50 crore (MEIL) and ₹10.46 crore (NTPC) is read from a table whose columns are garbled in the filing extract; the ₹48.96 crore total is stated clearly.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "₹48.96 crore to be executed within 10 to 12 months is about 31% of the ₹160 crore sales of the last four quarters. This is a one-year share from two orders, not a three-year run rate, and it looks large mainly because sales have collapsed.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F063",
+      "quote": "Receipt of New Orders Aggregating to Rs. 48.96 crores from MEIL and NTPC."
+     }
+    ],
+    "watch": "The company must fund and execute these orders while insolvency proceedings remain pending at the appellate tribunal and its working capital is severely constrained."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Additional order on the electrical package for the 2 x 1000 MW Kudankulam nuclear project, received in the current financial year (FY2026-27) as the annual report states",
+    "customer": "NPCIL (Nuclear Power Corporation of India Limited)",
+    "value_cr": 70.0,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "An additional Rs 70.0 Cr order has been received"
+   },
+   {
+    "date": "2026-12-07",
+    "what": "Two domestic orders: air coolers (air-cooled heat exchangers) for MEIL, stated at ₹38.50 crore within 10 months, and design, engineering, supply and erection of one stream of a system for NTPC, stated at ₹10.46 crore within 12 months",
+    "customer": "MEIL and NTPC",
+    "value_cr": 48.96,
+    "new_segment": false,
+    "doc": "F063",
+    "quote": "Receipt of New Orders Aggregating to Rs. 48.96 crores from MEIL and NTPC."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-05",
+    "kind": "partnership",
+    "with": "National Asset Reconstruction Company Limited (NARCL), acting through India Debt Resolution Company Limited (IDRCL)",
+    "what": "This is a debt restructuring agreement with the company's main lender, not a commercial partnership. Nine consortium banks assigned their defaulted loans to NARCL on 29 September 2025. The company signed NARCL's restructuring proposal on 25 September 2026 and the Master Restructuring Agreement on 5 October 2026. The Debts Recovery Tribunal then disposed of five recovery applications as settled on 1 December 2026.",
+    "opens": "The annual report expects an overall reduction in principal and accrued interest, a stronger net worth and the ability to pursue new business. Interest cost was 275.37% of turnover in FY2025-26, so the effect on earnings could be large, but the restructured terms are not given in the extracts provided.",
+    "value_cr": null,
+    "doc": "F047",
+    "quote": "a Master Restructuring Agreement inter-alia with National Asset Reconstruction Company Limited"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Weak conditions in thermal power, the company's core market, which management cites as the reason for its strategic shift",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "In the backdrop of challenges in thermal power sector in India and global markets as"
+   },
+   {
+    "condition": "Low order inflows in conventional thermal power, which together with the company's own working capital shortage cut manufacturing activity and capacity utilisation",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Lower order inflows in the conventional thermal power"
+   }
+  ],
+  "summary": "Very little is new in BGR Energy's business; the main change in the last year is financial. Its defaulted bank debt was assigned to NARCL, and a Master Restructuring Agreement was signed on 5 October 2026; the annual report expects this to cut principal and accrued interest, but the terms are not in the extracts provided. On the business side, the one new line is an asset-light Engineering Services business that won its first international assignments in FY2025-26, with no value or revenue disclosed. The company has also started booking orders again: ₹70 crore more from NPCIL at Kudankulam and ₹48.96 crore from MEIL and NTPC in December 2026. These are existing lines of work, and the ₹48.96 crore equals about 31% of the last four quarters' sales of ₹160 crore only because sales have fallen so far (the latest quarter was ₹16 crore, down 80.7%). Earnings depend far more on the debt outcome than on any new business: the FY2025-26 loss was ₹1,279.82 crore, net worth was minus ₹2,599.88 crore, and interest cost was 275% of turnover. Still unproven are the restructured debt terms, the appeal against admission into insolvency (adjourned to 27 January 2027), funding (shareholders were asked to approve up to ₹150 crore of promoter loans, authorised capital was doubled to ₹200 crore and a rights issue committee formed), and whether the company can win and execute enough work to replace legacy projects that are nearly finished or were terminated. No concall transcripts or presentations were among the documents, and the company states no order book.",
+  "nothing_new_because": null
+ }
+}

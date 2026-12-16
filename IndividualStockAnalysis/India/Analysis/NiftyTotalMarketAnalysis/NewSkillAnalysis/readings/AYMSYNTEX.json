@@ -1,0 +1,538 @@
+{
+ "symbol": "AYMSYNTEX",
+ "stamp": "e3820ef801395b2c3636c3c84e651160",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:31:35",
+ "usage": {
+  "input": 99780,
+  "output": 10258,
+  "seconds": 94
+ },
+ "cost_usd": 1.2085599999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1492.0,
+   "sales_prev_ttm_cr": 1414.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 451.0,
+   "sales_growth_latest_quarter": 0.29226361031518633,
+   "opm_pct": 11.0,
+   "industry": "Other Textile Products",
+   "broad_industry": "Textiles & Apparels",
+   "market_value_rank": 1238
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Appointment — Appointment of Mr. Kulbhushan Agrawal as President-Marketing (Palghar), a Senior Management Personnel of the Company with effect from December 1, 2025",
+    "doc_id": "106458470",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Appointment — Appointment of Mr. Vineet Adlakha as President & Unit Head (Palghar), Senior Management Personnel of the Company with effect from w.e.f. January 05, 2026.",
+    "doc_id": "106488010",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106520320",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — AYM Syntex Limited has submitted to the Exchange, the Standalone and Consolidated Un-Audited Financial Results of the Company for the Quarter and Nine months ended as on December 31, 2025.",
+    "doc_id": "106534898",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — Allotment of 33,000 Equity Shares under AYM Employee Stock Option Scheme 2021.",
+    "doc_id": "106570938",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Amalgamation/Merger — convening of meeting of Unsecured Creditors and Shareholders of the Company pursuant to order dated April 6, 2026, as issued by Hon''ble NCLT, Mumbai Bench for the purpose of approving the Scheme of Amalgamation.",
+    "doc_id": "106591482",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "General Updates — convening of meeting of Unsecured Creditors and Shareholders of the Company pursuant to order dated April 6, 2026, as issued by Hon''ble NCLT, Mumbai Bench for the purpose of approving the Scheme of Amalgamation.",
+    "doc_id": "106591483",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Action(s) taken or orders passed — that the Company has received a demand order from GST Authorities.",
+    "doc_id": "106596007",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — AYM Syntex Limited has submitted to the Exchange, the annual financial results for the quarter and year ended March 31, 2026.",
+    "doc_id": "106630310",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Updates — 'Annual Secretarial Compliance Report'.",
+    "doc_id": "106638873",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Amalgamation/Merger — Proceedings of the meeting of Equity Shareholders of the Company pursuant to the order of Hon''ble NCLT.",
+    "doc_id": "106640099",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Amalgamation/Merger — Proceedings of the meeting of Unsecured Creditors of the Company pursuant to the order of Hon'ble NCLT.",
+    "doc_id": "106640178",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Amalgamation/Merger — Voting Results along with Scrutinizer''s Report of the Meeting of Equity Shareholders convened pursuant to the order passed by Hon''ble NCLT.",
+    "doc_id": "106641572",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Amalgamation/Merger — Voting Results along with Scrutinizer''s Report of the Meeting of Unsecured Creditors convened pursuant to the order passed by Hon''ble NCLT.",
+    "doc_id": "106641618",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106649223",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Change in Management — the Resignation of Senior Management Personnel ( SMP ) of AYM Syntex Limited ( Company )",
+    "doc_id": "106649238",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106649253",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — Allotment of ESOPs",
+    "doc_id": "106667205",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — Allotment of Equity shares under ESOP Scheme.",
+    "doc_id": "106717002",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106728671",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Change in Management — change in Management.",
+    "doc_id": "106731311",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106731344",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106731356",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — AYM Syntex Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106737772",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106751454",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — a Show Cause Notice received from the Deputy Commissioner of State Tax, Thane Audit, Department of Goods and Services Tax.",
+    "doc_id": "106805662",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — AYM Syntex Limited has submitted to the Exchange, the Un-Audited Financial Results of the Company for the Quarter and Half Year ended September 30, 2026",
+    "doc_id": "106835196",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Appointment — Appointment of BSR & Co. LLP, Chartered Accountants as the Statutory Auditor of the company.",
+    "doc_id": "106835307",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Appointment — Appointment of Mr. Kapil Mandawewala as Head - Textile Business Operations (Surat), and Senior Management Personnel of the Company w.e.f. November 16, 2026.",
+    "doc_id": "106862238",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Amalgamation/Merger — Updates on Scheme of Amalgamation",
+    "doc_id": "106864970",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Amalgamation/Merger — the Order passed by Hon'ble NCLT, Mumbai Bench sanctioning the Scheme of Amalgamation.",
+    "doc_id": "106875678",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Updates — 'Record Date fixed for Friday, December 18, 2026 pertaining to the Scheme of Amalgamation of Mandawewala Enterprises Limited (''Transferor Company'') with AYM Syntex Limited (''Transferee Company'') and their respective shareholders.",
+    "doc_id": "106878901",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "AYM Syntex makes specialised synthetic yarns at plants in Palghar and Silvassa. It runs four businesses: textile yarns (POY), floor-covering (carpet) yarns, package-dyed yarn and industrial yarns, sold into flooring, automotive, industrial, technical-textile, apparel and home-furnishing uses in 55+ countries. FY2025-26 revenue was ₹1,365 crore, of which exports were 45.42% (about ₹615 crore); the documents do not give a sales split by business. Sales for the four quarters to September 2026 were ₹1,492 crore, and the latest quarter was ₹451 crore (up 29.2%) at an 11% operating margin.",
+  "new": [
+   {
+    "name": "Flooring yarn capacity expansion",
+    "kind": "capacity",
+    "what": "The company finished commissioning an expansion of its floor-covering yarn capacity during FY2025-26. The managing director says the new capacity has already been taken up by new customers and programmes. Floor covering is an existing business, so this is more volume in a line it already runs, but it is the clearest source of added sales in the documents.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Fully commissioned during FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no tonnage, capex or revenue for this expansion. Company-wide fixed assets including work-in-progress rose from ₹493.4 crore to ₹567.0 crore in FY2025-26, but this is not split by project.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, revenue or floor-covering share of sales is stated. Company sales rose 29.2% in the latest quarter to ₹451 crore, but the documents do not attribute that rise to this expansion.",
+    "earnings_effect": "Not stated for this expansion specifically. The report says the added floor-covering capacity is expected to improve operating leverage and utilisation, and the managing director sees further gains from running flooring machines faster.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "We fully commissioned our expansion in flooring yarns. The capacity has been taken up by new customers and programmes."
+     },
+     {
+      "doc": "R1",
+      "quote": "Despite healthy demand, we had to shut machines, first for lack of operators and then due to lack of raw materials."
+     }
+    ],
+    "watch": "Polypropylene, the core raw material for flooring yarn, suffered a supply breakdown in the last quarter of FY2025-26, and US tariffs hurt profitability; a repeat of either would leave the new capacity idle or unprofitable."
+   },
+   {
+    "name": "Export-grade nylon technical yarn on a self-built line",
+    "kind": "technology",
+    "what": "After three years of work the company reached export-grade technical specifications on nylon technical yarn. It did so on a line it assembled itself at about a third of the cost of standard lines. It says this lets it earn three times the asset turns of some competitors and begin selling in export markets. Separately, it raised average machine speed in technical yarn by 25%, with the gains to come through in FY2026-27.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Export-grade specifications achieved in FY2025-26, after 3 years of effort",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue, capacity or capex figure is given; the only numbers are relative (a third of the investment, 3X asset turns, 25% higher speed).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no sales, capacity or target for nylon technical yarn, so it cannot be sized against the ₹1,492 crore of trailing sales.",
+    "earnings_effect": "Management describes export markets as more lucrative and says the speed gains will materially improve the return-on-equity potential of the business; no margin figure is given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "After 3 years of effort, we achieved export grade technical specs on nylon technical yarn."
+     },
+     {
+      "doc": "R1",
+      "quote": "This means we can achieve 3X the asset turns some of our competitors achieve in this product and we can now start selling in more lucrative export markets."
+     },
+     {
+      "doc": "R1",
+      "quote": "We increased average speed in technical yarn by 25%."
+     }
+    ],
+    "watch": "The documents say the company can now start selling for export, but report no export customer, order or sale yet."
+   },
+   {
+    "name": "Automotive yarns, including recycled polyester",
+    "kind": "customer_class",
+    "what": "During FY2025-26 the company introduced polyester and recycled-polyester yarns for automotive uses. Its carpet yarns now go into car foot carpets and roof headliners, and its industrial yarn into seat belts and seat-cover stitching. This extends existing yarn businesses into an end-market where suppliers must pass qualification.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No automotive revenue, customer, volume or target is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During the year, the business further strengthened and diversified its portfolio with the introduction of sustainable yarn solutions developed specifically for automotive floorcovering applications."
+     },
+     {
+      "doc": "R1",
+      "quote": "Evolving European regulatory requirements are also increasing the focus on recycled materials, creating greater demand for products that support customers in their transition towards more sustainable material choices."
+     }
+    ],
+    "watch": "No automotive customer or sales figure is named, so it is not possible to tell whether this is more than early supply."
+   },
+   {
+    "name": "New industrial uses: battery separators, fishing nets, industrial fabric weaving",
+    "kind": "product",
+    "what": "The annual report says the portfolio entered three new application areas in FY2025-26: battery separators, fishing nets and industrial fabric weaving. These are new uses for its industrial and technical yarns. The report gives nothing beyond naming them.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents name the applications but give no sales, volume, customer or target for any of them.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The portfolio also entered new application areas including battery separators, fishing nets and industrial fabric weaving, reflecting the breadth of specialised solutions developed to meet evolving customer requirements."
+     }
+    ],
+    "watch": "These are mentioned in a single sentence with no figures, so they may be very small."
+   },
+   {
+    "name": "Replacing the last commodity textile yarns with specialised yarns",
+    "kind": "product",
+    "what": "Since 2015-16 the company has been converting production lines from commodity yarns to specialised yarns, either its own innovations or co-developed with a single customer. In FY2025-26 it converted another line and exited one more commodity product, leaving two commodity products in the textile business. The managing director says well over half of sales now come from products or segments that did not exist in 2015. He also admits this does not yet show in operating margins or return on capital.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Product-mix overhaul began in 2015-16; latest line conversion in FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We hope to exit both these by converting/ replacing the last 3 remaining lines by FY 2027-28.",
+     "market": null
+    },
+    "numbers_note": "The share of sales is given only in words (well more than half), so no percentage is entered. This is a decade-long shift, not a product of the last two years.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management states that well more than half of sales already come from products and segments that did not exist in 2015, and three more lines are to be converted by FY2027-28. The incremental sales from those three lines are not stated.",
+    "earnings_effect": "The managing director says the new mix does not yet show in margins or return on capital. He believes EBITDA can improve by up to 500 basis points through tighter processes, against a 7.6% EBITDA margin in FY2025-26.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "With this exit, we are left with 2 last commodity products in the textiles business."
+     },
+     {
+      "doc": "R1",
+      "quote": "Well more than half of the sales comes from products/segments that did not exist when we began in 2015."
+     },
+     {
+      "doc": "R1",
+      "quote": "I believe EBITDA can be improved by up-to 500 bps simply by building more robust processes across the board."
+     }
+    ],
+    "watch": "Ten years of mix change produced a profit after tax of only ₹6.6 crore in FY2025-26, so the promised margin gain is still a belief of management, not a result."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-18",
+    "kind": "acquisition",
+    "with": "Mandawewala Enterprises Limited (the promoter holding company)",
+    "what": "The company tribunal sanctioned the merger of the holding company into AYM Syntex. The record date is December 18, 2026, and 3,67,34,927 AYM shares are to be issued to the holding company's shareholders.",
+    "opens": "Nothing commercial; it simplifies the ownership structure. The filings shown do not state the net change in share count after the holding company's own stake is dealt with.",
+    "value_cr": null,
+    "doc": "F030",
+    "quote": "its hearing held today has sanctioned the Scheme under Sections 230 to 232 read with Section 66"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The United States imposed 50% tariffs, which hurt FY2025-26 profit.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Tariffs placed by the USA of 50% seriously dented our profitability this year."
+   },
+   {
+    "condition": "The US Supreme Court ruled those tariffs illegal and ordered refunds, which management expects to receive as a one-off gain in FY2026-27.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "That should come back to us in the form of a windfall in FY 2026-27."
+   },
+   {
+    "condition": "The US-Israel-Iran war caused a cooking-gas shortage, a migration of workers and a breakdown in polymer supply (notably polypropylene) in the last quarter of FY2025-26, forcing machine shutdowns.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Despite healthy demand, we had to shut machines, first for lack of operators and then due to lack of raw materials."
+   },
+   {
+    "condition": "European rules are pushing customers towards recycled materials, raising demand for the company's recycled yarns.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Evolving European regulatory requirements are also increasing the focus on recycled materials, creating greater demand for products that support customers in their transition towards more sustainable material choices."
+   },
+   {
+    "condition": "Crude oil prices fell, lowering raw material costs as a share of revenue.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Raw Material costs have also impacted mainly due to favourable movement in brent crude prices from $86 per barrel to $73 per barrel."
+   }
+  ],
+  "summary": "Little here is new in kind; the company is extending existing yarn businesses, and the only documents provided are the FY2025-26 annual report and filing headlines (no call transcripts or presentations). The most concrete new item is the fully commissioned flooring-yarn expansion, which management says is already taken up by new customers. Alongside it are export-grade nylon technical yarn made on a low-cost self-built line, automotive and recycled-polyester yarns, and new uses in battery separators, fishing nets and industrial fabrics. None of these is given a revenue, capacity or order figure, so their share of the ₹1,492 crore of trailing sales cannot be sized. The one size statement is that well over half of sales come from products that did not exist in 2015. On earnings, FY2025-26 was weak (EBITDA margin 7.6%, profit after tax ₹6.6 crore) because of US tariffs and war-related shutdowns. Management expects a tariff refund in FY2026-27, gains from 25% faster technical-yarn machines, and up to 500 basis points of EBITDA improvement from better processes. The latest quarter's 29.2% sales growth and 11% operating margin fit a recovery, but the documents do not explain that quarter. Still unproven are export sales of nylon technical yarn, the size of the automotive and new industrial uses, and whether the margin gains arrive. The merger of the promoter holding company and a US subsidiary (Innovative Yarns LLC, formed September 2025, no operations yet) add no business so far.",
+  "nothing_new_because": null
+ }
+}

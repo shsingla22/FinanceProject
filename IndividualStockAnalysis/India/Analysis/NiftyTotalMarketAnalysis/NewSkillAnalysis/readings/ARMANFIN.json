@@ -1,0 +1,559 @@
+{
+ "symbol": "ARMANFIN",
+ "stamp": "d290cead198c06e865383fb7f15739d4",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:47:16",
+ "usage": {
+  "input": 137350,
+  "output": 11366,
+  "seconds": 103
+ },
+ "cost_usd": 1.55344,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 773.0,
+   "sales_prev_ttm_cr": 674.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 235.0,
+   "sales_growth_latest_quarter": 0.4779874213836477,
+   "opm_pct": 30.0,
+   "industry": "Non Banking Financial Company (NBFC)",
+   "broad_industry": "Finance",
+   "market_value_rank": 1183
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106858706",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106750630",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106655707",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106541038",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451125",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106848438",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106740986",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Board meeting held on November 13, 2025.",
+    "doc_id": "106442472",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Arman Financial Services Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106443104",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"\"Press Release for Q2 2025-26\"\".",
+    "doc_id": "106443123",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "General Updates — Intimation of FInance and Investment Committee for Issuance of NCD.",
+    "doc_id": "106451949",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106454932",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "General Updates — General Updates - As per NSE Email, submitting same Financials with Machine Readable. (No changes in Financial Results)",
+    "doc_id": "106468199",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106500877",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "General Updates — Change in Ahmedabad Branch office Address of Registrar and Share Transfer Agent",
+    "doc_id": "106503564",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106508497",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Board meeting held on February 12, 2026.",
+    "doc_id": "106532613",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Arman Financial Services Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532633",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — 'Letter to Shareholders: Change in Management - Orderly Leadership Transition to SupportLong-Term Continuity'.",
+    "doc_id": "106533290",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"Press Release on Financials Results for Q3 FY 2025-26\".",
+    "doc_id": "106533503",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — General Updates on Annual Disclosure of outstanding debentures as on 31.03.2026",
+    "doc_id": "106606423",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "General Updates — General Updates on Second 100-days Campaign on Saksham Niveshak\" April 01, 2026 to July 09, 2026 for the updation of KYC and other related information and Shareholder s engagement to prevent transfer of unpaid / unclaimed dividend amounts and Shares to the IEPF.",
+    "doc_id": "106608196",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106610891",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Arman Financial Services Limited has submitted to the Exchange, the financial results for the Quarter and period ended March 31, 2026.",
+    "doc_id": "106644099",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Change in Management — change in Management - Re-designation of Mr. Uttam Patel from Company Secretary & Compliance Officer to Chief Compliance Officer.",
+    "doc_id": "106644186",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Press Release — a press release dated May 28, 2026, titled \"Press Release on Financials Results for quarter and year ended on March 31, 2026\".",
+    "doc_id": "106645102",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Cessation — Cessation of Mr Niteshkumar Mishra as Head - Internal Audit of the company w.e.f. May 31, 2026.",
+    "doc_id": "106649639",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Appointment — Appointment of Mr Pushpendrakumar as Other of the company w.e.f. Jun 09, 2026.",
+    "doc_id": "106659016",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Arman Financial Services Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106740142",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106740143",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — Grant of 3600 Stock Options (which would get converted into 3600 equity shares of the Company upon exercise) to the eligible employee of the Company / Subsidiary Company subject to the terms of the \"Arman- Employee Stock Option Plan 2023\" (\"ESOP Plan-2023\").",
+    "doc_id": "106740144",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Press Release on Q1 FY 2026-27\".",
+    "doc_id": "106740189",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — Letter to shareholders",
+    "doc_id": "106771752",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — Reconstitution of various Board Committees",
+    "doc_id": "106794744",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Appointment — Appointment of Mr. Chandramouli Akkiraju as Chief Business Officer at Subsidiary Company (Namra Finance Limited) w.e.f. October 16, 2026.",
+    "doc_id": "106820593",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Arman Financial Services Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106843895",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press Release on Q2 FY 2026-27\".",
+    "doc_id": "106844371",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Arman Financial Services is a non-bank lender making small loans to rural and semi-urban borrowers across 11 states through 605 branches, with about 6.4 lakh active customers. Its subsidiary Namra Finance does microfinance (₹2,424 crore of the ₹3,209 crore consolidated loan book at September 2026, about 75%), split between traditional group (JLG) loans and newer individual business loans. The parent lends ₹784 crore: unsecured MSME loans are about 74% of that (18.2% of the group book), loan against property about 13% and two-wheeler loans about 12%. Second-quarter FY27 income was ₹235 crore and profit after tax ₹51 crore, the highest ever, after a loss-making first half of FY26.",
+  "new": [
+   {
+    "name": "Individual business loans inside microfinance",
+    "kind": "product",
+    "what": "Arman is moving its microfinance customers from group-guaranteed (JLG) loans to individually underwritten loans with larger tickets (about ₹1 lakh against about ₹57,000 for JLG). Borrowers have credit history, are assessed on household cash flow by an independent branch credit manager, and repay through UPI or e-NACH mandates. The book went from ₹285 crore in December 2025 to ₹964 crore (33% of the group book) in June 2026. It is the main driver of the 61% growth in the microfinance book.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Described as the 'new individual loan portfolio' on the February 2026 call, when it stood at ₹285 crore (December 2025); it was already being discussed in November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No target for this product. For the whole company, management said reaching ₹5,000 crore of AUM in 18 months is 'definitely doable' without raising capital.",
+     "market": null
+    },
+    "numbers_note": "The documents give loan-book share, not revenue. The September 2026 share is stated inconsistently: the call says almost 40% of the microfinance portfolio (about 30% of the group book), while the presentation shows 34.5% of the group book on one slide and 41% on another. Loan book: ₹285 crore at December 2025, ₹964 crore at June 2026.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "It is already between roughly 30% and 41% of the ₹3,209 crore loan book and earns microfinance yields of about 25%, so it already produces well over a quarter of income. Management says non-JLG products will grow much faster than JLG.",
+    "earnings_effect": "Positive so far. Management says the microfinance margin rose to 16.6% from 15.37% in the prior quarter, helped in part by the growing share of individual lending, and that individual loans are performing better than JLG. The main cost risk is operating expense, which stays under control only while most repayments are collected cashlessly.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We are seeing strong traction in the new individual loan portfolio, which now stands at INR285 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "We continue to see healthy traction in our individual loan portfolio, which now accounts for 33% of our overall book and is becoming an increasingly important part of our microfinance business."
+     },
+     {
+      "doc": "T1",
+      "quote": "This is particularly important as individual lending now accounts for almost 40% of our microfinance portfolio."
+     }
+    ],
+    "watch": "The book is under two years old with larger tickets and has not been through a bad credit cycle; management itself says everything does well in the first year or two."
+   },
+   {
+    "name": "Independent credit and recovery structure (BCM model) with digital collections",
+    "kind": "technology",
+    "what": "Over the last two years Arman separated loan approval and recovery from branch sales staff: an independent Branch Credit Manager approves or rejects each microfinance loan and a separate team handles recoveries. The presentation shows 347 microfinance branches on the independent credit structure and 306 with a dedicated recovery team. About 49% of microfinance collections are now digital. This is an operating change, not a revenue line, but it is what management credits for the fall in bad loans and what allows individual lending to scale.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Introduced during FY25; live in 196 branches (about half) by September 2025 and described as well established across the microfinance network by November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Operating expenses of about 7% of AUM by March 2027, against about 8% now and a peak of 9-10%; about 6% in the medium term.",
+     "market": null
+    },
+    "numbers_note": "The claimed benefit has shrunk as the data matured: 40% lower delinquencies in November 2025, almost 50% in February 2026, roughly 15% lower default rates in November 2026 (the presentation still says 30-50%). The latest call gives cost-to-income as 42.6% for Q2 FY27; the presentation shows 41.2%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a change in process, not a product, so the documents give no revenue to size it by; its effect shows up in credit cost and operating cost.",
+    "earnings_effect": "It raised costs first (cost-to-income peaked at 51.7% in Q4 FY26) and is now paying back. Provisions and write-offs fell to about ₹26 crore in Q2 FY27 from ₹38 crore a year earlier, and cost-to-income improved to about 42.6% as the book grew faster than expenses.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "When we compare similar groups of customers, loans originated under the new credit structure have shown roughly 15% lower default rates than those originated under the earlier model."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our cost-to-income ratio has now improved approximately to 42.6% in Q2 FY27."
+     }
+    ],
+    "watch": "Management says the real test of the underwriting model comes only in the next difficult credit cycle, and the measured benefit has already narrowed from 40-50% to about 15%."
+   },
+   {
+    "name": "Loan against property (small-ticket secured LAP)",
+    "kind": "product",
+    "what": "A secured loan to small rural businesses, launched as a pilot in Q4 FY24, with an average ticket of about ₹5.3-5.7 lakh, tenure of 36-84 months and a maximum loan-to-value of 65%. It is offered through MSME branches in Gujarat, Madhya Pradesh and Telangana. The book is about ₹104 crore, roughly 13% of the parent's book and 3.3% of the group's. It is the company's first secured property product and diversifies an otherwise unsecured book.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched and piloted in Q4 FY24; described in February 2026 as out of the project phase.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"we can expect it to grow by 20%, 25%, but not like a huge jump or anything like that\"",
+     "market": null
+    },
+    "numbers_note": "Loan book of about ₹104 crore at September 2026 (₹90 crore at June 2026, ₹59 crore at June 2025); H1 FY27 disbursement about ₹35 crore; yield about 25% against about 35% on unsecured MSME. The documents give the loan book, not revenue.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "It is 3.3% of the loan book today at a yield slightly below the group average. With guided growth of 20-25% a year, roughly in line with the group, its share of income should stay in the low single digits.",
+    "earnings_effect": "Lower yield and margin than MSME but lower operating and credit cost; management said it reached breakeven in FY26. Its gross NPA is under 1.5% against about 3% for the unsecured book, which has helped lower standalone provisions.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "MSME continues to be the largest part of this business, contributing approximately 74% of the AUM, followed by LAP at around 13% and two-wheeler at 12%."
+     },
+     {
+      "doc": "T3",
+      "quote": "So LAP side, I mean, we reached breakeven this year."
+     },
+     {
+      "doc": "T2",
+      "quote": "I would say the main issue is probably competition."
+     }
+    ],
+    "watch": "Competition from banks, small finance banks, other microfinance lenders and fintechs is heavy, disbursements have been flat, and gross NPA has risen from 0.16% to about 1.5% as the book seasons."
+   },
+   {
+    "name": "MSME loans in Uttar Pradesh",
+    "kind": "geography",
+    "what": "During FY26 the parent took its unsecured MSME loan product into Uttar Pradesh (and Uttarakhand), a state where the group previously did only microfinance. MSME branches rose from 97 to 135 over the year to September 2026. MSME is described as the highest-return product; its book is ₹584 crore.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First branches opened in Uttar Pradesh in the September 2025 quarter.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management said it was targeting somewhere around 25% growth for MSME in FY27.",
+     "market": null
+    },
+    "numbers_note": "No figures are given for Uttar Pradesh on its own. The whole MSME book is ₹584 crore at September 2026 against ₹473 crore a year earlier.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no loan book, disbursement or target for the new state; only the whole MSME book (18.2% of the group) is stated.",
+    "earnings_effect": "MSME carries the highest yield (about 35%) and is called the highest-return product; new branches and teams raised standalone operating costs in FY26.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "During the year, we expanded our footprint into Uttar Pradesh, that is for the MSME portfolio, strengthened our LAP field teams and launched a pilot for solar loans in Gujarat."
+     }
+    ],
+    "watch": "Rural unsecured MSME loans are exposed to the same borrower stress as microfinance, and nothing is disclosed on how the new-state book is performing."
+   },
+   {
+    "name": "Rooftop solar loans (pilot)",
+    "kind": "product",
+    "what": "A pilot started in November 2025 in selected areas of Gujarat, financing subsidised rooftop solar for rural households and small businesses. The average ticket is about ₹2 lakh and the yield 18-20%. The book was about ₹2 crore (0.1% of the group) in June 2026 with no defaults. It no longer appears as a separate line in the November 2026 presentation.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Pilot started in November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In February 2026 the goal was to reach about ₹1 crore of monthly disbursement by March 2026; by August 2026 it was running at about ₹50 lakh a month.",
+     "market": null
+    },
+    "numbers_note": "₹56 lakh (₹0.56 crore) disbursed in the first two months; about ₹50 lakh (₹0.5 crore) a month by August 2026; loan book about ₹2 crore at June 2026.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The book is about ₹2 crore against a ₹3,209 crore total and disbursement is about ₹0.5 crore a month, below the pilot's own goal. Management calls it 'just an idea at this point'.",
+    "earnings_effect": "Management calls it a low-risk, low-return product at 18-20% yield, below every other product; no profit effect is stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So solar is just an idea at this point. So we are not doing significant volumes. We are probably doing around INR50 lakhs a month at this point in selected areas."
+     },
+     {
+      "doc": "T4",
+      "quote": "As of December 2025, we have disbursed approximately INR56 lakhs under this portfolio in 2 months."
+     }
+    ],
+    "watch": "It missed its early disbursement goal, depends on a government subsidy and a fragmented dealer network, and was not mentioned on the latest call."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "The microfinance credit cycle has turned: collections, fresh delinquencies and borrower repayment behaviour have improved for four consecutive quarters after two years of heavy write-offs.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Collections have remained stable and healthy, fresh delinquencies have come down quite a bit from the previous years, and repayment behavior has generally improved across most of our operating states."
+   },
+   {
+    "condition": "The government's CGFMU credit guarantee scheme has not yet been renewed, so loans made since April 2026 are uninsured. Cover on the microfinance book has dropped from about 94% of the eligible portfolio in June 2026 to about 51% of the portfolio in September 2026, and provisions have risen as a result.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Loans originated from April 1st, 2026, are currently not covered yet."
+   },
+   {
+    "condition": "Weaker microfinance lenders face liquidity and other difficulties, and banks have pulled back from direct or partner-led microfinance in some cases; fintechs and gold loans still compete for good borrowers.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Within the industry itself, yes, there is less competition, but the overall market, it still remains competitive."
+   },
+   {
+    "condition": "Uneven monsoon and El Niño: droughts declared in Maharashtra and Karnataka, with a roughly 1% dip in on-time repayment in Maharashtra in October 2026.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "In particular, both Maharashtra and Karnataka have declared droughts in a very large number of talukas. These two states together account for 7.6% of our consolidated AUM."
+   },
+   {
+    "condition": "A merchant charge (MDR) on UPI payments, raised by an analyst on the call, could add cost to the company's push for digital collections because it cannot be passed on to borrowers; the industry is seeking an exemption.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "I do not know if we will manage pushing it to the customer because as far as the notification received, you are not allowed to pass it on to the customers."
+   }
+  ],
+  "summary": "Arman has not entered a new business; what is new is a change in how it lends within microfinance. Individually underwritten business loans grew from ₹285 crore in December 2025 to roughly 30-41% of the ₹3,209 crore group loan book by September 2026 (the documents give inconsistent shares), so they already drive more than a quarter of income and most of the 51% book growth. They rest on a rebuilt operating model of independent credit managers, separate recovery teams and about 49% digital collections, which management credits for lower defaults. Together with a recovering microfinance cycle, this took quarterly profit to a record ₹51 crore and first-half profit to ₹97 crore, against ₹57 crore for all of FY26. Loan against property (about ₹104 crore, 3.3% of the book) is a real but small and competitive diversification, and the solar loan pilot is negligible. Management says ₹5,000 crore of loans in 18 months is doable without new capital, and that operating cost can fall from about 8% to 7% of the book, which would lift earnings further. Still unproven are how the young, larger-ticket individual book behaves in a downturn, whether the credit guarantee scheme is renewed, and whether the measured underwriting benefit (now about 15%, down from earlier claims of 40-50%) holds.",
+  "nothing_new_because": null
+ }
+}

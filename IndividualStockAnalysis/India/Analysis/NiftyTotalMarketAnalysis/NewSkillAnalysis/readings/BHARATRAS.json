@@ -1,0 +1,331 @@
+{
+ "symbol": "BHARATRAS",
+ "stamp": "f2e9eef32f4d49a4793975258648da8d",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:38:19",
+ "usage": {
+  "input": 89071,
+  "output": 4573,
+  "seconds": 40
+ },
+ "cost_usd": 0.895488,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1269.0,
+   "sales_prev_ttm_cr": 1226.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 353.0,
+   "sales_growth_latest_quarter": 0.23426573426573416,
+   "opm_pct": 8.0,
+   "industry": "Pesticides & Agrochemicals",
+   "broad_industry": "Fertilizers & Agrochemicals",
+   "market_value_rank": 1213
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Board meeting held on November 11, 2025.",
+    "doc_id": "106437449",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Bharat Rasayan Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437513",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Bharat Rasayan Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437524",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Limited Review Report'.",
+    "doc_id": "106437552",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Bonus — Bonus",
+    "doc_id": "106468038",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106500972",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Board meeting held on February 12, 2026.",
+    "doc_id": "106532127",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Bharat Rasayan Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532155",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Bharat Rasayan Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532165",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Disclosure of material issue — Bharat Rasayan Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106620337",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Resignation — Resignation of Shri Mahabir Prasad Gupta (DIN:00014681) as Executive Director of the company w.e.f. May 27, 2026.",
+    "doc_id": "106641613",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Appointment — Appointment of Shri Vikas Gupta (DIN: 00921703) as Non- Executive Director of the company w.e.f. July 01, 2026.",
+    "doc_id": "106641614",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Cessation — Cessation of Shri Suresh Kumar Garg (DIN: 02254899) as Non- Executive Independent Director of the company w.e.f. May 29, 2026.",
+    "doc_id": "106641615",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Bharat Rasayan Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106641625",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Bharat Rasayan Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106641630",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — 'Declaration under section 33(3)(d)'.",
+    "doc_id": "106641707",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Cessation — Cessation of Shri NAMAN JAIN as Non- Executive Independent Director of the company w.e.f. July 01, 2026.",
+    "doc_id": "106681328",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106681339",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Appointment — Appointment of Shri VARUN DABRIWAL as Non- Executive Independent Director of the company w.e.f. July 04, 2026.",
+    "doc_id": "106686720",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Bharat Rasayan Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106741992",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Bharat Rasayan Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106742005",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106742012",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — 'Disclosure in terms of Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )'.",
+    "doc_id": "106754476",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Bharat Rasayan Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106858971",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Bharat Rasayan Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106858985",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bharat Rasayan makes technical-grade pesticides (TGAIs) and intermediates at three plants: one at Rohtak (Haryana) and two at Dahej (Gujarat). It sells to Indian and overseas agrochemical companies, and reported turnover of ₹1,283.06 crore and profit after tax of ₹142.93 crore for FY 2025-26. Foreign exchange earned was ₹389.15 crore. Sales of goods to group company B R Agrotech were ₹217.87 crore and to the 30%-owned joint venture Nissan Bharat Rasayan ₹82.58 crore. The documents give no split of sales by product or segment.",
+  "new": [
+   {
+    "name": "Science & NewGen Research Centre",
+    "kind": "capacity",
+    "what": "The company inaugurated a new laboratory on 11 March 2026 for research and process development on technical-grade actives and intermediates. It adds to two existing in-house R&D units at Bahadurgarh and Dahej. It matters only if it yields new molecules or cheaper processes, and the documents name no product, pipeline or customer coming from it.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Inaugurated on 11 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The annual report gives total in-house R&D spend for FY 2025-26 of ₹767.59 lakh (₹7.68 crore), of which ₹303.67 lakh (₹3.04 crore) was capital spend at Unit-I. It does not say how much of this relates to the new centre, so capex is left null.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, product pipeline, capacity or target linked to the centre, so there is nothing to size it against the ₹1,269 crore of trailing sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Our state-of-the-art laboratory, Science & NewGen Research Centre was successfully inaugurated on 11th March, 2026."
+     },
+     {
+      "doc": "R1",
+      "quote": "This facility marks an important step towards strengthening our capabilities in Research, Innovation and Sustainable process development for TGAIs and intermediates, and we look forward to contributing to advanced and responsible scientific solutions."
+     }
+    ],
+    "watch": "A research lab is a cost until it produces a commercial product, and the documents name no product, timeline or revenue from it."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Global buyers are reducing their dependence on China for agrochemicals, which management calls a structural shift it is prepared to capitalise on.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The growing trend of reducing dependency on China presents a structural shift and we are prepared to capitalize on it."
+   },
+   {
+    "condition": "Falling raw material costs, higher inventory provisions and higher sales returns, especially in insecticides, are expected to press on domestic margins in the near term.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "The challenges for the domestic plays are compounding primarily on the back of a higher base of last year, coupled with higher inventory provisions amidst a falling raw material cost scenario and higher sales return (particularly in the insecticides grades, which, in turn, is likely to exert pressure on margins in the near term)."
+   },
+   {
+    "condition": "An above-average monsoon and cool temperatures made for favourable farm conditions in India in FY 2026.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Sub-normal temperatures, combined with above-average monsoon, created highly conducive agricultural conditions domestically, resulting in an enhanced foodgrain inventory."
+   },
+   {
+    "condition": "The Supreme Court upheld the National Green Tribunal order on the 2022 Dahej fire. The ₹11.80 crore environmental compensation the company had deposited under protest therefore stands.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The Hon’ble Supreme Court has disposed off the appeal and upheld the Order of the Hon’ble NGT vide their Order dated 07.08.2026."
+   },
+   {
+    "condition": "Raw material prices are volatile because of geopolitical tension, supply-chain disruption and inflation.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The changes and fluctuations in raw material prices due geopolitical tensions, supply chain disruptions, inflation etc. can be a challenge to growth of the Company."
+   }
+  ],
+  "summary": "Very little at Bharat Rasayan is genuinely new on the evidence supplied, which is the opening part of the FY 2025-26 annual report and filing headlines; no call transcript or presentation was provided. The one concrete new step is a research laboratory, the Science & NewGen Research Centre, inaugurated in March 2026. No product, revenue or target is attached to it, so its contribution to sales and earnings cannot be sized. The company is also asking shareholders to allow related-party dealings of up to ₹500 crore with its Nissan joint venture and up to ₹700 crore with B R Agrotech for FY 2026-27, against actual dealings of ₹82.57 crore and ₹227.25 crore in FY 2025-26. These are ceilings, not orders, and the documents do not say that volumes will rise. The core business grew turnover about 7% in FY 2025-26, and the latest quarter's sales were up 23.4% on a year earlier, but at an operating margin of only 8%. That is consistent with management's own warning of near-term margin pressure from falling raw material prices, inventory provisions and sales returns. The 'China plus one' shift is cited as an opportunity, but no customer win, contract or new capacity is tied to it in these documents.",
+  "nothing_new_because": null
+ }
+}

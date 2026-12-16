@@ -1,0 +1,1958 @@
+{
+ "symbol": "M&M",
+ "stamp": "2495f0ba1f8b7e37a5eb55acf44ba7c7",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:26:56",
+ "usage": {
+  "input": 190447,
+  "output": 24709,
+  "seconds": 228
+ },
+ "cost_usd": 2.511936,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": null,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "",
+   "sales_latest_quarter_cr": null,
+   "sales_growth_latest_quarter": 0.24827571248861324,
+   "opm_pct": 18.0,
+   "industry": "Passenger Cars & Utility Vehicles",
+   "broad_industry": "Automobiles",
+   "market_value_rank": 20
+  },
+  "left_out": [
+   "2 older presentations of the year",
+   "the letters of 66 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855618",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106725045",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106615357",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537937",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106846890",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106717013",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'Transfer of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees'.",
+    "doc_id": "106435905",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 12, 2025.",
+    "doc_id": "106440850",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Agreements — Joint Venture Agreement.",
+    "doc_id": "106440853",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106441031",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Acquisition — Acquisition of stake of Mahindra Racing UK Limited",
+    "doc_id": "106442207",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Acquisition — Acquisition of stake of Mahindra BT Investment Company (Mauritius) Limited",
+    "doc_id": "106452194",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Updates — 'Transfer of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees'.",
+    "doc_id": "106454289",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Press Release — a press release dated November 26, 2025, titled \"Launch of World s First Formula E-Inspired Electric SUV The Mahindra BE 6 Formula E Edition \".",
+    "doc_id": "106455199",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Product launch — Product launch",
+    "doc_id": "106455569",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106455921",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Acquisition — Proposed investment by the Company in the Equity Shares of Gelos Solren Private Limited",
+    "doc_id": "106456651",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Acquisition — Acquisition by Mahindra Lifespace Developers Limited, a listed subsidiary of the Company",
+    "doc_id": "106457422",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of November 2025",
+    "doc_id": "106457898",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106460680",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Press Release — a press note dated December 08, 2025, titled \"Hello Mahindra XUV 7XO: The New Trendsetter Ready to Build On the XUV700 Legacy \".",
+    "doc_id": "106463042",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "General Updates — Production, Sales and Export figures",
+    "doc_id": "106463469",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — Intimation Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 ESG Ratings",
+    "doc_id": "106465682",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — Intimation Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 ESG Ratings",
+    "doc_id": "106465683",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Updates — 'Transfer of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees'.",
+    "doc_id": "106466367",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — 'Transfer Of Equity Shares By Mahindra & Mahindra Employees' Stock Option Trust To The Stock Option Grantees'.",
+    "doc_id": "106468410",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Updates — 'Transfer of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees'.",
+    "doc_id": "106475532",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of December 2025",
+    "doc_id": "106484927",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Acquisition — Intimation by Mahindra Lifespace Developers Limited, a listed subsidiary of the Company, under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )",
+    "doc_id": "106486237",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Product launch — Product launch",
+    "doc_id": "106488044",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Press Release — a press release dated January 06, 2026, titled \"Mahindra introduces Electric Powertrain to XUV 3XO RangeStarting at &#8377; 13.89 Lakh\".",
+    "doc_id": "106489267",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — 'Transfer of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees'.",
+    "doc_id": "106490242",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106492377",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — Production, Sales and Export figures for the month of December 2025",
+    "doc_id": "106492980",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — Intimation Under Regulation 30 Of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Ratings",
+    "doc_id": "106493074",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — entering into an agreement with Tech Mahindra Limited to establish joint control over Tech Mahindra Foundation",
+    "doc_id": "106493120",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Press Release — a press release dated January 14, 2026, titled \"Mahindra XEV 9S and XUV 7XO record 93689 Bookings\".",
+    "doc_id": "106497284",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Updates — 'Transfer of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees'.",
+    "doc_id": "106497700",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Updates — 'Compliances-Certificate under Reg. 74 (5) of SEBI (DP) Regulations, 2018' for the period from 1st October 2025 to 31st December 2025",
+    "doc_id": "106501324",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Updates — 'Transfer of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees'.",
+    "doc_id": "106503777",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of January 2026",
+    "doc_id": "106515014",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"Mahindra bags its biggest ever export order; 35,000 units of LCVs to be delivered to Agrinas Pangan Nusantara, Indonesia in 2026 \".",
+    "doc_id": "106518963",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"Mahindra to Set Up its Largest Integrated Auto & Tractor Manufacturing Facility in Maharashtra \".",
+    "doc_id": "106523387",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — Production, Sales and Export figures for the month of January 2026",
+    "doc_id": "106526850",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Sale or disposal — Intimation by Mahindra Lifespace Developers Limited, a listed subsidiary of the Company, under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )",
+    "doc_id": "106527640",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Mahindra & Mahindra Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106529586",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 11, 2026.",
+    "doc_id": "106529590",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"Press Release on Unaudited Standalone and Consolidated Financial Results of the Company for the Third Quarter ended 31st December, 2025\".",
+    "doc_id": "106529592",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — Investor Presentation being made at the Press/Analyst Meet",
+    "doc_id": "106529732",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Product launch — Product launch by Mahindra Last Mile Mobility Limited, a subsidiary of the Company.",
+    "doc_id": "106531575",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Updates — 'Transfer of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees'.",
+    "doc_id": "106537112",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Press Release — a press release dated February 19, 2026, titled \"Embraer and Mahindra Group Advance Localization Strategy in India with Planned C-390 Millennium MRO Capability\".",
+    "doc_id": "106540101",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Updates — 'Transfer of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees'.",
+    "doc_id": "106542675",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Press Release — a press release dated March 01, 2026, titled \"Three Press Releases issued by Mahindra & Mahindra Limited \".",
+    "doc_id": "106547607",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Other Restructuring — Other Restructuring",
+    "doc_id": "106548031",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "News Verification — The Exchange has sought clarification from Mahindra & Mahindra Limited with respect to recent news item captioned Indonesia puts vehicle imports from Tata Motors and Mahindra & Mahindra on hold.. The response from the Company is awaited.",
+    "doc_id": "106548062",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Sale or disposal — Cessation of Blue Planet Integrated Waste Solutions Private Limited as an Associate of the Company",
+    "doc_id": "106548169",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106548775",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "News Verification — The Exchange has sought clarification from Mahindra & Mahindra Limited with respect to recent news item captioned Indonesia puts vehicle imports from Tata Motors and Mahindra & Mahindra on hold.. The response from the Company is attached.",
+    "doc_id": "106549466",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "General Updates — Production, Sales and Export figures for the month of February 2026",
+    "doc_id": "106552977",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Updates — 'Transfer of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees'.",
+    "doc_id": "106556083",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — the Board at its Meeting to be held on 5th May 2026 to, inter alia, Consider and recommend Dividend, if any, on Equity Shares of the Company for the Financial Year ending 31st March 2026.",
+    "doc_id": "106565681",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — 'Transfer of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees'.",
+    "doc_id": "106566091",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of March 2026",
+    "doc_id": "106576772",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Updates — 'Transfer of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees'.",
+    "doc_id": "106582656",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106584928",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Updates — 'Certificate under Regulation 74(5) of SEBI (Depositories and Participants) Regulations, 2018 for the period from 1st January 2026 to 31st March 2026'.",
+    "doc_id": "106585568",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "General Updates — Production, Sales and Export figures for the month of March 2026",
+    "doc_id": "106586657",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Diversification/Disinvestment — Divestment of entire Stake in Erkunt Sanayii Anonim &#350;irketi, a step-down subsidiary of the Company",
+    "doc_id": "106586748",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Press Release — a press release dated April 23, 2026, titled \"Mahindra & Mahindra patent portfolio grows 20x over a decade\".",
+    "doc_id": "106598074",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Change in Management — Appointment of Senior Management Personnel of the Company",
+    "doc_id": "106598916",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Amendment(s) — Amendment to Joint Venture Agreement",
+    "doc_id": "106599303",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Acquisition — Acquisition of additional stake in Carnot Technologies Private Limited",
+    "doc_id": "106601431",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Updates — 'Transfer of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees'.",
+    "doc_id": "106602820",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "General Updates — Conversion of Compulsorily Convertible Preference Shares held by Investors in Mahindra Electric Automobile Limited, a Subsidiary of the Company",
+    "doc_id": "106606740",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Press Release — a press release dated May 01, 2026, titled \"Three Press Releases issued by Mahindra & Mahindra Limited \".",
+    "doc_id": "106606744",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "General Updates — Annual Secretarial Compliance Report dated 1st May 2026 for the Financial Year ended 31st March 2026.",
+    "doc_id": "106606880",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Mahindra & Mahindra Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106609290",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 05, 2026.",
+    "doc_id": "106609291",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated 5th May 2026, titled \"Press Release on Audited Standalone and Consolidated Financial Results of the Company for the fourth Quarter and financial year ended 31st March 2026\"",
+    "doc_id": "106609292",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Change in Management — Change in Group Chief Internal Auditor of the Company",
+    "doc_id": "106609296",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — 80th Annual General Meeting to be held on Thursday, 30th July 2026",
+    "doc_id": "106609297",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — Press/Analyst Presentation being made today",
+    "doc_id": "106609351",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — 'RPT Disclosure for H2 FY26 in terms of Regulation 23(9) of SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106610019",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "General Updates — Production, Sales and Export figures for the month of April 2026",
+    "doc_id": "106615812",
+    "opened": false
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — Sale of remaining stake in CIE Automotive S.A by Mahindra Overseas Investment Company (Mauritius) Limited",
+    "doc_id": "106622028",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Updates — 'Transfer of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees'.",
+    "doc_id": "106622968",
+    "opened": false
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Change in Management — Appointment of Senior Management Personnel",
+    "doc_id": "106630840",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — a press release dated May 20, 2026, titled \"Press Release on the appointment of Senior Management Personnel\".",
+    "doc_id": "106630855",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'Transfer of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees'.",
+    "doc_id": "106634324",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Communication to Shareholders: Dividend for FY 2025-26 Intimation on Tax Deduction at Source (TDS) / withholding tax on Dividend'.",
+    "doc_id": "106644364",
+    "opened": false
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Acquisition — Incorporation of a Joint Venture Company",
+    "doc_id": "106648950",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of May 2026",
+    "doc_id": "106650517",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — Production, Sales and Export figures for the month of May 2026",
+    "doc_id": "106658614",
+    "opened": false
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Updates — 'Transfer of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees'.",
+    "doc_id": "106662278",
+    "opened": false
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "Updates — 'Newspaper Publication regarding Tax Deduction at Source (TDS) / withholding tax on Dividend pertaining to FY 2025 - 2026'.",
+    "doc_id": "106662795",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "Updates — 'Newspaper Publication regarding notice of loss of Share Certificate(s).'.",
+    "doc_id": "106662797",
+    "opened": false
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106664433",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "General Updates — Dilution of stake in Mahindra Summit Agriscience Limited and change in its status",
+    "doc_id": "106665831",
+    "opened": false
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Updates — 'Transfer of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees'.",
+    "doc_id": "106669695",
+    "opened": false
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Updates — 'Transfer of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees'.",
+    "doc_id": "106679802",
+    "opened": false
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Acquisition — Incorporation of Mahindra Kandivali Developers Limited",
+    "doc_id": "106682144",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Update on Divestment of entire Stake in Erkunt Sanayi Anonim &#350;irketi, a step-down subsidiary of the Company",
+    "doc_id": "106682453",
+    "opened": false
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of June 2026",
+    "doc_id": "106682680",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "General Updates — the Business Responsibility and Sustainability Report for the Financial Year 2025-26",
+    "doc_id": "106686834",
+    "opened": false
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "General Updates — Letter to Members/ Non-Convertible Debenture Holder",
+    "doc_id": "106686842",
+    "opened": false
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — Production, Sales and Export figures for the month of June 2026",
+    "doc_id": "106692090",
+    "opened": false
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Updates — 'Newspaper Publication regarding notice of loss of Share Certificate(s).'.",
+    "doc_id": "106696059",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Updates — 'Transfer of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees'.",
+    "doc_id": "106696068",
+    "opened": false
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Updates — 'Certificate under Regulation 74(5) of SEBI (Depositories and Participants) Regulations, 2018 for the period from 1st April 2026 to 30th June 2026.'",
+    "doc_id": "106696128",
+    "opened": false
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Updates — ''Transfer of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees'.'.",
+    "doc_id": "106706794",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Approval for Sale, Transfer & Disposal of Company s Truck and Bus Division to SML Mahindra Limited, on a slump sale basis under Business Transfer Agreement",
+    "doc_id": "106715152",
+    "opened": false
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Sale or disposal — Approval for Sale, Transfer & Disposal of Company s Truck and Bus Division to SML Mahindra Limited, on a slump sale basis under Business Transfer Agreement",
+    "doc_id": "106715158",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Mahindra & Mahindra Limited has submitted to the Exchange, the financial results for the period ended 30 June 2026.",
+    "doc_id": "106716936",
+    "opened": false
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106716941",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated 30th July 2026, titled \"Press Release on Unaudited Standalone and Consolidated Financial Results of the Company for the First Quarter ended 30th June 2026\".",
+    "doc_id": "106716943",
+    "opened": true
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 30, 2026.",
+    "doc_id": "106716957",
+    "opened": false
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — Press/Analyst Presentation being made today",
+    "doc_id": "106716981",
+    "opened": false
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — Chairman's Speech delivered at the 80th Annual General Meeting",
+    "doc_id": "106717164",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106718020",
+    "opened": true
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — Proposed fund raising by Mahindra Last Mile Mobility Limited, a subsidiary of the Company, at a valuation of Rs.10,822 crore",
+    "doc_id": "106718101",
+    "opened": false
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of July 2026",
+    "doc_id": "106720476",
+    "opened": true
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — 'Transfer of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees'.",
+    "doc_id": "106724173",
+    "opened": true
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — Update on Divestment of entire Stake in Erkunt Sanayi Anonim &#350;irketi, a step-down subsidiary of the Company",
+    "doc_id": "106729964",
+    "opened": false
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — Please find enclosed the Mahindra Group's Sustainability Report for the Financial Year 2025-26",
+    "doc_id": "106731051",
+    "opened": false
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — Intimation Under Regulation 30 Of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Ratings",
+    "doc_id": "106732026",
+    "opened": false
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-08-09",
+    "title": "Appointment — Appointment of Ms. Shveta Arya as the Group Chief Strategy Officer of the Mahindra Group w.e.f. September 15, 2026.",
+    "doc_id": "106733696",
+    "opened": false
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-08-09",
+    "title": "Change in Management — appointment of Senior Management Personnel",
+    "doc_id": "106733697",
+    "opened": false
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-08-09",
+    "title": "Press Release — a Press Release dated August 09, 2026, titled \"Press release on appointment of Senior Management Personnel\".",
+    "doc_id": "106733700",
+    "opened": true
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — the intimation under Regulation 30",
+    "doc_id": "106733785",
+    "opened": false
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"Mahindra Group Announces Dedicated Strategic Focus on Holidays and Lifespaces Sector to Accelerate Growth\".",
+    "doc_id": "106733849",
+    "opened": true
+   },
+   {
+    "id": "F126",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI LODR Regulations with updated covering letter",
+    "doc_id": "106733953",
+    "opened": false
+   },
+   {
+    "id": "F127",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release (Revised) — a press release dated August 10, 2026, titled \"Mahindra Group Announces Dedicated Strategic Focus on Holidays and Lifespaces Sector to Accelerate Growth\" with updated covering letter.",
+    "doc_id": "106733957",
+    "opened": true
+   },
+   {
+    "id": "F128",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — Production, Sales and Export figures for the month of July 2026",
+    "doc_id": "106734624",
+    "opened": false
+   },
+   {
+    "id": "F129",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Updates — Intimation regarding endowment contribution of equity shares.",
+    "doc_id": "106739737",
+    "opened": true
+   },
+   {
+    "id": "F130",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — Intimation regarding sale of equity shares received by way of endowment contribution.",
+    "doc_id": "106742755",
+    "opened": true
+   },
+   {
+    "id": "F131",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Press Release — a press release dated August 14, 2026, titled \"Mahindra Unveils its Global Pik Up; The All-New Scorpio Lifestyler To be Launched by April 2027 with starting price below &#8377;19.79 lakh Ex-Showroom\".",
+    "doc_id": "106745627",
+    "opened": true
+   },
+   {
+    "id": "F132",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "Press Release — a press release dated August 15, 2026, titled \"Mahindra introduces the BE 6 SPORTEQ, a bold new expression of sport, technology, and electric performance\".",
+    "doc_id": "106746064",
+    "opened": true
+   },
+   {
+    "id": "F133",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Transfer of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees'.",
+    "doc_id": "106749799",
+    "opened": true
+   },
+   {
+    "id": "F134",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Press Release — a press note dated August 28, 2026, titled \"Mahindra expands Battery-as-a-Service across its entire Electric Origin SUV Portfolio\".",
+    "doc_id": "106760552",
+    "opened": true
+   },
+   {
+    "id": "F135",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — 'Transfer of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees'.",
+    "doc_id": "106763177",
+    "opened": true
+   },
+   {
+    "id": "F136",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Press Release — a press release dated September 01, 2026, titled \"Three Press Releases issued by Mahindra & Mahindra Limited \".",
+    "doc_id": "106763500",
+    "opened": true
+   },
+   {
+    "id": "F137",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Intimation Under Regulation 30 Of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Ratings",
+    "doc_id": "106767887",
+    "opened": false
+   },
+   {
+    "id": "F138",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — Production, Sales and Export figures for the month of August 2026",
+    "doc_id": "106776353",
+    "opened": false
+   },
+   {
+    "id": "F139",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Updates — the sale of Equity Shares of the Company.",
+    "doc_id": "106787688",
+    "opened": true
+   },
+   {
+    "id": "F140",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Updates — 'Transfer of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees'.",
+    "doc_id": "106788425",
+    "opened": true
+   },
+   {
+    "id": "F141",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — Transfer Of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees.",
+    "doc_id": "106804025",
+    "opened": true
+   },
+   {
+    "id": "F142",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of September 2026",
+    "doc_id": "106804178",
+    "opened": true
+   },
+   {
+    "id": "F143",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Updates — 'Certificate under Regulation 74(5) of SEBI (Depositories and Participants) Regulations, 2018 for the period from 1st July 2026 to 30th September 2026'.",
+    "doc_id": "106811623",
+    "opened": true
+   },
+   {
+    "id": "F144",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "General Updates — Mahindra & Mahindra Limited has informed the Exchange Production, Sales and Export figures of the Company for the month of September 2026",
+    "doc_id": "106812688",
+    "opened": false
+   },
+   {
+    "id": "F145",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106813278",
+    "opened": true
+   },
+   {
+    "id": "F146",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106820992",
+    "opened": false
+   },
+   {
+    "id": "F147",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Updates — 'Transfer Of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees'.",
+    "doc_id": "106824041",
+    "opened": true
+   },
+   {
+    "id": "F148",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Updates — 'Transfer of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees.'.",
+    "doc_id": "106835405",
+    "opened": true
+   },
+   {
+    "id": "F149",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of October 2026",
+    "doc_id": "106838749",
+    "opened": true
+   },
+   {
+    "id": "F150",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — the change in the address of the Corporate Office of the Registrar to an Issue and Share Transfer Agent'.",
+    "doc_id": "106841911",
+    "opened": true
+   },
+   {
+    "id": "F151",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Mahindra & Mahindra Limited has submitted to the Exchange, the Unaudited Standalone and Consolidated financial results for the Second Quarter and Half Year ended September 30, 2026.",
+    "doc_id": "106846728",
+    "opened": false
+   },
+   {
+    "id": "F152",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 05, 2026.",
+    "doc_id": "106846738",
+    "opened": false
+   },
+   {
+    "id": "F153",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Press Release on Unaudited Standalone and Consolidated Financial Results of the Company for the Second Quarter and Half Year ended 30th September 2026\".",
+    "doc_id": "106846747",
+    "opened": true
+   },
+   {
+    "id": "F154",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 05, 2026.",
+    "doc_id": "106846751",
+    "opened": false
+   },
+   {
+    "id": "F155",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106846758",
+    "opened": false
+   },
+   {
+    "id": "F156",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Cessation — Cessation of Ms. Shuchi Suri as Senior Management Personnel of the Company",
+    "doc_id": "106846774",
+    "opened": false
+   },
+   {
+    "id": "F157",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — Press/Analyst Presentation being made today",
+    "doc_id": "106846850",
+    "opened": false
+   },
+   {
+    "id": "F158",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106850437",
+    "opened": true
+   },
+   {
+    "id": "F159",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — the Production, Sales and Export figures of the Company for the Month of October 2026",
+    "doc_id": "106856962",
+    "opened": false
+   },
+   {
+    "id": "F160",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — 'Transfer Of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees'.",
+    "doc_id": "106859944",
+    "opened": true
+   },
+   {
+    "id": "F161",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Updates — 'Transfer Of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees'.",
+    "doc_id": "106869159",
+    "opened": true
+   },
+   {
+    "id": "F162",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of November 2026",
+    "doc_id": "106875159",
+    "opened": true
+   },
+   {
+    "id": "F163",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — ESG Ratings",
+    "doc_id": "106875937",
+    "opened": false
+   },
+   {
+    "id": "F164",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Updates — Transfer Of Equity Shares by Mahindra & Mahindra Employees Stock Option Trust to the Stock Option Grantees.",
+    "doc_id": "106879292",
+    "opened": true
+   },
+   {
+    "id": "F165",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — Update on Investment by the Company in SML Mahindra Limited",
+    "doc_id": "106884863",
+    "opened": false
+   },
+   {
+    "id": "F166",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "General Updates — the Production, Sales and Export figures of the Company for the month of November 2026",
+    "doc_id": "106886571",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Mahindra & Mahindra sells SUVs, light commercial vehicles (pickups), tractors and farm machinery, trucks and buses, and electric three-wheelers, mainly in India, and holds stakes in Mahindra Finance, Tech Mahindra and a set of smaller 'Growth Gems' (real estate, logistics, aerospace, hospitality and others). In the quarter to September 2026 consolidated revenue was ₹57,553 crore, of which the Auto segment reported ₹37,756 crore (about 66%) and Farm ₹9,572 crore (about 17%). Of the ₹4,588 crore consolidated profit, Auto contributed ₹2,388 crore, Farm ₹1,053 crore, Mahindra Finance ₹477 crore, Tech Mahindra ₹445 crore and Growth Gems ₹168 crore. It is number one by revenue share in SUVs (24.3%), in pickups under 3.5 tonnes (52.3%) and in tractors (41.5% in the quarter).",
+  "new": [
+   {
+    "name": "Electric Origin SUVs (BE 6, XEV 9e, XEV 9S) with charging network and Battery-as-a-Service",
+    "kind": "business_line",
+    "what": "A born-electric SUV range sold through subsidiary Mahindra Electric Automobile Limited: two models launched in November 2024, the seven-seat XEV 9S in November 2025, and the BE 6 Sporteq with a battery-rental option in August 2026. In about two years it has passed one lakh cumulative units and reached 12.7% of the company's SUV volumes. In the September 2026 quarter the XEV 9S was India's highest-selling EV at 13,275 units. The company has 59 of its own ultra-fast charging stations and plans 250 by the end of calendar 2027.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "November 2024 (launch of BE 6e and XEV 9e); XEV 9S launched 27 November 2025",
+    "numbers": {
+     "revenue_cr": 6831,
+     "revenue_period": "Q2 FY27 (quarter ended 30 September 2026)",
+     "share_of_sales_pct": 11.9,
+     "growth_pct": 90,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "EV capacity to rise from 8,000 to 12,000 a month by February-March 2027, with plans to increase further; one all-new BEV among five launches by end June 2027; 250 ultra-fast charging stations by end of calendar 2027",
+     "market": "EV penetration of the SUV industry was 11.0% in Q2 FY27, up from about 2% a year and a half earlier; management sees an inflection after 20-25% penetration"
+    },
+    "numbers_note": "Revenue is the BEV (eSUV) column of the Q2 FY27 presentation: ₹6,831 crore against ₹3,599 crore a year earlier. The 90% growth and 11.9% share of consolidated revenue (₹57,553 crore) are my arithmetic from those figures, not stated percentages.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "It is already about 12% of consolidated revenue (₹6,831 crore of ₹57,553 crore in Q2 FY27) while capped at 8,000 units a month. Capacity rises 50% to 12,000 a month by February-March 2027, a new BEV is due by June 2027, and EV versions will come off the NU_IQ platform.",
+    "earnings_effect": "BEV PBIT was ₹624 crore, a 9.1% margin, in Q2 FY27 against 9.8% for the petrol/diesel SUV and pickup business; a year earlier it was 7.7% and in Q1 FY26 it was a loss. The CFO said the PLI government incentive is what gets it to 9% today, and about ₹1,000 crore of PLI was booked in the quarter in total. Management said in July 2026 the business was EBITDA-positive without PLI, and expects depreciation to weigh for some time because every product is new.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In the first half we were revenue market share one. Penetration of EV as a percentage of total SUVs has been 12% for us."
+     },
+     {
+      "doc": "T1",
+      "quote": "PLI is what is getting you to 9% today. PLI, at some point will go, will be replaced by operating leverage to a certain extent."
+     },
+     {
+      "doc": "T1",
+      "quote": "Total, we booked around 1,000 crores of PLI within the quarter."
+     }
+    ],
+    "watch": "The margin rests on the PLI incentive, whose continuation beyond the present scheme is undecided, and in Q2 FY27 the company slipped to number two in eSUV revenue share (30.1% against 32.7% for a competitor)."
+   },
+   {
+    "name": "NU_IQ platform — new sub-4-metre 'core' SUVs, petrol/diesel and electric",
+    "kind": "product",
+    "what": "An all-new vehicle platform for smaller SUVs, a segment management says it has not played in a big way, able to carry both combustion and electric versions. The first product is due before June 2027 and management says there will be one product from the platform every year. Dedicated capacity is being built at Chakan: 10,000 a month by the end of FY27 and another 10,000 a month by the end of FY28.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Platform shown earlier (Vision S / Vision T / Vision X concepts); first launch planned in the first half of calendar 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "First NU_IQ product among five launches by end of June 2027; 10,000 a month of new capacity by FY27 exit and a further 10,000 a month at Chakan by FY28 exit; three to four products from the platform over time",
+     "market": "Management puts 'core' SUVs at roughly 30-35% of the passenger vehicle market"
+    },
+    "numbers_note": "The presentation and one executive give 10,000 a month for the first NU_IQ capacity; another executive on the same call said approximately 8,000. No price or revenue figure is given.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "This band is my judgement from capacity only. NU_IQ capacity of 10,000 to 20,000 a month would be 11% to 22% of the planned 92,000 a month SUV capacity at FY28 exit. The SUV and pickup business is about 47% of consolidated revenue (₹26,881 crore of ₹57,553 crore), and these are smaller, lower-priced vehicles that may cannibalise existing models.",
+    "earnings_effect": "Not stated for NU_IQ specifically. Management argues its sub-4-metre products (about 40-45% of the portfolio today) are not necessarily low-margin, because margin depends on positioning rather than length.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "By Feb-March, we would have added the additional NU_IQ related capacity of approximately 8,000 in Chakan and another 4,000 of EV capacity taking totally EV to 12."
+     },
+     {
+      "doc": "T1",
+      "quote": "Every year we will have a product from the NU_IQ and the corresponding capacity is being commissioned accordingly."
+     }
+    ],
+    "watch": "Nothing has been launched or priced yet, the sub-4-metre segment is highly competitive, and management itself says it must work out how much the new products cannibalise existing ones."
+   },
+   {
+    "name": "Capacity unlock: 64,500 to 82,000 SUVs a month in FY27, and the Nagpur greenfield plant",
+    "kind": "capacity",
+    "what": "The company says its growth is limited by capacity, not demand. It is raising SUV plus EV capacity from 64,500 a month at the end of FY26 to 82,000 by the end of FY27 and 92,000 by the end of FY28. It has also committed ₹15,000 crore to its largest integrated auto and tractor plant at Nagpur, with a supplier park, to reach 132,000 a month by the end of FY31. First-phase land has been acquired and the project is in execution.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Nagpur plant announced 6 February 2026; first-half FY27 capacity step (68,000 a month) completed by September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 27,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 15000,
+     "target": "82,000 a month by FY27 exit, 92,000 by FY28 exit, about 20,000 a month from Nagpur by H1 FY30 exit and a further 20,000 by H1 FY31 exit; Nagpur at full build over 5 lakh vehicles and 1 lakh tractors a year",
+     "market": null
+    },
+    "numbers_note": "The 27% is the stated capacity increase within FY27 (64,500 to 82,000 a month), not revenue growth. The February 2026 press release said Nagpur would start production in 2028; the July 2026 call said the first phase should be ready in the first half of calendar 2029.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The FY27-FY28 additions raise unit capacity by about 43% (64,500 to 92,000 a month), but they overlap the EV and NU_IQ items above. Nagpur's first 20,000 a month arrives only around three years out, and the documents give no revenue figure for it.",
+    "earnings_effect": "Management expects operating leverage from higher volumes; the capital spending is funded from cash, which stood at ₹44,685 crore at the end of H1 FY27. No margin figure is given for the new capacity.",
+    "evidence": [
+     {
+      "doc": "F037",
+      "quote": "Commits ₹15,000 crore investment. Nagpur facility to start production in 2028"
+     },
+     {
+      "doc": "T2",
+      "quote": "The first phase of Nagpur should be ready first half of calendar 2029."
+     },
+     {
+      "doc": "P1",
+      "quote": "2x capacity growth in 5 years (F26 exit - F31 exit)"
+     }
+    ],
+    "watch": "The Nagpur start date has already moved from 2028 to the first half of calendar 2029, and supplier shortages, absenteeism and maintenance have repeatedly held production below stated capacity."
+   },
+   {
+    "name": "Scorpio Lifestyler — global pickup sold as a personal SUV",
+    "kind": "product",
+    "what": "An all-new lifestyle pickup unveiled on 14 August 2026, to be launched by April 2027 at a starting price below ₹19.79 lakh, for both export and Indian buyers. In India it will be registered as a personal vehicle and positioned as an SUV, which management believes will create a new category. It is also the product intended to carry the company into more international markets.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Concept shown August 2023; production version unveiled 14 August 2026; launch by April 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Launch by April 2027 with starting price below ₹19.79 lakh ex-showroom; Global Pik Up launch by Q1 F28",
+     "market": null
+    },
+    "numbers_note": "Management declined to give product-specific capacity.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give a launch date and a price ceiling but no volume, capacity or revenue target for it.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F131",
+      "quote": "To be Launched by April 2027 with starting price below ₹19.79 lakh Ex-Showroom"
+     },
+     {
+      "doc": "T1",
+      "quote": "So, it will go in the personal segment, will be positioned as an SUV offering, not as a CV, even in India."
+     }
+    ],
+    "watch": "Lifestyle pickups are an untested category in India and no volume or capacity has been disclosed."
+   },
+   {
+    "name": "First CNG vehicle — XUV 3XO ZNG",
+    "kind": "product",
+    "what": "The company's first CNG-powered SUV, launched in the September-October 2026 period, filling what management called a gap in the portfolio. It arrives as buyers shift from petrol to CNG and EVs after fuel prices rose. Management says early traction is very good as production ramps up.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched around October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volume, capacity or revenue figure is given for the CNG variant. The 3XO was described in February 2026 as selling about 9,000-10,000 a month in total and was fully capacity-constrained.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The CNG was a gap we had in a way in our portfolio."
+     },
+     {
+      "doc": "T1",
+      "quote": "From a powertrain mix point of view, there has been a definitive shift from petrol to CNG and EVs across all categories."
+     }
+    ],
+    "watch": "It is a variant of one capacity-constrained model, so it may shift the mix rather than add volume."
+   },
+   {
+    "name": "Indonesia export order — 35,000 Scorpio Pik Ups for a state-owned enterprise",
+    "kind": "order",
+    "what": "In February 2026 the company won its biggest-ever export order: 35,000 single-cab Scorpio Pik Ups to be delivered in 2026 to Agrinas Pangan Nusantara, an Indonesian state-owned enterprise, for a village co-operative programme. The order alone exceeds the company's total export volume in FY25. The November 2026 presentation shows first-half FY27 exports up 50% and names Indonesia.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Announced 4 February 2026; deliveries during 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 50,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "35,000 units to be delivered in 2026",
+     "market": null
+    },
+    "numbers_note": "The 50% is the growth in H1 FY27 auto exports shown in the presentation, not the growth of this order. No rupee value is given for the order.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "35,000 units against roughly 150,000-160,000 pickups sold domestically in a half-year is meaningful for the pickup business, but no price or value is stated and it is a one-year order with no stated follow-on.",
+    "earnings_effect": "Not stated; management noted the order added to the pressure on shared engine capacity.",
+    "evidence": [
+     {
+      "doc": "F036",
+      "quote": "Mahindra bags its biggest ever export order; 35,000 units of LCVs"
+     },
+     {
+      "doc": "T3",
+      "quote": "We were the 5th largest exporter and only 37 units away from being number 4."
+     }
+    ],
+    "watch": "In March 2026 the exchange sought clarification on a news report that Indonesia had put vehicle imports from the company on hold; the company's reply is not reproduced in these documents, and the order is for 2026 only."
+   },
+   {
+    "name": "Life insurance joint venture with Manulife",
+    "kind": "business_line",
+    "what": "A 50:50 joint venture with Canada's Manulife to enter life insurance in India, a business the group was not in. The board approved it in November 2025, the agreement was amended in April 2026, and Mahindra Manulife Insurance Limited has been incorporated. Management says it is being set up with AI-first processes; the venture still requires regulatory approvals.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval 12 November 2025; company incorporated (certificate received 29 May 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No investment amount, premium target or timeline is given in the documents provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capital commitment, premium target or launch date, and do not say how a 50% holding would be reflected in consolidated sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F003",
+      "quote": "The Company will hold 50% of paid-up share capital in the proposed JVCo."
+     },
+     {
+      "doc": "T3",
+      "quote": "Our life insurance business, for example, is looking at setting up all its processes AI first, before it even goes and hires a lot of people."
+     }
+    ],
+    "watch": "The business has not started and the documents give no sign of when it will sell a policy or how much capital it will absorb."
+   },
+   {
+    "name": "Aerostructures — large Airbus wins and a move from parts to fuselages",
+    "kind": "business_line",
+    "what": "The aerostructures unit, long a small maker of detailed parts, has won orders at many times its historical rate, with about half of its US$1.2 billion cumulative wins coming in a single year. It is now single-source globally for the fuselage of two Airbus helicopters and has won a large skin-panel package for the Airbus A320neo family. It is tripling capacity and has agreed a venture with Embraer, but revenue will follow only as projects are industrialised over two to three years.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Order acceleration from FY26 (US$621 million of wins in FY26 against US$200 million in FY25)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 11500,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "A billion dollars of orders per year by F30 (50x F20 deal wins, 28x achieved); 12x organic revenue growth by F30; among the top 10 global aerostructures suppliers",
+     "market": "Airbus and Boeing are expected to outsource approximately 25% more in the next three years"
+    },
+    "numbers_note": "₹11,500 crore is the cumulative order book as stated in the November 2026 presentation; the July 2026 call gave US$1.2 billion of cumulative contract wins. Revenue for the unit is not disclosed.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "A cumulative order book of ₹11,500 crore, on contracts that run for many years, compares with consolidated revenue of ₹1,15,741 crore in a single half-year. Management says the new assemblies begin production only towards the end of next financial year.",
+    "earnings_effect": "The Group CEO described it as a business where profitability may be built over ten or fifteen years, becoming very profitable with a strong moat; it is in an investment phase today.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Cumulative order book 11,500 cr."
+     },
+     {
+      "doc": "T2",
+      "quote": "cumulated contract wins, half of them in the last year alone at 600 million."
+     },
+     {
+      "doc": "T1",
+      "quote": "And the helicopter was single source globally now for two helicopters for Airbus."
+     }
+    ],
+    "watch": "Execution: complex assemblies have to be industrialised with a workforce management itself calls nascent, and revenue is years behind the order book."
+   },
+   {
+    "name": "Trucks and buses — SML acquisition, merger of the truck division into SML, and BLAZO i-TRK",
+    "kind": "acquisition",
+    "what": "After acquiring SML (completed in Q2 FY26), the company in July 2026 approved selling its own Truck and Bus Division into SML Mahindra for ₹525 crore to form one company. It will subscribe up to the full ₹1,450 crore of SML's rights issue. Combined volumes grew 37% in the September 2026 quarter and the new BLAZO i-TRK heavy truck is gaining share, with heavy-truck capacity fully used.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "SML acquisition completed Q2 FY26; business transfer approved 29 July 2026; rights issue approved 6 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 37,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1450,
+     "target": "10 to 12% market share by the end of this decade (H1 FY27 share 6.7%); top 3 in ILCV trucks and buses; identified savings of ₹100 crore plus",
+     "market": null
+    },
+    "numbers_note": "37% is year-on-year volume growth in Q2 FY27 (8,416 units against 6,139). ₹1,450 crore is the maximum the company may put into SML's rights issue (about ₹855 crore entitlement plus about ₹595 crore of any unsubscribed portion), shown here as investment rather than plant capex. Revenue is not disclosed separately.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Revenue for trucks and buses is not stated. It sits inside the Auto 'Others' column, which was ₹5,385 crore (about 9% of consolidated revenue) in Q2 FY27 together with three-wheelers and other subsidiaries, so it is below that today.",
+    "earnings_effect": "Management calls the combination accretive with cost synergies; the Auto 'Others' column that contains it earned a 1.4% PBIT margin in Q2 FY27, against a loss a year earlier.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Truck and bus, our target is 10 to 12% market share for the end of this decade."
+     },
+     {
+      "doc": "F158",
+      "quote": "Directors for raising funds through a rights issue of equity shares aggregating up to Rs. 1,450 crore."
+     },
+     {
+      "doc": "F107",
+      "quote": "for a consideration of Rs. 525 crore, subject to working"
+     }
+    ],
+    "watch": "Share was 5.8% in the September quarter against a 10-12% target, and heavy-truck share has historically been hard to win."
+   },
+   {
+    "name": "Last Mile Mobility — electric three-wheelers (UDO) and a planned listing",
+    "kind": "product",
+    "what": "The electric three-wheeler subsidiary launched the all-new UDO e-auto in February 2026 and delivered more than 26,000 in the first half of FY27. Electric three-wheeler volumes grew 41% in the September quarter and there are 4 lakh of its EVs on the road. It is raising funds at a valuation of ₹10,822 crore, is fully capacity-constrained, plans to double capacity by FY29 and intends to list in calendar 2027.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "UDO launched 12 February 2026; fund raise at ₹10,822 crore valuation disclosed 30 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 41,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "6x revenue growth by F30; 25x electric vehicle volumes over F20-F30 (7.5x achieved); doubling capacity by F29; IPO in calendar 2027",
+     "market": "Management expects at least 70% electrification of passenger three-wheelers (L5M) and about 30% of cargo by 2030, against 41.4% for L5 in Q2 FY27"
+    },
+    "numbers_note": "41% is year-on-year growth in electric three-wheeler volume in Q2 FY27. Revenue is not disclosed; the ₹10,822 crore is a valuation, not sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is stated. Quarterly volume was 52,869 vehicles, and the business sits inside the Auto 'Others' column of ₹5,385 crore (about 9% of consolidated revenue) with trucks and buses, so it is a low single-digit share today.",
+    "earnings_effect": "Management says EBITDA margin excluding subsidy has improved steadily year on year and quarter on quarter with scale, and expects it to be quite profitable in the next few years; no figure is given.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Achieved Unicorn Status now valued at INR 10,822 crore"
+     },
+     {
+      "doc": "T1",
+      "quote": "fundamentally, we are also looking at a large-scale capacity expansion."
+     },
+     {
+      "doc": "T3",
+      "quote": "What we have said publicly is in the sort of F27 end, F28 range."
+     }
+    ],
+    "watch": "Capacity is capped, and electric three-wheeler market share fell to 36.2% in Q2 FY27 from 39.5% in Q1."
+   },
+   {
+    "name": "AI deployed across auto and finance operations",
+    "kind": "technology",
+    "what": "Since May 2026 the company has reported on AI projects built largely in-house: 19 proprietary models and more than 15 transformation projects in paint-shop quality, service, marketing, vehicle simulation and loan processing. Examples given are 91,000 test drives booked by AI agents, 75% of Mahindra Finance loan files processed by AI, and a drag simulation cut from over ten hours to two minutes. Management says the projects are self-financing because it pays for use and does not build infrastructure.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "First disclosed in detail at the May 2026 results meeting",
+    "numbers": {
+     "revenue_cr": 4100,
+     "revenue_period": "FY27 (incremental auto revenue management is tracking from AI projects, not a reported figure)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "For FY27: ₹4,100 crore of auto revenue, 2 to 3 percentage points of customer satisfaction, 10% shorter new product development time; ₹10,000 crore more of Mahindra Finance disbursements",
+     "market": null
+    },
+    "numbers_note": "The ₹4,100 crore is an internal tracking target for incremental revenue attributed to AI projects in FY27; the ₹10,000 crore is loan disbursements, not revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹4,100 crore of tracked incremental auto revenue for FY27 against consolidated revenue of ₹1,15,741 crore in the first half alone is under 2% of a full year's sales.",
+    "earnings_effect": "Management says each project is self-financing and no large investment is needed; the profit effect is not quantified.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "4,100 crores in terms of revenue, 2 to 3% points in terms of customer satisfaction"
+     },
+     {
+      "doc": "T3",
+      "quote": "For this year, we expect to have 10,000 crore more of disbursements because of AI."
+     }
+    ],
+    "watch": "The revenue attribution is management's own tracking and cannot be checked against reported numbers."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-14",
+    "what": "Customer bookings for the newly launched XUV 7XO and XEV 9S on the day bookings opened: 93,689 bookings. These are retail bookings subject to cancellation, not a firm contract.",
+    "customer": "Retail buyers",
+    "value_cr": 20500,
+    "new_segment": false,
+    "doc": "F035",
+    "quote": "for a booking value of Rs. 20,500 Crore - a record-breaking milestone in just 4 hours."
+   },
+   {
+    "date": "2026-02-04",
+    "what": "Export order for 35,000 single-cab Scorpio Pik Ups to be delivered in 2026 for Indonesia's village co-operative programme; the company's biggest-ever export order.",
+    "customer": "Agrinas Pangan Nusantara (Indonesian state-owned enterprise)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F036",
+    "quote": "Mahindra bags its biggest ever export order; 35,000 units of LCVs"
+   },
+   {
+    "date": null,
+    "what": "Large long-term package for fuselage skin panels on the Airbus A320neo family, won about six weeks before the November 2026 call; moves the aerostructures unit from parts into mainstream fuselage skins.",
+    "customer": "Airbus",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "very large package we won from Airbus, where we have now gone into the mainstream skin"
+   },
+   {
+    "date": null,
+    "what": "Single-source global supply of the full fuselage for two Airbus helicopters (H125 and H130 per the presentation).",
+    "customer": "Airbus",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "And the helicopter was single source globally now for two helicopters for Airbus."
+   }
+  ],
+  "order_book": {
+   "value_cr": 11500,
+   "as_of": "First half FY27, per the 5 November 2026 presentation; this is the cumulative order book of the Aerospace business only — the company states no group-wide order book",
+   "doc": "P1",
+   "quote": "Cumulative order book 11,500 cr."
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-13",
+    "kind": "joint_venture",
+    "with": "The Manufacturers Life Insurance Company (Manulife)",
+    "what": "50:50 joint venture to carry on life insurance in India; Mahindra Manulife Insurance Limited has since been incorporated.",
+    "opens": "Entry into life insurance, a business the group was not in.",
+    "value_cr": null,
+    "doc": "F003",
+    "quote": "The Company will hold 50% of paid-up share capital in the proposed JVCo."
+   },
+   {
+    "date": "2026-10-09",
+    "kind": "joint_venture",
+    "with": "Embraer S.A., Brazil",
+    "what": "Embraer will acquire 51% of Novavayu Aerospace Limited, a step-down subsidiary incorporated in July 2026, which then becomes an associate; it follows a February 2026 announcement on C-390 Millennium maintenance capability in India.",
+    "opens": "A partnership with a global aircraft maker and a new customer for the aerospace business.",
+    "value_cr": null,
+    "doc": "F145",
+    "quote": "Agreement for sale of 51% equity stake in Novavayu Aerospace Limited"
+   },
+   {
+    "date": "2026-07-29",
+    "kind": "acquisition",
+    "with": "SML Mahindra Limited (listed subsidiary)",
+    "what": "Sale of the company's Truck and Bus Division to SML Mahindra as a going concern, combining the two truck and bus businesses in one company.",
+    "opens": "A single commercial vehicle company with shared products, network and costs.",
+    "value_cr": 525,
+    "doc": "F107",
+    "quote": "for a consideration of Rs. 525 crore, subject to working"
+   },
+   {
+    "date": "2026-11-06",
+    "kind": "acquisition",
+    "with": "SML Mahindra Limited (listed subsidiary)",
+    "what": "The company approved subscribing to its full entitlement (about ₹855 crore) and any unsubscribed portion (about ₹595 crore) of SML's rights issue.",
+    "opens": "Funding for the combined truck and bus business, including capacity expansion.",
+    "value_cr": 1450,
+    "doc": "F158",
+    "quote": "Directors for raising funds through a rights issue of equity shares aggregating up to Rs. 1,450 crore."
+   },
+   {
+    "date": "2026-02-10",
+    "kind": "joint_venture",
+    "with": "Mitsui Fudosan (Asia) Pte. Limited",
+    "what": "Listed subsidiary Mahindra Lifespace Developers will transfer 49% of Mahindra Blossom Developers Limited to Mitsui Fudosan.",
+    "opens": "An external development partner and capital for the real estate business.",
+    "value_cr": null,
+    "doc": "F039",
+    "quote": "MLDL will transfer 49% equity stake held in MBLDL to MFA."
+   },
+   {
+    "date": "2026-04-27",
+    "kind": "acquisition",
+    "with": "Promoters of Carnot Technologies Private Limited",
+    "what": "Purchase of a further 28.03% of Carnot, a precision-farming and telematics subsidiary, taking the equity holding to 80.72%.",
+    "opens": "Greater ownership of the farm telematics technology behind its tractor technology ecosystem.",
+    "value_cr": null,
+    "doc": "F067",
+    "quote": "Share Purchase Agreement with certain promoters of Carnot for acquisition of an additional 28.03% of"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Steep inflation in steel, copper, rubber and other commodities, which cut core auto and tractor margins despite price increases of about 5% in Auto and 4% in Farm.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "is up 17% year-over-year, copper is up 42%, rubber is up 40%"
+   },
+   {
+    "condition": "A monsoon deficit (87% of the long-period average), low reservoirs and drought in Maharashtra and Karnataka led management to cut its FY27 tractor industry outlook from 5% growth to flat.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Keeping that in mind we have kind of decided to move Plus 5 to flattish."
+   },
+   {
+    "condition": "Higher fuel prices after the West Asia conflict have moved buyers away from petrol towards EVs, CNG and diesel.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "So clearly, gasoline as a powertrain option has come down."
+   },
+   {
+    "condition": "The GST cut of September 2025 lowered vehicle prices, revived pickup demand and left room to raise prices.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, Kapil, firstly, GST drop was a big enabler for the whole industry."
+   },
+   {
+    "condition": "Rules that take lead-acid e-rickshaws off the road from April 2027 and restrict combustion-engine permits are pushing buyers into the electric three-wheeler category the company leads.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, the e-rickshaw has been really governed by regulation."
+   }
+  ],
+  "summary": "The one new thing that is already large is the born-electric SUV range: about two years after launch it earned ₹6,831 crore of revenue in the September 2026 quarter, roughly 12% of consolidated sales, at a 9.1% PBIT margin that management says rests on the PLI incentive. The next additions are not yet selling: the NU_IQ platform for small SUVs and the Scorpio Lifestyler pickup are both due in the first half of 2027, and SUV capacity is being raised from 64,500 to 82,000 a month this year, with a ₹15,000 crore Nagpur plant now expected to start in 2029. On my reading EVs can stay within 10-25% of sales and NU_IQ could reach 5-10%; the NU_IQ band is a capacity-based judgement, because no price or volume target is given. The businesses that are new in kind are small or not yet started: a life insurance venture with Manulife has only been incorporated, and aerostructures has an ₹11,500 crore order book but revenue that lags by years. Trucks and buses (SML) and electric three-wheelers are growing fast but sit inside a segment that is about 9% of sales with a 1.4% margin. For earnings, the near-term swing comes less from the new products than from commodity inflation, which cut core auto margin to 9.8% from 11.0%, and from a weak monsoon that has flattened the tractor outlook. Still unproven are EV profitability without the incentive, pricing and cannibalisation for NU_IQ, whether the Indonesia export order repeats, and whether production can match stated capacity.",
+  "nothing_new_because": null
+ }
+}

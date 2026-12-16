@@ -1,0 +1,410 @@
+{
+ "symbol": "GOCLCORP",
+ "stamp": "5c433618c6bb68cc8b40aa7b3f73bbbc",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:43:27",
+ "usage": {
+  "input": 97138,
+  "output": 7929,
+  "seconds": 72
+ },
+ "cost_usd": 1.094264,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 12.0,
+   "sales_prev_ttm_cr": 13.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4.0,
+   "sales_growth_latest_quarter": 1.0,
+   "opm_pct": -352.0,
+   "industry": "Explosives",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 1198
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — GOCL Corporation Limited has submitted to the Exchange, the unaudited financial results for the quarter and half year ended September 30, 2025.",
+    "doc_id": "106442241",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Press Release — a press release dated November 17, 2025, titled \"GOCL concludes the sale of its subsidiary, IDL Explosives Ltd to Apollo Defence Industries\".",
+    "doc_id": "106447466",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "General Updates — GOCL concludes the sale of its subsidiary, IDL Explosives Ltd to Apollo Defence Industries.",
+    "doc_id": "106447497",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — 'Unaudited Financial Results for the period ended September 30, 2025, in Machine Readable Form / Legible copy, as per the NSE email dated December 15, 2025'.",
+    "doc_id": "106468285",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 15, 2025.",
+    "doc_id": "106468516",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Scheme of Arrangement — Scheme of Merger by Absorption of Hinduja National Power Corporation Limited ('HNPCL') into GOCL Corporation Limited ('GOCL')",
+    "doc_id": "106468538",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'Update on shifting of Registered Office'.",
+    "doc_id": "106484274",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — GOCL Corporation Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106530819",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — Update on monetization of land at Yelahanka, Bengaluru (Ecopolis)",
+    "doc_id": "106564345",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Commencement of commercial production/operations — Update on Electronics Manufacturing Services ( EMS ) Business",
+    "doc_id": "106583682",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "General Updates — update on leased land situated at Kukatpally, Hyderabad.",
+    "doc_id": "106594744",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — receipt of Observation Letter with no adverse observations from BSE Limited in relation to the Scheme of Merger.",
+    "doc_id": "106632202",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — receipt of Observation Letter with No Objection from National Stock Exchange of India Limited in relation to the Scheme of Merger.",
+    "doc_id": "106636773",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — Registered Office Address of the Company.",
+    "doc_id": "106641882",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — GOCL Corporation Limited has submitted to the Exchange, the audited financial results for quarter and year ended March 31, 2026.",
+    "doc_id": "106647970",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — the copy of Reminder Letter sent to holders of physical securities for furnishing of KYC details",
+    "doc_id": "106703945",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — GOCL Corporation Limited has submitted to the Exchange, the un-audited financial results for the quarter ended June 30, 2026 along with the Limited Review Reports.",
+    "doc_id": "106742370",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — 'Communication to Shareholders - TDS on Dividend'.",
+    "doc_id": "106766355",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Updates — 'Letter to Shareholders whose email addresses are not registered, providing Weblink of Annual Report for financial year 2025-26'.",
+    "doc_id": "106776848",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Updates — 'Typographical error in Annual Report 2025-26'.",
+    "doc_id": "106782129",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Updates — 'Update on monetization of land at Kukatpally, Hyderabad'.",
+    "doc_id": "106782159",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — Order from National Company Law Appellate Tribunal dated September 25, 2026",
+    "doc_id": "106794545",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Updates — 'Presentation made at the 65th Annual General Meeting held on September 29, 2026'.",
+    "doc_id": "106800126",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "General Updates — receipt of Order from National Company Law Tribunal dated October 08, 2026",
+    "doc_id": "106811622",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Outcome of Board Meeting — GOCL Corporation Limited has submitted to the Exchange, Unaudited Financial Results for the quarter and half year ended September 30, 2026",
+    "doc_id": "106822445",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 19, 2026 - Update on Scheme of Merger of HNPCL with GOCL",
+    "doc_id": "106822446",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"Strategic MoU with Blaze Automation\".",
+    "doc_id": "106859508",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'change in the Corporate Office of KFin Technologies Limited, Registrar and Share Transfer Agent'.",
+    "doc_id": "106875473",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "GOCL Corporation, a Hinduja Group company, has left its legacy explosives and detonators business: the Hyderabad energetics operations were discontinued and the subsidiary IDL Explosives was sold to Apollo Defence Industries with effect from November 15, 2025. What remains is a very small Electronics Manufacturing Services (EMS) business (income of ₹3.26 crore in FY 2025-26, 24% of standalone turnover) and Realty (renting and leasing of property, 50% of turnover), with discontinued operations making up the other 26%. Most of FY 2025-26 profit came from selling Hyderabad land, not from operations; the company reports itself debt free with more than ₹2,300 crore of cash and investments, and the sale proceeds are parked in inter-corporate loans. Reported sales for the last four quarters are only ₹12 crore, with an operating margin of -352% in the latest quarter.",
+  "new": [
+   {
+    "name": "Entry into thermal power through the merger of Hinduja National Power Corporation (HNPCL)",
+    "kind": "acquisition",
+    "what": "GOCL's board approved on December 15, 2025 a scheme to merge HNPCL, a Hinduja Group related party, into GOCL. HNPCL owns and operates a 1,040 MW (2×520 MW) coal-based power plant near Visakhapatnam with long-term power purchase and coal supply agreements. BSE and NSE issued observation letters in May 2026, and the NCLT on October 8, 2026 ordered meetings of shareholders and unsecured creditors. If it completes, GOCL becomes mainly a power generator, with a planned 600 MW brownfield expansion on the same site.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "In-principle board approval on August 29, 2025; scheme of merger approved on December 15, 2025",
+    "numbers": {
+     "revenue_cr": 2930.98,
+     "revenue_period": "FY 2025-26 (HNPCL's own income from operations, not yet part of GOCL's sales)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The proposed merger \"is expected to be completed shortly, subject to the requisite statutory and regulatory approvals\"; a 600 MW brownfield expansion is planned, with no cost or date given.",
+     "market": "Thermal capacity requirement of approximately 3,07,000 MW by 2034-35 against 2,11,855 MW installed as on 31.03.2023."
+    },
+    "numbers_note": "Converted from ₹ lakh (₹293098 lakhs = ₹2,930.98 crore). HNPCL's FY 2025-26 net profit was ₹260.54 crore, of which ₹181.57 crore was regulatory and exceptional income, and its net worth was ₹8,040.34 crore. The share exchange ratio is not in the documents provided.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "HNPCL reported ₹2,930.98 crore of income from operations in FY 2025-26 against GOCL's ₹12 crore of sales in the last four quarters. On completion, power would be almost all of the combined company's sales.",
+    "earnings_effect": "HNPCL reported net profit of ₹260.54 crore in FY 2025-26, but ₹181.57 crore of that was regulatory and exceptional income, so the underlying profit shown is about ₹79 crore. Management says the merger offers immediate cash flows and should strengthen the resilience of cash flows. The margin against GOCL's existing business is not stated, nor is the dilution from shares to be issued.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During FY 2025–26, HNPCL reported income from operations of ₹293098 lakhs, net profit of ₹26054 lakhs (including ₹18157 lakhs of regulatory and exceptional income), and a net worth of ₹804034 lakhs."
+     },
+     {
+      "doc": "R1",
+      "quote": "HNPCL offers significant long-term growth potential through a planned 600 MW brownfield expansion."
+     },
+     {
+      "doc": "F006",
+      "quote": "approved a scheme of merger by absorption of HNPCL into GOCL."
+     }
+    ],
+    "watch": "The merger still needs shareholder, creditor and NCLT approval, and it is a related-party deal in which the chairman himself says some tariff and regulatory issues need active management; auditors also flagged that earlier guarantees and security given for HNPCL and a sister company were not identified as related-party transactions at the time."
+   },
+   {
+    "name": "New EMS plant at Gummadidala and the move to design-led (ODM) electronics manufacturing",
+    "kind": "capacity",
+    "what": "The EMS unit was originally an in-house operation making chips for electronic detonators and is now being built into a standalone business. A new 3-acre facility at Gummadidala, near Hyderabad, became fully operational on April 8, 2026 when it received its factory licence. The company is positioning itself as an Original Design Manufacturing provider for automotive, electric vehicle, IoT, defence and industrial customers, and signed a memorandum of understanding with Blaze Automation in November 2026.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "New facility fully operational from April 8, 2026; EMS is described as now becoming an independent business vertical",
+    "numbers": {
+     "revenue_cr": 3.26,
+     "revenue_period": "FY 2025-26",
+     "share_of_sales_pct": 24,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "The annual report's chart of the Indian ODM-EMS market shows $87.13 billion for 2025 and $181.6 billion for 2035."
+    },
+    "numbers_note": "EMS income of ₹326 lakhs converted to ₹3.26 crore. The 24% share is of FY 2025-26 standalone turnover as given in the sustainability report. R&D spend was ₹0.79 crore. No capex figure for the new plant, capacity figure, order book or revenue target is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "EMS is already about a quarter of today's tiny turnover (₹3.26 crore), but the documents give no capacity, order book or revenue target to size it three years out. If the HNPCL merger completes, with ₹2,930.98 crore of income, EMS would be well under 2% of sales.",
+    "earnings_effect": "Not stated for EMS on its own. The company's latest quarter shows an operating margin of -352% on ₹4 crore of sales, so the remaining operations are loss-making at the operating level; the annual report speaks only of scope for efficiency and automation to support margin expansion.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Electronics Manufacturing Service (EMS) business achieved an income of Rs. 326 lakhs."
+     },
+     {
+      "doc": "F010",
+      "quote": "become fully operational on receipt of the factory license today."
+     },
+     {
+      "doc": "R1",
+      "quote": "MES was adopted only recently, and its benefits can be evaluated over time."
+     }
+    ],
+    "watch": "The business is very small, has no disclosed order book or customer wins, and the Blaze Automation tie-up is only an MoU with no stated value."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-15",
+    "kind": "acquisition",
+    "with": "Hinduja National Power Corporation Limited (HNPCL), a related party",
+    "what": "Scheme of merger by absorption of HNPCL into GOCL, approved by the board after review of the valuation report and share exchange ratio; the NCLT has since ordered meetings of shareholders and unsecured creditors.",
+    "opens": "Entry into thermal power generation with an operating 1,040 MW coal-based plant near Visakhapatnam and a planned 600 MW expansion.",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "approved a scheme of merger by absorption of HNPCL into GOCL."
+   },
+   {
+    "date": "2026-11-13",
+    "kind": "mou",
+    "with": "Blaze Automation",
+    "what": "Memorandum of understanding for product development and scaled electronics manufacturing.",
+    "opens": "A product-development and manufacturing relationship for the EMS business; no terms, volumes or value are given.",
+    "value_cr": null,
+    "doc": "F027",
+    "quote": "Strategic MoU with Blaze Automation"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "India's projected need for coal and lignite power capacity is well above what is installed, which has renewed interest in thermal generation; this helps GOCL only if the HNPCL merger completes.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Thermal capacity requirements (coal and lignite) are estimated at approximately 3,07,000 MW by 2034–35."
+   },
+   {
+    "condition": "The Visakhapatnam region where HNPCL's plant sits is drawing industrial and data-centre investment, which the company expects to lift local electricity demand.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "HNPCL operates in a region that is rapidly emerging as a strategic hub for industrial development and data centre investments, driving sustained growth in electricity demand."
+   },
+   {
+    "condition": "Government incentive schemes for electronics and components manufacturing support demand for Indian EMS providers.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "GoI has expanded the Electronics Components Manufacturing Scheme with an outlay of ₹40,000"
+   },
+   {
+    "condition": "Rising wages, logistics and raw material costs are squeezing electronics manufacturing services companies.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "A major obstacle for electronic manufacturing services (EMS) companies is the rising cost of doing business."
+   }
+  ],
+  "summary": "GOCL is no longer an explosives company: it sold IDL Explosives, closed its energetics operations, and is now a cash-rich shell with a tiny electronics manufacturing business and land being sold. No call transcripts or presentations were among the documents, so this rests on the annual report and exchange filings. The one new thing that matters is the proposed merger of Hinduja National Power Corporation, a group company with a 1,040 MW coal plant that reported ₹2,930.98 crore of income and ₹260.54 crore of net profit in FY 2025-26 (₹181.57 crore of it regulatory and exceptional), against GOCL's own ₹12 crore of sales. If it completes, power becomes almost the whole company; the NCLT ordered shareholder and creditor meetings in October 2026, but approvals are still pending and the share exchange ratio is not in these documents. The new EMS plant at Gummadidala is operational, but the business earned only ₹3.26 crore in FY 2025-26 and has no disclosed orders or targets. Separately, land sales drive reported profit: about 157 of 264.5 acres at Hyderabad are sold, and the board approved selling the Bengaluru Ecopolis project for about ₹2,261 crore, of which GOCL is entitled to about ₹815 crore, received in tranches. Unproven or at risk are the merger's completion and terms, HNPCL's tariff and regulatory issues, the related-party lapses flagged by auditors, the remaining Hyderabad land still mortgaged for HNPCL's loan, and an Endowment Tribunal order directing GOCL not to alienate its land.",
+  "nothing_new_because": null
+ }
+}

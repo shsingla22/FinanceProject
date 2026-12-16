@@ -1,0 +1,638 @@
+{
+ "symbol": "TATACAP",
+ "stamp": "32af69bb770f1a939aacd29fa25d99d1",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:38:28",
+ "usage": {
+  "input": 179683,
+  "output": 11731,
+  "seconds": 107
+ },
+ "cost_usd": 1.906704,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 34300.0,
+   "sales_prev_ttm_cr": 29984.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 9342.0,
+   "sales_growth_latest_quarter": 0.20744474602559126,
+   "opm_pct": 27.0,
+   "industry": "Non Banking Financial Company (NBFC)",
+   "broad_industry": "Finance",
+   "market_value_rank": 66
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106840681",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106722075",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106604652",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106506700",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106830447",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-28",
+    "title": "Investor presentation",
+    "doc_id": "106713647",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Action(s) taken or orders passed — the disclosure under Regulation 30 of the SEBI LODR with respect to the settlement order passed by SEBI.",
+    "doc_id": "106460237",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Updates — Re-submission of machine-readable form / legible copy of Financial Results for the quarter and half year ended September 30, 2025.",
+    "doc_id": "106466035",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Updates — Intimation under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015.",
+    "doc_id": "106473879",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Action(s) taken or orders passed — the disclosure under Regulations 30 and 51 of the SEBI LODR with respect to the settlement order passed by SEBI for erstwhile Tata Motors Finance Limited, now merged with Tata Capital Limited.",
+    "doc_id": "106475609",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — change of name of Joint Statutory Auditor pursuant to its conversion from Firm to LLP.",
+    "doc_id": "106498137",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Outcome of Board Meeting — Unaudited Financial Results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106500933",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Press Release — a press release dated January 19, 2026, titled \"Tata Capital Limited has informed the Exchange about Press Release on Unaudited Financial Results for the quarter and nine months ended December 31, 2025.\".",
+    "doc_id": "106500946",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Acquisition — Disclosure under Regulation 30 of SEBI Listing Regulations.",
+    "doc_id": "106541356",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — the disclosure under Regulation 30 of the SEBI Listing Regulations in respect of the approval by the Board of Directors of Tata Capital Housing Finance Limited, wholly owned subsidiary of the Company, for the offer and issuance of equity shares on rights basis to Tata Capital Limited.",
+    "doc_id": "106544497",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Acquisition — Disclosure under Regulation 30 of SEBI Listing Regulations.",
+    "doc_id": "106552847",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "General Updates — disclosure under Regulation 30 of SEBI Listing Regulations regarding receipt of Income Tax Order",
+    "doc_id": "106563251",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "General Updates — Conference call with Media in respect of the Audited Standalone and Consolidated Financial Results of the Company for the quarter and year ended March 31, 2026.",
+    "doc_id": "106593522",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Outcome of Board Meeting — Tata Capital Limited has submitted to the Exchange, the Audited Standalone and Consolidated Financial Results for the quarter and year ended March 31, 2026.",
+    "doc_id": "106598216",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Press Release — a press release dated April 23, 2026, titled \"Tata Capital Limited has informed the Exchange about Press Release on Audited Standalone and Consolidated Financial Results for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106598239",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Change in Management — Disclosure under Regulation 30 of SEBI LODR Regulations - Resignation of Senior Management Personnel of the Company",
+    "doc_id": "106611206",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106611214",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Change in Management — Disclosure under Regulation 30 of SEBI LODR Regulations - Change in Senior Management Personnel of the Company.",
+    "doc_id": "106615930",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Change in Management — change in Chief Risk Officer of the Company (Senior Management Personnel).",
+    "doc_id": "106659804",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106659806",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Outcome of Board Meeting — Tata Capital Limited has informed the Exchange that Board of Directors at its meeting held on June 17, 2026, approved raising of funds by way of issuance of Non-Convertible Debentures, on a private placement basis, subject to the approval of Shareholders.",
+    "doc_id": "106665228",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Communication sent to shareholders with respect to Tax Deduction at Source on Dividend.",
+    "doc_id": "106681268",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Acquisition — Disclosure under Regulation 30 of SEBI Listing Regulations with respect to acquisition.",
+    "doc_id": "106695085",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Appointment — Appointment of M/s. T. P. Ostwal & Associates LLP as Statutory Auditors of the Company.",
+    "doc_id": "106695086",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "General Updates — Tata Capital Limited has informed the Exchange that the Annual General Meeting of the Company is scheduled on Wednesday, August 19, 2026 at 11.00 a.m.",
+    "doc_id": "106695088",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Press Release — a press release dated July 13, 2026, titled \"Tata Capital limited Enters Gold Loans Through Acquisition of Yogloans\".",
+    "doc_id": "106695127",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — Tata Capital Limited has informed the Exchange with respect to approval of the pricing, tenure and other terms of the senior notes.",
+    "doc_id": "106699246",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Press Release — a press release dated July 15, 2026, titled \"Tata Capital Limited has informed the Exchange regarding a press release titled \"Tata Capital Limited Raises USD 400 Million Through Second Issuance from International Bond Markets\"",
+    "doc_id": "106699258",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — Conference call with Media in respect of the Unaudited Standalone and Consolidated Financial Results of the Company for the quarter ended June 30, 2026.",
+    "doc_id": "106706874",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — Business Responsibility and Sustainability Report for FY 2025-26 , which also forms part of the Annual Report for FY 2025-26.",
+    "doc_id": "106708191",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "General Updates — Pursuant to Regulation 36(1)(b) and 58(1)(b) of SEBI LODR Regulations, 2015, the Company has dispatched letters providing weblink and QR code for accessing the Annual Report for FY 2025-26.",
+    "doc_id": "106711168",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — Tata Capital Limited has submitted to the Exchange, the Unaudited Financial results for the quarter ended June 30, 2026.",
+    "doc_id": "106713624",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Change in Management — Re-Appointment of Ms. Sarita Kamath as Chief Compliance Officer of the Company",
+    "doc_id": "106713630",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — Press Release on Unaudited Standalone and Consolidated Financial Results of the Company for the quarter ended June 30, 2026.",
+    "doc_id": "106713640",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Change in Management — Disclosure under Regulation 30 of SEBI LODR Regulations - Change in Senior Management Personnel of the Company",
+    "doc_id": "106776177",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "General Updates — Conference call with Media in respect of the Unaudited Standalone and Consolidated Financial Results of the Company for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106822305",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Tata Capital Limited has submitted to the Exchange, the Unaudited Financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106830409",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — the enhancement of the limit of the existing Medium Term Note programme of the Company.",
+    "doc_id": "106830428",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Tata Capital Limited has informed the Exchange about Press Release on Unaudited Standalone and Consolidated Financial Results of the Company for the quarter and half year ended September 30, 2026.\".",
+    "doc_id": "106830438",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI Listing Regulations with respect to acquisition.",
+    "doc_id": "106875887",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Tata Capital is a diversified non-bank lender (Tata Sons holds 78.8%) with net assets under management (AUM) of ₹3,08,030 crore at September 2026, lent through about 1,515 branches to 9.2 million customers. Retail loans are 56.7% of AUM (home loans 15.6%, loan against property 14.2%, personal and business loans 9.1%, motor finance 7.7%), SME loans 28.7% and corporate loans 14.6%. Its wholly owned housing finance subsidiary carries ₹95,098 crore of AUM. Smaller non-lending businesses are private equity funds, wealth management and insurance distribution.",
+  "new": [
+   {
+    "name": "Gold loans (Yogloans acquisition plus organic launch)",
+    "kind": "business_line",
+    "what": "Tata Capital had no gold loan book. In July 2026 it agreed to buy about 88.6% of Yogakshemam Loans (Yogloans), a Kerala-based gold lender with ₹708 crore of AUM and 162 branches in four southern states, and the Reserve Bank of India approved the purchase on 1 December 2026. Management also said in October 2026 that its own organic gold loan business would start in the coming month. It opens a secured retail product the company did not have.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Acquisition announced 13 July 2026; RBI approval dated 1 December 2026; organic launch expected around November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 25,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About 500 plus branches and a portfolio of approximately ₹4,000 crore to ₹5,000 crore within 2.5 to 3 years of completing the acquisition",
+     "market": "Described only as a very large market; no figure given"
+    },
+    "numbers_note": "No revenue is stated for Yogloans; the figures are loan book (AUM ₹708 crore at March 2026, about 85% gold loans, net worth ₹115 crore). The 25% growth is Yogloans' gold loan AUM CAGR over FY22-26. The deal values Yogloans at a pre-money equity value of up to ₹318 crore, with about ₹93 crore of fresh capital going into the company; the documents do not state completion.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The target book of ₹4,000-5,000 crore in about three years is at most 1.6% of today's ₹3,08,030 crore AUM, and less of the larger book implied by the guided 23-25% growth. The documents give no gold loan yield to convert this into income.",
+    "earnings_effect": "Management describes gold loans as secured, with extremely low credit costs and potential to grow at high return on assets, and as helping both growth and margins. No profit figure is given, and adding 500 branches implies an investment phase.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "From the time we acquire, over the next 2-1/2 years to 3 years, we expect to add close to about 500 plus branches and build a portfolio of approximately INR4,000 crores to INR5,000 crores over the next 3 years."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, Manju, we do not have a gold portfolio at this point of time. Our organic business should start in the coming month with the launch of that business."
+     },
+     {
+      "doc": "F039",
+      "quote": "the Target Company has received approval from the Reserve Bank of India"
+     }
+    ],
+    "watch": "The company is a late entrant with no book of its own yet, gold prices were described as falling on the October call, and even the full target is tiny against group AUM."
+   },
+   {
+    "name": "Motor finance turnaround (former Tata Motors Finance, moving to a multi-brand model)",
+    "kind": "acquisition",
+    "what": "Tata Motors Finance, a commercial vehicle lender, was merged into Tata Capital in May 2025. The company is reshaping it from a captive Tata lender into a multi-manufacturer one: non-Tata makers were 30% of new vehicle disbursements in Q2 FY27 against 0% in Q4 FY25, and branches and staff have been cut. The book has been deliberately shrunk from ₹33,513 crore in March 2025 to ₹23,591 crore in September 2026. The business broke even in Q3 FY26 and has been profitable since Q4 FY26.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Merger completed 8 May 2025 (appointed date 1 April 2024)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Portfolio to stabilise in Q3 FY27 and grow from Q4 FY27; return on assets of 2% for this business by FY28",
+     "market": null
+    },
+    "numbers_note": "Figures are loan book, not revenue: AUM ₹23,591 crore, 7.7% of group AUM at September 2026; Q2 FY27 disbursements ₹2,383 crore; gross stage 3 loans 8.7%; profit of ₹43 crore in Q4 FY26. A macro provision of about ₹30 crore was created in Q2 FY27.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "It is 7.7% of AUM today, and management said in January 2026 it would grow more slowly than the rest of the book and settle at about 7% to 8% of AUM. It is a higher-yield product (disbursal yields of 14-15% for vehicle finance), so its share of income may be somewhat higher than its share of AUM.",
+    "earnings_effect": "It currently pulls group returns down: return on assets is 2.3% including motor finance and 2.5% excluding it. Reaching the 2% target for this business by FY28 would narrow that gap; the levers named are yield, cost efficiency and lower credit costs.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We expect the portfolio to stabilize in Q3 and start growing from Q4."
+     },
+     {
+      "doc": "T1",
+      "quote": "In fact, proportion of that book used to be 14.5% in our total book in March '25, which is now down to about 7.7%."
+     },
+     {
+      "doc": "T2",
+      "quote": "but we want to stay with our stated objective of getting to a 2% ROA by FY28."
+     }
+    ],
+    "watch": "The return to growth has slipped from the first half of FY27 (said in January and April 2026) to Q4 FY27, bad loans in this book rose to 8.7%, and commercial vehicle lending is cyclical and exposed to fuel prices."
+   },
+   {
+    "name": "Micro housing loans",
+    "kind": "product",
+    "what": "Within the housing finance subsidiary the company is building a micro housing book: home loans of about ₹9 lakh at yields of 15-16%, sold in smaller towns. The book was about ₹1,200 crore in mid-2026 and ₹1,363 crore at September 2026, and branch expansion in housing is being directed at affordable and micro housing (23 new locations in Q2 FY27). Management has also said it is pivoting toward a 'near prime' segment to avoid competing with banks on the cheapest home loans.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Not stated; first sized separately in the July 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Grow the micro housing book by 100% in FY27 and maybe another 50% to 60% the following year; affordable and micro combined to grow closer to 30%",
+     "market": null
+    },
+    "numbers_note": "Figures are loan book, not revenue: ₹1,363 crore, about 1% of the housing subsidiary's AUM, at September 2026. In April 2026 management said micro housing was growing at over 50%.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Doubling ₹1,200 crore in FY27 and adding 50-60% the next year gives roughly ₹3,700 crore, about 1% of today's ₹3,08,030 crore group AUM.",
+    "earnings_effect": "Higher yield than the rest of the housing book (15-16% against 11-12% for affordable); management presents it as supporting margins where prime home loans are under pricing pressure. No profit figure is stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So, currently this book is around Rs. 1200 crores and we plan to grow it by 100% for this financial year and maybe another 50% to 60% for the subsequent year."
+     },
+     {
+      "doc": "T1",
+      "quote": "We also added 23 locations across affordable and micro-housing during the quarter"
+     }
+    ],
+    "watch": "The book is very young and growing fast, so credit quality has not been tested, and it is too small to move group numbers."
+   },
+   {
+    "name": "Re-acceleration of high-margin retail lending (personal, business, microfinance, two-wheeler, affordable housing, vehicle loans)",
+    "kind": "product",
+    "what": "These are existing products, not new ones, but the change in pace matters for earnings. After cutting back unsecured lending about two and a half years ago, the company has scaled disbursements back up since Q1 FY26. Disbursements in these products grew 40% year on year in Q2 FY27 while their book grew 14%, up from 5% in Q3 FY26. Management expects book growth to match overall growth by Q4 FY27 and exceed it from FY28.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Disbursements scaled up from Q1 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 14,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "High-margin book growth to mirror overall portfolio growth by Q4 FY27 and exceed it from the next financial year; unsecured retail to rise toward 15% of AUM from 10.4%",
+     "market": null
+    },
+    "numbers_note": "The 14% is year-on-year AUM growth of the high-margin retail products in Q2 FY27; disbursements grew 40%. These products are about 25% of net AUM. No revenue is stated for them.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "They are about 25% of AUM today at disbursal yields of 11% to 25%, above the rest of the book, and are guided to grow faster than the 23-25% overall rate from FY28. Their share of income should therefore sit above a quarter, though the documents state no income figure.",
+    "earnings_effect": "Positive for margins: management says two-thirds of the planned rise in return on assets from 2.3% toward the 2.5-2.7% FY28 guidance should come from margin improvement, helped by this mix shift. In July 2026 it targeted a 10 basis point margin gain for FY27, but margins fell about 10 basis points in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Disbursements across these businesses grew by 40% year-on-year, while AUM growth increased to 14%, up from 10% in Q1, while maintaining healthy yields."
+     },
+     {
+      "doc": "T1",
+      "quote": "And this AUM growth of 14%, we expect it to increase with every quarter."
+     }
+    ],
+    "watch": "These are the products where bad loans rose in FY25, and the promised margin gain has not yet shown: Q2 FY27 margins fell rather than rose."
+   },
+   {
+    "name": "Company-wide AI deployment in underwriting, operations, servicing and collections",
+    "kind": "technology",
+    "what": "The company has moved from AI pilots to using AI across lending: about 70% of retail applications are processed through AI-led workflows, over 95% of personal and business loan underwriting uses its AI credit tools, and AI bots handle over 95% of pre-delinquency calls. This is a cost and productivity lever, not a revenue line. It shows up as headcount growing 6% against AUM growth of 26%, and cost-to-income falling to 35.3% from 39.7% a year earlier.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Described as moving from pilots to enterprise-wide deployment over the few quarters before January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Further improvement of close to 10 to 15 basis points on return on assets over the next two years from these technologies; cost-to-income of 33-34% by FY28",
+     "market": null
+    },
+    "numbers_note": "No spend or revenue figure is stated. The presentation cites about 43% productivity gain in operations and over 28% lower operations cost per file.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This reduces costs and does not generate sales, so it cannot be sized as a share of sales. The stated benefit is 10 to 15 basis points of return on assets over two years.",
+    "earnings_effect": "Lowers operating cost: management expects income to grow about 25% against cost growth of about 15%, and one-third of the planned rise in return on assets to come from operating leverage.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "and we expect further improvement over the next 2 years of close to 10 basis points to 15 basis points on ROA because of the use of these technologies."
+     },
+     {
+      "doc": "T1",
+      "quote": "Against year-on-year AUM growth of 26%, our headcount increased by just 6%, reflecting sustained gains in employee productivity and operating leverage across the organization."
+     }
+    ],
+    "watch": "The savings are management's own attribution and peers are making similar claims, so the edge may be competed away."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-13",
+    "kind": "acquisition",
+    "with": "Yogakshemam Loans Limited (Yogloans) and its selling shareholders",
+    "what": "Agreement to acquire about 88.6% of Yogloans through a purchase of shares and a subscription to new shares, at a pre-money equity value of up to ₹318 crore with about ₹93 crore of primary capital. The RBI approved it by letter dated 1 December 2026.",
+    "opens": "Entry into gold loans, with an existing ₹708 crore book, 162 branches in southern India and an experienced team.",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "Upon completion of the transaction contemplated under the SSPA, the Target will become a subsidiary of the Company."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "System credit demand is strong, with bank and non-bank lending growing in the high teens and festive demand described as buoyant in vehicles and dealer supply chain finance.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Credit momentum remained healthy through the second quarter with bank lending growing by over 19% in September and NBFC lending by about 16% in August."
+   },
+   {
+    "condition": "Interest rates have turned up: the RBI raised the repo rate in October 2026 and management expects about two more hikes this financial year. Cost of funds rose to 7.33% and margins fell about 10 basis points in Q2 FY27. Management says 66% of assets against 48% of liabilities are floating, and it raised lending rates 20-25 basis points from 1 November, so it expects the effect to be neutral to positive.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "In October, the MPC raised the repo rate by 25 basis points to 5.50% and shifted its stance from neutral to calibrated tightening amid rising inflationary pressures from food and energy prices."
+   },
+   {
+    "condition": "RBI draft norms that would restrict revolving credit (flexi or overdraft-style loans) by non-bank lenders. The company is piloting alternative products and has not cut exposure.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "what we will not be able to convert into a standard term loan, that impact for us was coming at 3% to 4% of our AUM."
+   },
+   {
+    "condition": "Draft insurance regulations that would cap the commission lenders earn on distributing insurance. The company has not quantified the hit to fee income and plans to offset it through margins, fees and cost.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "While the proposed changes could have implications for the industry, it is premature to quantify the impact until the final regulations are issued."
+   },
+   {
+    "condition": "Price competition from banks in prime home loans is squeezing yields in the housing business.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "And another 5 bps impact is happening more because of competitive intensity in the prime home loans business."
+   }
+  ],
+  "summary": "The only thing genuinely new to Tata Capital is gold loans: it agreed in July 2026 to buy 88.6% of Yogloans (₹708 crore book, 162 branches), received RBI approval on 1 December 2026, and is starting its own gold lending alongside. Even at the stated target of ₹4,000-5,000 crore in about three years, that is under 2% of a ₹3,08,030 crore book, so it cannot move group sales or profit much. Larger for earnings are changes within existing businesses. The first is the motor finance business merged in May 2025 (7.7% of AUM), which is being rebuilt as a multi-brand lender with a 2% return-on-assets target for FY28. The second is renewed growth in high-margin retail loans (about 25% of AUM, disbursements up 40%). The third is AI-led cost savings that management values at 10-15 basis points of return on assets. Together these underpin FY28 guidance of 23-25% AUM growth, 2.5-2.7% return on assets (2.3% now) and 17-18% return on equity (14% now). Still unproven are the motor finance return to growth (slipped to Q4 FY27), the margin improvement (margins fell in Q2 FY27 as funding costs rose), and the effect of pending rules on revolving credit (3-4% of AUM) and insurance commissions. Management also expects to need fresh capital in the second half of FY28.",
+  "nothing_new_because": null
+ }
+}

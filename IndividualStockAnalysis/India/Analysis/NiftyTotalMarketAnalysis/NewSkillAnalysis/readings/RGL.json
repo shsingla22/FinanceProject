@@ -1,0 +1,672 @@
+{
+ "symbol": "RGL",
+ "stamp": "d7e6ffa2420c0b861c064d46e1893f98",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:39:13",
+ "usage": {
+  "input": 103920,
+  "output": 14100,
+  "seconds": 131
+ },
+ "cost_usd": 1.39536,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3210.0,
+   "sales_prev_ttm_cr": 2300.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 694.0,
+   "sales_growth_latest_quarter": 0.271062271062271,
+   "opm_pct": 7.0,
+   "industry": "Gems, Jewellery And Watches",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 1215
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106863875",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106742122",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106654543",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106536981",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448792",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-05-28",
+    "title": "Investor presentation",
+    "doc_id": "106646246",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-02-12",
+    "title": "Investor presentation",
+    "doc_id": "106532658",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Renaissance Global Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106442866",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Board meeting held on November 13, 2025.",
+    "doc_id": "106442888",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "General Updates — Jean Dousset Celebrates the Successful Launch of Its New York City Boutique.",
+    "doc_id": "106453131",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — Update on Direct-to-Consumer (D2C) Business",
+    "doc_id": "106461496",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Incorporation — Intimation of establishment of a wholly owned step-down subsidiary Company in Dubai",
+    "doc_id": "106462399",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — Appointment of Investors Relations Agency.",
+    "doc_id": "106529625",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Renaissance Global Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532607",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Board meeting held on February 12, 2026.",
+    "doc_id": "106532632",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — '' Report of auditors on financial statements for the quarter and nine months ended December 31, 2025 with UDIN'.",
+    "doc_id": "106533529",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — Investor Presentation. we are enclosing herewith the Investor Presentation which shall be presented to the Investors/Analysts.",
+    "doc_id": "106544487",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — Presentation of Investor / Analyst meet, please find enclosed herewith the revised Investor Presentation.",
+    "doc_id": "106545119",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — launched of ISSH&#332; , a new lab-grown diamond jewellery collection developed in collaboration with Shibani Akhtar.",
+    "doc_id": "106570761",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "General Updates — General Updates about Strengthens Balance Sheet with Approx. Rs. 123 Crore Debt Reduction in Q4 FY26",
+    "doc_id": "106583218",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "General Updates — RGL: Renaissance Global Limited has informed the Exchange that the date of Press Release- Renaissance Global Strengthens Balance Sheet with Approx. Rs.123 Crore Debt Reduction in Q4 FY26 , submitted with the exchanges was inadvertently mentioned as April 08, 2025 instead of April 08, 2026. The Revised Press Release of subject matter with corrected date is enclosed herewith for updating our investo",
+    "doc_id": "106583414",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — a press release.",
+    "doc_id": "106625717",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Renaissance Global Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106646217",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Updates — 'Financial Statement for the year ended March 31, 2026'.",
+    "doc_id": "106646240",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Change in Management — Appointment of Internal Auditor of the Company",
+    "doc_id": "106646322",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Updates — Intimation of Regulation 7(2)(a) of SEBI (PIT) Regulation 2015",
+    "doc_id": "106660708",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Updates — '\"Renaissance Global Limited has informed the Exchange about disclosure under RegulatiRenaissance Global Limited has informed the Exchange regarding the receipt of Intimationunder Regulation 7(2)(a) of the SEBI (PIT) Regulations 2015 from Sumit Shah.\"'.",
+    "doc_id": "106661006",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Change in Management — resignation of Senior Management Personnel",
+    "doc_id": "106700140",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106700172",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Press release regarding opening of the third retail store of Jean Dousset in the United States at San Francisco\".",
+    "doc_id": "106714769",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Renaissance Global Limited has submitted to the Exchange, the Financial Results for the first quarter ended Jun 30, 2026.",
+    "doc_id": "106732177",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106732217",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Other Restructuring — internal Corporate Restructuring of Renaissance Global Limited (RGL) Group Companies.",
+    "doc_id": "106732235",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — withdrawal of re-classification Application filed under Regulation 31A of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106732274",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — \"Press Release and presentation on earnings for Q1& FY27\".",
+    "doc_id": "106732337",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106764891",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — Renaissance Global Limited has informed the Exchange that Renaissance Global Limited honored with IGJA 2024-25 in Silver Jewellery category at the 52nd India Gem & Jewellery Awards",
+    "doc_id": "106780781",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — Rejection of RGL s re-classification application under Regulation 31(A)of the SEBI (LODR) Regulations, 2015",
+    "doc_id": "106789762",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106809444",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "General Updates — termination of Investor Relations Agency Agreement.",
+    "doc_id": "106816365",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — Appointment of Investor Relations Agency",
+    "doc_id": "106820448",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Opening of new store of Jean Dousset at Newbury Street in Boston\".",
+    "doc_id": "106843417",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Renaissance Global Limited has submitted to the Exchange, Outcome of the Board Meeting held on November 06, 2026.",
+    "doc_id": "106849825",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Press Release on results for Q2 & H1 FY27\".",
+    "doc_id": "106849891",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Earning Presentation for the quarter ended September 30, 2026",
+    "doc_id": "106849905",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Press Release — a press release dated November 20, 2026, titled \"Opening of new store of Jean Dousset at Washington D.C.\".",
+    "doc_id": "106866927",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Renaissance Global designs and makes diamond-studded and lab-grown-diamond jewellery, sold mainly in the US, with some sales in Canada, the UK and Asia. In FY26 revenue excluding bullion sales was ₹2,572 crore: about 77% (₹1,976 crore) was Customer Brands, which is jewellery made for retailers; about 12% (₹308 crore) was Licensed Brands, now centred on Disney; and about 11% (₹287 crore) was Owned Brands sold direct to consumers, chiefly With Clarity and Jean Dousset. Reported sales also include zero-margin bullion sold to contract manufacturers (₹241.6 crore in FY26, ₹146 crore in H1 FY27). The company is deliberately exiting consignment-heavy retail customers worth about ₹400 crore of annual revenue.",
+  "new": [
+   {
+    "name": "Jean Dousset luxury lab-grown diamond brand and US boutique rollout",
+    "kind": "acquisition",
+    "what": "Jean Dousset is a US luxury lab-grown diamond engagement-ring brand sold online and through appointment-based boutiques. Renaissance first bought about 38% in early 2025, then exercised an option to reach 65%, and consolidates it in full. It has gone from one store at acquisition to five (Los Angeles, New York, San Francisco, Boston, Washington D.C.) and targets eight by the end of FY27. It matters because it gives a manufacturer a high-gross-margin retail brand of its own, in a niche management says has no other luxury competitor.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Investment made in January/February 2025; New York boutique opened November 2025, San Francisco July 2026, Boston 4 November 2026, Washington D.C. 20 November 2026.",
+    "numbers": {
+     "revenue_cr": 100,
+     "revenue_period": "FY26, approximate (management: last year's sales were approximately INR100-odd crores); FY27 expected at ₹160-175 crore",
+     "share_of_sales_pct": null,
+     "growth_pct": 50,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "8 boutiques by the end of FY27; each boutique targeted at ₹25-30 crore of annual sales with a payback of about 12 to 15 months; Jean Dousset sales of about ₹160-175 crore in FY27.",
+     "market": "Management says there are more than 30 US cities that can each support a boutique, with the UK, Canada and Australia as later options."
+    },
+    "numbers_note": "Growth is stated as higher than 50% for Q2 FY27. Capital per store, including inventory, is stated as ₹10-12 crore; no total capex figure is given. The total paid for the 65% stake is stated as USD6 million to USD6.5 million and is not converted here. Figures have moved between calls: sales per store was ₹30-35 crore on the May call and ₹25-30 crore now; payback was under one year in August and 12-15 months now; the FY27 store target rose from 6 (May) to 7 (August) to 8 (November); average order value was quoted as USD8,000 in August and USD5,500 in November.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "FY27 sales of ₹160-175 crore were earned with only two stores open at the start of the year. Eight stores at ₹25-30 crore each is ₹200-240 crore from stores alone, before online sales and the six further stores management planned for FY28 on the August call. Against trailing sales of ₹3,210 crore, and a customer-brands run rate falling to ₹1,400-1,500 crore, that is above 10% of sales in about three years.",
+    "earnings_effect": "Much higher margin than the rest of the company: 68% gross margin and about 43% store-level contribution before advertising. Marketing was about 25% of sales in FY26 and is expected at 17-18% in FY27 because the national campaign does not grow with store count. Offsets: 35% of the profit belongs to minority holders, only about 25% of what it sells is made in-house (12-18 months to bring it all in), and new stores take 14 to 25 weeks to mature.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The total sales of Jean Dousset for the current year would be approximately INR160 crores to INR175 crores, and that would be 100% of the revenues."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are progressing with the next phase of expansion and expect to open 4 additional boutiques across Washington D.C., Chicago, Miami and Dallas over the coming few months, taking our total network to 8 boutiques by the end of FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "So the realized gross margin is 63% on With Clarity and 68% on Jean Dousset."
+     }
+    ],
+    "watch": "Only Los Angeles and New York have a full year of trading; the ₹25-30 crore per store and 12-15 month payback for smaller cities rest on a few months of San Francisco data and exclude advertising."
+   },
+   {
+    "name": "With Clarity digital-first fine jewellery brand",
+    "kind": "acquisition",
+    "what": "With Clarity is an online US engagement-ring and fine-jewellery brand acquired in 2022. Customers pick a company-designed setting and a lab diamond listed by outside vendors, and the piece is made to order, so inventory turns 6-7 times. It is older than Jean Dousset but has only now become a meaningful, fast-growing part of sales and is the larger of the two owned brands.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Acquired in 2022.",
+    "numbers": {
+     "revenue_cr": 220,
+     "revenue_period": "current annual run rate / FY27 expectation",
+     "share_of_sales_pct": null,
+     "growth_pct": 25,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About ₹220 crore of the ₹375 crore owned-brand revenue expected for FY27; management says it will keep growing, but more slowly than Jean Dousset.",
+     "market": null
+    },
+    "numbers_note": "Growth is stated as mid-20s in November 2026 (about 20% in August); 25 is used for that. Revenue at acquisition is given as around ₹60-65 crore on the November call and around ₹40 crore on the May call.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹220 crore growing at the stated mid-20s rate for three years is roughly ₹430 crore. That is a little over 10% of trailing sales of ₹3,210 crore, and more if customer-brand sales shrink as guided. It sits at the low end of the band.",
+    "earnings_effect": "63% gross margin after discounts and shipping, but advertising is in the mid-30s as a percentage of sales. EBITDA margin is stated at about 11-13%, above the company's 7-8%. Management says digital-only brands get less operating leverage on advertising than a store model.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "However, having said that, we've obviously scaled the business, as I mentioned, from around INR65 crores when we acquired to INR220 crores currently."
+     },
+     {
+      "doc": "T2",
+      "quote": "So I think WithClarity is currently at a revenue run rate of about INR220-odd crores and it's growing at a healthy clip of about 20% or so."
+     }
+    ],
+    "watch": "Management itself says With Clarity is much smaller than Brilliant Earth and Blue Nile in a crowded segment, with advertising costs that do not fall much as it grows."
+   },
+   {
+    "name": "Enchanted Disney Fine Jewelry sold direct to consumers",
+    "kind": "product",
+    "what": "Renaissance is the exclusive fine-jewellery licensee for Disney and has dropped its other licences (NFL, Netflix, Harry Potter, Hallmark) to concentrate on it. It historically sold Disney jewellery through retail partners and is now pushing its own website. The licensed segment as a whole shrank during this clean-up (₹308 crore in FY26 against ₹393 crore in FY25).",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Direct-to-consumer focus for licensed brands described in May 2026 as a push of the last few months; the licence itself is older.",
+    "numbers": {
+     "revenue_cr": 125,
+     "revenue_period": "FY27 forecast for licensed-brand direct-to-consumer revenue",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Part of the goal of ₹1,000 crore direct-to-consumer revenue by FY29 (owned brands plus licensed direct-to-consumer), with segment operating margin of at least 15%; licensed-brand margin expected back at 14-15%.",
+     "market": null
+    },
+    "numbers_note": "Management cited 30% to 40% organic growth in this channel (May 2026) without a single figure, so growth is left null.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About ₹125 crore in FY27, growing at the stated 30-40%, would be roughly ₹275-340 crore in three years. That is about 8-10% of trailing sales of ₹3,210 crore. The documents give no separate target for it within the ₹1,000 crore goal.",
+    "earnings_effect": "Licensed-brand EBITDA margin fell to 13.1% in FY26 from 14.5% because of licence exit costs, and an analyst put Q1 FY27 at 10.9%. Management expects a return to 14-15%. Advertising on licensed direct-to-consumer sales is about 30% of sales.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So currently, our direct-to-consumer revenues are forecast to be about INR375 crores from our own brands and about INR125 crores from the licensed brands."
+     },
+     {
+      "doc": "T3",
+      "quote": "The website is called Enchanted Disney Fine Jewelry and because of this focus, we've been seeing a 30% to 40% organic growth in this channel."
+     }
+    ],
+    "watch": "The brand belongs to Disney, not Renaissance, and the licensed segment's sales and margin were still falling in the latest reported figures."
+   },
+   {
+    "name": "UAE manufacturing base (Renaissance Jewellery Middle East FZCO)",
+    "kind": "capacity",
+    "what": "After US tariffs on Indian goods in August 2025, the company moved the country of origin for its US business to the UAE. It first used third-party casters there, then set up its own Dubai subsidiary and factory. The move protects the US export business rather than adding sales. It is also why reported revenue carries zero-margin bullion sales to contractors.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Subcontracting in the UAE from August-October 2025; subsidiary established 5 December 2025; own facility described as ready and operational in February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue is attributed to the facility. Related bullion sales were ₹241.6 crore in FY26 and ₹146 crore in H1 FY27 at zero margin. In February 2026 management said bullion sales would stop; in August and November 2026 it said they continue because of contract manufacturing in the US and Middle East, with an accounting change likely in FY28.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is a production base for existing US sales, not a new revenue line, and the documents give no sales figure for it.",
+    "earnings_effect": "A cost: management put the extra manufacturing cost at about 1% of revenue (about ₹4-5 crore in Q2 FY26). The company is applying for US tariff refunds, part of which it expects to share with customers; no amount is given.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "So I think that we've established a manufacturing facility in the Middle East."
+     },
+     {
+      "doc": "T5",
+      "quote": "We have shifted our country of origin now to UAE and we see no challenges on the tariff front."
+     },
+     {
+      "doc": "F005",
+      "quote": "has established a wholly-owned subsidiary in Dubai, namely, Renaissance Jewellery Middle East FZCO, Dubai on December 05, 2025."
+     }
+    ],
+    "watch": "The arrangement depends on US customs continuing to accept UAE origin and on UAE tariffs staying low; the inflated bullion sales also depress reported margins until the accounting changes."
+   },
+   {
+    "name": "Entry into Middle East branded jewellery through Naman Trading FZC",
+    "kind": "geography",
+    "what": "The Dubai step-down subsidiary has agreed to make a strategic investment in Naman Trading FZC, a branded jewellery company. Renaissance will also give it merchandising, design and supply-chain support. This is the company's first step into selling branded jewellery in the Middle East.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Announced 1 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The excerpt of the filing available here gives no investment amount, stake or turnover for Naman.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, stake or target for Naman, and it was not discussed on the November 2026 call.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F029",
+      "quote": "This investment provides the Company an entry into the branded jewellery market in the Middle East."
+     }
+    ],
+    "watch": "Size, price and control are undisclosed in these documents, so its contribution cannot be judged yet."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-01",
+    "kind": "acquisition",
+    "with": "Naman Trading FZC",
+    "what": "Renaissance Jewellery Middle East FZCO agreed to make a strategic investment in this branded jewellery company and to provide merchandising, design and supply-chain support.",
+    "opens": "Entry into the branded jewellery market in the Middle East.",
+    "value_cr": null,
+    "doc": "F029",
+    "quote": "This investment provides the Company an entry into the branded jewellery market in the Middle East."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Jean Dousset",
+    "what": "Initial stake of about 38% bought in early 2025, raised to 65% by exercising an option; total paid stated as USD6 million to USD6.5 million. It is consolidated in full with a minority interest.",
+    "opens": "A luxury lab-grown diamond retail brand with its own boutiques in the US.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We currently own 65% of Jean Dousset. We had initially made an investment to buy 38%, and we had an option to increase it to 65%, which we exercise."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Disney",
+    "what": "Exclusive fine-jewellery licence. Over the last year the company dropped NFL, Netflix, Harry Potter and Hallmark licences to concentrate on Disney and its brands (including Star Wars).",
+    "opens": "A focused licensed brand sold through retail partners and the company's own Enchanted Disney Fine Jewelry website.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "It's going to be primarily focused around the House of Disney and their brands."
+   },
+   {
+    "date": "2026-03-27",
+    "kind": "partnership",
+    "with": "Shibani Akhtar",
+    "what": "Irasva, the company's India jewellery brand, launched a lab-grown diamond collection designed with her.",
+    "opens": "Irasva's first dedicated lab-grown diamond collection in India; management says it is in wait-and-watch mode on India and is not scaling it.",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "Irasva Fine Jewellery announces the launch of ISSHŌ, a new lab-grown diamond jewellery collection developed in collaboration with Shibani Akhtar."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Buyers keep shifting from natural to lab-grown diamonds. This creates the luxury lab-grown niche Jean Dousset occupies, but it cannibalises natural-diamond sales to retailers, and management says it does not earn higher margins when selling lab-grown to large retailers.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "I think we continue to see a shift towards lab-grown diamonds. I think that the trend is very clear, and it will continue to accelerate."
+   },
+   {
+    "condition": "US tariffs on Indian goods from August 2025 forced the company to move US-bound manufacturing to the UAE, at an ongoing cost of about 1% of revenue; it is applying for some tariff refunds.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "So, I think that the margins that you're seeing now of 9% have an impact of 1% dilution due to the cost of manufacturing in UAE."
+   },
+   {
+    "condition": "Gold and silver prices have risen sharply; the effect on demand from retail customers was uncertain as of February 2026, while direct-to-consumer demand was said to be largely unaffected.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "The only sort of variable here right now is the metal prices that have gone up and what impact it has on consumer demand."
+   },
+   {
+    "condition": "The rupee has weakened. This lifts rupee revenue from dollar sales but produces reported forex losses, because ₹550-600 crore of borrowings are in dollars; analysts on the calls put these losses at about ₹13 crore in Q1 FY27 and ₹20 crore in Q2 FY27.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "One thing you also do have to remember is that the rupee is about 10% to 15% weaker this year compared to what it was 1 year ago."
+   },
+   {
+    "condition": "India raised import duty on gold, silver and platinum in May 2026; the company says its SEZ export manufacturing is exempt.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F015",
+    "quote": "Renaissance Global Limited (RGL) wishes to clarify that the recent revision in import duty on gold and silver from 6% to 15%, and on platinum from 6.4% to 15.4%, is not likely to materially affect RGL’s business operations or financial performance."
+   }
+  ],
+  "summary": "What is genuinely new at Renaissance Global is its move from making jewellery for US retailers to selling its own brands directly to consumers, led by Jean Dousset, a luxury lab-grown diamond brand bought in 2025 and now being rolled out through US boutiques (five open, eight targeted by March 2027). Owned brands are still small: ₹287 crore in FY26 (about 11% of sales), ₹172 crore in H1 FY27, and ₹375 crore expected for FY27 (about ₹220 crore With Clarity, about ₹160-175 crore Jean Dousset), against trailing sales of ₹3,210 crore. Management's goal is ₹1,000 crore of direct-to-consumer revenue by FY29 at an operating margin of at least 15%; at the same time it is exiting about ₹400 crore of consignment-heavy retailer business, so direct-to-consumer could exceed a quarter of sales if the goal is met. The earnings case is a mix shift: owned brands earn 63-68% gross margin and about 11.5% EBITDA, against 6-8% for customer brands, and the customer exits release working capital (trailing twelve-month operating cash flow of ₹280 crore, net debt down to ₹199 crore). In August 2026 management guided to bottom-line growth of more than 30% for FY27, with muted revenue growth. So far the benefit has not shown in the company margin: H1 FY27 EBITDA margin excluding bullion was 7.6% against 7.9% a year earlier, because of exit costs and the roughly 1% cost of UAE manufacturing set up to avoid US tariffs. Still unproven are the economics of Jean Dousset stores outside Los Angeles and New York, whether advertising costs fall as promised, the planned move of Jean Dousset production in-house, and the newly announced Middle East investment in Naman Trading, for which these documents give no numbers.",
+  "nothing_new_because": null
+ }
+}

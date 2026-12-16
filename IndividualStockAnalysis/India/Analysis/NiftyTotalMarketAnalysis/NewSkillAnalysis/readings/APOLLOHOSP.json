@@ -1,0 +1,748 @@
+{
+ "symbol": "APOLLOHOSP",
+ "stamp": "835b60d9b20ca150d4e1f48dfbbfbaa3",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:41:39",
+ "usage": {
+  "input": 77386,
+  "output": 12550,
+  "seconds": 115
+ },
+ "cost_usd": 1.1210879999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 27630.0,
+   "sales_prev_ttm_cr": 23150.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 7615.0,
+   "sales_growth_latest_quarter": 0.23040878978833423,
+   "opm_pct": 16.0,
+   "industry": "Hospital",
+   "broad_industry": "Healthcare Services",
+   "market_value_rank": 78
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854639",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106749918",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106639083",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106535341",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106436512",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845324",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106740394",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106476009",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106476306",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — 'Certificat under Regulation 74(5) for the period ended 31st December 2025'.",
+    "doc_id": "106498850",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106503552",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106503590",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Apollo Hospitals Enterprise Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528500",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Apollo Hospitals announces Q3FY26 resultsStrong growth in Revenue and EBITDA across all 3 business verticals,and on a consolidated basis\".",
+    "doc_id": "106528583",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106528618",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106563709",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106575918",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 02, 2026.",
+    "doc_id": "106578624",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Scheme of Arrangement — Scheme of Arrangement - update on receipt of NCLT order",
+    "doc_id": "106579331",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106586532",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106586937",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106593341",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106601511",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106615055",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Apollo Hospitals Enterprise Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106631899",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Agreements — Agreements",
+    "doc_id": "106632011",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106632018",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106632029",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106632278",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — a press release dated May 20, 2026, titled \"Apollo Cradle and Fertility and Cloudnine combine to create one of India s largest integrated Maternity and Fertility care Platforms.\".",
+    "doc_id": "106632336",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — General Updates - Update on Board Meeting",
+    "doc_id": "106633424",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Scheme of Arrangement — Scheme of Arrangement - NCLT Convened meeting of equity shareholders",
+    "doc_id": "106634908",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Scheme of Arrangement — Scheme of Arrangement - NCLT convened meeting of unsecured creditors",
+    "doc_id": "106634911",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Scheme of Arrangement — Scheme of Arrangement - NCLT convened meeting of secured creditors",
+    "doc_id": "106634913",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106639234",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106639238",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106643810",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Resignation — Resignation of Mr DINESH MADHAVAN as Other of the company w.e.f. May 30, 2026.",
+    "doc_id": "106649227",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Scheme of Arrangement — Scheme of Arrangement - Additional information in relation to the scheme",
+    "doc_id": "106663325",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106667597",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106673349",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106676434",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'Certificate under Regulation 74(5) for the period ended 30th June 2026'.",
+    "doc_id": "106685851",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106720600",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106723933",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Apollo Hospitals Enterprise Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106740171",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Apollo Hospitals Q1FY27 Results\".",
+    "doc_id": "106740201",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106740211",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106756055",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106768402",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — 'Certificate under Regulation 74(5) for the period ended 30th September 2026'.",
+    "doc_id": "106809389",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106820028",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Apollo Hospitals Enterprise Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844965",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106845110",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Apollo Hospitals Q2FY27 Financial Results\".",
+    "doc_id": "106845128",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106845158",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Agreements — Agreements",
+    "doc_id": "106886525",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Apollo Hospitals Enterprise runs India's largest hospital chain (65 hospitals, 9,605 operating census beds including managed and day-surgery units), a pharmacy distribution and digital health arm (Apollo HealthCo, serving 7,662 pharmacy stores and the Apollo 24|7 app), and a retail health arm (AHLL: diagnostics, clinics, dialysis, dental, day surgery). In Q2 FY27 consolidated revenue was ₹7,615 crore: Healthcare Services ₹3,900 crore (about 51%), Apollo HealthCo ₹3,286 crore (about 43%) and AHLL ₹429 crore (about 6%). Hospital patients pay through insurance, self-pay and government/PSU schemes.",
+  "new": [
+   {
+    "name": "Demerger of Apollo HealthCo and merger with Keimed into a separately listed NewCo (Apollo Healthtech)",
+    "kind": "business_line",
+    "what": "A composite scheme will move the omnichannel pharmacy distribution business, the Apollo 24|7 digital platform and the telehealth division out of Apollo Hospitals into a new company, and merge Apollo HealthCo and Keimed Private Limited into it. Stock exchange no-objection letters, NCLT orders to convene meetings, and shareholder and creditor approval (24 June 2026) are in hand. After the scheme Apollo Hospitals is shown holding 15% plus about 2.5% of NewCo, with its own shareholders holding 42.1% directly. It matters because about 43% of today's consolidated sales sit in this business.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approved the scheme on 30 June 2025; shareholders and creditors approved it on 24 June 2026; listing is estimated by Q4 FY27 after all approvals.",
+    "numbers": {
+     "revenue_cr": 3285.7,
+     "revenue_period": "Q2 FY27 (Apollo HealthCo as consolidated today)",
+     "share_of_sales_pct": 43,
+     "growth_pct": 23,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Company expects to achieve INR 250 bn of revenue and INR 15 bn of EBITDA annualized for Q4 FY27 (for the proposed NewCo)",
+     "market": null
+    },
+    "numbers_note": "₹ million converted at 10 million per crore. The 43% share is computed from ₹32,857 mio of ₹76,149 mio. Proforma H1 FY27: Keimed revenue ₹8,656.7 crore, combined NewCo revenue ₹11,201.5 crore and pre-Ind AS EBITDA ₹624.7 crore (5.6%). The target of ₹25,000 crore revenue and ₹1,500 crore EBITDA is an annualised Q4 FY27 run-rate for NewCo, not for Apollo Hospitals.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "HealthCo is about 43% of consolidated sales today, but after the scheme Apollo Hospitals is shown holding only 15% plus about 2.5% of NewCo. The documents do not say how NewCo will be accounted for, so its share of the listed company's future sales cannot be sized from them.",
+    "earnings_effect": "HealthCo is a low-margin business (5.9% EBITDA margin in Q2 FY27 against 24.0% for hospitals), and Keimed is lower still at 3.2% pre-Ind AS in H1 FY27. The NewCo target implies about a 6% EBITDA margin (₹15 bn on ₹250 bn). The effect on Apollo Hospitals' own reported profit after the demerger is not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Company expects to achieve INR 250 bn of revenue and INR 15 bn of EBITDA annualized for Q4 FY27"
+     },
+     {
+      "doc": "P1",
+      "quote": "Amalgamation of Keimed Private Limited with and into New Co"
+     }
+    ],
+    "watch": "The scheme still needs final approvals before the Q4 FY27 listing, and the Q4 FY27 run-rate target is well above the H1 FY27 combined proforma revenue of ₹11,201.5 crore for six months."
+   },
+   {
+    "name": "Apollo 24|7 digital platform and online pharmacy turning cash positive",
+    "kind": "product",
+    "what": "The online pharmacy and Apollo 24|7 app is an older business that has only now reached break-even. Q2 FY27 was its first quarter with a positive EBITDA before ESOP charges (₹1.3 crore, against a cash loss of ₹38.6 crore a year earlier). It reports 51 million registered users and about 8.7 lakh daily active users, and is expanding to about 50 Tier 3 cities through Apollo Pharmacy.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Not stated in the documents; the first cash-positive quarter was Q2 FY27.",
+    "numbers": {
+     "revenue_cr": 401.2,
+     "revenue_period": "Q2 FY27 (Online Pharmacy Distribution & Apollo 24|7)",
+     "share_of_sales_pct": 5.3,
+     "growth_pct": 23,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Share of sales is computed (₹4,012 mio of ₹76,149 mio). Growth of 23% is computed from ₹3,259 mio to ₹4,012 mio; the company states 32% excluding closure of a non-profitable corporate partner. Core-segment GMV was ₹570.8 crore in Q2 FY27, up 27%. H1 FY27 revenue was ₹749.6 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "It is already 5.3% of consolidated sales (₹401 crore of ₹7,615 crore in Q2 FY27) and is growing at 23-32% against 23% for the group, so its share rises only slowly. This holds only while it stays consolidated, since it is due to move to NewCo.",
+    "earnings_effect": "Losses are shrinking fast: segment EBITDA after 24|7 operating cost and ESOP was a loss of ₹12.7 crore in Q2 FY27 against a loss of ₹71.0 crore a year earlier. This helped lift HealthCo EBITDA 75% and consolidated PAT 32%.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Digital Turns Cash Positive: First pre-ESOP EBITDA-positive quarter, supported by higher volumes and optimised digital spend."
+     },
+     {
+      "doc": "P1",
+      "quote": "Stronger Pharma Economics: Per-order economics nearly tripled, with higher order values and lower delivery costs."
+     }
+    ],
+    "watch": "The cash profit is tiny (₹1.3 crore in one quarter, still a ₹8.3 crore cash loss for H1) and rests on reduced marketing spend, so one quarter does not prove it holds."
+   },
+   {
+    "name": "New hospital capacity: 5 hospitals commissioned and a 4,718-census-bed expansion plan",
+    "kind": "capacity",
+    "what": "Apollo has commissioned five new hospitals (Pune, Defence Colony Delhi, Gachibowli Hyderabad, Sonarpur Kolkata and the acquired Belenus/Sarjapur-1 in Bangalore) with about 1,000 census beds, of which 520 were operational by September 2026. The full plan adds 4,718 census beds through FY31, including Gurgaon, Worli Mumbai, OMR Chennai, Varanasi, Ranchi and two proton/cancer centres. This would take total census beds from 9,605 to about 13,800. Total project cost is about ₹11,150 crore, with about ₹7,100 crore still to be spent.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "The first tranche is scheduled FY26-FY27; five hospitals were commissioned by Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 11152,
+     "target": "Remaining 480 beds planned to be progressively activated over the next 12–18 months, in line with the phased ramp-up plan; post expansion ~13,800 census beds",
+     "market": null
+    },
+    "numbers_note": "Capex is the total project cost for all phases to FY31. Of it, ₹3,185 crore is FY26-27 (1,395 census beds), ₹575 crore is FY28-29 (327 beds) and ₹7,393 crore is FY30-31 (2,996 beds). The documents give no revenue for the new units.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About 1,722 census beds are scheduled by FY29 against 8,522 owned operating beds today, roughly a fifth more. Hospitals are about 51% of sales, so at revenue per bed similar to existing units this is under a tenth of total sales about three years out, and less while occupancy ramps; the larger FY30-31 tranche (2,996 beds) falls beyond that.",
+    "earnings_effect": "Investment phase: new units' pre-operative expenses and losses were ₹34.8 crore in Q2 FY27 (₹37.5 crore in Q1). Healthcare Services EBITDA margin slipped to 24.0% from 24.6%, while established units earned 25.8%.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Commissioned 5 new hospitals (~1,000 Census beds)"
+     },
+     {
+      "doc": "P1",
+      "quote": "Beds include recently commissioned 5 new hospitals – Pune, Defence Colony, Gachibowli, Sonarpur and Belenus."
+     },
+     {
+      "doc": "P1",
+      "quote": "Continue to evaluate bolt-on acquisitions in select Tier -1 cities & Metros"
+     }
+    ],
+    "watch": "The documents give no revenue or occupancy for the new units, and about ₹7,100 crore of spending and most of the beds fall in FY30-31, so new-unit losses will weigh on margins for some years."
+   },
+   {
+    "name": "Coimbatore: land bought for a proposed 500-bed hospital",
+    "kind": "geography",
+    "what": "On 14 December 2026 the company executed a sale deed for about 3.25 acres of freehold land on Tiruchy Road, Coimbatore, from Elgi Rubber Company Limited for ₹72.25 crore. It plans a 500-bed tertiary and quaternary care hospital there. Coimbatore is not in the hospital network or in the expansion table published in November 2026, so this is an addition to the plan.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Sale deed executed 14 December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 72.25,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹72.25 crore is the land cost only, excluding stamp duty and registration; the filing extract gives no project cost or opening date.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Only land has been bought and no opening date is given. Greenfield hospitals of similar size in the company's plan (OMR Chennai, Worli) are scheduled for FY30-31, so little or no revenue is likely within three years.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F050",
+      "quote": "approximately 3.25 acres of freehold land situated on Tiruchy Road, Coimbatore, from Elgi Rubber Company"
+     },
+     {
+      "doc": "F050",
+      "quote": "500-bed hospital in Coimbatore. This investment represents an important step in expanding Apollo's footprint in"
+     }
+    ],
+    "watch": "No construction cost, timeline or approvals are stated, so this is a land purchase and an intention so far."
+   },
+   {
+    "name": "Diagnostics (Apollo Diagnostics within AHLL) growing fast with rising margins",
+    "kind": "business_line",
+    "what": "The diagnostics chain is an existing business that is now growing faster than the group. Q2 FY27 revenue was ₹226.9 crore, up 24%, and EBITDA was ₹36.0 crore, up 64%, with the margin rising to 16% from 12%. The network reached 2,802 collection centres (up 491 in a year) and 120 labs; wellness tests grew about 32% and specialty tests about 39% in H1 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Not stated; an existing business.",
+    "numbers": {
+     "revenue_cr": 226.9,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 3.0,
+     "growth_pct": 24,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Share of sales is computed (₹2,269 mio of ₹76,149 mio). H1 FY27 diagnostics revenue was ₹427.2 crore, up 27%.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Diagnostics is 3.0% of sales today (₹227 crore of ₹7,615 crore in Q2 FY27) and is growing at 24-27% against 23% for the group, so its share stays in the low single digits.",
+    "earnings_effect": "Margin is improving (EBITDA margin 16% in Q2 FY27 against 12% a year earlier) but remains below the hospital margin of 24%. It was the main driver of AHLL EBITDA rising 79%.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "primarily driven by 24% YoY growth in"
+     },
+     {
+      "doc": "P1",
+      "quote": "Significant opportunity to grow the primary care and diagnostics businesses"
+     }
+    ],
+    "watch": "It is small against group sales, so even sustained 25% growth changes consolidated numbers little."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-24",
+    "kind": "acquisition",
+    "with": "Keimed Private Limited (with Advent as a NewCo shareholder)",
+    "what": "Keimed is to be amalgamated into the new company formed from Apollo HealthCo and the telehealth division, under the composite scheme approved by shareholders on 24 June 2026.",
+    "opens": "Adds Keimed's distribution revenue (₹8,656.7 crore in H1 FY27) to a separately listed pharmacy distribution and digital health company.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Amalgamation of Keimed Private Limited with and into New Co"
+   },
+   {
+    "date": "2026-10-12",
+    "kind": "partnership",
+    "with": "Kids Clinic India Limited (Cloudnine)",
+    "what": "AHLL transferred its Apollo Cradle (mother and child) and Apollo Fertility businesses to Cloudnine for total consideration of ₹1,550 crore: ₹764 crore cash (including a debt transfer of ₹213 crore) and a 9.90% stake in the combined entity valued at ₹786 crore. The businesses are now classified as discontinued operations.",
+    "opens": "Exits direct operation of maternity and fertility hospitals in exchange for cash and a minority stake in a larger maternity and fertility platform.",
+    "value_cr": 1550,
+    "doc": "P1",
+    "quote": "2. Total Consideration: Rs 1,550 crs"
+   },
+   {
+    "date": "2026-03-23",
+    "kind": "acquisition",
+    "with": "International Finance Corporation and IFC EAF Apollo Investment Company",
+    "what": "Apollo bought the 30.58% stake in its subsidiary Apollo Health and Lifestyle Limited held by IFC for ₹1,254.07 crore. It later bought the remaining individual holdings for ₹18.69 crore to reach 100%.",
+    "opens": "Full ownership of the diagnostics and retail health arm, so all of its profit accrues to Apollo.",
+    "value_cr": 1254.07,
+    "doc": "F009",
+    "quote": "Company in Apollo Health and Lifestyle Limited has increased to 99.42%."
+   },
+   {
+    "date": "2026-02-10",
+    "kind": "acquisition",
+    "with": "Belenus Champion Hospitals Private Limited",
+    "what": "The 90%-owned subsidiary Imperial Hospital and Research Centre acquired Belenus, which ran a 125-bed hospital on Marathahalli Road, Bangalore. It is being upgraded to 175 beds at an overall cost of ₹300 crore, including the ₹165 crore acquisition cost.",
+    "opens": "An additional Bangalore hospital (Sarjapur-1), with 100 beds operational by September 2026.",
+    "value_cr": 165,
+    "doc": "F008",
+    "quote": "settlement of liabilities was Rs 1,650 million."
+   },
+   {
+    "date": "2026-03-31",
+    "kind": "acquisition",
+    "with": "Apollo Consumer Products Limited",
+    "what": "Apollo HealthCo acquired 100% of Apollo Consumer Products Limited for ₹9 lakh.",
+    "opens": "Not stated in the extract provided.",
+    "value_cr": 0.09,
+    "doc": "F010",
+    "quote": "Consequent to the said acquisition, Apollo Consumer Products Limited has become a wholly owned"
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "The ePlane Company",
+    "what": "A memorandum of understanding to explore electric air ambulances and medical delivery drones.",
+    "opens": "Exploratory only; no value or timeline is stated.",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Apollo Hospitals signed an MoU with the ePlane Company to explore electric air ambulances and medical delivery drones for India’s emergency healthcare network."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The pathology market is still largely unorganised; the company says organised chains hold only about 30%, leaving room for its diagnostics chain to gain share.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Pathology – Organized chains represent only"
+   }
+  ],
+  "summary": "The five call transcripts supplied are only cover letters, so this reading rests on the Q1 and Q2 FY27 presentations and the exchange filings. Little here is new in the sense of a business the company was not in; the changes are structural and in capacity. The largest is the scheme to demerge Apollo HealthCo (about 43% of sales) and merge it with Keimed into a separately listed company by Q4 FY27, targeting an annualised ₹25,000 crore revenue and ₹1,500 crore EBITDA run-rate; the documents do not say how much of that will remain in Apollo Hospitals' own accounts. The Apollo 24|7 digital business (about 5% of sales) had its first cash-positive quarter, cutting a ₹71 crore quarterly EBITDA loss to ₹12.7 crore, which is why HealthCo EBITDA rose 75% and consolidated profit 32%. In hospitals, five new units are open with 520 of about 1,000 beds operational, within a ₹11,150 crore plan to add 4,718 census beds by FY31, and land was bought in December 2026 for a 500-bed Coimbatore hospital; new units currently lose about ₹35 crore a quarter. Apollo also took AHLL to 100% ownership for about ₹1,273 crore and moved its Cradle and Fertility units into Cloudnine for ₹1,550 crore in cash and a 9.9% stake. Still unproven are the final approvals and listing of the new company, whether digital stays profitable, and how fast the new hospitals fill.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,370 @@
+{
+ "symbol": "MOTISONS",
+ "stamp": "17930844e971938a22c998a982598d6b",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:50:00",
+ "usage": {
+  "input": 93041,
+  "output": 5250,
+  "seconds": 48
+ },
+ "cost_usd": 0.9543280000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 517.0,
+   "sales_prev_ttm_cr": 441.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 98.0,
+   "sales_growth_latest_quarter": 0.0888888888888888,
+   "opm_pct": 18.0,
+   "industry": "Gems, Jewellery And Watches",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 1172
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Motisons Jewellers Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106443854",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Board meeting held on November 14, 2025.",
+    "doc_id": "106443869",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Updates — 'Outcome of the Fund-raising Committee Meeting of the Board of Directors held on December 11, 2025'.",
+    "doc_id": "106466405",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Motisons Jewellers Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528128",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Board meeting held on February 10, 2026.",
+    "doc_id": "106528146",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — ''.",
+    "doc_id": "106528523",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Updates — ''.",
+    "doc_id": "106545528",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 06, 2026.",
+    "doc_id": "106551750",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 06, 2026.",
+    "doc_id": "106551752",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — 'Intimation of Adjournment of Board Meeting'.",
+    "doc_id": "106578748",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-05",
+    "title": "Updates — 'Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 &#8208; Non&#8208;exercise of option to convert warrants.'.",
+    "doc_id": "106579799",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106585565",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 16, 2026.",
+    "doc_id": "106591761",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106595958",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Motisons Jewellers Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106636376",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 09, 2026.",
+    "doc_id": "106659095",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Outcome of Board Meeting — Outcome of Meeting of Board of Directors held on June 11, 2026.",
+    "doc_id": "106661313",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Outcome of Board Meeting — Disclosure of the details of allotment in the Issue (as defined hereinafter) by Motisons Jewellers Limited (the Company ) in accordance with the Securities and Exchange Board of India (Listing Obligations and Disclosures Requirements), 2015, as amended (the SEBI Listing Regulations ).",
+    "doc_id": "106661405",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106724266",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Motisons Jewellers Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106739203",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting",
+    "doc_id": "106764494",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106764501",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106764510",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Updates — 'In compliance with Regulation 36(1)(b) of the SEBI Listing Regulations, the Company has sent a letter providing a web-link including the exact path where complete details of the Notice of 15th Annual General Meeting and Annual Report for the FY 2025-26 is available, to those Members who have not registered their e-mail addresses with the Company/ Registrar and Transfer Agent/ Depository Participa",
+    "doc_id": "106770240",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Updates — 'Intimation for closure of Register of Members and Share Transfer Books of the Company for the purpose of 15th Annual General Meeting'.",
+    "doc_id": "106770296",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 17, 2026.",
+    "doc_id": "106783288",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106798561",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Motisons Jewellers Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106861065",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Motisons Jewellers is a Jaipur-based jewellery retailer that designs, makes, trades and sells gold, diamond, kundan and silver jewellery, plus coins and silver articles, for wedding, festive and daily-wear buyers. It operates four showrooms, all in Jaipur, under the Motisons brand and has no subsidiaries. Revenue from operations in FY2025-26 was ₹489.54 crore (up 5.94%) and net profit was ₹63.71 crore (up 47.57%). The report names domestic and export segments but gives no split, and foreign exchange inflow was nil in FY2025-26.",
+  "new": [
+   {
+    "name": "Udaipur showroom (first stated showroom outside Jaipur)",
+    "kind": "geography",
+    "what": "In April 2026 the company signed an MoU with Moti Developers, a partnership firm, which will build a jewellery showroom in Udaipur, Rajasthan and lease it to the company when complete. The annual report says all four existing showrooms are in Jaipur, so this would be the first in another city. It is the same jewellery retail business in a new location, and the documents give no size, cost, opening date or sales target.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "MoU disclosed to the exchanges on 21 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no figure for the Udaipur showroom. The developer builds and the company leases, so no capital expenditure by the company is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no area, inventory plan, opening date or revenue target for the Udaipur showroom. The only yardstick is that four Jaipur showrooms produced ₹489.54 crore of revenue in FY2025-26, which the documents do not break down by store.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "Under the terms of the said MoU, Moti Developers shall undertake the construction and development of a jewellery showroom in Udaipur (City of lakes), Rajasthan."
+     },
+     {
+      "doc": "F014",
+      "quote": "The above MoU is in the ordinary course of business and is expected to support the Company’s expansion plans."
+     },
+     {
+      "doc": "R1",
+      "quote": "Under the Motisons brand, the Company operates four showrooms in Jaipur and is engaged in the business of designing, manufacturing, trading, and retailing a diverse range of jewellery products."
+     }
+    ],
+    "watch": "It is only an MoU: the showroom is not built, the lease terms are still to be agreed, and no opening date or sales expectation is given."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-21",
+    "kind": "mou",
+    "with": "Moti Developers (a partnership firm)",
+    "what": "Moti Developers will construct and develop a jewellery showroom in Udaipur, Rajasthan, and lease the premises to the company on completion, on terms still to be agreed.",
+    "opens": "A first stated showroom outside Jaipur, without the company funding the construction itself.",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "Upon completion of the project, the said showroom premises will be leased to the Company on such terms and conditions as may be mutually agreed between the parties."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Elevated gold prices are lifting organised jewellers' revenue, and the company says its inventory is carried at FIFO cost well below current market prices.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "However, this exposure has been calculated at FIFO rates whereas the market price is considerably higher than the same."
+   },
+   {
+    "condition": "Buyers are shifting from unorganised to organised, branded jewellers.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Despite elevated gold prices and market volatility, organised jewellers continued to benefit from enhanced customer trust, transparency, product innovation, and expanding retail footprints."
+   },
+   {
+    "condition": "Mandatory BIS hallmarking is being extended, which favours formal jewellers.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The Government has progressively expanded the mandatory BIS Hallmarking framework for gold jewellery and artefacts to improve quality assurance, enhance consumer confidence and promote transparency across the jewellery value chain."
+   },
+   {
+    "condition": "Laboratory-grown diamonds are gaining acceptance and putting price pressure on natural diamonds; the company says it has a special focus on certified diamond jewellery.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The rapid growth of laboratory-grown diamonds presents both an opportunity and a challenge for the industry."
+   },
+   {
+    "condition": "Gold-price volatility is a stated bullion risk for the company's costs and for jewellery affordability.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The volatility in the gold prices exposes the Company to bullion risk as gold forms approximately 30% to 50% of the cost of the finished product."
+   }
+  ],
+  "summary": "Very little is genuinely new at Motisons: no call transcripts or presentations were provided, and the annual report and filings show the same Jaipur jewellery retail business with four showrooms and no new product line, segment, technology or large order. The one new step is an April 2026 MoU under which Moti Developers will build a showroom in Udaipur and lease it to the company. It would be the first stated store outside Jaipur, but nothing is built and no size, date or sales target is given, so its contribution cannot be sized. The bigger change is financial, not operational. Shareholders approved a qualified institutional placement of up to ₹350 crore in April 2026, and the report shows paid-up equity rising from 100.18 crore to 113.75 crore shares after it. The amount actually raised and its intended use are not stated in the documents provided. Separately, 82.7 lakh of the 1 crore warrants issued in October 2024 lapsed in April 2026 and the money paid on them was forfeited. FY2025-26 net profit rose 47.57% on revenue growth of 5.94%, with operating margin up from 14.80% to 17.77%. The report attributes this to demand, inventory management and efficiencies, while industry revenue growth is described as driven largely by higher gold prices. What is unproven is whether the new equity turns into new showrooms and sales, and whether margins hold if gold prices stop rising.",
+  "nothing_new_because": null
+ }
+}

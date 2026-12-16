@@ -1,0 +1,547 @@
+{
+ "symbol": "TIL",
+ "stamp": "a1c9dbc8e68d6e12e1b13d4f1a2a0f3e",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:49:54",
+ "usage": {
+  "input": 35984,
+  "output": 11696,
+  "seconds": 103
+ },
+ "cost_usd": 0.7557119999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 492.13,
+   "sales_prev_ttm_cr": 321.84,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 192.93,
+   "sales_growth_latest_quarter": 1.4649290916059794,
+   "opm_pct": 6.48,
+   "industry": "Construction Vehicles",
+   "broad_industry": "Agricultural, Commercial & Construction Vehicles",
+   "market_value_rank": 1175
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106749849",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-08-14",
+    "title": "Investor presentation",
+    "doc_id": "106743614",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — TIL Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435265",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a press release dated November 10, 2025, titled \"Press Release\".",
+    "doc_id": "106435619",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 22, 2025 for appointment of Director",
+    "doc_id": "106473484",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — TIL Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106534155",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"Press Release\".",
+    "doc_id": "106534258",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Press Release — a press release dated February 16, 2026, titled \"Press Release\".",
+    "doc_id": "106536825",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 23, 2026.",
+    "doc_id": "106542304",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "General Updates — rescheduling of Rights Issue Committee Meeting",
+    "doc_id": "106552348",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-08",
+    "title": "General Updates — Rescheduling of Rights Issue Committee Meeting",
+    "doc_id": "106552384",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "General Updates — Rescheduling of Rights Issue Committee Meeting",
+    "doc_id": "106553266",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "General Updates — Rescheduling of the Rights Issue Committee Meeting",
+    "doc_id": "106554489",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "General Updates — Rescheduling/Postponment of Rights Issue Committee Meeting",
+    "doc_id": "106558442",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "General Updates — Filing of Letter of Offer for Right Issue",
+    "doc_id": "106562983",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Press Release — a press release dated March 26, 2026, titled \"Newspaper Advertisement for Rights Issue\".",
+    "doc_id": "106569177",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — Record date on calls on securities",
+    "doc_id": "106645537",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — TIL Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106645615",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Press Release — a press release dated May 29, 2026, titled \"Press Release\".",
+    "doc_id": "106646426",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — sending of reminder letter for payment of First & Final Call money",
+    "doc_id": "106696992",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — TIL Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106742258",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — General Updates on 2nd Reminder for payment of Call Money",
+    "doc_id": "106749859",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — TIL Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106860794",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Forfeiture — Forfeiture",
+    "doc_id": "106860810",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Press Release — a press release dated November 16, 2026, titled \"PRESS RELEASE\".",
+    "doc_id": "106861743",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "TIL is an eight-decade-old Kolkata-based maker of material handling and construction equipment: rough-terrain and truck cranes, ReachStackers, forklifts, container handlers and missile-handling and other defence equipment, with parts and service support. Customers are defence bodies (Army, Navy, Air Force, BEL, BEML, Bharat Dynamics) and port, mining, steel, energy and infrastructure companies. Management said about 50% of last year's turnover was defence, and aftermarket was about ₹56 crore of FY26 operating income of ₹323 crore. Since May 2026 it also owns 60% of Tulip Compression, which makes CNG, LNG and hydrogen compression and dispensing equipment for city gas distributors.",
+  "new": [
+   {
+    "name": "Tulip Compression (CNG, LNG and hydrogen compression equipment)",
+    "kind": "acquisition",
+    "what": "TIL bought 60% of Tulip Compression Private Limited from its affiliate Gainwell Commosales, completed in May 2026 and consolidated from 8 May 2026. Tulip packages CNG compressors for city gas distributors, where management says it holds about one-third of the Indian market, and has moved into LNG dispensing and hydrogen compression with GRAF Gastech of Italy. It takes TIL into clean-energy equipment, a business it was not in, and Tulip's order book is larger than TIL's own.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Board approval on 16 February 2026; acquisition completed in May 2026 and consolidated from 8 May 2026.",
+    "numbers": {
+     "revenue_cr": 39,
+     "revenue_period": "Q1 FY27, part period from 8 May to 30 June 2026 (Tulip standalone)",
+     "share_of_sales_pct": 33,
+     "growth_pct": null,
+     "order_book_cr": 328,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"in the medium to long-term, Tulip should give an EBITDA margin of 14% to 15%\"; revenue was about ₹278 crore last year and is \"likely to scale up very significantly from this\"; the stake is intended to rise to 74%.",
+     "market": null
+    },
+    "numbers_note": "The 33% share is ₹39 crore of Tulip revenue divided by ₹117 crore consolidated revenue in Q1 FY27, a part-period figure. Tulip's Q1 EBITDA was ₹3.96 crore. Management said Tulip grew 20% to 40% a year over the last two to three years. The board has approved up to ₹50 crore of equity infusion into Tulip, which is not capex. The purchase price is not stated in the documents.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Tulip's revenue last year was about ₹278 crore, against TIL's standalone FY26 operating income of ₹323 crore and trailing consolidated sales of ₹492 crore. Its ₹328 crore order book exceeds TIL's standalone ₹211 crore, so it is already well over a quarter of group sales on a full-year basis.",
+    "earnings_effect": "Higher margin than the core business: Tulip's Q1 part-period EBITDA was ₹3.96 crore on ₹39 crore of revenue (about 10%) against 4.3% for TIL standalone. Management expects 14% to 15% EBITDA margin over the medium to long term, helped by seven to eight years of operating and maintenance income on each package. TIL owns 60%, so part of the profit belongs to minority holders.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "TCPL has a current order book of INR328 crores and an order pipeline of INR117 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "last year they completed at about INR278 crores revenue, and this year they are likely to scale up very significantly from this."
+     },
+     {
+      "doc": "P1",
+      "quote": "TCPL's standalone revenue stood at ₹39 Cr and EBITDA at ₹3.96 Cr"
+     }
+    ],
+    "watch": "The 14% to 15% margin is a medium-to-long-term view rather than a current figure, the seller was a related group company, and the planned synergies (cryogenic tanks, gas-powered machines, manufacturing support) are still only being examined."
+   },
+   {
+    "name": "Aftermarket (parts, service, maintenance contracts, rebuilds)",
+    "kind": "business_line",
+    "what": "TIL is building a parts and service business on its installed base, modelled on the Gainwell Caterpillar dealership where aftermarket is about half of turnover. Management says this business barely existed three to four years ago and reached about ₹56 crore last year. Its CEO was moved from running Gainwell's aftermarket business to drive it.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Described as non-existent until about three to four years ago; about ₹56 crore in FY26.",
+    "numbers": {
+     "revenue_cr": 56,
+     "revenue_period": "FY26 (TIL standalone)",
+     "share_of_sales_pct": 17,
+     "growth_pct": null,
+     "order_book_cr": 133,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"the aftermarket should at least be 40% to 50% of the overall revenue\" as a long-term vision; this year's projection is \"higher, much higher\".",
+     "market": null
+    },
+    "numbers_note": "The 17% share is ₹56 crore divided by FY26 standalone operating income of ₹323.25 crore. The ₹133 crore order book is the consolidated aftermarket figure including Tulip; TIL standalone aftermarket orders are ₹24 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Aftermarket was about ₹56 crore of ₹323 crore in FY26 (about 17%), and is ₹133 crore of the ₹539 crore consolidated order book (about 25%). Management's 40% to 50% target is long term and it says the share will lag while equipment sales grow fast.",
+    "earnings_effect": "Higher margin than machine sales: management cited Caterpillar-style parts margins of 25% to 35% with service slightly better, and said EBITDA will scale up as the aftermarket share rises.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This was a non-existent business till about three, four years ago."
+     },
+     {
+      "doc": "T1",
+      "quote": "What is our long-term vision? That the aftermarket should at least be 40% to 50% of the overall revenue."
+     },
+     {
+      "doc": "T1",
+      "quote": "But of course better than product margins, machine margins."
+     }
+    ],
+    "watch": "The margin figures quoted are indications from the Caterpillar business, not TIL's own, and management says the aftermarket share will take time to catch up with equipment sales."
+   },
+   {
+    "name": "ReachStacker comeback (ports, container handling and new uses)",
+    "kind": "product",
+    "what": "ReachStackers are an existing TIL product, made with OEM partner Hyster, in which it was once market leader and is now regaining ground. It delivered nine units in Q1 FY27, the most in a quarter under the new management, and won a CONCOR order for the first time in about a decade. Customers are also using them outside ports, for example to change mining dumper tyres and in steel plants.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Described as a comeback; nine units delivered in Q1 FY27 (April to June 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"we believe that our sales should scale up to a sizable number in this year itself on this\"",
+     "market": null
+    },
+    "numbers_note": "The documents differ on market share: on the call management said share is 38% to 40% today, while the press release of the same day says the company is targeting 38% to 40% in the coming year. No revenue or unit price is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give nine units delivered in a quarter and a 38% to 40% market share, but no revenue, price per unit or market size to turn that into a share of sales.",
+    "earnings_effect": "Not stated for this product specifically; management named ReachStackers among the products in the Q4 FY26 mix when EBITDA margin was 9.6%, and is trying to localise the imported Cummins engine and gearboxes to cut cost.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "A key highlight of the quarter was also the delivery of nine ReachStackers to customers."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have made a big comeback, and today our market share is in the range of 38% to 40%"
+     },
+     {
+      "doc": "P1",
+      "quote": "This is the highest single quarter Reach Stacker delivery since new management took over"
+     }
+    ],
+    "watch": "The CONCOR order is described as one-time, so growth depends on small retail buyers who want delivery in 60 to 90 days."
+   },
+   {
+    "name": "CarryKing 515 pick-and-carry crane",
+    "kind": "product",
+    "what": "An in-house designed 15-ton crane that lifts a load onto its own deck, carries it and unloads it, which management says replaces a truck plus two lifting machines. It was shown at Excon and is in field trials with customers; a 20-ton version is being prepared. TIL has had no presence in the pick-and-carry market, which is dominated by others.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Showcased at Excon (date not stated); in customer field trials as of August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Market launch hoped for in the fourth quarter of FY27; \"The worst scenario is we will come out in the first quarter of next financial year.\"",
+     "market": "\"This is a 14,000 crane market.\""
+    },
+    "numbers_note": "The market size is given in units, not rupees; no price or sales target is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only sizing figure is a 14,000-crane market in which TIL has no share today; no price, volume target or order figure is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This is a 14,000 crane market. We were non-existent till now."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are the only company in the country which holds an IP for pick and carry crane."
+     },
+     {
+      "doc": "T1",
+      "quote": "The worst scenario is we will come out in the first quarter of next financial year."
+     }
+    ],
+    "watch": "The product has not yet been sold commercially and must win buyers from entrenched competitors with a different type of machine."
+   },
+   {
+    "name": "Indigenous 85-ton truck crane and new crane ranges",
+    "kind": "product",
+    "what": "TIL showed an indigenous 85-ton truck crane and rough-terrain models at Excon and is taking them through field trials. It wants to win back the truck crane market, where its share fell from over 95% a decade ago to under 5% as imports took over. It is also looking at crawler and all-terrain cranes with technology from its global OEM partners.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Showcased at Excon (date not stated); in field trials as of August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or market-size figure for these cranes, only that TIL's truck crane share is below 5%.",
+    "earnings_effect": "Not stated; management said local content on the heavier truck cranes would be only around 30% at first, against a goal of 75% to 90%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are taking them through field trials, customer engagement, and inquiry conversion."
+     },
+     {
+      "doc": "T1",
+      "quote": "Today we are lower than 5%."
+     }
+    ],
+    "watch": "Chinese competitors have price and credit advantages in this segment, and crawler and all-terrain cranes are described only as possibilities."
+   },
+   {
+    "name": "Tulip exports to Nigeria",
+    "kind": "geography",
+    "what": "Tulip has obtained SONCAP certification and ISO 16923 compliance for its compressors, which allow it to supply CNG compression equipment in Nigeria. Management said exports have just begun but are not yet sizeable, and that it hopes to give numbers next quarter.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Described in August 2026 as having just begun.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management said a sizeable thing has not happened and gave no export revenue, order or target figure.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we have just begun exporting from Tulip to Nigeria"
+     },
+     {
+      "doc": "P1",
+      "quote": "These certifications enable it to undertake compression equipment work in Nigeria"
+     }
+    ],
+    "watch": "No export figures have been disclosed, so the size of this opportunity is unknown."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "A very large missile crane order for the Indian Air Force, delivered in the last 10 days of March 2026; it pushed up year-end receivables.",
+    "customer": "Indian Air Force",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "we supplied a very large missile crane order to Indian Air Force in last 10 days of March"
+   },
+   {
+    "date": null,
+    "what": "ReachStacker order from CONCOR, the first from this customer in about a decade; management calls it a one-time order.",
+    "customer": "CONCOR",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Although I must compliment my team because they have got this order after almost a decade."
+   }
+  ],
+  "order_book": {
+   "value_cr": 539,
+   "as_of": "Stated with Q1 FY27 results on 14 August 2026 (TIL standalone ₹211 crore plus Tulip ₹328 crore)",
+   "doc": "P1",
+   "quote": "TIL & TCPLs Consolidated Orderbook stands at ₹ 539 Cr where prime product contributes ₹406"
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-16",
+    "kind": "acquisition",
+    "with": "Tulip Compression Private Limited (bought from affiliate Gainwell Commosales Private Limited)",
+    "what": "Acquisition of a 60% stake, with an option to go to 74%; board approval on 16 February 2026 and completion in May 2026.",
+    "opens": "Entry into CNG, LNG and hydrogen compression and dispensing equipment for city gas distribution, plus exports to Nigeria.",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "TIL will acquire TCPL from its affiliate, Gainwell Commosales Private Limited (GCPL)"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "GRAF Gastech of Italy (through Tulip)",
+    "what": "Tulip sells GRAF Gastech's LNG dispensing solutions in India and supplied what management calls India's first hydrogen compressor, to NTPC, with the same partner. The tie-up came with the Tulip acquisition and its start date is not stated.",
+    "opens": "LNG dispensing and hydrogen compression.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "So we have brought those solutions to India and started selling them."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Chinese crane makers compete with lower prices and long customer credit, and took most of the truck crane market while TIL was weak.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "You're right, so Chinese competitors have both these advantages."
+   },
+   {
+    "condition": "Geopolitics and logistics disruption held back deliveries in the last quarter of FY26, and European suppliers remain unreliable on timing.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Last year, a portion of our turnover, we could not see materializing because of reasons which are beyond our control"
+   },
+   {
+    "condition": "Government negative lists will successively stop imports of defence products, and defence bodies are nudging TIL to take on more platforms such as missile launchers.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "There are those five negative list of defense products which are going to be stopped from imports"
+   },
+   {
+    "condition": "Vehicle fleets and port operations are shifting to gas (CNG, LNG, hydrogen) or electric power, which drives demand for Tulip's compression and dispensing equipment.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "most of the port operations are either moving to gas or they are moving to EV."
+   },
+   {
+    "condition": "Cryogenic tank makers in India are booked for 1.5 to 2 years; TIL is examining whether to make such tanks but has not started.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Now cryogenic tank manufacturing in India is highly constrained."
+   }
+  ],
+  "summary": "The one thing that is both new and already large is the 60% acquisition of Tulip Compression, completed in May 2026, which takes TIL into CNG, LNG and hydrogen compression equipment. Tulip had about ₹278 crore of revenue last year and a ₹328 crore order book, against TIL's own FY26 operating income of ₹323 crore and standalone order book of ₹211 crore, so it is well over a quarter of group sales and explains much of the jump in reported sales to ₹193 crore in the latest quarter. It also carries higher margins: about 10% EBITDA in its first part-quarter and a management view of 14% to 15% over time, against 4.3% for TIL standalone. Within the old business, aftermarket has grown from almost nothing to about ₹56 crore and ReachStacker deliveries are recovering, while the CarryKing 515 pick-and-carry crane and an 85-ton truck crane are still in field trials with launch hoped for in Q4 FY27 or Q1 FY28. Management talks of tripling standalone turnover in five to seven years and 15% to 16% EBITDA margin in the long run, but says quarterly margins will stay uneven for the next six to eight quarters and declined to give a margin figure for this year. Still unproven are the new cranes' sales, Tulip's exports to Nigeria, the synergy ideas (cryogenic tanks, fabrication for Gainwell Engineering, missile launchers), and whether the company can turn a profit: consolidated Q1 FY27 PAT was a loss of ₹5.45 crore and management called the working capital cycle stressed. The September 2026 quarter results and press release were filed, but their contents are not in the documents provided.",
+  "nothing_new_because": null
+ }
+}

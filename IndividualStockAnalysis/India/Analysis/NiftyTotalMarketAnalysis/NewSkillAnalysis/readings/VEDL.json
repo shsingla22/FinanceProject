@@ -1,0 +1,1498 @@
+{
+ "symbol": "VEDL",
+ "stamp": "a5d2853fa500e42e236fc84feda3e3e5",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:50:04",
+ "usage": {
+  "input": 89857,
+  "output": 15244,
+  "seconds": 134
+ },
+ "cost_usd": 1.3286160000000002,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 96507.0,
+   "sales_prev_ttm_cr": 66239.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 26356.0,
+   "sales_growth_latest_quarter": 0.5748087954110899,
+   "opm_pct": 38.0,
+   "industry": "Diversified Metals",
+   "broad_industry": "Diversified Metals",
+   "market_value_rank": 107
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106834755",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106725161",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106609147",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106516669",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106831990",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106717159",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Updates — Vedanta Group Shines at LACP Spotlight Awards 2025",
+    "doc_id": "106447672",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Updates — Insights by Vedanta",
+    "doc_id": "106447819",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Acquisition — Incorporation of Wholly Owned Subsidiary of Vedanta Limited in International Financial Services Centre (IFSC) at Gujarat International Finance Tec-City (GIFT City), Gujarat",
+    "doc_id": "106449081",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Acquisition — Pursuant to Regulation 30 of Listing Regulations, as amended from time to time, we wish to inform you that the National Company Law Tribunal Kolkata ( NCLT Kolkata ) vide its Order uploaded on NCLT website on December 03, 2025 around 05:30 PM IST, has granted its approval for the Resolution Plan as submitted by Vedanta Limited for acquisition of Incab Industries Limited ( Incab or Company ) under ",
+    "doc_id": "106460369",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Updates — 'Intimation under Regulation 30(9) of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106462566",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Updates — 'Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ), as amended ESG Ratings'.",
+    "doc_id": "106465065",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Updates — 'Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended - Declaration of Successful Bidder of Genjana Nickel, Chromium and PGE Block under Critical Mineral Auctions Tranche III conducted by the Ministry of Mines, Government of India'.",
+    "doc_id": "106466227",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — 'Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI Listing Regulations )'.",
+    "doc_id": "106468344",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "News Verification — The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned Vedanta demerger decks cleared after Mumbai NCLT approves plan; Stock surges. The response from the Company is awaited.",
+    "doc_id": "106469344",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "News Verification — The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned Vedanta demerger decks cleared after Mumbai NCLT approves plan; Stock surges. The response from the Company is attached.",
+    "doc_id": "106469445",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Updates — 'Update on Scheme of Arrangement for Demerger of Vedanta Limited'.",
+    "doc_id": "106469803",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106470706",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "Updates — 'Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ), as amended ESG Ratings'.",
+    "doc_id": "106477343",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106477360",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Updates — 'Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ), as amended - Declaration of Successful Bidder for Depo Graphite Vanadium Block under Critical Mineral Auctions Tranche IV conducted by the Ministry of Mines, Government of India'.",
+    "doc_id": "106479205",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106479613",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106482596",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106483639",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106483640",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) taken or orders passed — Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI Listing Regulations )",
+    "doc_id": "106483645",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106483896",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Agreements — Intimation under Regulations 30 and 30A of SEBI (Listing Obligations and DisclosureRequirements) Regulations 2015 ( LODR ) read with Clause 5A, Para A, Part A, Schedule III ofthe LODR",
+    "doc_id": "106486196",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Updates — 'Production Release'.",
+    "doc_id": "106486848",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106488885",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "General Updates — the Notice for Transfer of Equity Shares to Investor Education and Protection Fund ( IEPF )",
+    "doc_id": "106490318",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — 'Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Insights by Vedanta - December 2025'.",
+    "doc_id": "106490695",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "News Verification — The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned Delhi HC agrees to examine govt's refusal to extend Vedanta's contract. The response from the Company is awaited.",
+    "doc_id": "106491482",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "News Verification — The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned Delhi HC agrees to examine govt's refusal to extend Vedanta's contract. The response from the Company is attached.",
+    "doc_id": "106491686",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Update in relation to Company Petition (C.P./CAA/MB/254/2025) in Company Scheme Application (C.A./CAA/MB/220/2024) for Scheme of Arrangement filed by Talwandi Sabo Power Limited ( TSPL ) with National Company Law Tribunal, Mumbai'.",
+    "doc_id": "106493378",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Updates — 'Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ), as amended ESG Ratings'.",
+    "doc_id": "106498223",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-01-18",
+    "title": "Updates — 'Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI Listing Regulations )'.",
+    "doc_id": "106500277",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Updates — 'Intimation under Regulation 30(9) of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )'.",
+    "doc_id": "106501226",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Updates — 'Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI Listing Regulations ) Certified Copy of the Order passed by the Hon ble National Company Law Tribunal, Mumbai Bench ( NCLT ) dated December 16, 2025, sanctioning the Composite Scheme of Arrangement between Vedanta Limited and Vedanta A",
+    "doc_id": "106504014",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — ' Intimation under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"SEBI Listing Regulations\")'.",
+    "doc_id": "106506434",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — 'Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI Listing Regulations )'.",
+    "doc_id": "106508212",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — Vedanta Limited has announced the press release titled \"Vedanta Ltd. reports record-breaking Q3: Profit surges 60% to &#8377;7,807 crore, Revenue up 19% YoY\"",
+    "doc_id": "106511355",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Vedanta Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511356",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Resignation — Resignation of Ms Madhu Srivastava as CHRO and SMP of the company w.e.f. closure of Business hours on January 31, 2026.",
+    "doc_id": "106511373",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Appointment — Appointment of Ms Neha Sharma as CHRO and SMP of the company w.e.f. February 10, 2026.",
+    "doc_id": "106511374",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Board meeting held on January 29, 2026.",
+    "doc_id": "106511376",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Updates — 'Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI Listing Regulations ) - Completion of OFS Offer.'",
+    "doc_id": "106511396",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "News Verification — The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned Vedanta moves HC over 2011 arbitral award declaring Balco shares transfer as void.. The response from the Company is awaited.",
+    "doc_id": "106512762",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "News Verification — The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned Vedanta moves HC over 2011 arbitral award declaring Balco shares transfer as void.. The response from the Company is attached.",
+    "doc_id": "106513119",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Agreements — Intimation under Regulations 30 and 30A of SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015 ( LODR ) read with Clause 5A, Para A, Part A, Schedule III of the LODR",
+    "doc_id": "106516666",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — 'Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ), as amended ESG Ratings'.",
+    "doc_id": "106517076",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — 'Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Insights by Vedanta'.",
+    "doc_id": "106532083",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Updates — Investor Presentation outlining our capital expenditure plans and its potential impact on business performance.",
+    "doc_id": "106540495",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Outcome of Board Meeting — Outcome of Meeting of the Board constituted Committee of Directors held on Wednesday, February 25, 2026",
+    "doc_id": "106544391",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106544392",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Updates — 'Declaration of Preferred Bidder of Karnapodikonda bauxite block through an auction process conducted by State of Odisha'.",
+    "doc_id": "106547027",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Updates — ' Insights by Vedanta'.",
+    "doc_id": "106549016",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106558078",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "News Verification — The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned Vedanta moves NCLAT, challenges NCLT nod to Adani's bid for acquiring Jaiprakash Associates. The response from the Company is awaited.",
+    "doc_id": "106563624",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "News Verification — The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned Vedanta moves NCLAT, challenges NCLT nod to Adani's bid for acquiring Jaiprakash Associates. The response from the Company is attached.",
+    "doc_id": "106563886",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "News Verification — The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned Vedanta offers to spend $5 billion in US, seeks global partnerships in energy sector.. The response from the Company is awaited.",
+    "doc_id": "106573582",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "News Verification — The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned Vedanta offers to spend $5 billion in US, seeks global partnerships in energy sector.. The response from the Company is attached.",
+    "doc_id": "106573804",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Appointment — Appointment of Mr S.V. Murali Dhar Rao as Non- Executive Independent Director of the company w.e.f. April 01, 2026.",
+    "doc_id": "106576023",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Cessation — Cessation of Mr Dindayal Jalan as Non- Executive Independent Director of the company w.e.f. April 01, 2026.",
+    "doc_id": "106576024",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'Extension of timelines for fulfilment of the conditions precedent under the Composite Scheme of Arrangement between Vedanta Limited ( Demerged Company or Company ) and Vedanta Aluminium Metal Limited ( Resulting Company 1 ) and Talwandi Sabo Power Limited ( Resulting Company 2 ) and Malco Energy Limited ( Resulting Company 3 ) and Vedanta Iron and Steel Limited ( Resulting Company 4 ) and their r",
+    "doc_id": "106576025",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106577684",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — 'Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Insights by Vedanta.",
+    "doc_id": "106578612",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Updates — ' Production Release'.",
+    "doc_id": "106579370",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Updates — 'Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )'.",
+    "doc_id": "106589632",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Sale or disposal — the Board approval for transfer of VEDL shareholding in Bharat Aluminium Company Limited to Vedanta Aluminium Metal Limited.",
+    "doc_id": "106594339",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Updates — 'Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ), as amended ESG Ratings'.",
+    "doc_id": "106597297",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — Intimation under Regulation 30(9) of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )'.",
+    "doc_id": "106599776",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Updates — 'Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (ListingObligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ), asamended ESG Ratings'.",
+    "doc_id": "106603100",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — Vedanta Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106604015",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Press Release — a press release dated April 29, 2026, titled \"Vedanta Delivers its Best-Ever Financial Performance -PAT jumps 89% YoY to &#8377;9,352 crore in Q4 & 22% to &#8377;25,096 crore for the full year\".",
+    "doc_id": "106604026",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Cessation — Cessation of Ms Pallavi Joshi Bakhru as Independent Director of the company w.e.f. close of business hours on April 30, 2026.",
+    "doc_id": "106604037",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Appointment — Appointment of Ms Meena Hemchandra as Independent Director of the company w.e.f. May 01, 2026.",
+    "doc_id": "106604038",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Updates — Vedanta Limited has informed the Exchange that pursuant to the scheme of demerger being implemented, the Board of Directors has approved the revision of the Company s Dividend Distribution Policy, effective from FY 2027.",
+    "doc_id": "106604040",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Updates — 'Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 Post-Demerger Update'.",
+    "doc_id": "106604264",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106604405",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — In continuation to our Letter No. VEDL/Sec./SE/26-27/18 dated April 29, 2026, please find enclosed the additional details as required in terms of Schedule III of Listing Regulations.",
+    "doc_id": "106605689",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Updates — 'Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ), as amended ESG Ratings'.",
+    "doc_id": "106606799",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Updates — 'Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Insights by Vedanta'.",
+    "doc_id": "106611307",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Updates — 'Compliance under the Securities and Exchange Board of India (Share Based Employee Benefits and Sweat Equity) Regulations, 2021'.",
+    "doc_id": "106615186",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Amendment(s) — Intimation under Regulations 30 and 30A of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended from time to time ( LODR ) read with Clause 5A, Para A, Part A, Schedule III of the LODR and relevant SEBI Master Circular",
+    "doc_id": "106625131",
+    "opened": false
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Updates — 'Apportionment of cost of acquisition of Equity Shares of Vedanta Limited, Vedanta Aluminium Metal Limited, Talwandi Sabo Power Limited, Malco Energy Limited, and Vedanta Iron and Steel Limited'.",
+    "doc_id": "106626100",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI Listing Regulations )'.",
+    "doc_id": "106634152",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Appointment — Extension of Mr. Arun Misra as Executive Director of the company w.e.f. June 01, 2026 till July 31, 2026",
+    "doc_id": "106647127",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Cessation — Cessation of Mr. Rajiv Kumar as Senior Management Personal of the company.",
+    "doc_id": "106647128",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "News Verification — The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned ED conducts searches against Vedanta Group in FEMA probe. The response from the Company is awaited.",
+    "doc_id": "106652750",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Updates — 'Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI Listing Regulations )'.",
+    "doc_id": "106652826",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "News Verification — The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned ED conducts searches against Vedanta Group in FEMA probe. The response from the Company is attached.",
+    "doc_id": "106652872",
+    "opened": false
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Updates — 'Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI Listing Regulations )'.",
+    "doc_id": "106653971",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Action(s) initiated or orders passed — Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI Listing Regulations )",
+    "doc_id": "106654807",
+    "opened": false
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "Updates — 'Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Insights by Vedanta'.",
+    "doc_id": "106656859",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Updates — 'Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI Listing Regulations )'.",
+    "doc_id": "106658726",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — notice of the 61st Annual General Meeting ( AGM ), Integrated Annual Report and Annual Accounts and other Reporting Suite for the Financial Year 2025-26",
+    "doc_id": "106668093",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI Listing Regulations )",
+    "doc_id": "106672291",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Acquisition — Incorporation of Wholly Owned Subsidiary of the Company.",
+    "doc_id": "106672646",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'Production Release '.",
+    "doc_id": "106685826",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — Chairman s Speech 61st Annual General Meeting of Vedanta Limited (the Company )",
+    "doc_id": "106697461",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Agreements — Agreements",
+    "doc_id": "106702553",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Updates — 'Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (ListingObligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ), asamended ESG Ratings'.",
+    "doc_id": "106706217",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Agreements — Agreements",
+    "doc_id": "106708466",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — 'Intimation under Regulation 30(9) of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )",
+    "doc_id": "106709854",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — 'Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ), as amended ESG Ratings'.",
+    "doc_id": "106716626",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Vedanta Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106717121",
+    "opened": false
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"Vedanta Limited Q1-FY27 Profit surges 152% YoY on Record Operational Performance\".",
+    "doc_id": "106717124",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Appointment — Appointment of Mr Prasun Kumar Mukherjee as Non- Executive Independent Director of the company w.e.f. August 11, 2026.",
+    "doc_id": "106717134",
+    "opened": false
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Appointment — Appointment of Mr Arun Misra as Executive Director of the company w.e.f. August 01, 2026.",
+    "doc_id": "106717135",
+    "opened": false
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Appointment — Appointment of Mr Arun Misra as Chief Executive Officer of the company w.e.f. August 01, 2026.",
+    "doc_id": "106717136",
+    "opened": false
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Appointment — Appointment of Mr Amarendu Prakash as Other of the company w.e.f. August 01, 2026.",
+    "doc_id": "106717143",
+    "opened": false
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Appointment — Appointment of Mr Puneet Khurana as Other of the company w.e.f. July 30, 2026.",
+    "doc_id": "106717144",
+    "opened": false
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Appointment — Appointment of Mr Vijay Kumar as Other of the company w.e.f. July 30, 2026.",
+    "doc_id": "106717145",
+    "opened": false
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Appointment — Appointment of Mr Manoj Kumar Keshari as Other of the company w.e.f. July 30, 2026.",
+    "doc_id": "106717146",
+    "opened": false
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106717158",
+    "opened": true
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"Vedanta Announces Demerger of Surplus Real Estate Assets to Unlock Value \".",
+    "doc_id": "106717160",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — ' Intimation under Regulations 30 and 51 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended from time to time) ( Listing Regulations ) - Vedanta Limited announces demerger of its Real Estate Business '.",
+    "doc_id": "106717161",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Rescission/termination(s) — Rescission/termination(s)",
+    "doc_id": "106733478",
+    "opened": false
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ), as amended ESG Ratings'.",
+    "doc_id": "106736926",
+    "opened": true
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Updates — 'Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ), as amended Declaration as Successful Bidder of Punnam Manganese Block under the E-Auction for the block conducted by the Department of Mines & Geology, Government of Andhra Pradesh'.",
+    "doc_id": "106744065",
+    "opened": true
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Rescission/termination(s) — Rescission/termination(s)",
+    "doc_id": "106756437",
+    "opened": false
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on 0 , .",
+    "doc_id": "106784186",
+    "opened": false
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Issue of Securities — issuance of Non-Convertible Debentures",
+    "doc_id": "106784187",
+    "opened": false
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Updates — 'Clarification on recommendations issued by proxy advisory firm on Agenda Items of Postal Ballot Notice of Vedanta Limited (the Company or VEDL )'.",
+    "doc_id": "106791485",
+    "opened": true
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — the Allotment of Non-Convertible Debentures",
+    "doc_id": "106801765",
+    "opened": true
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Updates — ' Production Release of the Company for quarter ended September 30, 2026'.",
+    "doc_id": "106806342",
+    "opened": true
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-10-18",
+    "title": "Press Release — a press release dated October 18, 2026, titled \"Vedanta Ltd Doubles Zinc Production Capacity in South Africa with US$ 600 Mn investment\".",
+    "doc_id": "106821407",
+    "opened": true
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-10-20",
+    "title": "Updates — 'Intimation under Regulation 30(9) of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )'.",
+    "doc_id": "106822718",
+    "opened": true
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Vedanta Limited has submitted to the Exchange, the outcome of Board Meeting held today for the financial results for the period ended September 30, 2026.",
+    "doc_id": "106831969",
+    "opened": false
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Vedanta Limited posts record Q2 & H1 Results\".",
+    "doc_id": "106831991",
+    "opened": true
+   },
+   {
+    "id": "F126",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "News Verification — The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned Odisha cancels 28.8 acres of land allotted to Vedanta over non-utilisation. The response from the Company is awaited.",
+    "doc_id": "106840106",
+    "opened": false
+   },
+   {
+    "id": "F127",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "News Verification — The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned Odisha cancels 28.8 acres of land allotted to Vedanta over non-utilisation. The response from the Company is attached.",
+    "doc_id": "106841406",
+    "opened": false
+   },
+   {
+    "id": "F128",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "News Verification — The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned Setback for Vedanta as Supreme Court upholds rejection of Twin Star's Videocon plan; stock falls nearly 3%. The response from the Company is awaited.",
+    "doc_id": "106862256",
+    "opened": false
+   },
+   {
+    "id": "F129",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Updates — 'Intimation under Regulation 30(9) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ), as amended'.",
+    "doc_id": "106862324",
+    "opened": true
+   },
+   {
+    "id": "F130",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Updates — 'Compliance under the Securities and Exchange Board of India (Share Based Employee Benefits and Sweat Equity) Regulations, 2021 '.",
+    "doc_id": "106862325",
+    "opened": true
+   },
+   {
+    "id": "F131",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "News Verification — The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned Setback for Vedanta as Supreme Court upholds rejection of Twin Star's Videocon plan; stock falls nearly 3%. The response from the Company is attached.",
+    "doc_id": "106862361",
+    "opened": false
+   },
+   {
+    "id": "F132",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'Change in the Corporate Office Address of Registrar and Share Transfer Agent ( RTA ) of the Company i.e. KFin Technologies Limited.'.",
+    "doc_id": "106875592",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Vedanta Ltd is what remains after a five-way demerger effective 1 May 2026, which moved aluminium, power, oil and gas, and iron and steel into four separately listed companies. It now sells zinc, lead and silver (Hindustan Zinc, 60.71% owned), zinc concentrate from South Africa (Zinc International), copper cathode and rod (India, Fujairah), ferrochrome (FACOR) and port services at Vizag, and it holds semiconductor/display units. In Q2 FY27, of ₹25,812 crore revenue, Zinc India was ₹14,525 crore (about 56%), Copper ₹9,280 crore (about 36%), Zinc International ₹1,730 crore (about 7%) and FACOR ₹320 crore (about 1%). Nearly all EBITDA comes from Zinc India (₹9,243 crore of ₹9,938 crore).",
+  "new": [
+   {
+    "name": "Gamsberg Phase II zinc concentrator, South Africa",
+    "kind": "capacity",
+    "what": "Zinc International commissioned the second phase of its Gamsberg mine in Q2 FY27, adding 200 ktpa of metal-in-concentrate capacity and taking the unit to 500 ktpa. First ore was charged in August 2026 and first concentrate was produced in September 2026. The plant is still stabilising at about 70% of rated throughput.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "First metal in concentrate in September 2026 (Q2 FY27)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 5707,
+     "target": "FY27 guidance: Gamsberg 250 - 270 kt, BMM 30 – 35 kt, CoP $1,500/t - $1,550/t",
+     "market": null
+    },
+    "numbers_note": "Approved capex is US$595 million, converted at the presentation's rate of ₹95.92 per US$; US$544 million was spent by 30 September 2026. No revenue is stated for Phase II on its own. The whole Zinc International segment had H1 FY27 revenue of ₹3,122 crore and EBITDA of ₹800 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Zinc International earned ₹3,122 crore on 105 kt of concentrate sales in H1 FY27, about ₹30 crore per kt. A full 200 ktpa from Phase II at that rate is roughly ₹5,900 crore a year, about 6% of the ₹96,507 crore trailing sales.",
+    "earnings_effect": "Not stated for Phase II itself. The segment's Q2 FY27 EBITDA was ₹550 crore on ₹1,730 crore revenue (about 32%), below Zinc India's margin; segment cost of production was $1,678/t in Q2, above the $1,500-1,550/t guidance.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Gamsberg Phase II was commissioned during Q2 FY27, adding 200 ktpa of MIC capacity and increasing total VZI capacity to 500 ktpa."
+     },
+     {
+      "doc": "P1",
+      "quote": "400 TPH average throughput, 70% of rated capacity"
+     }
+    ],
+    "watch": "Gamsberg produced only 92 kt in H1 FY27 against full-year guidance of 250-270 kt, so the guidance needs a steep second-half ramp from a plant still stabilising."
+   },
+   {
+    "name": "Hindustan Zinc 2.0 growth programme (1.1 to 2.0 MTPA) and 250 KTPA Debari smelter",
+    "kind": "capacity",
+    "what": "On 16 November 2026 Hindustan Zinc approved a programme to raise metal capacity from 1.1 MTPA to 2.0 MTPA at about ₹80,000 crore over 3-5 years. The first leg, a 250 KTPA integrated zinc smelter at Debari (₹12,000 crore approved), is under way with engineering and procurement largely complete. A ₹3,823 crore tailings reprocessing plant at Rampura Agucha is also being built. This matters because Zinc India already supplies over half of sales and almost all EBITDA.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "HZL 2.0 approved 16 November 2026; Debari smelter spend began before FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 80000,
+     "target": "increasing metal production capacity from the existing 1.1 MTPA to 2.0 MTPA, with an envisaged capital expenditure of approximately INR 80,000 crore over the next 3–5 years",
+     "market": null
+    },
+    "numbers_note": "The ₹80,000 crore is the whole programme. Within the capex table, Debari is ₹12,000 crore approved (₹1,393 crore spent to 30 September 2026) and the tailings plant is ₹3,823 crore approved (₹691 crore spent). No revenue is stated for the new capacity.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Zinc India's H1 FY27 revenue was ₹27,510 crore, about ₹55,000 crore annualised, on roughly 1.1 MTPA. The 250 KTPA first leg is about 23% more volume, roughly ₹12,500 crore or 13% of ₹96,507 crore trailing sales at current prices; the full 2.0 MTPA lies beyond three years.",
+    "earnings_effect": "Not stated for the expansion. The existing Zinc India business earned ₹9,243 crore EBITDA on ₹14,525 crore revenue in Q2 FY27, with zinc cost of production at a low of $703/t, so added volume would come in the group's highest-margin segment at current prices.",
+    "evidence": [
+     {
+      "doc": "F129",
+      "quote": "capacity from the existing 1.1 MTPA to 2.0 MTPA, with an envisaged capital expenditure of approximately INR 80,000 crore over the next 3–5 years."
+     },
+     {
+      "doc": "P1",
+      "quote": "Growth projects on track with engineering and procurement for the 250 KTPA integrated zinc expansion largely complete and mine development underway"
+     }
+    ],
+    "watch": "Only about 12% of the Debari budget had been spent by September 2026, and the ₹80,000 crore programme assumes today's zinc and silver prices hold."
+   },
+   {
+    "name": "Copper rod plant and exploration block in Saudi Arabia",
+    "kind": "geography",
+    "what": "Vedanta Copper International is building a 155 KTPA copper rod plant in Saudi Arabia, 74% complete and due for commissioning in Q3 FY27. Preliminary work has also started on a Saudi exploration block at Jabal Sayid. The existing international rod business in Fujairah was hit by the closure of the Strait of Hormuz.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Under construction; commissioning expected Q3 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 297,
+     "target": "FY27 guidance Rod – International 80 – 90 kt; Fujairah target to achieve 20+ kt quarterly run rate by Q3FY27",
+     "market": null
+    },
+    "numbers_note": "Approved capex is US$31 million, converted at ₹95.92 per US$; US$19 million was spent by 30 September 2026. No revenue is stated for the Saudi plant.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "At the Q2 FY27 copper price of $14,104/t and ₹95.57 per US$, 155 kt of rod at full capacity is roughly ₹20,900 crore of revenue, about 22% of ₹96,507 crore trailing sales. This is pass-through metal value, and the documents give no ramp-up schedule.",
+    "earnings_effect": "Far lower margin than the rest of the group: the whole Copper segment earned ₹80 crore EBITDA on ₹9,280 crore revenue in Q2 FY27, so the plant can add a lot of sales but little profit.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Copper International: 155 KTPA rod plant at KSA progressing well, expected commissioning in Q3 FY27."
+     },
+     {
+      "doc": "P1",
+      "quote": "KSA Exploration Block: Preliminary work started for JabalSayid Site-1 block."
+     }
+    ],
+    "watch": "International rod sales were only 16 kt in H1 FY27 against 80-90 kt guidance because of the Strait of Hormuz closure, so regional supply disruption is a live risk."
+   },
+   {
+    "name": "FACOR ferrochrome expansion from 150 to 450 KTPA with underground ore",
+    "kind": "capacity",
+    "what": "FACOR is tripling ferrochrome capacity from 150 to 450 KTPA with a ₹2,650 crore project, including a 330 KTPA smelter expected in operation in H2'28. In Q2 FY27 it extracted its first underground ore from the Ostapal mines and sourced all its ore from captive mines.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Underground ore production started in Q2 FY27; smelter expected H2'28",
+    "numbers": {
+     "revenue_cr": 706,
+     "revenue_period": "H1 FY27 (whole FACOR segment)",
+     "share_of_sales_pct": 1.4,
+     "growth_pct": 33,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2650,
+     "target": "FY27 ferrochrome guidance 105 - 115kt; 330 KTPA Smelter Plant expected to be in operation in H2’28",
+     "market": null
+    },
+    "numbers_note": "Revenue, growth and share are for the existing FACOR segment (₹706 crore of ₹49,268 crore H1 FY27 revenue); the new smelter has no revenue yet. Of the ₹2,650 crore approved, ₹1,236 crore was spent by 30 September 2026.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "FACOR earned ₹706 crore on 53 kt in H1 FY27, about ₹13 crore per kt. The added 330 KTPA at that rate is roughly ₹4,400 crore, about 4.6% of ₹96,507 crore trailing sales if fully ramped.",
+    "earnings_effect": "FACOR's H1 FY27 EBITDA was ₹178 crore on ₹706 crore revenue (about 25%), with margin per tonne rising to $351 from $168 a year earlier; the effect of the new smelter is not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Furnace: 330 KTPA Smelter Plant expected to be in operation in H2’28"
+     },
+     {
+      "doc": "P1",
+      "quote": "FACOR: Successful extraction of first tonne of underground ore from Ostapal Mines"
+     }
+    ],
+    "watch": "The smelter is at least a year from operation, and Q2 FY27 ore production fell 67% on the previous quarter, so captive ore supply for three times the capacity is unproven."
+   },
+   {
+    "name": "Critical minerals block portfolio",
+    "kind": "business_line",
+    "what": "Vedanta has built a portfolio of 11 critical mineral blocks won at government auctions, 5 of them under exploration. In the last year it was declared successful bidder for the Genjana nickel, chromium and PGE block, the Depo graphite-vanadium block and the Punnam manganese block. None is producing.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Blocks awarded from December 2025 onward under critical mineral auction tranches III and IV",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no resource size, capex, production target or timeline for any block, so there is nothing to size revenue by.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Portfolio of 11 critical mineral blocks, 5 under exploration"
+     },
+     {
+      "doc": "F115",
+      "quote": "The Punnam Manganese Block, spanning 152 hectares, is currently at the G4 stage of exploration."
+     }
+    ],
+    "watch": "These are early-stage exploration licences with no stated reserves, so they may never become mines."
+   },
+   {
+    "name": "Real estate platform (Vedanta Property Platforms Limited) to be demerged",
+    "kind": "business_line",
+    "what": "The board approved on 30 July 2026 a scheme to demerge surplus real estate (22 assets, about 2,264 acres of land and 53,185 sq ft of built space) into a newly incorporated subsidiary, VPPL, to be listed separately. Shareholders get 1 VPPL share for every 20 Vedanta shares. The business will leave Vedanta rather than add to its sales.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "VPPL incorporated 22 June 2026; scheme approved by the board 30 July 2026",
+    "numbers": {
+     "revenue_cr": 1.26,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 0.001,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Potential value creation opportunity in future INR 30,000 Cr+; process expected to be completed in FY28",
+     "market": "Indian real estate market projected at US$1,000 bn by 2030 and US$5,800 bn by 2047 (CAGR ~14%)"
+    },
+    "numbers_note": "The 0.001% share is of standalone turnover as stated in the filing. The ₹30,000 crore figure is labelled illustrative, based on simple acreage-to-sq-ft conversion and including potential future acquisitions. Estimated transaction cost is about ₹73 crore of stamp duty.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The undertaking had turnover of ₹1.26 crore in FY26 and is to be demerged to shareholders by FY28, so it will not be part of Vedanta's sales three years out.",
+    "earnings_effect": "Negligible for Vedanta's earnings; any value accrues to shareholders through the separately listed VPPL shares.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "The surplus real estate portfolio to be demerged comprises of ~ 2,200 acres of industrial land and ~ 55,000 sq feet for residential/ commercial properties."
+     },
+     {
+      "doc": "P2",
+      "quote": "representing 0.001 % of the total standalone turnover of Vedanta Limited"
+     },
+     {
+      "doc": "P2",
+      "quote": "Subject to approvals, the process is expected to be completed in FY28"
+     }
+    ],
+    "watch": "The ₹30,000 crore value is illustrative, the land earns almost nothing today, and the scheme still needs exchange, SEBI, lender, shareholder and NCLT approvals."
+   },
+   {
+    "name": "Incab Industries acquisition (power cables and wires)",
+    "kind": "acquisition",
+    "what": "The NCLT Kolkata approved Vedanta's resolution plan to acquire Incab Industries, a maker of power cables and industrial wires, through insolvency proceedings in December 2025. It takes Vedanta into downstream copper and aluminium products. The later real estate presentation also treats Incab's land and 25 flats/offices as assets VPPL may acquire.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "NCLT order uploaded 3 December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The acquisition cost and Incab's turnover are not given in the text provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity or revival plan for Incab's cable operations.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "With this acquisition, Vedanta shall expand into downstream copper and aluminum industry."
+     }
+    ],
+    "watch": "Nothing in the later results documents shows Incab's cable plants operating, and the only later mention of Incab concerns its real estate."
+   },
+   {
+    "name": "Fertilizer plant at Hindustan Zinc",
+    "kind": "business_line",
+    "what": "The project capex table lists a fertilizer plant under Zinc India with ₹1,850 crore approved, of which ₹1,442 crore had been spent by 30 September 2026. The documents give no capacity, product or start date, but fertilizer is not among the products the company reports selling today.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Spend began before FY27; ₹1,325 crore was spent up to FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1850,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The only figures are from the capex table: ₹1,850 crore approved, ₹1,325 crore spent to FY26, ₹117 crore in H1 FY27, ₹408 crore unspent.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, product or revenue target is stated; only the ₹1,850 crore capex is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Fertilizer Plant"
+     },
+     {
+      "doc": "P1",
+      "quote": "Unspent capex represents the difference between total capex approved and cumulative spend as on 30th Sept 2026."
+     }
+    ],
+    "watch": "With about 78% of the budget spent and no commissioning date or product detail disclosed, timing and economics are unknown."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-03",
+    "kind": "acquisition",
+    "with": "Incab Industries Limited (through insolvency resolution)",
+    "what": "NCLT Kolkata approved Vedanta's resolution plan to acquire Incab, a maker of power cables and industrial wires.",
+    "opens": "Downstream copper and aluminium cable and wire manufacturing.",
+    "value_cr": null,
+    "doc": "F004",
+    "quote": "With this acquisition, Vedanta shall expand into downstream copper and aluminum industry."
+   },
+   {
+    "date": "2025-12-11",
+    "kind": "licence",
+    "with": "Ministry of Mines, Government of India",
+    "what": "Vedanta was declared successful bidder for the Genjana nickel, chromium and PGE block under Critical Mineral Auctions Tranche III.",
+    "opens": "Nickel, chromium and platinum-group element exploration.",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "Company has been declared as Successful Bidder in respect of Genjana Nickel, Chromium and PGE Block"
+   },
+   {
+    "date": "2025-12-26",
+    "kind": "licence",
+    "with": "Ministry of Mines, Government of India",
+    "what": "Vedanta was declared successful bidder for the Depo graphite-vanadium block under Critical Mineral Auctions Tranche IV.",
+    "opens": "Graphite and vanadium exploration.",
+    "value_cr": null,
+    "doc": "F015",
+    "quote": "Company has been declared as Successful Bidder in respect of Depo Graphite - Vanadium Block"
+   },
+   {
+    "date": "2026-08-14",
+    "kind": "licence",
+    "with": "Department of Mines & Geology, Government of Andhra Pradesh",
+    "what": "Vedanta was declared successful bidder for the 152-hectare Punnam manganese block.",
+    "opens": "Manganese, a mineral the company does not report producing today.",
+    "value_cr": null,
+    "doc": "F115",
+    "quote": "The Punnam Manganese Block, spanning 152 hectares, is currently at the G4 stage of exploration."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Zinc, silver and copper prices are far higher than a year ago (zinc LME $3,825/t against $2,825/t, silver $62.6/oz against $39.4/oz, copper $14,104/t against $9,797/t in Q2 FY27). Price, premium and currency added ₹4,372 crore to Q2 EBITDA year on year, and silver made up about 45% of Zinc India's H1 profitability.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "2Q silver production of 173 tonnes, up 20% YoY, resulting in contribution of c.45% towards overall profitability in 1H"
+   },
+   {
+    "condition": "A weaker rupee (average ₹95.57 per US$ in Q2 FY27 against ₹87.31 a year earlier) lifts rupee revenue on dollar-priced metals; the company says each ₹1 of depreciation adds about ₹350-375 crore to yearly EBITDA.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Revenue growth was supported by higher commodity prices, favourable forex and higher volumes."
+   },
+   {
+    "condition": "The closure of the Strait of Hormuz disrupted supply chains for the Fujairah copper rod operation, cutting international copper sales sharply.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Copper International sales at 6 kt in Q2, down 74% YoY and 43% QoQ; H1 at 16 kt, down 64% YoY, impacted by closure of the Strait of Hormuz."
+   },
+   {
+    "condition": "Market and regulatory factors were the main driver of the quarter-on-quarter EBITDA rise, partly offset by higher costs.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "EBITDA stood at a record ₹9,938 crore in Q2 FY27 and increased 17% QoQ primarily driven by favourable market and regulatory factors, along with volume and marketing & other benefits, partly offset by higher costs."
+   }
+  ],
+  "summary": "The four call-transcript filings are cover letters with no call text, so this reading rests on the two presentations and the exchange filings. The biggest change is structural: since 1 May 2026 Vedanta is a zinc-silver-copper company, with aluminium, power, oil and gas, and steel demerged, and the record Q2 FY27 results (revenue ₹25,812 crore, EBITDA ₹9,938 crore) were driven mainly by sharply higher zinc and silver prices and a weaker rupee rather than by anything new the company built. What is new is mostly added capacity in existing businesses: Gamsberg Phase II (200 ktpa, just commissioned, perhaps 6% of sales at full run), Hindustan Zinc's ₹80,000 crore plan to go from 1.1 to 2.0 MTPA (the first 250 KTPA leg could add roughly 13% to sales), a 155 KTPA Saudi copper rod plant due in Q3 FY27, and FACOR's move to 450 KTPA ferrochrome. On earnings, the zinc expansions matter most because Zinc India produces almost all EBITDA; copper rod adds large revenue at very thin margin. Genuinely new areas are small or unsized: 11 critical mineral blocks still in exploration, the Incab cables acquisition, a ₹1,850 crore fertilizer plant with no disclosed details, and a real estate platform that will be demerged to shareholders by FY28. Still unproven are the Gamsberg ramp (92 kt in H1 against 250-270 kt guidance), execution of the Hindustan Zinc programme, recovery from the Strait of Hormuz disruption, and whether today's metal prices last.",
+  "nothing_new_because": null
+ }
+}

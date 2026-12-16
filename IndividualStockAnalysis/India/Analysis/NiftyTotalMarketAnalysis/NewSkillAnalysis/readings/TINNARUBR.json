@@ -1,0 +1,721 @@
+{
+ "symbol": "TINNARUBR",
+ "stamp": "342bb9b94c0f372f698c2e1d969c2ea3",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:35:03",
+ "usage": {
+  "input": 138222,
+  "output": 17615,
+  "seconds": 157
+ },
+ "cost_usd": 1.810376,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 609.0,
+   "sales_prev_ttm_cr": 502.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 157.0,
+   "sales_growth_latest_quarter": 0.30833333333333335,
+   "opm_pct": 19.0,
+   "industry": "Rubber",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 1229
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106834264",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106709323",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106645533",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106531441",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451045",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-25",
+    "title": "Investor presentation",
+    "doc_id": "106827855",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-21",
+    "title": "Investor presentation",
+    "doc_id": "106705752",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Tinna Rubber and Infrastructure Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106444070",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — outcome of Board meeting held on November 14, 2025, for approval of unaudited financial results (consolidated and standalone) for the second quarter and half year ended on Sep 30, 2025",
+    "doc_id": "106444085",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "General Updates — the Additional Investment made in the Global Recycle LLC, Oman, Wholly Owned Subsidiary of the company.",
+    "doc_id": "106451845",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts from Indian Oil Corporation Limited for a period of two years",
+    "doc_id": "106502085",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — Tinna Rubber and Infrastructure Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106525060",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held on Saturday, February 07, 2026, for approval of unaudited financial results (consolidated and standalone) for the third quarter and nine month period ended on December 31, 2025 along with limited review report",
+    "doc_id": "106525067",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Outcome of Board Meeting — The Board of Directors in its meeting held on Monday, 16 March 2026, approved the appointment of Mr. Abhay Kumar, as Chief Financial Officer (Key Managerial Personnel) of the Company with effect from March 16, 2026.",
+    "doc_id": "106558374",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Change in Management — Retirement of Mr. Ravindra Chhabra from the position of Chief Financial Officer (KMP) effective from March 15, 2026 and Appointment of Mr. Abhay Kumar as the Chief Financial Officer (KMP) effective from March 16, 2026",
+    "doc_id": "106558384",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Updates — 'The company has received disclosures u/r 29(1) and 29(2) of SAST Regulations, 2011, as amended, in respect of promoter/promoter group inter-se transfer pursuant to regulatory authority order'.",
+    "doc_id": "106574384",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — Pursuant to Regulation 30(2) read with Para D of Part A of Schedule III of SEBI (LODR) Regulations, 2015, we would like to inform you that Tinna Rubber B.V., Amsterdam, Netherlands, a non-operational overseas Wholly owned subsidiary of Tinna Rubber And Infrastructure Limited, undergone voluntary winding up and stands dissolved.",
+    "doc_id": "106575810",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Tinna Rubber and Infrastructure Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106636424",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Change in Management — change in Management that the Board of Directors in its meeting held on today, May 22, 2026 approved the re-appointment of Directors and Cost Auditor subject to approval of shareholders in ensuing annual general meeting",
+    "doc_id": "106636464",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "General Updates — General Updates regarding Corrigendum to the outcome of Board meeting held on May 22, 2026 for rectification of certain inadvertent clerical error",
+    "doc_id": "106637613",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Updates — Pursuant to Regulation 30(4)(i)(d) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, Tinna Rubber And Infrastructure Limited is proud to announce the inaugural dispatch from our state-of-the-art rCB and TPO facility at Varale, Maharashtra",
+    "doc_id": "106669515",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Updates — 'Disclosure Under Regulation 30 For Incorporation Of Wholly Owned Subsidiary'.",
+    "doc_id": "106691150",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — Tinna Rubber and Infrastructure Limited has submitted to the Exchange, the unaudited financial results for the period ended Jun 30, 2026 and 39th AGM scheduled to be held on Tuesday, September 15, 2026",
+    "doc_id": "106703336",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Updates — 'Disclosure Under Regulation - 7 (1) (B) Of SEBI (PIT) Regulations, 2015 '.",
+    "doc_id": "106713965",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — investment in Tinna Rubber Arabia Ltd, Saudi Arabia, Wholly Owned Subsidiary as per submission.",
+    "doc_id": "106727663",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "General Updates — remittance of 1st tranche of loan granted to Mbodla Investments (PTY) LIMITED, South Africa (Joint Venture).",
+    "doc_id": "106732946",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — investment in Tinna Rubber Arabia Ltd, Saudi Arabia, Wholly Owned Subsidiary.",
+    "doc_id": "106738867",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — the compliance of regulation 30 and 36(1)(b) of the SEBI Listing regulations.",
+    "doc_id": "106754634",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'Book Closure' for the purpose of payment of Final Dividend for the FY 2025-26 & 39th AGM.",
+    "doc_id": "106755437",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Tinna Rubber and Infrastructure Limited has informed the Stock Exchange about additional investment in Tinna Rubber Arabia Ltd, Saudi Arabia, Wholly Owned Subsidiary.",
+    "doc_id": "106762407",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — Tinna Rubber and Infrastructure Limited has informed the Stock Exchange about additional investment in Tinna Rubber Arabia Ltd, Saudi Arabia, Wholly Owned Subsidiary.",
+    "doc_id": "106766029",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — remittance of 2nd tranche of loan granted to Mbodla Investments (PTY) LIMITED, South Africa (Joint Venture).",
+    "doc_id": "106809809",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — Tinna Rubber and Infrastructure Limited has informed the Stock Exchange about additional investment in Tinna Rubber Arabia Ltd, Saudi Arabia, Wholly Owned Subsidiary.",
+    "doc_id": "106809840",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — Initial investment in Tinna Rubber Chile SpA, Santiago, Republic of Chile, Wholly Owned Subsidiary.",
+    "doc_id": "106810129",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Updates — 'Announcement Under Regulation 30(4)(I)(D) Of SEBI (LODR) Regulations' for completion of registration of 19 acres of land out of 40 acres land parcel in Andhra Pradesh, India, as part of its long-term strategic growth and business expansion strategy plan, to establish a fully integrated complex comprising of tyre recycling, plastic recycling, pyrolysis and recovered carbon black.",
+    "doc_id": "106819392",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — Tinna Rubber and Infrastructure Limited has submitted to the Stock Exchange about the Unaudited financial results (Standalone & Consolidated) for the second quarter and half year ended on September 30, 2026.",
+    "doc_id": "106824690",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — Tinna Rubber and Infrastructure Limited has informed the Exchange for Press Release on Q2 and H1 FY27 Financial and Operational Performance",
+    "doc_id": "106824890",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Tinna Rubber and Infrastructure Limited has informed the Stock Exchange about remittance of 3rd tranche of loan granted to Mbodla Investments (PTY) LIMITED, South Africa (Joint Venture).",
+    "doc_id": "106836769",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Tinna Rubber and Infrastructure Limited has informed the Stock Exchange about the additional investment in Tinna Rubber Chile SpA, Santiago, Republic of Chile, Wholly owned subsidiary.",
+    "doc_id": "106875504",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Tinna Rubber recycles end-of-life tyres into crumb rubber, crumb rubber modifier for bitumen roads, micronized rubber powder, reclaim rubber and steel abrasives. Its customers are road contractors and refiners, tyre and rubber-goods makers, sports-turf installers and steel-abrasive users. In H1 FY27 sales were split Infrastructure 37%, Industrial 28% (including exports at about 6% of revenue), Steel 19%, PCMB (plastics compounds and masterbatch) 9% and Consumer 7%. It runs seven crumbing plants in India (185,000 tonnes a year) and one in Oman (15,000 tonnes), and holds 49.42% of construction-chemicals associate TP Buildtech.",
+  "new": [
+   {
+    "name": "Polymer Composites & Masterbatch (PCMB) – recycled plastics compounding",
+    "kind": "business_line",
+    "what": "A plastics business making recycled polypropylene compounds, engineered compounds and masterbatches for rigid packaging, appliances, toys and household goods. It began as a 6,000 tonne pilot at Panipat, and a 12,000 tonne plant at Gannaur (Sonipat) was commissioned in Q1 FY27. H1 FY27 revenue more than tripled to ₹27 crore, and the company can generate plastics EPR credits from 1 April 2026. It takes the company outside rubber into plastics recycling.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Pilot plant at Panipat set up in 2024; management said in October 2026 it was 'less than a year in the PCMB business'; Gannaur plant commissioned Q1 FY27.",
+    "numbers": {
+     "revenue_cr": 27,
+     "revenue_period": "H1 FY27 (April–September 2026)",
+     "share_of_sales_pct": 9,
+     "growth_pct": 238,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About ₹70 crore in FY27 ('we believe we'll get very close to that'), 8% to 10% of FY27 revenue, and 'about INR125 crores at least' next year.",
+     "market": null
+    },
+    "numbers_note": "Growth is computed from the stated ₹8 crore (H1 FY26) to ₹27 crore (H1 FY27); the documents call it 'threefold'. The call (T1) gives capacity as 18,000 tonnes a year, while one presentation slide (P1) shows 32,500 MTPA across two Haryana sites. FY26 revenue was ₹22 crore (4% of sales).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management targets at least ₹125 crore next year, against trailing sales of ₹609 crore and FY27 guidance of about ₹700 crore, which is roughly 13–20% of sales. The business is also to be housed in the new Andhra Pradesh complex.",
+    "earnings_effect": "It dilutes margin for now: management says it runs at a lower EBITDA margin than the core business because it is new, still stabilising and spending on R&D. Its longer credit terms have also lengthened receivable days.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our Polymer Composites & Masterbatch business more than tripled its revenue to INR27 crores in H1 with 12,000 tonne per annum capacity added at Gannaur."
+     },
+     {
+      "doc": "T1",
+      "quote": "And next year, we will expand this business to do about INR125 crores at least."
+     },
+     {
+      "doc": "T1",
+      "quote": "Firstly, on the PCMB business, actually, that business operates at a lower EBITDA margin than our core business."
+     }
+    ],
+    "watch": "Margins are below the core business with no figure disclosed, and management declined to give a peak-revenue number, so growth here could pull down the blended margin."
+   },
+   {
+    "name": "Tyre Pyrolysis Oil (TPO) and recovered Carbon Black (rCB) plant at Varale",
+    "kind": "business_line",
+    "what": "A 100 tonnes-a-day pyrolysis plant at Varale, Maharashtra, that turns end-of-life tyres into pyrolysis oil and recovered carbon black, a cheaper substitute for virgin carbon black. The first commercial load was flagged off in June 2026 and TPO commercial sales began in Q2 FY27. rCB production starts in Q3 FY27 with commercial sales expected in Q4 FY27. It adds a second route for tyres beyond crumb rubber and will be replicated in Andhra Pradesh.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Trial runs in Q1 FY27; inaugural dispatch announced 22 June 2026; TPO commercial sales from Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 40,
+     "target": "July 2026: 'Approximately about 7% to 10% of total revenue' in FY27 (₹50–60 crore); May 2026: ₹50–55 crore for FY27.",
+     "market": null
+    },
+    "numbers_note": "Capex was stated as 'approximately INR40-odd crores' in May 2026; in November 2025 the all-in figure was given as about ₹50 crore. The November 2025 revenue expectation of ₹100–125 crore for FY27 was later cut to ₹50–60 crore. On the October 2026 call management did not have Q2 TPO revenue to hand and did not restate the 7–10% target when asked.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management's own guide is 7–10% of revenue. Stated asset turns of 2x to 2.5x on ₹40–50 crore of capex imply roughly ₹80–125 crore at full run, against sales of ₹609 crore now and a ₹1,000 crore FY29 goal. A further pyrolysis plant is planned in Andhra Pradesh but its size is not given.",
+    "earnings_effect": "Expected to earn about the same EBITDA margin as the core business, around 18% (an earlier range was 15% to 18–19%), with a 4 to 5 year payback. There is no EPR credit on TPO from imported tyres, and imported feedstock is not permitted for pyrolysis.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The recovered Carbon Black production starts in Q3, and we expect commercial sales to commence in Q4."
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect the overall tyre pyrolysis and the rCB business to operate at similar margin profile as our core business, which is around 18% EBITDA."
+     },
+     {
+      "doc": "T2",
+      "quote": "Approximately about 7% to 10% of total revenue will come from the pyrolysis TPO RCB business."
+     }
+    ],
+    "watch": "No revenue has been disclosed, rCB is not yet sold and no tyre-company approval for it is cited; the start-up has slipped several times and the FY27 revenue target was halved."
+   },
+   {
+    "name": "Andhra Pradesh 40-acre integrated rubber and plastics recycling complex",
+    "kind": "capacity",
+    "what": "A greenfield site in Andhra Pradesh for tyre recycling, plastics recycling (PCMB), pyrolysis and rCB, with space for TP Buildtech's construction chemicals. The company plans to invest about ₹250 crore over three years, all on Tinna Rubber's own books. Registration of 19 of the 40 acres is complete and ground-breaking was expected in November 2026. It matters because existing Indian plants run at 85–90% utilisation and their land is exhausted.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval on 20 July 2026; registration of 19 acres announced 15 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 250,
+     "target": "About ₹100 crore of capex in Andhra within FY27–FY28, giving 'another INR250 crores to INR300 crores contribution to our top line'.",
+     "market": null
+    },
+    "numbers_note": "The ₹250 crore is planned spend over three years, not yet incurred; funding (debt, equity or accruals) is undecided. The capacity of the site is not stated.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management says the first ₹100 crore of capex should add ₹250–300 crore of sales at its usual 2.5–3x asset-to-sales ratio. Against the ₹1,000 crore FY29 goal that is up to 25–30%, and I have placed it at the upper end of 10–25% because construction has only just begun and this revenue overlaps with the PCMB and pyrolysis lines.",
+    "earnings_effect": "Management expects the same ratios as the existing business, with capex-to-sales of about 3x. Costs are front-ended and the funding method is to be decided over the next 6 to 12 months.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We plan to invest approximately INR250 crores over 3 years at this facility, which will involve tyre recycling, plastics recycling, pyrolysis and a recovered carbon black plant at this location."
+     },
+     {
+      "doc": "T1",
+      "quote": "So that's another INR250 crores to INR300 crores contribution to our top line."
+     },
+     {
+      "doc": "F028",
+      "quote": "The due diligence for the remaining 21 acres of land is at an advanced stage."
+     }
+    ],
+    "watch": "Nothing is built yet, 21 acres are still in due diligence, funding is undecided, and management now admits the 235,000 tonne India capacity target for FY27 will not be met without this plant."
+   },
+   {
+    "name": "South Africa tyre sourcing and recycling (Mbodla Investments joint venture)",
+    "kind": "geography",
+    "what": "A joint venture in South Africa that cuts, bales and shreds end-of-life tyres and exports the semi-processed material to India. Phase 2, a 9,000 tonnes-a-year crumb rubber line, is under commissioning after a 3 to 4 month delay caused by equipment stuck in the Middle East. Its main purpose is to secure raw material supply.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Operations started around mid-2025; Phase 1 capex complete; Phase 2 under commissioning in October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'South Africa, I believe, will touch about 10,000 tonnes recycling in this financial year itself'; breakeven expected by the end of FY27.",
+     "market": null
+    },
+    "numbers_note": "The board approved additional investment of up to ₹15 crore (May 2026). Loans of US$100,000, US$400,000 and US$100,000 were remitted between August and October 2026 (about ₹5.8 crore at the rates in the filings). South Africa and Saudi Arabia together lost ₹0.94 crore in H1 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure or target is given; the venture is described as a feedstock source for the Indian plants, with a 9,000 tonne crumb line against group capacity of about 200,000 tonnes.",
+    "earnings_effect": "It is loss-making in the start-up phase, and breakeven has been pushed back repeatedly, from March 2026 to Q2 FY27 and now to the end of FY27. Management says labour and power cost more there than in India.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "South Africa, I believe, will touch about 10,000 tonnes recycling in this financial year itself."
+     },
+     {
+      "doc": "T1",
+      "quote": "South Africa and Saudi Arabia combined together recorded a start-up loss of around INR94 lakhs."
+     }
+    ],
+    "watch": "Breakeven has slipped three times and the company keeps lending money to a joint venture it called a 'new complex market'."
+   },
+   {
+    "name": "Saudi Arabia 24,000 tonne tyre recycling plant (Tinna Rubber Arabia)",
+    "kind": "geography",
+    "what": "A wholly owned subsidiary in Saudi Arabia with a 13,000 square metre plot allotted for a 24,000 tonnes-a-year tyre recycling plant. Share capital has been infused in five tranches during August to October 2026, but no work orders or contractor advances have been released because of the West Asia conflict. Construction is hoped for in H2 FY27.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Subsidiary incorporated August 2024; land allotted by late 2025; equity infusions from August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 25,
+     "target": "Construction to begin in H2 FY27, 'subject to the geopolitical situation'.",
+     "market": null
+    },
+    "numbers_note": "Capex is stated as 'about INR25-odd crores'; the board approved investing up to ₹15 crore in the subsidiary. The five equity tranches total about ₹2.97 crore (my sum of the filings).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "In February 2026 management said Saudi should be similar to Oman, which runs at ₹30–36 crore a year, about 5% of sales. A ₹25 crore capex at the stated 2.5–3x asset-to-sales ratio implies ₹62–75 crore, still under 10% of a ₹700–1,000 crore company.",
+    "earnings_effect": "It carries small start-up losses only so far. The comparable Oman plant earned an 11.5% EBITDA margin in H1 FY27, below the group's 18%+.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In Saudi Arabia, a plot has been allotted for a 24,000 tonne per annum tyre recycling plant."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have not yet made any advances or released any payment."
+     }
+    ],
+    "watch": "The project is already well behind its original schedule and its start depends entirely on the Middle East situation settling."
+   },
+   {
+    "name": "Chile subsidiary for end-of-life tyre sourcing (Tinna Rubber Chile SpA)",
+    "kind": "geography",
+    "what": "A wholly owned subsidiary incorporated in Santiago, Chile, to widen the company's tyre sourcing network. Two small equity tranches have been infused (CLP 10 million and CLP 25 million), within a board-approved ceiling of ₹5 crore. Management has declined to give details yet.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Incorporation announced 8 July 2026; first capital infused October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 5,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹5 crore is the approved ceiling for investment in the subsidiary, not spent capex; about ₹0.33 crore has been infused so far (₹10.04 lakh plus ₹22.64 lakh).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity or target; it is described as a sourcing hedge, not a sales business.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have also set up Tinna Rubber Chile SpA in Santiago to widen our end-of-life tyre sourcing network."
+     },
+     {
+      "doc": "T1",
+      "quote": "Please allow us to come back to you with more details on that over the next few months."
+     }
+    ],
+    "watch": "There is no stated plan, size or timeline; it is a shell with a small capital base so far."
+   },
+   {
+    "name": "Micronized rubber powder (MRP) capacity expansion to 20,000 tonnes",
+    "kind": "capacity",
+    "what": "A 3,500 tonnes-a-year addition to micronized rubber powder capacity, due for commissioning in Q3 FY27, taking the total to 20,000 tonnes. MRP is a higher-value product sold to tyre makers and drives the Industrial segment, where H1 FY27 revenue grew 37%.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Expansion under way through FY27; commissioning due Q3 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Total MRP capacity of 20,000 tonnes per annum, 'making us the world's largest producer of MRP'.",
+     "market": null
+    },
+    "numbers_note": "MRP revenue is not disclosed separately; the Industrial segment as a whole was ₹85 crore in H1 FY27, including EPR credits.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The addition is about 21% on top of the existing 16,500 tonnes of MRP capacity (my arithmetic), but MRP's revenue and price per tonne are not stated.",
+    "earnings_effect": "Management attributes the gross margin expansion partly to selling more value-added products such as MRP and reclaim rubber.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our 3,500 tonne per annum micronized rubber powder expansion is on track for commissioning in Q3 of FY27."
+     }
+    ],
+    "watch": "This is incremental capacity in an existing product, and tyre-crushing capacity in India is already 85–90% used."
+   },
+   {
+    "name": "TP Buildtech (49.42% associate) – Kolkata plant and construction-systems products",
+    "kind": "product",
+    "what": "The construction-chemicals associate commissioned a third plant near Kolkata and added grout repair, mould release agents and accelerators to its concrete admixtures. It plans self-repair products by FY28 and new plants in the west and south. It is an associate, so its revenue is not in Tinna's consolidated sales; only a share of profit comes through.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Kolkata plant commenced in FY26; new product lines introduced during FY26.",
+    "numbers": {
+     "revenue_cr": 41,
+     "revenue_period": "H1 FY27 (TP Buildtech's own revenue, not consolidated)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'In the best case, it is targeting revenue of INR100 crores by FY27'; Construction Systems revenue targeted at ₹5 crore for FY27.",
+     "market": "India construction chemicals market of US$2.53 billion in 2026 growing to US$4.47 billion in 2031 (12.06% CAGR), per the presentation citing Mordor Intelligence."
+    },
+    "numbers_note": "TP Buildtech contributed ₹1 crore at the consolidated level in H1 FY27; its FY26 revenue was ₹75 crore with EBITDA of ₹6 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "As an equity-accounted associate it adds nothing to consolidated sales; its contribution is a share of profit, ₹1 crore in H1 FY27 against group PAT of ₹38 crore.",
+    "earnings_effect": "It is a small profit contributor; its margins fell in FY26 on new-plant and product-launch costs and on crude and polymer prices.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "TP Buildtech had revenue of INR41 crores and EBITDA stood at INR4.7 crores, contributing INR1 crores at the consol level."
+     },
+     {
+      "doc": "P1",
+      "quote": "Construction Systems revenue is targeted at Rs. 5 crore for FY27."
+     }
+    ],
+    "watch": "The ₹100 crore FY27 figure is labelled a best case against ₹41 crore in the first half, and the Kolkata plant is still being turned around."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-20",
+    "what": "Two-year contract to supply Crumb Rubber Modifier to Indian Oil's CRMB plants at Haldia and Mathura.",
+    "customer": "Indian Oil Corporation Limited",
+    "value_cr": 75.79,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "for an aggregate value of approx. ₹ 75.79 Crores (Including 18% GST)"
+   },
+   {
+    "date": null,
+    "what": "Order to process 15,000 tonnes of rubberized bitumen, for execution during FY27 (disclosed in the July 2026 presentation; value not stated).",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Secured a 15,000 MT rubberized bitumen processing order, scheduled for execution during FY27."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Zibo TAA Metal Technology Co., Ltd., China",
+    "what": "Exclusive authorised distributorship for steel abrasives across India; customer transition is to start from Q4 FY27.",
+    "opens": "A traded steel-abrasives line alongside the company's own bead-wire abrasives; management has guided to 30% to 50% volume growth in steel abrasives in FY27.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We further strengthened our market presence by securing the exclusive distributorship for Zibo TAA Metal Technology China for Steel Abrasives across India."
+   },
+   {
+    "date": "2026-05-22",
+    "kind": "joint_venture",
+    "with": "Mbodla Investments (Pty) Ltd, South Africa",
+    "what": "Board approval for additional investment of up to ₹15 crore in the South African joint venture, followed by loan tranches of US$100,000, US$400,000 and US$100,000 between August and October 2026.",
+    "opens": "Tyre sourcing from South Africa and a 9,000 tonnes-a-year crumb rubber line there.",
+    "value_cr": 15,
+    "doc": "F013",
+    "quote": "approval of an additional investment for/in M/s. Mbodla Investments (Pty) Ltd, South Africa, Joint Venture"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The West Asia conflict has cut bitumen supply and roughly doubled its price, pushing road contractors towards rubberized (crumb-rubber-modified) bitumen; Infrastructure revenue grew 38% in H1 FY27, although the bitumen emulsion business was hurt.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So in that case, the rubberized bitumen came as a boon and people have started using more of rubberized bitumen because it was the only inexpensive proposition available to them."
+   },
+   {
+    "condition": "Natural and synthetic rubber prices have risen sharply with energy prices, making recycled rubber more attractive to tyre and rubber-goods makers and letting the company take price increases.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "So tyre companies or any rubber industry is finding even more merit to use recycled rubber products."
+   },
+   {
+    "condition": "Freight and energy costs are higher and logistics erratic since the conflict began; this has raised imported-tyre costs, delayed South Africa equipment and held back the Saudi plant.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So yes, we have had higher costs and more erratic logistics over the last 4 to 5 months."
+   },
+   {
+    "condition": "The government's Extended Producer Responsibility rules oblige tyre makers to buy recycling credits; these bring the company ₹25–30 crore a year at the profit-before-tax level (FY26 PBT was ₹72 crore), currently trading at the floor price of ₹2,500 a unit.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "That number for us is approximately INR25 crores to INR30 crores annually, and this is a fairly stable number now for the last couple of years."
+   },
+   {
+    "condition": "Mandates for the use of recycled plastics support demand for the new PCMB business.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "There are various mandates now in place on mandatory use of recycled plastics that is giving a tailwind to this business."
+   }
+  ],
+  "summary": "Two things are genuinely new at Tinna Rubber: a plastics compounding and masterbatch business (PCMB) and a tyre pyrolysis plant making pyrolysis oil and recovered carbon black. PCMB is already visible, with ₹27 crore of revenue in H1 FY27 (9% of sales, up from ₹8 crore) and targets of about ₹70 crore in FY27 and at least ₹125 crore the year after, which could make it 13–20% of sales; it earns a lower margin than the core business. Pyrolysis has only just begun selling oil, carbon black sales are due in Q4 FY27, and the FY27 target was cut from ₹100–125 crore to ₹50–60 crore (7–10% of sales) at a margin of about 18%. The largest future step is a ₹250 crore, 40-acre complex in Andhra Pradesh, where management expects the first ₹100 crore of capex to add ₹250–300 crore of sales toward its ₹1,000 crore FY29 goal; only 19 acres are registered and funding is undecided. Overseas, South Africa is loss-making with breakeven pushed to the end of FY27, the Saudi plant is on hold for the Middle East conflict, and Chile is a new sourcing shell. The same conflict has helped the core business through bitumen shortages and higher virgin rubber prices, lifting Q2 FY27 revenue 31% and keeping EBITDA margin near 19%. Still unproven are recovered carbon black acceptance by tyre makers, PCMB margins, execution of the Andhra project, and the outcome of the Haryana government's possible acquisition of the small Panipat plant land.",
+  "nothing_new_because": null
+ }
+}

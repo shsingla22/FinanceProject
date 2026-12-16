@@ -1,0 +1,1709 @@
+{
+ "symbol": "INFY",
+ "stamp": "725cbe450bd91dd2116a722ec36295f6",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:23:42",
+ "usage": {
+  "input": 191632,
+  "output": 16094,
+  "seconds": 143
+ },
+ "cost_usd": 2.176816,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 189336.0,
+   "sales_prev_ttm_cr": 169458.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 49244.0,
+   "sales_growth_latest_quarter": 0.10685547314003152,
+   "opm_pct": 24.0,
+   "industry": "Computers - Software & Consulting",
+   "broad_industry": "IT - Software",
+   "market_value_rank": 14
+  },
+  "left_out": [
+   "the end of T5 (it runs to 161,875 characters)",
+   "T5 and older transcripts (the pack is full)",
+   "the letters of 64 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106832593",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106714324",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106681529",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-04-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106601706",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Public Announcement - Buyback of Shares — public Announcement - Buyback of Shares",
+    "doc_id": "106435219",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Infosys Positioned as a Leader in the 2025 Gartner Magic Quadrant for Public Cloud IT Transformation Services for the Third Consecutive Year'.",
+    "doc_id": "106436490",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — 'Infosys Science Foundation Announces Infosys Prize 2025 Laureates'.",
+    "doc_id": "106438744",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Disclosure Under Regulation 30 Of SEBI LODR Regulations'.",
+    "doc_id": "106443583",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Updates — 'Infosys Unveils AI-first GCC Model to Transform Global Capability Centers into Innovation Hubs'.",
+    "doc_id": "106447491",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Buyback — despatch of Letter of Offer",
+    "doc_id": "106449047",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Updates — 'Infosys Foundation Announces the Winners of the Aarohan Social Innovation Awards 2025'.",
+    "doc_id": "106452135",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Updates — 'investor conference'.",
+    "doc_id": "106455256",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Updates — 'Disclosure Under Regulation 30 Of SEBI LODR Regulations'.",
+    "doc_id": "106458286",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Updates — 'Winners of Qorus-Infosys Finacle Banking Innovation Awards 2025 Announced in Athens'.",
+    "doc_id": "106460067",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Updates — 'Investor Conference'.",
+    "doc_id": "106460348",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Post Buyback Public Announcement — post Buyback Public Announcement",
+    "doc_id": "106461878",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Updates — 'Disclosure Under Regulation 30 Of SEBI LODR Regulations'.",
+    "doc_id": "106462191",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Updates — 'Disclosure Under Regulation 30 Of SEBI LODR Regulations'.",
+    "doc_id": "106462519",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — 'Infosys Foundation and GoSports Foundation Expand Athlete Sponsorship with Gear for Gold Initiative'.",
+    "doc_id": "106462962",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Updates — 'Disclosure Under Regulation 30 Of SEBI LODR Regulations'.",
+    "doc_id": "106464500",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'Extinguishment of equity shares'.",
+    "doc_id": "106467408",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Updates — Press release titled - Infosys and MIT Technology Review Insights Report Reveals the Critical Role of Psychological Safety in Driving AI Initiatives with 83% of Business Leaders Reporting a Measurable Impact",
+    "doc_id": "106469676",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "General Updates — Disclosure Under Regulation 30 Of SEBI LODR Regulations",
+    "doc_id": "106470418",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Updates — 'Clarification on ADR Price Volatility December 19, 2025'.",
+    "doc_id": "106472988",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Updates — 'Company statement'.",
+    "doc_id": "106472989",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — Update on McCamish Cyber Incident",
+    "doc_id": "106475633",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106482556",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106485657",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — 'Infosys and AWS Collaborate to Accelerate Enterprise Adoption of Generative AI'.",
+    "doc_id": "106489869",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — 'Infosys and Cognition Announce Strategic Collaboration to Accelerate the AI Value Journey for Global Enterprises'.",
+    "doc_id": "106490313",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — 'Infosys to Announce Third Quarter Results on January 14, 2026'.",
+    "doc_id": "106490334",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Updates — 'Infosys Science Foundation Honors Outstanding Researchers with the Infosys Prize 2025'.",
+    "doc_id": "106493992",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Updates — 'Infosys and ATP Unveil Ally , an AI Chatbot to Elevate Fan Experience, and Announce Extension of Partnership Through 2028'.",
+    "doc_id": "106494638",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Outcome of Board Meeting — Infosys Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106497343",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Updates — 'Report of auditors on financial statements for the quarter and nine months ended December 31, 2025 with UDIN'.",
+    "doc_id": "106497715",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Updates — 'Disclosure Under Regulation 30 Of SEBI LODR Regulations'.",
+    "doc_id": "106498066",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Updates — 'Earnings Call Transcript'.",
+    "doc_id": "106501382",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Updates — 'Infosys is the Fastest Growing IT Services Brand Globally with a CAGR of 15% in Brand Value'.",
+    "doc_id": "106502008",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Updates — 'Investor Conference'.",
+    "doc_id": "106502474",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'Infosys Expands Its Footprint in Switzerland with a New Zurich Office to Accelerate Enterprise AI Journeys'.",
+    "doc_id": "106506494",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'Investor AI day'.",
+    "doc_id": "106506927",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — ' Infosys and Cursor announce Strategic Collaboration to Accelerate Software Engineering for Global Enterprises'.",
+    "doc_id": "106508368",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Updates — 'Infosys and Tennis Australia Bring AI-First Experiences and Accessibility to Australian Open 2026'.",
+    "doc_id": "106510696",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — 'Disclosure Under Regulation 30 Of SEBI LODR Regulations'.",
+    "doc_id": "106513834",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Updates — 'Disclosure Under Regulation 30 Of SEBI LODR Regulations'.",
+    "doc_id": "106514918",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — 'Infosys and Madison Square Garden Family of Companies Renew & Expand Multi-Year Digital Innovation Partnership '.",
+    "doc_id": "106516388",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — 'Investor Conference'.",
+    "doc_id": "106516426",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — 'Infosys Collaborates with Citizens on AI-First Innovation Hub to Accelerate the Future of Banking'.",
+    "doc_id": "106518064",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — 'Infosys Collaborates with ExxonMobil to Advance Immersion Cooling for Sustainable AI Infrastructure'.",
+    "doc_id": "106531760",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Disclosure Under Regulation 30 Of SEBI LODR Regulations",
+    "doc_id": "106535060",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Updates — 'Infosys and Anthropic Announce Collaboration to Unlock AI Value across Complex, Regulated Industries'.",
+    "doc_id": "106537527",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Updates — 'Investor AI day Agenda & Presentation'.",
+    "doc_id": "106537702",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Updates — 'Infosys Unveils AI First Value Framework: Uniquely Positioned to Capture New AI Services Opportunity of Over $300 Billion'.",
+    "doc_id": "106538213",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Updates — 'CSX Modernizes Data Platform with Infosys & Microsoft'.",
+    "doc_id": "106543702",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Updates — 'Transcript of the Infosys Limited Investor AI Day 2026'.",
+    "doc_id": "106543706",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Updates — 'Investor Conference'.",
+    "doc_id": "106545819",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Updates — 'Infosys and Intel Deepen Strategic Collaboration to Unlock AI Value for Enterprises Globally'.",
+    "doc_id": "106548899",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Updates — 'Infosys Positioned as a Leader and Star Performer in Everest Group s Adobe Services PEAK Matrix® Assessment 2025'.",
+    "doc_id": "106553729",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Updates — 'Incora and Infosys Collaborate to Advance AI-Enabled Supply Chain Operations'.",
+    "doc_id": "106553952",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Updates — 'Infosys Announces Expansion of Mohali Development Center'.",
+    "doc_id": "106555690",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Updates — 'Ethisphere Recognizes Infosys with Compliance Leader Verification '.",
+    "doc_id": "106556852",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Updates — 'Disclosure Under Regulation 30 Of SEBI LODR Regulations'.",
+    "doc_id": "106560322",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Updates — 'Ethisphere recognizes Infosys among 2026 World s Most Ethical Companies®'.",
+    "doc_id": "106560560",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Updates — 'Disclosure Under Regulation 30 Of SEBI LODR Regulations'.",
+    "doc_id": "106561774",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Updates — 'Infosys and Formula E Launch AI-Powered Race Centre, Taking Fan Experience to Pole Position'.",
+    "doc_id": "106562257",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — 'Infosys and University of Nottingham Extend Strategic Collaboration to Strengthen Digital Infrastructure for Student Management System'.",
+    "doc_id": "106565490",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Updates — 'Infosys Finacle to Power Digital Transformation for Producers Savings Bank Corporation in the Philippines'.",
+    "doc_id": "106566748",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Updates — 'Infosys Recognized as a Leader in Inaugural AI Technical Services, Q4 2025 Analyst Report'.",
+    "doc_id": "106567569",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — Acquisition",
+    "doc_id": "106568660",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'Disclosure Under Regulation 30 Of SEBI LODR Regulations'.",
+    "doc_id": "106576459",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Updates — 'Infosys and Harness Announce Strategic Collaboration to Unlock AI Value for Enterprise Transformation and Modernization Programs'.",
+    "doc_id": "106582329",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Updates — '7-Time Grand Slam Champion Carlos Alcaraz is Infosys Global Brand Ambassador'.",
+    "doc_id": "106590293",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Updates — 'Infosys to Announce Fourth Quarter and Annual Results on April 23, 2026'.",
+    "doc_id": "106591533",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106593328",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Updates — 'Infosys Announces Strategic Collaboration with OpenAI toAccelerate Enterprise AI Transformation and Unlock AI Value at Scale'.",
+    "doc_id": "106596941",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Outcome of Board Meeting — Infosys Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106598247",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — 'Report of auditors on financial statements for the quarter and year ended March 31, 2026with UDIN'.",
+    "doc_id": "106599559",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Updates — 'Transcripts of the press conference and earnings call conducted after the Meeting ofBoard of directors on April 23, 2026'.",
+    "doc_id": "106601706",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — 'Press release'.",
+    "doc_id": "106605668",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — 'Outcome of Board meeting'.",
+    "doc_id": "106606417",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106606771",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — 'Infosys Completes Acquisition of Leading Healthcare Digital Transformation Company, Optimum Healthcare IT'.",
+    "doc_id": "106608997",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — ''. Investor Conference",
+    "doc_id": "106610193",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — ' Investor Conference'.",
+    "doc_id": "106613083",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106617541",
+    "opened": false
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — ' Investor Conference'.",
+    "doc_id": "106625808",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Updates — 'Investor Conference'.",
+    "doc_id": "106640334",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Updates — 'Infosys and Roland-Garros Serve Up AI-Powered Digital Fan Experiences, Extend Partnership Through 2031'.",
+    "doc_id": "106645185",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — The Business Responsibility and Sustainability Report of the Company for the financial year 2025-26",
+    "doc_id": "106648112",
+    "opened": false
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — ' Investor Conference'.",
+    "doc_id": "106648164",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "General Updates — BRSR",
+    "doc_id": "106649952",
+    "opened": false
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Updates — 'Infosys and Handelsblatt Media Group Unveil AI-Powered Editorial Engine to Enhance Storytelling and Enrich Reader Experience'.",
+    "doc_id": "106652310",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Updates — 'Infosys Expands Strategic Collaboration with DNB Bank ASA to Modernize Financial Crime Operations'.",
+    "doc_id": "106652431",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Updates — 'Infosys and LTA Launch AI Driven Match and Fan Experiences at the HSBC Championships, and Beyond'.",
+    "doc_id": "106653637",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Updates — 'Investor Conference'.",
+    "doc_id": "106657914",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Updates — 'IHH Healthcare Collaborates with Infosys on a Multi-Country, AI-Powered ERP Transformation to Accelerate Growth'.",
+    "doc_id": "106660727",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Updates — 'Infosys Collaborates with CMMI Institute to Shape Enterprise AI Maturity Framework; Achieves Milestone Recognition'.",
+    "doc_id": "106661027",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Updates — 'Form 20-F and Press Release'.",
+    "doc_id": "106663750",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Updates — 'Infosys Collaborates with Valmet to Reimagine IT Operations with AI Accelerated Transformation'.",
+    "doc_id": "106664473",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Updates — 'Infosys Announces Expanded Collaboration with GlobalFoundries to Accelerate AI-Driven Transformation of IT Operations'.",
+    "doc_id": "106671130",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Updates — 'Infosys, ANA s Global CMO Growth Council, and LIONS Unveil the CMO AI Hub'.",
+    "doc_id": "106672530",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Updates — 'Infosys Collaborates with Sentara to Unlock AI Value and Scale Enterprise AI Adoption in Healthcare Services'.",
+    "doc_id": "106672914",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — 'Intimation of approval of shareholders for reclassification of certain members of the promoter and promoter group'.",
+    "doc_id": "106673734",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — 'Sterling Bank of Asia Selects Infosys Finacle Software-as-a-Service for it s Next-Gen Transformation'.",
+    "doc_id": "106674641",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — 'Transcript of the 45th Annual General Meeting'.",
+    "doc_id": "106681529",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "General Updates — retirement of Independent Director",
+    "doc_id": "106695528",
+    "opened": false
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Updates — 'Investor Conference'.",
+    "doc_id": "106697740",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Updates — 'Disclosure Under Regulation 30 Of SEBI LODR Regulations'.",
+    "doc_id": "106704970",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Updates — 'Hon ble Prime Minister of India Shri Narendra Modi Inaugurates Advanced Mother and Child Centre at PGIMER, Chandigarh, Supported by Infosys Foundation'.",
+    "doc_id": "106706256",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — Infosys Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106708149",
+    "opened": false
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — 'Appointed of Ashiss Kumar Dash as the Chief Executive Officer Designate effective July 23, 2026'.",
+    "doc_id": "106708206",
+    "opened": false
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — 'Report Of Auditors On Financial Statements For The Quarter Ended June 30, 2026 With UDIN'.",
+    "doc_id": "106708755",
+    "opened": false
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Updates — 'Disclosure Under Regulation 30 Of SEBI LODR Regulations'.",
+    "doc_id": "106711163",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Updates — 'Infosys Powers NTN Corporation's Digital Growth with Seamless SAP Commerce Cloud Adoption'.",
+    "doc_id": "106712951",
+    "opened": true
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Updates — 'Earnings Call Transcript'.",
+    "doc_id": "106714324",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — 'Investec Selects Infosys Finacle SaaS Platform on Microsoft Azure for Digital Banking Transformation'.",
+    "doc_id": "106717172",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — 'HDFC Bank Transforms Wealth Operations with Finacle Wealth Management Solution'.",
+    "doc_id": "106723307",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — 'Infosys and Metsä Group Expand Strategic Collaboration to Drive AI-led IT Transformation'.",
+    "doc_id": "106726331",
+    "opened": true
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Infosys to Accelerate IT System Transformation for Crocs, Inc., Optimizing Global Operational Capabilities to Scale for Future Growth'.",
+    "doc_id": "106729096",
+    "opened": true
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Updates — 'Investor Conference'.",
+    "doc_id": "106734603",
+    "opened": true
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — 'Investor Conference'.",
+    "doc_id": "106747009",
+    "opened": true
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — 'Infosys Collaborates with Knorr Bremse To Accelerate AI Enabled Enterprise Transformation'.",
+    "doc_id": "106748284",
+    "opened": true
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Infosys Aster Positioned as a Leader in Everest Group s Marketing Transformation Services PEAK Matrix® Assessment 2026'.",
+    "doc_id": "106749630",
+    "opened": true
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106754876",
+    "opened": false
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'Infosys Research: The AI ROI Gap: Turning Bold AI Investments into Measurable Enterprise Value'.",
+    "doc_id": "106755923",
+    "opened": true
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'Investor Conference'.",
+    "doc_id": "106755940",
+    "opened": true
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Updates — 'Investor Conference'.",
+    "doc_id": "106764231",
+    "opened": true
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'Disclosure Under Regulation 30 Of SEBI LODR Regulations'.",
+    "doc_id": "106767699",
+    "opened": true
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — 'Investor Conference'.",
+    "doc_id": "106773759",
+    "opened": true
+   },
+   {
+    "id": "F126",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Updates — 'Infosys Foundation Collaborates with Madras Medical College to Strengthen Cardio-Obstetric Care for Pregnant Women'.",
+    "doc_id": "106776027",
+    "opened": true
+   },
+   {
+    "id": "F127",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Updates — 'Infosys Announces Expansion of Indore Development Center'.",
+    "doc_id": "106782195",
+    "opened": true
+   },
+   {
+    "id": "F128",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — 'Infosys and ABN Amro Extend Strategic Collaboration to Simplify IT Landscape and Accelerate AI-Driven Transformation'.",
+    "doc_id": "106802333",
+    "opened": true
+   },
+   {
+    "id": "F129",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Infosys and Columbia University Launch Strategic Collaboration Across Deep Research to Drive Innovation and Unlock Business Value'.",
+    "doc_id": "106805095",
+    "opened": true
+   },
+   {
+    "id": "F130",
+    "kind": "filing",
+    "date": "2026-10-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106813727",
+    "opened": false
+   },
+   {
+    "id": "F131",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Updates — 'Infosys Foundation Enables Over 2.5 Lakh Job Offers Across India Through Infosys Springboard Livelihood Program'.",
+    "doc_id": "106815617",
+    "opened": true
+   },
+   {
+    "id": "F132",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Updates — 'Infosys and Truist Strengthen Strategic Collaboration to Build a Global Capability Center in India'.",
+    "doc_id": "106821932",
+    "opened": true
+   },
+   {
+    "id": "F133",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Updates — 'Infosys to Announce Second Quarter Results on October 23, 2026'.",
+    "doc_id": "106821945",
+    "opened": true
+   },
+   {
+    "id": "F134",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Infosys Limited has submitted to the Exchange, Financial Results for the quarter and half year ended September 30, 2026 and declaration of interim dividend",
+    "doc_id": "106826465",
+    "opened": false
+   },
+   {
+    "id": "F135",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Updates — 'Report of auditors on financial statements for the quarter and half year ended September 30, 2026 withUDIN'.",
+    "doc_id": "106826996",
+    "opened": true
+   },
+   {
+    "id": "F136",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Updates — 'Infosys Successfully Delivers Syngenta s Global SAP S/4HANA Transformation for Crop Protection Business'.",
+    "doc_id": "106830354",
+    "opened": true
+   },
+   {
+    "id": "F137",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Updates — ' Investor Conference'.",
+    "doc_id": "106831187",
+    "opened": true
+   },
+   {
+    "id": "F138",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'Canada s UNI Financial Cooperation Advances Branch Modernization with Infosys Finacle Universal Banker'.",
+    "doc_id": "106832566",
+    "opened": true
+   },
+   {
+    "id": "F139",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'Earnings Call Transcript'.",
+    "doc_id": "106832593",
+    "opened": true
+   },
+   {
+    "id": "F140",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Updates — 'Winners of Qorus-Infosys Finacle Banking Innovation Awards 2026 Announced'.",
+    "doc_id": "106834219",
+    "opened": true
+   },
+   {
+    "id": "F141",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — 'Infosys Announces Expansion of Pocharam Development Center in Hyderabad'.",
+    "doc_id": "106837197",
+    "opened": true
+   },
+   {
+    "id": "F142",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Investor Conference'.",
+    "doc_id": "106845792",
+    "opened": true
+   },
+   {
+    "id": "F143",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — 'Six Promising Researchers Win the Infosys Prize 2026 Awarded by the Infosys Science Foundation'.",
+    "doc_id": "106856189",
+    "opened": true
+   },
+   {
+    "id": "F144",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Updates — 'Infosys Positioned as a Leader in the 2026 Gartner® Magic Quadrant for Public Cloud Optimization and Transformation Services for the Fourth Consecutive Year'.",
+    "doc_id": "106863621",
+    "opened": true
+   },
+   {
+    "id": "F145",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Updates — 'Disclosure Under Regulation 30 Of SEBI LODR Regulations'.",
+    "doc_id": "106865419",
+    "opened": true
+   },
+   {
+    "id": "F146",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Updates — 'Change in Corporate office address of the Company s Registrar and Share Transfer Agent'.",
+    "doc_id": "106865423",
+    "opened": true
+   },
+   {
+    "id": "F147",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Updates — 'Infosys Becomes the World s First Organization to Achieve CMMI AI Maturity (AIM) Level 5'.",
+    "doc_id": "106870398",
+    "opened": true
+   },
+   {
+    "id": "F148",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Updates — 'Investor Conference'.",
+    "doc_id": "106872100",
+    "opened": true
+   },
+   {
+    "id": "F149",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'Investor Conference'.",
+    "doc_id": "106876000",
+    "opened": true
+   },
+   {
+    "id": "F150",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — 'Infosys and TITAN Group Enter Strategic Collaboration to Drive AI-Led Digital Transformation'.",
+    "doc_id": "106881440",
+    "opened": true
+   },
+   {
+    "id": "F151",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Updates — 'Infosys Recognized as a Leader in Infrastructure Outsourcing Services by Independent Research Firm'.",
+    "doc_id": "106887397",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Infosys sells IT services, consulting and outsourcing (application development and maintenance, cloud, infrastructure, business process management, and the Finacle banking software) to large global enterprises, about 1,800 clients. FY26 revenue was US$20.2 billion at a 21% operating margin with about 328,000 employees. Its verticals are Financial Services, Manufacturing, Energy/Utilities/Resources/Services (EURS), Retail, Communications, Hi-Tech and Life Sciences; the documents give no vertical shares. North America is the largest region, with roughly 45% of revenue from outside the US.",
+  "new": [
+   {
+    "name": "AI services revenue (Hexagon strategy, Topaz Fabric platform)",
+    "kind": "business_line",
+    "what": "Infosys now reports a separate 'AI-first' revenue line covering six areas: AI strategy and engineering, data for AI, process AI and agents, AI-led legacy modernisation, physical AI and AI trust. It is delivered on its own Topaz Fabric platform, which lets clients switch between 15 foundation models, with partnerships with OpenAI, Anthropic and others. Management says this is new work, not reclassified old work, and that it excludes 'AI-augmented' existing services. It rose from 5.5% of revenue in Q3 FY26 to 8.2% in Q1 FY27 and 10.5% in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Strategy unveiled at the AI Investor Day in February 2026; the share of revenue was first disclosed for Q3 FY26 (5.5%).",
+    "numbers": {
+     "revenue_cr": 8500,
+     "revenue_period": "Q3 FY26 annualised run-rate (when it was 5.5% of revenue)",
+     "share_of_sales_pct": 10.5,
+     "growth_pct": 29,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No numeric target from management; it plans 6,000 forward-deployed 'frontier' engineers over the next few years and likens the path to digital, which went from 20% to 60% of revenue over a few years.",
+     "market": "Approximately US$300 billion addressable market for AI services by 2030 (US$300-400 billion in the AGM remarks)."
+    },
+    "numbers_note": "The only money figure given is 'approximately US$1 billion annualized' at Q3 FY26, converted at ₹85 per US$ (assumed; the documents give no rate). The 10.5% share is for Q2 FY27 (quarter to September 2026) and the 29% growth is quarter-on-quarter, not annual. No rupee or dollar figure is stated for the latest quarter.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "It is already 10.5% of revenue, up from 5.5% three quarters earlier, and grew 29% in the latest quarter, while total revenue is guided to grow only 1-2%. Even at a much slower pace it would pass a quarter of sales within three years. Management gives no numeric target, cites the digital precedent (20% to 60%), and warns of quarter-to-quarter volatility.",
+    "earnings_effect": "Management does not disclose the margin on AI revenue. The CFO said in April 2026 that AI projects generally carry better pricing and margin but need costlier talent. Q1 FY27 margin took a 50 basis point hit from investment in AI sales and marketing. AI is also driving productivity pass-throughs and pricing pressure on the traditional business, so the company-wide margin guidance stays at 20-22%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "AI revenue was standout at 10.5% of our total revenue, growing 29% sequentially."
+     },
+     {
+      "doc": "T1",
+      "quote": "So the revenue of 10.5% AI, we are sharing is new revenue."
+     },
+     {
+      "doc": "T1",
+      "quote": "this opportunity is approximately $300 bn addressable market"
+     }
+    ],
+    "watch": "AI growth is not lifting total growth: full-year guidance has been cut three times to 1-2% because AI-led productivity sharing and pricing pressure are shrinking the traditional business, and the split between the two is not disclosed."
+   },
+   {
+    "name": "US$2 billion-plus net-new mega deal with a financial services client",
+    "kind": "order",
+    "what": "In Q2 FY27 Infosys signed a seven-year, entirely net-new deal of over US$2 billion with a large international financial services company. It is described as an AI-driven business transformation of technology and operations, originated proactively and not through a tender. Transition starts in the second half of Q4 FY27, so almost nothing lands this year; it involves some people takeover but no asset takeover.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "Signed in the quarter ended September 2026; announced 23 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 17000,
+     "capex_cr": null,
+     "target": "Expected to contribute over 1% revenue growth in FY28.",
+     "market": null
+    },
+    "numbers_note": "US$2 billion converted at ₹85 per US$ (assumed; the documents give no rate). The value is stated as 'over $2 bn', so ₹17,000 crore is a floor.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says the deal adds over 1% to revenue growth in FY28. Spread evenly, US$2 billion over seven years is about US$0.29 billion a year against quarterly revenue of US$5.1 billion, or roughly 1.4% of annual sales.",
+    "earnings_effect": "Management says the margin profile is similar to past large deals and sees no real margin impact from the transition this year. Separately, it lists the ramp-up of large deals among the second-half margin headwinds.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This deal is expected to contribute over 1% growth for the company in FY28."
+     },
+     {
+      "doc": "T1",
+      "quote": "Transition is expected to begin in the second half of Q4."
+     },
+     {
+      "doc": "T1",
+      "quote": "We do not see any real margin impact on the transition in this year at all on this one."
+     }
+    ],
+    "watch": "The ramp only begins in early 2027, and analysts noted that large deal wins in FY26 did not turn into faster growth in FY27 because of leakage in the existing book."
+   },
+   {
+    "name": "Healthcare and insurance acquisitions (Optimum Healthcare IT, Stratus) and the Versent joint venture",
+    "kind": "acquisition",
+    "what": "Infosys closed two US acquisitions in April-May 2026. Optimum Healthcare IT is a consulting firm serving hospitals and health systems, which strengthens a provider segment where Infosys was small. Stratus is an insurance consulting firm focused on the Guidewire platform. A 75% stake in Telstra's Versent Group (cloud and digital services in Australia) was awaiting regulatory approval in April 2026, and the later documents do not say it has closed.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Stratus closed in the week of 20 April 2026; Optimum closed 5 May 2026 (announced 25 March 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 1.7,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Approximately 1.7% contribution to FY27 revenue growth from Optimum and Stratus.",
+     "market": null
+    },
+    "numbers_note": "1.7% is the stated contribution of Optimum and Stratus to FY27 revenue growth for a part year. No purchase prices or revenue figures appear in the documents provided.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Optimum and Stratus add about 1.7% to FY27 revenue for a part year. A journalist put the three deals at 200-225 basis points for a full year, and the CEO called that maths approximately correct.",
+    "earnings_effect": "Dilutive at first: management put the FY27 operating margin impact of Optimum and Stratus at 50 basis points (amortisation of intangibles and retention payouts), and about 0.7% on a full-year annualised basis once Versent is included.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "approximately 1.7% contribution from recently closed acquisitions of Optimum Healthcare and Stratus"
+     },
+     {
+      "doc": "T2",
+      "quote": "And of course, there will be a 50 bps impact on account of the acquisitions that we have called out."
+     },
+     {
+      "doc": "F078",
+      "quote": "Optimum Healthcare IT, recognized as a Best in KLAS healthcare digital transformation and consulting firm"
+     }
+    ],
+    "watch": "The deals mask weak organic growth (like-for-like FY27 guidance was under 1% at the July midpoint), and the Versent closing is not confirmed in the documents."
+   },
+   {
+    "name": "AI-first Global Capability Centre (GCC) services",
+    "kind": "product",
+    "what": "Infosys launched an 'AI-first GCC' offering in November 2025 to set up, scale or transform clients' captive centres in India with AI built in. It has signed a large GCC deal with a US regional bank and is helping Truist build its Hyderabad centre, where Truist is consolidating work from several suppliers. Management is also in talks to take over or transform GCCs that clients want to exit.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Model unveiled 17 November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management declined to disclose GCC revenue or milestones.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management calls it a strong growth area but gives no revenue, order or target figure to size it.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "GCCs is an incredible growth area."
+     },
+     {
+      "doc": "T4",
+      "quote": "signed a large GCC deal for a regional bank in the US, an industry first and a large AI-first GCC deal."
+     },
+     {
+      "doc": "F132",
+      "quote": "onboarding of more than 1,000 colleagues later this month"
+     }
+    ],
+    "watch": "Clients building their own captive centres can also take work away from Infosys, and no figures show which effect is larger."
+   },
+   {
+    "name": "Joint venture with NTT Docomo in Japan",
+    "kind": "partnership",
+    "what": "In November 2026 Infosys said its Singapore subsidiary will enter a joint venture agreement with NTT Docomo, joining NTT Docomo Playspace as a strategic partner. Infosys calls Japan a strategic market, and management has named it as a newer geography that is growing well.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Disclosed 18 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The filing's financial terms are not in the excerpt provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No investment, revenue or target figure is given in the documents provided.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F145",
+      "quote": "Infosys and NTT Docomo to form Joint Venture in Japan."
+     },
+     {
+      "doc": "F145",
+      "quote": "Infosys joins as a strategic partner in NTT Docomo Playspace,"
+     }
+    ],
+    "watch": "The agreement was still to be entered into when disclosed and nothing has yet been built or sold."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-23",
+    "what": "Total large deal wins in Q2 FY27: 19 deals with US$5.2 billion total contract value, 62% net new, the second-highest quarter in five years (includes the two mega deals below).",
+    "customer": null,
+    "value_cr": 44200,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We won 19 large deals in Q2 with a TCV of $5.2 bn"
+   },
+   {
+    "date": "2026-10-23",
+    "what": "Seven-year, entirely net-new mega deal of over US$2 billion for AI-led technology and operations transformation.",
+    "customer": "A large international financial services company (not named)",
+    "value_cr": 17000,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "This deal is expected to contribute over 1% growth for the company in FY28."
+   },
+   {
+    "date": "2026-10-23",
+    "what": "US$1 billion mega deal renewal with an existing financial services client.",
+    "customer": "An existing financial services client (not named)",
+    "value_cr": 8500,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "The second mega deal was for $1 bn for a renewal."
+   },
+   {
+    "date": "2026-07-23",
+    "what": "Total large deal wins in Q1 FY27: 22 deals with US$3.6 billion total contract value, 61% net new, about 20% from vendor consolidation.",
+    "customer": null,
+    "value_cr": 30600,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "Our large deals, $3.6 bn at 61% net new"
+   },
+   {
+    "date": "2026-04-23",
+    "what": "Total large deal wins in FY26: US$14.9 billion, 55% net new, up 28% on the prior year (Q4 FY26: US$3.2 billion).",
+    "customer": null,
+    "value_cr": 126650,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "Large deals were very good, $14.9 bn for the full year, $3.2 bn for the fourth quarter."
+   },
+   {
+    "date": "2026-08-06",
+    "what": "Ten-year agreement to modernise core business and IT systems.",
+    "customer": "Crocs, Inc.",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F115",
+    "quote": "Ten-year agreement with an aim to accelerate Crocs, Inc.’s digital transformation, streamline operations"
+   },
+   {
+    "date": "2026-10-19",
+    "what": "Expanded collaboration to build out the bank's AI-first Global Capability Centre in Hyderabad, consolidating work from multiple suppliers.",
+    "customer": "Truist",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F132",
+    "quote": "onboarding of more than 1,000 colleagues later this month"
+   },
+   {
+    "date": "2026-07-30",
+    "what": "Multi-country core banking replacement on the Finacle SaaS platform across South Africa, the UK, Mauritius and the Channel Islands.",
+    "customer": "Investec",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F112",
+    "quote": "a leading international bank and wealth manager, has selected the Finacle Digital Banking Solution Suite"
+   },
+   {
+    "date": "2026-06-23",
+    "what": "Expanded multi-year AI-led managed services deal covering applications, infrastructure, data and service desk.",
+    "customer": "GlobalFoundries",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F096",
+    "quote": "Through this collaboration, Infosys will manage GF’s end-to-end application, infrastructure, data and"
+   },
+   {
+    "date": "2026-12-08",
+    "what": "Long-term AI-led digital transformation and managed services collaboration.",
+    "customer": "TITAN Group",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F150",
+    "quote": "collaboration to accelerate TITAN’s digital transformation."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-05",
+    "kind": "acquisition",
+    "with": "Optimum Healthcare IT",
+    "what": "Completed the acquisition of a US healthcare digital transformation and consulting firm.",
+    "opens": "A much larger presence with hospitals and health-system providers in the US.",
+    "value_cr": null,
+    "doc": "F078",
+    "quote": "Optimum Healthcare IT, recognized as a Best in KLAS healthcare digital transformation and consulting firm"
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Stratus Global LLC",
+    "what": "Closed the acquisition of a US insurance consulting and technology firm focused on Guidewire services, in the week of 20 April 2026.",
+    "opens": "Deeper insurance capability on the Guidewire platform.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Contribution from Stratus which we closed earlier this week"
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Telstra (Versent Group)",
+    "what": "Agreement to take a 75% stake in Versent Group, Telstra's cloud and digital services subsidiary in Australia; it was pending regulatory approval in April 2026.",
+    "opens": "Scale in cloud and digital transformation services in Australia.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "Infosys will form a joint venture with Telstra, acquiring a 75% stake in the Versent Group,"
+   },
+   {
+    "date": "2026-11-18",
+    "kind": "joint_venture",
+    "with": "NTT DOCOMO, INC.",
+    "what": "Infosys Singapore will enter a joint venture agreement and join NTT Docomo Playspace as a strategic partner.",
+    "opens": "A partnership with a leading Japanese telecom company in a market Infosys calls strategic.",
+    "value_cr": null,
+    "doc": "F145",
+    "quote": "Infosys joins as a strategic partner in NTT Docomo Playspace,"
+   },
+   {
+    "date": "2026-04-22",
+    "kind": "partnership",
+    "with": "OpenAI",
+    "what": "Strategic collaboration combining OpenAI's models and Codex with Infosys Topaz Fabric.",
+    "opens": "Software development and legacy modernisation work for clients using OpenAI's frontier models.",
+    "value_cr": null,
+    "doc": "F071",
+    "quote": "consulting and technology services, today announced a strategic collaboration with OpenAI to help"
+   },
+   {
+    "date": "2026-02-17",
+    "kind": "partnership",
+    "with": "Anthropic",
+    "what": "Collaboration to deploy Anthropic's AI models for clients in regulated industries.",
+    "opens": "AI agent and modernisation work in complex, regulated industries.",
+    "value_cr": null,
+    "doc": "F047",
+    "quote": "Infosys and Anthropic Announce Collaboration to Unlock AI Value across Complex, Regulated Industries"
+   },
+   {
+    "date": "2026-04-07",
+    "kind": "technology_tie_up",
+    "with": "Harness",
+    "what": "Strategic collaboration combining Topaz Fabric and Cobalt with the Harness software delivery platform.",
+    "opens": "Agentic AI-led software delivery and modernisation programmes for enterprises.",
+    "value_cr": null,
+    "doc": "F067",
+    "quote": "announced a strategic collaboration to accelerate agentic AI-led software delivery transformation for"
+   },
+   {
+    "date": "2026-01-27",
+    "kind": "technology_tie_up",
+    "with": "Cursor",
+    "what": "Strategic collaboration on AI coding tools for client software engineering.",
+    "opens": "Faster AI-assisted software engineering for enterprise clients.",
+    "value_cr": null,
+    "doc": "F038",
+    "quote": "Infosys and Cursor announce Strategic Collaboration to Accelerate Software Engineering for Global Enterprises"
+   },
+   {
+    "date": "2026-10-01",
+    "kind": "partnership",
+    "with": "Columbia University",
+    "what": "Research collaboration including a joint enterprise AI centre led by Columbia Engineering.",
+    "opens": "Applied research to support clients' enterprise-scale deployment of generative and agentic AI.",
+    "value_cr": null,
+    "doc": "F129",
+    "quote": "also includes a research center, the Infosys Topaz - Columbia University Enterprise AI Center, led by"
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "The Missing Link Group (Australia)",
+    "what": "Small cybersecurity acquisition completed in FY26.",
+    "opens": "Cybersecurity services capability, which management now ties to AI-driven vulnerability work.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "did a small acquisition, you may know, in the cyber in Australia a few quarters ago"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Enterprises are moving from AI pilots to enterprise-wide adoption, creating a new pool of AI services work (agents, data, legacy modernisation).",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "AI revenue was standout at 10.5% of our total revenue, growing 29% sequentially."
+   },
+   {
+    "condition": "Clients demand that AI productivity gains be passed on, and competitors are pricing aggressively, so price increases are lower than expected and the traditional business is shrinking.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Competitive intensity remains high, particularly around AI led productivity commitments."
+   },
+   {
+    "condition": "Client spending is cautious because of geopolitical tension, inflation, tariffs and higher interest rates; discretionary spending is weak in Retail and Hi-Tech and volumes are soft.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Selective discretionary spend also tempered the usual Q2 seasonal growth."
+   },
+   {
+    "condition": "Work is shifting from onsite to offshore delivery (linked to cost pressure and US-India visa changes), which lowers reported revenue for the same volume.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "approximately 0.75% to 1% impact from shift towards offshore."
+   },
+   {
+    "condition": "Clients are consolidating IT vendors to cut costs, and Infosys has been a net winner of these deals.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "it is a $700 mn of net new business that we have won"
+   }
+  ],
+  "summary": "The one genuinely new and large thing at Infosys is its AI services revenue, which management says is new work and which rose from 5.5% of revenue in Q3 FY26 to 10.5% in Q2 FY27, growing 29% in the latest quarter. On that path it could exceed a quarter of sales within three years, against an addressable market the company puts at about US$300 billion by 2030. The same technology is deflating the traditional business, though: FY27 constant-currency growth guidance has been cut from 1.5-3.5% in April to 1.5-3% in July and 1-2% in October, citing pricing pressure, soft volumes, more offshoring and a lost European manufacturing client. The other new items are small against roughly ₹1.9 lakh crore of sales: a net-new mega deal of over US$2 billion that adds a little over 1% to FY28 growth, healthcare and insurance acquisitions adding about 1.7% to FY27 revenue at a 50 basis point margin cost, an unsized AI-first GCC offering, and an early joint venture with NTT Docomo in Japan. Operating margin guidance is unchanged at 20-22%, and management will not disclose the margin on AI work. Unproven are whether AI growth will outrun the compression of legacy revenue and when that compression ends; management calls it finite but gives no numbers. A CEO change to Ashiss Dash from April 2027 was also announced, which this reading does not assess.",
+  "nothing_new_because": null
+ }
+}

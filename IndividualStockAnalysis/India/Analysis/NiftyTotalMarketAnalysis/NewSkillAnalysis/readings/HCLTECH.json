@@ -1,0 +1,2109 @@
+{
+ "symbol": "HCLTECH",
+ "stamp": "affb4d2e0d77c1ae0631473b08345dfb",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:26:12",
+ "usage": {
+  "input": 107124,
+  "output": 20990,
+  "seconds": 178
+ },
+ "cost_usd": 1.696592,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 138052.0,
+   "sales_prev_ttm_cr": 122427.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 35620.0,
+   "sales_growth_latest_quarter": 0.11514620249201668,
+   "opm_pct": 21.0,
+   "industry": "Computers - Software & Consulting",
+   "broad_industry": "IT - Software",
+   "market_value_rank": 21
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106819385",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106699373",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106599709",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106499542",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Release HCLTech achieves Microsoft Copilot Specialization '.",
+    "doc_id": "106437023",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Updates — 'Release: HCLTech launches Physical AI Innovation Lab in collaboration with NVIDIA'.",
+    "doc_id": "106447775",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — 'Release HCLFoundation steps up support for Indian para-athletic community '.",
+    "doc_id": "106448698",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — 'Release HCLTech opens office in Calgary, expanding its presence in Canada '.",
+    "doc_id": "106448840",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Updates — 'Release HCLTech partners with MumbaiHacks to accelerate India s AI innovation and talent ecosystem '.",
+    "doc_id": "106453842",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Updates — 'Release HCLTech signs strategic collaboration agreement with AWS to accelerate Financial Services industry transformation with AI and Core Modernization '.",
+    "doc_id": "106454023",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Updates — 'Release HCLTech collaborates with SAP on Physical AI '.",
+    "doc_id": "106454827",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Updates — 'Release HCLTech joins AI Verify Foundation to advance Responsible AI '.",
+    "doc_id": "106458193",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Updates — 'Release HCLTech named a Leader in Everest Group s 2025 PEAK Matrix® Assessments for GCC Setup and Transformation Capabilities in India '.",
+    "doc_id": "106460016",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Updates — 'Release Strategy and HCLTech Partner to Advance Data Analytics at Scale with AI-drivenSolutions '.",
+    "doc_id": "106461225",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Updates — 'Release The University of Western Australia and HCLTech launch globally accessible micro-credential programs in AI and cybersecurity '.",
+    "doc_id": "106461788",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — 'Intimation of Participation by the Company in an Investor Meeting'.",
+    "doc_id": "106462901",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — 'Release HCLTech partners with Dolphin Semiconductor to develop energy-efficient chips for IoT and data center applications '.",
+    "doc_id": "106463124",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'Release: HCLFoundation celebrates India s rich handicraft heritage, facilitates dialogues to strengthen sector '.",
+    "doc_id": "106467088",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — 'Release HCLTech recognized as a Leader in the IDC MarketScape for Worldwide Experience Build Services 2025 '.",
+    "doc_id": "106468316",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — 'Release Aurobay Technologies expands digital transformation partnership with HCLTech to boost manufacturing excellence and innovation '.",
+    "doc_id": "106468407",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Updates — 'Release NSE Academy collaborates with HCLTech to develop next-gen workforce for the evolving digital economy '.",
+    "doc_id": "106469389",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Updates — 'Release ASN Bank signs a contract with HCLTech to accelerate digital transformation and enhance customer experience",
+    "doc_id": "106470402",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106471692",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Press Release — a press release dated December 18, 2025, titled \"Release HCLTech to Acquire Telco Solutions Business from Hewlett PackardEnterprise (HPE) to Further Strengthen its Engineering and AI-led Network Propositionsto Global Communication Service Providers. \".",
+    "doc_id": "106471695",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Updates — ''Release HCLTech recognized as a Leader in the 2025 Gartner® Magic Quadrant for Data Center Outsourcing Services",
+    "doc_id": "106472349",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106474210",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Press Release — a press release dated December 22, 2025, titled \"Release HCLSoftware to Acquire AI Data Analyst Agents Startup Wobby. \".",
+    "doc_id": "106474212",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106474435",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Press Release — a press release dated December 22, 2025, titled \"Release HCLSoftware to Acquire Jaspersoft from Cloud Software Group. \".",
+    "doc_id": "106474442",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Updates — 'Release HCLTech joins Microsoft Discovery Platform to accelerate research innovation '.",
+    "doc_id": "106475097",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Updates — 'Grant of Restricted Stock Units ( RSUs )'.",
+    "doc_id": "106492065",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Outcome of Board Meeting — HCL Technologies Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106494809",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Press Release — a press release dated January 12, 2026, titled \"Investor Release Q3 FY 2026\".",
+    "doc_id": "106494821",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106494827",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Updates — 'Release HCLTech to partner with The Magnum Ice Cream Company to modernize its digital foundation '.",
+    "doc_id": "106494978",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Updates — 'Release HCLTech doubles down on India as a strategic growth market Elevatescompany veteran Sandeep Saxena to strengthen business leadership in India '.",
+    "doc_id": "106497583",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Updates — 'Release HCLTech recognized as the Innovation Award winner of the 2025 Ericsson Supplier Awards '.",
+    "doc_id": "106501169",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Updates — 'Release HCLTech recognized as a Leader in the IDC MarketScape: Worldwide ManagedSASE Services 2025 Vendor Assessment '.",
+    "doc_id": "106501894",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Updates — 'Release HCLTech and Carahsoft Partner to Accelerate Digital Transformation for the U.S. Public Sector '.",
+    "doc_id": "106502618",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Updates — 'Release Team Global Express expands partnership with HCLTech to transform logistics operations with AI '.",
+    "doc_id": "106502972",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106506740",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'Release HCLTech to acquire Singapore-based Finergic to boost digital transformation offerings for wealth management industry. '.",
+    "doc_id": "106506742",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — 'Release Western Union and HCLTech expand Global Capability Center to Hyderabad, accelerating advanced AI and platform operating mode '.",
+    "doc_id": "106507995",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — 'Release HCLTech and Guardian Partner to Accelerate AI-driven Technology Transformation Journey '.",
+    "doc_id": "106510289",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — 'Intimation of Participation by the Company in the Investor Conferences'.",
+    "doc_id": "106516727",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'Release: HAESL selects HCLTech to transform aviation maintenance operations '.",
+    "doc_id": "106518794",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Release Circles partners with HCLTech to accelerate connectivity innovation for global telecom industry '.",
+    "doc_id": "106523002",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Release HCLTech recognized as a Leader in Everest Group s Digital Workplace Services PEAK Matrix® Assessment 2025 '.",
+    "doc_id": "106523013",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Release HCLTech Named to Fortune s World s Most Admired Companies 2026 List '.",
+    "doc_id": "106524373",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Updates — 'Release HCLTech achieves AWS Competencies in Supply Chain, Security and High Performance Computing '.",
+    "doc_id": "106526109",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — 'Release . gHCLTech and Cisco launch AI.powered Fluid Release . gHCLTech and Cisco launch AI.powered Fluid Contact Center solutionh'.",
+    "doc_id": "106533577",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Updates — 'Intimation of Participation by the Company in the Investor Conference'.",
+    "doc_id": "106537811",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Updates — 'Release HCLTech named in Forbes Canada s Best Employers 2026 list '.",
+    "doc_id": "106538375",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Updates — 'Release HCLTech unveils VisionX 2.0, a next-gen multi-modal AI Edge Platform with NVIDIA '.",
+    "doc_id": "106540712",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — Updates - HCLSoftware completes acquisition of AI Data Analyst Agents Startup Wobby",
+    "doc_id": "106541326",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Updates — 'Release HCLTech recognized as a Leader in 2025 Gartner Magic Quadrant for ServiceIntegration and Management '.",
+    "doc_id": "106544362",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Updates — 'Release HCLTech recognized as a Leader in IDC MarketScape: Canadian AI Services2025 '.",
+    "doc_id": "106544364",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Updates — Release HCLTech and IIT Kanpur to advance deep tech innovation for GCCs",
+    "doc_id": "106545554",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Updates — 'Release HCLTech to drive dialogues on AI-native future of telecom industry at MWC 2026 '.",
+    "doc_id": "106545840",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Updates — Release HCLTech named 2026 ServiceNow Partner of the Year",
+    "doc_id": "106548047",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Updates — 'Release HCLTech adds three network automation rApps to Ericsson s rApp Directory",
+    "doc_id": "106548911",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Updates — 'Release HCLTech recognized as a Leader in the 2025 Gartner® Magic Quadrant for Custom Software Development Services '.",
+    "doc_id": "106550231",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "General Updates — Update - HCLTech completes acquisition of Singapore based Finergic Solutions Pte Ltd",
+    "doc_id": "106551335",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Updates — Release HCLTech and UWA deepen strategic partnership to shape next-generation talent architecture '.",
+    "doc_id": "106551343",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Updates — 'Release HCLTech partners with Hockey Victoria to support Melbourne Cobras '.",
+    "doc_id": "106554416",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Updates — Release HCLTech announces expanded collaboration with Google Cloud to help accelerate Agentic AI adoption across industries",
+    "doc_id": "106555858",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Updates — Release HCLTech named AWS European Sovereign Cloud launch partner '.",
+    "doc_id": "106560261",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Updates — 'Release HCLTech named as one of the World's Most Ethical Companies® by Ethisphere for third consecutive year '.",
+    "doc_id": "106560590",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Updates — 'Release HCLTech named a Leader in Everest Group Private Cloud Services PEAK Matrix® Assessment 2025 '.",
+    "doc_id": "106561318",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Updates — Update on Release of Guarantee provided by the Company on USD denominated Senior Notes issued by HCL America Inc., a wholly owned step-down subsidiary'.",
+    "doc_id": "106561666",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Updates — 'Update on Release of Guarantee provided by the Company on USD denominated Senior Notes issued by HCL America Inc., a wholly owned step-down subsidiary'.",
+    "doc_id": "106561688",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Updates — 'Release HCLFoundation announces winners of 11th edition of HCLTech Grant '.",
+    "doc_id": "106562365",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Updates — 'Release \"HCLTech recognized by Hurun and S&P for sustainability initiatives\"'.",
+    "doc_id": "106569549",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'Release \"HCLTech and CrowdStrike expand strategic partnership with AIpowered Continuous Threat Exposure Management Services.\"",
+    "doc_id": "106576356",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'Release HCLTech launches AI Force 2.0 to deliver enterprise-grade Agentic AI.",
+    "doc_id": "106577152",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Appointment — Appointment of Ms. Kimsuka Narsimhan as Non- Executive Independent Director of the company w.e.f. April 20, 2026.",
+    "doc_id": "106594700",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Outcome of Board Meeting — HCL Technologies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106595806",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Press Release — a press release dated April 21, 2026, titled \"Investor Release Q4 FY 2026\".",
+    "doc_id": "106595823",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — Consolidated Financial Statements IFRS for the year ended March 31, 2026",
+    "doc_id": "106595837",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Updates — 'Release HCLTech launches Gemini Enterprise Business Unit to accelerate Agentic AI adoption",
+    "doc_id": "106596798",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Updates — 'Release HCLTech positioned as a Leader in Everest Group s Application Transformation Services for AI enablement PEAK Matrix® Assessment 2025 '.",
+    "doc_id": "106601104",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Updates — 'Release DP World Tour and HCLTech announce new partnership '.",
+    "doc_id": "106604675",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — 'Release HCLTech expands Cornerstone Partnership with MetLife Stadium, New York Jets and New York Giants as an Official AI Partner '.",
+    "doc_id": "106606224",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — Intimation of Participation by the Company in Investor Conferences",
+    "doc_id": "106612540",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Updates — 'Release HCLTech collaborates with Red Hat to deliver enterprise-grade AI infrastructure solutions '.",
+    "doc_id": "106623344",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Updates — 'Release HCLTech report warns 43% of enterprise AI initiatives may fail as leaders face shrinking timelines for impact '.",
+    "doc_id": "106632093",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — Release HCLTech named Citrix GSI of the Year '.",
+    "doc_id": "106633537",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Updates — 'Release HCLTech and Pegasystems deepen collaboration to accelerate AI powered enterprise system modernization '.",
+    "doc_id": "106638857",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Release HCLTech launches Autonomous Finance Platform for use with Google Cloud s Gemini Enterprise .",
+    "doc_id": "106643600",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Updates — 'Release HCLTech named one of America s Best Employers for New Grads by Forbes for the third consecutive year .",
+    "doc_id": "106653988",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — 'Release HCLTech Climate Action Grant in the Americas awards $1 million to advance scalable climate solutions in its third edition .",
+    "doc_id": "106656287",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Updates — 'Release \"HCLTech launches AI Innovation Zone in collaboration with Google Cloud\".",
+    "doc_id": "106657602",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Updates — 'Release HCLTech launches Cybersecurity Fusion Center in Mississauga to strengthen Canada s digital resilience .",
+    "doc_id": "106658868",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Updates — 'Release HCLTech recognized as a Leader in the 2026 Gartner® Magic Quadrant for Managed Network Services .",
+    "doc_id": "106661218",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Acquisition — Investment in Axonwise Private Limited (Sarvam AI).",
+    "doc_id": "106663546",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Updates — 'Release HCLTech named HPE Storage Partner of the Year 2026 .",
+    "doc_id": "106664423",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Updates — Release Volkswagen Group s e.solutions selects HCLTech to accelerate innovation for next-generation automotive infotainment and connectivity solutions .",
+    "doc_id": "106665601",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Updates — Release HCLTech launches AI Innovation Zone featuring Intel-powered enterprise solutions .",
+    "doc_id": "106666865",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Updates — HCLTech recognized as a Market Shaper in the 2026 Gartner® Emerging Market Quadrant for Physical AI Services - Established Vendors .",
+    "doc_id": "106666867",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Updates — 'Release HCLTech recognized as a Leader in four ISG Provider Lens® SAP Ecosystem 2026 quadrants '.",
+    "doc_id": "106670966",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Updates — 'Release HCLTech, Circles and Greyskies collaborate in TM Forum Catalyst Program to accelerate AI-led autonomous network operations '.",
+    "doc_id": "106670977",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Updates — 'Release \"HCLFoundation and Pearson launch Discovery Science Center in Bengaluru to empower underprivileged students through STEM learning\".",
+    "doc_id": "106672374",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Updates — 'Release HCLTech partners with Neste for a long-term AI-led efficiency transformation .",
+    "doc_id": "106672728",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Updates — 'Release HCLFoundation to strengthen grassroots sports ecosystem in Nagpur .",
+    "doc_id": "106672737",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Updates — 'Release HCLTech and Nokia partner to accelerate autonomous networks with AIdriven rApps innovation .",
+    "doc_id": "106672745",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — 'Release HCLTech and ServiceNow join forces to scale enterprise AI with Google Cloud '.",
+    "doc_id": "106673606",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — 'Updates- HCLTech completes investment in Axonwise Private Limited (Sarvam AI) for acquisition of 10.46% stake'.",
+    "doc_id": "106675999",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Updates — Release HCLTech recognized as 2026 Global Alliances Americas Partner of the Year by Dell Technologies .",
+    "doc_id": "106679212",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — Release HCLTech VoiceOps AI wins Product of the Year at NAB Show 2026 .",
+    "doc_id": "106682009",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — Updates - HCLSoftware completes acquisition of Jaspersoft, from Cloud Software Group",
+    "doc_id": "106685112",
+    "opened": true
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106685194",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — 'Release HCLTech achieves ISO/IEC 42001:2023 Certification demonstrating leadershipin Responsible AI '.",
+    "doc_id": "106688899",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — Release 'Actian Expands Data Management Portfolio with Jaspersoft Embedded Analytics and Reporting '.",
+    "doc_id": "106689525",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — Release HCLFoundation and UP government to collaborate for sustainable cities .",
+    "doc_id": "106692256",
+    "opened": true
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Outcome of Board Meeting — HCL Technologies Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106695829",
+    "opened": false
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Press Release — a press release dated July 13, 2026, titled \"Investor Release Q1 FY 2027\".",
+    "doc_id": "106695847",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "General Updates — Consolidated Financial Statements IFRS for three months period ended June 30, 2026.",
+    "doc_id": "106695856",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosures Requirements) Regulations 2015 and Release - HCLTech launches full-stack AI offering, powered by new AI data center investment.",
+    "doc_id": "106695928",
+    "opened": true
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106695980",
+    "opened": false
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Updates — 'Release - HCLTech appoints Jacob Dahl as Independent Director'.",
+    "doc_id": "106695992",
+    "opened": true
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Updates — 'Release - HCLTech launches full-stack AI offering, powered by new AI data center investment'.",
+    "doc_id": "106696002",
+    "opened": true
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Updates — 'Reconstitution of Board Committees of the Company'.",
+    "doc_id": "106696014",
+    "opened": true
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Updates — 'Grant of Restricted Stock Units ( RSUs )'.",
+    "doc_id": "106696210",
+    "opened": true
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Updates — Release HCLTech ranked among the top 5 Global Store Services Providers by Everest Group .",
+    "doc_id": "106697280",
+    "opened": true
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Press Release — a press release dated July 16, 2026, titled \"Release - HCLTech and Guardian Sign New Expanded Partnership for AI-powered Modernization Across Technology and Operations\" along with a disclosure in terms of Regulation 30(4) of the SEBI (Listing Obligations and Disclosures Requirements) Regulations 2015 regarding acquisition of stake in Guardian India Operations Private Limited i",
+    "doc_id": "106700150",
+    "opened": true
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Acquisition — Release \"HCLTech and Guardian Sign New Expanded Partnership for AI-powered Modernization Across Technology and Operations\" along with a disclosure in terms of Regulation 30(4) of the SEBI (Listing Obligations and Disclosures Requirements) Regulations 2015 regarding acquisition of stake in Guardian India Operations Private Limited",
+    "doc_id": "106700164",
+    "opened": true
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — Release: \"HCLTech expands India footprint with Global Technology Center in GIFT City.\"",
+    "doc_id": "106701955",
+    "opened": true
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Updates — Release: HCLTech named a Customers Choice in 2026 Gartner® Peer Insights Voice of the Customer for Outsourced Digital Workplace Services .",
+    "doc_id": "106703288",
+    "opened": true
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Updates — 'Business Responsibility and Sustainability Report (FY 2025-26)'.",
+    "doc_id": "106704043",
+    "opened": false
+   },
+   {
+    "id": "F126",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Updates — 'Business Responsibility and Sustainability Report (FY 2025-26)'.",
+    "doc_id": "106704052",
+    "opened": false
+   },
+   {
+    "id": "F127",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Updates — Release: HCLTech report exposes widening AI divide with only 18% of enterprises seeing revenue impact despite near-universal adoption .",
+    "doc_id": "106704810",
+    "opened": true
+   },
+   {
+    "id": "F128",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Updates — 'Release: TIM Brasil partners with HCLTech to transform customer experience with South America s first cross-platform eSIM transfer capability '.",
+    "doc_id": "106706995",
+    "opened": true
+   },
+   {
+    "id": "F129",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — 'Sub: Release: HCLTech announces AI Data Center in Bhubaneswar in partnership with Sarvam and Government of Odisha Ref.: Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosures Requirements) Regulations 2015'.",
+    "doc_id": "106709352",
+    "opened": true
+   },
+   {
+    "id": "F130",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — 'Release: HCLTech to establish Global Technology Center in Bhubaneswar '.",
+    "doc_id": "106709397",
+    "opened": true
+   },
+   {
+    "id": "F131",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Updates — 'Release Economist Enterprise research, supported by HCLTech, confirms confidence in AI is high for the Telecom, Media, Semiconductor and Technology (TMT) industry, but business impact is still limited '.",
+    "doc_id": "106711997",
+    "opened": true
+   },
+   {
+    "id": "F132",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — 'Intimation of Participation by the Company in Investor Conferences'.",
+    "doc_id": "106714830",
+    "opened": true
+   },
+   {
+    "id": "F133",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Cessation — Cessation of Ms. Nishi Vasudeva as Non- Executive Independent Director of the company w.e.f. close of business hours on July 31, 2026.",
+    "doc_id": "106719664",
+    "opened": false
+   },
+   {
+    "id": "F134",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — Update - HCLTech completes acquisition of Guardian India Operations Private Limited",
+    "doc_id": "106720488",
+    "opened": true
+   },
+   {
+    "id": "F135",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — Update - HCLTech completes acquisition of Telco Solutions Business from Hewlett Packard Enterprise (HPE)",
+    "doc_id": "106720509",
+    "opened": true
+   },
+   {
+    "id": "F136",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Updates — Release: HCLTech completes acquisition of HPE s Telco Solutions business '.",
+    "doc_id": "106722653",
+    "opened": true
+   },
+   {
+    "id": "F137",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — Release HCLTech named among the world's most sustainable companies by TIMEmagazine '.",
+    "doc_id": "106724707",
+    "opened": true
+   },
+   {
+    "id": "F138",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Release HCLTech named OpenAI Advanced Partner '.",
+    "doc_id": "106729074",
+    "opened": true
+   },
+   {
+    "id": "F139",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Updates — 'Clarification on media alerts regarding potential data breach'.",
+    "doc_id": "106735729",
+    "opened": true
+   },
+   {
+    "id": "F140",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'Release HCLTech celebrates 50th anniversary of HCL Group by planting 50,000 saplings '.",
+    "doc_id": "106737220",
+    "opened": true
+   },
+   {
+    "id": "F141",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Updates — Release HCLTech recognized as a Leader in the 2026 Gartner® Magic Quadrant for Public Cloud Optimization and Transformation Services .",
+    "doc_id": "106738691",
+    "opened": true
+   },
+   {
+    "id": "F142",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — Release HCLTech and NetApp expand partnership for hybrid cloud storage-as-a-service to accelerate enterprise AI adoption .",
+    "doc_id": "106741248",
+    "opened": true
+   },
+   {
+    "id": "F143",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — Release: HCLTech report reveals telecom leaders identify AI as top revenue driver, but only 25% ready to scale '.",
+    "doc_id": "106747404",
+    "opened": true
+   },
+   {
+    "id": "F144",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — Intimation of Participation by the Company in Investor Conferences.",
+    "doc_id": "106755516",
+    "opened": true
+   },
+   {
+    "id": "F145",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — Release HCLTech accelerates sustainability agenda, sets industry benchmarks in employee wellbeing and water consumption .",
+    "doc_id": "106757095",
+    "opened": true
+   },
+   {
+    "id": "F146",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Release: WACKER establishes Global Capability Center in India with HCLTech '.",
+    "doc_id": "106758743",
+    "opened": true
+   },
+   {
+    "id": "F147",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — 'Intimation of Participation by the Company in Investor Conferences'.",
+    "doc_id": "106762437",
+    "opened": true
+   },
+   {
+    "id": "F148",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — Release HCLTech and Transport for NSW to explore AI-powered traffic insights for India .",
+    "doc_id": "106767582",
+    "opened": true
+   },
+   {
+    "id": "F149",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Updates — 'Release HCLTech launches Advanced Semiconductor Lab with Rs. 185 crore investment'.",
+    "doc_id": "106774518",
+    "opened": true
+   },
+   {
+    "id": "F150",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Updates — Release HCLTech and CrowdStrike Expand Strategic Partnership to Advance AI Security and Resilience .",
+    "doc_id": "106780042",
+    "opened": true
+   },
+   {
+    "id": "F151",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Updates — 'Release HCLTech recognized as a Leader across all three quadrants in ISG ProviderLens Procurement Services '.",
+    "doc_id": "106780621",
+    "opened": true
+   },
+   {
+    "id": "F152",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Updates — 'Release: HCLTech Launches HCLTech Pulse to Accelerate AI-Led Transformation for Fast-Scaling Enterprises'.",
+    "doc_id": "106782845",
+    "opened": true
+   },
+   {
+    "id": "F153",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Updates — Release Integration Overtakes Supply as the Primary Semiconductor Challenge, reveals HCLTech Research .",
+    "doc_id": "106784694",
+    "opened": true
+   },
+   {
+    "id": "F154",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Updates — Release HCLTech recognized as a Leader in Everest Group's inaugural PLM Services PEAK Matrix® Assessment 2026 .",
+    "doc_id": "106786021",
+    "opened": true
+   },
+   {
+    "id": "F155",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Updates — Release M Group selects HCLTech for AI-led IT transformation across 200+ locations .",
+    "doc_id": "106787586",
+    "opened": true
+   },
+   {
+    "id": "F156",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Updates — Release HCLTech launches first-of-its-kind AI-based synthetic research study for the global wealth management industry .",
+    "doc_id": "106798415",
+    "opened": true
+   },
+   {
+    "id": "F157",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106798646",
+    "opened": true
+   },
+   {
+    "id": "F158",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Press Release — a press release dated September 28, 2026, titled \"Release- HCLSoftware to Acquire Robotiq.ai, Strengthening Enterprise Agentic Automation \".",
+    "doc_id": "106798726",
+    "opened": true
+   },
+   {
+    "id": "F159",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Updates — 'Release HCLTech to showcase solutions for AI-native transformation of telcos at the India Mobile Congress 2026'.",
+    "doc_id": "106808126",
+    "opened": true
+   },
+   {
+    "id": "F160",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Updates — Release Hon ble CM Yogi Adityanath graces celebration to mark 10 years of HCL IT City in Lucknow .",
+    "doc_id": "106808492",
+    "opened": true
+   },
+   {
+    "id": "F161",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — Release- HCLTech scales South Africa operations with new headquarters featuring an AI Center of Excellence .",
+    "doc_id": "106809753",
+    "opened": true
+   },
+   {
+    "id": "F162",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Updates — Release \"HCLTech introduces 20 Industry AI Solutions to transform vertical value chains with AI\".",
+    "doc_id": "106810872",
+    "opened": true
+   },
+   {
+    "id": "F163",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Updates — Release \"HCLTech and Anthropic sign Global Premier Partnership to scale governed Agentic AI across global enterprises\".",
+    "doc_id": "106814440",
+    "opened": true
+   },
+   {
+    "id": "F164",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Outcome of Board Meeting — HCL Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106814560",
+    "opened": false
+   },
+   {
+    "id": "F165",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Press Release — a press release dated October 12, 2026, titled \"Investor Release Q2 FY 2027\".",
+    "doc_id": "106814594",
+    "opened": true
+   },
+   {
+    "id": "F166",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — Consolidated Financial Statements IFRS for three and six months period ended September 30, 2026.",
+    "doc_id": "106814609",
+    "opened": true
+   },
+   {
+    "id": "F167",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Updates — 'Grant of Restricted Stock Units ( RSUs )'.",
+    "doc_id": "106819552",
+    "opened": true
+   },
+   {
+    "id": "F168",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Updates — 'Release HCLTech launches NVIDIA-powered HCLTech Verification and Validation for Auto to transform software-defined vehicle validation .",
+    "doc_id": "106823370",
+    "opened": true
+   },
+   {
+    "id": "F169",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Updates — Release- Rapidus and HCLTech announce partnership for next-generation semiconductor technologies .",
+    "doc_id": "106828206",
+    "opened": true
+   },
+   {
+    "id": "F170",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Updates — Release HCLTech scales Climate Action Grant to 24 countries, strengthening global action against climate change .",
+    "doc_id": "106828619",
+    "opened": true
+   },
+   {
+    "id": "F171",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "General Updates — Update Completion of acquisition of Robotic Process Automation d.o.o. ( Robotiq.ai\")",
+    "doc_id": "106829042",
+    "opened": true
+   },
+   {
+    "id": "F172",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'Release HCLTech Launches AI-Powered Nano Global Capability Centers on AWS to Help Enterprises Scale AI Beyond the Pilot .",
+    "doc_id": "106832081",
+    "opened": true
+   },
+   {
+    "id": "F173",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Updates — 'Release- HCLTech launches AI-Powered Operations for mainframe environments '.",
+    "doc_id": "106839250",
+    "opened": true
+   },
+   {
+    "id": "F174",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Intimation of Participation by the Company in Investor Conferences'.",
+    "doc_id": "106843321",
+    "opened": true
+   },
+   {
+    "id": "F175",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Updates — 'Release- HCLTech and PTC collaborate to accelerate semiconductor product lifecycle management '.",
+    "doc_id": "106854531",
+    "opened": true
+   },
+   {
+    "id": "F176",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — 'Release- HCLTech featured among the top 50 global companies in Forbes World s Top Companies for Women 2026 '.",
+    "doc_id": "106857553",
+    "opened": true
+   },
+   {
+    "id": "F177",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Updates — 'Release HCLTech and Cohere partner to build and deliver sovereign AI '.",
+    "doc_id": "106863775",
+    "opened": true
+   },
+   {
+    "id": "F178",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'Intimation of Participation by the Company in Investor Conferences'.",
+    "doc_id": "106875744",
+    "opened": true
+   },
+   {
+    "id": "F179",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — Release HCLTech named 2026 AWS Industry Partner of the Year for Auto and Manufacturing .",
+    "doc_id": "106875785",
+    "opened": true
+   },
+   {
+    "id": "F180",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Updates — Release \"HCLFoundation and NIUA join hands to strengthen urban water resilience\".",
+    "doc_id": "106876751",
+    "opened": true
+   },
+   {
+    "id": "F181",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106880943",
+    "opened": false
+   },
+   {
+    "id": "F182",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Updates — Release HCLTech and BITS Pilani WILP deepen partnership to offer higher education programs for HCLTech s TechBee early career initiative .",
+    "doc_id": "106887353",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "HCLTech is an IT services and software company selling to large global enterprises. In the September 2026 quarter revenue was $3,724 million, of which Services (IT and Business Services plus Engineering and R&D Services) was $3,442 million, or more than 90%, and HCLSoftware (software products) was $294 million, about 8%. Reported sales for the last four quarters were ₹138,052 crore. Management guides FY27 constant-currency revenue growth of 2.5% to 4% (which includes 87 basis points from acquisitions) and an EBIT margin of 17.5% to 18.5%.",
+  "new": [
+   {
+    "name": "Advanced AI services (agentic AI, AI Factory, physical AI, custom silicon, AI advisory, AI IP)",
+    "kind": "business_line",
+    "what": "This is a set of AI-native offerings that HCLTech reports separately from its traditional services: agentic AI, AI Factory (building AI data centres for clients), physical AI, custom silicon engineering, AI advisory, and its own AI platforms. Revenue was $155.1 million in the March 2026 quarter, $171 million in June and $219 million in September. Management says it carries higher margins than traditional services and offsets AI-driven price deflation in the older business.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Actual Advanced AI revenue was first disclosed in the December 2025 quarter (Q3 FY26); the offerings were built over the prior one to two years.",
+    "numbers": {
+     "revenue_cr": 1861.5,
+     "revenue_period": "Quarter ended September 2026 ($219 million); annualised $876 million (about ₹7,446 crore)",
+     "share_of_sales_pct": 5.9,
+     "growth_pct": 78,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We really look forward to growing our AI native services in the 25% to 30% range.",
+     "market": "AI-native services are currently 5% of the IT services market, growing at 30%, and can become 20% plus of the market in five years (management's view, April 2026 call)."
+    },
+    "numbers_note": "US$ converted at ₹85 per US$ because the documents give no rate. Share of sales is computed as $219 million of $3,724 million quarterly revenue. Growth is year on year; sequential growth was 28.4%.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Annualised revenue of $876 million is about 5.9% of annualised company revenue of roughly $14.9 billion. Compounding at management's 25% to 30% target for three years gives about $1.7 to $1.9 billion against company revenue growing 2.5% to 4%, which is roughly 10% to 12% of sales; the current 78% growth rate would take it higher.",
+    "earnings_effect": "Higher margin than the existing business: management says the services part earns margins at least 7% to 10% higher than traditional services and the IP and platform part has gross margins above 70%. Advanced AI added 32 basis points to the company EBIT margin in the September 2026 quarter.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Advanced AI revenue reached $219 million this quarter, up 28.4% sequentially and 78% YoY."
+     },
+     {
+      "doc": "T1",
+      "quote": "For the services component, I think the margins will be at least 7% to 10% higher than traditional services."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our agentic AI offerings has crossed $100 million per quarter this quarter."
+     }
+    ],
+    "watch": "Part of this revenue depends on a few technology companies' AI capital spending and on single-sourced deals, and it must outrun the 2% to 3% AI-driven deflation management expects in the traditional portfolio."
+   },
+   {
+    "name": "AI Factory (design, build and operation of AI data centres for clients)",
+    "kind": "business_line",
+    "what": "HCLTech designs, integrates and runs GPU-based AI data centres for technology companies, AI research firms and neocloud providers. It won a program worth over $100 million in the March 2026 quarter, an expansion of over $180 million in the June quarter, and further AI factory wins in the September quarter. Its revenue is counted inside Advanced AI and is not disclosed separately.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Described as scaling with one top-10 global technology company in the January 2026 call; second client added in late 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 64,
+     "order_book_cr": null,
+     "order_value_cr": 1530,
+     "capex_cr": null,
+     "target": "We are already now into two major clients for this, and we hope to get to another three or four more in this coming year.",
+     "market": null
+    },
+    "numbers_note": "Growth of 64% is quarter on quarter for the September 2026 quarter. Order value is the largest single stated award, over $180 million, at ₹85 per US$; a separate award of over $100 million (about ₹850 crore) was also disclosed. This revenue is part of Advanced AI, not additional to it.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give deal sizes (over $100 million and over $180 million) and a 64% sequential growth rate but no revenue figure for AI Factory itself. It can only be sized as a part of Advanced AI, which is 5.9% of sales.",
+    "earnings_effect": "Not stated separately; it falls under Advanced AI services, which management says earn higher margins than traditional services.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our AI factory proposition grew 64% QoQ and is a meaningful growth driver."
+     },
+     {
+      "doc": "T2",
+      "quote": "A global technology major expanded its partnership with HCLTech for an AI Factory program with an incremental scope of over $180 million for AI datacenter build-out."
+     },
+     {
+      "doc": "T1",
+      "quote": "An AI research company based in the US selected HCLTech as its strategic partner for a large AI factory program."
+     }
+    ],
+    "watch": "The work follows clients' AI data-centre capital spending, which could slow, and it is concentrated in a small number of large technology clients."
+   },
+   {
+    "name": "Own AI data centre business in India (sovereign, full-stack AI)",
+    "kind": "capacity",
+    "what": "HCLTech is entering the business of owning AI data centres in India, a business it was not in. The board approved up to ₹3,500 crore in July 2026, with a long-term plan to scale to 50 megawatts, and the first site was announced in Bhubaneswar with Sarvam and the Government of Odisha. Management says it will sell full-stack AI services on top of the capacity and use some of it inside its own managed-services contracts.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval on July 13, 2026; Bhubaneswar site announced July 24, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3500,
+     "target": "we will make a strategic investment of up to INR3,500 crores and with the potential to scale to 50 megawatts of capacity",
+     "market": "Global datacenter demand is set to triple by 2030 with AI driving roughly 70% of that growth, with India expected to grow faster (management's statement)."
+    },
+    "numbers_note": "The ₹3,500 crore covers only a fraction of the 50 megawatt plan. Management agreed with an analyst's rough figure of about ₹30,000 crore for the full capacity but said it does not expect to invest anywhere near that itself.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give the investment (up to ₹3,500 crore, about 2.5% of annual sales of ₹138,052 crore) but no revenue, capacity utilisation or return target. Revenue cannot be sized from what is stated.",
+    "earnings_effect": "Investment phase. Management describes the services wrapped around the capacity as high-margin and says the investment will not be funded at the expense of the payout policy, but gives no margin or return figures.",
+    "evidence": [
+     {
+      "doc": "F114",
+      "quote": "the Board of Directors of the Company in its meeting held today has approved investment up to Rs. 3,500 crores (Rupees Three Thousand Five Hundred Crores), for setting up data centre(s) in India."
+     },
+     {
+      "doc": "T2",
+      "quote": "The INR3,500 crores is representing only a fraction of that capacity and that is the initial investment that should get us started."
+     },
+     {
+      "doc": "T2",
+      "quote": "We are in advanced discussions with clients to ensure we start with certain level of committed consumption from day one."
+     }
+    ],
+    "watch": "This is a capital-heavy business new to an asset-light services company; client commitments are still under discussion and returns depend on GPU demand holding when the capacity comes on line."
+   },
+   {
+    "name": "Sarvam AI stake and sovereign AI / small language model services",
+    "kind": "partnership",
+    "what": "HCLTech invested ₹1,427.25 crore for a 10.46% stake in Sarvam AI, an Indian sovereign AI model company, completed on June 25, 2026. Management plans to combine Sarvam's models with its own services and software to sell sovereign AI and client-specific small language models to Indian government and enterprises, and to global clients. Sarvam is also the partner in the Bhubaneswar data centre.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Investment announced June 15, 2026 and completed June 25, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1427.25,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹1,427.25 crore is an equity investment (compulsorily convertible preference shares), not capital expenditure; management described it as $150 million on the July 2026 call.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, pipeline or target is given for sovereign AI or small language model services. Management calls it an early-stage market.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F103",
+      "quote": "HCLTech completes investment in Axonwise Private Limited (Sarvam AI) for acquisition of 10.46% stake"
+     },
+     {
+      "doc": "T2",
+      "quote": "Most notable is a recent strategic investment of $150 million in Sarvam, India's full-stack sovereign AI company."
+     },
+     {
+      "doc": "T2",
+      "quote": "This meaningfully opens up the Indian sovereign AI market for us across industries and the government sector."
+     }
+    ],
+    "watch": "It is a minority stake in an early-stage company and no customer or revenue from sovereign AI has been disclosed."
+   },
+   {
+    "name": "US$1.14 billion digital workplace and network deal with a European Fortune Global 50 firm",
+    "kind": "order",
+    "what": "In early July 2026 HCLTech signed its largest disclosed contract of the year, to transform and manage a Europe-headquartered Fortune Global 50 firm's global digital workplace and enterprise networks with an AI-driven operating model. The initial term runs from July 2026 to December 2031 and can be extended by five years. It is entirely net new business but in a service line the company already leads, and revenue starts only in the June 2027 quarter.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "Signed July 2, 2026; steady state expected from April 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 9690,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "US$1.14 billion converted at ₹85 per US$ because the documents give no rate.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "US$1.14 billion over a five-and-a-half-year term is about $207 million a year, roughly 1.4% of annualised company revenue of about $14.9 billion.",
+    "earnings_effect": "Not stated for this deal; management says its risk framework and execution rigour on mega deals mean it does not compromise on margins.",
+    "evidence": [
+     {
+      "doc": "F107",
+      "quote": "The estimated value of the agreement during the initial term is US $ 1.14 Billion. This is entirely a net new business for the Company."
+     },
+     {
+      "doc": "T1",
+      "quote": "it's not going to contribute to any revenue in Q3 or Q4. It is going to come in Q1 of next year."
+     }
+    ],
+    "watch": "Transition is still under way and no revenue has been recognised; large managed-services deals carry transition cost and productivity commitments."
+   },
+   {
+    "name": "HPE Telco Solutions acquisition (telecom software IP: OSS and 5G subscriber data management)",
+    "kind": "acquisition",
+    "what": "HCLTech completed the purchase of Hewlett Packard Enterprise's Telco Solutions business on August 1, 2026, adding telecom software IP and relationships with communication service providers. It contributed about $21 million in its first two months. It lowered the company margin by 25 basis points in the September quarter.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Announced December 18, 2025; completed August 1, 2026.",
+    "numbers": {
+     "revenue_cr": 178.5,
+     "revenue_period": "Two months consolidated in the quarter ended September 2026 (about $21 million)",
+     "share_of_sales_pct": 0.6,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "US$ converted at ₹85 per US$. Share of sales is $21 million of $3,724 million quarterly revenue for two months of ownership. The purchase price is not in the documents provided.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About $21 million for two months extrapolates, as management suggested, to roughly $31 million a quarter or about $126 million a year, under 1% of annualised revenue of about $14.9 billion.",
+    "earnings_effect": "Margin dilutive at present: a 25 basis point headwind to company EBIT margin in the September 2026 quarter.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "HPE Telco Solutions were consolidated for 2 months in Q2 and contributed approximately 21 million in revenue, helping services sequential growth by 62 basis points."
+     },
+     {
+      "doc": "T1",
+      "quote": "We completed the acquisition of HPE's Telco Solutions Group, adding differentiated IP across OSS and 5G subscriber data management."
+     }
+    ],
+    "watch": "Two large US telecom clients have cut discretionary spending, and an analyst noted the acquired revenue run rate looked lower than most expected."
+   },
+   {
+    "name": "HCLSoftware data and agentic AI acquisitions (Jaspersoft, Wobby, Robotiq.ai)",
+    "kind": "acquisition",
+    "what": "HCLSoftware bought Jaspersoft (embedded analytics and reporting, completed July 2026), Wobby (AI data analyst agents, completed February 2026) and Robotiq.ai (robotic process automation, completed October 2026) to complete its data intelligence platform and its HCL UnO agentic orchestration product. Jaspersoft added about $15 million of revenue in the September quarter. These sit inside a software segment whose reported revenue fell 11.2% year on year, although annual recurring revenue grew 7.8% to $1.134 billion.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Jaspersoft and Wobby announced December 22, 2025; Robotiq.ai announced September 28, 2026.",
+    "numbers": {
+     "revenue_cr": 127.5,
+     "revenue_period": "Jaspersoft only, quarter ended September 2026 (about $15 million)",
+     "share_of_sales_pct": 0.4,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "US$ converted at ₹85 per US$. Revenue is Jaspersoft alone; no revenue is given for Wobby or Robotiq.ai, and purchase prices are not in the documents provided. Excluding Jaspersoft, software annual recurring revenue grew 2.6% year on year.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Jaspersoft adds about $15 million a quarter, or about $60 million a year, roughly 0.4% of annualised company revenue of about $14.9 billion. The whole HCLSoftware segment is only about 8% of sales and its reported revenue is declining.",
+    "earnings_effect": "Not stated for the acquisitions. HCLSoftware return on invested capital fell to 19.2%, down 264 basis points year on year.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Jaspersoft was consolidated for the full quarter, giving us approximately 15 million."
+     },
+     {
+      "doc": "T1",
+      "quote": "Excluding the impact of Jaspersoft, our ARR has grown 2.6% YoY despite a 15% YoY decline in revenue."
+     },
+     {
+      "doc": "T2",
+      "quote": "This adds the visualization layer to our data management portfolio."
+     }
+    ],
+    "watch": "Software revenue has declined for several quarters despite rising recurring revenue, and management says multi-year renewals will return only in FY28 and FY29."
+   },
+   {
+    "name": "AI Force platform and Industry AI Solutions (own AI IP sold with services)",
+    "kind": "product",
+    "what": "AI Force is HCLTech's own platform for AI-led software engineering, modernisation and IT operations, with an agent store of more than 900 agents. Deployment rose from 60 priority accounts (January 2026) to 75 (April 2026) and 92 distinct client accounts (July 2026). Management says large deals now carry a separate line item for the platform, so it is paid for as IP and not only as people.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "AI Force 2.0 was in beta in late 2025 and launched in April 2026; a further version was released in the September 2026 quarter.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Revenue from AI Force and Industry AI Solutions is classified under Services and within Advanced AI and is not disclosed separately.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give account counts (92 accounts) but no revenue for the platform. Management said in April 2026 that IP is a very small component embedded in service deals.",
+    "earnings_effect": "Higher margin than the existing business: management says IP and platform components have gross margins upwards of 70%, similar to the Software business.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "AI Force is now deployed across 92 distinct client accounts, enabling organizations to realize the benefits of AI within existing engagements at scale."
+     },
+     {
+      "doc": "T1",
+      "quote": "Many of the large deals that we have signed, we have specific line item for AI Force platform."
+     },
+     {
+      "doc": "T1",
+      "quote": "So the gross margins will be upwards of 70%."
+     }
+    ],
+    "watch": "No revenue is disclosed, and the same AI productivity the platform delivers reduces billable effort in existing contracts."
+   },
+   {
+    "name": "HCLTech Pulse (business unit for mid-sized, fast-growing enterprises)",
+    "kind": "customer_class",
+    "what": "In September 2026 HCLTech set up a dedicated business unit to sell AI-led transformation to enterprises with $500 million to $5 billion of annual revenue, a customer class it considers underserved. Nothing has been disclosed on customers or revenue.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Launched September 17, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, customer count or target for this unit.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We launched HCLTech Pulse, a dedicated business unit for fast-growing enterprises with an annual revenue of $500 million to $5 billion, a segment we believe is underserved."
+     }
+    ],
+    "watch": "It is a newly formed unit with no disclosed customers or revenue."
+   },
+   {
+    "name": "Advanced semiconductor lab in Bengaluru (post-silicon engineering)",
+    "kind": "capacity",
+    "what": "HCLTech opened a semiconductor lab in Bengaluru with an investment of ₹185 crore to do post-silicon engineering, testing, validation and failure analysis. It supports the custom silicon and turnkey chip development work that is part of Advanced AI.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Launched September 8, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 185,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the ₹185 crore investment is stated; no revenue or capacity figure is given for the lab or for the semiconductor engineering business.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And we launched our advanced semiconductor lab in Bengaluru with an investment of INR185 crores, providing post-silicon engineering, testing, validation, and failure analysis aligned with our spec-to-part business."
+     },
+     {
+      "doc": "T1",
+      "quote": "A global semiconductor leader picked us to run a turnkey silicon development program, from design through delivery, for high-performance compute workloads aimed at the AI market."
+     }
+    ],
+    "watch": "The investment is small and the documents do not say how much semiconductor engineering revenue it supports."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-07-02",
+    "what": "AI-driven transformation and management of global digital workplace and enterprise networks; initial term July 2026 to December 2031, extendable by five years.",
+    "customer": "A Europe-headquartered Fortune Global 50 firm (not named)",
+    "value_cr": 9690,
+    "new_segment": false,
+    "doc": "F107",
+    "quote": "The estimated value of the agreement during the initial term is US $ 1.14 Billion. This is entirely a net new business for the Company."
+   },
+   {
+    "date": null,
+    "what": "Five-year engagement to modernise the client's application and data landscape using AI Force 2.0; won in the December 2025 quarter.",
+    "customer": "A global apparel retailer (not named)",
+    "value_cr": 4020.5,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "we won a mega 5-year strategic engagement with a TCV of $473 million to serve as its long-term AI-led technology partners."
+   },
+   {
+    "date": null,
+    "what": "Expansion of an AI Factory program for AI data centre build-out; June 2026 quarter.",
+    "customer": "A global technology major (not named)",
+    "value_cr": 1530,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "A global technology major expanded its partnership with HCLTech for an AI Factory program with an incremental scope of over $180 million for AI datacenter build-out."
+   },
+   {
+    "date": null,
+    "what": "AI Factory program to build and operate next-generation AI data centres; March 2026 quarter.",
+    "customer": "A global technology major (not named)",
+    "value_cr": 850,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "A global technology major selected HCLTech for another AI Factory program worth over $100 million."
+   },
+   {
+    "date": "2026-07-16",
+    "what": "New seven-year agreement for AI-powered modernisation across technology and operations, alongside the purchase of the client's India operations company.",
+    "customer": "The Guardian Life Insurance Company of America",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F121",
+    "quote": "today announced a new seven-year agreement with The Guardian Life Insurance Company of America®"
+   },
+   {
+    "date": null,
+    "what": "Large AI factory program to integrate and operationalise a production-ready AI factory; September 2026 quarter.",
+    "customer": "A US-based AI research company (not named)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "An AI research company based in the US selected HCLTech as its strategic partner for a large AI factory program."
+   },
+   {
+    "date": null,
+    "what": "Turnkey silicon development program from design through delivery; September 2026 quarter.",
+    "customer": "A global semiconductor leader (not named)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "A global semiconductor leader picked us to run a turnkey silicon development program, from design through delivery, for high-performance compute workloads aimed at the AI market."
+   },
+   {
+    "date": null,
+    "what": "Build and scale AI-native architecture and infrastructure for a neocloud provider; September 2026 quarter.",
+    "customer": "A US-based neocloud provider (not named)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "A US-based neocloud provider selected HCLTech to build and scale its AI-native architecture and infrastructure capabilities"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-25",
+    "kind": "acquisition",
+    "with": "Axonwise Private Limited (Sarvam AI)",
+    "what": "Investment for a 10.46% stake in an Indian sovereign AI model company.",
+    "opens": "The Indian sovereign AI market and client-specific small language models; Sarvam is also the partner for the Bhubaneswar AI data centre.",
+    "value_cr": 1427.25,
+    "doc": "F091",
+    "quote": "making investment of INR 1,427.25 crores in Axonwise Private Limited (Sarvam AI), a company incorporated in India."
+   },
+   {
+    "date": "2026-10-12",
+    "kind": "partnership",
+    "with": "Anthropic",
+    "what": "Global Premier partnership with a dedicated Anthropic business unit and Center of Excellence; HCLSoftware becomes an Anthropic ISV partner.",
+    "opens": "Services for deploying Claude in enterprises and embedding it in HCLSoftware products.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Today, we announced a global Premier partnership with Anthropic to accelerate enterprise adoption of agentic AI, with a focus on safety, cybersecurity, and governance."
+   },
+   {
+    "date": "2026-08-06",
+    "kind": "partnership",
+    "with": "OpenAI",
+    "what": "Advanced Partner status and membership of OpenAI's Cyber Defense initiative.",
+    "opens": "Enterprise implementation of ChatGPT Enterprise and other OpenAI solutions, where management now sees a good pipeline.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "This quarter, we achieved OpenAI Advanced Partner status and joined its Cyber Defense initiative"
+   },
+   {
+    "date": "2026-08-01",
+    "kind": "acquisition",
+    "with": "Hewlett Packard Enterprise (Telco Solutions business)",
+    "what": "Acquisition of HPE's Telco Solutions business, completed August 1, 2026.",
+    "opens": "Telecom software IP in OSS and 5G subscriber data management and relationships with communication service providers.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We completed the acquisition of HPE's Telco Solutions Group, adding differentiated IP across OSS and 5G subscriber data management."
+   },
+   {
+    "date": "2026-07-02",
+    "kind": "acquisition",
+    "with": "Cloud Software Group (Jaspersoft business unit)",
+    "what": "Acquisition of Jaspersoft embedded analytics and reporting, effective July 1, 2026.",
+    "opens": "The visualisation layer missing from HCLSoftware's data management portfolio.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "This adds the visualization layer to our data management portfolio."
+   },
+   {
+    "date": "2026-10-26",
+    "kind": "acquisition",
+    "with": "Robotiq.ai (Robotic Process Automation d.o.o., Croatia)",
+    "what": "Acquisition of an enterprise robotic process automation platform, completed October 26, 2026.",
+    "opens": "RPA capability for HCLSoftware's agentic orchestration product.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "we announced our intent to acquire Robotiq.ai, a Croatia-based enterprise RPA platform provider"
+   },
+   {
+    "date": "2026-07-31",
+    "kind": "acquisition",
+    "with": "Guardian India Operations Private Limited",
+    "what": "Acquisition of 100% of Guardian's India operations company alongside a new seven-year services agreement, completed July 31, 2026.",
+    "opens": "A deeper, longer relationship with Guardian Life; nothing new in line of business.",
+    "value_cr": null,
+    "doc": "F134",
+    "quote": "the Company had intimated the acquisition of 100% stake in Guardian India Operations Private Limited, a company incorporated in India."
+   },
+   {
+    "date": "2026-03-06",
+    "kind": "acquisition",
+    "with": "Finergic Solutions Pte Ltd (Singapore)",
+    "what": "Acquisition of a boutique wealth consulting firm, completed March 6, 2026.",
+    "opens": "Specialised core banking and wealth management transformation consulting.",
+    "value_cr": null,
+    "doc": "F059",
+    "quote": "the Company had intimated the acquisition of 100% stake in Finergic Solutions Pte Ltd, a company headquartered in Singapore"
+   },
+   {
+    "date": "2026-02-20",
+    "kind": "acquisition",
+    "with": "Wobby BV (Belgium)",
+    "what": "Acquisition of an agentic AI data analyst startup by Actian, completed February 20, 2026.",
+    "opens": "Natural-language analytics agents for the HCLSoftware data intelligence platform.",
+    "value_cr": null,
+    "doc": "F051",
+    "quote": "acquisition of 100% stake in Wobby BV, an Agentic AI software startup headquartered in Belgium"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Google Cloud",
+    "what": "Expanded relationship with a dedicated Gemini Enterprise business unit and an autonomous finance platform.",
+    "opens": "Agentic AI implementation work on Gemini Enterprise.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "we expanded our strategic relationship with Google Cloud through the creation of a dedicated Gemini enterprise business unit"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "AI is deflating traditional IT services such as application development and support and infrastructure operations; management expects 2% to 3% deflation on its own portfolio.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "40% of the industry runs the risk of being disrupted by AI and can shrink 3% to 5% CAGR for a few years and can eventually be 25% of the enterprise spend."
+   },
+   {
+    "condition": "A fast-growing AI-native services market (AI factories, AI engineering, custom silicon) is opening up for service providers.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "there is a market that is AI native, currently at 5% of the market, growing at 30%"
+   },
+   {
+    "condition": "GPU compute is in short supply, supporting demand for AI data centre build-out and for HCLTech's own planned capacity.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "I think even now the market is heavily GPU starved, there is no ambiguity at all."
+   },
+   {
+    "condition": "AI-led data centre demand is rising, with India supply-constrained and sovereign data rules requiring in-country workloads.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Global datacenter demand is set to triple by 2030 with AI driving roughly 70% of that growth, and in India that growth is expected to happen at an even faster pace."
+   },
+   {
+    "condition": "The demand environment is volatile; discretionary spending was cut by two large US telecom clients and management is holding back on raising guidance.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "However, we know that the environment has been fluid and very dynamic, and the demand is influenced by various factors, so we remain cautious."
+   }
+  ],
+  "summary": "What is new at HCLTech is its Advanced AI business: agentic AI, AI Factory work for technology companies, physical AI, custom silicon and its own AI platforms. It brought in $219 million in the September 2026 quarter, up 78% year on year, about 5.9% of company revenue, and could reach roughly 10% to 12% of sales in three years at management's own 25% to 30% growth aim, or more at the current pace. Management says it earns margins 7% to 10% above traditional services and it added 32 basis points to the company margin in the quarter. The company is also moving into owning AI data centres in India (up to ₹3,500 crore approved, first site in Bhubaneswar) and paid ₹1,427.25 crore for 10.46% of Sarvam AI; both are new to the company, capital-heavy and have no stated revenue. A US$1.14 billion contract signed in July 2026 and record first-half bookings ($3.3 billion in the September quarter) support growth from FY28, but the contract is worth only about 1.4% of sales a year. Against this, the company is very large: total constant-currency growth guidance is only 2.5% to 4% for FY27 (raised at the low end from 1% to 4%, with 87 basis points from acquisitions), software revenue is falling, and management expects AI to deflate its traditional services by 2% to 3%. Still unproven are whether Advanced AI can keep outrunning that deflation, whether AI Factory demand outlasts clients' capital spending, and whether the data centre investment earns an adequate return.",
+  "nothing_new_because": null
+ }
+}

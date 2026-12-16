@@ -1,0 +1,879 @@
+{
+ "symbol": "GVT&D",
+ "stamp": "80ab61afb726acb7d7a395edaad8a9c9",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:49:10",
+ "usage": {
+  "input": 120702,
+  "output": 20446,
+  "seconds": 179
+ },
+ "cost_usd": 1.783456,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": null,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "",
+   "sales_latest_quarter_cr": null,
+   "sales_growth_latest_quarter": 0.3179453836150845,
+   "opm_pct": 27.0,
+   "industry": "Heavy Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 99
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106847049",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106744356",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641286",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106517621",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106435440",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106836674",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-17",
+    "title": "Investor presentation",
+    "doc_id": "106783410",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106445018",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106446848",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106465015",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106470810",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106472520",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106473002",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106473142",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Cessation — Cessation of Mr Amresh Singh as Executive- Human Resource Partner & Senior Management Personnel of the company w.e.f. January 01, 2026.",
+    "doc_id": "106483765",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Appointment — Appointment of Ms Poonam Mathur as Head of Human Resources and Senior Management Personnel of the company w.e.f. January 01, 2026.",
+    "doc_id": "106483766",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106484209",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — GE Vernova T&D India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509893",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106509934",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"GE Vernova T&D India Limited Announces Q3 FY 2025-26 Results \".",
+    "doc_id": "106510026",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 18, 2026.",
+    "doc_id": "106560517",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Appointment — Re-appointment of Mr Sandeep Zanzaria as Managing Director & CEO of the company w.e.f. April 17, 2026.",
+    "doc_id": "106563252",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Appointment — Appointment of Ms Rashmi Joshi as Independent Director of the company w.e.f. March 20, 2026.",
+    "doc_id": "106563253",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106577274",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106582489",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106586850",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "News Verification — The Exchange has sought clarification from GE Vernova T&D India Limited with respect to recent news item captioned GE Vernova gets order to supply 9 pumped storage units in India. The response from the Company is awaited.",
+    "doc_id": "106609357",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "News Verification — The Exchange has sought clarification from GE Vernova T&D India Limited with respect to recent news item captioned GE Vernova gets order to supply 9 pumped storage units in India. The response from the Company is attached.",
+    "doc_id": "106610000",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — 'Intimation regarding merger of CB Management Services Private Limited with MUFG Intime India Private Limited '.",
+    "doc_id": "106621041",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — GE Vernova T&D India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106628177",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106628286",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106628290",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Press Release — a press release dated May 18, 2026, titled \"GE Vernova T&D India Limited Announces Fourth Quarter and Full Year 2025-26 Results\".",
+    "doc_id": "106628309",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — 'Newspaper Advertisement & Letter to Shareholders - IEPF'.",
+    "doc_id": "106641294",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-26",
+    "title": "Cessation — Cessation of Ms Neera Saggi as Non- Executive Independent Director of the company w.e.f. July 26, 2026.",
+    "doc_id": "106711243",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — GE Vernova T&D India Limited has submitted to the Exchange, the financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106727560",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026, titled \"GE Vernova T&D India Limited Announces First Quarter FY 2026-27 Results\".",
+    "doc_id": "106727596",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106739709",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for Financial Year 2025-26'.",
+    "doc_id": "106742910",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106758008",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Resignation — Resignation of Mr. Fabrice Aumont as Non- Executive & Non Independent Director of the company w.e.f. August 26, 2026.",
+    "doc_id": "106758012",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106772944",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding appointment/re-appointment of directors and Statutory Auditors in the 70th Annual General Meeting",
+    "doc_id": "106778278",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — GE Vernova T&D India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836626",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"GE Vernova T&D India Limited Announces Second Quarter FY 2026-27 Results\".",
+    "doc_id": "106836738",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106843317",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106878897",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "GE Vernova T&D India makes and installs high-voltage power transmission equipment: power transformers and reactors, gas-insulated and air-insulated switchgear, instrument transformers, HVDC and STATCOM systems, and grid automation and software. It reports as one segment and does not split revenue by product. Its order backlog at September 2026 was 78% private customers, 20% central utilities and PSUs and 2% state utilities, and exports were 31% of first-half FY2026-27 revenue. FY2025-26 revenue was INR 62.1 billion (about ₹6,210 crore) at a 27.1% EBITDA margin.",
+  "new": [
+   {
+    "name": "Khavda–South Olpad VSC HVDC project (Adani)",
+    "kind": "order",
+    "what": "In December 2025 AESL Projects (Adani group) awarded the company the 2,500 MW, ±500 kV HVDC terminal stations from Khavda to South Olpad, using voltage source converter (VSC) technology. Management says it is only the second VSC project in India and the company's first. It was booked in the March 2026 quarter and is the main reason backlog rose from INR 143.8 billion to INR 214.6 billion in that quarter. Revenue from it is back-ended over about four years.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Contract dated 20 December 2025; booked into orders in the quarter ended March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Execution over about 4 years; no significant HVDC revenue in FY2026-27 or the next year, with a significant part from FY28 onwards and meaningful growth from FY29",
+     "market": "Management expects a minimum of 2 to 3 HVDC projects to be tendered next year; the September 2026 presentation expects 7 new HVDC projects by 2030"
+    },
+    "numbers_note": "The company does not disclose the order value, citing customer confidentiality. The March 2026 quarter's total order intake of INR 86.1 billion (₹8,610 crore) includes this order.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The value is undisclosed, so this band is a judgment. Management illustrated that one HVDC order of more than $1 billion over 4 years, even at 30% execution, adds INR 3,000–5,000 crore in a year; FY2025-26 sales were ₹6,210 crore and management expects more than 30% average annual growth for three years.",
+    "earnings_effect": "Margin on the project is not stated; management declines to give long-range guidance that includes HVDC execution. It says HVDC projects carry a lot of bought-out content, and argues that operating leverage on a larger revenue base will lift absolute profit.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "There's only one VSC project in India. The second one, we will be building it."
+     },
+     {
+      "doc": "T3",
+      "quote": "So Amit, yes, you are right that this includes the VSC order, which we have won from Adani."
+     },
+     {
+      "doc": "T2",
+      "quote": "But the HVDC backlog, that has a back-ended execution as per the typical structure of the HVDC project, and we see a meaningful growth from the financial year '29 onward."
+     }
+    ],
+    "watch": "This is the company's first VSC project, key items such as IGBTs and control hardware are imported, and neither the order value nor its margin is disclosed."
+   },
+   {
+    "name": "Barmer II–South Kalamb 6,000 MW LCC HVDC (Power Grid)",
+    "kind": "order",
+    "what": "Power Grid named the company lowest bidder on 7 September 2026 for the 6,000 MW, ±800 kV HVDC terminal stations from Barmer II to South Kalamb, and issued a Letter of Award dated 3 November 2026. The definitive agreement is still to be signed. The order was not in the INR 214.4 billion backlog at September 2026. It is a second large HVDC project on top of Khavda, using LCC technology the company has delivered before.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "L1 letter dated 7 September 2026; Letter of Award dated 3 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "To be executed over the next 2 to 3, maybe 4, financial years, with no significant execution in FY2026-27",
+     "market": "Management says the equipment part of an HVDC project is typically about 40% to 60–65% of project cost, depending on line length"
+    },
+    "numbers_note": "The filings give no order value. An analyst on the call put the total project at about INR 25,000 crore, but management declined to size its own share.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The value is undisclosed, so this band is a judgment. It rests on management's illustration that one HVDC order can add INR 3,000–5,000 crore of revenue in a year at 30% execution, against FY2025-26 sales of ₹6,210 crore growing at a guided 30%-plus a year.",
+    "earnings_effect": "Not stated. Asked whether the project would hurt EBITDA margin, management answered only that execution falls in later years.",
+    "evidence": [
+     {
+      "doc": "F039",
+      "quote": "The Company and Power Grid shall execute the definitive agreement in due course."
+     },
+     {
+      "doc": "T1",
+      "quote": "The order is going to be executed probably in next 2 to 3 financial years, maybe 4 financial years."
+     },
+     {
+      "doc": "T1",
+      "quote": "But you can take it somewhere around, say, probably 40% to 60%, 65%."
+     }
+    ],
+    "watch": "The definitive agreement is not yet signed, the value and margin are undisclosed, and running two large HVDC projects at once will test execution and an already stretched supply chain."
+   },
+   {
+    "name": "HVDC valve manufacturing at Pallavaram (Chennai)",
+    "kind": "capacity",
+    "what": "The company is building lines for HVDC thyristor (LCC) valves and VSC/STATCOM valves at its Pallavaram plant, plus a new engineering and test lab in Noida. The LCC valve facility was inaugurated in December 2026, with trial runs from that month. Valves and controls used to be fully imported from the group; making them in India raises local content for the HVDC projects it has won.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Capacity addition approved in May 2025; LCC valve facility inaugurated December 2026; commercial production expected by April 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 140,
+     "target": "Trial-run manufacturing from December 2026 and commercial production by April 2027",
+     "market": null
+    },
+    "numbers_note": "The ₹140 crore (INR 1.4 billion) covers the Pallavaram valve lines and the Noida engineering and test lab together, per the September 2026 presentation.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The valves go into the company's own HVDC and STATCOM projects and are not sized separately in the documents.",
+    "earnings_effect": "Not stated. Management presents it as localisation and supply-chain control, not as a margin driver.",
+    "evidence": [
+     {
+      "doc": "F040",
+      "quote": "existing plant location in Pallavaram (Chennai). The Company will start the trail run manufacturing from December 2026 onwards"
+     },
+     {
+      "doc": "T1",
+      "quote": "So, at one point of time, a large part of the transformers and 100% of valves and controls are coming from outside."
+     }
+    ],
+    "watch": "Thyristors and IGBTs are still bought from outside suppliers, and component-level localisation is described as a long journey."
+   },
+   {
+    "name": "New Vallam plant: disconnectors and drives for 362 kV dead tank circuit breakers",
+    "kind": "capacity",
+    "what": "In May 2026 the board approved INR 550 million for a new plant at Vallam, Tamil Nadu, to make disconnectors and drives for 362 kV dead tank circuit breakers; the filing says its capacity for these products is currently nil. The company used to make disconnectors at Padappai, stopped because of poor pricing, and is restarting because customers asked for them. For some of these products the plant will also feed GE Vernova factories globally.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval on 18 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 55,
+     "target": "Part of the capacity in Q1 of '27 and the balance probably by end of '27",
+     "market": null
+    },
+    "numbers_note": "INR 550 million converts to ₹55 crore. The May 2026 filing targeted first production by December 2026; the August 2026 call moved part of it to Q1 of '27 and the rest to end of '27.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The investment is ₹55 crore against FY2025-26 sales of ₹6,210 crore, and the documents give no revenue target for it.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Yesterday, the Board of Directors have approved an investment of INR550 million towards creating new capacities for disconnectors and drives."
+     },
+     {
+      "doc": "T3",
+      "quote": "So that is why we have decided to now restart this disconnector as an additional product for the Indian market."
+     },
+     {
+      "doc": "T2",
+      "quote": "I think part of the capacity we should be able to come up with in Q1 of '27, that is there, but the balance capacity will come, probably by end of '27."
+     }
+    ],
+    "watch": "The timeline has already slipped, and the company left this product once before because of poor pricing."
+   },
+   {
+    "name": "Capacity expansion at Vadodara, Hosur and Padappai",
+    "kind": "capacity",
+    "what": "The company is spending about INR 8.1 billion at existing plants through December 2028: about 50% more transformer and reactor capacity at Vadodara, about 25% more switchgear capacity at Hosur and Padappai, and new lines for bushings and air core reactors at Hosur. Including the valve lines and Vallam, the total programme is about INR 10 billion, of which roughly 20% had been spent by October 2026. Most factories are running above 75% utilisation, and management says this capacity lets it convert the backlog.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "INR 8 billion announced on 3 November 2025; in phases up to December 2028",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 810,
+     "target": "Management says that over the next 3 years it can continue to grow on average at more than 30%",
+     "market": "The September 2026 presentation shows the Indian addressable market growing at a 10.6% CAGR to about $10.9 billion by 2030"
+    },
+    "numbers_note": "₹810 crore is the brownfield part (INR 8.1 billion); the whole programme is about ₹1,010 crore (INR 10.1 billion), which the CEO rounded to about INR 1,100 crore on the October 2026 call.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "This is extra volume in the core business, not a separate line: transformer capacity rises about 50% and switchgear about 25%, backing guided revenue growth of more than 30% a year from ₹6,210 crore.",
+    "earnings_effect": "Management expects significant operating leverage because more than 90% of the investment is in existing plants where land is already owned, so fixed costs rise little.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "This investment will expand our capacities at Vadodra for transformers and reactors. We will install new lines for bushings and air core reactors at Hosur."
+     },
+     {
+      "doc": "T1",
+      "quote": "Regarding our capital expenditure, as previously announced, the company is progressing with the capacity expansion program of approximately INR10 billion, out of which roughly 20% has been already incurred."
+     },
+     {
+      "doc": "T1",
+      "quote": "With this, going forward in next 3 years, we can continue to similarly grow on average at more than 30%."
+     }
+    ],
+    "watch": "Competitors are also adding large transformer capacity, and management already sees slight pressure on prices."
+   },
+   {
+    "name": "US data-centre transformer export through GE Grid Solutions LLC",
+    "kind": "customer_class",
+    "what": "Shareholders approved a related-party transaction of about $151 million with a US group entity, valid 16 May 2026 to 15 May 2027, mainly for exporting transformers from India for US data centres. No order has been booked. The timing has slipped from the June 2026 quarter to the second half of FY2026-27 after the end customer changed the project's location and state.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Shareholder approval concluded May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1300,
+     "capex_cr": null,
+     "target": "Management hopes to conclude the order in H2 of FY2026-27",
+     "market": null
+    },
+    "numbers_note": "₹1,300 crore is the related-party approval limit as management states it ($151 million), not a booked order; in May 2026 management said the order itself would be close to INR 1,400–1,500 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "A single order of about ₹1,300 crore spread over a multi-year delivery, set against sales of ₹6,210 crore in FY2025-26 that are growing at more than 30% a year.",
+    "earnings_effect": "Management says export orders carry higher margins than domestic ones, by about 4% to 6%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We had also secured another approval for a related party from a U.S. entity, largely for export of goods from India for approximately $151 million."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, it is related to data centers in U.S. definitely. And it's related to transformers for data centers in the U.S."
+     },
+     {
+      "doc": "T1",
+      "quote": "We hope that in H2 of this financial year, we should be able to conclude this order."
+     }
+    ],
+    "watch": "The order has been delayed twice, and separate related-party approvals of INR 31 billion for Middle East and France exports lapsed in 2026 because that customer put its project on hold."
+   },
+   {
+    "name": "Export flow orders to group entities (North America, Europe, Middle East, Africa)",
+    "kind": "geography",
+    "what": "Smaller export orders, mostly placed by GE Vernova group entities, have picked up sharply: INR 10.4 billion was booked in the first half of FY2026-27 against INR 11.8 billion in all of FY2025-26. They include instrument transformers for US utilities and 400 kV GIS for Spain and Morocco. Management credits stretched global supply chains and factory certifications it has worked on for a year. These are short-cycle orders.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Step-up visible from the quarter ended June 2026, when exports were 46% of orders",
+    "numbers": {
+     "revenue_cr": 1187,
+     "revenue_period": "H1 FY2026-27 (April–September 2026), all export revenue",
+     "share_of_sales_pct": 31,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1040,
+     "capex_cr": null,
+     "target": "Target to add new countries in Asia, Middle East and Europe; currently exports to 60+ countries",
+     "market": "Global market shown in the September 2026 presentation growing from $129 billion in 2025 to about $300 billion in 2030 on revised 2026 estimates"
+    },
+    "numbers_note": "Revenue is total export revenue of INR 11,867 million for H1 FY2026-27, which includes execution of older large export orders; ₹1,040 crore is H1 FY2026-27 export order intake.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Exports were 31% of H1 FY2026-27 revenue, but only about 10–15% of the backlog at June 2026, because the large HVDC orders are domestic and will dilute the export share as they execute.",
+    "earnings_effect": "Higher margin than domestic business; management says exports earn about 4% to 6% more.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This year, in the first half, we have booked INR10.4 billion of export orders and most of, like, a significant part of these orders booking are from related parties, compared to INR11.8 billion in the entire financial year '25-'26."
+     },
+     {
+      "doc": "T1",
+      "quote": "And definitely, in many cases, it is the certification, which we are working for last 1 year, are also yielding results."
+     },
+     {
+      "doc": "T2",
+      "quote": "We secured CTs and CVTs from GE Vernova entity in North America."
+     }
+    ],
+    "watch": "About 80–90% of export orders come from group entities, so volumes depend on what the parent chooses to source from India."
+   },
+   {
+    "name": "Indian data-centre customers",
+    "kind": "customer_class",
+    "what": "The company supplies 220 kV products and grid automation packages to Indian data centres, but this is under 2% of backlog. Management expects stronger traction from the March 2027 quarter or the following year, as larger data centres needing 400 kV and 765 kV substations move off the drawing board.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Small orders already being received; larger opportunity expected from Q4 FY2026-27 or next year",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expects a much stronger traction on data centers starting from Q4 or most probably next year",
+     "market": "India's installed data-centre capacity is about 1.5 GW and expected to reach 8 to 10 GW by 2030; a 200–300 MW data centre offers the company about INR 75–100 crore of opportunity"
+    },
+    "numbers_note": "The 'less than 2%' figure is share of order backlog, not of sales.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Adding roughly 6.5–8.5 GW by 2030 at INR 75–100 crore per 200–300 MW implies a total opportunity of only about ₹2,000–3,400 crore over four years, shared among suppliers, against company sales above ₹6,210 crore a year. Larger 400/765 kV sites would raise this.",
+    "earnings_effect": "Management says data centres give better price realisation for the same products; no margin figure is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Less than 2% in fact."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, we expect a much stronger traction on data centers to happen starting from Q4 or most probably next year."
+     },
+     {
+      "doc": "T5",
+      "quote": "I don't know about that, but if I give you a guidance, typically, a 200-300-megawatt data center will have close to about INR75 crores to INR100 crores of opportunity pipeline from our side."
+     }
+    ],
+    "watch": "Most large projects are still on the drawing board, and no significant Indian data-centre order was decided in the September 2026 quarter."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-03",
+    "what": "Letter of Award for design and establishment of the 6,000 MW, ±800 kV HVDC LCC terminal stations (2x3,000 MW), Barmer II to South Kalamb; L1 intimation was dated 7 September 2026",
+    "customer": "Power Grid Corporation of India Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F039",
+    "quote": "establishment of a 6000 MW, ±800 kV High Voltage Direct Current (HVDC) LCC Terminal Station (2x3000 MW) for the evacuation of"
+   },
+   {
+    "date": "2025-12-20",
+    "what": "Contract for the 2,500 MW, ±500 kV HVDC VSC terminal stations (2x1,250 MW), Khavda to South Olpad; the company's first VSC project, booked in the March 2026 quarter",
+    "customer": "AESL Projects Limited (Adani group)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F007",
+    "quote": "establishment of 2500 MW, ± 500 kV High Voltage Direct"
+   },
+   {
+    "date": "2025-12-17",
+    "what": "Letter of Award for refurbishment of the 2x500 MW Chandrapur back-to-back HVDC link, covering upgrade of thyristor valves and controls and protection",
+    "customer": "Power Grid Corporation of India Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "Letter of Award is received from PGCIL for refurbishment of"
+   },
+   {
+    "date": null,
+    "what": "400 kV generator transformers and 420 kV GIS package for a 1,500 MW pumped storage hydro project in Maharashtra (September 2026 quarter)",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Supply of 400 kV Generator Transformers and 420 kV GIS package"
+   },
+   {
+    "date": null,
+    "what": "800 kV and 420 kV GIS packages for a transmission project in Andhra Pradesh (September 2026 quarter)",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Supply of 800 kV and 420 kV GIS packages for a transmission"
+   },
+   {
+    "date": null,
+    "what": "Instrument transformers (CTs and CVTs) for US utility demand, ordered through a group entity (June 2026 quarter)",
+    "customer": "GE Vernova entity in North America",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We secured CTs and CVTs from GE Vernova entity in North America."
+   },
+   {
+    "date": null,
+    "what": "400 kV GIS export orders (June 2026 quarter)",
+    "customer": "GE Vernova entities in Spain and Morocco",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We also secured 400 kV GIS order from GE Vernova entities in Spain and Morocco."
+   },
+   {
+    "date": null,
+    "what": "155 MVA 245 kV transformers for a semiconductor customer (June 2026 quarter)",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "155 MVA 245 kV transformers for a semiconductor customer."
+   }
+  ],
+  "order_book": {
+   "value_cr": 21443,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "Order backlog stands at INR214.4 billion as of September '26, versus INR214.6 billion as of March '26."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Trench Group (being acquired by the parent, GE Vernova, not by the listed Indian company)",
+    "what": "The parent announced the acquisition in late October 2026 and analysts say it is evaluating making Trench products in India. Whether any of this sits in the listed company is undecided.",
+    "opens": "Management says group ownership of a bushing and coil supplier would give better control over the supply chain when bidding for HVDC and STATCOM projects.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "The acquisition has been announced only 2 days back. The whole acquisition process is expected to end in the later part of FY27. So, it's too early to comment on that."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "GE Vernova group company (UK Grid Solutions) — buy-side related-party approval",
+    "what": "A related-party approval taken in January 2026, put at about INR 3,000 crore on the call, under which the company placed orders on a group company for the key products it needs to execute its HVDC project.",
+    "opens": "Access to the group's HVDC components and technology needed to deliver the Khavda–South Olpad project.",
+    "value_cr": 3000,
+    "doc": "T1",
+    "quote": "The approval that we had taken in January, that was largely on the buy side, meaning we had placed order on our Group company for largely including the products that we need for execution of HVDC project."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Mitsubishi Electric",
+    "what": "The company sources IGBT semiconductors for its VSC HVDC valves from Mitsubishi (or other suppliers) and designs and assembles the complete valve itself. Management calls this its standard sourcing model.",
+    "opens": "Supply of the core semiconductors for VSC-based HVDC valves.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "So, buying IGBTs from Mitsubishi has no role in defining what gross margin the project will operate."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Prolec (the parent, GE Vernova, taking full ownership; not the listed Indian company)",
+    "what": "Prolec is the group's North American transformer business. Asked whether Indian factories would benefit from large US transformer orders won there, management said yes, without sizing it.",
+    "opens": "Possible overflow of US transformer demand to the Vadodara plant through related-party orders.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "Yes, it will benefit Subhadip."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "India is building long-distance transmission for renewable power, with a steady pipeline of HVDC and TBCB (competitively bid) projects",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "We have a very strong pipeline of HVDC going forward. We expect minimum 2 to 3 projects to come next year."
+   },
+   {
+    "condition": "Global shortage of transmission equipment as grids are expanded and replaced, pulling export demand to Indian factories",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "But today, if you look at energy transition, which is happening globally and there's a big shortfall in the availability of the equipment globally."
+   },
+   {
+    "condition": "Four Chinese players have been approved to supply again in India, which could raise competition in gas-insulated switchgear",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "So the impact of the Chinese and the GIS will come to know once the negotiation process will start."
+   },
+   {
+    "condition": "Elevated and volatile commodity prices, which trimmed gross margin in the June 2026 quarter on contracts without price escalation clauses",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Number two, there is some impact of elevated commodity prices impacting lower savings in execution compared to the initial plan."
+   },
+   {
+    "condition": "Stretched supply chains and long lead times for imported components such as 765 kV bushings",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So yes, supply chain today is one of the things which can have a very severe impact on the operations."
+   }
+  ],
+  "summary": "The genuinely new thing here is HVDC at scale: the company's first VSC project (Khavda–South Olpad for Adani, booked in the March 2026 quarter) and a 6,000 MW Barmer II–South Kalamb award from Power Grid in November 2026 that is not yet in the backlog. The backlog was INR 214.4 billion (about ₹21,443 crore) at September 2026, more than three times FY2025-26 revenue of about ₹6,210 crore. HVDC contributes almost no revenue today; management says significant execution starts from FY28 and meaningful growth from FY29, and that revenue can grow more than 30% a year on average for three years. The company discloses neither the value nor the margin of either HVDC order, so the sizing here rests on management's illustration that one such order can add INR 3,000–5,000 crore of revenue in a year. To support this it is spending about INR 10 billion on capacity, including a new HVDC valve facility at Pallavaram (inaugurated December 2026) and a new Vallam plant for disconnectors. On earnings, management guides to a mid-20s EBITDA margin for FY2026-27 (26.2% in the first half) and expects operating leverage, but says nothing about the HVDC margin and notes slight pricing pressure. Still unproven are execution of two very large projects at once, the US data-centre transformer order of about $151 million that keeps slipping, and large related-party exports generally: INR 31 billion of approvals lapsed in 2026 when the customer put its project on hold.",
+  "nothing_new_because": null
+ }
+}

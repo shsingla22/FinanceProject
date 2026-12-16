@@ -1,0 +1,970 @@
+{
+ "symbol": "PFC",
+ "stamp": "5c394c1473a5599fe5203a23d258478a",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:46:55",
+ "usage": {
+  "input": 70080,
+  "output": 7820,
+  "seconds": 72
+ },
+ "cost_usd": 0.87344,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 115586.0,
+   "sales_prev_ttm_cr": 113492.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 29044.0,
+   "sales_growth_latest_quarter": 0.005330564209068855,
+   "opm_pct": 33.0,
+   "industry": "Financial Institution",
+   "broad_industry": "Finance",
+   "market_value_rank": 98
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106631586",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106438941",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106436359",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "General Updates — Incorporation of wholly owned Subsidiary of PFC Consulting Limited (a wholly owned subsidiary of Power Finance Corporation Limited) RAIGAD POWER TRANSMISSION LIMITED.",
+    "doc_id": "106447508",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — appointment of Chief Risk Officer.",
+    "doc_id": "106448858",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "General Updates — Incorporation of wholly owned Subsidiary of PFC Consulting Limited (a wholly owned subsidiary of Power Finance Corporation Limited) NERGS III SIANG BASIN TRANSMISSION LIMITED.",
+    "doc_id": "106451899",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106459426",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — Incorporation of wholly owned Subsidiary of PFC Consulting Limited (a wholly owned subsidiary of Power Finance Corporation Limited) LATUR REZ TRANSMISSION LIMITED.",
+    "doc_id": "106466001",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — Transfer of KPS III HVDC Transmission Limited (wholly owned subsidiary of PFC Consulting Limited) (a wholly owned subsidiary of Power Finance Corporation Limited).",
+    "doc_id": "106467243",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Disclosure of material issue — Power Finance Corporation Limited has informed regarding Disclosure of PUBLIC ISSUE BY OF SECURED, RATED, LISTED, REDEEMABLE, NON-CONVERTIBLE DEBENTURES OF FACE VALUE OF Rs. 1,000 EACH FOR AN AMOUNT AGGREGATING UP TO 500 CRORES",
+    "doc_id": "106493977",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Change in Management — Intimation regarding change in Senior Management.",
+    "doc_id": "106501361",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106514674",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "News Verification — The Exchange has sought clarification from Power Finance Corporation Limited with respect to recent news item captioned Govt considering merger of state-run entities PFC and REC. The response from the Company is awaited.",
+    "doc_id": "106517133",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "News Verification — The Exchange has sought clarification from Power Finance Corporation Limited with respect to recent news item captioned Govt considering merger of state-run entities PFC and REC. The response from the Company is attached.",
+    "doc_id": "106517818",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — Transfer of SR And ER Power Transmission Limited & Morena I SEZ Transmission Limited (wholly owned subsidiaries of PFC Consulting Limited) (wholly owned subsidiary of Power Finance Corporation Limited).",
+    "doc_id": "106519663",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting- Intimation pursuant to SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106521308",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — Outcome of Board Meeting - Intimation pursuant to SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106523715",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — Outcome of Board Meeting - Intimation pursuant to SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106523953",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — Outcome of Board Meeting - Intimation pursuant to SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106524263",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — Intimation of brief update regarding PFC REC restructuring",
+    "doc_id": "106532179",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — Transfer of Saswad Transmission Limited (wholly owned subsidiary of PFC Consulting Limited) (wholly owned subsidiary of Power Finance Corporation Limited).",
+    "doc_id": "106546604",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Updates — ''Strike off and Dissolution of Sakhigopal Integrated Power Company Limited (SIPCL) wholly owned subsidiary of Power Finance Corporation Limited.",
+    "doc_id": "106555696",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — Transfer of NES Dharashiv Transmission Limited (wholly owned subsidiary of PFC Consulting Limited) (a wholly owned subsidiary of Power Finance Corporation Limited).",
+    "doc_id": "106555931",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "General Updates — Transfer of NES Pune East New Transmission Limited (wholly owned subsidiary of PFC Consulting Limited) (a wholly owned subsidiary of Power Finance Corporation Limited).",
+    "doc_id": "106556769",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — Strike off and Dissolution of Ghogarpalli Integrated Power Company Limited (GIPCL) wholly owned subsidiary of Power Finance Corporation Limited.",
+    "doc_id": "106558944",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 17, 2026.",
+    "doc_id": "106559237",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Updates — 'Opening of Trading Window '.",
+    "doc_id": "106559438",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — Transfer of Wagdari Transmission Limited (wholly owned subsidiary of PFC Consulting Limited) (a wholly owned subsidiary of Power Finance Corporation Limited).",
+    "doc_id": "106572115",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — Transfer of South Kalamb Power Transmission Limited (wholly owned subsidiary of PFC Consulting Limited) (wholly owned subsidiary of Power Finance Corporation Limited).",
+    "doc_id": "106574580",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — Intimation regarding change in Board of Directors of the Company",
+    "doc_id": "106577068",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — Intimation regarding change in Board of Directors of the Company",
+    "doc_id": "106578078",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "General Updates — Update",
+    "doc_id": "106581859",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "General Updates — Incorporation of four wholly owned Subsidiaries of PFC Consulting Limited (a wholly owned subsidiary of Power Finance Corporation Limited)- (i) BABAI TRANSMISSION LIMITED (ii) BIKANER TRANSMISSION LIMITED (iii) HUMNABAD POWER TRANSMISSION LIMITED (iv) HEBBANI POWER TRANSMISSION LIMITED",
+    "doc_id": "106589606",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — Intimation for cessation of Independent Directors on completion of tenure",
+    "doc_id": "106592674",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — Assumption of Charge by Shri Rajesh Kumar Agarwal (DIN: 09699001) as Director (Finance) on the Board of Power Finance Corporation Limited",
+    "doc_id": "106598390",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — Appointment of Shri Rajesh Kumar Agarwal as Director (Finance) on the Board and CFO of Power Finance Corporation Limited",
+    "doc_id": "106605813",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — Intimation regarding change in Board of Directors of the Company",
+    "doc_id": "106606242",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — Incorporation of five wholly owned Subsidiaries of PFC Consulting Limited (a wholly owned subsidiary of Power Finance Corporation Limited)- (i) JAM KHAMBHALIYA REZ TRANSMISSION LIMITED (ii) LAKADIA A POWER TRANSMISSION LIMITED (iii) LAKADIA C POWER TRANSMISSION LIMITED (iv) ANANTHPURAM TRANSMISSION LIMITED (v) KRISHNAGIRI REZ TRANSMISSION LIMITED",
+    "doc_id": "106606284",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — Incorporation of a wholly owned Subsidiary of PFC Consulting Limited (a wholly owned subsidiary of Power Finance Corporation Limited)- FATEHGARH II TRANSMISSION LIMITED",
+    "doc_id": "106612713",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — Incorporation of a wholly owned Subsidiary of PFC Consulting Limited (a wholly owned subsidiary of Power Finance Corporation Limited)- PUNE WEST POWER TRANSMISSION LIMITED",
+    "doc_id": "106614284",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — Incorporation of two wholly owned Subsidiaries of PFC Consulting Limited (a wholly owned subsidiary of Power Finance Corporation Limited)- (1)WESTERN GHATS PSP TRANSMISSION LIMITED (2) HINGOLI WEST POWER TRANSMISSION LIMITED",
+    "doc_id": "106614693",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting- Intimation pursuant to SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106620247",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — 'Intimation of Board Meeting Pursuant to Regulation 29 of SEBI LODR'.",
+    "doc_id": "106621104",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 16, 2026 - Intimation pursuant to SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106626450",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — Transcript of analyst/investor meet held on May 13, 2026",
+    "doc_id": "106631586",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — Transfer of NERGS III Siang Basin Transmission Limited (wholly owned subsidiary of PFC Consulting Limited) (wholly owned subsidiary of Power Finance Corporation Limited).",
+    "doc_id": "106643081",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Transfer of Kurnool IV REZ Power Transmission Limited (wholly owned subsidiary of PFC Consulting Limited) (wholly owned subsidiary of Power Finance Corporation Limited)",
+    "doc_id": "106647111",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Transfer of TUMKUR II RE Transmission Limited (wholly owned subsidiary of PFC Consulting Limited) (wholly owned subsidiary of Power Finance Corporation Limited)",
+    "doc_id": "106647379",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — 'Annual Secretarial Compliance Report for the year ended 31st March, 2026'.",
+    "doc_id": "106647400",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106650768",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — Strike off and Dissolution of PFC Projects Limited (PPL) wholly owned subsidiary of Power Finance Corporation Limited.",
+    "doc_id": "106652478",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — Strike off and Dissolution of Three wholly owned subsidiaries of Power Finance Corporation Limited",
+    "doc_id": "106652482",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106652493",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "General Updates — Presidential Approval for the proposed merger of REC Limited into PFC",
+    "doc_id": "106660163",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "General Updates — Strike off and Dissolution of Bihar Infrapower Limited, a wholly owned subsidiary ofPower Finance Corporation Limited",
+    "doc_id": "106669902",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "General Updates — Appointment of a part-time Non-Official Director on the Board of Power Finance Corporation Limited",
+    "doc_id": "106669979",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — Intimation pursuant to SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106670995",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — Update",
+    "doc_id": "106672647",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-06-28",
+    "title": "Amalgamation/Merger — Outcome of Board Meeting held on June 28, 2026",
+    "doc_id": "106678772",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Transfer of Kakinada I Transmission Limited (wholly owned subsidiary of PFC Consulting Limited) (wholly owned subsidiary of Power Finance Corporation Limited)",
+    "doc_id": "106681376",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — Intimation pursuant to SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106693674",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "General Updates — Incorporation of wholly owned Subsidiary of PFC Consulting Limited (a wholly owned Subsidiary of Power Finance Corporation Limited)- SATARA POWER TRANSMISSION LIMITED",
+    "doc_id": "106695497",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting",
+    "doc_id": "106708295",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — Incorporation of wholly owned Subsidiary of PFC Consulting Limited (a wholly owned subsidiary of Power Finance Corporation Limited)- (i) KUSHTAGI TRANSMISSION LIMITED",
+    "doc_id": "106711664",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — Incorporation of wholly owned Subsidiary of PFC Consulting Limited (a wholly owned subsidiary of Power Finance Corporation Limited)- BENCHIGERE TRANSMISSION LIMITED",
+    "doc_id": "106713821",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — Transfer of Ananthpuram Transmission Limited and Krishnagiri REZ Transmission Limited (wholly owned subsidiaries of PFC Consulting Limited) (wholly owned subsidiary of Power Finance Corporation Limited).",
+    "doc_id": "106722344",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting",
+    "doc_id": "106731984",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106733223",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106733439",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — Newspaper Publication in respect of Notice of 40th Annual General Meeting & e-voting information",
+    "doc_id": "106738812",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Newspaper Publication-Financial Results",
+    "doc_id": "106743830",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "General Updates — Transfer of Fatehgarh II Transmission Limited (wholly owned subsidiary of PFC Consulting Limited) (wholly owned subsidiary of Power Finance Corporation Limited).",
+    "doc_id": "106761350",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Proceedings of 40th AGM of Power Finance Corporation Limited",
+    "doc_id": "106763099",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Cessation — Cessation of Mr Pankaj Gupta as Non- Executive Independent Director of the company w.e.f. September 22, 2026.",
+    "doc_id": "106787229",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — Incorporation of wholly owned Subsidiary of PFC Consulting Limited (a wholly owned subsidiary of Power Finance Corporation Limited) - MALEGAON POWER TRANSMISSION LIMITED",
+    "doc_id": "106796538",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — Transfer of Latur REZ Transmission Limited and Raigad Power Transmission Limited (wholly owned subsidiaries of PFC Consulting Limited) (wholly owned subsidiary of Power Finance Corporation Limited).",
+    "doc_id": "106798271",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Change in Management — Intimation regarding Change in Senior Management",
+    "doc_id": "106804369",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — Transfer of Satara Power Transmission Limited (wholly owned subsidiary of PFC Consulting Limited) (wholly owned subsidiary of Power Finance Corporation Limited).",
+    "doc_id": "106809521",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — Transfer of Jam Khambhaliya REZ Transmission Limited, Lakadia C Power Transmission Limited and Lakadia A Power Transmission Limited (wholly owned subsidiaries of PFC Consulting Limited) (wholly owned subsidiary of Power Finance Corporation Limited).",
+    "doc_id": "106814687",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "General Updates — Incorporation of wholly owned Subsidiary of PFC Consulting Limited (a wholly owned Subsidiary of Power Finance Corporation Limited)- Kadapa II REZ Transmission Limited",
+    "doc_id": "106818731",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Amalgamation/Merger — Intimation of receipt of No Objection certificate from Reserve Bank of India ( RBI ) in relation to proposed scheme of merger of REC Limited ( Company or Transferor Company ) with and into Power Finance Corporation Limited ( Transferee Company ) and their respective shareholders and creditors under sections 230-232 and other applicable provisions of the Companies Act, 2013 ( Scheme )",
+    "doc_id": "106819322",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Amalgamation/Merger — Intimation of receipt of No Objection letters from BSE Limited and National Stock Exchange of India Limited in relation to proposed scheme of merger of REC Limited ( Transferor Company ) with and into Power Finance Corporation Limited ( Company or Transferee Company )",
+    "doc_id": "106822486",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "General Updates — Incorporation of wholly owned Subsidiary of PFC Consulting Limited (a wholly owned subsidiary of Power Finance Corporation Limited)- NORTHERN REGION POWER TRANSMISSION LIMITED",
+    "doc_id": "106824439",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — Incorporation of two wholly owned Subsidiaries of PFC Consulting Limited (a wholly owned Subsidiary of Power Finance Corporation Limited)- (i) SOLAPUR SEZ POWER TRANSMISSION LIMITED and (ii) KARUR REZ POWER TRANSMISSION LIMITED",
+    "doc_id": "106827037",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "General Updates — Incorporation of wholly owned Subsidiary of PFC Consulting Limited (a wholly owned Subsidiary of Power Finance Corporation Limited)- KHUSHKHERA TRANSMISSION LIMITED",
+    "doc_id": "106827499",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — Incorporation of wholly owned Subsidiary of PFC Consulting Limited (a wholly owned subsidiary of Power Finance Corporation Limited)- RUNDH GIDAWARA TRANSMISSION LIMITED",
+    "doc_id": "106834007",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting- Intimation pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106844017",
+    "opened": false
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Incorporation of wholly owned Subsidiary of PFC Consulting Limited (a wholly owned subsidiary of Power Finance Corporation Limited)- SIOT RAJOURI AKHNOOR TRANSMISSION LIMITED",
+    "doc_id": "106844559",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Name change of wholly owned Subsidiary of PFC Consulting Limited (a wholly owned subsidiary of Power Finance Corporation Limited)- WAHIPORA AND SALLAR TRANSMISSION LIMITED",
+    "doc_id": "106844768",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — Incorporation of wholly owned Subsidiary of PFC Consulting Limited (a wholly ownedSubsidiary of Power Finance Corporation Limited)- Anuppur Transmission Limited",
+    "doc_id": "106847419",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Newspaper Publication-Financial Results",
+    "doc_id": "106850166",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — Incorporation of wholly owned Subsidiary of PFC Consulting Limited (a wholly owned Subsidiary of Power Finance Corporation Limited)- Mahasamund Power Transmission Limited",
+    "doc_id": "106858713",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Power Finance Corporation is a government-owned non-bank lender to India's power sector, and it also owns 52.63% of REC Limited, a similar lender whose results are consolidated. At 31 March 2026 the consolidated loan book was about ₹11.64 lakh crore and PFC's own loan book about ₹5.8 lakh crore. Management says about 50% of PFC's lending is to generation, of which 16% is renewable and the rest conventional, with distribution companies the next largest part. A subsidiary, PFC Consulting, runs bidding for transmission projects, but its contribution is described as negligible.",
+  "new": [
+   {
+    "name": "Merger of REC Limited into PFC",
+    "kind": "acquisition",
+    "what": "The government announced a restructuring of PFC and REC in the Union Budget on 1 February 2026, and both boards chose a merger of REC into PFC. Since then the President of India has approved the proposal, the boards approved the merger scheme on 28 June 2026, the RBI gave its no-objection on 15 October 2026 and both stock exchanges on 19 October 2026. Shareholder, creditor and other statutory approvals are still pending. REC is already a 52.63% subsidiary doing the same business, so this changes ownership and structure rather than adding a new business.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Announced in the Union Budget on 1 February 2026; in-principle board approval on 6 February 2026; scheme approved by the board on 28 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We are targeting for the merged entity to come into existence by 1st of April 2027.",
+     "market": null
+    },
+    "numbers_note": "The documents give group figures for FY2026 (consolidated loan book about ₹11,64,000 crore, consolidated profit after tax ₹33,625 crore) but do not give REC's revenue separately or the share swap ratio.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "REC is already consolidated as a 52.63% subsidiary, so the ₹115,586 crore of reported sales already includes it and the merger adds no new sales. What changes is that the profit now belonging to REC's minority shareholders would accrue to an enlarged PFC share base.",
+    "earnings_effect": "No figure is given for the earnings effect. Management expects better scale, capital efficiency and faster decisions, and says it will rationalise staff by redeploying them rather than cutting. It also says the merged entity's bank borrowing exposure limit falls from 25% to 20%, and that dividends will be declared on the merged entity's profit under the 30% payout policy, subject to RBI rules.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are targeting for the merged entity to come into existence by 1st of April 2027."
+     },
+     {
+      "doc": "F052",
+      "quote": "conveyed the approval of the Hon'ble President of India in respect of the aforesaid proposal."
+     },
+     {
+      "doc": "F079",
+      "quote": "Company has received no objection certificate from RBI on October 15, 2026, subject to the"
+     }
+    ],
+    "watch": "The swap ratio is not in these documents, and management concedes a plain swap takes the government's stake below 50% while the method for keeping government-company status is still undecided."
+   },
+   {
+    "name": "Lending to battery and pumped-storage projects",
+    "kind": "product",
+    "what": "PFC has begun sanctioning loans for energy storage, both battery and pumped storage, as renewable tenders shift towards firm power. Management says nearly 40% of renewable capacity tendered in FY2026 included storage, and claims an early-mover advantage. This extends its renewable lending into a technology it did not previously fund.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Not dated; management said in May 2026 that it has 'already started sanctioning energy storage solutions'",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 16000,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "In Financial Year ‘26, nearly 40% of the tendered renewable capacity included storage component while another 30% related to hybrid project."
+    },
+    "numbers_note": "The ₹16,000 crore is cumulative loan sanctions, not revenue or disbursed loans; the documents do not say how much has been disbursed.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Sanctions of ₹16,000 crore are about 1.4% of the ₹11.64 lakh crore consolidated loan book (about 2.8% of PFC's own ₹5.8 lakh crore book) even if fully disbursed. Interest income would be a similar small share of sales unless sanctions grow much further.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Cumulatively, we have sanctioned around INR 16,000 crores towards battery and pump storage projects."
+     },
+     {
+      "doc": "T1",
+      "quote": "This gives us an early mover advantage in financing new and emerging technologies."
+     }
+    ],
+    "watch": "Sanctions take years to become disbursed loans, and management says banks readily refinance renewable assets once they are commissioned."
+   },
+   {
+    "name": "Lending to infrastructure outside power",
+    "kind": "business_line",
+    "what": "PFC's mandate allows it to lend to infrastructure beyond the power sector, and management expects this to add incrementally to loan growth. It describes the effort as deliberate small steps and gives no size for it.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated; described in May 2026 as already being funded",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no loan amount, sanction figure or target for infrastructure lending. Management says only that it will contribute incrementally and that it is not going in a big way.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Additionally, lending in the infrastructure sector will also contribute incrementally to our loan asset growth."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are not going in a big way and in a rush to fund for the infrastructure projects."
+     }
+    ],
+    "watch": "There is no disclosed size or credit record for this lending, so its contribution cannot be measured from the documents."
+   },
+   {
+    "name": "GIFT City subsidiary",
+    "kind": "geography",
+    "what": "PFC has a subsidiary in GIFT City, India's international financial centre, which management expects to grow over time and to staff as part of post-merger redeployment. No business volume or plan is given.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no loan book, revenue or target for the GIFT City subsidiary.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have a GIFT City subsidiary. Over a period of time, that GIFT is going to pick up."
+     }
+    ],
+    "watch": "Management offers only an expectation that it will pick up, with no figures or timeline."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-28",
+    "kind": "acquisition",
+    "with": "REC Limited (existing 52.63% subsidiary)",
+    "what": "PFC's board approved a scheme of merger by absorption of REC into PFC; the RBI and both stock exchanges have since given no-objection, with shareholder, creditor and other approvals pending.",
+    "opens": "A single combined power-sector lender with a loan book of about ₹11.64 lakh crore; it adds no new line of business because REC is already consolidated.",
+    "value_cr": null,
+    "doc": "F080",
+    "quote": "Company has received No Objection letters from BSE Limited and National Stock Exchange of India"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A lower interest-rate cycle (repo rate cut by 125 basis points since February 2025) led banks to refinance commissioned power assets, causing heavy prepayments; PFC's loan book grew 7% in FY2026 against guidance of 10-11%.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "the prepayments were disproportionate to that which was factored in, particularly in the commissioned segment, as banks aggressively refinanced these assets."
+   },
+   {
+    "condition": "Competition forced PFC to lend at lower rates in FY2026, which management says will show in FY2027 yields; spread guidance is now 2.40% to 2.50% against 2.46% in FY2026.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "we consciously priced our lending at competitive rates to support business growth."
+   },
+   {
+    "condition": "Sharp rupee depreciation raised the cost of PFC's foreign borrowings, which are about 20% of total borrowings and 97% hedged within defined ranges.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "all these have led to sharp depreciation in Rupee as against USD and EUR during the financial year, which resulted in higher translation losses."
+   },
+   {
+    "condition": "Record additions of non-fossil capacity and a shift in tenders to hybrid and storage-backed renewable power are creating new financing demand.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "During FY26 alone, India added around 55 GW of non-fossil fuel capacity, and this is the highest increase in any year."
+   },
+   {
+    "condition": "Distribution companies' finances are improving, with rating upgrades that let PFC reverse about ₹1,000 crore of provisions in FY2026.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "for the first time at an all-India level, DISCOMs have reported positive profit after tax of approximately INR 2700 crore."
+   }
+  ],
+  "summary": "The one large new development at PFC is the merger of its 52.63% subsidiary REC into itself, targeted for 1 April 2027 and now cleared by the President, the RBI and the stock exchanges. Because REC is already consolidated, the merger adds nothing to the ₹115,586 crore of reported sales; the effect is on ownership, scale and share count, and no swap ratio or earnings figure is given. Among lending lines, energy storage is the only new one with a number: ₹16,000 crore of cumulative sanctions, about 1.4% of the consolidated loan book. Non-power infrastructure lending and the GIFT City subsidiary are described as small and carry no figures. Conditions are working against growth for now: bank refinancing held FY2026 loan growth to 7%, lending was repriced lower, and sales in the latest quarter rose only 0.5%. Management targets about 10% loan growth in FY2027 and says ₹800 crore of FY2026 provision reversals from resolved bad loans will not recur. Still unproven are how the government keeps majority status after the merger, how fast the roughly ₹2.5 to 3 lakh crore of sanctioned-but-undisbursed loans (a figure management itself called approximate) converts, and whether prepayments ease. The second transcript (T2) is only a cover letter, so everything here rests on the May 2026 call and the filings.",
+  "nothing_new_because": null
+ }
+}

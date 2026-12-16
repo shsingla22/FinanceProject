@@ -1,0 +1,692 @@
+{
+ "symbol": "BCG",
+ "stamp": "1480f5de67c32964a7e5fdcaa50df6f8",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:44:40",
+ "usage": {
+  "input": 38866,
+  "output": 8761,
+  "seconds": 79
+ },
+ "cost_usd": 0.661368,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7518.0,
+   "sales_prev_ttm_cr": 5760.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1937.0,
+   "sales_growth_latest_quarter": 0.17822384428223836,
+   "opm_pct": 24.0,
+   "industry": "IT Enabled Services",
+   "broad_industry": "IT - Services",
+   "market_value_rank": 1193
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-06-19",
+    "title": "Investor presentation",
+    "doc_id": "106667670",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Board meeting held on November 14, 2025.",
+    "doc_id": "106445537",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Updates — 'Shareholders Conference Call'.",
+    "doc_id": "106447842",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Outcome of Board Meeting — Brightcom Group Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106449460",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Updates — 'Strategic partnership with Dailymotion Advertising'.",
+    "doc_id": "106450498",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Outcome of Board Meeting — Brightcom Group Limited has submitted to the Exchange, the financial results for the quarter ended September 30, 2025.",
+    "doc_id": "106450582",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Outcome of Board Meeting — the outcome of Board meeting held on November 24, 2025.",
+    "doc_id": "106453377",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Updates — 'Strategic Collaboration of HUMAN INC and our wholly owned Subsidiary Online media Solutions (OMS)'.",
+    "doc_id": "106454566",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-07",
+    "title": "Updates — ''.Investor Presentation\"",
+    "doc_id": "106462800",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — 'Withdrawal of special resolution from Notice of AGM dated 07 Dec 2025'.",
+    "doc_id": "106467973",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Updates — 'Status Updates and Business Operational progress '.",
+    "doc_id": "106471959",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Updates — 'Clarification on the proposed shifting of Equity shares to Z/MT group'.",
+    "doc_id": "106474711",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Updates — 'Intimation of completion of Compliance under Reg 76'.",
+    "doc_id": "106479261",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Updates — 'Intimation of acceptance of compliance under Reg 76'.",
+    "doc_id": "106481737",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Updates — '26th AGM Scrutinizer report'.",
+    "doc_id": "106481740",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'Proceedings Of AGM Held On December 28, 2025 And Voting Results'.",
+    "doc_id": "106484363",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'Monthly update'.",
+    "doc_id": "106484795",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — 'Explanatory Presentation on Business Model and Operations'.",
+    "doc_id": "106487408",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — 'Regarding OMS featured inJounce Media\" Industry Report'.",
+    "doc_id": "106490805",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-11",
+    "title": "Updates — 'Explanatory Presentation'.",
+    "doc_id": "106494054",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Updates — 'Update on Appointment of Chief Financial Officer'.",
+    "doc_id": "106501050",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Board meeting held on January 30, 2026.",
+    "doc_id": "106513952",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Updates — 'MONTHLY UPDATES'.",
+    "doc_id": "106514994",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — 'Updates '.",
+    "doc_id": "106516590",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Digital Advertising Channels -_Programatic'.",
+    "doc_id": "106524547",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Board meeting held on January 30, 2026.",
+    "doc_id": "106524557",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Updates'.",
+    "doc_id": "106524562",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — 'Clarification '.",
+    "doc_id": "106532789",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106537790",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Updates — 'Shareholders Conference Call Intimation'.",
+    "doc_id": "106538429",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Outcome of Board Meeting — Brightcom Group Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106560644",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — General Update on Governance, Compliance and Operational Matters",
+    "doc_id": "106564769",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — 'Monthly Update'.",
+    "doc_id": "106581022",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — 'OMS Operational updates'.",
+    "doc_id": "106599174",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Updates — 'Monthly Updates'.",
+    "doc_id": "106621744",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Updates — 'Update '.",
+    "doc_id": "106631268",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Updates — 'Clarification update'.",
+    "doc_id": "106653222",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-07",
+    "title": "Outcome of Board Meeting — Brightcom Group Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106657051",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Updates — 'Intimation of Shareholder Confrence Call'.",
+    "doc_id": "106657337",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Updates — 'BCG subsidiary OneMagi acquires '.",
+    "doc_id": "106743431",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Brightcom Group Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106745305",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — 'Investor Presentation'.",
+    "doc_id": "106758011",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'intimation of Conference call'.",
+    "doc_id": "106758289",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'Update '. for investors Call",
+    "doc_id": "106768020",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Updates — 'Clarification on Conference call timings'.",
+    "doc_id": "106769515",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 04, 2026.",
+    "doc_id": "106770371",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — 'Update '.",
+    "doc_id": "106772197",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Intimation of AGM Extension Approved by ROC'.",
+    "doc_id": "106805566",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Outcome of Board Meeting — Outcome of AGM held on October 03, 2026.",
+    "doc_id": "106806435",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-04",
+    "title": "Updates — 'Scrutinizer Report of e Voting of 27th AGM '.",
+    "doc_id": "106806443",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Appointment — Appointment of Nagendra N Naidu as Company Secretary & Compliance Officer of the company w.e.f. October 14, 2026.",
+    "doc_id": "106817778",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Brightcom Group Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106860972",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106861723",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-12-06",
+    "title": "Updates — 'Investors Presentation '.",
+    "doc_id": "106879795",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — 'Update on Fortune India Ranking on BCG'.",
+    "doc_id": "106884031",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Brightcom Group is a digital advertising technology company. Through its wholly owned subsidiary Online Media Solutions (OMS) it runs a publisher-side platform that sells programmatic, video, connected-TV, mobile, in-app and gaming advertising to publishers, advertisers and agencies across North America, Europe, Asia Pacific, Latin America and the Middle East. In FY2025-26 it reported revenue of ₹6,928.06 crore (up 34.6%) and profit after tax of ₹962.33 crore. It has reorganised into four divisions (AdTech & Digital Marketing, Software Services, Defence, NextGen), but the documents give no split of sales between them; AdTech is described as the earnings engine.",
+  "new": [
+   {
+    "name": "Brightcom Defence and the MaestroOS platform",
+    "kind": "business_line",
+    "what": "A defence-technology division, a business the company was not in before. So far it has incorporated Brightcom Defence Private Limited, hired a technical team, and shown the interfaces of MaestroOS (an AI threat-analysis and decision-support platform fed by drone data) to select partners. The June 2026 presentation says the company and its partners are engaged in about six defence and security initiatives in the Middle East, Latin America and Europe, all worded as participation, assessment, discussion or evaluation. No order, contract or revenue is reported.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Formally launched in FY2025-26; the company timeline places the launch in 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "The Q2 FY26 presentation (F008) puts the global defence AI market at about US$10 billion in 2023 and about US$25–30 billion by 2030, and India's 2025 defence budget at about US$75 billion or more."
+    },
+    "numbers_note": "Market figures are left in US dollars as stated (at ₹85 per US$, about ₹85,000 crore in 2023 and ₹2.1–2.6 lakh crore by 2030). They are a general market size, not a company target. The documents give no revenue, order or investment figure for the division.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no revenue, order book, contract value, capacity or target for defence. There is nothing to set against the ₹7,518 crore of sales in the last four quarters.",
+    "earnings_effect": "Not stated. The company calls it long-duration strategic optionality and has added finance, operations and product staff, so it is a cost today with no stated revenue.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "FY2025-26 marked the formal launch of Brightcom Defence."
+     },
+     {
+      "doc": "P1",
+      "quote": "MaestroOS was introduced for defence partners."
+     },
+     {
+      "doc": "P1",
+      "quote": "Incorporation of Brightcom Defence Private Limited"
+     }
+    ],
+    "watch": "Every defence initiative is described as a discussion or evaluation with no signed contract or value, the company has no stated defence track record, and one named partner, Project DYNAMO, lists the company's own Chief Strategy Officer as a director."
+   },
+   {
+    "name": "Upgraded OMS monetisation stack (100% Fill Technology, server-side migration)",
+    "kind": "technology",
+    "what": "OMS has rebuilt its advertising platform: a move to server-side architecture, expanded Prebid, OpenRTB demand, Amazon TAM integration and a '100% Fill' technology meant to raise publishers' fill rates and revenue. The company cites the Azerion deployment (about 11 publisher domains to over 100 in six months) and a Jounce Media mention of supply-access growth as proof. Management credits next-generation monetisation technology and programmatic scale for the 34.6% revenue rise in FY2025-26.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Rolled out during FY2025-26; the Azerion deployment was disclosed in April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Global advertising market of US$676.8 billion in 2024, projected to reach US$995.0 billion by 2033 (P1)."
+    },
+    "numbers_note": "No revenue is attributed to the technology itself. The 34.6% growth (₹5,146.67 crore to ₹6,928.06 crore) is for the whole company; one slide in P1 misprints FY26 revenue as ₹6,288.06 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an upgrade of the core platform that already produces essentially all sales, so it cannot be sized as a separate stream. The only figures are company-wide: sales of the last four quarters at ₹7,518 crore against ₹5,760 crore before, with the latest quarter up 17.8%.",
+    "earnings_effect": "The April 2026 filing says running its own infrastructure rather than third-party cloud improves operating margins, but gives no figure. Company-wide profit after tax rose 35.5% in FY2025-26, in line with revenue.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Rolled out next-generation 100% Fill Technology to improve publisher monetization."
+     },
+     {
+      "doc": "P1",
+      "quote": "Azerion initiative scaled publisher assets from ~11 domains to 100+ within six months."
+     },
+     {
+      "doc": "F033",
+      "quote": "OMS has successfully executed a large-scale programmatic infrastructure deployment in"
+     }
+    ],
+    "watch": "The link between the technology and the revenue growth is management's assertion with no product-level numbers, and growth has slowed from 34.6% for FY2025-26 to 17.8% in the latest quarter."
+   },
+   {
+    "name": "Dailymotion Advertising video partnership",
+    "kind": "partnership",
+    "what": "OMS has partnered with Dailymotion Advertising, combining Dailymotion's video audience with OMS's monetisation technology. It went live in October 2025 and the company reported strong early traction, without figures. It extends the existing video advertising business rather than opening a new one.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Live since October 2025; disclosed on 20 November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or target is given for the partnership.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "Both companies look forward to a better holiday quarter due to the roll out of this partnership."
+     },
+     {
+      "doc": "P1",
+      "quote": "Partnership with Dailymotion Advertising and HUMAN Security."
+     }
+    ],
+    "watch": "The traction is described only in words, with no figure to show the partnership matters against ₹7,518 crore of sales."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-04-24",
+    "what": "Programmatic infrastructure deployment that scaled Azerion's publisher network from about 11 domains to over 100 in six months. No contract value is stated.",
+    "customer": "Azerion",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F033",
+    "quote": "OMS has successfully executed a large-scale programmatic infrastructure deployment in"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-20",
+    "kind": "partnership",
+    "with": "Dailymotion Advertising",
+    "what": "OMS's monetisation technology paired with Dailymotion's video audience; live since October 2025.",
+    "opens": "More premium, brand-safe video advertising inventory for the existing AdTech business.",
+    "value_cr": null,
+    "doc": "F004",
+    "quote": "Both companies look forward to a better holiday quarter due to the roll out of this partnership."
+   },
+   {
+    "date": "2025-11-26",
+    "kind": "technology_tie_up",
+    "with": "HUMAN Security, Inc.",
+    "what": "OMS integrates HUMAN's fraud-prevention and traffic-verification tools into its advertising operations.",
+    "opens": "Fraud protection and brand safety for the existing platform; no new market.",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "Online Media Solutions (OMS), a wholly owned subsidiary of Brightcom Group Limited, has entered into a strategic collaboration with"
+   },
+   {
+    "date": "2026-04-24",
+    "kind": "partnership",
+    "with": "Azerion",
+    "what": "OMS deployed its programmatic infrastructure for Azerion's publisher network.",
+    "opens": "A larger publisher supply base, cited by the company as proof its platform can scale.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Azerion initiative scaled publisher assets from ~11 domains to 100+ within six months."
+   },
+   {
+    "date": "2026-08-14",
+    "kind": "acquisition",
+    "with": "The Perspective (bought by OnoMagic, a partially owned subsidiary held through OMS)",
+    "what": "OnoMagic bought the remaining stake in The Perspective, a digital publishing platform, taking its ownership to 100%. No price is stated.",
+    "opens": "Full ownership of a digital media property; an extension of existing publishing activity.",
+    "value_cr": null,
+    "doc": "F039",
+    "quote": "has acquired the remaining ownership interest in The Perspective"
+   },
+   {
+    "date": "2026-06-19",
+    "kind": "partnership",
+    "with": "CQT Weapon Systems (USA)",
+    "what": "Listed as a Brightcom Defence strategic partnership for joint development of AI-enabled defence technologies and tactical systems. No terms or value are given.",
+    "opens": "A first named partner in defence, a segment new to the company.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "– Joint development of AIenabled defence"
+   },
+   {
+    "date": "2026-06-19",
+    "kind": "partnership",
+    "with": "Project DYNAMO (USA)",
+    "what": "Listed as a Brightcom Defence partnership to deploy command, coordination and resilience technologies for humanitarian and disaster-response missions. The same presentation names the company's Chief Strategy Officer as a director at Project Dynamo.",
+    "opens": "A possible first use for the defence platform, with no stated value.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Project DYNAMO (USA) – Deployment of"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Advertising budgets are moving to connected TV and streaming, formats the company says it focuses on.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "CTV / OTT remains a major area of budget migration."
+   },
+   {
+    "condition": "AI-driven programmatic advertising is gaining traction, per trend sources the company cites.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "2026 adtech trend sources highlight traction in AI-driven"
+   },
+   {
+    "condition": "Privacy-first targeting, digital out-of-home and programmatic audio are expanding; the company does not say how much of this it captures.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Privacy-first targeting, DOOH, and programmatic audio are"
+   }
+  ],
+  "summary": "The one genuinely new business is Brightcom Defence, launched in FY2025-26 with a subsidiary, a team and the MaestroOS platform shown to select partners. It has no stated revenue, order or contract; its roughly six initiatives are all discussions or evaluations, so its size against ₹7,518 crore of sales cannot be judged. A fourth division, NextGen (AI and advanced computing), is so far only a stated intention. The rest is an upgrade of the core advertising platform: new monetisation technology, the Azerion deployment, the Dailymotion and HUMAN Security tie-ups and the small Perspective acquisition, none with a rupee figure. Management credits the platform work for the 34.6% revenue and 35.5% profit growth in FY2025-26; sales of the last four quarters are about 30% above the four before, but the latest quarter grew 17.8%. The effect of anything new on earnings is not quantified. No call transcript was among the documents, so this rests on presentations and filings. Unresolved regulatory matters also remain: a February 2025 regulator order under appeal in the Telangana High Court, appeals at the Securities Appellate Tribunal over preferential allotments, and two preferential allotments cancelled in January 2026.",
+  "nothing_new_because": null
+ }
+}

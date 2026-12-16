@@ -1,0 +1,849 @@
+{
+ "symbol": "AXISBANK",
+ "stamp": "4272db40b54bc2ffc43a636d7af6503b",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:23:04",
+ "usage": {
+  "input": 64795,
+  "output": 8683,
+  "seconds": 78
+ },
+ "cost_usd": 0.86568,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 141509.0,
+   "sales_prev_ttm_cr": 129272.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 38087.0,
+   "sales_growth_latest_quarter": 0.17879913339523368,
+   "opm_pct": 7.0,
+   "industry": "Private Sector Bank",
+   "broad_industry": "Banks",
+   "market_value_rank": 17
+  },
+  "left_out": [
+   "the end of P2 (it runs to 100,740 characters)",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106829203",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106710529",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106606566",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106516722",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-30",
+    "title": "Investor presentation",
+    "doc_id": "106874652",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-17",
+    "title": "Investor presentation",
+    "doc_id": "106821029",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Issue of Securities — Axis Bank Limited proposes to raise fund by issuing Fully paid, Senior, Rated, Listed, Unsecured, Taxable, Redeemable, Long Term Non-Convertible Debenture (Series 9) on private placement basis.",
+    "doc_id": "106451881",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106455090",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106471123",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Updates — 'Update to the Global Medium Term Notes Programme of the Bank'.",
+    "doc_id": "106479033",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106487991",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-26",
+    "title": "Outcome of Board Meeting — Axis Bank Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106507517",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-26",
+    "title": "Press Release — a press release dated January 26, 2026, titled \"Press Release for quarter ended December 31, 2025\".",
+    "doc_id": "106507521",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 27, 2026.",
+    "doc_id": "106508166",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106508173",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106508184",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106513642",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106519603",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106520509",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-22",
+    "title": "Updates — 'General Update'.",
+    "doc_id": "106542020",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Updates — 'Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106551652",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106560066",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106579803",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Updates — 'Non Applicability Of The Provisions Of Fund Raising By Issuance Of Debt Securities By Large Corporates'.",
+    "doc_id": "106586548",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106593124",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Updates — 'Results Q4'.",
+    "doc_id": "106600295",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Press Release — a press release dated April 25, 2026, titled \"Press Release Q4FY26\".",
+    "doc_id": "106600308",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Outcome of Board Meeting — Axis Bank Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106600311",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 25, 2026.",
+    "doc_id": "106600313",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106600445",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 25, 2026.",
+    "doc_id": "106600467",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 25, 2026.",
+    "doc_id": "106600469",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106600472",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Updates — 'INTIMATION OF ANNUAL GENERAL MEETING AND RECORD DATE FOR PAYMENT OF FINAL DIVIDEND'.",
+    "doc_id": "106600474",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106600502",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — RBI approval on the re-appointment of Subrat Mohanty as the Whole-Time Director (designated as Executive Director) of the Bank",
+    "doc_id": "106604598",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Updates — 'General Update'.",
+    "doc_id": "106651001",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106671572",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — General Updates (BRSR)",
+    "doc_id": "106674263",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106679497",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106679503",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106682044",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106682282",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106686863",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106689252",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — RBI Approval on the re-appointment of N. S. Vishwanathan as a Non Executive (Part time) Chairman",
+    "doc_id": "106689701",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106697208",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106697899",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106697950",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Outcome of Board Meeting — Axis Bank Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106702409",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Press Release — a press release dated July 18, 2026, titled \"Results Q1 FY27\".",
+    "doc_id": "106702414",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Appointment — Appointment of Mr Rajeev Mantri as Chief Financial Officer of the company w.e.f. September 28, 2026.",
+    "doc_id": "106702596",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Cessation — Cessation of Mrs Mini Ipe as Non- Executive Nominee Director of the company w.e.f. July 29, 2026.",
+    "doc_id": "106714870",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106724753",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106738454",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106738912",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106738916",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Appointment — Appointment of Mr K. S. Giridhar as Non- Executive Nominee Director of the company w.e.f. August 14, 2026.",
+    "doc_id": "106744510",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106747475",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106753048",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106753064",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106754892",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106756105",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106764542",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Appointment — Appointment of Mr Arvind Subramanian as Non- Executive Independent Director of the company w.e.f. September 23, 2026.",
+    "doc_id": "106788701",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106798548",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106807178",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106807265",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Appointment — Appointment of Mr Ananth Narayan G. as Independent Director of the company w.e.f. October 19, 2026.",
+    "doc_id": "106819598",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Outcome of Board Meeting — Axis Bank Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106821005",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Press Release — a press release dated October 17, 2026, titled \"Press Release Q2FY27\".",
+    "doc_id": "106821022",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Appointment — Appointment of Mr Rahul Shukla as Other of the company w.e.f. October 19, 2026.",
+    "doc_id": "106821077",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106836213",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Cessation — Cessation of Mr Girish Paranjpe as Non- Executive Independent Director of the company w.e.f. close of business hours November 01, 2026.",
+    "doc_id": "106838832",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106845236",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Axis Bank describes itself as the third-largest private bank in India, with about 55 million customers, 6,414 domestic branches and a balance sheet of ₹20,46,240 crore at 30 September 2026. It takes deposits (₹14,52,066 crore, 36% of it current and savings accounts) and lends ₹13,73,727 crore: 54% retail, 34% corporate and 12% SME. Retail fees were 70% of fee income in the latest quarter and corporate and commercial banking fees 30%. It also owns subsidiaries in consumer and business lending (Axis Finance), asset management, securities broking and investment banking, which together earned ₹1,210 crore in the half-year to September 2026.",
+  "new": [
+   {
+    "name": "FCNR (B) deposits raised under the RBI special swap window",
+    "kind": "product",
+    "what": "The Reserve Bank of India opened a special swap facility for foreign-currency non-resident (FCNR (B)) deposits during the year, and Axis Bank raised ₹1,018 billion (US$10.62 billion) through it by 30 September 2026. Of this, ₹438 billion is backed by loans from the bank's own international branches to the depositors and ₹449 billion by standby letters of credit. It matters because it is about 7% of all deposits and explains a good part of the quarter's headline growth, while pulling the reported net interest margin down.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "The RBI facility was introduced 'earlier during the year'; the balances are stated as on 30 September 2026 (Q2FY27).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The figures are balances, not revenue: ₹1,018 bn is ₹1,01,800 crore of deposits, about 7% of total deposits of ₹14,52,066 crore (my arithmetic). Loans for self-leveraged FCNR deposits are ₹43,759 crore, 6% of the retail book. Excluding these loan-backed deposits, deposits grew 17% YOY (21% reported), advances 19% (23% reported) and retail advances 9.5% (16.4% reported). The documents give no interest income earned on this money.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents size this only as balances (₹1,01,800 crore of deposits and ₹43,759 crore of matching loans), not as interest income. They give no tenor, renewal expectation or target, so a share of the ₹141,509 crore of sales cannot be derived.",
+    "earnings_effect": "It lowers the margin: reported NIM was 3.36% against 3.47% excluding the FCNR (B) impact, and the presentation's NIM bridge shows an 0.11% drag from FCNR deposits. The documents do not state its effect on profit.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Raised FCNR (B) deposits of ₹1,018 bn, incl. ₹438 bn backed by advances from Bank’s international branches and ₹449 bn backed by standby letters of credit"
+     },
+     {
+      "doc": "P2",
+      "quote": "Net Interest Margin (NIM) at 3.36%; and excl. of FCNR (B) impact NIM at 3.47%"
+     }
+    ],
+    "watch": "This is a one-time, regulator-created inflow that inflates reported growth; the documents do not say how long the deposits stay or what happens to growth and margin when they mature."
+   },
+   {
+    "name": "Apple Pay on Axis Bank credit cards",
+    "kind": "product",
+    "what": "In the September 2026 quarter Axis Bank became the first Indian bank to offer Apple Pay to its credit card customers, on both Mastercard and Visa. The bank presents it as a way to speed up card acquisition, activation and share of spending among premium customers. It sits on an existing card business of over 16.3 million cards in force and ₹72,853 crore of quarterly card spends.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q2FY27 (quarter ended 30 September 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue, user or spend figure is given for Apple Pay itself. Credit card advances are ₹45,422 crore (6% of retail loans) and were down 3% YOY.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no Apple Pay volumes, fees or targets. It is a payment feature on an existing card book that is itself only 6% of retail loans, so nothing lets it be sized against ₹141,509 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Acquired ~1.09 mn cards in Q2FY27, having a market share of ~13.1%6 of Cards in force; first and only Bank in India to launch Apple Pay"
+     }
+    ],
+    "watch": "No adoption numbers are disclosed, the card loan book shrank 3% YOY, and nothing in the documents says the first-mover position is exclusive or lasting."
+   },
+   {
+    "name": "AXIOM enterprise AI platform",
+    "kind": "technology",
+    "what": "AXIOM is the bank's AI operating model, built as reusable platforms rather than one-off use cases. Four are shown as live: document reading (VisionXtract), Voice AI, Knowledge AI and RM Copilot. The Q2FY27 presentation reports about 34 million AI-assisted document readings, more than 2.5 million AI-bot-led sales calls and about 60% of collections call volume handled by AI bots, plus an ISO 42001 certification. It is aimed at cost and productivity, not at a new revenue line.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Not dated in the documents; progress is reported for Q2FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The only figures given are usage counts, not rupees. Technology expenses are stated at about 10% of total operating expenses in Q2FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "AXIOM is an internal efficiency platform with no revenue attached to it in the documents, so it cannot be sized as a share of sales.",
+    "earnings_effect": "Not stated for AXIOM specifically. The bank reports cost to assets of 2.14%, down 24 bps YOY, but does not attribute any part of that to AI.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Our AI operating model is driven by a platform approach with reusable capabilities"
+     },
+     {
+      "doc": "P2",
+      "quote": "ISO 42001 First Certified BFSI Globally"
+     }
+    ],
+    "watch": "No cost saving or revenue gain is quantified, so the benefit to earnings is unproven."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-13",
+    "kind": "partnership",
+    "with": "Kedaara Pearl Holding and Kedaara Capital Fund IV AIF",
+    "what": "Axis Finance, the bank's lending subsidiary, issued new equity shares to the Kedaara investors by preferential issue; the bank's holding fell from 100% to 94.92%. Separately, in March 2026 the bank approved infusing ₹1,500 crore of its own money into Axis Finance through a rights issue.",
+    "opens": "Brings an outside private-equity shareholder and fresh capital into Axis Finance; the documents do not state the amount the investors paid.",
+    "value_cr": null,
+    "doc": "F041",
+    "quote": "Consequent to the aforesaid allotment, AFL has ceased to be a wholly-owned subsidiary of the Bank."
+   },
+   {
+    "date": "2026-06-01",
+    "kind": "acquisition",
+    "with": "Axis Max Life Insurance Company Limited",
+    "what": "The bank invested up to ₹380.6 crore more in Axis Max Life's equity shares, lifting the combined holding of the bank and its two subsidiaries from 19.02% to 19.99%.",
+    "opens": "A slightly larger stake in the life insurer the bank already part-owns; no new business.",
+    "value_cr": 380.6,
+    "doc": "F031",
+    "quote": "from 19.02% to 19.99%."
+   },
+   {
+    "date": "2026-10-17",
+    "kind": "partnership",
+    "with": "Apple (Apple Pay)",
+    "what": "Axis Bank credit cards on Mastercard and Visa can be used through Apple Pay, a first for an Indian bank.",
+    "opens": "A new way for premium card customers to pay; no volumes disclosed.",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Acquired ~1.09 mn cards in Q2FY27, having a market share of ~13.1%6 of Cards in force; first and only Bank in India to launch Apple Pay"
+   },
+   {
+    "date": "2026-10-17",
+    "kind": "partnership",
+    "with": "Scapia and MakeMyTrip",
+    "what": "Expanded travel-focused offerings with the two partners during Q2FY27.",
+    "opens": "More travel-linked products for customers; no figures given.",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "The Bank continued to focus on smart partnerships, expanding its travel-focused offerings with Scapia and MakeMyTrip."
+   },
+   {
+    "date": "2026-10-17",
+    "kind": "technology_tie_up",
+    "with": "Hitachi Payment Services",
+    "what": "Launched Express Banking: Digital Banking Point 2.0 and an AI Soundbox in partnership with Hitachi Payment Services.",
+    "opens": "New self-service banking points and a merchant payment device; no figures given.",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "its technology transformation agenda through the launch of Express Banking: Digital Banking Point 2.0 and AI Soundbox in partnership"
+   },
+   {
+    "date": "2026-10-17",
+    "kind": "technology_tie_up",
+    "with": "Cognizant",
+    "what": "Implemented the next phase of the bank's AMS 2.0 technology programme with Cognizant.",
+    "opens": "Aimed at efficiency and productivity in technology operations; no figures given.",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "with Hitachi Payment Services, while implementing the next phase of its AMS 2.0 programme with Cognizant to further drive efficiency"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The RBI opened a special swap window for FCNR (B) deposits, through which Axis raised ₹1,018 bn. It lifts reported deposit and loan growth but lowers the reported margin by about 11 bps.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P2",
+    "quote": "FCNR (B) Deposits under RBI Special Window"
+   },
+   {
+    "condition": "Deposits are shifting from low-cost current and savings accounts to term deposits: CASA fell from 40% to 36% of deposits in a year while term deposits grew 27%.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "The share of CASA deposits in total deposits stood at 36%."
+   },
+   {
+    "condition": "The net interest margin has compressed: the presentation's trend shows 3.73% in Q2FY26 against 3.36% in Q2FY27.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Margin (NIM) for Q2FY27 stood at 3.36%."
+   },
+   {
+    "condition": "Credit quality is improving, with fewer loans turning bad and lower provisioning; this drove the 38% rise in profit.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P2",
+    "quote": "Net credit cost9 at 0.45%, down 28 bps YOY and 18 bps QOQ"
+   },
+   {
+    "condition": "Funding costs have eased compared with a year ago.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P2",
+    "quote": "Cost of funds decreased by 8 bps YOY"
+   }
+  ],
+  "summary": "Little at Axis Bank is genuinely new; it is a large, established bank and most of the year's change is more of the same lending and deposit-taking. The one large new item is ₹1,018 billion (₹1,01,800 crore, about 7% of deposits) of FCNR (B) deposits raised under a special RBI swap window. That inflow raised reported deposit growth from 17% to 21% and advances growth from 19% to 23%, but cut the reported margin from 3.47% to 3.36%; the documents do not say how long the money stays. Apple Pay on credit cards (a first in India) and the AXIOM AI platform are new but come with no revenue or cost-saving figures, so their share of the ₹141,509 crore of sales cannot be sized. The 38% rise in quarterly profit to ₹7,003 crore came from lower credit costs and 12% growth in net interest income, not from anything new. Outside investors (Kedaara) now hold about 5% of Axis Finance, and the bank raised its Axis Max Life stake to 19.99%. The four earnings-call filings here are only cover letters linking to transcripts on the bank's website, so management's spoken commentary and guidance could not be read.",
+  "nothing_new_because": null
+ }
+}

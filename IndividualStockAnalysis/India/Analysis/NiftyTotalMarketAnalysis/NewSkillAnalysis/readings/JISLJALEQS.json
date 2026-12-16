@@ -1,0 +1,584 @@
+{
+ "symbol": "JISLJALEQS",
+ "stamp": "e383614536fd1fe47beab5825e0bbb39",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:51:48",
+ "usage": {
+  "input": 68420,
+  "output": 12675,
+  "seconds": 114
+ },
+ "cost_usd": 1.05436,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6507.0,
+   "sales_prev_ttm_cr": 6088.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1577.0,
+   "sales_growth_latest_quarter": 0.10125698324022347,
+   "opm_pct": 13.0,
+   "industry": "Plastic Products - Industrial",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 1168
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106847505",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106736505",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106627302",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106523778",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Jain Irrigation Systems Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106519300",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"Press Release Q3/9M FY26\".",
+    "doc_id": "106519316",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — Investor Communication Q3/9M FY26",
+    "doc_id": "106519319",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Resignation — Resignation of Mr Aroop Sircar as Nominee Director of the company w.e.f. April 25, 2026.",
+    "doc_id": "106600267",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106600281",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Jain Irrigation Systems Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106624244",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — a press release dated May 15, 2026, titled \"Press Release Q4/FY26\".",
+    "doc_id": "106624263",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Investor Communication Q4/FY26",
+    "doc_id": "106624268",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Press Release — a press release dated Jun 02, 2026, titled \" Jain Irrigation Systems Ltd. Commissions Industrial-Scale High-Tech Biochar Facility Among the World s Largest Single-Unit Biochar Reactors \".",
+    "doc_id": "106653966",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 14, 2026.",
+    "doc_id": "106696868",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — Notice for Annual Book Closure 2026 & 39th AGM under Regulation 42 of the SEBI (LODR) Regulations, 2015",
+    "doc_id": "106696908",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Jain Irrigation Systems Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106734230",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"Press Release Q1 FY27\".",
+    "doc_id": "106734245",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — Investor Communication on Q1 FY27 Results",
+    "doc_id": "106734250",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Press Release — a press release dated September 17, 2026, titled \"JAIN IRRIGATION SECURES &#8377;117.96 CRORE EMPANELMENT FROM MSEDCL FOR 5,000 SOLAR PUMPS\".",
+    "doc_id": "106783037",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of Letter of Empanelment from Maharashtra State Electricity Distribution Company Limited",
+    "doc_id": "106783039",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — Update regarding the debt repayment obligations falling due up to September 30, 2026",
+    "doc_id": "106793705",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — the First Meeting of Independent Directors of the Company for the Financial Year 2026-27",
+    "doc_id": "106804345",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Supercritical and Jain Irrigation sign deal for up to 19,000 tonnes of biochar credits\".",
+    "doc_id": "106831378",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Agreement with Supercritical for up to 19,000 Tonnes of Biochar Carbon Removal Credits",
+    "doc_id": "106838047",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Jain Irrigation Systems Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844310",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press Release - Q2/H1 FY27 Results\".",
+    "doc_id": "106844427",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Investor Presentation- Q2/H1 FY27 Results",
+    "doc_id": "106844433",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Jain Irrigation sells drip (micro) irrigation systems, tissue-culture plants and solar farm pumps (its Hi-Tech segment), PVC and polyethylene pipes in India and plastic sheets overseas (Plastics), and processed fruit, vegetables and spices plus contract-made beverages through a food subsidiary (Agro Processing). Its customers are mainly Indian farmers reached through dealers, with 80-85% of the India business in the west and south, and global food companies on the food side. In the September 2026 quarter consolidated revenue was about ₹1,577 crore, of which Agro Processing was about ₹560 crore; margins were about 18.8% in Hi-Tech, about 12% in food and about 9% in Plastics. The company is deliberately winding its government project (EPC) business down to zero and is repaying about ₹690 crore of zero-coupon debentures in FY27.",
+  "new": [
+   {
+    "name": "Beverage contract manufacturing (bottling) in the food subsidiary",
+    "kind": "business_line",
+    "what": "The food subsidiary, Jain Farm Fresh, has set up large bottling lines that fill beverages for other brands on a contract-manufacturing basis; these are not its own brands. Two lines (one juice, one carbonated drinks) started in February-March 2026. Work on phase two has started, and management earlier described it as three more lines. It is the first new revenue line already visible in the numbers.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Commercial production began in February-March 2026 (Q4 FY26).",
+    "numbers": {
+     "revenue_cr": 60,
+     "revenue_period": "Q1 FY27 (April-June 2026)",
+     "share_of_sales_pct": 4.0,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 140,
+     "target": "Phase two needs about ₹100 crore from the company between the March and June 2027 quarters; no revenue target is given.",
+     "market": null
+    },
+    "numbers_note": "Share of sales is ₹60 crore against Q1 FY27 consolidated total income of ₹1,508 crore; that quarter is the summer peak, so it may overstate a full-year run-rate. Revenue before end-March 2026 was about ₹27-28 crore. Capex of ₹140 crore is the amount already invested in phase one; phase two adds about ₹100 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Two lines produced about ₹60 crore in one peak quarter, which would be about ₹240 crore a year, or 3.7% of the ₹6,507 crore trailing sales, if held all year. Phase two would take two lines to five, which could lift this above 5%, but the documents give no revenue target.",
+    "earnings_effect": "Management said it expects the business to be profitable from day one, with no working capital needed and possible government incentives; no margin figure is given. A term loan of about ₹110 crore was taken for it.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The beverage, your question was that we did approximately Rs. 60 crores into the food business in April to June quarter into that business."
+     },
+     {
+      "doc": "T3",
+      "quote": "So I'm happy to report that in the quarter, the 2 beverage lines started, one for juice and one for CSD."
+     },
+     {
+      "doc": "T1",
+      "quote": "In terms of the phase two of the beverage business, work has already started, and we would have to invest on our side approximately, I think, INR 100 crore or between, let us say, March and June quarter."
+     }
+    ],
+    "watch": "The customer is unnamed, the revenue is seasonal and depends on one contract partner, and phase two adds about ₹100 crore of capex in a year when cash is being directed to debt repayment."
+   },
+   {
+    "name": "Tomato processing joint venture with a Japanese company",
+    "kind": "partnership",
+    "what": "The company has signed a 51%-49% joint venture with a Japanese company to process tomatoes, by buying and expanding an existing unit. The asset purchase was still being finalised at the November 2026 call and was hoped to close in December 2026. A later phase is meant to add value-added products.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "JV described as recently signed on the February 2026 call; revenue expected from January 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 35,
+     "target": "About ₹30-40 crore to be invested in the March 2027 quarter, subject to the asset acquisition closing.",
+     "market": null
+    },
+    "numbers_note": "Capex shown is the midpoint of the stated ₹30-40 crore range. Management declined to confirm or deny that the partner is Kagome, saying only that it works with Kagome and that Kagome has bought tomato puree from it before.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity, revenue or target for the venture; the only figure is the ₹30-40 crore investment, which is small against ₹6,507 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "The tomato processing JV, we have recently signed. It would be a 51%-49% JV with a Japanese company."
+     },
+     {
+      "doc": "T1",
+      "quote": "Once that happens in December, I think the March quarter would look at about INR 30 crore-INR 40 crore would be required for that project."
+     }
+    ],
+    "watch": "The acquisition of the existing unit had not closed as of November 2026, and no revenue has been earned."
+   },
+   {
+    "name": "Biochar plant and carbon-removal credits",
+    "kind": "business_line",
+    "what": "The company commissioned a roughly 20,000 tonne-a-year biochar plant in Jalgaon in June 2026 that turns farm and fruit-processing waste into biochar. The biochar is to be used in its own tissue-culture business and sold to farmers as a soil conditioner. It also earns carbon-removal credits, and in October 2026 the company signed with the marketplace Supercritical for credits covering up to 19,000 tonnes for 2026 and 2027.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Plant commissioned June 2026; credit agreement October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Major growth capex expected in the next fiscal year (FY28); impact on numbers from the next fiscal.",
+     "market": null
+    },
+    "numbers_note": "No rupee value is given for the plant, the biochar or the credits. The 19,000-tonne figure is a ceiling ('up to').",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state tonnage (about 20,000 tonnes a year of biochar, up to 19,000 tonnes of credits) but no price or revenue, so it cannot be sized against ₹6,507 crore of sales. Management said in February 2026 that it would not materially affect FY27 revenue.",
+    "earnings_effect": "Not stated. Management calls it a value-added, 'wealth from waste' business with carbon-credit income on top; the current year is proof of concept.",
+    "evidence": [
+     {
+      "doc": "F020",
+      "quote": "Jain Irrigation Systems Limited has entered into an agreement with Supercritical Tech Ltd., a carbon removal marketplace, for biochar carbon removal credits covering up to 19,000 tonnes from the Company's operations for 2026 and 2027."
+     },
+     {
+      "doc": "T1",
+      "quote": "In case of biochar, I think, I would anticipate major growth CAPEX coming into next fiscal, not in the current fiscal."
+     }
+    ],
+    "watch": "Credit verification (Puro.earth) and rating were still underway, carbon credits had yet to come through, and no revenue or price has been disclosed."
+   },
+   {
+    "name": "Solar farm water pumps (restarted)",
+    "kind": "product",
+    "what": "The company restarted its solar agricultural pump business after a gap of two to three years, and it helped Hi-Tech growth in FY26. In September 2026 it won an empanelment from Maharashtra's electricity distributor for 5,000 solar pumps. Management sees continuing demand but has also turned some solar business away because payment was too slow.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Restarted in FY26 after not doing the business for two to three years.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 300,
+     "order_book_cr": null,
+     "order_value_cr": 117.96,
+     "capex_cr": null,
+     "target": "Significant growth from solar pumps was expected from September 2026 onwards; no figure given.",
+     "market": null
+    },
+    "numbers_note": "The 300% growth is for FY26 as stated by management; the base is not given. The ₹117.96 crore order value includes GST. Solar billing was almost nil in Q1 FY27.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "One 60-day empanelment of ₹117.96 crore (including GST) equals about 1.8% of the ₹6,507 crore trailing sales. Repeat orders of that size would put it in the 2-5% band, but the documents give no solar revenue figure.",
+    "earnings_effect": "Not stated for margin. The cash cycle is the issue: management recovered solar dues before taking new orders and passed up some solar business in H1 FY27 because cash was slow.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So, last year, we had, we grew solar business by 300%, solar pump business."
+     },
+     {
+      "doc": "F016",
+      "quote": "The Letter of Empanelment covers the supply and installation of 5,000 Off-Grid DC Solar Photovoltaic Water Pumping Systems (SPWPS) across Maharashtra, valued at ₹117.96 crore, inclusive of GST."
+     },
+     {
+      "doc": "T1",
+      "quote": "We see also a continuous demand for solar water pumps."
+     }
+    ],
+    "watch": "The business is lumpy, order to order, and depends on government schemes whose slow payments have already made the company turn work away."
+   },
+   {
+    "name": "Drip irrigation in north and east India",
+    "kind": "geography",
+    "what": "Drip sales are concentrated in Maharashtra (about ₹700 crore in FY26) and the south (about ₹400 crore). The company is now pushing into the north and east, where it has been largely absent, by adding dealers and capacity at its Alwar plant in Rajasthan. Management expects adoption there to follow the west and south over five to seven years.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described in February and May 2026 as markets where the company was traditionally not present.",
+    "numbers": {
+     "revenue_cr": 195,
+     "revenue_period": "FY26 (north ₹88 crore plus east ₹107 crore, drip sales)",
+     "share_of_sales_pct": 3.0,
+     "growth_pct": 44,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Brand visibility in the north to change over the next 12 to 18 months; no revenue target given.",
+     "market": null
+    },
+    "numbers_note": "Revenue is the sum of the two regional figures management gave (north ₹88 crore against ₹75 crore, east ₹107 crore against ₹60 crore); growth and share are computed from those, with share against ₹6,507 crore of trailing sales.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "North and east drip sales were about ₹195 crore in FY26, about 3% of ₹6,507 crore of sales, up from ₹135 crore. No target is stated, so the band assumes continued growth from that base.",
+    "earnings_effect": "Not stated separately; drip irrigation is the company's highest-margin business at about 18-19%.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "East last year, our sale was INR60 crores. This year is INR107 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "The rest of the North, we sold about INR88 crores."
+     }
+    ],
+    "watch": "Management itself says northern farmers have cheap water and free power and so place less value on saving water, which keeps demand small today."
+   },
+   {
+    "name": "Coffee tissue-culture plants for the Coffee Board",
+    "kind": "product",
+    "what": "After an MoU with the Coffee Board, the company has received orders for coffee tissue-culture plants and delivered its first drip systems to coffee growers. Banana remains the largest tissue-culture crop, followed by pomegranate. Results on coffee take two to three years to show before larger orders can follow.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First orders reported in August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "No figure is given; management says coffee is still very small within tissue culture, which is itself only one part of the Hi-Tech segment.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Yes. I think we have received orders from the Coffee Board for the coffee tissue culture plants."
+     },
+     {
+      "doc": "T1",
+      "quote": "As of now, coffee is positive. It is a good momentum, but it is still small in scale."
+     }
+    ],
+    "watch": "It will take two to three years of field results before larger orders can be expected."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-17",
+    "what": "Letter of Empanelment to supply and install 5,000 off-grid solar water pumps across Maharashtra within 60 days.",
+    "customer": "Maharashtra State Electricity Distribution Company Limited (MSEDCL)",
+    "value_cr": 117.96,
+    "new_segment": false,
+    "doc": "F016",
+    "quote": "The Letter of Empanelment covers the supply and installation of 5,000 Off-Grid DC Solar Photovoltaic Water Pumping Systems (SPWPS) across Maharashtra, valued at ₹117.96 crore, inclusive of GST."
+   },
+   {
+    "date": "2026-10-28",
+    "what": "Agreement to sell biochar carbon-removal credits covering up to 19,000 tonnes for 2026 and 2027; no rupee value stated.",
+    "customer": "Supercritical Tech Ltd.",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F020",
+    "quote": "Jain Irrigation Systems Limited has entered into an agreement with Supercritical Tech Ltd., a carbon removal marketplace, for biochar carbon removal credits covering up to 19,000 tonnes from the Company's operations for 2026 and 2027."
+   },
+   {
+    "date": null,
+    "what": "First orders for coffee tissue-culture plants; value not stated and described as small.",
+    "customer": "Coffee Board",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Yes. I think we have received orders from the Coffee Board for the coffee tissue culture plants."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "A Japanese company (not named; management would not confirm or deny that it is Kagome)",
+    "what": "A 51%-49% joint venture for tomato processing that will acquire and expand an existing unit.",
+    "opens": "Tomato as a dedicated processing crop, with value-added tomato products planned in a second phase.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "The tomato processing JV, we have recently signed. It would be a 51%-49% JV with a Japanese company."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "An unnamed beverage partner (management says it is working with Reliance Consumer but did not confirm the rumoured tie-up)",
+    "what": "Contract manufacturing of beverages on bottling lines owned by the food subsidiary, Jain Farm Fresh.",
+    "opens": "Beverage bottling (juice, carbonated drinks and potentially dairy), a business the company was not in.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "It is more of a collaborative approach with a contract manufacturing with our partner."
+   },
+   {
+    "date": "2026-10-28",
+    "kind": "partnership",
+    "with": "Supercritical Tech Ltd.",
+    "what": "Agreement for biochar carbon-removal credits covering up to 19,000 tonnes from the Jalgaon facility for 2026 and 2027.",
+    "opens": "A sales channel for carbon-removal credits from the new biochar plant.",
+    "value_cr": null,
+    "doc": "F019",
+    "quote": "Jain Irrigation Systems Limited has entered into an agreement with Supercritical, a carbon removal marketplace, for biochar carbon removal credits covering up to 19,000 tonnes from the Company's operations for the years 2026 and 2027."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Coffee Board",
+    "what": "MoU under which the company supplies drip irrigation systems and coffee tissue-culture plants to coffee growers.",
+    "opens": "Coffee as a new crop for its irrigation and tissue-culture products.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "The Coffee MoU we started -- we signed with the Coffee Board."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Polymer (PVC and polyethylene) prices jumped by more than 50% in March 2026 after the West Asian war and remain high and unpredictable. Farmers postponed purchases, about ₹200-250 crore of Q4 FY26 revenue was lost, and rural pipe demand remains subdued.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "And we are caught in the crosshairs of these higher polymer prices or unpredictable supply on one hand, and this climate change linked monsoon deficits on the other."
+   },
+   {
+    "condition": "A severely deficient 2026 monsoon (Super El Niño), worst in the west and south where 80-85% of the business sits. Kharif crops were hit, and water may be reserved for drinking. In August management had said the monsoon was not as bad as feared; by November it had turned to a clear negative.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The experts are saying that this is the worst monsoon in last 35 years or so."
+   },
+   {
+    "condition": "Indian farmers, especially the next generation, are moving to value-added crops, which makes drip irrigation essential, not optional; water scarcity adds to this.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Structurally, we see Indian agriculture moving towards value-added agriculture."
+   },
+   {
+    "condition": "India's trade agreements with the EU and the US are expected to cut duties on the company's dried onion exports to Europe (from about 10% to near zero) and on plastic sheets to the US, though the benefit is some quarters away.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "some of our exports, for example, dried onion, etc., would get now preferential access with almost no duties"
+   },
+   {
+    "condition": "Infrastructure projects are raising demand for large-diameter pipes from institutional customers, outside the company's core farm market.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "we think with the kind of negotiations we are doing also with the institutional customers for larger diameter pipes, we see a lot more kind of surplus demand coming through."
+   }
+  ],
+  "summary": "The one new business already visible in the numbers is beverage contract bottling in the food subsidiary. It started in February-March 2026 and earned about ₹60 crore in the June 2026 quarter, roughly 4% of that quarter's revenue; a phase two costing about ₹100 crore could take it to perhaps 5-10% of the ₹6,507 crore of trailing sales, though no target is stated. The other new items are earlier and unsized: a 51%-49% tomato-processing JV with a Japanese company whose asset purchase had not closed, and a biochar plant commissioned in June 2026 with a carbon-credit agreement for up to 19,000 tonnes but no disclosed revenue. Solar farm pumps have been restarted, with a ₹117.96 crore Maharashtra order, and drip sales are growing in the north and east from about ₹195 crore, but both are extensions of the existing business. On earnings, management expects bottling to be profitable from the start but gives no margin for any new line. The larger near-term drivers are the exit from government projects, repayment of about ₹690 crore of zero-coupon debt in FY27 and collection of old receivables; management puts the cash interest saving at only about ₹20 crore a year. Against this, the latest call is more cautious than earlier ones: after guiding in February for 18-20% growth in FY27 and in August for a strong second half, management now expects a flattish second half because of a severe drought and high polymer prices. Still unproven are the durability and margin of bottling revenue, the tomato JV closing, any revenue from biochar credits, and whether the March 2027 debt repayment is met from collections and land sales as planned.",
+  "nothing_new_because": null
+ }
+}

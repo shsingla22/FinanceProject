@@ -1,0 +1,44 @@
+--- CIM_22597_WebXMLFile_20261203_194317123_2.xml (the exchange's structured disclosure) ---
+NSESymbol: AZAD ; Name Of The Company: AZAD ENGINEERING LIMITED ; Scrip Code: 544061 ; MSEISymbol: NOTLISTED ; ISIN: INE02IJ01035 ; Whether Disclosure Filed For Listed Entity: true ; Relationship With The Listed Entity: Listed Entity (self) ; Whether Event Or Information Is An Outcome Of Board Meeting: true ; Date Of Board Meeting: 2026-12-03 ; Start Time Of Board Meeting: 18:27:00 ; End Time Of Board Meeting: 18:42:00 ; Number Of Persons Or Entities For Whom Change Is Being Reported: 2 ; Date Of Report: 2026-12-03 ; Type Of Change: Cessation ; Category Of Cessation: Resignation ; Category For Change: Director ; Designation Of Designated Person: Executive Director ; Position Of Director In Board Two: Not Applicable ; Position Of Director In Board Three: MD ; Salutation Of Designated Person: Mr. ; Name Of Designated Person: Murali Krishna Bhupatiraju ; Effective Date Of Reason Of Change: 2026-12-03 ; Type Of Change: Appointment ; Position Of Director In Board Three: WTD ; Name Of Designated Person: Ashok Gentyala ; Term Of Appointment In Months: 60 ; Brief Profile: Mr. Gentyala is a seasoned manufacturing professional who currently leads Engineering and Operations at Azad. He holds a Diploma in Mechanical Engineering from Government Polytechnic, Hyderabad. His professional journey includes significant roles in precision manufacturing, having served as a CNC Milling Operator and Programmer at Rohini Auto Electricals Private Limited. He further expanded his expertise at SEC Industries Private Limited, where he specialised in CNC Milling and Turning Programming. ; Disclosure Of Relationships Between Directors In Case Of Appointment Of Director: Mr. Ashok Gentyala is not related to any other director of the Company ; Salutation: Mr. ; Name Of The Person: Murali Krishna Bhupatiraju ; Designation Of Person: Executive Director ; Date On Which The Resignation Letter Was Received: 2026-12-03 ; Effective Date Of Resignation: 2026-12-03 ; Reason Of Resignation In Brief: Resignation of Mr. Muralikrishna Bhupatiraju (DIN: 10883843), as Managing Director, for pursing other interests.
+
+--- Letter_of_Resignation_1.pdf ---
+Il)ecember 3,2A26
+
+Nt1 noo^*5lt- B
+
+To
+
+llhe Board o{ Directors
+Azad Engineering Lirnited
+Plot No 901C,90/D,lDA Phase - I, Jeedimetla,
+Hyderabad-500055, Telangana, India.
+
+Dear Sirs/Ma'ams,
+Subject: Resignation from ihe Board of Directors of Azad Engineering Limited.
+
+I, Murali Krishna Bhupatiraju (DIN: 10ss3843), hereby tender my resignation as the
+Managing Director of Azad Engineering Limited ("Company") as well as from the
+Board and all its Committees of which I am a member of, with effect December 3,2026,
+
+for pursing other interests.
+
+I confirm that there are ncl other reasons for my resignation apart from the reason
+aforesaid.
+I take ihis opportunity to express my sincere thanks to the Board and the rnanagement
+
+for all the support extended to me during my tenure with the Company.
+I remain confident in the Company's future and the leadership, and I wish the Board,
+
+management, and our employees continued success.
+
+Thanking you,
+Yours sincerely,
+
+""@s'*f."d""''&s*,
+Murali Krishna Bhupatiraju
+(DIN:10883843)
+
+'It""
+\fo*',"-
+
+

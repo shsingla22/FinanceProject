@@ -1,0 +1,1084 @@
+{
+ "symbol": "ADANIENSOL",
+ "stamp": "51cc5765a55b2d7a3777868ba1cee8cd",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:36:40",
+ "usage": {
+  "input": 103465,
+  "output": 19169,
+  "seconds": 170
+ },
+ "cost_usd": 1.59448,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 33960.0,
+   "sales_prev_ttm_cr": 25620.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 10076.0,
+   "sales_growth_latest_quarter": 0.5275924802910854,
+   "opm_pct": 31.0,
+   "industry": "Power Distribution",
+   "broad_industry": "Power",
+   "market_value_rank": 57
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106835987",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106714298",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106605888",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106508555",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "News Verification — The Exchange has sought clarification from Adani Energy Solutions Limited with respect to recent news item captioned Adani plans India's biggest battery storage in Gujarat. The response from the Company is awaited.",
+    "doc_id": "106439336",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "News Verification — The Exchange has sought clarification from Adani Energy Solutions Limited with respect to recent news item captioned Adani plans India's biggest battery storage in Gujarat. The response from the Company is attached.",
+    "doc_id": "106443358",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "General Updates — Intimation for Receipt of Letter of Intent",
+    "doc_id": "106449173",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Appointment — Appointment of Mr. Anil Ahuja as Non- Executive Independent Director of the company w.e.f. November 29, 2025.",
+    "doc_id": "106457494",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — Update on ESG Rating",
+    "doc_id": "106464237",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — Execution of Share Purchase Agreement for Acquiring 100% Equity shares of KPS III HVDC Transmission Limited",
+    "doc_id": "106467047",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — Intimation for Incorporation of a step-down subsidiary, ATSOL Global IFSC Limited.",
+    "doc_id": "106473943",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — Provisional Operational Updates - Q3 FY26",
+    "doc_id": "106494639",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "General Updates — Details of Investor Calls",
+    "doc_id": "106496150",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "General Updates — Incorporation of A-One Energy Networks Limited, Wholly Owned Subsidiary of the Company",
+    "doc_id": "106499817",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "General Updates — Incorporation of NEXTGEN Energy Networks Limited, Wholly Owned Subsidiary of the Company",
+    "doc_id": "106499820",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on 22nd January, 2026 and submission of Unaudited Financial Results (Standalone and consolidated) for the quarter and nine months ended 31st December 2025.",
+    "doc_id": "106504802",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \"Submission of Media Release and Investors Presentation on Unaudited Financial Results (Standalone and Consolidated) for the quarter and nine months ended 31st December, 2025\".",
+    "doc_id": "106504810",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — Adani Energy Solutions Limited has submitted to the Exchange, about Unaudited financial results for the quarter and Nine months ended December 31, 2025.",
+    "doc_id": "106505198",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Change in Management — change in Senior Management Personnel of the Company",
+    "doc_id": "106505227",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "News Verification — The Exchange has sought clarification from Adani Energy Solutions Limited with respect to recent news item captioned US regulator seeking measures to serve Gautam, Sagar Adani legal summons, Bloomberg reports. The response from the Company is awaited.",
+    "doc_id": "106506155",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "News Verification — The Exchange has sought clarification from Adani Energy Solutions Limited with respect to recent news item captioned US regulator seeking measures to serve Gautam, Sagar Adani legal summons, Bloomberg reports. The response from the Company is attached.",
+    "doc_id": "106507062",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "General Updates — Newspaper Advertisement for dispatch of Postal Ballot Notice",
+    "doc_id": "106507185",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "News Verification — The Exchange has sought clarification from Adani Energy Solutions Limited with respect to recent news item captioned Adani Energy Solutions secures hybrid power mandate from Asahi India Glass. The response from the Company is awaited.",
+    "doc_id": "106507996",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "News Verification — The Exchange has sought clarification from Adani Energy Solutions Limited with respect to recent news item captioned Adani Energy Solutions secures hybrid power mandate from Asahi India Glass. The response from the Company is attached.",
+    "doc_id": "106509303",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Adani Companies Secure Landmark Japanese Credit Ratings JCR Ratings\".",
+    "doc_id": "106512442",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "News Verification — The Exchange has sought clarification from Adani Energy Solutions Limited with respect to recent news item captioned Three Adani group companies plan to raise $2 billion from Japanese markets. The response from the Company is awaited.",
+    "doc_id": "106515140",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "News Verification — The Exchange has sought clarification from Adani Energy Solutions Limited with respect to recent news item captioned Three Adani group companies plan to raise $2 billion from Japanese markets. The response from the Company is attached.",
+    "doc_id": "106515931",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Adani Energy Solutions delivers landmark 1 crore Smart Meters across discoms\".",
+    "doc_id": "106520995",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106556151",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — execution of Share Purchase Agreement for Acquiring of 100% Equity Shares of South Kalamb Power Transmission Limited",
+    "doc_id": "106575526",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Updates — 'Provisional Operation Updates - Q4 FY26'.",
+    "doc_id": "106587109",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Press Release — a press release dated April 14, 2026, titled \"Adani Energy Commissions 1,000 MW Power Link to Bring More Clean Energy into Mumbai\".",
+    "doc_id": "106589586",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "General Updates — General Updates - ESG Rating by CARE ESG Ratings Limited",
+    "doc_id": "106590199",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "General Updates — details of Investor Calls",
+    "doc_id": "106594090",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Outcome of Board Meeting — Adani Energy Solutions Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106598232",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Press Release — a press release dated April 23, 2026, titled \"Media Release on Audited Financial Results (Standalone and Consolidated) for the quarter and financial year ended March 31, 2026.\".",
+    "doc_id": "106598248",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — Investors Presentation on Audited Financial Results (Standalone and Consolidated) for the quarter and financial year ended March 31, 2026",
+    "doc_id": "106598395",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Change in Management — Change in Internal Auditor and Senior Management Personnel of the Company",
+    "doc_id": "106599963",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Newspaper Advertisement",
+    "doc_id": "106647806",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Change in Management — change in Chief Financial Officer of the Company",
+    "doc_id": "106649357",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-31",
+    "title": "General Updates — Business Responsibility and Sustainability Report (BRSR)",
+    "doc_id": "106650394",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — Incorporation of New Wholly Owned Subsidiaries",
+    "doc_id": "106651550",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — Signing the Securities Purchase and Subscription Agreement for Acquisition of 100% Equity Shares of Intellismart Infrastructure Private Limited",
+    "doc_id": "106658494",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Press Release — a press release dated Jun 09, 2026, titled \"Adani Energy Solutions to acquire IntelliSmart, one of India s largest smart meter players\".",
+    "doc_id": "106658515",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Update on ESG rating",
+    "doc_id": "106680811",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 01, 2026.",
+    "doc_id": "106683321",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Change in Management — change in Senior Management Personnel of the Company",
+    "doc_id": "106683342",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Adani Energy Solutions Limited has submitted to the Exchange, the Unaudited financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106704825",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — a press release dated July 21, 2026, titled \"Media Release on the Unaudited Financial Results of the Company for the Quarter ended June 30, 2026\".",
+    "doc_id": "106705478",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — Investors Presentation on Unaudited Financial Results (Standalone and Consolidated) for the quarter ended June 30, 2026",
+    "doc_id": "106705737",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"AESL wins Rs 8,500 crore Transmission project in Andhra Pradesh\".",
+    "doc_id": "106709621",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — Qualified Institution Placement of Equity Shares of face value Rs.10 each of the company.",
+    "doc_id": "106712202",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — Intimation regarding approval of closure of QIPs and Placement documents",
+    "doc_id": "106718149",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — Allotment of Equity Share to Eligible Qualified Institutional Investors",
+    "doc_id": "106718304",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Execution of Share Purchase Agreement for acquiring 100% Equity Shares of Vizag Power Transmission Limited",
+    "doc_id": "106744155",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Press Release — a press release dated August 26, 2026, titled \"AESL Wins Rs 4,700 crore transmission project in Maharashtra for evacuation of 4,500 MW of Renewable & Storage Power\".",
+    "doc_id": "106756726",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Press Release — a press release dated September 01, 2026, titled \"Adani Energy Solutions is World #1 ESG-Scored Utility\".",
+    "doc_id": "106764434",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — Letter of Award for supply of 2,500 MW Round-the-Clock (RTC) Power and Execution of Power Purchase Agreement",
+    "doc_id": "106775703",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106784784",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — Update",
+    "doc_id": "106788258",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106794505",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — Updates",
+    "doc_id": "106799346",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — Execution of Share Purchase Agreement for Acquiring 100% equity shares of Satara Power Transmission Limited",
+    "doc_id": "106809733",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — Adani Energy Solutions Limited has submitted to the Exchange, adoption of Unaudited financial results for the period ended September 30, 2026.",
+    "doc_id": "106824728",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"AESL delivers Record Q2 Performance, Sustains Strong Growth Momentum\".",
+    "doc_id": "106824806",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Change in Management — changes in Senior Management Personnel of the Company",
+    "doc_id": "106825414",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — Investors' Presentation On Unaudited Financial Results (Standalone And Consolidated) For The Quarter and half year Ended September 30, 2026",
+    "doc_id": "106825704",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — Intimation for acquisition of 100% Equity Shares of Intellismart Infrastructure Private Limited",
+    "doc_id": "106858045",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Press Release — a press release dated November 19, 2026, titled \"Adani Energy Solutions wins Bihar transmission project\".",
+    "doc_id": "106866091",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "General Updates — Adani Energy Solutions receives LOA for 2500 MW renewable round-the-clock power supply to WBSEDCL",
+    "doc_id": "106868103",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-11-22",
+    "title": "General Updates — acquiring 100% Equity Shares of Vikramshila Power Transmission Limited",
+    "doc_id": "106868377",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — Execution of Power Sale Agreements",
+    "doc_id": "106874082",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106875978",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — Power Purchase Agreements",
+    "doc_id": "106883940",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Adani Energy Solutions is a power utility with four businesses: transmission lines (nearly 28,000 circuit km, earning regulated or bid tariffs), electricity distribution in Mumbai and Mundra, smart metering for state distribution companies, and an Energy Solutions Platform that buys power on long-term contracts and sells it to utilities, commercial and industrial (C&I) customers and the market. The documents do not give a segment split of sales. In Q2 FY27 the Energy Solutions Platform delivered revenue of over ₹2,000 crore out of total income of ₹10,239 crore. Management puts the asset base at about ₹83,000 crore, with more than ₹1,00,000 crore of capex locked in for the next 4 to 5 years.",
+  "new": [
+   {
+    "name": "Energy Solutions Platform (power aggregation, C&I supply and trading)",
+    "kind": "business_line",
+    "what": "The company contracts renewable, battery and other power on long-term take-or-pay terms (about 4 GW of renewables and 3.5 GWh of batteries, mostly from Adani Green) and sells it to utilities, C&I customers and the short-term market. It also runs low-margin trading and power-management services. Management says the business was incubated through FY26 and became full scale from Q1 FY27. In Q2 FY27 it handled about 14,500 million units, of which about 3,500 million units were its own position sold in the market.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Incubated in FY26 (about 700 MW of load and 14 consumers at end-December 2025); management says it was fully scaled up and operationalised from Q1 FY27 (April-June 2026).",
+    "numbers": {
+     "revenue_cr": 3800,
+     "revenue_period": "H1 FY27 (April-September 2026)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we will reach to about total aggregate capacity on both sides about 7,000 megawatts to 8,000 megawatts of tie up over 3 to 4 years",
+     "market": "C&I space described as close to 50 gigawatt plus market by 2030, '31; the company's own targeted opportunity is stated as 7.5 gigawatt plus by 2031"
+    },
+    "numbers_note": "H1 FY27 sale of about ₹3,800 crore is as stated on the Q2 call, of which ₹3,688 crore came from long-term contract power; trading, C&I and power-management income is booked net, as margin only (₹52 crore, ₹57 crore and ₹32 crore). Q2 FY27 alone: revenue over ₹2,000 crore and EBITDA over ₹800 crore. Q1 FY27 EBIT was ₹590 crore, of which ₹570 crore came from position volumes.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Q2 FY27 platform revenue of over ₹2,000 crore is already about a fifth of the quarter's sales of ₹10,076 crore, on about 3,500 million units a quarter at an average realisation of about ₹5.75. Management expects volumes to rise as the 2,500 MW MSEDCL contract starts from end-February 2027 and tie-ups move toward 7,000-8,000 MW.",
+    "earnings_effect": "Management states it needs little direct capex. Merchant sales earned a margin of the order of ₹1.70 to ₹2 per unit in H1 FY27, which management attributes to market conditions. Long-term contracts are expected to earn ₹0.80 to ₹1 per unit, and trading on behalf of others earns only ₹0.02 to ₹0.03 per unit. EBITDA was over ₹800 crore in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During this quarter, the platform delivered revenue of over INR2,000 crores and EBITDA of over INR800 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "From this quarter, we have fully scaled up and operationalized our Energy Solution business."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we will tie up on a long-term basis where those margins will be in the order of INR0.80 to INR1 on a consistent basis."
+     }
+    ],
+    "watch": "The first two quarters' profit came largely from merchant sales in a strong market, and management itself says per-unit margins will be lower once volumes move into long-term contracts; most supply is bought from a group company, Adani Green."
+   },
+   {
+    "name": "25-year round-the-clock supply contracts with state distribution companies (MSEDCL, WBSEDCL)",
+    "kind": "customer_class",
+    "what": "Through its subsidiary Powerpulse Trading Solutions, the company signed a 25-year power purchase agreement with Maharashtra's MSEDCL for 2,500 MW of round-the-clock power on 8 September 2026, after Adani Power assigned its letter of award. In November 2026 it received a letter of award from West Bengal's WBSEDCL for 1,750 MW plus a 750 MW greenshoe, also for 25 years. These are the first large long-term sale contracts for the platform, and they turn merchant exposure into annuity-like income.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "MSEDCL agreement signed 8 September 2026; WBSEDCL letter of award disclosed 21 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "MSEDCL supply starts with 1,000 megawatts from end of February, then 1,000 megawatts from end of April and another 500 megawatts end of July in the next year",
+     "market": null
+    },
+    "numbers_note": "The documents give no tariff or rupee value for either contract. A separate 750 MW contract with group distribution company AEML had regulatory approval and was to be signed within weeks of the October 2026 call.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state the megawatts (2,500 MW for MSEDCL, 1,750 MW plus 750 MW greenshoe for WBSEDCL) and the 25-year tenure, but not the tariff or expected units, so revenue cannot be sized from them. About 50% of the MSEDCL quantity was covered by sourcing as of October 2026.",
+    "earnings_effect": "Management guides to a margin of the order of ₹0.80 to ₹1 per unit on long-term tie-ups. That is lower than the ₹1.70 to ₹2 earned on merchant sales in H1 FY27, but steadier.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We executed a 2,500-megawatt RE-RTC contract with MSEDCL."
+     },
+     {
+      "doc": "F054",
+      "quote": "APL has assigned to PTSL all rights and obligations arising from the Letter of"
+     },
+     {
+      "doc": "F066",
+      "quote": "Adani Energy Solutions receives LOA for 2500 MW renewable round-the-clock power supply to WBSEDCL"
+     }
+    ],
+    "watch": "Only about half the MSEDCL supply was sourced at the time of the call, thermal capacity still had to be tied up, and the WBSEDCL award is a letter of award, not yet a signed agreement."
+   },
+   {
+    "name": "Contracted battery storage for the platform",
+    "kind": "technology",
+    "what": "The company has hired battery storage on long-term fixed-charge contracts instead of building it, and uses it to create shaped and round-the-clock power products. It had 3,500 MWh contracted by mid-2026. On 30 November 2026 it signed power sale agreements with Adani Green subsidiaries for battery projects totalling 10,258 MWh.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "3,500 MWh was in use by Q1 FY27; the 10,258 MWh agreements were signed on 30 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The November 2026 battery agreements are at a tariff of ₹4.94 per kWh plus the cost of charging power. This is a cost to the company, not revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give the storage volume and the purchase tariff, but no revenue attributable to the batteries on their own; their contribution sits inside the Energy Solutions Platform.",
+    "earnings_effect": "Not stated separately. Management says bundled and storage-backed products sold in a price range of ₹3 to ₹13 or ₹15 per unit in short-term contracts.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Because now we also have 3.5 gigawatt -- 3,500 megawatt hour of battery storage as well."
+     },
+     {
+      "doc": "F068",
+      "quote": "Rs. 4.94/kWh plus cost of charging power."
+     }
+    ],
+    "watch": "These are take-or-pay purchase commitments to a group company, so the fixed cost is locked in whether or not the stored power is sold at a profit."
+   },
+   {
+    "name": "IntelliSmart acquisition (smart metering)",
+    "kind": "acquisition",
+    "what": "The company bought 100% of Intellismart Infrastructure from NIIF and EESL, completing the deal on 12 November 2026 after competition approval. IntelliSmart holds concessions for 2.2+ crore meters across five states, taking the combined portfolio to 4.7+ crore meters against the company's own 2.46 crore. This roughly doubles a business the company is already in.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Agreement signed 9 June 2026; acquisition completed 12 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "combined IntelliSmart and AESL, we'll have a portfolio of about 4.7 crores or 47 million meters",
+     "market": "balance smart-meter tenders of about 10 crores to 11 crores meters yet to be bid out"
+    },
+    "numbers_note": "Total consideration is ₹3,050 crore. The company's own meters earned operating revenue of ₹161 crore in Q1 FY27 on 1.34 crore meters installed; the documents give no revenue figure for IntelliSmart.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The company's own operating revenue ran at ₹161 crore a quarter on 1.34 crore installed meters. Applying the same rate to IntelliSmart's 2.2 crore meters once installed gives roughly ₹1,000 crore a year, about 3% of the ₹33,960 crore trailing sales; this is my arithmetic, not a company figure.",
+    "earnings_effect": "Management says IntelliSmart's return profile will be much the same as its own smart-meter book, which it describes as higher-margin than transmission and distribution. For the existing 2.46 crore meters it guided to EBITDA of ₹2,400 crore to ₹3,000-odd crore once fully installed.",
+    "evidence": [
+     {
+      "doc": "F064",
+      "quote": "completed the acquisition of 100% of the equity share capital of Intellismart from"
+     },
+     {
+      "doc": "F040",
+      "quote": "Total consideration value for the transaction is INR 3,050 crore"
+     },
+     {
+      "doc": "T2",
+      "quote": "So more or less, profitability of those numbers would be very similar to what we have for AESL."
+     }
+    ],
+    "watch": "Installation slowed in H1 FY27 (3.4 million meters against an earlier target of about 10 million for the year, now 80 to 90 lakh) because of consumer resistance and discom-specific requirements, and IntelliSmart's own installation status is not disclosed."
+   },
+   {
+    "name": "Mumbai HVDC link (Kudus-Aarey, 1,000 MW)",
+    "kind": "capacity",
+    "what": "The company commissioned a 1,000 MW high-voltage direct current link into Mumbai on 15 March 2026, describing it as the world's first compact HVDC substation. It is a regulated-return asset costing ₹7,000 crore. Its tariff counts for a full year from FY27 and none of it was in FY26 revenue.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commissioned 15 March 2026; full-year tariff from FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 7000,
+     "target": "INR1,300-odd crores which is the full year tariff from the Mumbai HVDC project",
+     "market": null
+    },
+    "numbers_note": "In January 2026 management spoke of an additional tariff of around ₹1,600 crore; in April 2026 the figure given was ₹1,300-odd crore for a full year. The later figure is used.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "A full-year tariff of ₹1,300-odd crore against trailing sales of ₹33,960 crore is about 4%.",
+    "earnings_effect": "It is a regulated-asset-base project, so the tariff is approved by the regulator and adds directly to transmission EBITDA; the margin is not stated. A second pole is under evaluation by the state regulator and transmission utility, with no commitment.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So currently, the number is INR1,300-odd crores which is the full year tariff from the Mumbai HVDC project"
+     },
+     {
+      "doc": "T3",
+      "quote": "So INR7,000 crores is the cost of completing that project."
+     },
+     {
+      "doc": "F028",
+      "quote": "Adani Energy Commissions 1,000 MW Power Link to Bring More Clean Energy into Mumbai"
+     }
+    ],
+    "watch": "The contribution is fixed by the regulator and does not grow unless the second pole is approved, which management would not commit to."
+   },
+   {
+    "name": "Transmission build-out including two large HVDC projects",
+    "kind": "capacity",
+    "what": "The transmission order book has grown to about ₹87,000 crore. It includes two large HVDC projects (Bhadla-Fatehpur and the ₹19,000 crore Khavda-South Olpad link won in November 2025) and FY27 wins at Vizag, Satara and Bihar. This is the existing business, but the pipeline is larger than the whole current asset base, and management says transmission EBITDA will be about three times today's once it is all commissioned.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Pipeline built up over FY25 to FY27; the HVDC projects are due around FY29.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 87000,
+     "order_value_cr": null,
+     "capex_cr": 100000,
+     "target": "INR72,000 crores of the under construction pipeline would translate to an additional tariff of INR10,000-odd crores once this entire project gets completed",
+     "market": "tender pipeline at the country level is around INR140,000 crores"
+    },
+    "numbers_note": "The ₹1,00,000 crore capex is locked-in capex across all businesses over 4 to 5 years, not transmission alone. The ₹10,000-odd crore additional tariff was stated in April 2026 on a ₹72,000 crore pipeline, before the later wins.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "An additional tariff of ₹10,000-odd crore on full completion compares with trailing sales of ₹33,960 crore (about 29%). The HVDC projects only commission around FY29, so only part of this arrives within three years; FY27 transmission capitalisation is now put at ₹8,000 to ₹9,000 crore and FY28 at about ₹10,000 crore.",
+    "earnings_effect": "Management says transmission EBITDA will be about 3x the current level in 36 to 40 months once locked-in projects are commissioned. Until then the company is in a heavy investment phase, with transmission capex of about ₹14,000 crore in FY27 and ₹18,000 to ₹19,000 crore in FY28.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "INR72,000 crores of the under construction pipeline would translate to an additional tariff of INR10,000-odd crores once this entire project gets completed."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we have already locked in capex of more than INR100,000 crores and that we will be delivering in another 4 to 5 years."
+     },
+     {
+      "doc": "T1",
+      "quote": "The capitalization will jump after the subsequent years after next year because of commissioning of those HVDC projects, that will add capitalization in lump."
+     }
+    ],
+    "watch": "Execution has slipped: FY27 transmission capitalisation, guided at ₹14,500 to ₹15,000 crore in April 2026, was described in October as ₹8,000 to ₹9,000 crore, with right-of-way problems in Gujarat holding up the Halvad line and no meaningful commissioning in H1 FY27."
+   },
+   {
+    "name": "District cooling",
+    "kind": "business_line",
+    "what": "The company is incubating a cooling-as-a-service business with its own business head. It is building what it calls India's largest district cooling facility, 40,000 tons of refrigeration, at Mundra, and says it has won a concession for a cluster development in Chennai. Management expects it to start picking up in 4 to 5 years.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Under incubation as of the January 2026 call; no start date is stated.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order value, capex or target for district cooling, only the 40,000 TR Mundra facility and one Chennai concession.",
+    "earnings_effect": "Management expects margin structures similar to smart metering, which it describes as much higher than conventional transmission and distribution; no figures are given.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "You are aware that we are already putting up India's largest district cooling facility of 40,000 metric tons of refrigeration at Mundra."
+     },
+     {
+      "doc": "T3",
+      "quote": "And the other one that we are incubating is district cooling probably that will also start picking up in 4, 5 years' time."
+     },
+     {
+      "doc": "T3",
+      "quote": "We got a concession from one of the cluster development happening in Chennai."
+     }
+    ],
+    "watch": "There is no revenue or financial disclosure at all, and management itself places the pick-up 4 to 5 years away."
+   },
+   {
+    "name": "Data centres as a customer class",
+    "kind": "customer_class",
+    "what": "Management is pitching data-centre operators an end-to-end offer of grid connection plus power supply, and names data centres as one of three customer groups for the platform. Today it serves only one contract of about 20 to 25 MW. It says it is in advanced discussions with several data-centre customers, and describes its Vizag (Pendurthi) transmission win as serving data centres coming up there.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Discussed from the January 2026 call onward; one small contract existed by July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "for every gigawatt of IT loads, you are talking about 1.5x of the consumption load"
+    },
+    "numbers_note": "The Vizag project's press release describes it as serving proposed green hydrogen and green ammonia projects; the data-centre description comes from the October 2026 call.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only stated volume is one contract of about 20 to 25 MW, described as negligible; no signed data-centre supply contract or revenue is disclosed.",
+    "earnings_effect": "Not stated for data centres specifically.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So the data center volume today is very negligible."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are targeting multiple data center customers. We are in advanced discussions with them."
+     },
+     {
+      "doc": "T1",
+      "quote": "Satara is important for development of PSP projects and Pendurthi is for data centers that is coming up in Vizag region."
+     }
+    ],
+    "watch": "Nothing beyond one small contract is signed, so this remains a discussion pipeline."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-11-18",
+    "what": "Khavda Phase-V Part C: 2,500 MW HVDC system from KPS III to South Olpad (about 1,200 ckm), won through tariff-based competitive bidding; management puts the project cost at close to ₹19,000 crore.",
+    "customer": "PFC Consulting Limited (bid process coordinator)",
+    "value_cr": 19000,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "That will be about close to INR 19,000 crores."
+   },
+   {
+    "date": "2026-07-24",
+    "what": "Inter-state transmission system for the Vizag area, Andhra Pradesh (1,582 ckm of lines and 10,500 MVA of transformation capacity).",
+    "customer": "REC Power Development and Consultancy Limited (bid process coordinator)",
+    "value_cr": 8500,
+    "new_segment": false,
+    "doc": "F047",
+    "quote": "AESL wins Rs 8,500 crore Transmission project in Andhra Pradesh"
+   },
+   {
+    "date": "2026-08-26",
+    "what": "Transmission project in Maharashtra (Satara) to evacuate up to 4.5 GW of pumped storage and renewable power (562 ckm, 9,000 MVA).",
+    "customer": "PFC Consulting Limited (bid process coordinator)",
+    "value_cr": 4700,
+    "new_segment": false,
+    "doc": "F052",
+    "quote": "AESL Wins Rs 4,700 crore transmission project in Maharashtra for evacuation of 4,500 MW of Renewable & Storage Power"
+   },
+   {
+    "date": "2026-09-08",
+    "what": "25-year power purchase agreement for 2,500 MW of round-the-clock power, signed by subsidiary Powerpulse Trading Solutions after assignment of the award from Adani Power; no rupee value stated.",
+    "customer": "Maharashtra State Electricity Distribution Company Limited (MSEDCL)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F054",
+    "quote": "Letter of Award for supply of 2,500 MW Round-the-Clock (RTC) Power and Execution of Power Purchase Agreement"
+   },
+   {
+    "date": "2026-11-21",
+    "what": "Letter of award for 1,750 MW plus 750 MW greenshoe of renewable round-the-clock power for 25 years; no rupee value stated.",
+    "customer": "West Bengal State Electricity Distribution Co. Limited (WBSEDCL)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F066",
+    "quote": "Adani Energy Solutions receives LOA for 2500 MW renewable round-the-clock power supply to WBSEDCL"
+   },
+   {
+    "date": "2026-11-19",
+    "what": "Bihar transmission project to evacuate 2,400 MW from Adani Power's Pirpainti thermal plant (881 ckm, 3,160 MVA), due by the last quarter of 2028; project cost not stated, annual tariff about ₹500 crore.",
+    "customer": "REC Power Development and Consultancy Limited (bid process coordinator)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F065",
+    "quote": "mechanism, will provide annual tariff of Rs ~Rs 500 cr once commissioned."
+   },
+   {
+    "date": "2026-03-30",
+    "what": "Share purchase agreement to acquire the project company South Kalamb Power Transmission Limited (a bid-won transmission project); no value stated.",
+    "customer": "PFC Consulting Limited (bid process coordinator)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F026",
+    "quote": "execution of Share Purchase Agreement for Acquiring of 100% Equity Shares of South Kalamb Power Transmission Limited"
+   }
+  ],
+  "order_book": {
+   "value_cr": 87000,
+   "as_of": "Q2 FY27 earnings call, 23 October 2026 (transmission order book, before the November 2026 Bihar win)",
+   "doc": "T1",
+   "quote": "And with these two projects, our order book remains at about INR87,000 crores."
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-12",
+    "kind": "acquisition",
+    "with": "Intellismart Infrastructure Private Limited (sellers: National Investment and Infrastructure Fund and Energy Efficiency Services Limited)",
+    "what": "Acquisition of 100% of IntelliSmart, a smart-metering concession holder with 2.2+ crore meters across five states.",
+    "opens": "Takes the smart-meter portfolio from 2.46 crore to 4.7+ crore meters, which the company says makes it India's largest smart-metering platform.",
+    "value_cr": 3050,
+    "doc": "F040",
+    "quote": "Total consideration value for the transaction is INR 3,050 crore"
+   },
+   {
+    "date": "2026-09-08",
+    "kind": "partnership",
+    "with": "Adani Power Limited (group company)",
+    "what": "Adani Power assigned to the company's subsidiary its rights and obligations under MSEDCL's letter of award for 2,500 MW of round-the-clock power.",
+    "opens": "The platform's first large long-term sale contract with a state distribution company.",
+    "value_cr": null,
+    "doc": "F054",
+    "quote": "APL has assigned to PTSL all rights and obligations arising from the Letter of"
+   },
+   {
+    "date": "2026-11-30",
+    "kind": "partnership",
+    "with": "Step-down subsidiaries of Adani Green Energy Limited (group company)",
+    "what": "Power sale agreements for battery energy storage projects totalling 10,258 MWh.",
+    "opens": "Storage needed to shape renewable power into round-the-clock supply for the utility contracts.",
+    "value_cr": null,
+    "doc": "F068",
+    "quote": "Rs. 4.94/kWh plus cost of charging power."
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "partnership",
+    "with": "Step-down subsidiaries of Adani Green Energy Limited (group company)",
+    "what": "25-year power purchase agreements for 410 MW (50 MW solar, 360 MW wind).",
+    "opens": "More long-term renewable supply for the Energy Solutions Platform.",
+    "value_cr": null,
+    "doc": "F070",
+    "quote": "Rs. 2.70/kWh Solar Project and Rs. 3.80/kWh for Wind Projects, for a period of 25 years."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A large transmission tender pipeline across central and state schemes, with management expecting to keep a 25-30% share of bids.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "And right now, see, I think the tender pipeline itself at the country level is around INR140,000 crores."
+   },
+   {
+    "condition": "State governments are opening intrastate transmission to competitive bidding, where management says returns trend a little better than on interstate projects.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And, directionally, you will see lot of new project and opportunity coming from state side, as I said earlier."
+   },
+   {
+    "condition": "Right-of-way problems are delaying transmission line completion, notably in Gujarat.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Halvad is stacked up because of the ROW problem."
+   },
+   {
+    "condition": "High short-term power prices in mid-2026 after a delayed monsoon lifted merchant margins for the Energy Solutions Platform; management treats this as temporary.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Obviously, this year, because of a delayed monsoon, the demand was high and then the market prices were also high as compared to the last year."
+   },
+   {
+    "condition": "Consumer resistance to smart meters and discom-specific installation requirements slowed meter deployment in H1 FY27.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "those reasons are obviously resistance from people for a smart meter, where we have now ramped up our campaign to educate those customers."
+   }
+  ],
+  "summary": "The genuinely new thing at Adani Energy Solutions is the Energy Solutions Platform, a power aggregation and supply business that was incubated in FY26 and became full scale from Q1 FY27. It is already large: revenue of over ₹2,000 crore and EBITDA of over ₹800 crore in Q2 FY27, about a fifth of the quarter's sales, and the main reason sales grew 52.8% year on year. With 25-year round-the-clock contracts signed with MSEDCL (2,500 MW, starting February 2027) and awarded by WBSEDCL (1,750 MW plus 750 MW greenshoe), and a target of 7,000-8,000 MW of tie-ups in 3 to 4 years, it can plausibly exceed a quarter of sales. Its early profits came from merchant sales at ₹1.70 to ₹2 per unit in a strong market, and management guides to ₹0.80 to ₹1 per unit on long-term contracts, so profit per unit should fall as volumes rise. The existing businesses are also getting much bigger: the IntelliSmart acquisition (₹3,050 crore, completed November 2026) roughly doubles the smart-meter portfolio to 4.7+ crore meters, the ₹7,000 crore Mumbai HVDC link adds about ₹1,300 crore of annual tariff, and the ₹87,000 crore transmission order book is meant to take transmission EBITDA to about three times today's level. District cooling and data-centre supply are new to the company but too early to size. Still unproven are the durability of platform margins, sourcing for the utility contracts (largely from group companies), transmission execution against right-of-way delays that have already cut this year's capitalisation, and the pace of smart-meter installation.",
+  "nothing_new_because": null
+ }
+}

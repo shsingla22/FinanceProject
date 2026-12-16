@@ -1,0 +1,1856 @@
+{
+ "symbol": "ADANIENT",
+ "stamp": "1fba0cf56c37b7af11d9e34b8b98700c",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:26:35",
+ "usage": {
+  "input": 102910,
+  "output": 28228,
+  "seconds": 247
+ },
+ "cost_usd": 1.9524,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 127399.0,
+   "sales_prev_ttm_cr": 93024.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 37216.0,
+   "sales_growth_latest_quarter": 0.7514235964045366,
+   "opm_pct": 15.0,
+   "industry": "Trading - Minerals",
+   "broad_industry": "Metals & Minerals Trading",
+   "market_value_rank": 18
+  },
+  "left_out": [
+   "2 older presentations of the year",
+   "the letters of 43 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106842434",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106727290",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106613369",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106527294",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106435983",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106832036",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106715229",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — divestment by a wholly owned subsidiary of the Company'.",
+    "doc_id": "106436193",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Rights Issue — Adani Enterprises Limited has informed the Exchange that the Rights Issue Committee of the Board at its meeting held on November 11, 2025, has decided to issue equity shares on rights basis in the ratio of 3 : 25, i.e 3 Equity Shares for every 25 Equity Shares held. Issue Price is Rs. 1800 per share.",
+    "doc_id": "106438074",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 11, 2025.",
+    "doc_id": "106438187",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "News Verification — The Exchange has sought clarification from Adani Enterprises Limited with respect to recent news item captioned Adani plans India's biggest battery storage in Gujarat. The response from the Company is awaited.",
+    "doc_id": "106439295",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — submission of Letter of Offer dated November 12, 2025 for Rights Issue of Partly Paid up equity shares.",
+    "doc_id": "106440523",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — 'Signing of Share Purchase Agreement between Adani Airport Holdings Limited, a wholly owned subsidiary of the Company with AGHPort Aviation Services Private Limited and Indo Thai Airport Management Services Private Limited '.",
+    "doc_id": "106443082",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "News Verification — The Exchange has sought clarification from Adani Enterprises Limited with respect to recent news item captioned Adani plans India's biggest battery storage in Gujarat. The response from the Company is attached.",
+    "doc_id": "106443714",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106444932",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Press Release — Submission of Media Release for Navi Mumbai International Airport India s newest greenfield airport to Begin Operations from 25 December 2025.",
+    "doc_id": "106447978",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Scheme of Arrangement — update on Scheme of Arrangement",
+    "doc_id": "106447982",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Updates — 'Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended from time to time ( SEBI LODR Regulations ) read with Securities and Exchange Board of India s Master Circular (SEBI/HO/CFD/PoD2/CIR/P/0155) dated November 11, 2024 ( Circular ) by Adani Enterprises Limited ( Company ).'.",
+    "doc_id": "106449837",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI (LODR) Reg, 2015 Declaration of the Successful Resolution Applicant and issuance of Letter of Intent for acquiring Jaiprakash Associates Limited'.",
+    "doc_id": "106449965",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Updates — 'Intimation under Regulation 30 of the SEBI (LODR) Reg, 2015, as amended from time to time ( SEBI LODR Regulations ) read with Securities and Exchange Board of India s Master Circular (SEBI/HO/CFD/PoD2/CIR/P/0155) dated November 11, 2024 ( Circular ) by Adani Enterprises Limited.",
+    "doc_id": "106452246",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "Updates — 'Intimation for signing of Share Purchase Agreement between AdaniConneX Private Limited, a joint venture of the Company with Trade Castle Tech Park Private Limited and its existing shareholders.'.",
+    "doc_id": "106452450",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Updates — signing of Share Purchase Agreements by Horizon Aero Solutions Limited and Adani Defence Systems and Technologies Limited, subsidiaries of the Company, with Flight Simulation Technique Centre Private Limited, Flight Simulation Solutions Private Limited and their existing shareholders.'.",
+    "doc_id": "106456053",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Updates — signing of Share Purchase Agreements by Horizon Aero Solutions Limited and Adani Defence Systems and Technologies Limited, subsidiaries of the Company, with Flight Simulation Technique Centre Private Limited, Flight Simulation Solutions Private Limited and their existing shareholders.",
+    "doc_id": "106456068",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Updates — 'Disclosure pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.'.",
+    "doc_id": "106456203",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Updates — 'Update - Completion of Acquisition'.",
+    "doc_id": "106456758",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Updates — 'Update on Completion of acquisition'.",
+    "doc_id": "106459169",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Updates — 'Update on completion of acquisition'.",
+    "doc_id": "106459460",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Updates — 'Dilution of Stake In Subsidiary Company'.",
+    "doc_id": "106459594",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106460332",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Incorporation — Incorporation of wholly owned subsidiary company",
+    "doc_id": "106462679",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106463109",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — completion of acquisition",
+    "doc_id": "106464495",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Updates — 'closure of the issue period of the rights issue of Adani Enterprises Limited '.",
+    "doc_id": "106465407",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Rights Issue — Allotment of partly paid up equity shares on rights basis",
+    "doc_id": "106466415",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2025-12-13",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106467662",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Outcome of Board Meeting — outcome of rights issue committee meeting held on December 17, 2025.",
+    "doc_id": "106470708",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106471906",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Updates — 'Intimation Under The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015 As Amended ('SEBI Listing Regulations') In Relation To The Public Issue Of Non-Convertible Debentures'.",
+    "doc_id": "106476389",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Updates — 'Intimation Under The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015 As Amended (''''SEBI Listing Regulations'''') In Relation To The Public Issue Of Non-Convertible Debentures'.",
+    "doc_id": "106481988",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Acquisition — Acquisition of 39% effective shareholding in Flight Simulation Technique Centre Pvt. Limited.",
+    "doc_id": "106484563",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Acquisition — Acquisition of Giridhari Build Estate Limited by AdaniConneX Private Limited, a joint venture of the Company.",
+    "doc_id": "106485161",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Press Release — a press release dated January 02, 2026, titled \"Adani Enterprises launches its 3rd public issue of NCDs of &#8377;1,000 crore, offering up to 8.90% per annum\".",
+    "doc_id": "106486334",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (LODR) Reg, 2015",
+    "doc_id": "106486974",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — ' Intimation In Relation To Early Closure Of The Public Issue Of Non Convertible Debentures'.",
+    "doc_id": "106490551",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Updates — 'Intimation For Signing Of Share Purchase Agreement By AMG Media Networks Limited, A Wholly Owned Subsidiary Of The Company With IANS India Private Limited And Its Existing Shareholder'.",
+    "doc_id": "106505471",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "News Verification — The Exchange has sought clarification from Adani Enterprises Limited with respect to recent news item captioned US regulator seeking measures to serve Gautam, Sagar Adani legal summons, Bloomberg reports. The response from the Company is awaited.",
+    "doc_id": "106506161",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'Intimation for update on acquisition of stake in Flight Simulation Technique Centre Private Limited, Flight Simulation Solutions Private Limited'.",
+    "doc_id": "106506345",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "News Verification — The Exchange has sought clarification from Adani Enterprises Limited with respect to recent news item captioned US regulator seeking measures to serve Gautam, Sagar Adani legal summons, Bloomberg reports. The response from the Company is attached.",
+    "doc_id": "106507061",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106509248",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — a press release dated February 03, 2026, titled \"Adani Defence & Aerospace and Leonardo Forge Strategic Partnership to Build India's Helicopter Ecosystem\".",
+    "doc_id": "106517357",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Adani Enterprises Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106517539",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — a press release dated February 03, 2026, titled \"Media Release dated February 3, 2026 on the Unaudited Financial Results (Standalone and Consolidated) for the and quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106517549",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'Intimation For Conversion Of Rs. 0.50 Partly Paid-Up Equity Shares Into Rs. 0.75 Partly Paid-Up Equity Shares In Relation To The Rights Issue, Upon Receipt Of The Payment In Respect Of The First Call, To The Extent Applicable'.",
+    "doc_id": "106520443",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106527623",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106529047",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Incorporation — Incorporation of Navi Mumbai Power Distribution Limited, by AdaniConneX Private Limited a joint venture of the Company.",
+    "doc_id": "106534417",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Acquisition — Completion of acquisition of 100% stake in Indamer Technics Private Limited by the step-down subsidiary of the Company",
+    "doc_id": "106535211",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106537128",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Press Release — a press release dated February 17, 2026, titled Adani Commits USD 100 Bn to Sovereign AI Infrastructure\".",
+    "doc_id": "106537795",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Acquisition — Acquisition of 49% stake in Sree Vishwa Varadhi Private Limited by wholly owned subsidiary of the Company",
+    "doc_id": "106538308",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "General Updates — Intimation for signing of Share Purchase Agreement by Adani Defence Systems & Technologies Ltd ( ADSTL ), a wholly owned subsidiary of the Company with Punj Lloyd Aviation Ltd ( PLAL ).",
+    "doc_id": "106547714",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "General Updates — Intimation regarding execution Business Transfer Agreement by Adani Defence Systems & Technologies Ltd ( ADSTL ), a wholly owned subsidiary of the Company.",
+    "doc_id": "106547715",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "General Updates — Update on our intimation for signing of Share Purchase Agreement by Adani Defence Systems & Technologies Ltd ( ADSTL ), a wholly owned subsidiary of the Company with Punj Lloyd Aviation Ltd ( PLAL ).",
+    "doc_id": "106548251",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Diversification/Disinvestment — Disinvestment of a Joint Venture company by a wholly owned subsidiary of the Company",
+    "doc_id": "106548466",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Incorporation — incorporation of a wholly owned subsidiary namely CORR TOLLWAYS LIMITED",
+    "doc_id": "106552772",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Acquisition — completion of acquisition of the balance 49% the equity share capital and 100% optionally convertible preference share capital of D P Jain TOT Toll Roads Private Limited by Adani Road Transport Limited, a wholly owned subsidiary of the Company.",
+    "doc_id": "106553947",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Acquisition — Acquisition of 14.2% effective shareholding in Air Works India (Engineering) Pvt. Ltd. by wholly owned subsidiary of the Company.",
+    "doc_id": "106555088",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Updates — 'Completion Of Acquisition Of Defence Unit From Punj Lloyd Ltd By Wholly Owned Subsidiary Of The Company'.",
+    "doc_id": "106555090",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "General Updates — Intimation regarding Sanction of Composite Scheme of Arrangement by Hon ble National Company Law Tribunal, Ahmedabad Bench",
+    "doc_id": "106558507",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Updates — 'Pronouncement of Order dated March 17, 2026 approving the resolution plan submitted by the Company for Jaiprakash Associates Limited'.",
+    "doc_id": "106559273",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Updates — 'Conversion Of Rs. 0.75 Partly Paid-Up Equity Shares Into Rs. 1.00 Fully Paid-Up Equity Shares In Relation To The Rights Issue By Adani Enterprises Limited, Upon Receipt Of The Payment In Respect Of The Second And Final Call Through The ASBA Facility, To The Extent Applicable'.",
+    "doc_id": "106561489",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Updates — 'Intimation Under Regulation 30 Of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015 - Update On The Resolution Plan For Jaiprakash Associates Limited ('JAL').'.",
+    "doc_id": "106561659",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — Outcome of Management Committee Meeting of Board of Directors - Early fullredemption of Non-Convertible Debentures",
+    "doc_id": "106565180",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Acquisition — Completion of acquisition of IANS India Private Limited",
+    "doc_id": "106565690",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Updates — 'Intimation of early full redemption of NCDs by the Company.'.",
+    "doc_id": "106567160",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Acquisition — Disclosure pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106574919",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Incorporation — Adani Global FZE, a UAE based step down wholly owned subsidiary has incorporated a wholly owned subsidiary namely ADANI METALS AND MINERALS FZCO in UAE",
+    "doc_id": "106576112",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Diversification/Disinvestment — Intimation regarding divestment of an associate company by a wholly ownedsubsidiary of the Company.",
+    "doc_id": "106576546",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Scheme of Arrangement — Effective Date of the Composite Scheme of Arrangement",
+    "doc_id": "106577514",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'Meeting of Management Committee for Allotment of shares in accordance with the Composite Scheme'.",
+    "doc_id": "106577529",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — 'Conversion Of Partly Paid-Up Rights Equity Shares Into Fully Paid-Up Equity Shares In Relation To The Rights Issue ('Rights Issue') By Adani Enterprises Limited (The 'Company'), Upon Receipt Of The Call Monies, As Applicable, Through Modes Other Than The ASBA Facility'.",
+    "doc_id": "106581131",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-04-11",
+    "title": "Incorporation — Incorporation of Adani Mangaluru Airport City Limited, Adani Jaipur Airport City Limited , Adani Lucknow Airport City Limited and Adani TRV Airport City Limited by Adani Airport City Limited, a step down wholly owned subsidiary of the Company",
+    "doc_id": "106587483",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Updates — 'Intimation for allotment of equity shares pursuant to the Composite Scheme of Amalgamation '.",
+    "doc_id": "106590349",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Acquisition — incorporation of step down wholly owned subsidiaries.",
+    "doc_id": "106593631",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Updates — 'Intimation regarding second 100 days campaign for IEPF - ''Saksham Niveshak'''.",
+    "doc_id": "106597077",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Updates — 'Media Release on the subject Google Breaks Ground on India AI Hub, Launching a National Industrial Ecosystem Alongside India's Digital Infrastructure Milestone'.",
+    "doc_id": "106602432",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Adani Enterprises Limited has submitted to the Exchange the outcome of Board meeting held on April 30, 2026.",
+    "doc_id": "106605683",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated April 30, 2026, titled \"Media Release dated 30th April 2026 on the Audited Financial Results (Standalone and Consolidated) for the quarter and year ended on 31st March 2026\".",
+    "doc_id": "106605717",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Agreements — execution of settlement agreement by the Company with the U.S. Department of the Treasury's Office of Foreign Assets Control (\"OFAC\")",
+    "doc_id": "106628400",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015 Update on the Resolution Plan for Jaiprakash Associates Limited ( JAL ).",
+    "doc_id": "106635084",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Updates — 'Intimation Of Entering To Into An Agreement For Acquisition Of 100% Equity Share Capital Of Portus Ventures Private Limited By Adani Airport City Limited, A Wholly Owned Step-Down Subsidiary Of The Company'.",
+    "doc_id": "106657757",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Acquisition — completion of acquisition of Portus Ventures Private Limited by Adani Airport City Limited, a wholly owned step-down subsidiary of the Company.",
+    "doc_id": "106660226",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Acquisition — Acquisition of 100% equity stake of Madhuvanti Build Estate Limited by AdaniConneX Private Limited, a joint venture of the Company",
+    "doc_id": "106661379",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Press Release — a press release dated Jun 15, 2026, titled \"Adani Enterprises and Jabil Target a Strategic Alliance to Build AI Data Center Infrastructure Platform in India\".",
+    "doc_id": "106663554",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Press Release — a press release dated July 02, 2026, titled \"Adani Enterprises and IHC Group Company IRH to form a 50:50 Joint Venture for USD 11.5 Billion Aluminium Project, Positioning Odisha in the Global Aluminium Supply Chain\".",
+    "doc_id": "106684652",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Qualified Institutional Placement — Intimation regarding Qualified Institutional Placement of equity shares of face value &#8377;1 each of the Company",
+    "doc_id": "106684701",
+    "opened": false
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-07-05",
+    "title": "Press Release — a press release dated July 05, 2026, titled \"Adani Defence & Aerospace to Invest &#8377;2,500 Crore in South Asia's Largest Private-Sector Missile Ecosystem in Shivpuri, Madhya Pradesh\".",
+    "doc_id": "106686991",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Press Release — a press release dated July 07, 2026, titled \"Adani Enterprises Kutch Copper Limited Achieves London Metal Exchange Brand Registration for Adani Copper Grade-A Cathodes\".",
+    "doc_id": "106688733",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Qualified Institutional Placement — Intimation regarding approval of closure of QIPs and Placement documents",
+    "doc_id": "106689743",
+    "opened": false
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Qualified Institutional Placement — Allotment of Equity Shares to all Eligible Qualified Institutional Buyers.",
+    "doc_id": "106689839",
+    "opened": false
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Press Release — a press release dated July 10, 2026, titled \"Adani Dioxycle Partnership to Advance Low-Carbon Chemical Manufacturing\".",
+    "doc_id": "106693257",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Press Release — a press release dated July 10, 2026, titled \"Clarification in relation to media release submitted by the Company on 10th July, 2026 \".",
+    "doc_id": "106693421",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Updates — 'Conversion of partly paid-up Rights Equity Shares into fully paid-up equity shares in relation to the rights issue by the Company, upon receipt of the Call Monies, as applicable'.",
+    "doc_id": "106696004",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'Intimation relating to Share Purchase Agreement executed by a subsidiary entity '.",
+    "doc_id": "106700883",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — 'Denial of Media Reports '.",
+    "doc_id": "106709039",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Adani Enterprises Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715199",
+    "opened": false
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Appointment — Appointment of Ms. Anju Abrol (DIN: 11841715) as Non- Executive Independent Director of the company w.e.f. July 29, 2026 for a first term of 3 years, subject to the approval of the shareholders of the Company.",
+    "doc_id": "106715206",
+    "opened": false
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Media Release on the Unaudited Financial Results (Standalone and Consolidated) for the quarter ended on 30th June 2026, as Annexure A . \".",
+    "doc_id": "106715223",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106725394",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Acquisition — incorporation of wholly owned subsidiary company by Adani Airport Holdings Limited, wholly owned subsidiary of the company.",
+    "doc_id": "106726531",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Acquisition — Adani Airport City Limited, a step down wholly owned subsidiary of the Company has incorporated wholly owned subsidiary namely AACL Global IFSC Limited",
+    "doc_id": "106733261",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Acquisition — Acquisition of Path Highway LLP by Adani Road Transport Limited, a wholly owned subsidiary of the Company and Adani Road GRICL Limited, a wholly owned subsidiary of ARTL and step down subsidiary of the Company,",
+    "doc_id": "106742393",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Change in Management — Adani Enterprises Limited has informed the Exchange that Mr. V. Subramanian shall be completing his second term as an Independent Director of the Company and consequently, he shall cease to be an Independent Director with effect from end of business hours on 21st August, 2026.",
+    "doc_id": "106752810",
+    "opened": false
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Acquisition — Acquisition of Chandenvalle Infra Park Limited by AdaniConneX Private Limited, a joint venture of the Company",
+    "doc_id": "106759170",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Agreements — entering to into shareholders agreement by the Company",
+    "doc_id": "106775806",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Press Release — a press release dated September 09, 2026, titled \"Adani Airports to raise USD 1 billion of primary equity from marquee global investors\".",
+    "doc_id": "106775832",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106788264",
+    "opened": false
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Acquisition — acquisition of 50% stake of Monvarex Aluminium Holding RSC Ltd. by Adani Global Limited, a wholly owned subsidiary of the Company",
+    "doc_id": "106795363",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106799352",
+    "opened": false
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "News Verification — The Exchange has sought clarification from Adani Enterprises Limited with respect to recent news item captioned Adani Airport Holdings raises $120 million through local bond issue.. The response from the Company is awaited.",
+    "doc_id": "106800231",
+    "opened": false
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Outcome of Board Meeting — Outcome of Rights Issue Committee Meeting held on Wednesday September 30, 2026.",
+    "doc_id": "106802802",
+    "opened": false
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "News Verification — The Exchange has sought clarification from Adani Enterprises Limited with respect to recent news item captioned Adani Airport Holdings raises $120 million through local bond issue.. The response from the Company is attached.",
+    "doc_id": "106804766",
+    "opened": false
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Press Release — a press release dated October 13, 2026, titled \"Adani Enterprises, Jabil Sign MoU for 50:50 Data Centre Hardware Joint Venture\".",
+    "doc_id": "106816113",
+    "opened": true
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Adani Enterprises Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106831929",
+    "opened": false
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — Clarification on outcome of the meeting of the Board of Directors of Adani Enterprises Limited (the Company ) held on October 28, 2026",
+    "doc_id": "106832020",
+    "opened": false
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — Clarification on outcome of the meeting of the Board of Directors of Adani Enterprises Limited (the Company ) held on October 28, 2026",
+    "doc_id": "106832040",
+    "opened": false
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Press Release\".",
+    "doc_id": "106832118",
+    "opened": true
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release (Revised) — a revised press release dated October 28, 2026, titled \"Revised Press Release\".",
+    "doc_id": "106832366",
+    "opened": true
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — signing of Share Purchase Agreement between AdaniConneX Private Limited, a joint venture of the Company with Adani Infra (India) Limited.",
+    "doc_id": "106849678",
+    "opened": false
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-11-08",
+    "title": "Acquisition — completion of acquisition of 100% stake in Vizag Mega Data Center Park Limited by AdaniConneX Private Limited ( ACX ), a joint venture of the Company.",
+    "doc_id": "106852910",
+    "opened": true
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Press Release — a press release dated November 11, 2026, titled \"Submission of Media Release\".",
+    "doc_id": "106855312",
+    "opened": true
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Acquisition — incorporation of Adani Rovuma Chemicals Limited by Adani Global Limited, a wholly owned subsidiary of the Company",
+    "doc_id": "106855722",
+    "opened": true
+   },
+   {
+    "id": "F126",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"Intimation for submission of Media Release for the subject Adani s Kutch Copper and Chile s Codelco Sign Strategic MoU for exploration of Kaburkaala project in Chile\".",
+    "doc_id": "106856006",
+    "opened": true
+   },
+   {
+    "id": "F127",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Press Release — a press release dated November 16, 2026, titled \"Media Release on the subject Adani Wind Begins Production of India's Longest Wind Turbine Blade; 5 MW Platform Certified for Serial Production \".",
+    "doc_id": "106862218",
+    "opened": true
+   },
+   {
+    "id": "F128",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106868902",
+    "opened": false
+   },
+   {
+    "id": "F129",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Press Release — a press release dated November 23, 2026, titled \"Media Release on the subject Adani Airports raises USD 300 million primary equity from 360 ONE Asset\".",
+    "doc_id": "106868948",
+    "opened": true
+   },
+   {
+    "id": "F130",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Acquisition — incorporation of Wholly Owned Subsidiary \"Nashik Phata Road Limited\".",
+    "doc_id": "106869322",
+    "opened": true
+   },
+   {
+    "id": "F131",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106874576",
+    "opened": false
+   },
+   {
+    "id": "F132",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106875944",
+    "opened": false
+   },
+   {
+    "id": "F133",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Updates — 'Intimation under the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 as amended ( SEBI Listing Regulations ) in relation to the public issue of non-convertible debentures'.",
+    "doc_id": "106876622",
+    "opened": true
+   },
+   {
+    "id": "F134",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — Intimation under the Securities and Exchange Board of India (Listing Obligations And Disclosure Requirements) Regulations, 2015 as amended (''''SEBI Listing Regulations'''') in relation to the public issue of Non-Convertible Debentures",
+    "doc_id": "106879170",
+    "opened": false
+   },
+   {
+    "id": "F135",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Press Release — a press release dated December 07, 2026, titled \"Adani Enterprises to launch its 4th public issue of NCDs of &#8377;1,000 crore, offering up to 9.25% per annum*\".",
+    "doc_id": "106879819",
+    "opened": true
+   },
+   {
+    "id": "F136",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Acquisition — Intimation regarding incorporation of a wholly owned subsidiary by AdaniConneX Private Limited, a joint venture of the Company, namely-AdaniConneX Global IFSC Limited ( ACX Global )",
+    "doc_id": "106881587",
+    "opened": true
+   },
+   {
+    "id": "F137",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — Intimation in relation to early closure of the public issuance of non-convertible debenture.",
+    "doc_id": "106883722",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Adani Enterprises is the Adani Group's flagship incubator: it runs 'established' primary-industry businesses and 'incubating' core-infrastructure businesses. In the half year to September 2026 (H1 FY27) total income was ₹71,569 crore, of which established businesses were ₹54,914 crore (about 77%) and incubating businesses ₹16,656 crore (about 23%). By line, copper was ₹25,764 crore (about 36%), coal trading (Integrated Resource Management, IRM) ₹14,593 crore (about 20%), solar and wind manufacturing (ANIL) ₹7,606 crore (about 11%), airports ₹7,549 crore (about 11%) and mining services ₹2,171 crore (about 3%); the percentages are my arithmetic on the stated figures. It also has roads, a 50% data-centre joint venture, commercial mining (Carmichael, Australia), defence, water, media and a PVC project under construction.",
+  "new": [
+   {
+    "name": "Copper smelter at Mundra (Kutch Copper) ramping up",
+    "kind": "business_line",
+    "what": "A 500 KTPA copper smelting and refining complex at Mundra, Gujarat, which made very little a year ago and ran at about 52% of capacity in Q1 FY27 and about 64% in Q2 FY27. H1 FY27 copper total income was ₹25,764 crore against ₹1,961 crore a year earlier, and EBITDA was ₹2,033 crore against a loss of ₹320 crore. It is now the company's largest single line by income and the main reason group income rose 62%. The 'Adani Copper' brand was registered on the London Metal Exchange in July 2026.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Small volumes in FY26 (113.6 KT sold in the full year); utilisation rose to ~52% in Q1 FY27 and ~64% in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": 25764,
+     "revenue_period": "H1 FY27 (April to September 2026), total income",
+     "share_of_sales_pct": 36,
+     "growth_pct": 1214,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Share (25,764 / 71,569) and growth (25,764 / 1,961) are my arithmetic on stated figures; the presentation shows the increase as '12x'. Copper gross debt was ₹11,461 crore at September 2026, of which ₹6,426 crore is working capital debt.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Copper was already about 36% of H1 FY27 total income (₹25,764 crore of ₹71,569 crore) with the plant at only 52-64% of its 500 KTPA capacity. Q2 FY27 copper income of ₹14,843 crore alone annualises to roughly ₹59,000 crore against trailing sales of ₹127,399 crore.",
+    "earnings_effect": "Copper swung from an EBITDA loss of ₹320 crore to a profit of ₹2,033 crore in H1 FY27, and the company says EBITDA and PBT were boosted by it. By my arithmetic its EBITDA margin is about 8% against about 17% for the group, so it adds profit but lowers the group margin; working capital debt has also risen.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "During Q2, Copper plant operated at ~64% of annual capacity"
+     },
+     {
+      "doc": "F120",
+      "quote": "EBITDA and PBT boosted by capacity ramp-up at Copper, with EBITDA of Rs.2,033 cr"
+     },
+     {
+      "doc": "P2",
+      "quote": "With capacity ramp up, Copper business adds EBITDA of Rs. 749 cr for the quarter"
+     }
+    ],
+    "watch": "This is a custom smelter whose income moves with copper prices and whose margin is thin; the documents give no guidance on full-utilisation timing, treatment charges or concentrate supply."
+   },
+   {
+    "name": "Solar module capacity raised from 4 GW to 10 GW, with cell line to follow",
+    "kind": "capacity",
+    "what": "Adani New Industries added a 1.7 GW module line in June 2026 and a 4.3 GW TopCon line from September 2026, taking module capacity to 10 GW. The cell line is to go from 4 GW to 10 GW, with the 6 GW addition expected by the end of FY27. Module sales in H1 FY27 were 2,818 MW against 2,443 MW, all domestic, with exports at zero.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "1.7 GW line operational from 12 June 2026; 4.3 GW line from 1 September 2026.",
+    "numbers": {
+     "revenue_cr": 6206,
+     "revenue_period": "H1 FY27, solar manufacturing total income (whole ANIL ecosystem: ₹7,606 crore)",
+     "share_of_sales_pct": 8.7,
+     "growth_pct": 0,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2684,
+     "target": "Module line capacity ramp-up expected in H2-27; 6.0 GW cell line commissioning expected by the end of FY27",
+     "market": null
+    },
+    "numbers_note": "Share is my arithmetic (6,206 / 71,569). Solar income was flat year on year (₹6,206 crore vs ₹6,212 crore) even though volume rose 15%. Capex is the New Energy Ecosystem figure for H1 FY27.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The ANIL ecosystem earned ₹15,563 crore in FY26 on about 4 GW of module capacity, roughly 12% of trailing sales of ₹127,399 crore. Module capacity is now 2.5 times larger, but realisations are falling and the rest of the company is also growing fast.",
+    "earnings_effect": "Solar EBITDA fell to ₹1,788 crore in H1 FY27 from ₹2,152 crore on flat income, and ANIL EBITDA fell 13%, which the company attributes to low realisation. Q1 FY27 also carried a non-recurring duty payment of ₹89 crore.",
+    "evidence": [
+     {
+      "doc": "F120",
+      "quote": "ANIL Solar module capacity expansion to 10 GW complete"
+     },
+     {
+      "doc": "P1",
+      "quote": "Module line capacity ramp-up expected in H2-27"
+     },
+     {
+      "doc": "P1",
+      "quote": "Impacted due to low realization"
+     }
+    ],
+    "watch": "Capacity has more than doubled just as realisations are falling and exports have gone to zero, so volume growth may not turn into profit growth."
+   },
+   {
+    "name": "Navi Mumbai International Airport",
+    "kind": "capacity",
+    "what": "A greenfield airport that began operations on 25 December 2025 and started international flights on 15 July 2026, the eighth in the portfolio. It handled 2.7 million passengers in H1 FY27, against 24.8 million at Mumbai. The company describes its full ramp-up as still 'on the horizon'.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Operations from 25 December 2025; international flights from 15 July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 4245,
+     "target": "Full ramp up of Large Infra assets comprising Navi Mumbai Airport and Ganga Expressway on the horizon",
+     "market": null
+    },
+    "numbers_note": "The documents give no separate revenue for Navi Mumbai. Capex is for all airports in H1 FY27 (FY26: ₹13,059 crore). Airports as a whole earned ₹7,549 crore in H1 FY27, up 28%, with EBITDA of ₹3,275 crore, up 52%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, tariff or passenger target for Navi Mumbai is stated. The whole airports business is about 10.5% of H1 FY27 total income (₹7,549 crore of ₹71,569 crore), and Navi Mumbai carried about 6% of its passengers.",
+    "earnings_effect": "Airports EBITDA is rising, but capitalising the airport raised depreciation: airports PBT was a loss of ₹194 crore in Q1 FY27 against a profit of ₹204 crore a year earlier. Airport debt rose to ₹35,009 crore.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Navi Mumbai Airport starts international operations w.e.f. July 15, 2026"
+     },
+     {
+      "doc": "P2",
+      "quote": "Capitalisation of Navi Mumbai Airport in Q4 FY26 is reflected in higher depreciation in Q1 FY27."
+     },
+     {
+      "doc": "P1",
+      "quote": "Full ramp up of Large Infra assets comprising Navi Mumbai Airport and Ganga Expressway on the horizon"
+     }
+    ],
+    "watch": "Total passengers across the eight airports were 45.5 million in H1 FY27 against 46.0 million, so the new airport has so far coincided with lower traffic at Mumbai (September data was not yet final)."
+   },
+   {
+    "name": "Airport non-aeronautical businesses brought in-house",
+    "kind": "business_line",
+    "what": "The airports arm is running more consumer services itself; the Q1 FY27 presentation cites insourcing of advertisement and lounge business. Non-aero income rose 55% to ₹4,371 crore in H1 FY27 and is now 58% of airport revenue. Ground handling rose to ₹388 crore from ₹126 crore and lease and retail to ₹1,032 crore from ₹549 crore.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Visible in the numbers from Q1 FY27 (non-aero up 53%) and Q2 FY27 (up 57%).",
+    "numbers": {
+     "revenue_cr": 4371,
+     "revenue_period": "H1 FY27, airports non-aero income",
+     "share_of_sales_pct": 6.1,
+     "growth_pct": 55,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "AAHL powered with 300 Mn+ consumer base"
+    },
+    "numbers_note": "Share is my arithmetic (4,371 / 71,569). Non-aero income per passenger was ₹961, up 56%.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Non-aero income of ₹4,371 crore in a half year annualises to about ₹8,700 crore, roughly 7% of trailing sales of ₹127,399 crore, and it is growing at 55%. Copper is growing the total much faster, which holds the share down.",
+    "earnings_effect": "Airports EBITDA rose 52% to ₹3,275 crore in H1 FY27, which the company puts down to growth in non-aero income; the margin on non-aero income alone is not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Aero and non-aero revenue delivered robust YoY growth of 9% and 57% respectively in Q2-27"
+     },
+     {
+      "doc": "P2",
+      "quote": "Aero and non-aero revenue delivered robust YoY growth of 16% and 53% respectively in Q1-27"
+     }
+    ],
+    "watch": "Part of the jump is a one-time step from insourcing and from the new airport, so the 55% growth rate may not repeat."
+   },
+   {
+    "name": "Adani Airport City (mixed-use real estate around airports)",
+    "kind": "business_line",
+    "what": "The airports arm incorporated Adani Airport City Limited in December 2025 and airport-city subsidiaries for seven airports in April 2026. The September 2026 equity-raise release says proceeds will support about 22 million sq. ft. of mixed-use development in the first phase. No revenue is reported yet.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Adani Airport City Limited incorporated 6 December 2025; city-level subsidiaries in April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Integrated Adani Airport City development of ~22 million sq. ft. of mixed-use development in the first phase",
+     "market": null
+    },
+    "numbers_note": "No revenue, cost or timeline is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give an area (about 22 million sq. ft.) but no revenue, rental or timing by which to size it.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F075",
+      "quote": "Incorporation of Adani Mangaluru Airport City Limited, Adani Jaipur Airport City Limited , Adani Lucknow Airport City Limited and Adani TRV Airport City Limited by Adani Airport City Limited, a step down wholly owned subsidiary of the Company"
+     },
+     {
+      "doc": "F109",
+      "quote": "million passengers annually, integrated Adani Airport City development of ~22 million"
+     }
+    ],
+    "watch": "So far this is legal entities and a stated plan; nothing has been reported as built or leased."
+   },
+   {
+    "name": "Ganga Expressway tolling",
+    "kind": "capacity",
+    "what": "A greenfield expressway, described as India's largest, on which toll collection began on 15 May 2026. Three of its stretches (about 464 km in total) are now shown as operational BOT projects with 27-year operating concessions. The road portfolio now counts 14 operational projects out of 21.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Inaugurated 29 April 2026; toll collection from 15 May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1737,
+     "target": "Full ramp up of Large Infra assets comprising Navi Mumbai Airport and Ganga Expressway on the horizon",
+     "market": null
+    },
+    "numbers_note": "Toll revenue is not disclosed. Capex is for all roads in H1 FY27 (FY26: ₹6,604 crore). Road debt was ₹16,949 crore at September 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no toll revenue, traffic or target for the expressway or for roads as a whole.",
+    "earnings_effect": "Interest that was being capitalised now hits the profit and loss account: road interest cost rose to ₹426 crore in Q2 FY27 from ₹339 crore in Q1 FY27.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Toll collections commenced at Ganga Expressway project from May 15, 2026"
+     },
+     {
+      "doc": "P1",
+      "quote": "Road business finance cost increase is due to full quarter impact for Ganga Expressway project"
+     }
+    ],
+    "watch": "Traffic and toll income are undisclosed while interest and depreciation are already being charged."
+   },
+   {
+    "name": "Hyperscale data centres (AdaniConneX, 50% joint venture)",
+    "kind": "business_line",
+    "what": "The data-centre joint venture with EdgeConneX has 94.6 MW operating and won two hyperscale orders in FY27: 400 MW at Vizag and 240 MW at Navi Mumbai. Tied-up capacity is now 1.2+ GW, and the target was raised from 2 GW by 2030 to 3 GW by 2031. Google broke ground on an India AI hub alongside it, and the Adani Group announced a USD 100 billion AI data-centre commitment to 2035.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Operational capacity was 65.4 MW in Q1 FY27 and 94.6 MW in Q2 FY27; the two large orders came in Q1 and Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Committed to build a sustainable 3GW data center platform by 2031",
+     "market": null
+    },
+    "numbers_note": "Orders are stated in MW only, with no rupee value. The USD 100 billion figure is an Adani Group commitment, not AEL's own, and is not converted here.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, tariff or order value is given, only capacity (94.6 MW operating, 1.2+ GW tied up, 3 GW targeted). The documents call it a joint venture and do not say how much of its revenue reaches AEL's reported sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Received hyperscale order of 240 MW, tied-up capacity now 1.2+ GW"
+     },
+     {
+      "doc": "P1",
+      "quote": "Committed to build a sustainable 3GW data center platform by 2031"
+     },
+     {
+      "doc": "P2",
+      "quote": "Received new hyperscale order of 400 MW in Vizag, taking cumulative tied-up capacity to 960+ MW"
+     }
+    ],
+    "watch": "Operating capacity is under 8% of tied-up capacity, so almost all of it still has to be built and funded, and the customers and contract values are not named."
+   },
+   {
+    "name": "AI data-centre hardware manufacturing with Jabil",
+    "kind": "partnership",
+    "what": "In June 2026 AEL and Jabil announced an intent to ally, and in October 2026 signed an MoU for a proposed 50:50 joint venture to make AI racks, servers, networking, power and cooling systems in India. Nothing has been built or sold.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Intent announced 15 June 2026; MoU signed 13 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Industry forecasts of 5–8 GW of Indian data-centre capacity by 2030 and more than $50 billion in planned hyperscaler spending; the companies estimate the global opportunity at more than $3 trillion over the next seven years"
+    },
+    "numbers_note": "Market figures are as stated in US dollars and are not converted; no investment or revenue figure for the venture is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is an MoU for a proposed venture with no capacity, investment, revenue or timeline stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F116",
+      "quote": "Adani Enterprises, Jabil Sign MoU for 50:50 Data Centre Hardware Joint Venture"
+     },
+     {
+      "doc": "F087",
+      "quote": "Adani Enterprises and Jabil Target a Strategic Alliance to Build AI Data Center Infrastructure Platform in India"
+     }
+    ],
+    "watch": "An MoU is not a binding joint venture, and the company has not made this kind of hardware before."
+   },
+   {
+    "name": "Integrated aluminium project in Odisha with IRH (IHC Group)",
+    "kind": "partnership",
+    "what": "AEL and International Resources Holding are to form a 50:50 joint venture for a USD 11.5 billion greenfield aluminium project: a 4 MMTPA alumina refinery, a 2 MMTPA smelter and a 1 MMTPA downstream park. It is planned in two phases of ₹66,000 crore and ₹44,000 crore. In September 2026 an AEL subsidiary acquired 50% of Monvarex Aluminium Holding RSC Ltd, a company yet to start business.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Announced 2 July 2026; 50% of the holding entity acquired in September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 110000,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capex is the whole project (₹66,000 crore plus ₹44,000 crore, stated as USD 11.5 billion) for a 50:50 venture, not AEL's share. No timeline or revenue is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capacities are stated but no revenue, pricing or commissioning date, so it cannot be sized against sales within three years.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F088",
+      "quote": "Adani Enterprises and IHC Group Company IRH to form a 50:50 Joint Venture for USD 11.5 Billion Aluminium Project, Positioning Odisha in the Global Aluminium Supply Chain"
+     },
+     {
+      "doc": "F111",
+      "quote": "acquisition of 50% stake of Monvarex Aluminium Holding RSC Ltd. by Adani Global Limited, a wholly owned subsidiary of the Company"
+     }
+    ],
+    "watch": "The project is nearly as large as the company's trailing annual sales, is at the proposal stage, and its funding is not explained."
+   },
+   {
+    "name": "PVC project",
+    "kind": "business_line",
+    "what": "A PVC plant under construction, on which the company spent ₹4,319 crore in H1 FY27 after ₹7,979 crore in FY26 and ₹3,895 crore in FY25. Debt against it rose to ₹10,093 crore at September 2026 from ₹7,278 crore in March 2026. No capacity, start date or revenue is given.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Capex shown from FY25 onward.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 4319,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capex shown is H1 FY27 only; the three stated periods add to ₹16,193 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give spending and debt but no capacity, commissioning date or revenue for the plant.",
+    "earnings_effect": "Investment phase: no income yet, and it is one of the two stated drivers of higher long-term debt.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Increase in long-term external debt is driven by ongoing capex investment in Airports & PVC Project"
+     }
+    ],
+    "watch": "More than ₹16,000 crore has been spent with no stated commissioning date or capacity."
+   },
+   {
+    "name": "Defence and aerospace build-out (missiles, helicopters, aircraft maintenance, pilot training)",
+    "kind": "business_line",
+    "what": "In the last year the defence arm broke ground on a ₹2,500 crore missile-propellant and TNT complex in Madhya Pradesh and signed an MoU with Leonardo for helicopter manufacturing. It also bought Indamer Technics, raised its stake in Air Works to 99.98%, took full ownership of flight-simulation trainer FSTC and acquired a defence unit from Punj Lloyd. Defence debt was ₹1,846 crore at September 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Acquisitions from November 2025 to August 2026; Leonardo MoU in February 2026; missile project ground-breaking in July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2500,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capex is the stated missile-ecosystem investment. Air Works' audited FY2024-25 turnover is given as ₹571 crore; defence revenue as a whole is not disclosed.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The only revenue figure given is Air Works' ₹571 crore turnover, under 0.5% of trailing sales of ₹127,399 crore; no order book or target is stated for missiles or helicopters.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F043",
+      "quote": "Adani Defence & Aerospace and Leonardo Forge Strategic Partnership to Build India's Helicopter Ecosystem"
+     },
+     {
+      "doc": "F090",
+      "quote": "Aerospace to Invest ₹2,500 Crore in South Asia's Largest Private-Sector"
+     },
+     {
+      "doc": "F050",
+      "quote": "Completion of acquisition of 100% stake in Indamer Technics Private Limited by the step-down subsidiary of the Company"
+     }
+    ],
+    "watch": "No defence orders or revenue are disclosed, and the helicopter tie-up is only an MoU."
+   },
+   {
+    "name": "Coal-to-chemicals and low-carbon chemicals",
+    "kind": "business_line",
+    "what": "The company has set up syn-gas and chemicals entities (Singrauli Syn-Gas & Chemicals in November 2025; Adani Rovuma Chemicals in the UAE in November 2026) and added the 6.0 MMT Tara coal block under CG Syn-Gas and Chemicals. In July 2026 it announced a partnership with France's Dioxycle to make formic acid from captured CO₂, starting with a pilot. None of these has revenue.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Entities incorporated from November 2025; Dioxycle partnership announced 10 July 2026; Tara block added in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, investment or revenue is stated; the only concrete step is a planned pilot facility.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F094",
+      "quote": "The partnership marks Adani Group's strategic expansion into low-carbon chemicals"
+     },
+     {
+      "doc": "P1",
+      "quote": "Tara Coal Block: New mine added during the quarter"
+     }
+    ],
+    "watch": "These are shell entities and a pilot plan; no plant or product is described."
+   },
+   {
+    "name": "5 MW wind turbine platform and 91.2-metre blade",
+    "kind": "product",
+    "what": "Adani Wind began making India's longest onshore blade (91.2 metres) for a new 5.0 MW turbine with a 185-metre rotor, and the platform was certified for serial production in November 2026. The wind business sold 99 turbine sets in H1 FY27 against 63, on 2.25 GW of capacity.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Serial-production certification and blade production announced 16 November 2026.",
+    "numbers": {
+     "revenue_cr": 1382,
+     "revenue_period": "H1 FY27, wind turbine manufacturing total income (existing models)",
+     "share_of_sales_pct": 1.9,
+     "growth_pct": 35,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Revenue is the whole wind business, not the new platform; share (1,382 / 71,569) and growth (1,382 / 1,022) are my arithmetic.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Wind income of ₹1,382 crore in a half year annualises to about ₹2,800 crore, roughly 2% of trailing sales of ₹127,399 crore, and it grew 35%.",
+    "earnings_effect": "Wind EBITDA was ₹278 crore in H1 FY27 against ₹232 crore, about a 20% margin by my arithmetic; the effect of the new platform is not stated.",
+    "evidence": [
+     {
+      "doc": "F127",
+      "quote": "Adani Wind Begins Production of India's Longest Wind Turbine Blade; 5 MW Platform Certified for Serial Production"
+     },
+     {
+      "doc": "P2",
+      "quote": "Q1-27 WTG sets supply increased 83% Y-o-Y to 64 sets"
+     }
+    ],
+    "watch": "Quarterly sales are lumpy (64 sets in Q1 FY27, 35 in Q2 FY27) and no orders for the new platform are disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "400 MW hyperscale data-centre order at Vizag for the AdaniConneX joint venture, received in Q1 FY27",
+    "customer": "Unnamed hyperscale customer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Received new hyperscale order of 400 MW in Vizag, taking cumulative tied-up capacity to 960+ MW"
+   },
+   {
+    "date": null,
+    "what": "240 MW hyperscale data-centre order at Taloja, Navi Mumbai, received in Q2 FY27",
+    "customer": "Unnamed hyperscale customer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "240 MW order received for Navi Mumbai, taking cumulative tied up capacity to 1.2+ GW"
+   },
+   {
+    "date": null,
+    "what": "Tara coal block (6.0 MMT peak capacity) added to the domestic commercial-mining portfolio in Q2 FY27",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Tara Coal Block: New mine added during the quarter"
+   },
+   {
+    "date": null,
+    "what": "Indore–Gujarat border road (NH-59), a new operational BOT project of 155.2 km, added in Q1 FY27",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Added one new operational BOT project, IGRL stretching on NH-59"
+   },
+   {
+    "date": "2026-03-09",
+    "what": "Chennai Outer Ring Road tolling, operations and maintenance project (60.15 km, 25-year concession, under development), for which CORR Tollways Limited was set up",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F058",
+    "quote": "incorporation of a wholly owned subsidiary namely CORR TOLLWAYS LIMITED"
+   },
+   {
+    "date": "2025-12-09",
+    "what": "Mithi River Development and Pollution Control Project (Package III), Maharashtra, an EPC water project",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "LOA issued on 09th Dec 25"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-02",
+    "kind": "joint_venture",
+    "with": "International Resources Holding (IRH), an IHC Group company",
+    "what": "Proposed 50:50 joint venture for an integrated greenfield aluminium project in Odisha (4 MMTPA alumina, 2 MMTPA smelter, 1 MMTPA downstream)",
+    "opens": "Aluminium, which the company does not make today",
+    "value_cr": 110000,
+    "doc": "F088",
+    "quote": "Adani Enterprises and IHC Group Company IRH to form a 50:50 Joint Venture for USD 11.5 Billion Aluminium Project, Positioning Odisha in the Global Aluminium Supply Chain"
+   },
+   {
+    "date": "2026-03-17",
+    "kind": "acquisition",
+    "with": "Jaiprakash Associates Limited (under insolvency resolution)",
+    "what": "The tribunal approved the resolution plan AEL submitted for Jaiprakash Associates; AEL had been declared successful resolution applicant in November 2025",
+    "opens": "Not stated in the documents provided (only the filing headlines are available)",
+    "value_cr": null,
+    "doc": "F063",
+    "quote": "Pronouncement of Order dated March 17, 2026 approving the resolution plan submitted by the Company for Jaiprakash Associates Limited"
+   },
+   {
+    "date": "2026-09-09",
+    "kind": "partnership",
+    "with": "Alpha Wave Global, Premji Invest, Temasek and BlackRock-managed funds (and, in November 2026, 360 ONE Asset for a further ₹2,790 crore)",
+    "what": "Binding agreements to put ₹9,825 crore of primary equity into Adani Airport Holdings for up to 5.54%, at a pre-money valuation of about USD 18 billion; with 360 ONE, investors will hold about 7.01%",
+    "opens": "Outside capital and a valuation benchmark for the airports arm, to fund airport expansion, Airport City and non-aero businesses",
+    "value_cr": 9825,
+    "doc": "P1",
+    "quote": "AAHL has entered into binding agreements to raise INR 9,825 crore (~USD 1 Bn) of primary equity capital from marquee Global Investors in the month of Sep’26"
+   },
+   {
+    "date": "2026-10-13",
+    "kind": "mou",
+    "with": "Jabil Inc.",
+    "what": "MoU for a proposed 50:50 joint venture to make AI racks, servers, networking, power and cooling systems in India",
+    "opens": "Data-centre hardware manufacturing, a new activity",
+    "value_cr": null,
+    "doc": "F116",
+    "quote": "Adani Enterprises, Jabil Sign MoU for 50:50 Data Centre Hardware Joint Venture"
+   },
+   {
+    "date": "2026-04-28",
+    "kind": "partnership",
+    "with": "Google",
+    "what": "Google broke ground on its India AI Hub, announced in an AEL media release",
+    "opens": "An anchor hyperscale relationship for the data-centre platform",
+    "value_cr": null,
+    "doc": "F079",
+    "quote": "Google Breaks Ground on India AI Hub, Launching a National Industrial Ecosystem Alongside India's Digital Infrastructure Milestone"
+   },
+   {
+    "date": "2026-02-03",
+    "kind": "mou",
+    "with": "Leonardo",
+    "what": "MoU to develop, manufacture and sustain helicopters in India",
+    "opens": "Helicopter manufacturing for military and, potentially, civil demand",
+    "value_cr": null,
+    "doc": "F043",
+    "quote": "Adani Defence & Aerospace and Leonardo Forge Strategic Partnership to Build India's Helicopter Ecosystem"
+   },
+   {
+    "date": "2026-11-12",
+    "kind": "mou",
+    "with": "Codelco (Corporación Nacional del Cobre de Chile)",
+    "what": "MoU setting terms for a potential exploration partnership at the Kaburkaala copper project in Chile",
+    "opens": "A possible upstream source of copper for the Mundra smelter",
+    "value_cr": null,
+    "doc": "F126",
+    "quote": "Kutch Copper Ltd and Corporación Nacional del Cobre de Chile have signed a MoU"
+   },
+   {
+    "date": "2026-07-10",
+    "kind": "technology_tie_up",
+    "with": "Dioxycle (France)",
+    "what": "Long-term partnership starting with a pilot facility to make formic acid from captured CO₂ and renewable electricity",
+    "opens": "Low-carbon chemicals",
+    "value_cr": null,
+    "doc": "F094",
+    "quote": "The partnership marks Adani Group's strategic expansion into low-carbon chemicals"
+   },
+   {
+    "date": "2026-02-13",
+    "kind": "acquisition",
+    "with": "Indamer Technics Private Limited",
+    "what": "100% acquisition by step-down subsidiary Horizon Aero Solutions, alongside Air Works (to 99.98%) and flight-simulation trainer FSTC (to 100%)",
+    "opens": "Aircraft maintenance and pilot-training services within defence and aerospace",
+    "value_cr": null,
+    "doc": "F050",
+    "quote": "Completion of acquisition of 100% stake in Indamer Technics Private Limited by the step-down subsidiary of the Company"
+   },
+   {
+    "date": "2026-03-10",
+    "kind": "acquisition",
+    "with": "D P Jain TOT Toll Roads Private Limited",
+    "what": "Adani Road Transport completed the purchase of 100% of this operating toll-road company (105.9 km in Gujarat, 20-year concession)",
+    "opens": "An additional operating toll road; more of the existing roads business",
+    "value_cr": null,
+    "doc": "F059",
+    "quote": "completion of acquisition of the balance 49% the equity share capital and 100% optionally convertible preference share capital of D P Jain TOT Toll Roads Private Limited by Adani Road Transport Limited, a wholly owned subsidiary of the Company."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Global commodity prices have risen, lifting realisations in coal trading (IRM) and commercial mining; IRM EBITDA rose 16% in H1 FY27 despite a 35% fall in sales volume.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Established businesses EBITDA & PBT increased on account of ramp up in Copper plant and positive price movement in commodities"
+   },
+   {
+    "condition": "Higher fuel prices from global volatility raised operating costs in mining services, where EBITDA fell 19% in H1 FY27 to ₹828 crore.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Impacted due to increased fuel cost"
+   },
+   {
+    "condition": "Solar module realisations are lower and exports fell to zero in H1 FY27, with all volume sold in India; ANIL EBITDA fell 13% on 5% higher income.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Impacted due to low realization"
+   },
+   {
+    "condition": "Demand for AI and hyperscale data-centre capacity is surging, behind the 400 MW and 240 MW orders and the higher 3 GW target.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "F116",
+    "quote": "investment in AI compute infrastructure continues to surge."
+   },
+   {
+    "condition": "Coal trading volumes are falling: IRM sales volume was down 35% in both Q2 and H1 FY27, and Q2 FY27 IRM EBITDA fell 10%.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Impacted due to low volume"
+   }
+  ],
+  "summary": "The five earnings-call filings (T1–T5) contain only links to transcripts, so this reading rests on the two investor presentations and the year's exchange filings. The one new thing that has already changed the company is the Mundra copper smelter: ₹25,764 crore of income in H1 FY27 (about 36% of the total, up from ₹1,961 crore) and ₹2,033 crore of EBITDA at only 52–64% utilisation, so it can stay above a quarter of sales, though at a margin of about 8% that pulls the group margin down. Also new and in the numbers are Navi Mumbai airport, Ganga Expressway tolling, in-house airport non-aero services (₹4,371 crore, up 55%) and solar module capacity raised to 10 GW; the first two bring higher depreciation and interest before their revenue is disclosed, and solar profit fell on lower realisations. Data centres have 1.2+ GW tied up against 94.6 MW operating, but no rupee figures are given and it is a 50% joint venture. The aluminium venture (₹1,10,000 crore project), Jabil hardware MoU, PVC plant, defence build-out, Airport City, chemicals and the Jaiprakash Associates acquisition are all unsized by revenue. Group EBITDA rose 56% to ₹11,958 crore in H1 FY27, but Q1 carried a ₹2,644 crore US OFAC settlement charge. External debt rose to ₹89,090 crore at September 2026 from ₹75,860 crore in March, even after a ₹15,000 crore share placement in July 2026. Still unproven are copper's margin at full utilisation, traffic at the new airport and expressway, and whether the many announced projects can be funded and built.",
+  "nothing_new_because": null
+ }
+}

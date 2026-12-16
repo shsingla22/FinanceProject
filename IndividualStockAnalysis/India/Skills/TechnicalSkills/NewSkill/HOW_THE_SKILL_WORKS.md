@@ -248,4 +248,47 @@ B 55, C 40, D 25, E below.
 
 ## Worked example
 
-WORKED_EXAMPLE
+**Sona BLW Precision Forgings (SONACOMS), judged on 15 December 2026.** Given to the model: 4 call transcripts, 2
+presentations and 36 filings of the year, 26 with the letter opened — about 116,000 tokens. Sales of the last four
+quarters: ₹5,295 crore.
+
+*What the model set out* — seven new things, each with quotes; 37 of its 38 quotes were found word for word:
+
+| What | How new | Stage | Size today | Can become |
+|---|---|---|---|---|
+| EV suspension motors (sold into China) | new to the company | growing fast | 7% of sales | 10–25% of sales |
+| Railway business (acquired in FY26) and its new products | new to the company | already significant | order book ₹1,300 cr | 10–25% |
+| EV traction motors for electric two- and three-wheelers | next to what it does | already significant | 14% of sales | 10–25% |
+| **Robotics and Physical AI vertical** | new to the company | first orders | order book ₹900 cr | 2–5% |
+| Radar sensors | next to what it does | first orders | orders ₹100 cr | cannot be sized |
+| DENSO joint ventures for electric and hybrid powertrains | new to the company | announced | — | cannot be sized |
+| New driveline products for ICE cars | next to what it does | first orders | orders ₹540 cr | under 2% |
+
+On robotics the model's reasoning reads: "The ₹900 crore order book is about 4% of the ₹25,100 crore net order book
+and compares with ₹5,295 crore of trailing sales. Management says the three orders start production between Q1 FY27
+and about 15 months later, but gives no revenue figure or target." — new to the company, real orders, small against
+its sales today. The keyword version had kept five sentences containing "robot" and said nothing.
+
+*Orders.* The order book is ₹25,100 crore (the filing of 26 October 2026: "…propel net order book to 2nd highest ever
+at Rs 251bn"; 251 billion = ₹25,100 crore, matched): 4.7 times a year's sales. The three robotics orders of July
+2026, ₹600 crore, are 11.3% of a year's sales — marked large — and 2.4% of the order book, in a segment new to the
+company. Orders whose value the model read from a slide's table, where no figure in words could be matched, are shown
+with an asterisk and left out of the sums.
+
+*Partnerships.* A joint venture with DENSO (high-voltage EV and hybrid powertrains), the railway acquisition, and an
+MoU with Neura Robotics.
+
+*Management.* The ManagementChange skill finds no change of owner, chief executive or CFO in its window: 0.
+
+*The rating, last.*
+- 1a. New business: the three best things score 80 (10–25% × growing fast × new), 80 and 72 (10–25% × significant ×
+  adjacent 0.9): 1 × 80 + 0.30 × 80 + 0.15 × 72 = 114.8, capped at **100**.
+- 1b. Management **0**. 1c. Industry conditions **100** (a strong tailwind: EV demand accelerating in India and
+  Europe; its industry's breadth is high).
+- Something new = 0.60 × 100 + 0.25 × 100 + 0.15 × 0 = **85**.
+- Newer company: first traded 5.5 years ago → **77**. New high off a proper base: a recent breakout from a base that
+  passes every core rule, at a new high → **100**.
+- Rating = 0.55 × 85 + 0.30 × 100 + 0.15 × 77 = 46.75 + 30 + 11.5 = **88 — A+**.
+
+What the page does not settle: whether robotics turns from orders into sales, and when; the model's "2–5% of sales"
+is a reading of a ₹900 crore order book spread over years, and the page says so.

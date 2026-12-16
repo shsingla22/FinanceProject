@@ -1,0 +1,479 @@
+{
+ "symbol": "MARSONS",
+ "stamp": "2f881d4e76a844b5d3eb7c6a77df07bd",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:53:16",
+ "usage": {
+  "input": 100015,
+  "output": 9459,
+  "seconds": 81
+ },
+ "cost_usd": 1.17848,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 285.0,
+   "sales_prev_ttm_cr": 207.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 97.0,
+   "sales_growth_latest_quarter": 0.6166666666666667,
+   "opm_pct": 19.0,
+   "industry": "Heavy Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 1161
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — General Updates- Intimation of Knowledge Session",
+    "doc_id": "106569767",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Awarding of order(s)/contract(s) — The company has received Purchase orders worth Rs. 15,38,34,500.00 (incl GST) from INOX Solar Limited.",
+    "doc_id": "106592735",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Awarding of order(s)/contract(s) — We are pleased to announce that our company has received Purchase Order worth &#8377;18,88,00,000.00 (incl. GST) (Eighteen Crores Eighty Eight Lakhs only) from Ram Taranga Solutions Pvt. Ltd. for Supply of 100/125 MVA 220 kV Power Transformer and 16.8 MVA Inverter Duty Transformers.",
+    "doc_id": "106614357",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Intimation of Receipt of approval of manufacturing unit for supply of Transformers upto 132kV in POWERGRID projects",
+    "doc_id": "106624351",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — a press release dated May 15, 2026, titled \"Marsons Limited receives Power Grid Corporation of India vendor approval for supply of Power Transformers\".",
+    "doc_id": "106624536",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106633418",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Marsons Limited has submitted to the Exchange, the Audited Financial statements (Standalone & consolidated) of the company for the quarter and year ended March 31, 2026.",
+    "doc_id": "106636007",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106653546",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106658255",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106659598",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106664406",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Updates — Marsons Limited has submitted the Audited Financial Results in Machine readable form''.",
+    "doc_id": "106666558",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106685533",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Resignation — Resignation of Mr. Mohammad Tinku (DIN: 09839960) as Independent Director of the company w.e.f. July 16, 2026.",
+    "doc_id": "106698561",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106698598",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Resignation — Resignation of Mr. Mohammad Tinku as Non- Executive Independent Director of the company w.e.f. July 16, 2026.",
+    "doc_id": "106700042",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Marsons Limited has submitted to the Exchange, the financial results (standalone & consolidated) for the period ended Jun 30, 2026.",
+    "doc_id": "106741723",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"Press Release on the Unaudited Consolidated Financial Results of the Company for the quarter ended 30th June 2026.\".",
+    "doc_id": "106742072",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — the appointment of Additional Independent Director of the company.",
+    "doc_id": "106781853",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Press Release — a press release dated September 16, 2026, titled \"Press Release for an appointment of an Additional Independent Director w.e.f 16thSeptember 2026.\".",
+    "doc_id": "106781856",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 06, 2026.",
+    "doc_id": "106808419",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Press Release — a press release dated October 06, 2026, titled \"Marsons Limited and Cleanhill Partners to Form Joint Venture to Scale Power Transformer Manufacturing in North America.\".",
+    "doc_id": "106808425",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Marsons Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106859048",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "General Updates — TDS Communication to shareholders",
+    "doc_id": "106863602",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Marsons Limited makes power and distribution transformers, including extra-high-voltage units up to 200 MVA and 220 kV class, at a single plant near Kolkata, and says it is the only maker in this range in Eastern India. It is a single-segment company, with electrical transformers at 100% of turnover. Customers are state utilities, state electricity boards, Indian Railways, steel and other industrial companies, and renewable-energy developers. Total income was ₹247.07 crore in FY2025-26 (₹171.77 crore the year before), and exports were nil in that year.",
+  "new": [
+   {
+    "name": "First export orders to the United States",
+    "kind": "geography",
+    "what": "Marsons reported no exports in FY2025-26. In May and June 2026 it announced two orders from a US-based solar energy developer: a 200 MVA 115 kV power transformer and a 25 MVA power transformer for Hemet, California. Its October 2026 press release says it is executing transformer orders for major US renewable and utility projects. This opens a market where the company says supply is short and lead times are long.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "First US order disclosed on 21 May 2026; exports were nil in FY2025-26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 37.6,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The order value is the sum of the two disclosed US orders, converted at the rates the filings themselves use: USD 3.1 million stated as ₹29.85 crore and USD 820,000 stated as about ₹7.75 crore. No export revenue figure is given.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The two disclosed US orders total about ₹37.6 crore, roughly 13% of the last four quarters' sales of ₹285 crore, and the smaller one has a stated 14-month execution period. The documents give no export target, so this band assumes US orders continue at about the 2026 pace.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F006",
+      "quote": "worth INR 29,84,99,000.00 (USD 3.1 million only) from US- based Solar Energy Developer for supply"
+     },
+     {
+      "doc": "F011",
+      "quote": "INR 7.75 crores (approx.) (USD 8,20,000 only) from US- based Solar Energy Developer for supply of"
+     },
+     {
+      "doc": "R1",
+      "quote": "The contribution of exports was NIL of the total turnover of the Company for the financial year ended March 31, 2026."
+     }
+    ],
+    "watch": "Both disclosed orders are from an unnamed US solar developer, no export revenue has yet been reported, and the documents say nothing on margins, delivery or trade-duty risk."
+   },
+   {
+    "name": "Proposed North America joint venture with Cleanhill Partners",
+    "kind": "partnership",
+    "what": "On 6 October 2026 Marsons and Cleanhill Partners, a New York-based private equity firm, announced their intent to form a joint venture for transformer distribution, service and manufacturing in the United States and Canada. It would give Marsons a local presence in a market it has only just begun to export to. The filings state intent only, with no ownership split, investment or timetable in the text provided.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Announced 6 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity, investment or target for the joint venture, so there is nothing to size it by.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F022",
+      "quote": "announced their intent to form a joint venture to accelerate transformer distribution, service, and manufacturing operations across the United States and Canada."
+     },
+     {
+      "doc": "F022",
+      "quote": "Marsons is currently executing transformer orders for major U.S. renewable energy and utility projects, including GSUs up to 200 MVA and pad-mounted units across multiple locations."
+     }
+    ],
+    "watch": "This is a statement of intent; no definitive agreement, capital commitment, ownership terms or plant is described in the documents."
+   },
+   {
+    "name": "Power Grid Corporation vendor approval (transformers up to 132 kV)",
+    "kind": "customer_class",
+    "what": "In May 2026 Marsons received approval of its manufacturing unit to supply transformers up to 132 kV in POWERGRID projects. This qualifies it to supply the central transmission utility's projects, alongside the state utilities it already serves. No POWERGRID order is disclosed in the filings provided.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Approval announced 15 May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state the approval but give no order, tender value or target linked to POWERGRID projects.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "Intimation of Receipt of approval of manufacturing unit for supply of Transformers upto 132kV in POWERGRID projects"
+     },
+     {
+      "doc": "F005",
+      "quote": "Marsons Limited receives Power Grid Corporation of India vendor approval for supply of Power Transformers"
+     }
+    ],
+    "watch": "An approval is not an order; no POWERGRID-linked contract has been disclosed, and the approval stops at 132 kV, below the company's 220 kV capability."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-06-10",
+    "what": "Supply of 17.6 MVA, 8.8 MVA and 4.4 MVA aluminium-wound inverter duty transformers for an NTPC Renewable Energy project (value includes GST).",
+    "customer": "Vikran Engineering Limited",
+    "value_cr": 33.19,
+    "new_segment": false,
+    "doc": "F010",
+    "quote": "Aluminium wound, Inverter Duty Transformers worth ₹33,18,85,730.00 (incl. GST) (Thirty"
+   },
+   {
+    "date": "2026-06-03",
+    "what": "Letter of intent for supply of 132/33 kV, 50 MVA power transformers and related services for three substations (value includes GST).",
+    "customer": "Assam Electricity Grid Corporation Limited",
+    "value_cr": 31.27,
+    "new_segment": false,
+    "doc": "F008",
+    "quote": "We are pleased to announce that our Company has received a letter of Intent (LoI) worth ₹31,26,70,500.00 (incl. GST) (Thirty One Crore Twenty Six Lakhs Seventy Thousand and Five Hundred only) from Assam Electricity Grid Corporation Limited for Supply of 132/33kV, 50MVA Power Transformers"
+   },
+   {
+    "date": "2026-05-21",
+    "what": "Letter of award/purchase order for a 200 MVA 115 kV power transformer for export to the United States (USD 3.1 million).",
+    "customer": "US-based solar energy developer (unnamed)",
+    "value_cr": 29.85,
+    "new_segment": true,
+    "doc": "F006",
+    "quote": "worth INR 29,84,99,000.00 (USD 3.1 million only) from US- based Solar Energy Developer for supply"
+   },
+   {
+    "date": "2026-05-08",
+    "what": "Purchase order for a 100/125 MVA 220 kV power transformer and 16.8 MVA inverter duty transformers (₹18.88 crore including GST).",
+    "customer": "Ram Taranga Solutions Pvt. Ltd.",
+    "value_cr": 18.88,
+    "new_segment": false,
+    "doc": "F003",
+    "quote": "Supply of 100/125 MVA 220 kV Power Transformer and 16.8 MVA Inverter Duty Transformers."
+   },
+   {
+    "date": "2026-07-03",
+    "what": "Purchase order for 10 MVA power transformers, to be executed in 6 months (₹17.94 crore including GST).",
+    "customer": "S.T. Electricals Pvt. Ltd.",
+    "value_cr": 17.94,
+    "new_segment": false,
+    "doc": "F013",
+    "quote": "only) from S.T. Electricals Pvt. Ltd. for supply of 10 MVA Power Transformers."
+   },
+   {
+    "date": "2026-04-17",
+    "what": "Purchase orders for design and supply of 3.15 MVA, 3.5 MVA and 35 MVA power transformers (value includes GST).",
+    "customer": "INOX Solar Limited",
+    "value_cr": 15.38,
+    "new_segment": false,
+    "doc": "F002",
+    "quote": "The company has received Purchase orders worth Rs. 15,38,34,500.00 (incl GST) from INOX Solar Limited."
+   },
+   {
+    "date": "2026-06-09",
+    "what": "Repairing, inspection and testing of 50 MVA, 132/33 kV power transformers including transport (value includes GST).",
+    "customer": "West Bengal State Electricity Transmission Company Ltd.",
+    "value_cr": 9.48,
+    "new_segment": false,
+    "doc": "F009",
+    "quote": "worth ₹9,48,36,600.00 (incl. GST) (Nine Crore Forty Eight Lakhs Thirty Six Thousand and Six Hundred only) from West Bengal State Electricity Transmission Company Ltd."
+   },
+   {
+    "date": "2026-06-16",
+    "what": "Letter of award/purchase order for a 25 MVA power transformer for Hemet, California, USA (USD 820,000; 14-month execution).",
+    "customer": "US-based solar energy developer (unnamed)",
+    "value_cr": 7.75,
+    "new_segment": true,
+    "doc": "F011",
+    "quote": "INR 7.75 crores (approx.) (USD 8,20,000 only) from US- based Solar Energy Developer for supply of"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-06",
+    "kind": "joint_venture",
+    "with": "Cleanhill Partners (New York-based private equity firm)",
+    "what": "Announced intent to form a joint venture for transformer distribution, service and manufacturing in the United States and Canada.",
+    "opens": "A local distribution, service and manufacturing presence in North America, where Marsons had no exports in FY2025-26.",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "announced their intent to form a joint venture to accelerate transformer distribution, service, and manufacturing operations across the United States and Canada."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "North America has a transformer supply gap, with constrained manufacturing capacity and lead times of more than 24 months.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "F022",
+    "quote": "North America faces a significant transformer supply gap. Manufacturing capacity remains constrained, and lead times exceed 24 months."
+   },
+   {
+    "condition": "Renewable energy build-out in India (solar and wind) needs new transformers and substations for evacuation and grid integration.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "rapid growth in renewable energy capacity including solar and wind, which require substantial new transformer and substation infrastructure for evacuation and grid integration"
+   },
+   {
+    "condition": "Government emphasis on the power and infrastructure sector.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The current scenario is very encouraging because the major thrust of our Government is on Power and Infrastructure sector."
+   },
+   {
+    "condition": "The business is capital intensive, with capital blocked for long periods; delays in the cycle cost interest and hurt profit.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The Company’s nature of business is capital intensive and hence any delay in cycle causes huge interest loss and marks the bottom line of the Company."
+   },
+   {
+    "condition": "Competition from small unorganised manufacturers with low set-up costs.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The threat is also from unorganized small scale entrepreneurs who sometimes run away with big orders due to their small set up cost."
+   }
+  ],
+  "summary": "The genuinely new thing at Marsons is North America. Exports were nil in FY2025-26, but in May and June 2026 it won two US orders worth about ₹37.6 crore in total (roughly 13% of the last four quarters' sales of ₹285 crore), and in October 2026 it announced an intent to form a US and Canada joint venture with Cleanhill Partners. It also received Power Grid Corporation approval to supply transformers up to 132 kV, which opens a customer class but has produced no disclosed order. The rest of the year's orders (about ₹126 crore disclosed, mostly including GST) are domestic power and inverter-duty transformers for utilities and solar projects; the documents do not describe these as a new business. If US orders continue at the 2026 pace, exports could reach 10 to 25% of sales in about three years, but the joint venture and the Power Grid approval cannot be sized from the documents. The documents state nothing on the margins of export or joint-venture business, give no order book, and include no call transcript or management guidance. Still unproven are export revenue actually booked, whether the joint venture is ever signed and funded, and repeat US business beyond one unnamed solar developer.",
+  "nothing_new_because": null
+ }
+}

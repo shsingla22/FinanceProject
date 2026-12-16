@@ -1,0 +1,1030 @@
+{
+ "symbol": "LENSKART",
+ "stamp": "feb54f92bbf5f3672110c26a7d73e251",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:44:36",
+ "usage": {
+  "input": 121417,
+  "output": 19833,
+  "seconds": 175
+ },
+ "cost_usd": 1.764656,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 10383.0,
+   "sales_prev_ttm_cr": 7387.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2845.0,
+   "sales_growth_latest_quarter": 0.35734732824427473,
+   "opm_pct": 22.0,
+   "industry": "Speciality Retail",
+   "broad_industry": "Retailing",
+   "market_value_rank": 86
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854454",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106750208",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643736",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537222",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-12-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106460898",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106844781",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'Intimation under Regulation 8(2) of the SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106434948",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'Disclosure under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106434994",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — a press release dated November 14, 2025, titled \"Lenskart launched Spanish brand \"Meller\" in India, Bolsters Fashion Eyewear Portfolio\".",
+    "doc_id": "106445023",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Press Release — a press release dated November 26, 2025, titled \"Lenskart Partners with Labubu Maker Popmart s Sweet Bean to Launch a Limited-Edition Collection on 4 Dec in Singapore\".",
+    "doc_id": "106455271",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Outcome of Board Meeting — Lenskart Solutions Limited has submitted to the Exchange regarding approval of Financial Results (standalone and consolidated) of the Company for the Quarter and Half year ended September 30, 2025.",
+    "doc_id": "106457530",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Appointment — Re-designation of Mr. Anant Gupta (DIN: 06946611) from Nominee Director to Non-Executive (Non-Independent) Director, liable to retire by rotation.",
+    "doc_id": "106457550",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "General Updates — Shareholders' Letter and Results for the quarter and half year ended September 30, 2025.",
+    "doc_id": "106457554",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106457570",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Resignation — appointment of Mr. Ashish Kumar Srivastava as the Company Secretary and Chief Compliance Officer of the Company in place of Ms. Preeti Gupta, who will be taking up the different responsibilities with the Company.",
+    "doc_id": "106457574",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Appointment — Appointment of Mr. Ashish Kumar Srivastava as the Company Secretary and Chief Compliance Officer of the Company w.e.f. November 29, 2025, in place of Ms. Preeti Gupta, who will be taking up the different responsibilities with the Company.",
+    "doc_id": "106457587",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-13",
+    "title": "Updates — 'Submission of machine-readable document of earlier submitted Results'.",
+    "doc_id": "106467714",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106474283",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106477101",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106479058",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "General Updates — the incorporation of new step-down subsidiary of the Company",
+    "doc_id": "106488865",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Lenskart Solutions Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106529959",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 11, 2026.",
+    "doc_id": "106529976",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Board meeting held on February 11, 2026.",
+    "doc_id": "106529979",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Board meeting held on February 11, 2026.",
+    "doc_id": "106529982",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — Shareholders' Letter and Results dated February 11, 2026",
+    "doc_id": "106530041",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Lenskart Solutions Limited has submitted to the Exchange, the financial results for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106631418",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 20, 2026.",
+    "doc_id": "106631436",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 20, 2026.",
+    "doc_id": "106631437",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — Shareholders Letter and Results dated May 20, 2026",
+    "doc_id": "106631475",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106631562",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Amalgamation/Merger — Merger",
+    "doc_id": "106631592",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — the allotment of equity shares upon exercise of vested options granted under Lenskart Employee Stock Option Plan, 2021",
+    "doc_id": "106632514",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — the acquisition of shareholding in Quantduo Technologies Private Limited (\"Quantduo\"), resulting in Quantduo becoming wholly-owned subsidiary of the Company.",
+    "doc_id": "106659278",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 02, 2026.",
+    "doc_id": "106684595",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Amalgamation/Merger — approval of Scheme of Amalgamation of Dealskart Online Services Private Limited and Lenskart Eyetech Private Limited, wholly-owned subsidiaries of the Company, with and into Lenskart Solutions Limited and their respective shareholders and creditors",
+    "doc_id": "106684597",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Acquisition — the approval of incorporation of a Joint Venture Company in India with Mingfeng Glassesworld Limited, pursuant to a strategic partnership between the parties.",
+    "doc_id": "106684600",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — the incorporation of a Joint Venture Company in India with Mingfeng Glassesworld Limited, pursuant to a strategic partnership between the parties.",
+    "doc_id": "106684604",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — the intimation of the 18th Annual General Meeting of the Members of the Company for the financial year 2025-26",
+    "doc_id": "106707926",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — the update w.r.t. incorporation of Joint Venture Company \"Lenskart Metalframes Private Limited\"",
+    "doc_id": "106717907",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Lenskart Solutions Limited has submitted to the Exchange the financial results for the quarter ended June 30, 2026",
+    "doc_id": "106738969",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — Shareholders Letter and Results dated August 12, 2026",
+    "doc_id": "106739019",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Acquisition — acquisition of additional stake in Baofeng Framekart Technology Limited, a Joint Venture entity of the Company, through its wholly owned subsidiary Lenskart Solutions Pte. Ltd., Singapore",
+    "doc_id": "106739143",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Acquisition — Lenskart Solutions Limited hasd informed the Exchange about the approval of incorporation of a step-down subsidiary in the Republic of Korea",
+    "doc_id": "106739153",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Acquisition — the approval of incorporation of step-down subsidairy in People''s Republic of China",
+    "doc_id": "106739162",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — the allotment of equity shares to the eligible employees, upon exercise of vested options granted under Lenskart Employee Stock Option Plan, 2021",
+    "doc_id": "106739191",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Acquisition — the incorporation of step-down subsidiary i.e. Wenzhou Framekart Trade Co., Ltd in People's Republic of China",
+    "doc_id": "106747526",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106751702",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-13",
+    "title": "Acquisition — acquisition of an additional stake in its associate entity, Dimension NXG Private Limited.",
+    "doc_id": "106779884",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Acquisition — acquisition of an additional stake in in Le Petit Lunetier Paris SAS, France, through its wholly owned subsidiary NESO Brands Pte. Ltd., Singapore",
+    "doc_id": "106790233",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Action(s) taken or orders passed — receipt of order from the Office of the Principal Commissioner of Custom",
+    "doc_id": "106820115",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Lenskart Solutions Limited has submitted to the Exchange the financial results for the quarter and half-year ended September 30, 2026",
+    "doc_id": "106844324",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Shareholders Letter and Results dated November 4, 2026",
+    "doc_id": "106844356",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — the allotment of equity shares to the eligible employees, upon exercise of vested options granted under Lenskart Employee Stock Option Plan, 2021",
+    "doc_id": "106844370",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Change in registered office of the Company from Plot No. 151, Okhla Industrial Estate, Phase III, New Delhi 110020 to 6 Worldmark, 8th Floor, Gateway District, Delhi Aerocity, New Delhi 110037 , within local limits of Delhi, with effect from November 4, 2026.",
+    "doc_id": "106844404",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Lenskart Q2 FY27 profit more than doubles to INR 232 crore as revenue rises 32.5%\".",
+    "doc_id": "106844501",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "General Updates — the allotment of equity shares to the eligible employees, upon exercise of vested options granted under Lenskart Employee Stock Option Plan, 2021",
+    "doc_id": "106867462",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Lenskart designs, makes and sells prescription eyeglasses, sunglasses and contact lenses through its own stores, app and website, under its own brands (Lenskart, Vincent Chase, John Jacobs, Owndays, Meller). In the September 2026 quarter India revenue was ₹1,668 crore and international revenue (Japan, Southeast Asia, Middle East, plus Meller in Europe) was ₹1,201 crore, against total revenue of ₹2,845 crore; management says almost 40% of revenue comes from non-rupee countries. It had 3,624 stores (2,868 in India, 756 abroad), sold about 40 million eyewear units in the trailing twelve months, and made a 13.8% EBITDA margin before lease accounting (pre-Ind AS 116) in the quarter.",
+  "new": [
+   {
+    "name": "Premium lenses in India (Owndays premium lenses, Rodenstock and Tokai progressives)",
+    "kind": "product",
+    "what": "Lenskart now sells its own Owndays premium lenses and licensed Rodenstock and Tokai lenses in India, and has digitised the measurement for progressive lenses. It makes these lenses in its own Indian factory and has started sending them to its international markets. Management says customers have traded up faster than it expected, and this is what lifted the India average selling price in recent quarters.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Tokai was imported earlier and is now made in Bhiwadi; Rodenstock was described as the latest addition in December 2025; no start date is given for Owndays lenses in India",
+    "numbers": {
+     "revenue_cr": 1500,
+     "revenue_period": "run-rate stated on the August 2026 call (Owndays premium lenses, prescription eyeglasses sales)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "There is much to build here: India's next iconic premium lens brands.",
+     "market": null
+    },
+    "numbers_note": "Rodenstock and Tokai eyeglasses add roughly ₹250 crore a year on top of the ₹1,500 crore. In February 2026 management said Owndays premium lenses were 38% of India revenue; that is a share of India, not of total sales.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Over ₹1,500 crore of Owndays premium lens sales plus about ₹250 crore of Rodenstock and Tokai is about ₹1,750 crore, roughly 17% of the ₹10,383 crore trailing sales. The documents give no three-year target, so the band assumes it holds its share as the company grows.",
+    "earnings_effect": "It raises the India average selling price. Management says the product-margin gain was offset by rupee depreciation and by passing benefits to customers in acquisition campaigns, so India product margin stayed near 64%.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "At one end, premium Owndays lenses are now doing over ₹1,500 crores of prescription eyeglasses sales, and Rodenstock and Tokai eyeglasses, where progressives are priced high-end at ₹30,000 plus, are doing roughly ₹250 crores annually."
+     },
+     {
+      "doc": "T4",
+      "quote": "Our Owndays premium lenses now represent 38% of the India revenue."
+     }
+    ],
+    "watch": "Management says it does not manage average selling price, and the push into ₹500 glasses could pull the mix the other way in any quarter."
+   },
+   {
+    "name": "Meller (acquired Spanish fashion-sunglasses brand) rolled out across Lenskart's network",
+    "kind": "acquisition",
+    "what": "Meller is an online-first Spanish sunglasses brand that Lenskart acquired. It launched in India in November 2025 and has since gone into the Middle East and Southeast Asia stores, with Japan next. A UK subsidiary was incorporated in January 2026 to sell Meller products there. It gives Lenskart a fashion-sunglasses category it did not have, and management wants to build it into a global brand for younger buyers.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "India launch announced 14 November 2025; consolidated in reported results from its acquisition date",
+    "numbers": {
+     "revenue_cr": 595,
+     "revenue_period": "run-rate the brand is tracking to, stated on the August 2026 call",
+     "share_of_sales_pct": null,
+     "growth_pct": 42,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "can we create the next Gentle Monster out of it for a very different cohort of customer",
+     "market": null
+    },
+    "numbers_note": "Management said Meller is tracking to be a US$70 million plus brand, from US$35 million when acquired; converted at ₹85 per US$ (the documents give no rate). The 42% growth is for the first nine months of FY26.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "US$70 million plus is about ₹595 crore, roughly 5.7% of the ₹10,383 crore trailing sales. It has doubled since acquisition and is still being rolled into new markets, but the company itself is growing over 30%, so its share stays in this band unless it keeps outgrowing the group.",
+    "earnings_effect": "Management says sunglasses are a higher net margin business and that premium brands like Meller carry inherently higher margin. Sunglasses helped take international product margin to 77.1% and international pre-Ind AS EBITDA margin to 10.6%.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Meller, which was a USD35 million brand when we acquired it, is tracking to be a $70 million plus brand already."
+     },
+     {
+      "doc": "T3",
+      "quote": "But we have now launched the brand in India across 1,000+ stores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Sunglasses grew strongly, led by Meller, and a flat sequential revenue after Q1 seasonal peak is the normal shape of the year."
+     }
+    ],
+    "watch": "It is a fashion brand with a seasonal April to June peak, management reported running out of stock in several markets, and the UK entity is only newly incorporated."
+   },
+   {
+    "name": "Hustlr Club (complete pair of glasses for ₹500)",
+    "kind": "product",
+    "what": "Hustlr Club offers a frame, lenses and warranty for ₹500, starting with a face scan on the app and collection at a store. It is aimed at first-time buyers in smaller towns and is how management hopes to move from about 30 million customers towards 100 million. Management says it took years to get costs low enough and that it now works profitably, helped by making the frames in India.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described in May 2026 as this year's campaign; the largest-ever customer onboarding through it was reported for the April to June 2026 quarter",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "It is one of the ways how we hope the next 100 million Indians find us.",
+     "market": "By 2030, 94 crore Indians will require glasses"
+    },
+    "numbers_note": "No revenue or unit figure is given; management says only that lakhs joined in the quarter.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "At ₹500 a pair, every lakh of pairs is only ₹5 crore, so lakhs of customers a quarter is tens of crores against quarterly sales of ₹2,845 crore. Its value is in volume and new customers who may later buy more, which the documents do not quantify.",
+    "earnings_effect": "Management says the unit economics work after customer acquisition cost and that lower price points carry a higher percentage margin, though less absolute profit per pair; it can pull reported average selling price down in a quarter.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have said too little about Hustlr Club. A face scan on the app and a complete pair, frame, lenses, and warranty, all for ₹500."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, Hustlr right now is our most exciting project, I would say. It is still very early in the journey."
+     },
+     {
+      "doc": "T2",
+      "quote": "It took us too long to crack the ₹500 pair. The customer was ready, but our costs were not. But now we can do it profitably."
+     }
+    ],
+    "watch": "Whether these customers come back and trade up, and whether existing customers trade down to it, is not yet shown; management itself calls the project nascent."
+   },
+   {
+    "name": "B by Lenskart smart glasses",
+    "kind": "product",
+    "what": "B is Lenskart's own smart-glasses product, with hardware, firmware, software and app built in-house. The first version takes photos and videos, logs meals and lets the wearer talk to an AI assistant. It began shipping to a sign-up list around April 2026 and reached 500 stores in late October 2026. Management's case is that smart glasses will be prescription glasses sold through optical stores, which is where Lenskart is strong.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Soft launch in the January to March 2026 quarter; first glasses around April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We are not projecting material revenue contribution in the near term.",
+     "market": null
+    },
+    "numbers_note": "No revenue or price is stated. In August 2026 management cited 80,000 plus sign-ups and a few hundred glasses shipping daily.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says it is not projecting material revenue in the near term and is not trying to over-accelerate. A few hundred units a day is small against about 40 million eyewear units a year, and no price is given to size it further.",
+    "earnings_effect": "Investment phase: management says it is stepping up R&D spending for smart eyewear and is not focused on sales yet. Margin on the product is not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have just now managed to put this in 500 of our stores."
+     },
+     {
+      "doc": "T1",
+      "quote": "What we are noticing so far is that about 90% of people are buying it with prescription and with an eye test."
+     },
+     {
+      "doc": "T4",
+      "quote": "We are not projecting material revenue contribution in the near term."
+     }
+    ],
+    "watch": "Large technology companies are entering smart glasses, management expects a flood of products, and it says no one has yet found a form factor that is a clear winner."
+   },
+   {
+    "name": "Remote optometry (one optometrist testing eyes in many stores)",
+    "kind": "technology",
+    "what": "An optometrist in one city runs eye tests by video for customers in distant stores, using the company's own software. It removed the need to find an optometrist in every small town. Management credits it for the jump in eye tests and for being able to open almost a store a day in Tier 2 and smaller towns.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "168 stores at March 2025, 623 at March 2026, 934 at September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "100 million pairs a year needs 80 million eye tests.",
+     "market": null
+    },
+    "numbers_note": "No revenue is attributed to it. India eye tests were 70 lakh in the September 2026 quarter, up 44%, and India eyewear units rose 26.5%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is an enabler of store growth and eye-test volume, not a revenue line, and the documents do not say how much of sales comes from stores that depend on it. It is now in 934 of 2,868 India stores.",
+    "earnings_effect": "Management says it lets the same optometrist produce more output, which supports operating leverage on employee cost; no figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Definitely remote optometry unlocks this for us, and that is the reason why we have been able to open almost a store per day this quarter in Tier 2+. This was not possible a year ago."
+     },
+     {
+      "doc": "T1",
+      "quote": "Remote optometry now in 934 stores, and also Drysh, the AI-assisted eye test, is in pilot."
+     }
+    ],
+    "watch": "Eye tests are growing much faster than units sold (44% against 26.5% in India), so conversion of tested customers into buyers is the open question."
+   },
+   {
+    "name": "Drysh AI-assisted self eye test",
+    "kind": "technology",
+    "what": "Drysh is an eye test run by the company's own AI model, with an optometrist logged in to monitor it during the pilot. Management says remote optometry lets an optometrist do about twice as many tests, while this could allow about twenty times as many. It is live in a few pilot stores.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Entered pilot stores in the April to June 2026 quarter",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is a pilot of a testing method, not a revenue line, and the documents give no figure to size it.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So yes, in my view, this is going to be a big breakthrough, but there is still time before we perfect it."
+     }
+    ],
+    "watch": "Accuracy in a sensitive health-related area is still being measured, and management gives no date for a wider rollout."
+   },
+   {
+    "name": "Hyderabad centralised manufacturing facility",
+    "kind": "capacity",
+    "what": "Lenskart is building a new plant in Hyderabad, seven minutes from the airport, designed for 50 million pairs a year under one roof. The company sold about 40 million eyewear units in the last twelve months, so this is a large step up in capacity. It is also meant to move more frame and lens making to India and to speed delivery, including to international markets.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Investment under way through FY26; around 12 months from commissioning as of November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are looking to expand in the next three years, 3x of the current capacity",
+     "market": null
+    },
+    "numbers_note": "No total project cost is stated. Plant capex was ₹132 crore in the June 2026 quarter, largely for Hyderabad, and plant and other capex was ₹297 crore in the first half of FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The plant supports the whole business and is not a separate revenue line; the documents give its capacity (50 million pairs a year against about 40 million units sold now) but no revenue attached to it.",
+    "earnings_effect": "Management expects more Indian production to lift product margin and reduce currency exposure, and says frames made in India cost at least 20% to 25% less; for now the plant is a capital outlay funded from operating cash flow.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Hyderabad, built for 50 million pairs a year under one roof, and around 12 months from commissioning takes all of this to the next level."
+     },
+     {
+      "doc": "T2",
+      "quote": "This was sufficient to fund our store capex of ₹75 crores and plant capex of ₹132 crores, which were largely pertaining to the Hyderabad facility"
+     }
+    ],
+    "watch": "Commissioning is still about a year away, and the margin gain from Indian production has so far been absorbed by the weaker rupee."
+   },
+   {
+    "name": "Bringing frame and lens manufacturing in-house (India, Thailand joint venture, metal-frames joint venture)",
+    "kind": "capacity",
+    "what": "Lenskart is making far more of its own frames and lenses: 78 lakh frames and 56 lakh lenses in FY26, with frames up 72% and lenses up 52% in the September 2026 quarter. In the past year it took 50% of a Thai frame maker, set up an Indian metal-frames joint venture with a Chinese manufacturer, and raised its stake in its Chinese frame joint venture. The aim is lower cost, less import dependence and less exposure to the rupee.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Frame making began about seven years ago in China and moved to India about two years ago; Thailand stake approved December 2025; metal-frames joint venture incorporated July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 72,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Tooling and plating comes next. More of it in-house and more of it in India",
+     "market": null
+    },
+    "numbers_note": "The 72% is growth in frames manufactured in-house in the September 2026 quarter, not revenue growth. The investor presentation shows ₹7.1 crore paid for the Thai joint venture in the first half of FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost and supply-chain change, not a revenue line; the documents give units made in-house but no sales figure tied to it.",
+    "earnings_effect": "It is the main support for management's long-term 25% pre-Ind AS EBITDA margin aim, with no timeframe given. So far the gain has mostly offset currency: India product margin was 64.0% against 63.4% a year earlier.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This quarter, we manufactured 72% more frames from last year. Every frame moulded in India no longer moves with the dollar, and every step we bring in-house is one less margin we pay outside."
+     },
+     {
+      "doc": "T4",
+      "quote": "So, there is no change in plan, and we are strengthening our frame manufacturing in India. But Thailand just adds to it because it actually derisks our supply chain from China as we are building in India."
+     },
+     {
+      "doc": "F034",
+      "quote": "The Joint Venture is a strategic partnership between the Company and MGL, aimed at strengthening the"
+     }
+    ],
+    "watch": "Raw material is still largely imported, and management says further rupee weakness could keep absorbing the savings in the short term."
+   },
+   {
+    "name": "New Lens Replacement service",
+    "kind": "product",
+    "what": "Customers can bring existing glasses of any brand and have only the lenses replaced. Management used it as a mass customer-acquisition campaign in FY26 and says the customers it brought in turned out to be good ones, with units per customer rising from 1.8 to 1.9.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or volume for the service.",
+    "earnings_effect": "It carries a lower ticket size than a frame-and-lens sale, but management says margin was sustained because many customers upgrade from the entry offer.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "And now we offer a service where you can bring existing glasses from any brand and get lenses replaced."
+     },
+     {
+      "doc": "T3",
+      "quote": "An example of this is the New Lens Replacement program we launched last year."
+     }
+    ],
+    "watch": "It is run as a campaign, so its contribution rises and falls with promotion and it makes year-on-year comparisons harder."
+   },
+   {
+    "name": "Children's eye tests and myopia-management lenses",
+    "kind": "customer_class",
+    "what": "From January 2026 Lenskart began eye tests for children aged 8 and above in all India stores, using its own technology. It is also building myopia-management lenses for children as a category. Management points to rising childhood myopia as a long-term source of demand.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Kids eye tests from January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "About 70% of adults and 40% of children in India have some form of vision impairment"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or target is given for children's eyewear.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "I am glad to announce that from January this year, we started Kids Eye Test for children aged 8+ for the first time across all our stores in India."
+     },
+     {
+      "doc": "T1",
+      "quote": "Myopia management lenses for children are a category we are building."
+     }
+    ],
+    "watch": "The myopia-management lens category is described only as being built, with no sales evidence yet."
+   },
+   {
+    "name": "Lenskart evolv concept store",
+    "kind": "product",
+    "what": "A single new-format store in Worli, Mumbai, meant to raise the brand's aspiration and test new ways of presenting eyewear. Management calls it a pilot, says the first month's response was very positive, and has not decided how many more to open.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Opened about a month before the November 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It is one store out of 3,624 and management has no rollout plan.",
+    "earnings_effect": "Not stated; management says the goal is not a higher selling price but learning to apply in other stores.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, it is a pilot, it was a pilot in many senses."
+     },
+     {
+      "doc": "T1",
+      "quote": "It opened in Utopia City, Worli, Mumbai, on a belief that the future of eyewear will be shaped not just by the products we create, but by how people discover and experience them."
+     }
+    ],
+    "watch": "It is a brand experiment with no stated economics."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-30",
+    "kind": "joint_venture",
+    "with": "Mingfeng Glassesworld Limited, China",
+    "what": "Indian joint venture company, Lenskart Metalframes Private Limited, incorporated to make metal frames in India.",
+    "opens": "Local manufacture of metal frames and less dependence on imports.",
+    "value_cr": null,
+    "doc": "F034",
+    "quote": "The Joint Venture is a strategic partnership between the Company and MGL, aimed at strengthening the"
+   },
+   {
+    "date": "2025-12-22",
+    "kind": "joint_venture",
+    "with": "Matt Optical Co., Ltd. (Marco Optical (Thailand) Co., Ltd, called Sunrise Thailand)",
+    "what": "Lenskart's Singapore subsidiary approved buying 50% of a Thai frame manufacturer, making it a 50:50 joint venture.",
+    "opens": "A frame-manufacturing base in Thailand that reduces reliance on China and serves Southeast Asia.",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "Upon aforesaid acquisition, Sunrise Thailand will become a Joint Venture between Lenskart Singapore"
+   },
+   {
+    "date": "2026-08-12",
+    "kind": "acquisition",
+    "with": "Baofeng Framekart Technology Limited (China frame joint venture)",
+    "what": "Board approved buying an additional equity stake in the existing Chinese frame-making joint venture; a trading subsidiary of it was incorporated in Wenzhou on 14 August 2026.",
+    "opens": "More control over frame supply from China.",
+    "value_cr": null,
+    "doc": "F037",
+    "quote": "acquisition of additional stake in Baofeng Framekart Technology Limited, a Joint Venture entity of the Company, through its wholly owned subsidiary Lenskart Solutions Pte. Ltd., Singapore"
+   },
+   {
+    "date": "2025-12-24",
+    "kind": "technology_tie_up",
+    "with": "iiNeer Corp., Ltd. (Republic of Korea)",
+    "what": "Investment of KRW 3 billion (about ₹18.6 crore) for 29.24% of a Korean start-up.",
+    "opens": "Proprietary eye-testing and lens-cutting equipment, which the filing says should lower equipment capital expenditure over time.",
+    "value_cr": 18.6,
+    "doc": "F013",
+    "quote": "Lenskart Singapore will be investing in iiNeer, a Korea-based startup, which is focused on developing"
+   },
+   {
+    "date": "2026-06-09",
+    "kind": "acquisition",
+    "with": "Quantduo Technologies Private Limited (GeoIQ)",
+    "what": "Bought the remaining 7.65% in two steps, taking the location-analytics company from 92.35% to 100%.",
+    "opens": "Full ownership of the site-selection platform used to choose store locations, now being extended to international markets.",
+    "value_cr": null,
+    "doc": "F028",
+    "quote": "Quantduo has become a wholly-owned subsidiary of the Company."
+   },
+   {
+    "date": "2026-09-13",
+    "kind": "acquisition",
+    "with": "Dimension NXG Private Limited (Ajna)",
+    "what": "Bought a further 1.80% for ₹79.97 million, taking the holding in this associate from 4.84% to 9.01% over three purchases.",
+    "opens": "Not stated in the filing excerpt.",
+    "value_cr": 8.0,
+    "doc": "F043",
+    "quote": "acquisition of an additional stake in its associate entity, Dimension NXG Private Limited."
+   },
+   {
+    "date": "2026-09-23",
+    "kind": "acquisition",
+    "with": "Le Petit Lunetier Paris SAS, France",
+    "what": "Further investment of EUR 0.248 million (about ₹2.71 crore) for an additional 2.52%, taking the holding in this French eyewear brand to 34.34%.",
+    "opens": "A larger stake in a French eyewear brand already in Lenskart's brand portfolio.",
+    "value_cr": 2.71,
+    "doc": "F044",
+    "quote": "acquisition of an additional stake in in Le Petit Lunetier Paris SAS, France, through its wholly owned subsidiary NESO Brands Pte. Ltd., Singapore"
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Rodenstock and Tokai",
+    "what": "Lenskart both manufactures and holds the brand licence for these premium lens brands, making them in its own factory with certain raw materials and design input from the brand owners.",
+    "opens": "High-end progressive lenses priced at ₹30,000 plus, first in India and now extending to international markets.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "we are both manufacturing and brand licensing partners for these brands"
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Under Armour",
+    "what": "Launched as an exclusive brand in Lenskart's stores.",
+    "opens": "One of the first third-party brands in a portfolio that has been almost entirely own-brand.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We just launched Under Armour as an exclusive brand, the first one of the few third-party brands that we are bringing in."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Designer Masaba (John Jacobs collaboration)",
+    "what": "A designer collection under the John Jacobs brand, followed by one with designers Shantanu and Nikhil.",
+    "opens": "Premium designer frames, which management says contributed to the higher India selling price.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "This quarter we have launched John Jacobs with Masaba."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A growing share of the population needs vision correction, in India and in Southeast Asia, and many people have never had an eye test.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "By 2030, 94 crore Indians will require glasses, and this is the goal."
+   },
+   {
+    "condition": "The rupee has weakened sharply against the Chinese yuan, raising the cost of imported frames and raw materials for the India business.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, if you see the INR versus RMB exchange rate, if you look a few quarters back, it used to be around ₹11 or ₹12 to RMB. Now it is ₹14.2 as of today."
+   },
+   {
+    "condition": "There are too few optometrists to test eyes at the scale the company wants, which is why it is building remote and AI eye tests.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The world trains too few optometrists. India, barely a few thousand a year. You cannot train your way to a billion tested eyes."
+   },
+   {
+    "condition": "Buyers are moving from expensive traditional opticians to direct-to-consumer eyewear brands, including in organised markets such as Japan.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "But what is happening is people are moving from expensive traditional opticians to D2C brands."
+   },
+   {
+    "condition": "GST on eyewear in India was cut from 12% to 5% in 2025 and the company passed it on in prices; management later said the December 2025 quarter's growth was not a GST story.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T5",
+    "quote": "And I would say GST, coming to your second question, definitely has unlocked more demand, because it was a category which was sitting at 12% GST, which has now come at 5%."
+   }
+  ],
+  "summary": "Lenskart is an established eyewear retailer and most of what drives its numbers is more of the same: more stores, more eye tests and operating leverage. The new things that are already large are premium lenses in India (over ₹1,500 crore of Owndays premium lens sales plus about ₹250 crore of Rodenstock and Tokai, roughly 17% of trailing sales) and the acquired Meller sunglasses brand (tracking to US$70 million plus, about ₹595 crore or under 6% of sales, double its size at acquisition). The ₹500 Hustlr Club pair and the B smart glasses are genuinely new but small: Hustlr is a volume and customer-acquisition play worth little in direct revenue, and management says it is not projecting material revenue from smart glasses. Remote optometry, now in 934 stores, is the technology that made the smaller-town store rollout possible, and the AI eye test is still a pilot. On earnings, the Hyderabad plant (50 million pairs a year, about 12 months from commissioning) and in-house frame and lens making underpin management's long-term 25% pre-Ind AS EBITDA margin aim against 13.8% last quarter, but it gives no timeframe. Still unproven are whether ₹500 customers repeat and trade up, whether Indian manufacturing gains show up in margin once currency stops absorbing them, and whether smart glasses become a business at all against much larger technology companies.",
+  "nothing_new_because": null
+ }
+}

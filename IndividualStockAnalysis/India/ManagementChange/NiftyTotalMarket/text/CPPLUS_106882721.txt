@@ -1,0 +1,194 @@
+December 9, 2026
+To,
+National Stock Exchange of India Limited
+Exchange Plaza
+Plot no. C/1, G Block
+Bandra Kurla Complex, Bandra (E)
+Mumbai 400 051
+
+BSE Limited
+Phiroze Jeejeebhoy Towers
+Dalal Street
+Mumbai 400 001
+
+Symbol: CPPLUS
+ISIN: INE819V01029
+
+Scrip Code: 544466
+ISIN: INE819V01029
+
+Dear Sir / Madam,
+Sub.: Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations,
+2015 pertaining to outcome of Board Meeting
+Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (“SEBI
+Listing Regulations"), read with SEBI circulars issued by SEBI, time to time, as amended, we wish to inform that the
+Board of Directors (“ Board”) of the Company at their meeting held today i.e. Wednesday, December 9, 2026, interalia, considered and approved Acquisition of 30.66% of the issued share capital of ThroughTek Co., Ltd. ("TUTK" or
+the "Target Company") for an aggregate cash consideration proposed to be paid in USD equivalent up to NT$459.72
+million ("Proposed Transaction").
+In this regard, upon approval by the Board, the Company has executed, (i) a Share Subscription Agreement ("SSA")
+with the Target Company, in respect of the subscription to 12,000,000 new common issued shares of TUTK; and (ii)
+a Shareholders' Agreement ("SHA") with the major shareholder of TUTK, setting out the governance and shareholder
+rights framework in relation to the Proposed Transaction. The Company and TUTK have also agreed to enter into
+Cloud Platform Development, Maintenance and Service Agreement (the "Commercial Collaboration Agreement" or
+"CCA") to facilitate long-term strategic cooperation in the areas of IoT cloud services, smart imaging and related
+technologies.
+The relevant particulars as required under Regulation 30 of the SEBI Listing Regulations and SEBI Master Circular
+dated January 30, 2026, are enclosed herewith as Annexure I.
+The Board meeting commenced at 16:18 PM (IST) and concluded at 16:35 PM (IST).
+This intimation will also be hosted on the Company's website viz. https://www.adityagroup.com/
+Kindly take the same on record.
+For and on behalf of Aditya Infotech Limited
+signed by
+Roshni Digitally
+Roshni Tandon
+Date: 2026.12.09
+Tandon 17:06:10 +05'30'
+
+Roshni Tandon
+Company Secretary & Compliance Officer
+Encl: As above
+
+
+Annexure I
+
+Acquisition (including agreement to acquire):
+S.No.
+1.
+
+Particulars
+Remarks
+Name of Target Entity, details in brief TUTK is a company incorporated in Taipei, Taiwan
+such as size, turnover etc
+in July 2008. It provides IoT cloud service
+platform solutions. Its principal product is the
+"Kalay Platform", which offers peer-to-peer
+(P2P), real-time communication (RTC) and cloud
+services for connected devices. TUTK holds
+ISO/IEC 27001, 27017 and 27018 certifications
+and complies with GDPR and CCPA. Its common
+shares are registered on the Emerging Stock
+Board of the Taipei Exchange (TPEx), Taiwan.
+Share Capital: The Target Company has an issued
+and paid-up share capital of NT$/ 271,438,700,
+comprising 27,143,870 equity shares of NT$ 10
+each.
+Turnover: NT$ 352,378,000.00 for FY ending
+December 31, 2025
+Turnover for the preceding financial years is
+provided at S. No. 10 below.
+
+2.
+
+Whether the acquisition would fall
+within related party transaction(s) and
+whether
+the promoter/ promoter group/group
+companies have any interest in the
+entity being acquired? If yes, nature of
+interest and details thereof and whether
+the same is done at “arm’s length”
+
+The proposed transaction does not fall within the
+purview of related party transactions. None of
+the Promoters, Promoter Group or Group
+Companies of the Company has any interest in
+the Target Company.
+
+3.
+
+Industry to which the entity being
+acquired belongs
+
+Information Technology – IoT Connectivity and
+Video Surveillance Solutions
+
+4.
+
+Objects and impact of acquisition The Proposed Transaction is a strategic
+(including but not limited to, disclosure investment aimed at establishing a commercial
+of reasons
+and technology collaboration between the
+Company and the Target Company, including
+integration of the Target Company’s connectivity
+
+
+for acquisition of target entity, if its technology and deployment of IoT Cloud services
+business is outside the main line of platform.
+business of the listed entity)
+The business of the Target Company is
+complementary to, and not outside, the main
+line of business of the Company.
+5.
+
+Brief details of any governmental or The investment by the Company falls under the
+regulatory approvals required for the automatic route under the Foreign Exchange
+acquisition
+Management (Overseas Investment) Rules, 2022
+and shall be reported to the Reserve Bank of
+India through the authorized dealer bank, as
+applicable.
+Further, the proposed transaction is subject to
+approval of the Department of Investment
+Review (DIR), Ministry of Economic Affairs,
+Taiwan.
+
+6.
+
+7.
+
+8.
+
+Indicative time period for completion of The Proposed Transaction is expected to be
+the acquisition
+completed by March 31, 2027, or such extended
+date as may be mutually agreed between the
+parties in accordance with the SSA.
+Consideration
+whether
+cash Cash
+consideration or share swap or any other
+form and
+details of the same
+Cost of acquisition and/or the price at Acquiring approximately 30.66% of the issued
+which the shares are acquired
+share capital of TUTK through subscription to
+12,000,000 newly issued common shares by way
+of private placement, for an aggregate cash
+consideration proposed to be paid in USD
+equivalent up to NT$459.72 million.
+The shares are being acquired at NT$38.31 per
+share.
+
+9.
+
+Percentage of shareholding / control 30.66% of the issued share capital of ThroughTek
+acquired and / or number of shares Co., Ltd. ("TUTK"), upon completion of the
+acquired
+Proposed Transaction. The Company will
+subscribe to 12,000,000 newly issued common
+shares of TUTK by way of private placement.
+
+
+10.
+
+Brief background about the entity
+acquired in terms of products/line of
+business acquired, date of incorporation,
+history of last 3 years turnover, country
+in which the acquired entity has
+presence and any other significant
+information (in brief)
+
+Established in July 2008, Target Company initially
+focused on P2P connectivity software
+technology. Building upon this foundation, the
+company subsequently launched the “Kalay
+Platform,” focusing on providing video-related
+cloud services.
+Turnover for the last three financial years:
+FY ending December 31, 2025: NT$ 352,378,000
+FY ending December 31, 2024: NT$ 267,970,000
+FY ending December 31, 2023: NT$ 156,260,000
+Country of presence: Taiwan
+
+

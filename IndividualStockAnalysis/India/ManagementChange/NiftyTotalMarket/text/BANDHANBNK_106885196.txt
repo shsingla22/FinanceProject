@@ -1,0 +1,57 @@
+--- CIM_15994_WebXMLFile_20261211_185549951_2.xml (the exchange's structured disclosure) ---
+NSESymbol: BANDHANBNK ; Name Of The Company: BANDHAN BANK LIMITED ; Scrip Code: 541153 ; MSEISymbol: NOTLISTED ; ISIN: INE545U01014 ; Whether Disclosure Filed For Listed Entity: true ; Relationship With The Listed Entity: Listed Entity (self) ; Whether Event Or Information Is An Outcome Of Board Meeting: false ; Date Of Occurrence Of Event Or Information: 2026-12-11 ; Time Of Occurrence Of Event Or Information: 10:04:00 ; Number Of Persons Or Entities For Whom Change Is Being Reported: 1 ; Date Of Report: 2026-12-11 ; Type Of Change: Cessation ; Category Of Cessation: Resignation ; Category For Change: Senior Management Personnel ; Designation Of Designated Person: Head-Commercial & Retail Credit ; Salutation Of Designated Person: Mr. ; Name Of Designated Person: Ravindra Baburaya Gadiyar ; Effective Date Of Reason Of Change: 2027-03-11 ; Salutation: Mr. ; Name Of The Person: Ravindra Baburaya Gadiyar ; Designation Of Person: Head-Commercial & Retail Credit ; Date On Which The Resignation Letter Was Received: 2026-12-11 ; Effective Date Of Resignation: 2027-03-11 ; Reason Of Resignation In Brief: Due to better role opportunity outside the Bank.
+
+--- SE_Disclosure_Change_in_SMP_resignation_11122026_sd_1.pdf ---
+Ref. No.: BBL/SEC/226/2026-27
+December 11, 2026
+BSE Limited
+
+National Stock Exchange of India Limited
+
+Dept. of Corporate Services
+
+The Listing Department
+
+Phiroze Jeejeebhoy Towers,
+
+Exchange Plaza, C-1, Block G,
+
+Dalal Street,
+
+Bandra Kurla Complex, Bandra (E),
+
+Mumbai - 400 001
+
+Mumbai - 400 051
+
+BSE Scrip Code: 541153
+
+NSE Symbol: BANDHANBNK
+
+Dear Sir/Madam,
+Sub.: Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure
+Requirements) Regulations, 2015 (‘SEBI LODR’) – Change in Senior Management
+Pursuant to the provisions of Regulation 30 and other applicable provisions, if any, of the SEBI LODR,
+Bandhan Bank Limited (‘Bank’) would like to inform that Mr. Ravindra Baburaya Gadiyar, HeadCommercial & Retail Credit of the Bank, has tendered his resignation vide letter dated December 11, 2026
+(copy enclosed), due to better role opportunity outside the Bank. In terms of the policies of the Bank, his
+last working day with the Bank would be March 10, 2027.
+You are requested to take note of the above.
+This disclosure is being simultaneously uploaded on the Bank’s website at www.bandhan.bank.in.
+Thank you.
+Yours faithfully,
+for Bandhan Bank Limited
+signed by
+INDRANIL Digitally
+INDRANIL BANERJEE
+2026.12.11
+BANERJEE Date:
+18:30:22 +05'30'
+
+Indranil Banerjee
+Company Secretary
+Encl.: As above
+
+
+1
+
+

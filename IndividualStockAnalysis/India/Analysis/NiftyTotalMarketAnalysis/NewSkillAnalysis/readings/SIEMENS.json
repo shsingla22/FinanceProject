@@ -1,0 +1,728 @@
+{
+ "symbol": "SIEMENS",
+ "stamp": "dbc3caf8bffd3d4a17aae64f90c62d8f",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:40:42",
+ "usage": {
+  "input": 104813,
+  "output": 15191,
+  "seconds": 137
+ },
+ "cost_usd": 1.4461439999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 18897.0,
+   "sales_prev_ttm_cr": 16397.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 5734.0,
+   "sales_growth_latest_quarter": 0.1702040816326531,
+   "opm_pct": 11.0,
+   "industry": "Heavy Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 72
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106874497",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106653800",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2025-12-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106471212",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-25",
+    "title": "Investor presentation",
+    "doc_id": "106870194",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-05-28",
+    "title": "Investor presentation",
+    "doc_id": "106644772",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Siemens Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106444334",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106455566",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106458850",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106459441",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106463388",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Updates — 'Information pursuant to Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106478752",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106484970",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106521857",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Board meeting held on February 06, 2026.",
+    "doc_id": "106523416",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Siemens Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106523426",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106523441",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — 'Disclosure pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106534940",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Updates — ''.",
+    "doc_id": "106550448",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — 'Updates'.",
+    "doc_id": "106605963",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Change in Financial Year — change in Financial Year",
+    "doc_id": "106623448",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Extension of Annual General Meeting — extension of Annual General Meeting",
+    "doc_id": "106641070",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Siemens Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106641602",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106641623",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106650470",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'TDS Communication On Dividend For Financial Year ended March 31, 26'.",
+    "doc_id": "106684210",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Updates — 'Intimation to Members - Annual Report FY 2026'.",
+    "doc_id": "106697571",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the Financial Year 2024-26 along with Independent Practitioner s Reasonable Assurance Report on the BRSR Core Indicators, provided by Price Waterhouse Chartered Accountants LLP.'",
+    "doc_id": "106701989",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Siemens Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736493",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106737788",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106739142",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106751501",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — ' Intimation of receipt of request for reclassification from promoter category to public category in accordance with Regulation 31A of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 '.",
+    "doc_id": "106773682",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106774291",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Amalgamation/Merger — Order dated September 07, 2026 of the Hon''ble National Company Law Tribunal, Mumbai Bench - inter alia, dispensing the meeting of equity shareholders and unsecured creditors of Transferor Company and Transferee Company, is attached herewith.",
+    "doc_id": "106775966",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-12",
+    "title": "Amalgamation/Merger — the notices to equity shareholders and unsecured creditors of Siemens Limited - Scheme of Amalgamation",
+    "doc_id": "106779637",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Updates — 'Outcome Of Board Meeting - Reclassification From ''Promoter'' Category To ''Public'' Category In Accordance With Regulation 31A Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106784256",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Updates — application to Stock Exchanges for reclassification from \"Promoter\" category to \"Public\" category in accordance with Regulation 31A of the SEBI LODR",
+    "doc_id": "106787867",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Updates — 'Approval for reduction of share capital of C&S Electric Limited (a subsidiary of Siemens Limited)'.",
+    "doc_id": "106794809",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Updates — 'Intimation to physical shareholders to furnish KYC details'.",
+    "doc_id": "106794896",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106804179",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "General Updates — Reduction of share capital of C&S Electric Limited (a subsidiary of Siemens Limited): Receipt of the Certificate from Registrar of Companies",
+    "doc_id": "106830497",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Siemens Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106850480",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Siemens Ltd. sells electrification, automation and rail products, systems and services in India. In the six months to September 2026, Smart Infrastructure (switchgear, grid and building systems) was 56.2% of revenue, Digital Industries (factory and process automation, largely imported from the parent) 21.4%, and Mobility (rail electrification, signalling, rolling stock) 21.2%. Domestic sales were 87% and exports 13%; products and services were 74% and projects 26%. The energy business was demerged earlier, and the Low Voltage Motors business was sold to Innomotics India for ₹2,200 crore on 1 June 2026, so reported figures are for continuing operations.",
+  "new": [
+   {
+    "name": "9,000 HP electric locomotive project (rolling stock for Indian Railways)",
+    "kind": "business_line",
+    "what": "Until 2022 the Mobility business did electrification, signalling and propulsion; it then added rolling stock and won a contract to build and maintain 9,000 HP locomotives for Indian Railways at a factory in Dahod. The first 40 locomotives were dispatched by 31 March 2026 and paid for, and management says it is on target to deliver 80 this year. The contract steps up to 100 a year from 2028 and 160 a year from 2030, with service income starting as each locomotive is delivered.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Rolling stock was added to the portfolio from 2022; the first locomotive was delivered in May 2025 and the first 40 were dispatched by 31 March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 26000,
+     "capex_cr": null,
+     "target": "Deliver 80 locomotives this year and next, then 100 a year from 2028 to 2030, then 160 a year from 2030 to 2035.",
+     "market": null
+    },
+    "numbers_note": "₹26,000 crore is the initially announced contract value; later value adjustments under its price-variation clause are not disclosed. The company does not disclose the project's revenue. The whole Mobility segment had revenue of ₹2,210 crore in the six months to September 2026 (21.2% of sales), up 13.1% per the presentation; the CFO said 30% on the call.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The company gives no revenue for the project; the whole Mobility segment is 21.2% of sales, and the locomotive is named as its main growth driver. Deliveries double from 40 to 80 a year and reach 100 from 2028. An analyst's unconfirmed figure of about ₹10 crore per locomotive would put supply revenue at roughly ₹800-1,000 crore a year, against trailing sales of ₹18,897 crore, before service income.",
+    "earnings_effect": "Revenue and margin are booked on percentage of completion at a blended margin for supply and maintenance. Management says the margin percentage stays similar as deliveries rise and the profit gain comes from volume. Mobility's EBITDA margin was 9.4% in the six months to September 2026 against 8.9% a year earlier, below the company's 10.2%. A price-variation clause covers commodity cost increases.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are absolutely on target. I'm delighted to say we delivered the first year, 40, bang on target. And this year we will deliver 80 as well, bang on target."
+     },
+     {
+      "doc": "T2",
+      "quote": "We have the 26,000 crores that we announced initially."
+     },
+     {
+      "doc": "T1",
+      "quote": "Revenue growth was primarily driven by the ongoing execution of our large locomotive project."
+     }
+    ],
+    "watch": "The delivery schedule doubles and then doubles again, working capital is heavy, and the project's own revenue and margin are not disclosed, so its contribution cannot be checked directly."
+   },
+   {
+    "name": "Data centres as a customer class for Smart Infrastructure",
+    "kind": "customer_class",
+    "what": "Siemens supplies medium- and low-voltage power distribution and building and chiller management systems to data centres in India, for both Indian and global hyperscalers. Management calls it one of the fastest-growing parts of the company and says it is number one or two in its part of the data-centre spend. It says it has enough capacity for now, with room to expand.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Described as a fast-growing vertical across the December 2025, May 2026 and November 2026 calls; no start date is given.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expects and hopes the 8 to 10% share of Smart Infrastructure order income increases over time.",
+     "market": "India's installed data-centre IT load of about 1.5 GW is officially expected to reach 9 GW, and management believes 18-20 GW; it estimates Siemens' portfolio addresses 10 to 20% of data-centre capex."
+    },
+    "numbers_note": "The company does not track revenue by vertical. In May 2026 management said data centres were 'probably' 12 to 15% of the order book excluding the locomotive order, but promised to confirm; the November 2026 call gives 8 to 10% of Smart Infrastructure order income.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Data centres are 8 to 10% of Smart Infrastructure orders, and Smart Infrastructure is 56.2% of revenue, which implies roughly 4.5 to 5.6% of company sales if revenue follows orders. Management expects the share to rise.",
+    "earnings_effect": "Not stated for data centres specifically. Smart Infrastructure's EBITDA margin was 13.7% in the September 2026 quarter, the highest of the three segments, but down from 15.2% a year earlier because of copper, silver and aluminium costs.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "the data center business is roughly in the range of 8 to 10% of our Smart Infrastructure order income."
+     },
+     {
+      "doc": "T2",
+      "quote": "this is one of the fastest-growing portfolio elements for us in the company overall."
+     },
+     {
+      "doc": "T1",
+      "quote": "we do not see a slowing down of the data center market."
+     }
+    ],
+    "watch": "The share figures are rough management estimates that have varied between calls, and analysts raised the risk of a slowdown in US-led AI data-centre investment."
+   },
+   {
+    "name": "Export allocation of bogies, traction motors and gearboxes from the parent",
+    "kind": "order",
+    "what": "On 25 March 2026 the Siemens group allocated ₹1,825 crore of work to Siemens Ltd. to make and supply bogies, traction motors and gearboxes for the parent's use. The bogie factory at Chhatrapati Sambhajinagar (Aurangabad) is now part of the parent's global network of mobility factories and already exports bogies. Deliveries under this allocation run from 2029 to 2039, and expansion of the bogie and Nashik propulsion plants is being examined.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Work allocation received on 25 March 2026; deliveries run from 2029 to 2039.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1825,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The call describes the order as ₹18 billion; the exchange filing gives ₹1,825 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹1,825 crore spread over the ten years from 2029 to 2039 is about ₹180 crore a year, roughly 1% of trailing sales of ₹18,897 crore, and deliveries only begin about three years out.",
+    "earnings_effect": "Not stated for this order. Management says long-term contracts usually carry price-escalation clauses, and that it hopes Mobility exports will pick up.",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "Siemens Limited has received an internal work allocation from its group company for manufacturing and supply of bogies, traction motors and gearboxes, valued at INR 1,825 crores, on March 25, 2026."
+     },
+     {
+      "doc": "T2",
+      "quote": "It will be executed over the period 2029 to 2039."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are exporting out of Aurangabad bogies to our parent company globally."
+     }
+    ],
+    "watch": "Revenue does not start until 2029, the allocation is decided by the parent, and the capex needed to deliver it has not been announced."
+   },
+   {
+    "name": "Goa gas-insulated switchgear and vacuum interrupter capacity",
+    "kind": "capacity",
+    "what": "Siemens is building capacity at its Goa works for medium-voltage gas-insulated switchgear (including 'blue GIS') and vacuum interrupters, for India and for export to the parent's global network. In December 2025 management expected commercial production around October 2026. The November 2026 call says the expansion is on track without confirming production has started.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Vacuum interrupter investment announced in 2023 and the gas-insulated switchgear investment in 2024.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 330,
+     "target": "Commercial production of medium-voltage GIS around October 2026, with vacuum interrupters a couple of months earlier (stated December 2025).",
+     "market": null
+    },
+    "numbers_note": "₹330 crore (INR 3.3 billion) is the stated investment for the gas-insulated switchgear factory only; the vacuum interrupter capex is not given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give the investment but no capacity, revenue or target for the new lines, so there is nothing to size them by.",
+    "earnings_effect": "Management says local manufacturing gives room to expand Smart Infrastructure margins and softens currency effects; no figure is given.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "In 2024, we announced the investment in the factory in Goa as well for gas-insulated switchgears and blue GIS for domestic and for the global markets, an investment of INR 3.3 billion."
+     },
+     {
+      "doc": "T1",
+      "quote": "this expansion continues to be on track in our GIS, but also continued in the vacuum interrupter plant where we continue to localize more and more components and expand capacities as well in Goa."
+     }
+    ],
+    "watch": "The start of commercial production is not confirmed in the latest call, and no revenue or export volume from the new lines is stated."
+   },
+   {
+    "name": "Kavach train-protection signalling",
+    "kind": "product",
+    "what": "Kavach is Indian Railways' train-protection system, with an onboard unit and a trackside unit. Siemens has built capacity and an engineering team for it and holds one developmental order from Indian Railways, now being executed. Management says it will bid for further Kavach orders once that is done.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "A first developmental order was already in hand by December 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management says the entire 67,000 km rail network still needs the latest signalling, of which 24,000 km has already been ordered."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value, revenue or target is given for Kavach; only the size of the rail network to be covered is stated.",
+    "earnings_effect": "Not stated. Higher R&D spending for portfolio expansion cost Mobility about 20 basis points of margin in the six months to September 2026.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We already have one order. It's called a developmental order from the Indian Railways for Kavach."
+     },
+     {
+      "doc": "T1",
+      "quote": "we are ready to start bidding for further Kavach orders."
+     },
+     {
+      "doc": "T3",
+      "quote": "We want to be a serious player in Kavach."
+     }
+    ],
+    "watch": "Siemens has not yet completed the developmental order or won a commercial Kavach tender, and the timing of railway tenders is not visible to it."
+   },
+   {
+    "name": "High-speed rail signalling (Ahmedabad–Mumbai line)",
+    "kind": "order",
+    "what": "In the April-June 2025 quarter Siemens won the signalling contract for the Ahmedabad–Mumbai high-speed rail line, based on ETCS technology, which management calls the first of its kind in India. It extends the signalling business into high-speed rail. No value or execution update is given in the later calls.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Won in the third quarter of the year to September 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents do not state the order value.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value or revenue is stated for this contract.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "we have won the high-speed rail signaling, the first one in India"
+     }
+    ],
+    "watch": "It is a single project with no stated value, and the documents name no follow-on high-speed tenders."
+   },
+   {
+    "name": "Industrial AI and engineering software (Eigen Engineering product)",
+    "kind": "product",
+    "what": "Siemens has launched an AI-based engineering product aimed at small and medium enterprises and showcased 'AI for the Real World' at its Innovation Day, which drew record customer attendance. Management expects software adoption to pull through automation hardware later. Earlier calls say the main software layer is sold by a separate Siemens company outside Siemens Ltd.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described as launched on the November 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given, and management says it is not yet at a stage to affect sales or profit materially.",
+    "earnings_effect": "Management says it will not yet make a material impact on the top line or bottom line.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The rate of adoption is starting, but I don't see us yet at a stage where it will make a material impact on the top line or bottom line of ours."
+     }
+    ],
+    "watch": "Adoption of industrial AI in India is at an early stage, and part of the software revenue would accrue to a Siemens entity outside the listed company."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-03-25",
+    "what": "Internal work allocation to manufacture and supply bogies, traction motors and gearboxes for export, to be delivered over 2029 to 2039",
+    "customer": "Siemens group company (parent)",
+    "value_cr": 1825,
+    "new_segment": false,
+    "doc": "F014",
+    "quote": "Siemens Limited has received an internal work allocation from its group company for manufacturing and supply of bogies, traction motors and gearboxes, valued at INR 1,825 crores, on March 25, 2026."
+   },
+   {
+    "date": null,
+    "what": "Increase in the value of the 9,000 HP locomotive order, booked in the July-September 2026 quarter; the amount is not disclosed, and total Mobility orders that quarter were about ₹2,130 crore",
+    "customer": "Indian Railways",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In Q2, New Orders were INR 21 billion compared to INR 6.9 billion in the prior quarter."
+   },
+   {
+    "date": null,
+    "what": "Rail electrification order for catenary systems over about 102.5 track km on the Rishikesh–Karnaprayag line",
+    "customer": "Rail Vikas Nigam Limited (RVNL)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "we won a large rail electrification order for catenary systems for over 100 kilometers of catenary to be laid for RVNL."
+   },
+   {
+    "date": null,
+    "what": "Power distribution, facility management, automation, IT-OT integration and cybersecurity for a semiconductor assembly and test (OSAT) plant in Gujarat, combining Smart Infrastructure and Digital Industries",
+    "customer": "A leading semiconductor player (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We also were able to receive an order from a leading semiconductor player for their OSAT facility in Gujarat."
+   },
+   {
+    "date": null,
+    "what": "Distributed control system automation for a new float glass production line",
+    "customer": "A leading float glass manufacturer (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "we had DCS automation for a new production line in a leading player in the float glass manufacturing"
+   }
+  ],
+  "order_book": {
+   "value_cr": 47030,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "Order Backlog stands at INR 470 billion"
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-26",
+    "kind": "acquisition",
+    "with": "C&S Electric Limited (minority shareholders)",
+    "what": "A tribunal-approved capital reduction cancels the 0.78% of C&S Electric held by other shareholders, taking Siemens from 99.22% to full ownership.",
+    "opens": "Nothing new; it only tidies up ownership of a low-voltage switchgear subsidiary Siemens already controls.",
+    "value_cr": null,
+    "doc": "F033",
+    "quote": "Once the C&S Capital Reduction is completed / implemented, C&S will become a wholly owned subsidiary of the Company."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Sharp rises in copper, silver and aluminium prices and a weaker rupee against the euro have raised material cost from 70% to 73% of revenue. The CFO cut the Digital Industries margin corridor from 6-8% to 5-7%.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Year on year, the margin is still 180 basis points lower, held back by higher input costs, driven by commodity prices and foreign exchange rates."
+   },
+   {
+    "condition": "Siemens and its peers have raised list prices in automation and switchgear; only part has stuck, and it takes three to four months to show, with no price war reported.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So, yes, there have been two price increases that we have announced across our DI and SI portfolio."
+   },
+   {
+    "condition": "Private capital spending is picking up across industries while public infrastructure spending holds steady, supporting orders in all three segments.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Private CapEx now for the third quarter almost, continues to pick up."
+   },
+   {
+    "condition": "Data-centre construction in India by Indian and global hyperscalers continues to grow, driving demand for power distribution and building management systems.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "we do not see a slowing down of the data center market."
+   },
+   {
+    "condition": "The India–EU free trade agreement is expected to take effect around January 2027, cutting tariffs on most trade; the benefit to Siemens is mainly indirect, through customers' exports.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "while this has a limited direct impact on our business, it will, however, create an expanded market for us"
+   }
+  ],
+  "summary": "The one genuinely new business at Siemens Ltd. is rolling stock: the ₹26,000 crore 9,000 HP locomotive contract for Indian Railways, where deliveries are doubling from 40 to 80 a year and step up to 100 from 2028. Its revenue is not disclosed, but it is the main driver of the Mobility segment (21.2% of sales) and could plausibly be 5 to 10% of company sales in three years. Data centres are the other meaningful growth area, at 8 to 10% of Smart Infrastructure orders, or about 5% of the company. The ₹1,825 crore export allocation from the parent only delivers from 2029 and is about 1% of sales a year. Kavach signalling, high-speed rail signalling, the Goa switchgear capacity and the AI engineering software are either early or unsized. A metro rolling-stock factory remains under review with no step taken. On earnings, the new work adds volume at margins below the company average, while the bigger swing factor is input costs: EBITDA margin was 11.0% in the latest quarter against 12.8% a year earlier, and management cut the Digital Industries margin corridor to 5-7% from 6-8%. Still unproven are the locomotive ramp-up, how much of the price increases stick, and whether Kavach and the parent's export work turn into revenue of any size.",
+  "nothing_new_because": null
+ }
+}

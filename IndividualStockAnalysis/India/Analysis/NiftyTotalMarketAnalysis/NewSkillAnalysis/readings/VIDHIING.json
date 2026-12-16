@@ -1,0 +1,435 @@
+{
+ "symbol": "VIDHIING",
+ "stamp": "cd2d4d3cb7b10808202a2914d453af10",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:32:18",
+ "usage": {
+  "input": 79244,
+  "output": 12572,
+  "seconds": 116
+ },
+ "cost_usd": 1.136832,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 500.0,
+   "sales_prev_ttm_cr": 372.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 137.0,
+   "sales_growth_latest_quarter": 0.8266666666666667,
+   "opm_pct": 19.0,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 1237
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106836431",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106629076",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450149",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-26",
+    "title": "Investor presentation",
+    "doc_id": "106828412",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106715635",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — for the financial result",
+    "doc_id": "106434707",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Updates — 'Re-submission of Readable Result '.",
+    "doc_id": "106465262",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106505204",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Vidhi Specialty Food Ingredients Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106515717",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Vidhi Specialty Food Ingredients Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106622275",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Vidhi Specialty Food Ingredients Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715004",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — 'outcome of Board Meeting '.",
+    "doc_id": "106715117",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 11, 2026.",
+    "doc_id": "106736909",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Appointment — Appointment of Chetan P Bavishi as Independent Director of the company w.e.f. August 11, 2026.",
+    "doc_id": "106737017",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106764596",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Vidhi Specialty Food Ingredients Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106828203",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Cessation — Cessation of Mr Ashit Doshi as Independent Director of the company w.e.f. October 26, 2026.",
+    "doc_id": "106828210",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106828425",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106828448",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — 'Financial Result Readable '.",
+    "doc_id": "106857214",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Vidhi Specialty Food Ingredients makes synthetic food-grade colours, lakes, blends and drug-and-cosmetic dyes at Roha (Maharashtra) and Dahej (Gujarat), with stated capacity of about 7,500 tonnes a year. It sells to food, beverage, confectionery, pharmaceutical, cosmetics, personal-care and pet-food makers in over 80 countries, and management said in November 2025 that about 95% of revenue is exports. In the half year to September 2026, manufacturing sales were ₹208.2 crore and trading sales ₹74.6 crore of total revenue of ₹282.8 crore. Management calls the trading (spot sales of surplus raw materials and petrochemical derivatives at 3-4% margins) momentary and says investors can ignore it.",
+  "new": [
+   {
+    "name": "New Dahej speciality product line (Project 2)",
+    "kind": "business_line",
+    "what": "A new plant on a 16,834 square metre plot at Dahej GIDC for an undisclosed 'value-added and forward integrated' product line, planned at 300 tonnes a month in two phases. The presentation lists end uses in cosmetics and personal care, plastics, paints and coatings, printing inks, automotive, packaging, textiles and electronics, most of which the company does not serve today. A pilot plant is making samples for potential customers, drawings are being finalised and construction is scheduled for the January-March 2027 quarter. It is the largest new thing here: management puts its revenue potential at ₹225-250 crore.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Land allotted on 3 April 2025; construction scheduled to begin in the last quarter of FY2026-27; commissioning targeted around the middle to end of FY28.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 75,
+     "target": "Revenue 'to the tune of INR225 crores to INR250 crores' from the ₹75 crore investment (October 2026 call); in May 2026 the figure given was ₹125-150 crore of sales in the first phase.",
+     "market": null
+    },
+    "numbers_note": "Capex is stated as a range of ₹75-85 crore; the lower end is entered. About ₹18 crore had already been spent on the land (November 2025 call). The revenue expectation rose from ₹125-150 crore 'in the first phase' (May 2026) to ₹225-250 crore (October 2026) without explanation of whether the later figure covers both phases.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management's ₹225-250 crore is 45-50% of the last four quarters' sales of ₹500 crore, and roughly a third of sales once added to that base. The earlier first-phase figure of ₹125-150 crore would be nearer 20-23% of the enlarged base, and the plant only starts up in mid-to-late FY28, so reaching the higher band within three years depends on a fast ramp-up.",
+    "earnings_effect": "Management says the segment has relatively limited competition and attractive margin potential, and describes the line as very high margin; no margin figure is given. Capex is to be met mostly from internal accruals with possibly a small term loan, and dividends have been stopped to fund it.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The revenue generation that we expect by investing this INR75 crores is to the tune of INR225 crores to INR250 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "The expected capital investment will be approximately to the tune of INR75 crores to INR85 crores with a commissioning targeted around the middle to end of FY28."
+     },
+     {
+      "doc": "T2",
+      "quote": "And in the first phase, we will hope to get about anywhere between INR125 crores to INR150 crores of sales at capex."
+     }
+    ],
+    "watch": "The product is undisclosed, construction has not started, customer approvals are still at sampling stage and the revenue figure nearly doubled between two calls without explanation."
+   },
+   {
+    "name": "CoatIcon tablet coating systems for pharma (Project 1)",
+    "kind": "business_line",
+    "what": "A range of ready-made tablet coating systems sold to makers of solid oral dosage medicines, under the brand CoatIcon. The company holds the EXCiPACT and US DMF regulatory credentials, is at various stages of stability studies, trials and vendor qualification with Indian and international pharma companies, and makes small sample-scale sales to smaller companies that have approved it. A dedicated plant of 200 tonnes a month in two phases is planned on its subsidiary Arjun's plot at Roha. Management says approvals are slow but the business is sticky and high margin.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Division started less than a year before the October 2026 call; listed as a 2026 milestone in the presentation.",
+    "numbers": {
+     "revenue_cr": 0.15,
+     "revenue_period": "per month, as described on the October 2026 call (stated as ₹8-10 lakh to ₹10-15 lakh a month)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 25,
+     "target": "No revenue target; management says 'it may take a good 2 to 3 years for us to gain approvals in various companies' after which it expects 'a sudden spurt in sales'.",
+     "market": "Described only as 'a very big industry' with 90% of the market controlled by Colorcon; no size given."
+    },
+    "numbers_note": "Revenue is the upper end of the stated ₹10-15 lakh a month, converted at ₹100 lakh per crore. Capex was stated as ₹25-35 crore in October 2026 (lower end entered), up from ₹5-12 crore in May 2026; about ₹15 crore had already been invested at the Roha site by November 2025.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give a planned capacity of 200 tonnes a month but no selling price, revenue target or market size. Current sales of about ₹0.1-0.15 crore a month are negligible against ₹500 crore of annual sales.",
+    "earnings_effect": "Management says margins are 'very encouraging' and the product has a 'very high margin profile', without figures; for now it is an investment phase with negligible revenue.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "making some small sales of, say, about INR8 lakhs to INR10 lakhs every month, about INR10 lakhs to INR15 lakh each month at sample supplies to some of the smaller pharma companies who have already given us approvals."
+     },
+     {
+      "doc": "T1",
+      "quote": "So 90% of the market is controlled by Colorcon, which is an American company."
+     },
+     {
+      "doc": "T1",
+      "quote": "But there, the investment is not so much. It will be to the tune of INR25 crores to INR35 crores."
+     }
+    ],
+    "watch": "Approvals from larger pharma companies may take two to three years, one competitor holds 90% of the market, and the stated approval time has lengthened from about 6 months (May 2026) to 6-12 months plus a year or two just to get sampled."
+   },
+   {
+    "name": "Higher-value colours in the existing portfolio (drug and cosmetic dyes, fluorescent, solvent and salt-free dyes, co-blended lakes)",
+    "kind": "product",
+    "what": "Newer, more expensive colour products made in the existing plants, priced at more than US$25 a kilo according to the November 2025 call. Management credits them for rising realisation per kilo (about ₹700 a kilo on manufactured sales, per an analyst on the October 2026 call) and for better margins on manufactured sales. The company has even accepted a lower effective capacity (7,500 tonnes against 8,100) to make more of them.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Product development of D&C dyes, lakes and solvent dyes is shown as completed in 2023; newer products have been introduced 'in the last few quarters' (November 2025).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Share of high-value products to rise from about 5% to 'around in the range of 10% to 12% or it may be higher' in FY2026-27; in October 2026 management said it is 'very much on track'.",
+     "market": null
+    },
+    "numbers_note": "The share is inconsistent across calls: about 15% with an aim of 50% 'in the next few quarters' in November 2025, then about 5% in May 2026. The later figure is used here; the documents do not reconcile the two or give an updated figure in October 2026.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management guides to 10-12% or more of the product mix in FY2026-27 from about 5%, and earlier voiced a 50% ambition. No rupee revenue is given.",
+    "earnings_effect": "Stated to be much above company-average margin, with R&D products targeted at gross margins above 50%. Manufacturing EBITDA margin was 24.5% in Q2 FY27, but the consolidated margin fell to 19.3% from 23.6% a year earlier because of low-margin trading sales.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Vidhi's EBITDA margin has expanded by approximately 400 basis points, driven by a favourable product portfolio mix and higher sales of cosmetic dyes and other value-added products."
+     },
+     {
+      "doc": "T2",
+      "quote": "currently, the contribution of the high-margin, high-value products in our total product portfolio mix is around 5% and increasing gradually."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, the high value, high margin products currently constitute of around 15%. And we would like to increase that to around 50% in the next few quarters."
+     }
+    ],
+    "watch": "The company's own figures for this share conflict (15% then 5%), no revenue is disclosed, and the claimed 400 basis point margin gain is not visible in the consolidated margin."
+   },
+   {
+    "name": "Dahej colour plant reaching full utilisation",
+    "kind": "capacity",
+    "what": "The Dahej greenfield plant, which started commercial production in December 2023, took capacity from 325 to 675 tonnes a month. It was at 65-70% utilisation in November 2025 and management expects full utilisation in FY2026-27. Manufactured volume was 1,554 tonnes in the September 2026 quarter against about 1,233 tonnes a year earlier. An effluent-treatment change is expected to add 50-75 tonnes a month from the January-March 2027 quarter.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Commercial operations began in December 2023.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 42,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Full capacity utilisation at Dahej in FY2026-27; 'Around 7,000 tons per year is definitely achievable' once the effluent treatment changes are made, starting Q4.",
+     "market": null
+    },
+    "numbers_note": "Dahej's own revenue is not disclosed. The 42% is growth in total manufacturing sales for H1 FY27 (₹208.2 crore against ₹146.3 crore), as an analyst put it on the call and as the presentation figures imply; it covers both plants.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Dahej added about 350 of the company's 675 tonnes a month, roughly half of colour capacity. Manufactured volume in the September 2026 quarter annualises to about 6,200 tonnes against the 7,000 tonnes management says is achievable.",
+    "earnings_effect": "More volume at manufacturing EBITDA margins of 24-25% (24.5% in Q2 FY27 and 24.7% in Q1 FY27 per the presentation); higher freight costs have so far been recovered from customers, according to management.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we remain on track to achieve full capacity utilization at the Dahej facility during the current financial year."
+     },
+     {
+      "doc": "T1",
+      "quote": "the total volume in tons was 1,554 metric tons of manufacturing sales for the quarter ended September 2026."
+     },
+     {
+      "doc": "T1",
+      "quote": "The manufacturing revenue, in fact, has increased from the first quarter, which was at INR99.57 crores to INR108.62 crores."
+     }
+    ],
+    "watch": "Once both plants are full, volume growth stops until the new projects start up in FY28, and guidance for the second half is only 'very similar or if possible, slightly better than H1'."
+   },
+   {
+    "name": "Non-food industrial users switching to food-grade colours",
+    "kind": "customer_class",
+    "what": "Fertiliser, ink, stationery, sanitation, personal-care and healthcare makers, especially in Europe, are replacing carcinogenic industrial dyes with synthetic food-grade colours. Management says the switch is easy because there is no cost or reformulation penalty. Non-food applications were a small part of revenue in November 2025, and the later calls give no update on the figure.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described as a quietly developing shift on the November 2025 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 2.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'we expect a double-digit growth from the non-food business in the quarters to come'",
+     "market": null
+    },
+    "numbers_note": "Share is stated as a range of 2.5% to 5% of revenue as of November 2025; the lower end is entered.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "It starts from 2.5-5% of revenue and management guides only to double-digit growth, which would keep it in the low-to-mid single digits of total sales. Management declined to say whether it could become larger than food.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "See, currently, the revenue which the company generates from non-food applications is around 2.5% to 5%."
+     },
+     {
+      "doc": "T3",
+      "quote": "And we expect a double-digit growth from the non-food business in the quarters to come."
+     }
+    ],
+    "watch": "The shift is largely voluntary rather than mandated, and no figures on it were given in the 2026 calls."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "The Middle East conflict and disruption around the Strait of Hormuz have pushed up freight, energy and input costs and weakened demand in several markets; management says it has so far passed freight on to customers.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "certain freights to certain long-distance destinations have increased by 4 to 5x during the last quarter."
+   },
+   {
+    "condition": "Uncertain raw material supply has led the company to hold excess raw material and sell the surplus, which inflated trading revenue to ₹74.6 crore in H1 FY27 and raised working capital.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Some of the materials are also our raw materials where we have been taking some excess positions because we have not been sure of supplies going ahead due to these various disruptions in different geographies of the world."
+   },
+   {
+    "condition": "Industrial users in fertiliser, ink, sanitation and personal care are replacing carcinogenic industrial dyes with synthetic food-grade colours.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Such a replacement is extremely easy to make as there is no cost disadvantage and there are no challenges on reformulation front as well for all these industries."
+   },
+   {
+    "condition": "US tariffs of 50% on Indian products made customers run down inventories during FY26; management said in May 2026 that the US market has since stabilised.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "So, when the 50% tariff was applicable in Indian products, of course, the inventory levels at the customer end was on a much lower side than what they used to be."
+   },
+   {
+    "condition": "Pressure in the US to replace synthetic food colours with natural ones; management says there is no ban planned and that the push is voluntary and resisted by food companies.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "The U.S. was never planning to ban synthetic food colors."
+   }
+  ],
+  "summary": "Much of the 83% jump in quarterly sales is not new business: trading sales were ₹74.6 crore in the first half of FY27 against ₹16.6 crore a year earlier, and management says to ignore them. The real growth is the Dahej colour plant filling up, which lifted manufacturing sales about 42% in the half year, with manufacturing EBITDA margins near 24-25%. The largest genuinely new thing is an undisclosed speciality product line at a second Dahej site: ₹75-85 crore of capex, start-up targeted for mid-to-late FY28 and management's stated revenue potential of ₹225-250 crore, which is close to half of the last four quarters' sales of ₹500 crore. The second is CoatIcon tablet coatings for pharma, which sells only about ₹10-15 lakh a month today, needs ₹25-35 crore of capex and, by management's own account, two to three years of customer approvals. Higher-value dyes within the existing range are about 5% of the mix with guidance of 10-12% this year, and management says all the new lines carry margins well above the company average. Still unproven are the identity of the new Dahej product, customer approvals for both projects and the revenue figures, which have shifted between calls. Construction has not started on either site, and reported consolidated margins have fallen because of the trading sales.",
+  "nothing_new_because": null
+ }
+}

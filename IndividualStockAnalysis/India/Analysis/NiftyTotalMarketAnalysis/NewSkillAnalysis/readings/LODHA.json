@@ -1,0 +1,680 @@
+{
+ "symbol": "LODHA",
+ "stamp": "ddc18d86c44f7939355c3f81e8def039",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:47:08",
+ "usage": {
+  "input": 108330,
+  "output": 18783,
+  "seconds": 173
+ },
+ "cost_usd": 1.61796,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 18850.0,
+   "sales_prev_ttm_cr": 15597.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4467.0,
+   "sales_growth_latest_quarter": 0.1761453396524486,
+   "opm_pct": 33.0,
+   "industry": "Residential, Commercial Projects",
+   "broad_industry": "Realty",
+   "market_value_rank": 91
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106846467",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106717301",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106606316",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106518104",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106837025",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-24",
+    "title": "Investor presentation",
+    "doc_id": "106710275",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) Update on V Hotels Limited",
+    "doc_id": "106456192",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+    "doc_id": "106476984",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Updates — Key Operational Updates for Q3FY26 ''.",
+    "doc_id": "106489065",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Press Release — a press release dated January 20, 2026, titled \"Press Release titled Lodha signs MoU with Maharashtra Govt for additional &#8377; 1L crore investment in Data Centre \".",
+    "doc_id": "106501628",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Board meeting held on January 28, 2026.",
+    "doc_id": "106510120",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Lodha Developers Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106510143",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Press Release on Unaudited Financial Results for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106510157",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Acquisition — Acquisition of stake in Solidrise Realty Private Limited",
+    "doc_id": "106536038",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Outcome of Board Meeting — appointment of Ms Walker Chandiok and Co., LLP as the Statutory Auditor of the Company",
+    "doc_id": "106574825",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Appointment — Appointment of Ms Walker Chandiok & Co., LLP as Other of the company.",
+    "doc_id": "106574834",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Updates — 'Key Operational Updates For Q4FY26'.",
+    "doc_id": "106581341",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Outcome of Board Meeting — Lodha Developers Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106599948",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Press Release — a press release dated April 24, 2026, titled \"Press release on Audited financial results for the quarter and financial year ended March 31, 2026\".",
+    "doc_id": "106599950",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106599964",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106599968",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "General Updates — General Updates - Cessation of a Wholly Owned Subsidiary",
+    "doc_id": "106660154",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — about 31st Annual General Meeting of the Company scheduled to be held on August 14, 2026",
+    "doc_id": "106681949",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106685984",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Updates — 'Company Update'.",
+    "doc_id": "106686895",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Lodha Developers Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106710242",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release on Unaudited Financial Results for the quarter ended June 30, 2026.",
+    "doc_id": "106710263",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106763136",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Acquisition — Acquisition of balance stake in Bellissimo Infratech Private Limited (Formerly known as Solidrise Realty Private Limited)",
+    "doc_id": "106763282",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Lodha Developers Limited has submitted to the Exchange, the financial results (consolidated and standalone) for the quarter and half year ended September 30, 2026",
+    "doc_id": "106836958",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Lodha Developers Limited has informed the Exchange regarding a press release dated October 30, 2026, titled \"Press release on unaudited financial results for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106837001",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Resignation — change in Key Managerial Personnel",
+    "doc_id": "106837042",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Appointment — change in Key Managerial Personnel",
+    "doc_id": "106837054",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-22",
+    "title": "Cessation — Completion of Tenure of Independent Director",
+    "doc_id": "106868379",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Appointment — Appointment of Ms Margareth Rose Henriquez Schemel as an Additional Director (Non-Executive, Non-Independent) of the company w.e.f. December 03, 2026.",
+    "doc_id": "106878031",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — 'Clarification on media report regarding data centre approval in Maharashtra'.",
+    "doc_id": "106884180",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Lodha Developers builds and sells homes, mainly premium and luxury, plus some for-sale offices, across the Mumbai region (MMR), Pune and Bengaluru, with a first project just opened in NCR. In the first half of FY27 it reported revenue of INR 94.6 billion and bookings (pre-sales) of INR 96.7 billion, of which MMR was INR 65.7 billion, Bengaluru INR 20.6 billion and Pune INR 7.5 billion. About half of sales by value are homes of ₹1-5 crore and the rest above ₹5 crore. It also sells land in its Palava data centre park and holds a small rental portfolio (offices, retail, warehousing) running at about INR 3.2 billion of annualised rent.",
+  "new": [
+   {
+    "name": "Data centre park at Palava / Navi Mumbai: land sales to operators",
+    "kind": "business_line",
+    "what": "Lodha has turned about 660 acres of its Palava land into an approved green data centre park and sells plots to operators. AWS, STT and Digital Edge are already building, and 132 acres had been sold by 30 September 2026. Approved power has risen from 3 GW to 5 GW. The price per acre has gone from about ₹21 crore (2025) to about ₹42 crore (June 2026), and the next deal is expected in the 'high 50s'. Management now calls these land sales a recurring part of the business, with roughly one transaction every six months.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Work on the park began almost five years before January 2026; the first operator sale (AWS) is shown in calendar 2024, and the Digital Edge sale closed in June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1500,
+     "capex_cr": null,
+     "target": "Land sales of INR 2,000 crores to INR 3,000 crores every year for the next several years; a further ~143 acres of Phase 1 to be sold over 3-4 years for about INR 90 billion (₹9,000 crore) at about INR 600 million per acre; one land transaction of about INR 15 billion in Q4 FY27 and then one every six months.",
+     "market": "Management says a campus with 5 GW of input power would draw investment of $150 billion or more from operators; it gives no market size for the land itself."
+    },
+    "numbers_note": "The order value of ₹1,500 crore is the Q4 FY27 land transaction management expects (INR 15 billion), not a signed deal. In Q1 FY27 total land sales, data centre plus other land, were about ₹1,200 crore of pre-sales, 85-90% recognised as revenue; the data centre part is not split out, so revenue is left null. The ₹2,000-3,000 crore yearly land target also includes other land sold through LandCo.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management's stated land sales of ₹2,000-3,000 crore a year are 11-16% of the last four quarters' sales of ₹18,850 crore. The Phase 1 plan alone (₹9,000 crore over 3-4 years) is about ₹2,250-3,000 crore a year; the share would be lower if housing revenue keeps growing.",
+    "earnings_effect": "Much higher margin than housing. In Q1 FY27 land sales of about ₹1,200 crore contributed about ₹600 crore of profit after tax and lifted the adjusted EBITDA margin to 43% from 34.4% a year earlier; with no land sale in Q2 it was 36.2%. Infrastructure cost is put at about 10-15% of the sale price. Profit will be lumpy by quarter.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And we expect to have at least 1 land transaction in Q4, which will be at about INR 15 billion and then to have 1 land transaction every 6 months."
+     },
+     {
+      "doc": "T2",
+      "quote": "Thus, overall, we expect land to be between INR 2,000 crores to INR 3,000 crores of sales every year for the next several years."
+     },
+     {
+      "doc": "T2",
+      "quote": "And in terms of the contribution to PAT from the land sale, that is approximately about INR 600 crores."
+     }
+    ],
+    "watch": "The Q4 FY27 deal and the six-monthly cadence are expectations, not signed contracts, and a December 2026 media report on state approval of data centres (which the company has clarified) shows the public and environmental scrutiny the park faces."
+   },
+   {
+    "name": "Build-to-suit data centre powered shells for rent",
+    "kind": "business_line",
+    "what": "Lodha plans to build about 1 GW of powered-shell data centre buildings on about 90 acres of the park and lease them to operators, funded largely from the land sales. Nothing is signed yet: management expects definitive documents for a first multi-hundred-megawatt box and the start of construction in FY27, with delivery and first rent in FY29. This would turn a small rental business into a large one.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Plan set out in January and April 2026; first lease expected to be signed in FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 10000,
+     "target": "Sign-up for 1 gigawatt of input power by fiscal '30 and delivery by fiscal '32; rentals of INR 20 billion to INR 23 billion a year for the 1 GW; total annuity income of over INR 30 billion by FY32 against about INR 3 billion in FY26.",
+     "market": null
+    },
+    "numbers_note": "Capex is the low end of the stated INR 100-110 billion (₹10,000-11,000 crore) balance investment; only INR 0.3 billion had been invested by September 2026. Rent target is ₹2,000-2,300 crore a year at full build-out.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Rent only starts in FY29 from the first box, so three years out only part of the ₹2,000-2,300 crore target would be earning. The full target, due by FY32, would be about 11-12% of today's ₹18,850 crore sales; the documents do not give the size of the first box, so this band is a judgement.",
+    "earnings_effect": "Investment phase now, with no rent before FY29. Management underwrites the rental business at about 15% return on capital against about 20% for development, and says the build is largely self-funded from land sales and does not add to group leverage.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our progress on the BTS is very positive and we expect to have definitive documents signed in this fiscal year and construction this fiscal year with a view to deliver the buildings to the client in fiscal '29 and rent commencing then."
+     },
+     {
+      "doc": "T1",
+      "quote": "But right now, there is no change in our guidance with respect to the quantum of rentals, which we had earlier guided to between INR 20 billion to INR 23 billion for the 1 gigawatt of BTS."
+     },
+     {
+      "doc": "T1",
+      "quote": "It's in multi-hundred megawatts; Being a confidential transaction at this stage, we won't reveal specifics, but it's a multi-100-megawatt transaction plant."
+     }
+    ],
+    "watch": "No tenant has signed, the company has never built or leased a data centre, and the ₹10,000-11,000 crore build depends on land sales continuing at rising prices."
+   },
+   {
+    "name": "Bengaluru moving from pilot to growth phase (Lodha Beaumont Estate)",
+    "kind": "geography",
+    "what": "Bengaluru, entered as a pilot in FY23, is now the company's clearest new growth market. Bookings rose from about ₹700 crore in FY25 to about ₹2,300 crore in FY26, and management expects more than ₹3,000 crore in FY27. The 70-acre Beaumont Estate launch in North Bengaluru, priced above ₹3 crore a home where competing supply was around ₹2 crore, sold over ₹1,500 crore in its first three months and took Q2 FY27 Bengaluru bookings to about INR 18.6 billion.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Entered on a pilot basis in FY23; growth phase from FY26.",
+    "numbers": {
+     "revenue_cr": 2300,
+     "revenue_period": "FY26, pre-sales (bookings), not accounting revenue",
+     "share_of_sales_pct": 12,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Likely to cross about INR 3,000 crores in pre-sales from Bangalore in FY27 with six operating projects; over the longer period, a mid-teen market share in the city.",
+     "market": "Bangalore residential market is over INR 1 lakh crores as of FY26; homes above INR 2 crores are about 50% of it."
+    },
+    "numbers_note": "All figures are pre-sales, which reach reported revenue later under percentage-of-completion accounting. The 12% is Bengaluru's share of FY26 company pre-sales (the April 2026 call put FY26 at about INR 24 billion; the November call says about ₹2,300 crore). Residual collections from sold Bengaluru units were INR 34.3 billion at September 2026.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Over ₹3,000 crore of FY27 bookings against company guidance of ₹24,000 crore is about 12.5%, and the rest-of-FY27 Bengaluru launch pipeline is INR 38.1 billion of GDV. Management also says new cities together should reach 30% to 45% of pre-sales in the medium term.",
+    "earnings_effect": "Not stated separately for Bengaluru. Management says its company-wide margin outlook already includes the expansion into new cities, and that it priced Beaumont well above local supply.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "With this, we would have six operating projects by the end of FY27 and we are likely to cross about INR 3,000 crores in pre-sales from Bangalore in this financial year."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have reported sales of about INR 1,500 crores plus in the first 3 months since launch."
+     },
+     {
+      "doc": "T1",
+      "quote": "Over the longer period, we want to become a meaningful player in the city and see ourselves having a mid-teen market share."
+     }
+    ],
+    "watch": "One launch produced most of this year's Bengaluru bookings, a subsidiary's Bengaluru project faces a RERA appellate order, and demand rests on technology-sector jobs that analysts repeatedly questioned."
+   },
+   {
+    "name": "Entry into NCR (Gurugram pilot)",
+    "kind": "geography",
+    "what": "Lodha has entered NCR, described as India's second-largest housing market, with two joint-development projects in Gurgaon carrying about INR 33 billion of GDV and a local team under a CEO hired from DLF. Pre-sales began in the 2026 festive season with a for-sale office project, and management plans two residential projects in the pilot and possibly a third site before deciding whether to scale. It follows the pilot-then-scale method used in Bengaluru.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Projects signed in Q3 FY26 (October-December 2025); pre-sales started around October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Pilot phase: this first office project and 2 more residential projects, then evaluate; launch pipeline for the rest of FY27 shows 2 NCR projects with estimated GDV of INR 29.5 billion.",
+     "market": "Second largest real estate market of India with absorption of INR 1,355bn."
+    },
+    "numbers_note": "GDV is the total sale value of the projects over their life (about ₹3,300 crore), not annual sales. No NCR bookings figure has been given yet.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹3,300 crore of GDV sold over several years is small against ₹18,850 crore of annual sales. Bengaluru reached about 12% of bookings three years after its pilot began, but management has committed only to a pilot in NCR, so this band is a judgement.",
+    "earnings_effect": "Not stated for NCR; both projects are capital-light joint developments and the overall margin guidance is said to include new cities.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I would also like to update you that we just entered and have started the pre-sales for our first project in Gurugram NCR and the start has been quite constructive"
+     },
+     {
+      "doc": "T1",
+      "quote": "So, as it stands right now, this is the first of our office projects, and we expect to have 2 more residential projects in our pilot phase and then evaluate."
+     },
+     {
+      "doc": "T3",
+      "quote": "The 2 projects that we've signed are in Gurgaon with a GDV of about INR33 billion."
+     }
+    ],
+    "watch": "No sales figure has been disclosed, the brand is untested in a market with an entrenched leader, and management will only decide on scaling after the pilot."
+   },
+   {
+    "name": "Palava and Upper Thane re-rating as the Mulund-Airoli-Palava freeway opens",
+    "kind": "product",
+    "what": "Lodha owns the largest land holding in the Mumbai region at Palava and Upper Thane (about 600 million sq ft of potential), where homes sell far below nearby suburbs. A long-delayed freeway that brings Airoli to 20 minutes and Mulund to 25 minutes was physically complete in November 2026 and expected to open within weeks; a bullet-train stop is scheduled for 2029. Management is launching premium homes there and expects a significant rise in bookings in calendar 2027.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Freeway described as complete in November 2026; premium launches at Palava began earlier (premium was about 20% of Palava sales in FY25).",
+    "numbers": {
+     "revenue_cr": 400,
+     "revenue_period": "Q2 FY27, pre-sales in Extended Eastern Suburbs (bookings, not accounting revenue)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Sales in the Extended Eastern suburbs to grow quite robustly in calendar 2027, with no specific guidance; upper mid-income and premium to be almost 50% of Palava sales by the end of the decade; EBITDA margin on this land to move gradually to about 50%.",
+     "market": "Palava sells at about INR 11,000 per sq ft of carpet area against over INR 20,000 in Airoli and upwards of INR 25,000 in Mulund and Thane."
+    },
+    "numbers_note": "Extended Eastern Suburbs pre-sales were INR 4.0 billion in Q2 FY27 and INR 22.9 billion in H1 FY27; the Q1 figure of INR 18.9 billion was far above the usual run-rate and may include land sales, which the documents do not split out. An analyst described annual sales there as flat at INR 20-25 billion for four years.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The area already produces roughly INR 20-25 billion of yearly bookings, about a tenth of company pre-sales. On the earlier INR 80 billion a year by FY30 aim (all asset classes there), management says its view is unchanged apart from about 12 months of deferral.",
+    "earnings_effect": "Higher margin than the rest: the land is already owned, so management says price rises flow through to margin, and it expects EBITDA margin on this holding to move gradually to about 50%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We expect that calendar year 2027 will lead to a significant uptick in pre-sales at Palava on account of this infrastructure improvement."
+     },
+     {
+      "doc": "T1",
+      "quote": "So net that the sales in the Extended Eastern suburbs will grow quite robustly in calendar 2027."
+     },
+     {
+      "doc": "T3",
+      "quote": "As that connectivity gap closes, we expect price appreciation to accelerate and with it, our EBITDA margins on this land holding, which we expect to gradually move up to approximately 50%."
+     }
+    ],
+    "watch": "The freeway opening has slipped on every call this year and had still not opened at the November call, Q2 bookings there were weak, and this entry-level segment is the one management says is most exposed to higher interest rates."
+   },
+   {
+    "name": "LandCo: selling surplus township land for non-competing uses",
+    "kind": "business_line",
+    "what": "Lodha has set up a third unit, LandCo, to speed up monetisation of Palava and Upper Thane land that its housing and rental businesses will not use in the near term. The idea is to sell plots to third parties for uses such as back offices and affordable housing at about INR 500 million per acre. It is still being shaped, and a detailed strategy was promised by the next annual call.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Created in FY26 and announced on the April 2026 call; expected to show results from FY28.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "From fiscal '28, land in Palava to be sold for non-competing uses at about INR 500 million per acre; counted within the overall INR 2,000-3,000 crore of yearly land sales.",
+     "market": "About 3,700 acres of land at Palava and Upper Thane, of which over 1,000 acres is not yet earmarked for any use."
+    },
+    "numbers_note": "No separate sales figure or target is given for LandCo; INR 500 million per acre is ₹50 crore per acre.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents fold LandCo into the ₹2,000-3,000 crore yearly land target alongside data centre land and give no acreage or value for it alone.",
+    "earnings_effect": "Not stated for LandCo itself; land sales as a whole carried far higher margins than housing in Q1 FY27.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Further, we expect that the LandCo that we are now slowly getting into shape will from fiscal '28 start showing that the land in Palava can be used for other noncompeting uses at similar price points, about INR 500 million per acre, things like back office, things like affordable housing and so on."
+     },
+     {
+      "doc": "T3",
+      "quote": "We expect over the next 12 months to have a clearer strategy of monetization, including potentially monetizing some of the land through third-party land sales so that there can be an expedited monetization of these land parcels."
+     }
+    ],
+    "watch": "No third-party sale outside the data centre park has been reported and the strategy itself has not yet been published."
+   },
+   {
+    "name": "Grade A offices built for sale",
+    "kind": "product",
+    "what": "Lodha has added offices built for sale, not for rent, to its development business, starting with a Worli project launched last year that management calls hugely successful. Its first NCR launch is also a for-sale office project. Management sees a gap because most quality office stock is held for rent.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Worli for-sale commercial product launched in the year before July 2026; NCR office project launched in the 2026 festive season.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales figure, pipeline or target is given for for-sale offices; management says residential remains by far the dominant part of the development business.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We brought in our commercial for sale product in Worli, which last year, which was hugely successful and continues to drive strong sales."
+     },
+     {
+      "doc": "T3",
+      "quote": "We identified this opportunity and have been able to establish a leadership position in the for-sale office, capturing a large pie of the sales."
+     },
+     {
+      "doc": "T1",
+      "quote": "Development business focuses on for sale product across office as well as residential with residential obviously being by far the dominant component of that strategy."
+     }
+    ],
+    "watch": "There are no numbers to size it, and it is described as a minor part of the business."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Sale of data centre park land at Palava in the June 2026 quarter at about INR 420 million (₹42 crore) per acre, roughly double the 2025 price. Total land sales that quarter, including some other land, were about ₹1,200 crore; the Digital Edge value alone is not stated.",
+    "customer": "Digital Edge India (joint venture of Digital Edge Singapore and the National Infrastructure and Investment Fund)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "The transaction was concluded at approximately INR 420 million per acre."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-20",
+    "kind": "mou",
+    "with": "Government of Maharashtra",
+    "what": "Second memorandum under the state's Green Integrated Data Centre Park policy, adding ₹1 lakh crore of investment to the ₹30,000 crore signed in September 2025. The investment is by Lodha and the operators in the park together, not Lodha alone.",
+    "opens": "Policy approval and fiscal incentives for the data centre park, which management says cut operators' capital and power costs.",
+    "value_cr": 100000,
+    "doc": "F004",
+    "quote": "With the total investment of ₹1.3 lakh crores on approximately 2.5 gigawatt data centre park, it is slated to be the largest in the country."
+   },
+   {
+    "date": "2026-01-06",
+    "kind": "partnership",
+    "with": "Landowners in Gurgaon (not named)",
+    "what": "Two joint-development agreements, with about INR 33 billion of GDV, that start the NCR pilot.",
+    "opens": "Entry into NCR, a market the company was not in.",
+    "value_cr": 3300,
+    "doc": "F003",
+    "quote": "Our pilot in NCR has started with two projects on joint development basis, reflecting our risk calibrated approach to capital deployment."
+   },
+   {
+    "date": "2026-08-31",
+    "kind": "acquisition",
+    "with": "Bellissimo Infratech Private Limited (formerly Solidrise Realty Private Limited)",
+    "what": "Lodha agreed in February 2026 to buy a stake in this Pune real estate company and bought the remaining 20% in August 2026, making it wholly owned. No value is quoted in the filings as provided.",
+    "opens": "A further real estate project company in Pune, an existing market.",
+    "value_cr": null,
+    "doc": "F023",
+    "quote": "the Company has acquired remaining 20% stake in Bellissimo Infratech Private Limited"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Strong and rising demand from global operators for data centre land and built shells, with existing park tenants asking for more land.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "I had responded to Abhinav that there is good demand in terms of the data center, which continues to gather momentum."
+   },
+   {
+    "condition": "Home buyers and landowners are shifting to large branded developers, which concentrates demand and pricing power with the top names.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "pricing power is getting concentrated in the hands of the top brands and there is less pricing traction for what I would say, commoditized supply."
+   },
+   {
+    "condition": "New transport links around Palava (freeway complete and awaiting opening, bullet train scheduled for 2029) that shorten travel to Mumbai's job centres.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Airoli will be just 20 minutes from Palava and Mulund will be only a 25-minute travel from Palava."
+   },
+   {
+    "condition": "The RBI raised the repo rate by 25 basis points in October 2026; management expects some effect on homes of ₹1-3 crore and little above ₹5 crore.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So, you're correct in saying that the entry-level housing homes beginning of INR 1 crore, INR 2 crores, INR 3 crores are the ones which are likely to have impact from the increase in interest rates."
+   },
+   {
+    "condition": "Public and political scrutiny of data centres over water, power and the environment in Maharashtra; the company clarified a December 2026 media report and says its park is an approved green park using no fresh water.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F030",
+    "quote": "Navi Mumbai Data Centre Campus has been approved as Green Data Centre Park in 2025."
+   }
+  ],
+  "summary": "The genuinely new thing at Lodha is the data centre park on its Palava land. Selling plots to operators such as AWS, STT and Digital Edge is already in the numbers: about ₹1,200 crore of land sales in Q1 FY27 added about ₹600 crore of profit, and management guides to ₹2,000-3,000 crore of land sales a year, roughly 11-16% of the last four quarters' sales of ₹18,850 crore, at far higher margins than housing. The second leg, building about 1 GW of powered shells to rent for ₹2,000-2,300 crore a year by FY32, needs ₹10,000-11,000 crore of investment and has no signed tenant yet; first rent is expected in FY29. In housing, Bengaluru has moved from pilot to about an eighth of bookings (over ₹3,000 crore expected in FY27), NCR pre-sales have just begun with about ₹3,300 crore of project value, and Palava should benefit in 2027 if the long-delayed freeway opens. Management says it will easily beat its 20% profit growth guidance for FY27 after first-half profit of ₹2,386 crore, and that underlying development margins are improving by 1-2 percentage points a year. Still unproven are the six-monthly land sale cadence and the rising price per acre, the first build-to-suit lease, the freeway opening and the Palava demand response, and whether NCR scales beyond a pilot. The company states no order book; the nearest measure is INR 258.3 billion of collections still due on homes already sold, shown in the September 2026 presentation.",
+  "nothing_new_because": null
+ }
+}

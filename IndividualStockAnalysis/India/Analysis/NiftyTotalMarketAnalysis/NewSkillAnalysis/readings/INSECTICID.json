@@ -1,0 +1,762 @@
+{
+ "symbol": "INSECTICID",
+ "stamp": "d36c6e931d7e11b552ef7749a20904e3",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:34:32",
+ "usage": {
+  "input": 115452,
+  "output": 14833,
+  "seconds": 138
+ },
+ "cost_usd": 1.516936,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2109.0,
+   "sales_prev_ttm_cr": 2046.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 686.0,
+   "sales_growth_latest_quarter": 0.07523510971786829,
+   "opm_pct": 13.0,
+   "industry": "Pesticides & Agrochemicals",
+   "broad_industry": "Fertilizers & Agrochemicals",
+   "market_value_rank": 1231
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856749",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106746751",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106653421",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106519415",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106446338",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106847358",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106736586",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Insecticides (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439076",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 12, 2025 with respect to change in Management.",
+    "doc_id": "106439084",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106439089",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Press Release for quarter ended September 30, 2025\".",
+    "doc_id": "106439389",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Updates — 'Re-Lodgement Of Transfer Requests Of Physical Shares'.",
+    "doc_id": "106474928",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Updates — 'Re-Lodgement Of Transfer Requests Of Physical Shares'.",
+    "doc_id": "106486660",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Updates — 'To consider and approve declaration of Interim Dividend for FY 2026, if any'.",
+    "doc_id": "106497295",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — 'Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106509609",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Insecticides (India) Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106512993",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — Declaration of Interim Dividend for FY 2025-2026",
+    "doc_id": "106513041",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Earning Press Release for Q3 & 9M of FY 2025-26 Results\".",
+    "doc_id": "106513076",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+    "doc_id": "106575884",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106620357",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Resignation — Resignation of Mr. Sanjay Vats, VP-Sales & Marketing as Other of the company w.e.f. May 13, 2026.",
+    "doc_id": "106620367",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106620371",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Product launch — Product launch",
+    "doc_id": "106626029",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Press Release — a press release dated May 16, 2026, titled \"Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Product Launch\".",
+    "doc_id": "106626037",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Insecticides (India) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106645328",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 28, 2026.",
+    "doc_id": "106645339",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 28, 2026.",
+    "doc_id": "106645348",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — Formulation of Employee Stock Purchase Scheme 2026 ( IIL ESPS Scheme 2026 or Scheme )",
+    "doc_id": "106645357",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106645362",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Resignation — Resignation of Mrs. Nikunj Aggarwal as Executive Director of the company w.e.f. May 28, 2026.",
+    "doc_id": "106645374",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Change in Management — appointment of Mr. Atul Kumar as a Vice President- Sales (North), a Senior Management Personnel (SMP) of the Company w.e.f May 28, 2026",
+    "doc_id": "106645382",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Press Release — a press release dated May 28, 2026, titled \"Press Release for Q4 & FY 2026 Results.\".",
+    "doc_id": "106645397",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Updates — 'Submission of Annual Secretarial Compliance Report for the year ended March 31, 2026.'.",
+    "doc_id": "106645434",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106645444",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Insecticides (India) Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736550",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"Unaudited standalone and consolidated financial results for Q1 FY27\".",
+    "doc_id": "106736590",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "General Updates — declaration of Interim Dividend for FY 2026-27,if any. Incase the board of Directors consider and declare an interim dividend the record date for the purpose of ascertaining the eligibility of shareholders for payment of the aforesaid interim dividend shall be Thursday, November 12, 2026.",
+    "doc_id": "106827326",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Insecticides (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847135",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — declaration of Interim Dividend for Rs. 5/- per share of FY 2026-27.",
+    "doc_id": "106847178",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106847198",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106847236",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026.",
+    "doc_id": "106847380",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 05, 2026.",
+    "doc_id": "106847409",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release (Revised) — a press release dated November 05, 2026.",
+    "doc_id": "106847660",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Acquisition — the execution of a Share Subscription and Shareholders Agreement with FP Alpha Private Limited and the subsequent allotment of 7,86,745 equity shares pursuant to the said agreement.",
+    "doc_id": "106864802",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — Allotment of Shares under Insecticides (India) Limited Employees Stock Purchase Scheme 2026 (\"IIL ESPS Scheme 2026\")",
+    "doc_id": "106883600",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Insecticides (India) sells crop-protection chemicals (insecticides, herbicides, fungicides and plant-growth products) to Indian farmers under the Tractor Brand, through about 8,500 distributors and 70,000 retailers. In FY26 it had sales of ₹2,140 crore: 73% from branded sales to farmers (B2C), 22% from sales of technicals and bulk to other companies (B2B) and 5% from exports. Within B2C, insecticides were 49%, herbicides 37%, fungicides 10% and biologicals/PGR 4%; premium products (called Maharatna and Focus Maharatna) were 58% of B2C in FY26 and 64% in Q1 FY27. It makes its own technicals and formulations at Chopanki, Dahej, Samba and Udhampur. It in-licenses products from Nissan, Corteva, OAT Agrio and Momentive; Nissan's portfolio is over 30-35% of brand sales.",
+  "new": [
+   {
+    "name": "Kaeros Research (second brand and parallel distribution network)",
+    "kind": "business_line",
+    "what": "Kaeros is a wholly owned subsidiary bought in 2024 for under ₹6 crore. It is being built into a second farmer brand (Dr. Dada) with its own distributors, none shared with the Tractor Brand network, and is also used to import technicals from China and for institutional and pack-to-pack sales. The brand was launched in FY27; the North, East and West networks are open and the South is to open in the second half, with more than 55 products in the market. It matters because management calls it the company's engine of growth and it is already close to a tenth of group-level sales on a standalone basis.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Acquired in 2024; brand sales began in FY27 (FY26 sales of about ₹110-111 crore were institutional, before the brand started)",
+    "numbers": {
+     "revenue_cr": 114,
+     "revenue_period": "H1 FY27 (Kaeros total sales; of which brand gross turnover about ₹75 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Brand turnover to cross ₹125 crore and Kaeros standalone sales of roughly ₹200 crore in FY27; brand business to double next year; growth 'not less than 50%' a year",
+     "market": null
+    },
+    "numbers_note": "Figures are Kaeros standalone and gross as management gave them on the calls. Part of Kaeros's sales is institutional, and it also supplies technicals to the parent, so the contribution to consolidated sales after eliminations is not stated.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management targets about ₹200 crore of Kaeros standalone sales in FY27, against ₹2,109 crore of trailing group sales (about 9.5%), and plans to double the brand business from ₹125 crore next year. In May 2026 management itself said Kaeros should contribute 5% to 7-8% of IIL's volume, so the lower end of the band is the more likely if intra-group sales are netted out.",
+    "earnings_effect": "Lower margin than the parent for now: management said margins will not exceed IIL's because of hiring (about 100 people in Q1) and launch costs, with normalized margin around single digits. Kaeros made a profit after tax of above ₹5 crore in FY26 and a profit before tax of about ₹7 crore in H1 FY26. Launch pricing is at a 2-3% discount to IIL.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So the target is to cross INR125 crores of brand turnover in Kaeros."
+     },
+     {
+      "doc": "T1",
+      "quote": "In the brand segment itself, it has done a gross turnover of about INR75 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "The normalized margin also you can believe should be around single digit at the moment."
+     }
+    ],
+    "watch": "The brand is in its first year, its margin is single digit, and a second network selling the same quality at a small discount could pull sales from Tractor Brand distributors or add to receivables and returns."
+   },
+   {
+    "name": "Corteva Agriscience collaboration products (Sparcle, Granuvia, Spinoace, Green Mix)",
+    "kind": "partnership",
+    "what": "The company began marketing Corteva-technology products in India in FY26, starting with Sparcle, a rice insecticide for brown planthopper. In FY27 it added Granuvia (paddy insecticide, launched 16 May 2026) and Spinoace (launched late July 2026), with Green Mix also named. This gives it a fourth global technology partner after Nissan, OAT Agrio and Momentive, and management expects more products from it.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Sparcle launched in Q2 FY26; Granuvia on 16 May 2026; Spinoace at the end of July 2026",
+    "numbers": {
+     "revenue_cr": 5.5,
+     "revenue_period": "Q1 FY27 (the two products launched in the quarter)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Granuvia about ₹20 crore and Spinoace ₹10 crore plus in FY27 at gross level, about ₹25 crore net for the two",
+     "market": null
+    },
+    "numbers_note": "Gross sales; management said to deduct 25% to reach net sales. No separate figure is given for Sparcle beyond an expected ₹10 crore for Sparcle and Altair together in Q4 FY26.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The stated FY27 target of about ₹25 crore net for Granuvia and Spinoace is about 1.2% of ₹2,109 crore of sales. The band assumes Sparcle, Green Mix and the further Corteva products management expects lift this over three years; the documents give no three-year figure, so this is a judgement.",
+    "earnings_effect": "Not stated for these products specifically. They sit in the premium portfolio, where management says Maharatna products earn around 30% gross margin and Focus Maharatna products 35% plus, against 10-15% for generics.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "I believe Granuvia can touch about INR20 crores in this fiscal and Spinoace can go INR10 crores plus, so both products put together INR30 crores to INR35 crores range is possible in this fiscal, gross level."
+     },
+     {
+      "doc": "T1",
+      "quote": "The response has been lukewarm because of low range."
+     },
+     {
+      "doc": "T2",
+      "quote": "So which means about INR25 crores of net sales is possible by with these two products."
+     }
+    ],
+    "watch": "The first-season response was lukewarm in a low-rain year, and by November management only hoped for some recovery in the rabi season, so even the ₹25 crore target is unproven."
+   },
+   {
+    "name": "Technical exports and contract manufacturing (CDMO) for overseas companies",
+    "kind": "business_line",
+    "what": "Exports have so far been mostly white-label formulations to more than 25 countries and are about 5% of sales. The company is now registering its own technicals abroad (about 12 filed, 15 being worked on) and has started selling them to CIS countries, Europe, the Americas and Asia. It is also pursuing contract manufacturing for mostly Japanese companies, for which it has signed initial agreements and shipped trial containers. The Sotanala and upgraded Dahej plants are being built to qualify for this work.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Technical exports started in FY26; CDMO trial supplies and initial agreements during 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "International business of ₹500 crore five years out, including CDMO, growing at not less than 40-50% a year; earlier (May 2026) exports seen rising to 10% of sales in 2 to 3 years",
+     "market": "Management says the export market from India is bigger than the domestic market; no figure given"
+    },
+    "numbers_note": "The 5% share is for all exports in FY26; exports were 2% of sales in Q1 FY27. No revenue is disclosed for technical exports or CDMO separately. The ₹150 crore export target for FY26 was missed, as it had been in the two years before.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Exports are about 5% of sales today; management said in May 2026 it sees them reaching 10% in 2 to 3 years and in November 2026 targeted ₹500 crore in five years. Given repeated misses of the ₹150 crore target, the band below 10% is the safer reading three years out.",
+    "earnings_effect": "Not quantified. In January 2026 management said exports would stabilize first before contributing meaningfully to margins; overseas buyers are asking for long credit without letters of credit, which would add to working capital.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I see my business as INR500 crores from international markets"
+     },
+     {
+      "doc": "T1",
+      "quote": "Our contribution from international business is about 5%, which is very, very low in comparison to many of our peers."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we have signed some initial agreements."
+     }
+    ],
+    "watch": "No long-term CDMO contract has been announced, export targets have been missed three years running, and the company itself says matching Chinese cost and purity is a challenge."
+   },
+   {
+    "name": "Dahej technical and formulation expansion",
+    "kind": "capacity",
+    "what": "A new technical building and formulation capacity at Dahej, Gujarat, partly in production and partly capitalized, with new power and boiler utilities being added. Management expects full completion in the December 2026 quarter, after a shutdown. It allows more technicals, some backward integration and separate herbicide and insecticide lines, and is to be upgraded for CDMO work.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "New building began manufacturing in early 2026; full completion expected in Q3 FY27, later than the first-half target",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "At least ₹200 crore can be added from the new technical plant; no time frame given",
+     "market": null
+    },
+    "numbers_note": "The ₹200 crore is management's statement of potential, not guidance; part of the technical output is used in-house and would not show as extra sales. About 50-60% of the new plant's equipment was in use in August 2026.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management said at least ₹200 crore can be added from the new Dahej technical plant, which is about 9.5% of ₹2,109 crore of trailing sales if fully sold externally.",
+    "earnings_effect": "Depreciation and finance costs have risen with the capex. Management said in May 2026 the new building would be profitable by around Diwali, and expects backward integration and higher utilization to help margins.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "At least INR200 crores is possible to be added into the technical production plant and formulation also is going to support in a good way."
+     },
+     {
+      "doc": "T1",
+      "quote": "Now we expect that we'll be completing Dahej in this Q3."
+     }
+    ],
+    "watch": "Completion has slipped from the end of FY26 to December 2026 because of gaps in electricity and utilities, and the extra output needs B2B and export demand that was weak this year."
+   },
+   {
+    "name": "Sotanala greenfield plant (formulation plus automated technical plant)",
+    "kind": "capacity",
+    "what": "A new site at Sotanala with a formulation unit and a fully automated (DCS) technical plant in two phases. Five or six existing insecticide and fungicide technicals will move there from Chopanki, freeing Chopanki for new active ingredients; the plant is also meant to qualify the company for CDMO work. After it is finished management expects capex to fall to ₹30-40 crore a year of maintenance spending.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Under construction; formulation start now expected by May 2027 and the first technical phase during FY28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "Formulation to start by about May 2027; first part of the technical plant in the next fiscal year",
+     "market": null
+    },
+    "numbers_note": "Total project cost about ₹200 crore (₹50 crore formulation, ₹150 crore technical), of which about ₹70 crore had been spent by August 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity or revenue figure for Sotanala; management only says it wants to double the company in 4 to 5 years with all its plants together.",
+    "earnings_effect": "Investment phase. Management estimated in January 2026 that technical synthesis there will add ₹30-40 crore a year of power and fuel cost; interest costs should normalize once the capex cycle ends.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "These total investment will go roughly about INR200 crores, out of which I think about INR50 crores will be going in the formulations and INR150 crores will be for the technical."
+     },
+     {
+      "doc": "T1",
+      "quote": "The Sotanala first part of technical and the complete formulation unit is going to start in the next fiscal."
+     }
+    ],
+    "watch": "Timelines have moved more than once (formulation from Diwali 2026 to May 2027), and the products for the second technical phase are not yet decided."
+   },
+   {
+    "name": "First in-house discovered molecule from the OAT Agrio joint venture",
+    "kind": "technology",
+    "what": "The research joint venture with OAT Agrio of Japan, running since 2013-14, has produced its first new molecule, described as a new mode of action and the first discovery of its kind from India. The company has applied to have it included in the Schedule of the Insecticides Act; the registration application follows once that and the chemical-name approval come through. Management sees at least three products from the joint venture.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Joint venture set up in 2013; application for inclusion in the Schedule made in 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "First product possible in the next fiscal year; visibility of at least three products from the joint venture",
+     "market": null
+    },
+    "numbers_note": "No sales, cost or market figures are given. OAT funds 80% of the discovery centre and IIL 20%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no sales estimate, price or market size for the molecule.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It's a new mode of action product, the first discovery of the country to include in Schedule of Insecticide Act."
+     },
+     {
+      "doc": "T1",
+      "quote": "Next fiscal, there is a chance to hit the first product."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, our discovery product is also expected to hit in 2027, the first one."
+     }
+    ],
+    "watch": "The launch has slipped from 2027 to some time in the next fiscal year, the registration application has not yet been filed, and regulatory timing is outside the company's control."
+   },
+   {
+    "name": "Product pipeline: eighth Nissan product and about 30 patented formulations",
+    "kind": "product",
+    "what": "The company says about 30 patented formulations are in registration for launch over the next two to three years, with three to five launches visible in FY28 and none of size left in FY27. The first is an eighth Nissan product, a herbicide with a new mode of action, due next kharif. The company is also co-developing mixtures with Nissan and two unnamed new partners.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Ongoing; next launches expected in the kharif season of FY28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About 30 patented formulations in 2 to 3 years; premium products to reach 70% of B2C sales from 60% plus",
+     "market": null
+    },
+    "numbers_note": "As a reference, the five products launched in FY26 sold ₹40 crore in that year, and the previous year's launches grew from ₹23 crore to ₹82 crore. About ₹94 crore of internal funds went into new products in FY26.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales figures are given for the pipeline; the only yardsticks are that launches of the last 5-6 years make up about one-third of sales and FY26 launches sold ₹40 crore (under 2% of sales) in their first year.",
+    "earnings_effect": "Management expects the shift to premium products to lift gross margin by about one percentage point a year on average, from about 33% now; this is an aim, not guidance.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "When I say 30 technologies, I see about 30 formulations, all patented formulations coming to the market in next 2 to 3 years of time from my end."
+     },
+     {
+      "doc": "T1",
+      "quote": "I'll just inform you one more thing that I'm going to launch one more product with Nissan, and that will be a new mode of action, herbicide, a major requirement in India."
+     }
+    ],
+    "watch": "Registrations are running slow, and this is the normal renewal of an existing product business rather than something new in kind."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Corteva Agriscience",
+    "what": "Collaboration to market Corteva-technology crop-protection products in India, first described on the November 2025 call; Sparcle, Granuvia and Spinoace launched so far.",
+    "opens": "Access to a fourth global innovator's products; management expects further differentiated products from it.",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "Our collaboration with Corteva Agriscience marks another milestone in IIL's commitment to bring the world's best agriculture technologies to Indian farmers."
+   },
+   {
+    "date": "2026-11-18",
+    "kind": "partnership",
+    "with": "FP Alpha Private Limited",
+    "what": "Share subscription and shareholders' agreement for a wind and solar power plant in Gujarat; the company took a 26% stake to qualify as a captive user.",
+    "opens": "Captive renewable power for its plants, in line with management's aim of lowering power and fuel costs; not a new line of sales.",
+    "value_cr": null,
+    "doc": "F038",
+    "quote": "Pursuant to the said agreement, the Company has been allotted 7,86,745 equity shares on a preferential basis in FP Alpha Private Limited, representing a 26% stake therein."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Two unnamed companies (kept confidential by management)",
+    "what": "Two collaborations signed in the year to August 2026 to develop mixture products combining the partner's molecule with the company's own.",
+    "opens": "New mixture products; names and terms are not disclosed.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "So very recently we have signed 2 collaborations in last 1 year, I would say."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Unnamed overseas companies, mostly Japanese",
+    "what": "Initial agreements towards long-term supply or contract manufacturing (CDMO); trial containers supplied.",
+    "opens": "A contract-manufacturing export business the company does not yet have; a formal announcement is promised once a long-term agreement starts.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Majority Japanese, but we are also in discussion with some other companies."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Nissan Chemical Corporation, Japan",
+    "what": "A further technology being signed with Nissan in addition to the seven products already handled; the eighth product is due next kharif.",
+    "opens": "More in-licensed products and co-developed mixtures from the company's largest partner.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "And there is one more technology which is being signed with Nissan and one more company."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A Super El Nino year with a delayed, uneven monsoon and drought in several regions cut volumes: about 13% down in Q1 FY27 and 6-7% down in Q2, with first-half sales down 2%.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Herbicide sales are low because of low rains, granule sales are low."
+   },
+   {
+    "condition": "Crude-linked raw materials, solvents, packaging and sea freight rose sharply and swung week to week; several price increases had to be rolled back because demand was weak, though older inventory gave some benefit.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But at this moment, everything becomes so expensive, including the sea freight that it was impacting the business adversely."
+   },
+   {
+    "condition": "Farmers are spraying fewer times but moving to premium, newer-technology products, which supports the company's premium portfolio and value growth despite lower volumes.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The number of sprays have come down, but they are looking for better solutions for protecting their crop."
+   },
+   {
+    "condition": "Global agrochemical companies are developing a second supplier alongside China, with India a candidate, which is the opening for the company's technical exports and CDMO plans.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Generally, all the companies see China as a key supplier to them, but they are trying to develop one parallel supplier along with China."
+   },
+   {
+    "condition": "The older insecticide Monocil is being banned, removing a product with gross sales of about ₹75 crore; management says new launches will replace it, as with earlier bans.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "The new product, which is going to get banned is Monocil, This is the final year for that product."
+   }
+  ],
+  "summary": "The largest new thing here is Kaeros, a subsidiary bought in 2024 that became a second farmer brand with its own distributor network in FY27. It did ₹114 crore of sales in the first half (₹75 crore of it branded) and targets about ₹200 crore standalone this year, close to a tenth of the company's ₹2,109 crore of sales, but at single-digit margins and with an unstated overlap with intra-group sales. The Corteva tie-up has put three new premium products on the market, but they are tiny so far (about ₹25 crore net targeted for two of them) and the first season was lukewarm. Exports are being redirected from white-label formulations to technicals and contract manufacturing, with a ₹500 crore five-year aim against about 5% of sales today, but only trial containers and initial agreements exist and earlier export targets were missed. The capacity behind this is the Dahej expansion, which management says can add at least ₹200 crore and is due to complete in December 2026, and the ₹200 crore Sotanala plant, which starts in FY28. The first molecule from the OAT Agrio research joint venture is genuinely new but has slipped to next fiscal year and has no sales figure attached. Against all this, the dominant fact of the year was the weather: volumes fell and first-half sales were down 2%. None of the new items is yet shown to lift earnings; margin gains so far come from the older shift to premium products.",
+  "nothing_new_because": null
+ }
+}

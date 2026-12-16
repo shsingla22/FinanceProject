@@ -1,0 +1,768 @@
+{
+ "symbol": "RACLGEAR",
+ "stamp": "0a7f533f9dfc5cd5c6466a9abf02dcac",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:49:12",
+ "usage": {
+  "input": 126602,
+  "output": 17768,
+  "seconds": 163
+ },
+ "cost_usd": 1.723536,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 538.0,
+   "sales_prev_ttm_cr": 421.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 137.0,
+   "sales_growth_latest_quarter": 0.1416666666666666,
+   "opm_pct": 25.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 1181
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-12-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106878910",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-09-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106765014",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106665923",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-03-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106548945",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-12-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106466092",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-30",
+    "title": "Investor presentation",
+    "doc_id": "106873941",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-25",
+    "title": "Investor presentation",
+    "doc_id": "106755518",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Board meeting held on November 14, 2025.",
+    "doc_id": "106444555",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — RACL Geartech Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106444854",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106444877",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106469575",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106478726",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106499147",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — 'Presentation on Financial Results'.",
+    "doc_id": "106534430",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Updates — 'Company has been selected as Winner in Outstanding Social Responsibility category at the Gear Technology India Awards 2026 '.",
+    "doc_id": "106548946",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Updates — 'The Company wishes to inform that there have been intermittent constraints in the availability of LPG/PNG/CNG for Industrial Usage. '.",
+    "doc_id": "106567752",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Updates — 'Letter of Confirmation of non- applicability'.",
+    "doc_id": "106600291",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — RACL Geartech Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106642047",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — 'Presentation on Financial Results '.",
+    "doc_id": "106642118",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Intimation of Achievement of Historic Consolidated Revenue Milestone'.",
+    "doc_id": "106643875",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106664256",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Updates — 'Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Recognition as Best Organization to Work 2026 '.",
+    "doc_id": "106677338",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — RACL Geartech Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106731698",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Appointment — Appointment of Mr Gursharan Singh as Chairman & Managing Director of the company w.e.f. August 23, 2027.",
+    "doc_id": "106731779",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Financial Presentation'.",
+    "doc_id": "106731845",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106784318",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106784633",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Updates — ''.",
+    "doc_id": "106826537",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106836604",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — RACL Geartech Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106858777",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — financial results presentation for quarter ended September 30, 2026'.",
+    "doc_id": "106858833",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106863480",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106877772",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "RACL Geartech makes high-precision transmission gears, shafts, sub-assemblies, chassis and steering parts and industrial gears, sold directly to vehicle makers and tier-1 suppliers, mostly premium brands (KTM, TVS, Royal Enfield, BMW, ZF, MAN, Kubota, Kawasaki are named). In FY2025-26 it had consolidated revenue of ₹512.42 crore, about 75% exports; management put the mix at about 30% two-wheelers, 20% commercial vehicles, 18% recreational vehicles, 13% passenger cars and 10% tractors/agriculture. In Q2 FY2026-27 net sales were 68% exports and 32% domestic, with Europe 51%, India and Asia Pacific 34% and North America 15%. The North America figure was 5% a quarter earlier; the jump is mainly because Mexico supplies previously counted under Europe are now shown separately.",
+  "new": [
+   {
+    "name": "BMW electric car parts (Projects Titan and Venus)",
+    "kind": "product",
+    "what": "Two packages of parts for a BMW electric sports car platform, including reduction-gearbox and parking-lock parts, made on a dedicated, fully digital line at Gajraula. Pilot supplies began in 2026, the customer's final sign-off was scheduled for 24 October 2026, and on the November 2026 call management said one start of production has already happened and both packages are ready. It is the company's first electric-car programme and part of its move from two-wheelers into passenger cars.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Investment made about one to one and a half years before December 2025; pilot supplies in 2026; start of production around October-November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Passenger cars as a whole to go from about 15% of sales now to more than 25% in the next three years; FY2027-28 is to be the first full year of BMW supply",
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue, order value or capex for the BMW projects alone; the 13% and 15% shares are for the whole passenger-car segment, which also includes ZF programmes.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management says passenger cars were 13% of FY26 revenue, are about 15% now and may exceed 25% in three years; BMW and the ZF steering project are the named drivers of that roughly 10-point rise. The band for BMW alone is a judgment from that statement, as the customer's volumes are, in management's words, still being re-discussed.",
+    "earnings_effect": "Management says new projects are priced at new prices and carry a higher element of profit than old ones, and that BMW prototyping was already helping margins in FY26; no project margin is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "M sports version of car of electric vehicles. In this model, our parts are going to be used now."
+     },
+     {
+      "doc": "T2",
+      "quote": "Yes, so 24th October, their team is finally visiting us for the final sign off."
+     },
+     {
+      "doc": "T3",
+      "quote": "Now 13% of our total revenue comes from PAS Car."
+     }
+    ],
+    "watch": "Volumes depend entirely on how the new BMW electric model sells, and management itself says the customer is not sure of volumes."
+   },
+   {
+    "name": "Royal Enfield as a new domestic customer (350cc transmission gears)",
+    "kind": "customer_class",
+    "what": "Royal Enfield, never a customer before 2025, nominated RACL in September 2025 for loose transmission gears for its 350cc engine, and commercial supply began in January 2026 from the Noida plant. RACL is nominated for about 10,000 sets a month, was running at 7,500-8,000 in August 2026, and the customer has asked for 20,000. A second project (engine gears, made at Gajraula) and a further new-engine nomination have followed, and the Noida plant is being more than doubled in area with its own heat treatment.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Nominated September 2025; commercial supply from January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 9.17,
+     "target": "Nominated for roughly 10,000 sets per month; the customer wants 20,000; management says it will add capacity cautiously because this customer uses multiple suppliers",
+     "market": null
+    },
+    "numbers_note": "The ₹9.17 crore is the stated FY27 spend on heat treatment and rooftop solar at the Noida unit, which serves Royal Enfield and TVS; it is not all Royal Enfield capex. Management refuses to disclose value per set or revenue from this customer.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "No revenue is disclosed, so this band is a judgment. Standalone domestic sales rose from ₹22.49 crore in Q2 FY26 to ₹42.72 crore in Q2 FY27, but that rise also includes Kubota business reclassified from export to domestic; management calls Royal Enfield only a sizable business.",
+    "earnings_effect": "Management says high-volume domestic business has a different profitability and that the desired EBITDA margin on Royal Enfield will be reached over time, which implies lower margin than the export business at the start.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So Royal Enfield is now part of our product customer portfolio."
+     },
+     {
+      "doc": "T2",
+      "quote": "So we were ramping up earlier and we reached to a level of 7.5 to 8000."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we have taken an additional area of 27,760 square feet on these at our Noida plant, which is almost more than double the existing size of our company, of our unit there."
+     }
+    ],
+    "watch": "Royal Enfield buys from several suppliers and the domestic market is price-sensitive, so share and margin are not protected as they are in single-source export contracts."
+   },
+   {
+    "name": "Project Crystal: electric power steering parts for Ford (US) via ZF, now a direct export to ZF Mexico",
+    "kind": "product",
+    "what": "A nomination from ZF Rane for parts of an electric power steering system whose end customer is Ford in the United States. Six hundred sample sets were under validation in Mexico and the US in mid-2026. On the November 2026 call management said that, because of USMCA localisation rules and US tariffs, RACL will ship directly to ZF Mexico instead of supplying ZF Rane in India. That turns a domestic business into an export one and moves RACL's delivery start by two months.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Nominated before 2026; samples under validation June 2026; commercial supply expected from end of 2027 or middle of 2028",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management said that had it stayed domestic, almost 10% of the business could have been purely domestic; commercial supply from end of 2027 or middle of 2028",
+     "market": null
+    },
+    "numbers_note": "No order value or capex figure is given; management says a huge capacity and investment are needed and the next year's capex is not yet announced.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The only sizing is the chairman's remark that this project would have made almost 10% of the business purely domestic. Supply starts only in late 2027 or mid-2028, so three years out it may still be ramping.",
+    "earnings_effect": "The basic part price is unchanged, but the export route brings a longer receivable cycle and costlier packaging, and the price for those two items is still being negotiated; management expects a currency benefit. It is in the investment phase with no revenue yet.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Due to this change of business strategy by ZF Mexico, we have been actually now this business has shifted from a pure domestic business to a pure exports business."
+     },
+     {
+      "doc": "T3",
+      "quote": "But everything is on track on this project as well."
+     }
+    ],
+    "watch": "Revenue is at least a year away, large capex is still to be committed, and the compensation for longer working capital and export packaging has not been agreed."
+   },
+   {
+    "name": "Electric power steering gearbox for US trucks (ZF)",
+    "kind": "product",
+    "what": "A nomination received from ZF in February 2026 to supply the gearbox for an electric power steering system that an American truck maker is introducing for the first time. Parts are made in India and exported to Mexico for electronic integration. It is RACL's first entry into the US truck segment; samples were being submitted in June 2026 with start of production planned for September-October 2026.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Nomination received 26 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management calls it a first pilot project that is not a very high revenue project and says truck volumes will never match passenger cars; its value is as an entry point.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "It's not a very high revenue project, but this is opening up a gate in entering the commercial truck business."
+     },
+     {
+      "doc": "T4",
+      "quote": "So far, we have not been in the truck segment for US."
+     }
+    ],
+    "watch": "The volume is small and the latest call does not confirm that production has started."
+   },
+   {
+    "name": "Kawasaki Japan general-purpose engine project (15 parts)",
+    "kind": "order",
+    "what": "Kawasaki, until now a very small customer through Kawasaki India, has given RACL an export project of 15 parts for a general-purpose engine used in utility vehicles, small motorcycles and lawn mowers. One part had started by June 2026 and pilot lots were to be submitted, with mass production anticipated from January 2027 ahead of a formal start date of October 2027.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced on the June 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management said the value was not to hand and would be shared later; it has not been.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no volume, value or target for this project.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So we are very happy to share we have received a very high volume, huge project from Kawasaki Japan wherein there are 15 parts which will come to us and one part has already started."
+     }
+    ],
+    "watch": "Nothing in the documents sizes it, and the two later calls give no update on the pilot lots."
+   },
+   {
+    "name": "First customer in Brazil (engine timing gears) and entry into Latin America",
+    "kind": "geography",
+    "what": "In October 2026 the company disclosed an order from a Brazilian engine maker for timing gears for commercial vehicles and stationary (diesel generator) engines. Management said pilot parts had been going for about two and a half years and commercial production has now started. It is the company's first direct export to Latin America.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Order disclosed 23 October 2026; commercial production started by November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Neither the filing nor the call gives an order value or volume.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F021",
+      "quote": "This order marks a significant milestone for the Company as it facilitates our entry into the Latin American market, thereby expanding our global footprint and strengthening our international business presence."
+     }
+    ],
+    "watch": "The order's size is undisclosed, so it may be immaterial."
+   },
+   {
+    "name": "New electric heat-treatment plants at Gajraula and Noida",
+    "kind": "capacity",
+    "what": "The company is replacing its 30-year-old LPG-fired heat-treatment plant at Gajraula with electric furnaces and adding in-house heat treatment at Noida, where the work is currently fully outsourced. Furnaces have arrived, Noida is being commissioned ahead of schedule, and both are due for mass production in Q4 of FY2026-27. Management says the old plant can be loaded only 30-40% of the time because of downtime, and that the BMW electric-car parts require non-fossil-fuel processes.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Foundation laid January 2026; mass production planned for Q4 FY2026-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 43.05,
+     "target": "Mass production in Q4 of FY2026-27",
+     "market": null
+    },
+    "numbers_note": "₹43.05 crore is the stated ₹33.88 crore for Gajraula plus ₹9.17 crore for Noida heat treatment and rooftop solar, out of a total FY27 capex budget of ₹77.45 crore; about ₹34.5 crore of the rest is for capacity expansion.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a process plant, not a product line; it removes a bottleneck and outsourcing but the documents attach no revenue to it.",
+    "earnings_effect": "Management expects higher interest and depreciation but substantially lower operating cost, less dependence on LPG and the outsourcer's margin at Noida brought in-house; it says the net effect is a gain. LPG cost about ₹60 lakh a month and briefly doubled to about ₹1.2 crore.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The project is on track as per the planned schedule which we had shared and we are on track for the mass production of this heat treatment plant to be started in Q4 of this financial year."
+     },
+     {
+      "doc": "T4",
+      "quote": "But for productive use, out of 77 crores, only 34 goes for capacity building, rest all is either for backward integration or replacement."
+     }
+    ],
+    "watch": "Most of this spending is replacement, so it supports existing margins and capacity more than it adds new sales."
+   },
+   {
+    "name": "Shift drum (first non-gear transmission part)",
+    "kind": "product",
+    "what": "A shift drum, the part that enables gears to be shifted, which management describes as outside its product portfolio. Start of production was due in July 2026 at about 150,000 units a year, with six to seven more part numbers to be added over the following year for the same customer.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Start of production planned for July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Around 150,000 units per annum on the first part number",
+     "market": null
+    },
+    "numbers_note": "Only a unit volume is given, not a value.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give 150,000 units a year but no price or revenue.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "As we told you, this is outside of our product portfolio. This is not a gear."
+     },
+     {
+      "doc": "T3",
+      "quote": "Our start of production is next month and around 150,000 per annum volume will be there."
+     }
+    ],
+    "watch": "The customer is unnamed, the route runs through Mexico and the US, and later calls do not confirm the start."
+   },
+   {
+    "name": "Design capability through tie-up with ARRK Engineering (Germany)",
+    "kind": "partnership",
+    "what": "A technical collaboration, announced in December 2025, with a German design house for product design, prototyping, simulation and validation. It lets RACL offer to design a component from a customer's requirements (concept to print) where it used only to make parts to the customer's drawing. In August 2026 management said it was working with two potential customers on this basis, with nothing yet won.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced on the December 2025 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No customer, order or revenue has been disclosed for design-led work.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Now with this new technical collaboration arrangement with the German company AARK Engineering GmbH, so in our business language we call it concept to print."
+     },
+     {
+      "doc": "T2",
+      "quote": "Right now, we are working with two potential customers on this platform"
+     }
+    ],
+    "watch": "A year on there is still no disclosed customer for design-led work."
+   },
+   {
+    "name": "Industrial gears for BHEL (first non-automotive, defence-linked supply)",
+    "kind": "business_line",
+    "what": "The company was empanelled as an approved vendor of Bharat Heavy Electricals and has started supplying industrial gears, which management hints go into naval equipment. Management calls it a pilot with potential to scale. Aerospace, robotics and actuators have only been identified as future areas, with people assigned but no money spent.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Empanelment mentioned as recent on the June 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given; on the latest call management said automotive remains the focus and that non-auto growth is for beyond the present plan.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "we already got the empanelment Now we are on the approved vendor list and we have already started making supplies."
+     },
+     {
+      "doc": "T2",
+      "quote": "So this is the area which already, as a pilot, we are already doing it."
+     }
+    ],
+    "watch": "It is a pilot of undisclosed size, and management pushed back on the latest call against making non-auto a priority."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Royal Enfield nomination for 350cc transmission gears, about 10,000 sets a month, in supply since January 2026; the customer has asked for 20,000",
+    "customer": "Royal Enfield",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "As we said, we have been nominated for roughly 10,000 sets per month."
+   },
+   {
+    "date": null,
+    "what": "A further Royal Enfield project for engine and transmission gears, to be made at Gajraula; samples submitted June 2026",
+    "customer": "Royal Enfield",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "We backed one more project in the last quarter other than two what is already working from January."
+   },
+   {
+    "date": null,
+    "what": "Export project of 15 parts for a Kawasaki general-purpose engine; mass production anticipated from January 2027",
+    "customer": "Kawasaki Japan",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "So we are very happy to share we have received a very high volume, huge project from Kawasaki Japan wherein there are 15 parts which will come to us and one part has already started."
+   },
+   {
+    "date": "2026-02-26",
+    "what": "Gearbox for an electric power steering system for American trucks, exported to Mexico; first entry into the US truck segment",
+    "customer": "ZF",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "They have now decided to bring electric power steering system in the trucks for the first time."
+   },
+   {
+    "date": "2026-10-23",
+    "what": "Engine timing gears for commercial vehicles and stationary engines; first order from Latin America",
+    "customer": "Unnamed customer based in Brazil",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F021",
+    "quote": "we are pleased to inform you that the Company has received an order from a customer based in Brazil for the supply of engine timing gears for commercial vehicles and stationary engines."
+   },
+   {
+    "date": null,
+    "what": "Shift drum, a non-gear transmission part, about 150,000 units a year with more part numbers to follow",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "Our start of production is next month and around 150,000 per annum volume will be there."
+   },
+   {
+    "date": null,
+    "what": "Empanelment as approved vendor and first supplies of industrial gears",
+    "customer": "Bharat Heavy Electricals (BHEL)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "we already got the empanelment Now we are on the approved vendor list and we have already started making supplies."
+   }
+  ],
+  "order_book": {
+   "value_cr": 800,
+   "as_of": "2026-11-30",
+   "doc": "T1",
+   "quote": "It was 800."
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-05",
+    "kind": "technology_tie_up",
+    "with": "ARRK Engineering GmbH (Germany)",
+    "what": "Technical collaboration covering product design, prototyping, virtual simulation, testing and validation",
+    "opens": "The ability to design components from a customer's requirements (concept to print) and not only manufacture to a customer's drawing, including for non-automotive customers of the design house",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "Now with this new technical collaboration arrangement with the German company AARK Engineering GmbH, so in our business language we call it concept to print."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "An energy crisis from March 2026 cut LPG/PNG availability and roughly doubled the LPG price for two to three months; LPG fuels the company's heat treatment and that of its sub-suppliers",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F009",
+    "quote": "The Company wishes to inform that there have been intermittent constraints in the availability of LPG/ PNG/CNG for Industrial usage, which is an essential input for our manufacturing processes as well as our sub suppliers."
+   },
+   {
+    "condition": "Supply-side bottlenecks in alloy steel, tooling and machine deliveries (machines that shipped in two weeks now take three months to a year); management says supply, not demand, limits FY27 sales",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "For us now, the challenge is managing supply."
+   },
+   {
+    "condition": "US tariffs and USMCA localisation rules are moving assembly to Mexico, turning RACL's ZF steering project into a direct export to Mexico and lengthening its working-capital cycle",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Then they decided, instead of getting those assemblies, we transport the critical parts to Mexico and Standard components like bearings or oil sales, can be purchased from Mexico, so that localization norms can be achieved."
+   },
+   {
+    "condition": "Premium motorcycle makers in India are outsourcing gears they used to make in-house, which brought Royal Enfield to RACL and has other makers approaching it",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "So their focus will be to make motorcycles, not the loose parts."
+   },
+   {
+    "condition": "KTM, a long-standing large customer that stopped production for months during its insolvency, has recovered under Bajaj ownership",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "KTM has already bounced back and they have already arrived almost pre-COVID levels."
+   }
+  ],
+  "summary": "What is new at RACL is a set of customer programmes, not a new business. The main ones are BMW electric-car parts (first start of production in late 2026), Royal Enfield as a new high-volume domestic customer (supplying since January 2026 at 7,500-8,000 sets a month against a request for 20,000), and a ZF electric power steering project for Ford that starts in late 2027 or 2028 and is now a direct export to Mexico. Smaller new items are a US truck steering gearbox, a Kawasaki Japan engine project, a first Brazilian customer, a shift drum, BHEL industrial gears and a German design tie-up. The company discloses no revenue or order value for any of them. The sizing available is that passenger cars are to rise from about 15% of sales to over 25% in three years, the ZF project was described as almost 10% of the business, and about ₹800 crore of the ₹1,000 crore revenue aim (three to five years out) is said to be covered by confirmed orders; that ₹800 crore is revenue visibility, not a conventional backlog. Against trailing sales of ₹538 crore and FY27 guidance of ₹565 crore plus or minus 5%, management guides 15-20% annual growth and says supply of steel, tooling and machines is the constraint. On earnings, EBITDA margin has held at about 25-26% and new export projects are said to carry better pricing, but Royal Enfield starts at lower profitability and the Mexico route lengthens working capital. Of the ₹77.45 crore FY27 capex, ₹43.05 crore goes to heat-treatment replacement and backward integration that cuts cost without adding sales. Still unproven are BMW model volumes, Royal Enfield's share and margin, the price and capex for the ZF project, and non-auto work in aerospace and robotics; a large new auto customer hinted at for next quarter is also unconfirmed.",
+  "nothing_new_because": null
+ }
+}

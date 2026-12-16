@@ -1,0 +1,867 @@
+{
+ "symbol": "CGPOWER",
+ "stamp": "7964c75cd2a6ccd68081cfdd000d044a",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:39:33",
+ "usage": {
+  "input": 27226,
+  "output": 10341,
+  "seconds": 90
+ },
+ "cost_usd": 0.631448,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 13700.0,
+   "sales_prev_ttm_cr": 11070.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3802.0,
+   "sales_growth_latest_quarter": 0.3007184399589462,
+   "opm_pct": 14.0,
+   "industry": "Heavy Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 70
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106835199",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106717922",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106618587",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106516668",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106449146",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106450155",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Press Release — a press release dated November 24, 2025, titled \"Press Release dated 24th November, 2025\".",
+    "doc_id": "106452776",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106462168",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106462170",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Updates — 'Disclosure under Regulation 31A of SEBI LODR, Regulations, 2015'.",
+    "doc_id": "106471369",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Appointment — Appointment of Mr Dhananjay Bapat as Other of the company w.e.f. January 02, 2026.",
+    "doc_id": "106485916",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Resignation — Resignation of Mr Chidambaram Balakrishnan as Other of the company w.e.f. January 01, 2026.",
+    "doc_id": "106485917",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Press Release — a press release dated January 17, 2026, titled \"Press Release dated 17th January 2026\".",
+    "doc_id": "106500181",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — CG Power and Industrial Solutions Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106508067",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Press Release — a press release dated January 27, 2026, titled \"Q3-FY 2025-26 results\".",
+    "doc_id": "106508078",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Appointment — re-appointment of Mr Sriram Sivaram as Non- Executive Independent Director of the company w.e.f. Jun 10, 2026.",
+    "doc_id": "106508135",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "General Updates — General Updates regarding re-classification of a member of Promoter Group to Public on receipt of the request letter.",
+    "doc_id": "106508145",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106511918",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106511919",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106511920",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Press Release dated 30th January 2026\".",
+    "doc_id": "106513096",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — 'Disclosure regarding application with stock exchanges for reclassification of promoter'.",
+    "doc_id": "106514006",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106544843",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Disclosure of material issue — CG Power and Industrial Solutions Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106550534",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106560392",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Resignation — Resignation of Mr Sriram Rangarajan as Other of the company w.e.f. March 19, 2026.",
+    "doc_id": "106560984",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106577657",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106589118",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Press Release — a press release dated April 15, 2026, titled \"Press Release\".",
+    "doc_id": "106589653",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Disclosure of material issue — CG Power and Industrial Solutions Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106595885",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — CG Power and Industrial Solutions Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106611045",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Press Release — a press release dated May 06, 2026, titled \"Results-Q4-FY 2025-26\".",
+    "doc_id": "106611059",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Press Release (Revised) — a revised press release dated May 06, 2026, titled \"Q4 Results-FY 2025-26\".",
+    "doc_id": "106611115",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106611421",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106655011",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Press Release — a press release dated Jun 04, 2026, titled \"Press Release dated 4th June, 2026\".",
+    "doc_id": "106655012",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Press Release — a press release dated July 04, 2026, titled \"CG Semi commences commercial production at its G1 OSAT facility in Sanand, Gujarat\".",
+    "doc_id": "106686904",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — CG Power and Industrial Solutions Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106709631",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106709664",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"Press Release-Q1-FY 2026-27 results\".",
+    "doc_id": "106709684",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release (Revised) — a revised press release dated July 24, 2026, titled \"Press Release-Q1-FY 2026-27 results\".",
+    "doc_id": "106709901",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Resignation — Resignation of M/s. S R B C & CO LLP as Statutory Auditors of the Company w.e.f. close of business hours on August 14, 2026.",
+    "doc_id": "106745516",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — Execution of Definitive Agreement for the acquisition of Tosil Systems Private Limited by Axiro Semiconductor Private Limited",
+    "doc_id": "106746845",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106748894",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Appointment — Appointment of M/s. Price Waterhouse Chartered Accountants LLP as Statutory Auditors of the Company w.e.f. August 19, 2026.",
+    "doc_id": "106749608",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — Update on the Acquisition of Tosil Systems Private Limited by Axiro Semiconductor Private Limited",
+    "doc_id": "106750588",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Appointment — Appointment of Mr Samit Khanna as Other of the company w.e.f. September 01, 2026.",
+    "doc_id": "106763747",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106769747",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Press Release — a press release dated September 04, 2026, titled \"CG strengthens India s power infrastructure manufacturing capabilities with the roll out of first transformer from India s largest transformer manufacturing facility at Sehore, Madhya Pradesh \".",
+    "doc_id": "106769748",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Disclosure of material issue — CG Power and Industrial Solutions Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106775320",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Resignation — Resignation of Mr. Ajay Jain as Vice President - Transformer Business of the Company w.e.f. September 30, 2026.",
+    "doc_id": "106803881",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106803882",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — CG Power and Industrial Solutions Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106826227",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106826231",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106826232",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 23, 2026.",
+    "doc_id": "106826240",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Press Release — a press release dated October 23, 2026, titled \"Press Release- Q2 FY 2026-27 - Financial Results\".",
+    "doc_id": "106826285",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106829003",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Axiro Semiconductor Invests in ThinSiC to Strengthen Position in Next-Generation Silicon Carbide Power Semiconductors\".",
+    "doc_id": "106833906",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106846618",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106852258",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106864183",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106864188",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106874509",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106874516",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Appointment — Appointment of Mr. Balasubramaniam Aiyaswamy as Executive Vice President and Group Chief Human Resources Officer (CHRO), of the Company w.e.f. December 14, 2026.",
+    "doc_id": "106886233",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "CG Power and Industrial Solutions describes itself as a leading engineering conglomerate. The filings show it making power transformers and medium- and extra-high-voltage switchgear, supplying railway signalling (the KAVACH train-collision-avoidance system) through its subsidiary G.G. Tronics, and building a semiconductor business through CG Semi (chip assembly and test) and Axiro Semiconductor. Sales of the last four quarters were ₹13,700 crore against ₹11,070 crore the year before; the documents supplied do not give segment shares of sales. The four call-transcript filings (T1 to T4) are covering letters only and contain no call content, so this reading rests on the exchange filings.",
+  "new": [
+   {
+    "name": "Entry into data-centre power transformers (Tallgrass, USA)",
+    "kind": "customer_class",
+    "what": "In January 2026 the company won an order of about ₹900 crore from Tallgrass Integrated Logistics Solutions LLC, USA, to supply power transformers for a large data-centre project in the United States. The company calls it its largest single order ever and its entry into the global data-centre segment. It is a direct export order to be delivered over 12 to 20 months.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Order announced 17 January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 900,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The company itself states the value as about ₹900 crore ($99.2M); no conversion was made here.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "One order of about ₹900 crore delivered over 12 to 20 months is roughly ₹540-900 crore a year, or about 4% to 6.5% of the ₹13,700 crore trailing sales while it is being delivered. The documents state no follow-on data-centre orders, so anything beyond this one order is unproven.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F009",
+      "quote": "This is the largest single order ever won by CG and is a direct export order for the supply of power transformers."
+     },
+     {
+      "doc": "F009",
+      "quote": "This order will be executed over a delivery period of 12 to 20 months,"
+     }
+    ],
+    "watch": "It is a single order from a single customer, and the documents show no repeat data-centre business or the margin on it."
+   },
+   {
+    "name": "Semiconductor assembly and test (CG Semi G1 OSAT facility, Sanand)",
+    "kind": "business_line",
+    "what": "CG Semi, a joint venture of the company with Renesas Electronics Corporation and Stars Microelectronics, began commercial production at its G1 outsourced semiconductor assembly and test facility in Sanand, Gujarat, on 4 July 2026. The facility was inaugurated in August 2025 and has since gone through equipment installation, process stabilisation and customer qualification. It is a business quite unlike the company's electrical equipment lines.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Facility inaugurated August 2025; commercial production from 4 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "peak capacity of up to 300 million units per year",
+     "market": null
+    },
+    "numbers_note": "The documents give capacity in units only; no revenue, investment or price per unit is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only figure given is a peak capacity of up to 300 million units a year. No revenue, customer volumes or targets are stated to set against the ₹13,700 crore sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F033",
+      "quote": "The G1 facility, inaugurated in August 2025, has a peak capacity of up to 300 million units per year."
+     },
+     {
+      "doc": "F033",
+      "quote": "With commercial production now underway, CG Semi is positioned to serve customers across the globe."
+     }
+    ],
+    "watch": "No customers, volumes, revenue or profitability are disclosed, so the pace of ramp-up and the cost of the start-up phase are unknown."
+   },
+   {
+    "name": "Axiro Semiconductor: chip design and power-semiconductor investments",
+    "kind": "acquisition",
+    "what": "Axiro Semiconductor, a wholly owned subsidiary, bought 100% of Tosil Systems, a semiconductor and embedded engineering services company, for ₹16.44 crore in August 2026. It also joined EdgeCortix as an investor and partner in April 2026, and ThinSiC Inc. as an investor and strategic partner in October 2026, the latter in silicon carbide power semiconductors. These are small steps that build design and technology capability.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "EdgeCortix investment April 2026; Tosil acquired 20 August 2026; ThinSiC investment October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The only figure stated is the ₹16.44 crore paid for Tosil; the amounts invested in EdgeCortix and ThinSiC are not given in the documents supplied.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue for Axiro, Tosil, EdgeCortix or ThinSiC. The one stated figure, a ₹16.44 crore purchase price, is tiny against ₹13,700 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F042",
+      "quote": "Consequently, Tosil has become a Wholly Owned Subsidiary of Axiro under Section 2(87) of the Companies Act, 2013."
+     },
+     {
+      "doc": "F055",
+      "quote": "Axiro Semiconductor Invests in ThinSiC to Strengthen Position in Next-Generation Silicon Carbide Power Semiconductors"
+     }
+    ],
+    "watch": "These are early investments with no stated revenue or product, and nothing shows when or whether they will sell anything."
+   },
+   {
+    "name": "KAVACH 4.0 train-collision-avoidance systems (G.G. Tronics)",
+    "kind": "product",
+    "what": "Subsidiary G.G. Tronics won an order of about ₹433 crore from Chittaranjan Locomotive Works in January 2026 for on-board KAVACH locomotive equipment, with an 11-year maintenance contract. Execution depended on final approval from the railway standards body RDSO for Kavach 4.0, which arrived on 26 October 2026. An earlier developmental order from November 2024 had been delayed by the same approval process.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Developmental order November 2024; ₹433 crore order 30 January 2026; RDSO approval 26 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 433.34,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹433.34 crore is inclusive of taxes; the maintenance contract applies from the fifth year at 3% per annum.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹433.34 crore (including taxes) with a one-year execution timeline is about 3% of the ₹13,700 crore trailing sales. The documents state no further KAVACH orders or targets.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F017",
+      "quote": "The total order value is ₹433.34 crore (inclusive of taxes), with an execution timeline of one year."
+     },
+     {
+      "doc": "F054",
+      "quote": "The execution of the said order was subject to receipt of final RDSO approval for Kavach 4.0."
+     }
+    ],
+    "watch": "The earlier order slipped on approval timelines, and revenue from this one starts only after the October 2026 approval."
+   },
+   {
+    "name": "New greenfield transformer plant at Sehore, Madhya Pradesh (45,000 MVA)",
+    "kind": "capacity",
+    "what": "The company rolled out the first transformer from its new greenfield transformer plant at Sehore on 4 September 2026. The project was approved in January 2025 as a 45,000 MVA facility, and the press release title calls it India's largest transformer manufacturing facility. It adds a large amount of capacity in a business the company is already in.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Board approval 28 January 2025; first transformer rolled out 4 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "new Transformer Plant of capacity 45000 MVA",
+     "market": null
+    },
+    "numbers_note": "The annexure with existing capacity, utilisation and investment is cut off in the documents supplied, so those figures are not available.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give the new capacity (45,000 MVA) but not the existing capacity, the transformer business's sales or any revenue target, so the addition cannot be sized against the ₹13,700 crore sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F044",
+      "quote": "Further to the above, we wish to inform that the Company has rolled out the first Transformer from the said manufacturing Plant in MPIDC, Sehore, Madhya Pradesh today i.e. 4th September 2026."
+     }
+    ],
+    "watch": "Only the first unit has been made; the ramp-up schedule, utilisation and the cost of running a new plant below capacity are not stated."
+   },
+   {
+    "name": "Greenfield switchgear plant in Western India",
+    "kind": "capacity",
+    "what": "The company is setting up a new switchgear plant at an estimated cost of about ₹748.20 crore on about 35 acres, expected to be completed within 33 months of the October 2025 announcement. It is meant to double existing switchgear capacity and cover medium-voltage and extra-high-voltage switchgear, substation automation systems and power electronics. A June 2026 update says the project is being set up; the rest of that update is cut off in the documents supplied.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Announced 29 October 2025; progress update 4 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 748.2,
+     "target": "double its existing Switchgear manufacturing capacity",
+     "market": null
+    },
+    "numbers_note": "The project cost is stated net of taxes.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The plant is to double switchgear capacity, but the documents do not state switchgear sales or existing capacity, so the addition cannot be sized against total sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F031",
+      "quote": "The Company is in the process of setting up the Greenfield Project."
+     },
+     {
+      "doc": "F031",
+      "quote": "at a total estimated project cost of approximately Rs. 748.20 Crores (net of taxes)"
+     }
+    ],
+    "watch": "The plant is still being built on a 33-month timeline, so it adds nothing to sales until it is finished and loaded with orders."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-17",
+    "what": "Supply of power transformers for a large data-centre project in the United States, delivered over 12 to 20 months; the company's largest single order ever.",
+    "customer": "Tallgrass Integrated Logistics Solutions LLC, USA",
+    "value_cr": 900,
+    "new_segment": true,
+    "doc": "F009",
+    "quote": "This is the largest single order ever won by CG and is a direct export order for the supply of power transformers."
+   },
+   {
+    "date": "2026-01-30",
+    "what": "Supply, installation, testing and commissioning of on-board KAVACH locomotive equipment by subsidiary G.G. Tronics, with an 11-year maintenance contract; value includes taxes.",
+    "customer": "Chittaranjan Locomotive Works, Government of India",
+    "value_cr": 433.34,
+    "new_segment": false,
+    "doc": "F017",
+    "quote": "The total order value is ₹433.34 crore (inclusive of taxes), with an execution timeline of one year."
+   }
+  ],
+  "order_book": {
+   "value_cr": 21820,
+   "as_of": "30 September 2026 (end of Q2 FY27), as given in the results press release of 23 October 2026",
+   "doc": "F053",
+   "quote": "Orders remained robust, with backlog strengthened further at INR 21,820 Cr, offering multi-quarter visibility"
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-04",
+    "kind": "joint_venture",
+    "with": "Renesas Electronics Corporation and Stars Microelectronics",
+    "what": "CG Semi Private Limited, the joint venture running the G1 chip assembly and test facility in Sanand, which began commercial production on 4 July 2026.",
+    "opens": "Semiconductor assembly and test, a business outside the company's electrical equipment lines.",
+    "value_cr": null,
+    "doc": "F033",
+    "quote": "The G1 facility, inaugurated in August 2025, has a peak capacity of up to 300 million units per year."
+   },
+   {
+    "date": "2026-08-20",
+    "kind": "acquisition",
+    "with": "Tosil Systems Private Limited",
+    "what": "Axiro Semiconductor, a wholly owned subsidiary, acquired 100% of Tosil for ₹16.44 crore.",
+    "opens": "Silicon design, verification, embedded software and Edge AI engineering services for semiconductor and electronics customers.",
+    "value_cr": 16.44,
+    "doc": "F042",
+    "quote": "Consequently, Tosil has become a Wholly Owned Subsidiary of Axiro under Section 2(87) of the Companies Act, 2013."
+   },
+   {
+    "date": "2026-04-15",
+    "kind": "partnership",
+    "with": "EdgeCortix",
+    "what": "Axiro Semiconductor joined EdgeCortix as an investor and partner; the amount is not stated in the documents supplied.",
+    "opens": "Not described in the documents beyond an investor and partner relationship.",
+    "value_cr": null,
+    "doc": "F025",
+    "quote": "Semiconductor Private Limited, a Wholly Owned Subsidiary of the Company joining EdgeCortix as an investor and partner."
+   },
+   {
+    "date": "2026-10-29",
+    "kind": "partnership",
+    "with": "ThinSiC Inc.",
+    "what": "Axiro Semiconductor joined ThinSiC as an investor and strategic partner; the amount is not stated in the documents supplied.",
+    "opens": "A position in next-generation silicon carbide power semiconductors.",
+    "value_cr": null,
+    "doc": "F055",
+    "quote": "Axiro Semiconductor Invests in ThinSiC to Strengthen Position in Next-Generation Silicon Carbide Power Semiconductors"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Demand for the company's equipment is strong: the backlog rose from ₹15,719 crore at March 2026 to ₹17,333 crore at June 2026 and ₹21,820 crore at September 2026, with order intake up 90% year on year in the latest quarter.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "F053",
+    "quote": "Q2FY27 sales grew 32% YoY, order intake grew by 90% YoY and PAT grew 46%"
+   },
+   {
+    "condition": "Data centres are a new and fast-growing source of demand for power transformers, which the company has now entered through a US export order.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F009",
+    "quote": "specifically engineered to meet the stringent reliability, efficiency and uptime requirements of hyperscale data center applications."
+   },
+   {
+    "condition": "Indian Railways' KAVACH specifications (Version 4.0 and a uniform braking requirement) need safety assessment and RDSO approval before supply. This delayed the subsidiary's earlier order, but approval was received in October 2026.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F003",
+    "quote": "This requirement, introduced by the Centre of Excellence (COE) and RDSO, aims to ensure consistent braking performance across vendors."
+   },
+   {
+    "condition": "The Maharashtra Pollution Control Board directed closure of manufacturing at the company's Waluj unit on 3 November 2026; the High Court stayed the direction on 6 November 2026 and the matter remains before the court.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F057",
+    "quote": "We wish to further inform you that the said manufacturing unit contributes approx. 2.5% of the company's annual consolidated revenue."
+   }
+  ],
+  "summary": "The newest things at CG Power are a first step into data-centre transformers through a roughly ₹900 crore US export order, a semiconductor assembly and test joint venture that began commercial production in July 2026, and small chip-design and silicon-carbide investments through Axiro. Alongside these sit a ₹433 crore KAVACH railway-safety order that received its final approval in October 2026, a new 45,000 MVA transformer plant that produced its first unit in September 2026, and a ₹748 crore switchgear plant still being built. Against ₹13,700 crore of trailing sales, the data-centre order and the KAVACH order are each worth about 3% to 6% of a year's sales while they are delivered. The documents give no revenue figure for semiconductors or for the new plants, so those cannot be sized. The clearest evidence of momentum is the order backlog, which reached ₹21,820 crore at September 2026 with order intake up 90% year on year. The documents do not say what any new business earns; the supplied consolidated operating margin of 14% is below the standalone margin implied by the press release (EBITDA ₹637 crore on sales of ₹3,505 crore), and the filings do not explain the gap. Repeat data-centre orders, the semiconductor ramp-up and the loading of the new plants are all unproven. The four call-transcript filings contained only covering letters, so management's own commentary and guidance were not available.",
+  "nothing_new_because": null
+ }
+}

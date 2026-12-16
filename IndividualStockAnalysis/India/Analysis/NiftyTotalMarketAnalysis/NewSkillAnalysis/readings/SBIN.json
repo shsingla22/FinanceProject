@@ -1,0 +1,1094 @@
+{
+ "symbol": "SBIN",
+ "stamp": "c169c6f5d40bf74e559e2472a316624a",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:21:05",
+ "usage": {
+  "input": 192728,
+  "output": 20634,
+  "seconds": 187
+ },
+ "cost_usd": 2.367184,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 538779.0,
+   "sales_prev_ttm_cr": 505126.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 141073.0,
+   "sales_growth_latest_quarter": 0.10296865593457549,
+   "opm_pct": -14.0,
+   "industry": "Public Sector Bank",
+   "broad_industry": "Banks",
+   "market_value_rank": 5
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852695",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106742644",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106625249",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106533871",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106439931",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106841606",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106730893",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — acquisition of stake in CareEdge Global IFSC Limited",
+    "doc_id": "106440325",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "General Updates — acquisition of shares in Raajmarg Infra Investment Managers Private Limited",
+    "doc_id": "106442821",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Change in Management — change in Director/ Key Managerial Personnel/ Senior Management",
+    "doc_id": "106457683",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "General Updates — Change in KMP",
+    "doc_id": "106458469",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — RBI approval to establish a Section 8 company under Companies Act, 2013",
+    "doc_id": "106465102",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — RBI approval to establish a Section 8 company under Companies Act, 2013",
+    "doc_id": "106466148",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "General Updates — signing of EURO 150 million KfW Line of Credit(Phase 2) for financing Climate friendly energy generation projects",
+    "doc_id": "106468553",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106468627",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106470238",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — Change in Senior Management",
+    "doc_id": "106484119",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106506815",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — Assumption of Charge by Shri Ashwini Kumar Tewari, Managing Director of the Bank",
+    "doc_id": "106509280",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — Raising of Senior Unsecured Bond",
+    "doc_id": "106509776",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — cancellation of interaction with Institutional Investors / Analysts",
+    "doc_id": "106522280",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — State Bank Of India has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106524904",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Press Release — a press release dated February 07, 2026, titled \"Press Release Q3FY26\".",
+    "doc_id": "106524913",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106528708",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — Gazette Publication for notice of General Meeting",
+    "doc_id": "106532312",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106548344",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Updates — 'Corrigendum to the Notice of General Meeting of Shareholders'.",
+    "doc_id": "106553047",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Press Release — a press release dated March 17, 2026, titled \"Press Release - Raising of Tier 2 Bonds\".",
+    "doc_id": "106559638",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — General Updates on raising of Tier 2 Bonds",
+    "doc_id": "106559640",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "General Updates — Updates on Sale of Stake in SBI Funds Management Limited through IPO",
+    "doc_id": "106561681",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — Notice of demand under Income Tax Act, 1961",
+    "doc_id": "106562303",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — 'Updates'.",
+    "doc_id": "106565226",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — change in Senior Management-Newly promoted Deputy Managing Directors",
+    "doc_id": "106596004",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "General Updates — update on General Meeting of Shareholders on 15.05.2026: List of validly nominated candidates for Election of Directors",
+    "doc_id": "106601618",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Updates — Gazette Publication and Newspaper advertisement regarding validly nominated candidates for election of directors",
+    "doc_id": "106604353",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Updates — Details of validly nominated candidates for election of Directors",
+    "doc_id": "106608578",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106613581",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — State Bank Of India has submitted to the Exchange, the financial results and Dividend for the period ended March 31, 2026.",
+    "doc_id": "106614424",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Press Release — Press Release on Q4FY26 financial results",
+    "doc_id": "106614460",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Updates — 'withdrawal of nomination",
+    "doc_id": "106617136",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 12, 2026.",
+    "doc_id": "106618401",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106631124",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — raising of Senior/ Unsecured/ Fixed Rate / Reg S Bond",
+    "doc_id": "106647331",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106655897",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106661283",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — details of Director nominated under Section 19 (e) of the State Bank of India Act, 1955",
+    "doc_id": "106662347",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 18, 2026",
+    "doc_id": "106666636",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106674824",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106674992",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — Raising of Senior Unsecured Bond",
+    "doc_id": "106679689",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106682182",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — Update on IPO of SBI Funds Management Limited",
+    "doc_id": "106691111",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — Update on IPO of SBI Funds Management Limited",
+    "doc_id": "106691289",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — Update on IPO of SBI Funds Management Limited",
+    "doc_id": "106692841",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — Update on IPO of SBI Funds Management Limited",
+    "doc_id": "106694291",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "General Updates — Update on IPO of SBI Funds Management Limited",
+    "doc_id": "106694948",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "General Updates — Raising of Senior Unsecured Bond",
+    "doc_id": "106695773",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Appointment — Appointment of Mr. Sunil Ramgopal Agrawal as Chief Financial Officer (Designate) w.e.f. July 15, 2026.",
+    "doc_id": "106699268",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — Update on IPO of SBI Funds Management Limited",
+    "doc_id": "106700879",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Update on IPO of SBI Funds Management Limited",
+    "doc_id": "106701118",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — a press release dated July 21, 2026, titled \"Listing of SBI Funds Management Limited\".",
+    "doc_id": "106705034",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — ESG Ratings",
+    "doc_id": "106713807",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Press Release: Issuance of Additional Tier 1 Bonds\".",
+    "doc_id": "106715120",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Updates regarding bidding for Additional Tier 1 Bonds",
+    "doc_id": "106716057",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106719685",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — SBIN: State Bank of India has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106730855",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"Press Release on the Financial Results for the Quarter ended 30.06.2026\".",
+    "doc_id": "106730892",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — Raising of Senior Unsecured Bond",
+    "doc_id": "106734673",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — Raising of Senior Unsecured Fixed Rate Reg S Bond",
+    "doc_id": "106737872",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106762676",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — Notice of Strike Served by United Forum of Bank Unions",
+    "doc_id": "106773130",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "General Updates — Presentation: SBI Investor Day 15.09.2026",
+    "doc_id": "106780063",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — 27.09.2026 (Sunday) being a working day",
+    "doc_id": "106793000",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106822872",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — State Bank Of India has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841577",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Press Release Q2FY27\".",
+    "doc_id": "106841605",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "General Updates — update on acquisition of stake in CareEdge Global IFSC Limited",
+    "doc_id": "106862414",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "State Bank of India is India's largest bank, taking deposits (₹62.78 lakh crore at September 2026) and lending (gross advances ₹52.08 lakh crore). Domestic advances are 41.70% retail personal (home loans alone 22.52%), 32.88% corporate, 15.11% SME and 10.31% agriculture, and foreign offices lend a further ₹8.31 lakh crore. It also owns listed and unlisted subsidiaries in life insurance, credit cards, asset management, general insurance and capital markets. Net profit for the September 2026 quarter was ₹23,038 crore, which includes a one-time ₹7,288 crore gain on the sale of part of its asset-management stake.",
+  "new": [
+   {
+    "name": "Listing of SBI Funds Management and NSE (value unlocking, not a new business)",
+    "kind": "business_line",
+    "what": "SBI sold 6.3007% of its asset-management subsidiary through an IPO in July 2026 at ₹574 a share, cutting its stake from 61.86% to 55.56%. The standalone bank booked a one-time profit of ₹7,288 crore in the September 2026 quarter (₹6,879 crore in the group accounts). The NSE stake sale (about ₹2,500 crore) went to reserves, not profit, and the remaining NSE holding now carries a ₹11,000 crore mark-to-market gain in the AFS reserve. This is a capital and profit event, not a new source of recurring sales.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Draft prospectus filed 19 March 2026; shares listed 21 July 2026",
+    "numbers": {
+     "revenue_cr": 7288,
+     "revenue_period": "Q2FY27, one-time profit on stake sale (standalone)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No further subsidiary listings: \"for the next couple of years, nothing on the cards\"",
+     "market": null
+    },
+    "numbers_note": "The ₹7,288 crore is a gain booked in non-interest income, not recurring revenue; the consolidated figure is ₹6,879 crore. A pre-IPO sale of 1.4156% for ₹1,655 crore was also disclosed.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The gain is one-off: ₹7,288 crore is about 1.4% of trailing sales of ₹538,779 crore and will not repeat. Management says no further listings are planned for the next couple of years.",
+    "earnings_effect": "It lifted the quarter's profit, but treasury losses of about ₹1,277 crore partly offset it. Management says half-year ROA without the stake sale would be about 0.98%, against 1.14% reported. The NSE gain strengthens capital, not profit.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Includes one-time profit of ₹4,593 crores on account of stake sale in Yes Bank in Q2FY26 and ₹7,288 crores on account of stake sale in SBI Funds Management in Q2FY27"
+     },
+     {
+      "doc": "T1",
+      "quote": "ROA without SBI funds stake sale would come to approximately 0.98% for the half year."
+     },
+     {
+      "doc": "T1",
+      "quote": "the mark-to-market gain on post-listing, the current valuation of the remaining portion of holding is ₹11,000 crore, which gets augmented in our AFS reserve."
+     }
+    ],
+    "watch": "Without the one-off, half-year ROA was just under the 1% the bank guides to, so underlying earnings have to carry the next quarters."
+   },
+   {
+    "name": "Gold loans (personal and agri) growing very fast",
+    "kind": "product",
+    "what": "Gold loans are an old product that has only now become large. Personal gold loans were ₹1,37,349 crore at September 2026, up 89.31% year on year, with gross NPA of 0.05%. Agri gold loans were about ₹1.85 lakh crore at June 2026, taking the total past ₹3.1 lakh crore. Some salaried customers are taking gold loans in place of unsecured personal loans because the rate is about 3% lower.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Rapid growth visible from FY26 (personal gold loans up about 95% year on year at December 2025)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 89.31,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Growth is for personal gold loans at September 2026 (P1). The ₹3.1 lakh crore total is as of 30 June 2026 (T2). Interest income from gold loans is not disclosed.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "A book of over ₹3.1 lakh crore at the stated yield of 8.5–8.9% implies roughly ₹26,000–28,000 crore of interest a year, about 5% of trailing sales of ₹538,779 crore. The personal part is still nearly doubling each year.",
+    "earnings_effect": "Management calls it ROE-accretive because the risk weight is virtually zero and NPAs are near nil, with a small compromise on margin. Yields will not move to double digits. It is also slowing growth in the higher-yielding unsecured personal loan book.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So, our personal gold loans is of the order of ₹1.25 trillion and Agri gold loans is of the order of ₹1.85 trillion. So, both put together, we crossed ₹3.1 trillion as of 30th June."
+     },
+     {
+      "doc": "T2",
+      "quote": "Typically, they are in the range of 8.5 to 8.9 %."
+     },
+     {
+      "doc": "T2",
+      "quote": "And I also believe that this gold loan growth needs to be seen from an opportunistic point of view. This is not our core portfolio."
+     }
+    ],
+    "watch": "Management itself calls the growth opportunistic and expects it to slow; it depends on high gold prices and partly replaces higher-yield personal loans."
+   },
+   {
+    "name": "FCNR(B) special deposit window and leveraged loans from foreign offices",
+    "kind": "product",
+    "what": "In a special FCNR(B) window in mid-2026, SBI mobilised US$10.9 billion of deposits against its own US$10 billion target. Its foreign offices gave US$8.83 billion of loans against those deposits. The bank used the inflow to replace costly wholesale deposits, which helped domestic margin rise 11 basis points in the quarter, and foreign-office advances grew 22.86% year on year.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "June–September 2026 (about US$6 billion had been raised by the August 2026 meeting)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "US$10 billion target, exceeded at US$10.9 billion",
+     "market": null
+    },
+    "numbers_note": "In August management expected total mobilisation of about ₹1 trillion (₹1 lakh crore). At 85 per US$ (no rate given in the documents), US$10.9 billion is about ₹92,650 crore and US$8.83 billion about ₹75,000 crore. Income from the scheme is not disclosed.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹75,000 crore of leveraged loans at the foreign-office yield on advances of 4.56% would be roughly ₹3,400 crore of interest a year, about 0.6% of trailing sales. The window was a one-time scheme and management says spreads are thin.",
+    "earnings_effect": "Management says it had no significant effect on whole-bank or domestic margin as a spread business, but it cut the cost of deposits by replacing wholesale deposits. Foreign-office margin fell only 2 basis points.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We mobilized around $10.9 billion, and the leverage is 8.83 billion dollars net, which is there."
+     },
+     {
+      "doc": "T1",
+      "quote": "The impact of cost of deposits is that we have primarily used the FCNR(B) flows to reduce our wholesale deposits, which has been an important driver."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our foreign offices NIM, despite $8.83 billion funding, just came down by 2 basis points."
+     }
+    ],
+    "watch": "The window is closed, so the boost to deposit and foreign-office loan growth will not repeat; an analyst expected the system to finish deploying these deposits by about June 2027."
+   },
+   {
+    "name": "ECLGS 5.0 government-guaranteed emergency credit",
+    "kind": "product",
+    "what": "The government launched a fifth emergency credit guarantee scheme of ₹2.5 lakh crore for the system in May 2026, in response to the West Asia conflict. SBI has about ₹28,800 crore outstanding under it, which management says is almost half of its SME loan growth. The system-wide limit is now exhausted and industry bodies are asking for an extension.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Announced around May 2026; disbursed mostly by about August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In May 2026 management assessed ₹70,000–80,000 crore as the full limit available to its customers, of which it expected 30–40% at most to be used",
+     "market": "₹2.5 lakh crore scheme for the banking system, fully utilised"
+    },
+    "numbers_note": "₹28,800 crore is a loan balance, not revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹28,800 crore at the stated 9% rate is about ₹2,600 crore of interest a year, roughly 0.5% of trailing sales. The scheme's kitty is exhausted unless the government extends it.",
+    "earnings_effect": "Loans are priced at a standard 9% and the guarantee gives capital relief. Management says the scheme does not signal extra risk.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "ECLGS accounts for around ₹28,800 crore, as on date, almost like 50% of our SME growth is contributed by ECLGS."
+     },
+     {
+      "doc": "T1",
+      "quote": "It is a standard rate, 9% we charge."
+     },
+     {
+      "doc": "T3",
+      "quote": "My assessment of 70,000 to 80,000 crores is the full limit which is available to MSMEs and other non-MSME customers."
+     }
+    ],
+    "watch": "Half of SME growth came from a now-exhausted scheme, so SME growth of about 22% may slow, and heavy use of an emergency scheme can hide stress in borrowers."
+   },
+   {
+    "name": "Domestic M&A financing (and REIT lending) newly allowed for banks",
+    "kind": "business_line",
+    "what": "Indian banks were long barred from funding local mergers and acquisitions; the RBI opened this through draft guidelines in late 2025. By August 2026 SBI described M&A finance as a newly opened space with very good traction, including first loans to software companies, a customer class that never borrowed from it. The RBI also opened lending to REITs, which management expected to be better-paying than other corporate segments.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Draft RBI guidelines discussed in November 2025; described as a newly opened space in August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No loan or income figures are given for M&A or REIT lending. The 10% of capital cap was in the draft guidelines; the final cap is not stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The draft guidelines capped this lending at 10% of capital. SBI's capital and reserves are about ₹6 lakh crore, so exposure could be at most roughly ₹60,000 crore, and interest on that would be around 1% of trailing sales of ₹538,779 crore. No actual volumes are disclosed.",
+    "earnings_effect": "Management said in February 2026 that M&A and REIT lending pay better margins than some other corporate segments; no figures are given.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Indian banks were not allowed to fund the local M&A transactions for so long."
+     },
+     {
+      "doc": "T2",
+      "quote": "For example, software companies never borrowed from us, but now they are."
+     },
+     {
+      "doc": "T5",
+      "quote": "I think the draft guidelines put some cap on that, 10% of capital."
+     }
+    ],
+    "watch": "No deal volumes are disclosed, the latest call did not mention it, and acquisition lending carries risks the bank has not handled at home before."
+   },
+   {
+    "name": "CHAKRA centre of excellence for sunrise-sector lending",
+    "kind": "business_line",
+    "what": "SBI set up CHAKRA, a dedicated team to assess and fund emerging sectors such as data centres, green hydrogen, battery storage, semiconductors and new renewable models, including structures beyond plain loans. It has assessed a few proposals and updated risk models; data-centre and battery-storage proposals are being processed. Sanctioned sustainable-finance limits stand at ₹2,25,107 crore, of which ₹1,78,948 crore is for renewable energy.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Described in February 2026 as an initiative already started",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Corporate loan growth of about 16% for the rest of FY27",
+     "market": "An analyst put the capex need of these sectors at almost ₹30 lakh crore over four years; the Chairman said banks alone cannot fund it"
+    },
+    "numbers_note": "The corporate pipeline is for all corporate lending, not CHAKRA alone, and was stated as about ₹7 lakh crore and ₹7.8 lakh crore in the same call (over ₹9 lakh crore in August 2026). No CHAKRA-specific loan figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no loan balance, sanction or income figure for the sunrise sectors under CHAKRA, so it cannot be sized against sales.",
+    "earnings_effect": "Not stated, beyond the remark that pricing power is better on greenfield projects.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "we have started an initiative called CHAKRA. This is to support all sunrise sectors, whether it is green hydrogen or whether it is data centres, whether it is new renewable energy models which are emerging."
+     },
+     {
+      "doc": "T2",
+      "quote": "They have assessed a few and they have updated the risk models which our teams used to do by having deeper engagement with the industry players."
+     },
+     {
+      "doc": "T1",
+      "quote": "we have about almost ₹7 lakh crore pipeline on the corporate side"
+     }
+    ],
+    "watch": "Management says these are early days; the bank is also walking away from finely priced corporate loans, so corporate loans grew only about 1% from March to September 2026."
+   },
+   {
+    "name": "New YONO digital platform, YONO Bharat and YONO Ji",
+    "kind": "product",
+    "what": "SBI launched a rebuilt YONO app around the turn of 2026. Registrations on the new app are about 6 crore, total YONO registered customers 11.1 crore, and quarterly new registrations rose 95% year on year to 59.63 lakh. It has added an agentic-AI assistant (YONO Ji) on YONO Business and is developing YONO Bharat for feature-phone and financial-inclusion customers.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "New YONO launched about one month before the February 2026 meeting; YONO Bharat is still in development",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 95,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Scale YONO from 10 crore registered users to 20 crore over the next 2 to 3 years",
+     "market": null
+    },
+    "numbers_note": "Growth is in quarterly YONO registrations (Q2FY27 over Q2FY26, P1), not revenue. The documents give no revenue attributable to YONO.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "YONO is a channel, not a separately reported revenue line; the documents give user counts and small digital-loan disbursements (₹7,225 crore in H1FY27) but no income figure.",
+    "earnings_effect": "Management expects it to lower the cost to serve and support operating leverage and ROA; no figure is given.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "registrations for our new YONO crossing the 3 crore mark within a short period of one month since its launch"
+     },
+     {
+      "doc": "T4",
+      "quote": "Scaling YONO from 10 crore registered users to 20 crores over the next 2 to 3 years is expected to support operating leverage and ROA sustainability."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are also developing YONO Bharat, a device-neutral mobile banking platform designed to extend secure digital banking to financial inclusion customers, feature phone users, and customers using devices across the variants."
+     }
+    ],
+    "watch": "Registrations are not revenue, and the bank disclosed in October 2026 that some customer data had been exposed on the dark web, which raises the bar on digital security."
+   },
+   {
+    "name": "Collections vertical to open self-employed and professional borrowers",
+    "kind": "customer_class",
+    "what": "SBI's unsecured personal loan (Xpress Credit) goes almost wholly to salaried customers, with repayments swept from salary accounts. To lend to self-employed and professional customers at higher yields, it is building its first full collections vertical, with about 6,000 field staff through its subsidiary SBOSS plus analytics and contact centres. Management also says the coming expected-credit-loss rules make stronger collections necessary.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced at the August 2026 meeting, with a one-year target",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "A one-year target to have the collection set-up in place, with almost 6,000 field staff",
+     "market": null
+    },
+    "numbers_note": "No loan or income target is given for the self-employed segment. The existing personal loan book is ₹3,78,769 crore, growing 7.48%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no target for lending to self-employed customers; lending will start only after the collections set-up is ready.",
+    "earnings_effect": "Management expects yield improvement from these segments; the cost of the field force is not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So, we have, for the first time, embarked on creating a full-fledged collection vertical."
+     },
+     {
+      "doc": "T2",
+      "quote": "Almost 6,000 is our estimated number, which we will be deploying as Feet on Street through SBOSS, our subsidiary."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, you need to have a very strong collection mechanism to take these products to self-employed and professional categories where our yield improvement will happen."
+     }
+    ],
+    "watch": "Nothing has been lent to the new segment yet, and unsecured lending to self-employed borrowers carries higher credit and reputational risk than SBI's salaried book."
+   },
+   {
+    "name": "Project SARAL (process simplification, digital Re-KYC, Seva Sarathi)",
+    "kind": "technology",
+    "what": "Project SARAL is a redesign of retail branch processes begun in July 2025. A digital Re-KYC journey launched in June 2026 has handled more than 1.2 crore updates, and more than 9,500 floor coordinators (Seva Sarathis) are moving routine transactions to digital channels. It is a productivity programme, not a source of sales.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Project launched 31 July 2025; digital Re-KYC since June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No rupee savings are stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is a cost and productivity programme and produces no sales of its own; the documents give savings only in man-hours (50,000 a day).",
+    "earnings_effect": "Aimed at lower servicing cost and freeing staff for selling; the cost-to-income ratio was 48.33% in H1FY27 against 48.53% a year earlier. No rupee figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Since its launch in June, more than 1.2 crore, Re-KYC updates have been completed digitally reducing branch intervention by more than 50%, translating into 50,000 man-hours saved every day."
+     },
+     {
+      "doc": "T1",
+      "quote": "More than 9,500 Seva Sarathis are now deployed across high footfall branches, helping customers access routine services and migrate progressively towards digital and self-service channels."
+     }
+    ],
+    "watch": "Savings are stated in man-hours only, and overheads still rose 14.86% year on year in the September 2026 quarter."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-11",
+    "kind": "joint_venture",
+    "with": "Indian Digital Payment Intelligence Corporation (a new Section 8 company)",
+    "what": "SBI is the initial promoter with a 50% stake in a not-for-profit company for a Digital Payments Intelligence Platform, approved by the RBI.",
+    "opens": "A shared platform for digital payment intelligence; no commercial revenue is described.",
+    "value_cr": 10,
+    "doc": "F006",
+    "quote": "State Bank of India shall subscribe 1,00,00,000 (One crore) equity shares of Indian Digital Payment Intelligence Corporation (IDPIC) as the initial promoter of the Company at Face Value of Rs. 10 per share for acquiring 50% stake in the Company."
+   },
+   {
+    "date": "2026-11-16",
+    "kind": "acquisition",
+    "with": "CareEdge Global IFSC Limited (seller: Care Ratings Limited)",
+    "what": "SBI completed the purchase of a 9.90% stake in CareEdge Global IFSC, first signed as a term sheet in November 2025.",
+    "opens": "A minority holding in a GIFT City-based ratings entity; the price is not stated in the documents provided.",
+    "value_cr": null,
+    "doc": "F070",
+    "quote": "State Bank of India has completed acquisition of 29,70,000 equity shares in CGIL representing 9.90% stake in the company."
+   },
+   {
+    "date": "2025-11-13",
+    "kind": "acquisition",
+    "with": "Raajmarg Infra Investment Managers Private Limited",
+    "what": "SBI subscribed to a rights issue, taking its holding to 14,90,000 shares, a 7.45% stake.",
+    "opens": "A minority stake in an infrastructure investment manager; the price is not stated in the documents provided.",
+    "value_cr": null,
+    "doc": "F002",
+    "quote": "State Bank of India has subscribed 5,10,000 equity shares of Raajmarg Infra investment Managers Private Limited through Rights issue."
+   },
+   {
+    "date": "2025-12-15",
+    "kind": "partnership",
+    "with": "KfW (German Development Bank)",
+    "what": "A EUR 150 million line of credit (phase 2) to SBI for financing climate-friendly energy generation projects.",
+    "opens": "Dedicated foreign funding for renewable-energy lending.",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "State Bank of India will be signing a EURO 150 million Line of Credit with KfW (German Development bank) for financing Climate Friendly Energy Generation projects on 16.12.2025, at KfW Headquarters Frankfurt."
+   },
+   {
+    "date": "2026-07-21",
+    "kind": "partnership",
+    "with": "Amundi",
+    "what": "SBI and its existing partner Amundi jointly sold shares in SBI Funds Management through an IPO and listed the company.",
+    "opens": "A market price for SBI's remaining 55.56% stake; it is not a new business.",
+    "value_cr": null,
+    "doc": "F054",
+    "quote": "State Bank of India and Amundi announce the successful listing of SBI Funds Management Ltd"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Interest rates are rising: SBI has already raised its repo-linked lending rate by 25 basis points and MCLR by 15 basis points, and expects a 50 basis point repo hike in December 2026. About 32% of domestic loans are repo-linked and reprice at once, so margins benefit.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "we believe that the 50 base point hike in December is something we not only expect, but we also recommend"
+   },
+   {
+    "condition": "Bond yields have risen sharply, producing mark-to-market treasury losses on a roughly ₹18 lakh crore investment book; this hid much of the one-off gain in the quarter.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Excluding one-off items in both periods due to adverse market movement, Q2 FY27 recorded a loss of ₹1,277 crore, as I mentioned, compared with a gain of ₹ 2,877 crore in the previous quarter."
+   },
+   {
+    "condition": "Expected-credit-loss provisioning starts on 1 April 2027. SBI puts the transition impact on loans at ₹19,500 crore net of tax, to be spread over four years, and says earnings may be volatile; fair valuation of held-to-maturity bonds could add to it.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, first of all, the number which I have mentioned ₹19,500 crore, is ECL impact on the loans net of taxes."
+   },
+   {
+    "condition": "A special FCNR(B) deposit window brought large foreign-currency deposits into Indian banks in mid-2026, giving SBI cheaper funding in place of wholesale deposits.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, we have set out a $10 billion target, I think we have exceeded the target, 10.9 was the final number, and we are fine with that."
+   },
+   {
+    "condition": "The home loan market, SBI's largest single book at 22.5% of domestic advances, has slowed; SBI's home loans grew 11.94%, though it says it gained share.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "First on the home loans, I think there is some slowdown in the overall market, and despite our lower growth, we have acquired the market share."
+   }
+  ],
+  "summary": "Little at State Bank of India is new in the sense of a business that can change the size of a bank with ₹538,779 crore of trailing sales. The largest event of the year was the listing of SBI Funds Management, which gave a one-time profit of ₹7,288 crore in the September 2026 quarter; without it half-year ROA would have been about 0.98% against 1.14% reported. Among products, gold loans have grown fastest, passing ₹3.1 lakh crore with the personal part up 89%, and by our arithmetic from the stated yield may already bring about 5% of sales, though management calls the growth opportunistic. The FCNR(B) window (US$10.9 billion) and the ECLGS 5.0 scheme (₹28,800 crore) lifted deposits, foreign-office loans and SME growth, but both are one-time schemes worth well under 2% of sales each. The newer openings (domestic M&A and REIT finance, CHAKRA for data centres and green energy, a collections force to reach self-employed borrowers, the new YONO app) are early and come with no revenue figures. For earnings, rising rates are lifting margin (domestic NIM 3.11%) while rising bond yields are causing treasury losses, and the expected-credit-loss rules from April 2027 carry a ₹19,500 crore transition impact. Management has held guidance at 14–15% credit growth (raised from 13–15% in May), NIM not below 3% and ROA of 1%, and now says no further subsidiary listings are planned for the next couple of years, where in August it still named SBI General as the next candidate.",
+  "nothing_new_because": null
+ }
+}

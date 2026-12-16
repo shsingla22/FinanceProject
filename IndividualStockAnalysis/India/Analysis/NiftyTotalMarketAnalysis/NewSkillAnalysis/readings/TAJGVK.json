@@ -1,0 +1,602 @@
+{
+ "symbol": "TAJGVK",
+ "stamp": "20cd8fff434aaea9ed6e55271ed23d90",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:50:52",
+ "usage": {
+  "input": 19512,
+  "output": 8934,
+  "seconds": 80
+ },
+ "cost_usd": 0.5134559999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 627.0,
+   "sales_prev_ttm_cr": 465.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 167.0,
+   "sales_growth_latest_quarter": 0.5607476635514019,
+   "opm_pct": 30.0,
+   "industry": "Hotels & Resorts",
+   "broad_industry": "Leisure Services",
+   "market_value_rank": 1170
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-07-31",
+    "title": "Investor presentation",
+    "doc_id": "106719082",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106443823",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 19, 2025.",
+    "doc_id": "106472620",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Press Release — a press release dated December 19, 2025, titled \"Press Release\".",
+    "doc_id": "106472664",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106472705",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Updates — 'Intimation of Ammendment in Agreement'.",
+    "doc_id": "106482959",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106482993",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'Pledge of shares'.",
+    "doc_id": "106484264",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'Acquisition of shares'.",
+    "doc_id": "106484271",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'Reclassification of shares'.",
+    "doc_id": "106484276",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'sale of The Indian Hotels Company Ltd equity shares'.",
+    "doc_id": "106484353",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'Sale of Promoter Group equity shares'.",
+    "doc_id": "106484360",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — 'Reconsiliaion of Sharecapital Audit Report'.",
+    "doc_id": "106490216",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106494731",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Taj GVK Hotels & Resorts Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526048",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 09, 2026.",
+    "doc_id": "106526069",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Board Meeting Press Release\".",
+    "doc_id": "106526081",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Revised Unaudited results submission",
+    "doc_id": "106526181",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — General Updates regarding reclassification of IHCL, Promoter category as Public category",
+    "doc_id": "106526833",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — 'UFR'.",
+    "doc_id": "106533507",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Updates — 'Order copy'.",
+    "doc_id": "106542538",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — 'Release of Pledge of shares'.",
+    "doc_id": "106599040",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Taj GVK Hotels & Resorts Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106644963",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Press Release — a press release dated May 28, 2026, titled \"Press Release\".",
+    "doc_id": "106645076",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Press Release — a press release dated May 28, 2026, titled \"Investor presentation\".",
+    "doc_id": "106645607",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Press Release — a press release dated Jun 09, 2026, titled \"Press Release\".",
+    "doc_id": "106658284",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Press Release — a press release dated July 01, 2026, titled \"Press Release\".",
+    "doc_id": "106683250",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 31, 2026.",
+    "doc_id": "106718884",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 31, 2026.The company has intimated that the 31st AGM is fixed on 9th September 2026 at 11 AM",
+    "doc_id": "106718894",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 31, 2026.The Board approved the re-classification of Indian Hotels company Limited from Promoter group to Public Category",
+    "doc_id": "106718898",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"Press Release\".",
+    "doc_id": "106719057",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 31, 2026.Intimation regarding Change of name of the company",
+    "doc_id": "106719304",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Name Change — Taj GVK Hotels & Resorts Limited has informed the Exchange that the name has been changed from",
+    "doc_id": "106726083",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — General Updates BRSR of the company for the FY 202526",
+    "doc_id": "106741883",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106744284",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — General Updates regarding Promoter Reclassification intimation",
+    "doc_id": "106748459",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — General Updates Board Approval intimation regarding reclassification",
+    "doc_id": "106748463",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106777576",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "General Updates — General Updates change of name intimation",
+    "doc_id": "106837841",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a press release dated November 02, 2026, titled \"Name Change Press Release\".",
+    "doc_id": "106839300",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Taj GVK Hotels & Resorts Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106856446",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"Press release\".",
+    "doc_id": "106856465",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated 0 , , titled \"Press Release\".",
+    "doc_id": "106856822",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Updates — 'Analyst and Investor Meeting'.",
+    "doc_id": "106865773",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106886325",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Name and Symbol Change — TAJGVK: Members of the Exchange are hereby informed that the name of the Company will be changed from Taj GVK Hotels & Resorts Limited to KRISHNA GVK LUXURY HOTELS LIMITED and symbol will be changed from TAJGVK to KRISHNAGVK w.e.f. December 17, 2026",
+    "doc_id": "106885162",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "The company (renamed Krishna GVK Luxury Hotels Limited from 30 October 2026, formerly Taj GVK Hotels & Resorts) owns luxury five-star hotels that The Indian Hotels Company (IHCL) runs under the Taj brand through long-term management agreements. Before the Bengaluru opening it had six operating hotels with about 1,245 keys in Hyderabad (Taj Krishna, Taj Deccan, Vivanta Begumpet), Chennai, Chandigarh and Mumbai. Taj Santacruz, Mumbai is held through a 51% subsidiary, Greenwoods Palaces and Resorts. Management says room rental and event business were the main contributors to revenue in FY26; the documents give no segment split.",
+  "new": [
+   {
+    "name": "Taj Yelahanka, Bengaluru (256-key luxury hotel)",
+    "kind": "capacity",
+    "what": "This is a 256-key luxury hotel with 40,000 sq ft of event space on International Airport Road in North Bengaluru, the company's first hotel in that city. It received its Occupancy Certificate in July 2026 and the company announced an opening date of 20 November 2026, later than the 'by September 2026' it had guided earlier. IHCL will operate it under the Taj brand on a long-term management agreement. The company also holds an adjacent 4-acre land parcel that 'may be developed' as Phase II, with no step taken yet.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Opening announced for 20 November 2026; Occupancy Certificate received 1 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 500,
+     "target": "256-key Taj Yelahanka opens FY27, with a stated ambition to scale toward ~4,000 keys.",
+     "market": null
+    },
+    "numbers_note": "The ₹500 crore figure is how the press release headline describes the hotel; the documents do not break it into land and construction. No revenue, room rate or occupancy figure is given for this hotel. The documents announce the opening date but contain no later filing confirming trading results.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The hotel adds 256 keys to about 1,245 existing keys, which is roughly 21% more rooms and about 17% of the enlarged portfolio. The documents give no revenue guidance, so the band rests on key count alone against trailing sales of ₹627 crore.",
+    "earnings_effect": "Not stated. The presentation describes the growth as self-funded on a net debt-free balance sheet, but gives no margin, ramp-up or depreciation guidance for the new hotel.",
+    "evidence": [
+     {
+      "doc": "F042",
+      "quote": "256 keys, 40,000 sq ft of event space and a new benchmark for ultra-luxury opening on 20th November"
+     },
+     {
+      "doc": "F042",
+      "quote": "Krishna GVK launches the ₹500 crore Taj Yelahanka: A luxury oasis nestled in the"
+     },
+     {
+      "doc": "F026",
+      "quote": "The property is expected to benefit from Bengaluru’s strong demand for corporate travel, MICE"
+     }
+    ],
+    "watch": "The opening already slipped from September to November 2026, and a new ₹500 crore hotel with no stated occupancy or rate guidance could weigh on margins while it ramps up."
+   },
+   {
+    "name": "Taj Santacruz, Mumbai now consolidated as a 51% subsidiary (Greenwoods Palaces and Resorts)",
+    "kind": "acquisition",
+    "what": "The company raised its stake in Greenwoods Palaces and Resorts, which operates Taj Santacruz in Mumbai, to 51% in 2025, turning a joint venture into a subsidiary. The hotel itself has operated since 2016, so the business is not new, but its revenue now counts in consolidated sales. This appears to explain much of the jump in reported sales (₹627 crore against ₹465 crore), since management says standalone topline grew only 3.83% in the first half of FY27; that link is an inference, not a statement in the documents.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "2025 (stake raised to 51%, per the presentation timeline)",
+    "numbers": {
+     "revenue_cr": 56.69,
+     "revenue_period": "Quarter ended 30 June 2026 (Q1 FY26-27), subsidiary's own revenue",
+     "share_of_sales_pct": null,
+     "growth_pct": 4.1,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Growth of 4.1% is calculated from the stated ₹56.69 crore against ₹54.46 crore a year earlier. The documents do not state the price paid for the extra stake or the subsidiary's share of consolidated sales.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The subsidiary's quarterly revenue of ₹56.69 crore annualises to roughly ₹227 crore, about a third of the ₹627 crore trailing consolidated sales. This is an accounting addition of an existing hotel growing about 4%, not a fast-growing new business.",
+    "earnings_effect": "In Q1 FY27 the subsidiary reported EBITDA of ₹20.87 crore on revenue of ₹56.69 crore and profit after tax of ₹12.97 crore (up from ₹9.96 crore). The company owns 51%, so part of that profit belongs to minority holders.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Santacruz stake to 51%; IHCL exits equity, brand"
+     },
+     {
+      "doc": "F030",
+      "quote": "Santacruz, Mumbai, reported a revenue of INR 56.69 Crores as against INR 54.46 Crore in the"
+     }
+    ],
+    "watch": "The headline sales growth from consolidation is a one-time step and will drop out of the year-on-year comparison once a full year has passed."
+   },
+   {
+    "name": "Proposed five-star hotel at Science & Technology Park, Shamshabad, Hyderabad",
+    "kind": "capacity",
+    "what": "On 14 December 2026 the company disclosed a proposed agreement/MoU with the Government of Telangana to build and develop a five-star hotel at Science & Technology Park, Shamshabad, Hyderabad. The estimated investment is about ₹400 crore. Definitive agreements have not been signed and the documents give no key count, timeline or operator.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Disclosed 14 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 400,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The filing gives an estimated investment of approximately ₹400 crore; the rupee symbol is garbled in the filing text. The term of the agreement is to be finalised when definitive agreements are signed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no key count, opening date or revenue expectation for this project, only the estimated investment of about ₹400 crore.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F044",
+      "quote": "Construction and development of Five Star Hotel"
+     },
+     {
+      "doc": "F044",
+      "quote": "the formal execution of the definitive agreement(s)"
+     }
+    ],
+    "watch": "This is a proposed MoU with nothing signed or built, and any revenue is likely years away."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-19",
+    "kind": "partnership",
+    "with": "The Indian Hotels Company Limited (IHCL)",
+    "what": "IHCL agreed to sell its entire 25.52% stake to the GVK-Bhupal family, who then hold 74.99%. The relationship moves from a shareholding joint venture to long-term hotel management agreements, with IHCL continuing to manage the six operating hotels and the Yelahanka hotel.",
+    "opens": "It opens no new business. It keeps the Taj brand and IHCL management on the hotels while the promoter family takes full ownership control; the two also say they will jointly evaluate hospitality opportunities.",
+    "value_cr": null,
+    "doc": "F003",
+    "quote": "entered into a binding Sale & Purchase Agreement to sell its entire shareholding of 25.52% in TAJ GVK"
+   },
+   {
+    "date": "2026-11-12",
+    "kind": "partnership",
+    "with": "The Indian Hotels Company Limited (IHCL)",
+    "what": "A long-term management agreement under which IHCL operates the new Taj Yelahanka, Bengaluru under the Taj brand. The presentation timeline describes a 20-year Taj management pact for Bengaluru.",
+    "opens": "Taj branding and operation for the company's first Bengaluru hotel.",
+    "value_cr": null,
+    "doc": "F042",
+    "quote": "The hotel will be operated by The Indian Hotels Company Limited (IHCL) under the Taj brand through a long-term"
+   },
+   {
+    "date": "2026-12-14",
+    "kind": "mou",
+    "with": "Government of Telangana",
+    "what": "A proposed agreement/MoU for construction and development of a five-star hotel project at Science & Technology Park, Shamshabad, Hyderabad, with an estimated investment of about ₹400 crore.",
+    "opens": "A further hotel in Hyderabad at a new location; details are to be finalised in definitive agreements.",
+    "value_cr": 400,
+    "doc": "F044",
+    "quote": "Construction and development of Five Star Hotel"
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Greenwoods Palaces and Resorts Private Limited (Taj Santacruz, Mumbai)",
+    "what": "The company raised its stake in this former joint venture to 51% in 2025, making it a subsidiary.",
+    "opens": "Consolidation of Taj Santacruz's revenue and profit into the company's reported results.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Santacruz stake to 51%; IHCL exits equity, brand"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The geopolitical situation in West Asia is cited as a drag on trading; management says the company held its turnover and grew standalone topline 3.83% in the first half of FY27 despite it.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F041",
+    "quote": "Operationally, Inspite of the Geo -Political environment in West Asia, the company"
+   },
+   {
+    "condition": "Higher energy and fuel costs, property taxes and liquor licence fees (in Chandigarh and Chennai) cut profit in the first half of FY27.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "though the bottom-line was impacted due to higher Energy costs, higher property taxes and Liquor license fee costs at"
+   },
+   {
+    "condition": "The newly notified Labour Codes required a one-time gratuity provision of ₹4.22 crore in Q3 FY26.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F016",
+    "quote": "account of a) Rs. 4.22 Cr. - provision for Gratuity in order to comply with the new notified Labour Codes as"
+   },
+   {
+    "condition": "Management describes Bengaluru demand for corporate travel, events (MICE) and leisure as strong, which supports the new Yelahanka hotel.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F026",
+    "quote": "The property is expected to benefit from Bengaluru’s strong demand for corporate travel, MICE"
+   },
+   {
+    "condition": "The company describes Hyderabad, where three of its hotels sit, as India's best-performing hotel demand market.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Owned five-star real estate in prime micro-markets: 3 hotels in Hyderabad, India's top-performing demand hub."
+   }
+  ],
+  "summary": "The one genuinely new source of sales is Taj Yelahanka, a 256-key, ₹500 crore luxury hotel in Bengaluru (a new city for the company) that was announced to open on 20 November 2026, about two months later than first guided. It adds roughly 21% to the existing 1,245 keys, so it could plausibly reach 10–25% of sales in about three years, but the documents give no revenue, rate or margin guidance for it. The large jump in reported sales (₹627 crore against ₹465 crore) appears to come mainly from consolidating Taj Santacruz, Mumbai after the stake rose to 51% in 2025; that is an existing hotel growing about 4%, and standalone topline grew only 3.83% in the first half of FY27. Ownership has also changed: IHCL sold its 25.52% stake to the promoter family in December 2025 and now only manages the hotels under the Taj brand, and the company has been renamed Krishna GVK Luxury Hotels. A further five-star hotel at Shamshabad, Hyderabad (about ₹400 crore) is only a proposed MoU with the Telangana government, and the ambition of about 4,000 keys and Yelahanka Phase II have no steps taken. On earnings, higher energy costs, property taxes and liquor licence fees lowered first-half standalone profit to ₹57.20 crore from ₹59.73 crore. Still unproven are the new hotel's ramp-up, the cost of funding two large projects, and a disputed ₹12.59 crore electricity wheeling-charge demand at Taj Deccan.",
+  "nothing_new_because": null
+ }
+}

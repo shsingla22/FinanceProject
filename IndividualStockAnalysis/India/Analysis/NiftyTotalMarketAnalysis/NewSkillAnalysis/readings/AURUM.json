@@ -1,0 +1,778 @@
+{
+ "symbol": "AURUM",
+ "stamp": "b673e24475a57192ff7910e81838e6cb",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:30:52",
+ "usage": {
+  "input": 118924,
+  "output": 14854,
+  "seconds": 129
+ },
+ "cost_usd": 1.545552,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 478.24,
+   "sales_prev_ttm_cr": 277.21,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 130.19,
+   "sales_growth_latest_quarter": 0.6388469284994964,
+   "opm_pct": 26.01,
+   "industry": "IT Enabled Services",
+   "broad_industry": "IT - Services",
+   "market_value_rank": 1242
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106825500",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106712550",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106606393",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106511555",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-16",
+    "title": "Investor presentation",
+    "doc_id": "106819976",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-21",
+    "title": "Investor presentation",
+    "doc_id": "106704395",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Updates — 'Report on re-lodgement of transfer request of physical shares as per SEBI Circular Ref: SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/97 dated July 2, 2025",
+    "doc_id": "106453977",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106457661",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "General Updates — Intimation of Incorporation of a step-down subsidiary.",
+    "doc_id": "106459218",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — financial results (standalone and consolidated) for the periodending on September 30, 2025, in Machine Readable Form'.",
+    "doc_id": "106467170",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106470652",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Outcome of Board Meeting — Aurum PropTech Limited has submitted to the Exchange, the financial results for the quarter and nine months ended on December 31, 2025.",
+    "doc_id": "106500755",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Press Release — a press release dated January 19, 2026, titled \"Media Release - Consolidated and Standalone unaudited Financial Results for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106500756",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106548499",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 12, 2026.",
+    "doc_id": "106555831",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106555832",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Press Release — a press release dated March 12, 2026, titled \"Aurum PropTech Exits non-core Assets for INR 112 Crores,Builds War Chest to Scale AI Led PropTech\".",
+    "doc_id": "106555836",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106555845",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Outcome of Board Meeting — Aurum PropTech Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106598067",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Press Release — a press release dated April 23, 2026, titled \"Consolidated and Standalone Audited Financial Results for thequarter and year ended March 31, 2026.\".",
+    "doc_id": "106598071",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 23, 2026.",
+    "doc_id": "106598445",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Appointment — Appointment of Ajit Joshi, Ashim Desai, Lakshmi Nagajyothi as Non- Executive Independent Director of the company w.e.f. April 23, 2026.",
+    "doc_id": "106598479",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106598480",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106598481",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Resignation — Resignation of Ms. Sonia Jain as Company Sec of the company w.e.f. April 30, 2026.",
+    "doc_id": "106598482",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Appointment — Appointment of Ms. Pranali Desale as Company Secretary & Compliance Officer of the company w.e.f. May 01, 2026.",
+    "doc_id": "106598487",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106633416",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Aurum PropTech Becomes Debt-Free, Doubles Down on Building India s First AI-Native PropTech Ecosystem\".",
+    "doc_id": "106633417",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106641142",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Amalgamation/Merger — update on Amalgamation/Merger of wholly owned subsidiaries of the Company",
+    "doc_id": "106662320",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 16, 2026.",
+    "doc_id": "106699857",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Preferential issue — Preferential issue",
+    "doc_id": "106699865",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106699866",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Agreements — Agreements",
+    "doc_id": "106699867",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Press Release — a press release dated July 16, 2026, titled \"Aurum PropTech acquires Housing.com to Build India's First AI Native RealEstate Operating System\".",
+    "doc_id": "106699868",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106699887",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — Aurum PropTech Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106703203",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 20, 2026.",
+    "doc_id": "106703207",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Cessation — Cessation of Mrs Dr. Padma Deosthali as Independent Director of the company w.e.f. July 22, 2026.",
+    "doc_id": "106703217",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106703218",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Press Release — a press release dated July 20, 2026, titled \"Consolidated and Standalone Un-audited Financial Results for the quarter ended June 30, 2026.\".",
+    "doc_id": "106703227",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — Resignation of Statutory Auditors of the Material Subsidiaries of the Company.",
+    "doc_id": "106729865",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 14, 2026.",
+    "doc_id": "106744020",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Updates — 'Intimation of outcome of the Board Meeting held on August 14, 2026'.",
+    "doc_id": "106744029",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — The Thirteenth Annual General Meeting ( AGM ) of the members of the Company wilI be held on Friday, September 18, 2026 at 2:00 P.M. (IST) through Video Conferencing(\"VC\") / Other Audio Visual Means (\"OAVM\")",
+    "doc_id": "106751012",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — 'Notice of 13th Annual General Meeting and Annual Report for the FY 2025 - 26'.",
+    "doc_id": "106757920",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — Update on Preferential Issue",
+    "doc_id": "106779215",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106801289",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — Aurum PropTech Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106819889",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 16, 2026.",
+    "doc_id": "106819895",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Appointment — Appointment of Chief Risk Officer of the company w.e.f. October 16, 2026.",
+    "doc_id": "106819906",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Press Release — a press release dated October 16, 2026, titled \"Media Release - Consolidated and Standalone Un-audited Financial Results for the quarter and half year ended September 30, 2026.\".",
+    "doc_id": "106819909",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Aurum PropTech sells technology and services to India's real estate industry. Distribution (Aurum Analytica lead generation, the Sell.do sales CRM and PropTiger home-buying advisory, sold mainly to developers and brokers) brought in ₹69.7 crore, 54% of revenue, in the September 2026 quarter. Rental (HelloWorld co-living and NestAway family rentals, serving tenants and property owners) brought in ₹56.1 crore, 43%. Capital (the KuberX home-loan business and a small-and-medium REIT platform) brought in ₹4.3 crore, 3%. Housing.com, a property listing marketplace, was acquired on 29 September 2026 and is not yet in these revenue figures.",
+  "new": [
+   {
+    "name": "Housing.com acquisition (property listing marketplace)",
+    "kind": "acquisition",
+    "what": "Aurum bought 100% of Locon Solutions, owner of Housing.com, from REA India in an all-share deal completed on 29 September 2026, issuing 1.98 crore shares worth about ₹458 crore. Housing is a consumer listing marketplace with 58 million plus monthly visits and 12 million monthly active app users, a business Aurum did not have and had stayed away from for about three years. It is loss-making; management says it cut about ₹120 crore of cost in the first week and now expects revenue growth to carry it to profit. Its revenue enters the distribution segment from the December 2026 quarter.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Board approval 16 July 2026; acquisition completed 29 September 2026; consolidated in revenue from Q3 FY27",
+    "numbers": {
+     "revenue_cr": 301,
+     "revenue_period": "FY25 (Housing.com's own year, before acquisition)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 458,
+     "capex_cr": null,
+     "target": "Housing.com profitable within 12 to 18 months; revenue growth of another ₹100–150 crore over the next four to six quarters",
+     "market": "Online property portals capture about ₹1,200 crore a year, of which Housing.com has about 24%; developers, brokers, banks and homeowners spend about ₹38,000 crore a year on property marketing and mortgage"
+    },
+    "numbers_note": "The July 2026 presentation gives Housing's FY25 revenue as ₹301 crore; on the July call management gave ₹343 crore for FY25 revenue from operations (before discontinued services and the PropTiger exit) against ₹531 crore of expenses. Order value is the ₹458 crore of equity issued as consideration. FY26 Housing figures were still being audited. None of Housing's revenue is in Aurum's reported sales to September 2026.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Housing's stated FY25 revenue of ₹301–343 crore compares with Aurum's ₹478 crore of sales in the last four quarters, so it would be roughly 39–42% of the combined total before any growth. Management also targets another ₹100–150 crore of Housing revenue over four to six quarters.",
+    "earnings_effect": "Loss-making at purchase: in July management put the burn at ₹200 crore a year, and says it has since cut about ₹120 crore of cost. The breakeven timeline has lengthened: in July it was four to six quarters (internal target three to four); in October it is 12 to 18 months, with an 'external target' of six to eight quarters. The deal adds ₹1,020 crore of carried-forward tax losses (use undecided), and goodwill and intangibles now total ₹960 crore.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Second, on September 29, 2026 we completed the acquisition of Housing.com through Locon Solutions in an all-stock transaction."
+     },
+     {
+      "doc": "T1",
+      "quote": "So within the first week of acquiring the business, we have cut costs of approximately INR120 crores on the business."
+     },
+     {
+      "doc": "T2",
+      "quote": "So as of right now, you know, the business as is, it's doing INR 200 crores of burn annualized basis."
+     }
+    ],
+    "watch": "Listing portals in India have lost money for years, the cost cuts were deep and only two weeks old when management said revenue had held, and breakeven depends on ₹100–150 crore of new revenue that is not yet visible."
+   },
+   {
+    "name": "PropTiger (home-buying advisory and transaction business)",
+    "kind": "acquisition",
+    "what": "PropTiger sells homes to buyers on behalf of developers and earns brokerage, either under annual operating plans with slab rates or under exclusive project mandates. Aurum acquired it from REA on 26 September 2025 and it has been the main reason distribution revenue is 2.6 times the year-ago level. Management says it was loss-making when bought and was turned profitable within two quarters.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Acquired 26 September 2025; first full quarter in the accounts was Q3 FY26",
+    "numbers": {
+     "revenue_cr": 30,
+     "revenue_period": "Q3 FY26 (October–December 2025)",
+     "share_of_sales_pct": null,
+     "growth_pct": 144,
+     "order_book_cr": null,
+     "order_value_cr": 84,
+     "capex_cr": null,
+     "target": null,
+     "market": "₹34,000 crore a year spent by developers on channel sales (brokerage and channel partner fees)"
+    },
+    "numbers_note": "Revenue of about ₹30 crore is management's figure for the December 2025 quarter. Gross commission was ₹42.8 crore in Q4 FY26, and the 144% is year-on-year growth in gross commission in Q2 FY27. Order value is the ₹84 crore of shares issued for the acquisition. Revenue is seasonal because brokerage slabs unlock in the second half of the year.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About ₹30 crore of revenue in its first full quarter was already roughly a quarter of group revenue then (₹104.8 crore). Against a group that now adds Housing's ₹300 crore plus, PropTiger at ₹120–170 crore a year would sit in the 10–25% band; the documents give no specific PropTiger target.",
+    "earnings_effect": "Management says it was loss-making when acquired and turned profitable in its first two quarters in the group. Mandate business carries higher commission and margins than standard brokerage. Distribution segment profit was ₹11.4 crore (16.3% margin) in Q2 FY27, though other expenses rose as a share of revenue because distribution carries higher variable marketing and fulfilment costs.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "PropTiger contributed approximately INR 30 crores of revenue in this quarter."
+     },
+     {
+      "doc": "T3",
+      "quote": "And PropTiger, it delivered its highest-ever quarterly gross commission since inception, INR 42.8 crores in Q4 FY26, reflecting strong execution and improving transactional velocity."
+     },
+     {
+      "doc": "T1",
+      "quote": "Revenue was INR 69.7 crores, 54% of the group. That is up 25% sequentially and 2.6x the year ago level with a year-on-year figure boosted by PropTiger's first full year in the group."
+     }
+    ],
+    "watch": "Brokerage income follows home sales and slab achievement, so it is cyclical and back-ended, and year-on-year growth flattens now that the acquisition has passed its first anniversary."
+   },
+   {
+    "name": "KuberX home-loan origination",
+    "kind": "business_line",
+    "what": "KuberX is a recently launched home-loan distribution business run within the PropTiger team; it earns a commission from banks on loans disbursed to home buyers. It disbursed ₹200 crore in September 2026, and management wants to take loans directly to Housing.com consumers later. It sits in the Capital segment, which broke even in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described in October 2026 as recently launched; loan origination was first flagged as doing well in April 2026",
+    "numbers": {
+     "revenue_cr": 4.3,
+     "revenue_period": "Q2 FY27, whole Capital segment",
+     "share_of_sales_pct": 3,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Disbursement run rate to rise from about ₹2,400 crore to ₹25,000 crore a year in the next 4 to 6 quarters; commission of 1% to 1.2% of disbursed value",
+     "market": null
+    },
+    "numbers_note": "The ₹4.3 crore and 3% share are for the whole Capital segment, not KuberX alone; the documents give no separate KuberX revenue. Disbursement figures are loan values, not revenue.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "At the stated 1–1.2% commission, the current ₹2,400 crore run rate implies about ₹24–29 crore of revenue a year, and the ₹25,000 crore target implies ₹250–300 crore. That is this reading's arithmetic on stated figures, not a company forecast; even a partial result would be 10–25% of a group heading towards ₹800–1,000 crore.",
+    "earnings_effect": "The Capital segment made a ₹0.4 crore profit in Q2 FY27 after a small loss in Q1; the documents do not state KuberX's own margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And KuberX, in the month of September they have disbursed INR 200 crores of loans, which means that they are at INR 2,400 crores of run rate."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, this INR 2,400 odd crores of current run rate will, we believe, spiral up to INR 25,000 crores in next 4 quarters to 6 quarters."
+     },
+     {
+      "doc": "T1",
+      "quote": "we actually earn from the bank a commission between 1% to 1.2% of the disbursed value."
+     }
+    ],
+    "watch": "The target is a tenfold rise from a single month's run rate, and the distribution route (direct to consumers, aggregators or developers) is still undecided."
+   },
+   {
+    "name": "AI products and AI-led operations",
+    "kind": "technology",
+    "what": "Aurum is rebuilding its products around AI: AI voice and WhatsApp agents for lead qualification, an AI calling bot and lead scoring in Sell.do, a pay-per-use lead-enrichment product, and outcome-based pricing pilots. Most of the benefit so far is on cost, measured as revenue per team member. Proceeds of the ₹112 crore building sale left after repaying debt are earmarked for this.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "AI calling bot in production by Q3 FY26; 'AI-first' strategy announced April 2026; AI suite launched in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Revenue per team member to rise from around ₹50-plus lakh to ₹56 lakh by the end of the year, and to keep rising quarter-on-quarter for the next 10 to 12 quarters",
+     "market": null
+    },
+    "numbers_note": "No revenue from AI products is disclosed. Capitalised product development was ₹8.8 crore in H1 FY27 for the whole group, not AI alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or target figure for AI products; the only stated measure is revenue per team member.",
+    "earnings_effect": "Management says the gains so far are mostly cost-driven and expects higher adjusted EBITDA and PBT margins from automation; the revenue-side work on a seamless consumer journey has no tangible results yet.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It was around INR 40 lakhs at some point of time. It is now around INR50-plus lakhs currently. Our target is to take this up to INR 56 lakhs by the end of the year."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have started to invest in that now in the last 2 quarters or so and we are yet to see defined and tangible results on that."
+     }
+    ],
+    "watch": "The revenue case rests on a planned 'Unified Brain' that management itself says will take a couple of years, and no AI revenue is yet reported."
+   },
+   {
+    "name": "SM REIT investment platform",
+    "kind": "business_line",
+    "what": "Aurum holds a SEBI registration for a small-and-medium REIT, a vehicle that pools investor money into pre-leased commercial property. It is building a pipeline of assets across Mumbai, Pune, Delhi NCR, Bangalore and Ahmedabad but has not launched a scheme. It was not mentioned on the October 2026 call.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "SM REIT registration received July 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In April 2026 management said it would definitely come out with a SM REIT in this financial year (FY27)",
+     "market": "The presentation puts SM REIT-able supply across India at ₹50,000 crore plus"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No scheme has been launched and the documents give no asset size, fee rate or revenue target to size it by.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "we have acquired the license in July 2025 for the SM REIT registration."
+     },
+     {
+      "doc": "T3",
+      "quote": "we'll definitely come out with a SM REIT in this financial year."
+     }
+    ],
+    "watch": "More than a year after registration there is still no product, and management has said its hands are full with the Housing.com integration."
+   },
+   {
+    "name": "NestAway Select (premium cluster rentals)",
+    "kind": "product",
+    "what": "NestAway Select is a premium, cluster-based rental offering in high-demand micro-markets, launched while NestAway was cutting its wider portfolio to reach profitability. By September 2026 it had 358 units signed across 95 houses, against 8,866 signed NestAway units in total.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Launched in Q4 FY26 (January–March 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Only unit counts are given: 358 units across 95 houses at September 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given; 358 units is about 4% of NestAway's signed units, and NestAway itself is the smaller of the two rental businesses.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "During Q4, we launched NestAway Select, a premium cluster-based rental model aimed at delivering a superior tenant experience in high-demand micro-markets."
+     }
+    ],
+    "watch": "NestAway's signed units fell 25% year-on-year, so this variant has to offset a shrinking base before it adds anything."
+   },
+   {
+    "name": "Relaunch of Housing.com rent and education payments with NestAway",
+    "kind": "product",
+    "what": "Housing.com used to run a rent and education payments business that an investor described as its largest. Management says it is evaluating restarting it jointly with NestAway, which collects about ₹35 crore of rent a quarter. Nothing has been launched.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Stated on the October 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, take rate or timeline for the relaunch.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, we are actually planning to restart that business with Housing and NestAway together, and that will be a part of the synergies that we'll be launching going ahead."
+     }
+    ],
+    "watch": "This is a stated plan only, with no date and no explanation of why the business was discontinued."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-29",
+    "kind": "acquisition",
+    "with": "REA India Pte Limited (REA Group), seller of Locon Solutions Private Limited, owner of Housing.com",
+    "what": "Acquisition of 100% of Housing.com, paid for by issuing 1,97,93,309 Aurum shares at ₹231.421 each.",
+    "opens": "A consumer property listing marketplace with 58 million plus monthly visits, giving Aurum buyer and renter intent at the start of the property search, which it did not have.",
+    "value_cr": 458,
+    "doc": "T1",
+    "quote": "We issued 1.98 crores share to REA India, adding 458 crores to equity."
+   },
+   {
+    "date": "2026-07-16",
+    "kind": "partnership",
+    "with": "REA Group",
+    "what": "REA becomes a 24.9% shareholder in Aurum as a result of the PropTiger and Housing.com share swaps.",
+    "opens": "A strategic shareholder that management describes as probably the largest PropTech group in the world, from which it expects to learn product and marketplace practice.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "So, what we have effectively done, we have today on our cap table 24.9% shareholder which is probably the largest PropTech group in the world and one of the biggest media groups in the world."
+   },
+   {
+    "date": "2025-09-26",
+    "kind": "acquisition",
+    "with": "PropTiger Marketing Services Private Limited (bought from REA Group)",
+    "what": "Acquisition of the PropTiger home-buying advisory and transaction business, paid for in shares that management later put at ₹84 crore.",
+    "opens": "Transaction management and brokerage on primary home sales, and the base for the KuberX home-loan business.",
+    "value_cr": 84,
+    "doc": "T4",
+    "quote": "PropTiger was acquired on 26th September, 2025."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Consolidation among Indian property-technology companies, which management says its Housing.com deal has started.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "With acquisition and integration of housing.com, we believe that Aurum has triggered consolidation in the Indian PropTech segment."
+   },
+   {
+    "condition": "Property listing platforms in India have historically lost money, and Aurum has just bought one.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "we are cognizant that listing platforms in Indian real estate have historically not been profitable."
+   },
+   {
+    "condition": "Weaker IT hiring and fewer fresher offers are reducing rental demand in some technology cities.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "While there are present headwinds in the rental segment owing to large-scale, I would say, dip in employment, large-scale dip in fresh offers to new hires, etcetera."
+   },
+   {
+    "condition": "A Supreme Court clarification on GST for co-living, PG and hostel residential leases gives the co-living business regulatory clarity.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "Another significant development in Q3 was the Honorable Supreme Court's landmark clarification on GST for co-living, PGs, and hostel residential leases."
+   },
+   {
+    "condition": "Artificial intelligence is changing how real estate software and sales work, which management sees as both an opportunity and a threat.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "AI, I think, is a game changer and it is an opportunity, it is a threat, it has to be embraced, that's our view."
+   }
+  ],
+  "summary": "The genuinely new thing at Aurum PropTech is Housing.com, a consumer property listing marketplace bought from REA Group for about ₹458 crore of shares on 29 September 2026. Housing's stated FY25 revenue of ₹301–343 crore compares with Aurum's ₹478 crore of sales in the last four quarters, so it is large against the company and enters the accounts from the December 2026 quarter. It is loss-making (a stated ₹200 crore annual burn before about ₹120 crore of cost cuts), so it is likely to weigh on Aurum's newly won small profits (PBT of ₹6.8 crore in Q2 FY27) until the 12–18 month breakeven target is met, and that target has already slipped from the four to six quarters given in July. PropTiger, acquired a year earlier, is already scaling and is why distribution revenue is 2.6 times the year-ago level and the largest segment. KuberX home loans are small today (Capital segment revenue ₹4.3 crore a quarter) but carry an ambitious target of ₹25,000 crore of annual disbursals at a 1–1.2% commission. AI products, the SM REIT and the rent-payments relaunch have no disclosed revenue. Unproven are whether a listing portal can be made profitable in India, whether revenue holds after the deep cost cuts, and whether KuberX can grow tenfold; the promoter's ₹118 crore warrant subscription (₹29.5 crore paid) and ₹191.6 crore of cash provide the cushion.",
+  "nothing_new_because": null
+ }
+}

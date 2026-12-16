@@ -1,0 +1,138 @@
+3rd December 2026
+To:
+National Stock Exchange of India
+Limited (Scrip Code: FSL)
+Exchange Plaza,
+Plot no. C/1, G Block,
+Bandra-Kurla Complex
+Bandra (East),
+Mumbai - 400 051
+
+BSE Limited (Scrip Code: 532809)
+Phiroze Jeejeebhoy Towers,
+Dalal Street,
+Mumbai - 400 001
+
+Dear Madam/ Sir,
+Sub: Press Release
+This is to inform that a Press Release titled – “AI Agents Are Outpacing Enterprise Knowledge, HFS
+Research – Firstsource Study Finds” is attached along with this letter.
+You are kindly requested to take the same on record and oblige.
+Thanking you,
+For Firstsource Solutions Limited
+Digitally signed
+POOJA
+POOJA
+SURESH by
+SURESH
+NAMBIAR NAMBIAR
+
+Pooja Nambiar
+Company Secretary
+Encl.: A/a
+
+Firstsource Solutions Limited
+1 Floor, Athena Towers, Mindspace, Malad (West), Mumbai – 400 064 India
+Tel: +91 (22) 6666 0888 | Fax: +91 (22) 6666 0887 | Web: www.firstsource.com
+st
+
+(CIN: L64202MH2001PLC134147)
+
+
+PRESS RELEASE
+
+AI Agents Are Outpacing Enterprise Knowledge, HFS Research–
+Firstsource Study Finds
+Mumbai, India | December 03, 2026: Firstsource Solutions Limited (NSE: FSL, BSE: 532809), a global intelligence
+partner and an RP-Sanjiv Goenka Group company, and HFS Research today announced the f indings of a new HFS
+Research Take 5 report - Turn Every Interaction into Context Your People and AI Can Use: From Static SOPs to
+Live Context Layers for CX Outcomes. The research identif ies a critical gap in enterprise customer operations: as
+organizations accelerate the deployment of AI agents, they are f alling behind in capturing the operational knowledge
+that enables both people and AI to resolve customer issues ef f ectively.
+Based on a survey of 101 director-level and above leaders responsible for customer-facing operations with 250 or more
+employees, across ten industries and f our regions, the study examines how enterprises capture and use operational
+knowledge, and how accessible that knowledge is to AI systems.
+The f indings reveal that 49% of customer operations leaders say resolving customer issues often or almost always
+requires knowledge beyond documented procedures. Yet only 17% capture what employees learn from resolving these
+exceptions as work happens, while 55% say this knowledge remains with individuals or is buried in notes, emails and
+chats.
+The consequences extend to business performance. More than half (52%) report longer resolution times as employees
+search f or answers, while 44% cite avoidable escalations and rework, 42% inconsistent answers or decisions and 36%
+repeat customer contacts.
+The same context gap is now extending to AI. More than half (53%) of organizations primarily build the process context
+their AI systems rely on through manually written prompts, SOP extracts and expert workshops. Only 23% derive it
+continuously f rom live transaction and case data. The proportion of leaders highly confident in context access drops
+f rom 46% f or employees to just 16% f or AI agents acting directly.
+The f indings underscore a fundamental challenge: AI agents grounded in documented processes can still encounter the
+same gaps when they lack the contextual knowledge and judgment that experienced employees bring to complex
+interactions.
+Ritesh Idnani, CEO & MD, Firstsource, "Customer operations are hitting a knowledge gap that AI cannot close on its
+own. Roughly half of leaders say resolving issues depends on know-how no procedure manual records, and much of it
+is stuck in individual heads or scattered across notes and chat threads. That leaves people slower and less consistent,
+and it leaves AI agents guessing the judgment calls experienced staff make every day. This report argues for treating
+that know-how as a living asset: capture it as work happens, validate what deserves reuse, and f eed it back into the
+workf lows people and AI depend on. Our role is to help clients build that context layer and stand behind the results it
+produces."
+The report identif ies three priorities f or closing the context gap:
+• Build a live context layer that learns: Capture knowledge f rom customer interactions, exceptions and
+handoffs as work happens. Validate what should be reused and f eed it back into f uture workflows so every
+resolution improves the next.
+• Embed operational context into AI execution: Connect AI agents to validated policies, customer history, live
+transaction data and authorized workflows. Distinguish between situations that require human judgment or
+approval and those that AI can resolve independently.
+• Measure context by the outcomes it moves: Track f irst-contact resolution, cost per resolved issue and the
+share of issues AI resolves without a human handoff, with one owner accountable across the context layer.
+
+© Firstsource Solutions Limited
+
+1
+
+
+PRESS RELEASE
+
+Phil Fersht, Founder & CEO, HFS Research, said, “"Enterprises are racing to put AI agents on the f ront line while
+leaving the knowledge needed to serve customers trapped in people’s heads and static process documents. Expecting
+AI to resolve complex issues without understanding the customer, the process, and what happened before is setting it
+up to f ail. Our research with Firstsource highlights why enterprises must turn everyday interactions into usable context
+that helps both people and AI make better decisions. The value must show up in f aster resolutio ns, f ewer repeat
+contacts, and real, measurable business outcomes."
+For Firstsource, addressing this challenge is central to its Intelligence That Operates proposition. Through Kairos, its
+operating system for AI-native operations, Firstsource brings together domain expertise, consulting, implementation and
+technology to help enterprises transform, implement and operate workflows with accountability for business outcomes.
+Read the f ull report: https://www.f irstsource.com/lp/hf s-research-context-gap-report
+---
+
+About HFS Research
+HFS Research is a global research and advisory firm. As the Real -Outcome Experts, we help Global 2000 enterprises turn their
+technology and AI investments into meaningful, measurable impact on revenue, cost, and risk, not just activity metrics and so ft KPIs.
+We also work with the service providers, software companies, and investors that serve them. Our work is anchored in enterprise
+experience and proprietary insight. HFS OneCouncil , our network of senior enterprise leaders, brings firsthand perspectives into our
+thinking. Separately, our Services-as-Software™ Star Ratings assess providers solely on feedback from their enterprise clients in
+live engagements. We are fearless in identifying and naming the shifts reshaping business and take clear positions on what th ey
+mean. We have no outside investors and never take payments to influence our research or ratings. For more information, visit
+www.hfsresearch.com.
+
+About Firstsource
+Firstsource Solutions Limited, an RP-Sanjiv Goenka Group company (NSE: FSL, BSE: 532809), is a global intelligence partner to
+enterprises across healthcare, banking and financial services, communications, media, technology, retail, and utilities. Its inch-wide,
+mile-deep practitioners work collaboratively to reimagine business process management. With operations across the US, UK, India,
+Philippines, Mexico, Romania, Trinidad & Tobago, South Africa, and Australia, Firstsource combines over twenty -five years of domain
+expertise with an agent-first delivery model to design, build, and operate intelligent enterprise operations. Through its Intelligence
+That Operates promise—powered by Kairos, the operating system that makes it real —the company unifies consulting,
+implementation, and operations into a single full -stack engagement and underwrites outcomes, not effort, turning deep domain
+intelligence into a compounding operational advantage for the world’s most regulated industries. ( www.firstsource.com)
+
+Media Contacts:
+Madhavi Behl
+Firstsource
+Madhavi.behl@firstsource.com
+
+© Firstsource Solutions Limited
+
+Aubrey Witt
+HFS Research
+Aubrey.witt@hfsresearch.com
+
+1
+
+

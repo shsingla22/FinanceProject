@@ -1,0 +1,587 @@
+{
+ "symbol": "RAMKY",
+ "stamp": "e23d6da1842c5556a0e1a502d4304c01",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:54:48",
+ "usage": {
+  "input": 36830,
+  "output": 10268,
+  "seconds": 91
+ },
+ "cost_usd": 0.70536,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2072.0,
+   "sales_prev_ttm_cr": 1799.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 605.0,
+   "sales_growth_latest_quarter": 0.2817796610169492,
+   "opm_pct": 18.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 1157
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2025-11-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106453847",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Board meeting held on November 13, 2025.",
+    "doc_id": "106442742",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Board meeting held on November 13, 2025.",
+    "doc_id": "106442826",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Ramky Infrastructure Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106442836",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106442869",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"PRESS RELEASE REGARDING FINANCIAL PERFORMACE 30092025\".",
+    "doc_id": "106442882",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Updates — 'Recipient of the ET INFRA LEADERSHIP Awards 2025 Intimation - Reg'.",
+    "doc_id": "106457095",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Press Release — a press release dated December 23, 2025, titled \"Year end interaction with Print Media\".",
+    "doc_id": "106476502",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106490281",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — Board meeting held on February 07, 2026.",
+    "doc_id": "106525311",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — Ramky Infrastructure Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106525330",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106525335",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106525361",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Press Release — a press release dated February 07, 2026, titled \"RAMKY INFRASTRUCTURE LIMITED REPORTS STEADY Q3 PERFORMACE\".",
+    "doc_id": "106525433",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106544505",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106549653",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Press Release — a press release dated March 04, 2026, titled \"Ramky Infrastructure Limited Wins &#8377;1,401.84 Crore Contract from Maharashtra Industrial Township Limited for Dighi Port Industrial Area Project\".",
+    "doc_id": "106549663",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 11, 2026.",
+    "doc_id": "106555086",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106556454",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Press Release — a press release dated March 13, 2026, titled \"Announcement on Execution of Concession Agreement for Development of High-Tech Pharmaceutical Park at Dighi Port Industrial Area, Maharashtra\".",
+    "doc_id": "106557131",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 21, 2026.",
+    "doc_id": "106563235",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 28, 2026.",
+    "doc_id": "106573189",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Agreements — Agreements",
+    "doc_id": "106576471",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106612994",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Ramky Infrastructure Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106644455",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 27, 2026, titled \"Press Release\".",
+    "doc_id": "106644503",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106644507",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — THE BOARD OF DIRECTORS HAVE APPROVED FINAL DIVIDEND FOR 2025-26 AT 10%",
+    "doc_id": "106644546",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Cessation — Cessation of Mr Kesava Datta N as Company Secretary & Compliance Officer of the company w.e.f. Jun 30, 2026.",
+    "doc_id": "106644585",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Cessation — Cessation of Mr Kesava Datta as Company Secretary & Compliance Officer of the company w.e.f. May 27, 2026.",
+    "doc_id": "106644590",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Ramky Infrastructure Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106735624",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Change in Management — Recommendation of re-appointment of Dr. Anantapuram Guggela Ravindranath Reddy (DIN: 01729114) as Non-Executive Director of the Company whose office is liable to retire by rotation",
+    "doc_id": "106735638",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Change in Management — Re-appointment of Mr. Eshwar Reddy Purmandla (DIN: 01892327), as an Independent Director of the Company",
+    "doc_id": "106735641",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Change in Management — Re-appointment of Mr. Yancharla Rathnakara Nagaraja (DIN: 00009810), as Managing Director of the Company",
+    "doc_id": "106735645",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Updates — 'Investor Presentation'.",
+    "doc_id": "106735661",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 16, 2026.",
+    "doc_id": "106782341",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Updates — 'ESG Rating Disclosure regarding ESG Rating by NSE Sustainability Ratings & Analytics Limited.'",
+    "doc_id": "106826853",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106827750",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — The Board of Directors of the Company at its meeting held on Friday, 06th November, 2026, have inter alia approved the following:1. Unaudited Financial Results (Standalone & Consolidated) for the quarter and half year ended 30th September, 2026.2. Incorporation of a Wholly Owned Subsidiary of Ramky Infrastructure Limited in Dubai, United Arab Emirates (U.A.E)",
+    "doc_id": "106851748",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "General Updates — Investor Presentation",
+    "doc_id": "106852697",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Press Release — a press release",
+    "doc_id": "106852725",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Ramky Infrastructure is a Hyderabad-based infrastructure company that designs, builds, finances and operates projects in industrial parks, water and wastewater, buildings, roads and urban infrastructure, mostly for government bodies. Its latest press release calls it an investor-operator company. The documents give no sales split by segment. The order book of about ₹9,200 crore stated in November 2025 was split into industrial ₹4,000 crore, water and wastewater ₹2,700 crore, buildings ₹2,000 crore and urban solutions and others ₹500 crore. About ₹5,200 crore of that was construction (EPC) and close to ₹4,000 crore was operation and maintenance. Consolidated revenue for the September 2026 quarter was ₹604.54 crore, up 28.2% on a year earlier.",
+  "new": [
+   {
+    "name": "Hyderabad (Mallanna Sagar) water supply project on the hybrid annuity model",
+    "kind": "order",
+    "what": "This is a single water supply project in Hyderabad with a job value of ₹2,085 crore, built under the hybrid annuity model (HAM), where the company part-funds the asset. The client pays 40% during construction and the rest is funded with debt and equity. In November 2025 it was at the engineering stage and management said it was being accelerated. It is in a segment the company already works in, but its value is about equal to a full year of company sales.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Described on the 19 November 2025 call as 'the latest award'; the documents give no award date.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 2700,
+     "order_value_cr": 2085,
+     "capex_cr": 1600,
+     "target": "Management said the new large project would 'pick up momentum in the next two quarters' and that revenue could go beyond ₹3,600 crore in FY26-FY27 because one water project is being accelerated.",
+     "market": null
+    },
+    "numbers_note": "The ₹2,700 crore is the whole water and wastewater order book as of November 2025; management said this project is 80-85% of it. The documents do not state revenue booked from the project so far.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The job value of ₹2,085 crore compares with ₹2,072 crore of sales in the last four quarters, and management named it as the driver of FY27 and FY28 revenue. This band applies while construction runs; once it is built only operation and maintenance income remains, and the whole water O&M order book was ₹400 crore.",
+    "earnings_effect": "Management said HAM projects are 'far more profitable than the typical EPC segment' and guided to a 21-22% EBITDA margin including other income. The project needs debt and equity for the 60% the client does not pay during construction. The company also earns interest income on loans to group companies that hold HAM projects.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Yeah, the job value is INR 2,085 crore. CapEx for the project is of INR 1,600 crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, INR 2,700 crore today is that we have disclosed to the market is that one of the major Mallanna Sagar water supply scheme."
+     },
+     {
+      "doc": "T1",
+      "quote": "And then wherever we are doing the HAM projects, it's far more profitable than the typical EPC segment."
+     }
+    ],
+    "watch": "Financial closure was only expected by January 2026 and is not confirmed in the documents, and first-half FY27 consolidated revenue of ₹1,076 crore is far behind the FY27 figure of over ₹3,600 crore discussed on the call."
+   },
+   {
+    "name": "High-Tech Pharmaceutical Park (MILeS City) at Dighi Port Industrial Area, Maharashtra",
+    "kind": "business_line",
+    "what": "A wholly owned subsidiary, Maha Integrated Life Sciences City Limited, signed a concession agreement with Maharashtra Industrial Development Corporation in March 2026. It will develop, operate and manage a pharmaceutical park of 1,000 hectares in Raigad district on a public-private partnership basis, for a 95-year concession including 5 years of construction. The company already built a pharma park in Andhra Pradesh, so this is the same model in a new state. It matters because the company signed an agreement to sell its stake in that earlier park, Visakha Pharmacity, in the same month.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Concession agreement announced 13 March 2026; 'advanced discussion' was reported on the November 2025 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3000,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹3,000 crore is the estimated total project cost, not an order value or revenue. The sentence in the filing describing what the company would earn is cut off in the text provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give a project cost of about ₹3,000 crore over a 5-year construction period but no revenue, land-sale or lease figures to size it against ₹2,072 crore of sales. If the company builds the park itself, the construction work alone could be material.",
+    "earnings_effect": "Not stated for this project. It is in an investment phase with about ₹3,000 crore of project cost to fund.",
+    "evidence": [
+     {
+      "doc": "F018",
+      "quote": "The total project cost is estimated at around INR 3,000 Crores"
+     },
+     {
+      "doc": "T1",
+      "quote": "We are in consultation with the many states, Maharashtra, Bihar, Telangana, Himachal, where we are in advanced discussion in Maharashtra for a pretty large life sciences park."
+     }
+    ],
+    "watch": "Funding of the roughly ₹3,000 crore cost and demand from pharma companies for plots are not shown in the documents, and income from the earlier Visakha park ends with its sale."
+   },
+   {
+    "name": "Dighi Port Industrial Area infrastructure contract (Phase I Package A)",
+    "kind": "order",
+    "what": "The company signed an EPC agreement worth ₹1,401.84 crore with Maharashtra Industrial Township Limited, a vehicle owned by the Government of India and the Maharashtra government. The work covers roads, water, effluent, sewage, stormwater, power and communications infrastructure for the industrial area, plus operation and maintenance. It is ordinary industrial-infrastructure work for the company, but it is large against sales and sits in the same area as the new pharma park.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "EPC agreement announced 4 March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1401.84,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The execution period is not given in the text provided.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The contract value of ₹1,401.84 crore is about two-thirds of the last four quarters' sales of ₹2,072 crore. Spread over a multi-year build, which is my assumption because the documents give no period, it would be roughly a tenth to a quarter of annual sales.",
+    "earnings_effect": "Not stated for this contract. Management said in general that typical EPC work is less profitable than HAM projects.",
+    "evidence": [
+     {
+      "doc": "F016",
+      "quote": "Ramky Infrastructure Wins ₹1,401.84 Crore Contract from Maharashtra Industrial Township Limited"
+     }
+    ],
+    "watch": "The execution timeline and margin are not disclosed in the documents provided."
+   },
+   {
+    "name": "Entry into the Middle East and Africa through a UAE subsidiary",
+    "kind": "geography",
+    "what": "Management said in November 2025 that it is pursuing water, wastewater, desalination and industrial park projects in the Middle East and Africa, after about two years of groundwork with governments there. The board approved a UAE subsidiary in May 2026 and a wholly owned subsidiary in Dubai in November 2026. No overseas order is reported in the documents.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Discussed on the 19 November 2025 call; subsidiary approvals on 27 May 2026 and 6 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management said it expected 'to see some results' on overseas projects 'in the next two quarters' from November 2025.",
+     "market": null
+    },
+    "numbers_note": "The 'billion dollar' bid pipeline management cited covers all bidding, not only overseas work, so it is not used here.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no overseas order, revenue or target to size this against sales of ₹2,072 crore.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Yes. International is a quite large word, but currently our focus is on Middle-East and Africa."
+     },
+     {
+      "doc": "F027",
+      "quote": "Approved the incorporation of Subsidiary in United Arab Emirates (UAE) to foray into the field of Water and Waste Water sector"
+     },
+     {
+      "doc": "F038",
+      "quote": "Incorporation of a Wholly Owned Subsidiary of Ramky Infrastructure Limited in Dubai, United Arab Emirates (U.A.E)"
+     }
+    ],
+    "watch": "A year after management expected results within two quarters, the documents show only subsidiary approvals and no overseas contract."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Hyderabad water supply project on the hybrid annuity model (Mallanna Sagar water supply scheme), job value ₹2,085 crore with project capex of ₹1,600 crore.",
+    "customer": null,
+    "value_cr": 2085,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Yeah, the job value is INR 2,085 crore. CapEx for the project is of INR 1,600 crore."
+   },
+   {
+    "date": "2026-03-04",
+    "what": "EPC agreement for design, construction, operation and maintenance of infrastructure works at Dighi Port Industrial Area, Phase I Package A.",
+    "customer": "Maharashtra Industrial Township Limited (MITL)",
+    "value_cr": 1401.84,
+    "new_segment": false,
+    "doc": "F016",
+    "quote": "Ramky Infrastructure Wins ₹1,401.84 Crore Contract from Maharashtra Industrial Township Limited"
+   },
+   {
+    "date": "2026-03-13",
+    "what": "95-year concession, through a wholly owned subsidiary, to develop, operate and manage a High-Tech Pharmaceutical Park on 1,000 hectares at Dighi Port Industrial Area. The estimated project cost is about ₹3,000 crore; no contract value is stated.",
+    "customer": "Maharashtra Industrial Development Corporation (MIDC)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F018",
+    "quote": "The total project cost is estimated at around INR 3,000 Crores"
+   },
+   {
+    "date": "2026-10-24",
+    "what": "EPC contract to build residential towers, a bungalow, a shopping complex and related works at the NMDC township in Bacheli, Chhattisgarh. The value is not given in the text provided.",
+    "customer": "Rail Vikas Nigam Limited (RVNL)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F037",
+    "quote": "Execution of Contract Agreement with Rail Vikas Nigam Limited"
+   }
+  ],
+  "order_book": {
+   "value_cr": 9200,
+   "as_of": "19 November 2025 (Q2 FY26 earnings call); the documents provided give no later total, and the Dighi and RVNL contracts came after this date",
+   "doc": "T1",
+   "quote": "No. I mean, cumulative, I'm saying is that currently, our backlog is INR 9,200 crore."
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-13",
+    "kind": "partnership",
+    "with": "Maharashtra Industrial Development Corporation (MIDC)",
+    "what": "Concession agreement on a public-private partnership basis between MIDC and the company's wholly owned subsidiary, Maha Integrated Life Sciences City Limited, to develop a High-Tech Pharmaceutical Park.",
+    "opens": "A second large pharma and life-sciences park, in Maharashtra, under a 95-year concession.",
+    "value_cr": null,
+    "doc": "F019",
+    "quote": "Maharashtra Industrial Development Corporation (MIDC) Signs Concession Agreement with Maha Integrated Life Sciences City Limited (MILeS City)"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "State governments are bringing out more water and wastewater projects, and management sees no slowdown in tendering.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "No. I think it's on the contrary that there are quite a number of projects coming up on the water wastewater segment."
+   },
+   {
+    "condition": "Several states are in talks with the company for industrial and life-sciences parks modelled on its Andhra Pradesh pharma park.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We are in consultation with the many states, Maharashtra, Bihar, Telangana, Himachal, where we are in advanced discussion in Maharashtra for a pretty large life sciences park."
+   },
+   {
+    "condition": "Many water projects are tendered on the hybrid annuity model, which management prefers for its higher profitability but which requires the contractor to arrange debt and equity.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Quite a number of them are HAM models and there are EPC as well."
+   }
+  ],
+  "summary": "Nothing at Ramky is a wholly new business; what is new is a handful of very large projects in its existing fields and a first step overseas. The Hyderabad water project (₹2,085 crore) and the Dighi Port infrastructure contract (₹1,401.84 crore) together are worth about 1.7 times the last four quarters' sales of ₹2,072 crore. The 95-year Maharashtra pharma park concession (about ₹3,000 crore project cost) partly replaces Visakha Pharmacity, the Andhra Pradesh park whose sale agreement was signed in March 2026. Management said hybrid annuity projects earn more than plain construction contracts and guided to a 21-22% EBITDA margin including other income, against a reported operating margin of 18% in the latest quarter. On the November 2025 call it spoke of about ₹2,400 crore of revenue in FY26, beyond ₹3,600 crore in FY27 and an order book of ₹12,000 crore. Delivery is behind that: first-half FY27 consolidated revenue was ₹1,076 crore, although the September 2026 quarter grew 28.2%. Still unproven are the funding of the water project and the pharma park, the park's revenue, any overseas order from the UAE subsidiaries, the Srinagar Banihal arbitration claim and the release of 240 acres attached at Ramky City.",
+  "nothing_new_because": null
+ }
+}

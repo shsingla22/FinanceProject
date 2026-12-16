@@ -1,0 +1,766 @@
+{
+ "symbol": "ICICIAMC",
+ "stamp": "7ef05729efbf2c9ebbbf4b45d3ea44be",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:35:49",
+ "usage": {
+  "input": 131145,
+  "output": 12010,
+  "seconds": 108
+ },
+ "cost_usd": 1.52956,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6295.0,
+   "sales_prev_ttm_cr": 5266.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1674.0,
+   "sales_growth_latest_quarter": 0.163307852675469,
+   "opm_pct": 73.0,
+   "industry": "Asset Management Company",
+   "broad_industry": "Capital Markets",
+   "market_value_rank": 58
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106820514",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106700554",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106592877",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106503289",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-12",
+    "title": "Investor presentation",
+    "doc_id": "106814738",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-04-13",
+    "title": "Investor presentation",
+    "doc_id": "106588508",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Updates — intimation pursuant to Regulation 8(2) of the Securities and Exchange Board of India (Prohibition of Insider Trading Regulations, 2015.",
+    "doc_id": "106472482",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Updates — intimation pursuant to the Regulation 30(5) of the SEBI Listing Regulations, as amended, and the Company s Policy for Determining Materiality of Information for Disclosure to Stock Exchanges, we request you to note that the Board of Directors of the Company have authorized the Chief Financial Officer and Chief Compliance Officer & Company and Secretary of the Company to determine the materiality o",
+    "doc_id": "106472510",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Outcome of Board Meeting — Board meeting held on January 14, 2026.",
+    "doc_id": "106497471",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106497523",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Appointment — Appointment of Mr. Ankur Kagrana as a SMP and designating him as the Chief Risk Officer wef January 20, 2026",
+    "doc_id": "106497537",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Cessation — Cessation of Mr. Sumit Gupta as Chief Risk Officer of the company w.e.f. January 20, 2026.",
+    "doc_id": "106497543",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Outcome of Board Meeting — ICICI Prudential Asset Management Company Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106497578",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106509592",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Updates — approvals received from RBI to the AMC and the group entities of ICICI Bank Limited to acquire shares or voting rights in Banking companies'.",
+    "doc_id": "106530810",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Updates — a Letter received from SEBI by ICICI Venture Funds Management Company Limited'.",
+    "doc_id": "106548690",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 26, 2026",
+    "doc_id": "106569534",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106569547",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Resignation — Resignation of Mr Guillermo Eduardo Maldonado-Codina as Non- Executive Director of the company w.e.f. March 30, 2026.",
+    "doc_id": "106569559",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Appointment — Appointment of Mr Rajeev Mittal as Non- Executive Director of the company w.e.f. March 31, 2026.",
+    "doc_id": "106569567",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Appointment — Appointment of Mr. Puneet Nanda as Other of the company w.e.f. April 01, 2026.",
+    "doc_id": "106576466",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106576473",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'transfer of investment management rights of certain AIF funds '.",
+    "doc_id": "106577344",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Outcome of Board Meeting — ICICI Prudential Asset Management Company Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106588499",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Appointment — Appointment of M/s. Parikh & Associates as Other of the company w.e.f. April 01, 2026.",
+    "doc_id": "106588525",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Action(s) taken or orders passed — the settlement order issued by SEBI in respect of suo motu settlement application in respect of ICICI Prudential Venture Capital Fund Real Estate Scheme - I",
+    "doc_id": "106594644",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 27, 2026.",
+    "doc_id": "106601084",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Appointment — Appointment of Mr. Prashant Kumar (DIN: 07562475) as an Additional Director in the category of Independent Director of the company w.e.f. May 01, 2026.",
+    "doc_id": "106601090",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'Intimation of Annual General Meeting'.",
+    "doc_id": "106634269",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for FY2026'.",
+    "doc_id": "106647039",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106653310",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106682780",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Outcome of Board Meeting — ICICI Prudential Asset Management Company Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106695695",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 10, 2026.",
+    "doc_id": "106735245",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106735300",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — proposed sale of equity shares of the Company by one of its promoters, Prudential Corporation Holdings Limited, in the open market for complying with minimum public shareholding requirement.",
+    "doc_id": "106757315",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Updates — intimation regarding sale of equity shares of the Company by one of its promoters, Prudential Corporation Holdings Limited, in the open market for complying with minimum public shareholding requirement",
+    "doc_id": "106760262",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — approvals received for acquisition of equity shares in specified banking companies",
+    "doc_id": "106776937",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106807557",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Appointment — Appointment of Mr. Anindya Banerjee as Non- Executive (Additional) Director of the company w.e.f. October 06, 2026.",
+    "doc_id": "106807590",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Resignation — Resignation of Mr. Sidharatha Mishra as Non- Executive Director of the company w.e.f. October 05, 2026.",
+    "doc_id": "106807592",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106807594",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Outcome of Board Meeting — ICICI Prudential Asset Management Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106814705",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Resignation — Intimation regarding resignation of senior management personnel of the Company.",
+    "doc_id": "106831031",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106831049",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106831061",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106837300",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Appointment — appointment of an SMP of the company",
+    "doc_id": "106837331",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — Change In Corporate Office Address Of RTA Of The Company.",
+    "doc_id": "106845416",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Change in Management — Please find intimation for change in SMP",
+    "doc_id": "106859211",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Updates — 'Update on receipt of a letter from SEBI by ICICI Securities Limited'.",
+    "doc_id": "106866030",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 23, 2026.",
+    "doc_id": "106868527",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Appointment — Appointment of Mr Sadhu Trilochan Sastry as Independent Director of the company w.e.f. January 01, 2027.",
+    "doc_id": "106868535",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106868536",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "ICICI Prudential AMC manages mutual funds, portfolio management services (PMS), alternative investment funds (AIF) and offshore advisory mandates, earning fees as a percentage of assets managed. It is India's second-largest mutual fund house, with quarterly average mutual fund assets of ₹11.61 lakh crore and a 13.3% market share, and the largest in equity and equity-oriented schemes at 13.7%. In the September 2026 quarter, mutual funds were 89.91% of net operating revenue, alternates (PMS and AIF) 8.68% and offshore advisory 1.42%. Revenue from operations was ₹1,674 crore for the quarter and ₹6,295 crore over the last four quarters.",
+  "new": [
+   {
+    "name": "Specialised Investment Funds (iSIF)",
+    "kind": "product",
+    "what": "SIF is a new SEBI category inside the mutual fund framework with a ₹10 lakh minimum ticket that lets fund managers use derivatives, including long-short strategies. The company launched its first two iSIF strategies in January 2026 and two more in June 2026, and plans a fifth. Quarterly average assets nearly doubled in one quarter, to ₹4,948 crore. Management says the economics are the same as an equity mutual fund, so it matters as a new source of equity-like assets, not as a higher-margin line.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "First two strategies launched in January 2026; two more in June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 84.8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Industry SIF quarterly average AUM of ₹272.60 billion (about ₹27,260 crore) in Q2 FY27, of which the company had ₹49.48 billion, per the Q2 FY27 presentation"
+    },
+    "numbers_note": "No revenue is disclosed for SIF. Growth of 84.8% is my arithmetic on stated quarterly average AUM (₹4,948 crore in Q2 FY27 against ₹2,678 crore in Q1 FY27), one quarter on the previous, not year on year. The presentation's industry figure carries no unit; I read it as ₹ billion.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "SIF yields are clubbed with equity at 67 basis points, so ₹4,948 crore of assets implies roughly ₹33 crore of annualised revenue, about 0.5% of the ₹6,295 crore trailing sales. Assets would need to reach roughly ₹19,000 crore to be 2% of today's sales; that is possible if the recent pace holds, but the documents give no target.",
+    "earnings_effect": "Management says margins are very similar to equity mutual funds (equity margin 67 basis points in H1 FY27), so it adds to profit in line with assets and not at a premium.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On SIF, we continue to see good traction, leading to quarterly average AUM of INR4,948 crores in Q2 FY27 versus INR2,678 crores in Q1 FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "Everything economics-wise, it is very similar to mutual funds. Only the ticket size is bigger, and the flexibility with the fund manager is quite high."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have launched four funds. We are going to launch fifth fund during the quarter."
+     }
+    ],
+    "watch": "Management cannot say whether SIF inflows are new money or redemptions from its own mutual funds, and long-short risk management in a large institution is untested over a full cycle."
+   },
+   {
+    "name": "Alternates business (PMS and AIF across listed equity, private credit, real estate, private equity)",
+    "kind": "business_line",
+    "what": "The company runs PMS and AIF products for wealthier clients; management has called it a relatively newer business where most growth came in the last few years. PMS quarterly average assets were ₹30,791 crore and AIF ₹24,260 crore in Q2 FY27. It is adding a new AIF that puts 51% or more in private companies and the rest in listed ones, and a next series of its pre-leased office (commercial real estate) fund, which the CEO calls the scalable business. It matters because the net yield is about twice that of equity mutual funds.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Described in January 2026 as a relatively newer business with most of the increase in the last few years",
+    "numbers": {
+     "revenue_cr": 133.71,
+     "revenue_period": "Q2 FY27 (quarter ended September 30, 2026), net operating revenue after distribution commission",
+     "share_of_sales_pct": 8.68,
+     "growth_pct": 10.8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No growth target. Management indicates a net yield range of 90 to 95, or 90 to 100, basis points for alternates.",
+     "market": null
+    },
+    "numbers_note": "Revenue is the net figure from the presentation (₹1,337.1 million), after fees and commission paid to distributors. The 8.68% share is of net operating revenue, not of reported sales. Growth is my arithmetic on stated net revenue of ₹1,337.1 million against ₹1,206.9 million a year earlier. On a gross basis, adding the quarter's ₹132.85 crore fee and commission expense, alternates are roughly ₹267 crore, about 16% of reported quarterly sales of ₹1,674 crore. Prior-year figures are restated for the ICICI Venture funds.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Alternates are already 8.68% of net operating revenue and, on my gross arithmetic, about 16% of reported sales, because reported sales include commission passed on to distributors. With net revenue growing about 11% against 16% for the whole company, the documents do not show the share rising quickly; on a net basis it sits in the 5–10% range.",
+    "earnings_effect": "Higher yield than the core business: gross yield 1.92% and net yield 0.96% in H1 FY27, against 67 basis points on equity mutual funds and 48.8 basis points for the company overall. About half the gross fee is paid out as distribution commission through the company's own P&L. Costs are not split out by business.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For quarter ended, our operating net revenue mix from mutual fund was 89.91%, alternates 8.68% and advisory business 1.42%."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have come with a category where 51% plus will be invested in the private space, and the remaining can get invested in the public space."
+     },
+     {
+      "doc": "T2",
+      "quote": "Today it is not that big vis-a-vis the overall P&L."
+     }
+    ],
+    "watch": "Fees start only when committed money is drawn down, pricing is not formula-protected as in mutual funds, and the CEO himself says the business is not yet big enough against the overall P&L."
+   },
+   {
+    "name": "Private equity, early-stage private equity and affordable real estate funds acquired from ICICI Venture",
+    "kind": "acquisition",
+    "what": "From April 1, 2026 the company took over investment management of five Category II AIFs from group company ICICI Venture, along with the team. This brings private equity, early-stage private equity and affordable-housing real estate, which it did not manage before. Fee-paying committed funds moving over were ₹46.28 billion, and future funds in these strategies will be launched under the company's own umbrella.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Business transfer agreement dated September 22, 2025; SEBI approval March 2, 2026; effective April 1, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Fee-paying committed funds transferred were ₹46.28 billion, which is ₹4,628 crore. The purchase consideration is described only as not material, and no revenue or yield is disclosed for these funds.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹4,628 crore of fee-paying commitments is small against ₹80,965 crore of alternates assets and ₹11.61 lakh crore of mutual fund assets. Even at the alternates gross yield of 1.92% it would be under ₹90 crore a year, about 1.4% of ₹6,295 crore sales; the company says only that the yield is in line with the industry.",
+    "earnings_effect": "Not stated for these funds; management says the added expenses are small and the consideration paid was not material.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Across the three strategies, the fee paying committed funds which are moving to us as of 1st April 2026, that number is INR46.28 billion."
+     },
+     {
+      "doc": "T3",
+      "quote": "There has been a consideration which we have paid which is not material"
+     },
+     {
+      "doc": "T2",
+      "quote": "So that has not been really material. It's a small number as you know the entire business acquired."
+     }
+    ],
+    "watch": "Its contribution depends on raising new private-market funds under the ICICI Prudential name, which has only just begun."
+   },
+   {
+    "name": "Acquisition of ICICI Securities' PMS business",
+    "kind": "acquisition",
+    "what": "The board approved on August 10, 2026 buying the PMS business of group company ICICI Securities by slump sale. It covers discretionary, non-discretionary and non-binding advisory services with about ₹3,000 crore of assets. SEBI approved the transfer on November 19, 2026; the clients and assets move once the remaining steps are complete. It brings new clients and some complementary products, not a new line of business.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval August 10, 2026; SEBI approval November 19, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Assets to be acquired are stated as approximately ₹3,000 crore. The price is not given in the text available here.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹3,000 crore of assets against existing PMS assets of ₹30,791 crore adds roughly a tenth to PMS. At the 1.92% gross yield that is under ₹60 crore a year, below 1% of ₹6,295 crore sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We see about approximately near to INR3,000 crores of AUM."
+     },
+     {
+      "doc": "T1",
+      "quote": "Integrating the PMS business of ICICI Securities will enable the company to engage with incremental new clients."
+     },
+     {
+      "doc": "F045",
+      "quote": "approving transfer of PMS business from ICICI Securities to the Company."
+     }
+    ],
+    "watch": "The transfer was not yet closed at the last filing, and part of the assets are non-discretionary and advisory, which may earn less than discretionary PMS."
+   },
+   {
+    "name": "Life Cycle Funds (target-year funds for 2031, 2036 and 2041)",
+    "kind": "product",
+    "what": "Life Cycle Funds are a new SEBI mutual fund category that starts mostly in equity and shifts to debt as the target year approaches. The company launched three in the September 2026 quarter, maturing in 5, 10 and 15 years. Management is keen on the category for retirement and education goals but says it is at the investor-education stage and gives no asset figure.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in the quarter ended September 30, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no assets, flows or target for these funds. Management says only that funds grow after a track record is built.",
+    "earnings_effect": "Not stated; the funds follow the SEBI-defined mutual fund expense structure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "three Life Cycle Funds with a maturity of 5, 10, and 15 years, thereby further expanding our product bouquet."
+     },
+     {
+      "doc": "T1",
+      "quote": "It would have a long-term benefit for the industry."
+     }
+    ],
+    "watch": "No demand figures have been disclosed, and money may come from the company's own existing retirement and children's funds."
+   },
+   {
+    "name": "GIFT City fund and Dubai (DIFC) branch for overseas investors",
+    "kind": "geography",
+    "what": "The company set up a GIFT City branch and in February 2026 launched its first fund there, an inbound Category III AIF called Smart Navigator Fund. It also opened a DIFC branch in Dubai with a dedicated team to reach non-resident Indians and Middle East investors, and has fund structures in Luxembourg and elsewhere. This sits against an offshore advisory business that has had outflows for about 18 months.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "DIFC approval and GIFT City branch reported January 2026; first GIFT City fund launched February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figures are given for GIFT City or Dubai. The whole offshore advisory business was 1.42% of net operating revenue in Q2 FY27, on assets under advisory of ₹259.14 billion (₹25,914 crore), down from ₹291.34 billion in the March 2026 quarter.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Nothing in the documents sizes these outlets. The related advisory business is only 1.42% of net operating revenue and shrinking, and management says it cannot tell when foreign money will return.",
+    "earnings_effect": "Not stated; advisory assets yield 0.32%, below the company's overall net yield.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "This is our first offering in IFSC GIFT City."
+     },
+     {
+      "doc": "T2",
+      "quote": "It is encouraging to see that the fund is gaining traction and witnessing growing investor interest."
+     },
+     {
+      "doc": "T1",
+      "quote": "But I don't know when the tide will turn internationally towards India."
+     }
+    ],
+    "watch": "International money has been leaving India, and management gives no timing for a turn."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-01",
+    "kind": "acquisition",
+    "with": "ICICI Venture Funds Management Company Limited (group company)",
+    "what": "Transfer of investment management rights for five Category II AIFs, with the team, effective April 1, 2026; fee-paying committed funds of ₹46.28 billion moved over.",
+    "opens": "Private equity, early-stage private equity and affordable real estate funds, which the company did not manage before.",
+    "value_cr": null,
+    "doc": "F017",
+    "quote": "Accordingly, the Company will be providing investment management services to the following AIFs with effect from April 1, 2026:"
+   },
+   {
+    "date": "2026-08-10",
+    "kind": "acquisition",
+    "with": "ICICI Securities Limited (group company)",
+    "what": "Board-approved purchase of the PMS business by slump sale as a going concern, with about ₹3,000 crore of assets; SEBI approved the transfer on November 19, 2026.",
+    "opens": "Additional PMS clients and some complementary PMS products, including non-discretionary and advisory services.",
+    "value_cr": null,
+    "doc": "F045",
+    "quote": "approving transfer of PMS business from ICICI Securities to the Company."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Household savings keep moving into mutual funds: industry average assets grew 13.4% year on year, and monthly SIP inflows are stable at about ₹32,490 crore despite two years of weak market returns.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The industry quarterly average AUM has grown by 13.4% year-on-year and 5.1% sequentially in Q2 FY27, reaching to INR87.49 lakh crores."
+   },
+   {
+    "condition": "Investor flows have shifted to mid-cap and small-cap funds, where the company admits it has not built a big business; its equity market share slipped from 14.2% in March 2026 to 13.7% in September 2026.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Their combined net sales share has increased to 36% in H1 FY27 from 22% in FY26."
+   },
+   {
+    "condition": "Redemptions have risen, particularly in the balanced advantage and multi-asset hybrid funds where the company is strongest, so net flows are lower even though gross sales are steady.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So right now the redemptions are slightly higher. Yes, they are slightly higher."
+   },
+   {
+    "condition": "SEBI's revised expense-ratio rules took effect April 1, 2026, with a gross impact of 3 to 4 basis points before payouts; the company says it passed this on to distributors and saw no negative impact.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "So if we look at on a gross basis before any pay out there is an impact of 3 to 4 basis point."
+   },
+   {
+    "condition": "Foreign investors have been pulling money from India, shrinking the company's offshore advisory assets for about 18 months.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "And since last 1.5 years, we have had outflows in that."
+   }
+  ],
+  "summary": "ICICI Prudential AMC is a large, mature mutual fund manager, and what is new is small against its ₹6,295 crore of sales. The fastest-moving new item is Specialised Investment Funds, launched in January 2026: assets nearly doubled in a quarter to ₹4,948 crore, but at equity-fund economics that is roughly half a percent of sales by my arithmetic. The alternates business (PMS and AIF) is the only newer line of real size, at 8.68% of net operating revenue with a net yield of about 0.96% against 0.67% on equity funds. It has been widened by the ICICI Venture funds (₹4,628 crore of fee-paying commitments, bringing private equity) and a pending purchase of ICICI Securities' PMS business (about ₹3,000 crore of assets). Life Cycle Funds and the GIFT City and Dubai outlets have been launched, but no figures are given for them. Earnings still depend mainly on equity mutual fund assets and market levels: operating profit grew 15.7% in the September 2026 quarter, while the company's own systematic inflows eased from ₹5,104 crore in March to ₹4,672 crore in September and its equity market share slipped as flows favoured mid- and small-cap funds. Unproven are whether SIF growth is new money, whether alternates can grow faster than the core business, and when overseas flows return.",
+  "nothing_new_because": null
+ }
+}

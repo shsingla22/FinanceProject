@@ -1,0 +1,837 @@
+{
+ "symbol": "AWFIS",
+ "stamp": "88ebe2d7555a2f9f9aad33a3276f3c07",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:41:16",
+ "usage": {
+  "input": 127755,
+  "output": 16486,
+  "seconds": 147
+ },
+ "cost_usd": 1.68148,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1656.0,
+   "sales_prev_ttm_cr": 1360.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 439.0,
+   "sales_growth_latest_quarter": 0.19618528610354224,
+   "opm_pct": 40.0,
+   "industry": "Diversified Commercial Services",
+   "broad_industry": "Commercial Services & Supplies",
+   "market_value_rank": 1209
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106851641",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106749750",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106647419",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106522971",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447432",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106842402",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106741934",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Unaudited Financial Results (Standalone and Consolidated) of the Company forthe quarter and half year ended September 30 2025.",
+    "doc_id": "106437167",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting including other than financials",
+    "doc_id": "106437181",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Press Release- Financial results for the quarter and half year ended September 30, 2025\".",
+    "doc_id": "106437276",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106460167",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Press Release — a press release dated December 17, 2025, titled \"Aw&#1049552;is Unveils Report on 'India Rising': The Managed Of&#1049552;ice Opportunity , incollaboration with Anarock\".",
+    "doc_id": "106470105",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 23, 2025.",
+    "doc_id": "106474773",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 05, 2026.",
+    "doc_id": "106487660",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Resignation — Resignation of Mr. Dugar as Chief Financial Officer & Key Managerial Personnel of the Company. He will continue in service up to February 2, 2026, after which he will be relieved.",
+    "doc_id": "106487671",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Appointment — Appointment of Mr Sumit Rochlani as Chief Financial Officer of the company w.e.f. February 03, 2026.",
+    "doc_id": "106487676",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — 'In terms of Regulation 30(5) and other applicable provisions of the SEBI LODR Regulations read with Policy on Determination of Materiality of Event/Information, the Board of Directors of the Company authorised the Chief Financial Officer as amongst the Key Managerial Personnel of the Company duly authorised to determine materiality of an event or information and for ensuring adequate disclosures.",
+    "doc_id": "106487693",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Press Release — a press release dated January 21, 2026, titled \"Awfis becomes the first coworking brand in India to achieve three simultaneous WELL Accolades\".",
+    "doc_id": "106503333",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Awfis Space Solutions Limited has submitted to the Exchange, the Unaudited financial results for the period ended December 31, 2025.",
+    "doc_id": "106516134",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 02, 2026.",
+    "doc_id": "106516141",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"Press Release for Financial results for the quarter and nine months endedDecember 31, 2025\".",
+    "doc_id": "106516207",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106544466",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 26, 2026.",
+    "doc_id": "106545274",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106545330",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Press Release — a press release dated March 18, 2026, titled \"Awfis Crosses 100 Centres Milestone in South India, Surpasses 70,000Seats.\".",
+    "doc_id": "106560073",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Amendment(s) — Disclosure of material events / information by listed entities under Regulations 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106565905",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Resignation — Intimation pursuant to Regulation 30 of the Securities and Exchange Board of India(Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106585300",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, read with Para B of Part A of Schedule III thereto, this is to inform that the Company, on April 30, 2026, received orders from GST Department.",
+    "doc_id": "106608553",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Press Release — a press release dated May 07, 2026, titled Awfis expands its footprint in Chennai, Unveils 114,000 sq. ft. of Premium Workspace.",
+    "doc_id": "106612551",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106619216",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106633196",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Awfis Space Solutions Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106639267",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"Awfis FY26 delivered the highest ever revenue of Rs. 1,493 Cr, driven by 35% YoY growth in the co-working business\".",
+    "doc_id": "106639440",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106652600",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106667154",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Updates — 'Awfis Premiumisation Journey - Prestige Tech Park, Bengaluru'.",
+    "doc_id": "106676659",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Appointment — Appointment of Mr. Abhishek Poddar as Non- Executive Independent Director of the company w.e.f. July 01, 2026.",
+    "doc_id": "106680043",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106702196",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Awfis Space Solutions Limited has submitted to the Exchange, the unaudited financial results for the period ended June 30, 2026.",
+    "doc_id": "106741906",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Change in Management — Re-appointment of the Internal Auditors of the Company.",
+    "doc_id": "106741950",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"Awfis Space Solutions Reports Q1 FY27 Results\".",
+    "doc_id": "106742261",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Press Release — a press release dated August 19, 2026, titled \"Awfis, in collaboration with Zinnov, launched the report - The Great Workplace Reset: How India GCCs are Redefining Work, Workforce, and Workspace.\".",
+    "doc_id": "106749399",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Letter to Shareholders Web link of the Annual Report for the Financial Year (FY) 2025-26'.",
+    "doc_id": "106758936",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Press Release — the press release dated September 23, 2026, titled \"Awfis Adds 1,00,000 Sq. Ft. of Premium Workspace with its New Elite Centre in Aerocity, New Delhi\".",
+    "doc_id": "106789120",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Agreements — Agreements",
+    "doc_id": "106802729",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106806051",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Awfis Launches 1.45 Lakh Sq. Ft. of Premium Workspaces Across Key Metro Cities.\".",
+    "doc_id": "106832422",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Awfis Space Solutions Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106842209",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Press Release for w.r.t Unaudited (Standalone & Consolidated) Financial results ( UFRs ) for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106842355",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106842458",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Cessation — Cessation of Ms Shweta Gupta as Company Secretary & Compliance Officer of the company w.e.f. November 10, 2026.",
+    "doc_id": "106842469",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Appointment — Appointment of Ms. Juhi Garg as Company Secretary & Compliance Officer of the company w.e.f. November 11, 2026.",
+    "doc_id": "106842482",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Updates — 'Voluntary intimation regarding acquisition of equity shares by members of Promoter/Promoter Group'.",
+    "doc_id": "106855290",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Press Release — a press release dated November 19, 2026, titled \"Awfis strengthens leadership team with Kumar Alok Gupta as Chief Business Officer.\"",
+    "doc_id": "106866081",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "General Updates — Intimation of postponement of Analyst / Institutional Investor Meeting",
+    "doc_id": "106869138",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Appointment — the Appointment of Mr. Kumar Alok Gupta (Chief Business Officer) as Senior Management Personnel of the company w.e.f. November 16, 2026.",
+    "doc_id": "106872531",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Press Release — a press release dated December 01, 2026, titled \"Awfis partners with the Andhra Pradesh Government for proposed Rs. 10 Crore Investment 100 Jobs in Visakhapatnam\".",
+    "doc_id": "106875197",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-12-05",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106879601",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Awfis runs flexible workspaces in India: 244 operational centres with about 164,000 seats across 18 cities, sold to over 3,700 clients, of which enterprises and MNCs are 64%, SMEs 25% and start-ups 10%. In H1 FY27 reported revenue was ₹864 crore, of which co-working and allied services (rent plus IT, food, transport and similar services) was ₹715 crore (about 83%) and Transform, its office design-and-build arm, was ₹149 crore (about 17%). About 57% of centres are under 'managed aggregation', where the landlord funds the fit-out and shares profit; the rest are straight leases. Reported EBITDA margin (about 40%) is inflated by lease accounting; the company's own 'cash EBITDA' margin was 10.8% in Q2 FY27.",
+  "new": [
+   {
+    "name": "Gold and Elite premium centres",
+    "kind": "product",
+    "what": "Awfis has added two premium formats, Gold and Elite, in Grade A+ buildings aimed at large enterprises and global capability centres. The premium portfolio grew from 26 to 39 centres in a year (29 Gold, 10 Elite) and premium seats rose 58% to about 33,100, roughly a fifth of all seats. Incremental seats in these centres are being signed at about 35% above the flagship product, and seven ultra-premium leased properties (two live, five under construction) are in the pipeline.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Management said in November 2025 that it had consciously moved towards the premium segment over the previous couple of quarters; premium centre counts were first reported for Q2 FY26 (26 centres).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 58,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Premium centres to move from about 15% of centres towards a roughly 80-20 split by the end of FY27; FY28 gross seat additions at least 20% to 25% higher than FY27 and still tilted to premium.",
+     "market": "58% of GCC leasing in the first nine months of 2026 was in Grade A+ assets."
+    },
+    "numbers_note": "Growth is in premium seats (20,928 to 33,111), not revenue; no revenue is disclosed for these centres. The T1 transcript's H2 premium seat-addition figure ('2,500 to 33,000') looks garbled and is not used.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Premium seats are 33,111 of about 164,000 operational seats (about 20%) and are priced about 35% above flagship, which at similar occupancy implies roughly a quarter of rental revenue, or about a fifth of total sales. With new supply tilted to premium the share could reach the top of this band or above, but the company discloses no premium revenue.",
+    "earnings_effect": "Higher price per seat, longer tenures and more allied services spend, but higher fit-out cost (Gold about 15-20% above flagship, Elite about 20% above Gold) and more straight leases; much of the cohort is still filling up. Management guides cash EBITDA margin to about 11.5% in Q4 FY27 and calls 12% the floor entering FY28.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Gold and Elite portfolio has grown from 26 centers a year ago to 39 today."
+     },
+     {
+      "doc": "T1",
+      "quote": "These centers are signing incremental seats at around 35% higher pricing than our flagship product."
+     },
+     {
+      "doc": "T2",
+      "quote": "We now have seven properties in our premium portfolio across micro-markets, including Hebbal, Golf Course, Whitefield, Worli, and two properties live and five under construction."
+     }
+    ],
+    "watch": "Premium centres are mostly straight leases with fixed rent, and the margin payoff is still, in management's words, ahead of the company; blended occupancy has stayed near 76% for several quarters."
+   },
+   {
+    "name": "Awfis Transform as a third-party design-and-build business",
+    "kind": "business_line",
+    "what": "Transform began as the in-house fit-out arm for Awfis's own centres and has turned into a business that mostly fits out offices for outside companies. Third-party share of its revenue rose from 47% in FY25 to 59% in FY26 and 93% in Q2 FY27. A wholly owned subsidiary, Awfis Transform Private Limited, was incorporated in December 2025 to house it, but the transfer has been pushed to the end of calendar 2026. Management has also spoken of extending it to retail, hospitality and institutional projects, though about 95% of work is still office interiors.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "The business is about four years old; the shift to mainly third-party work happened across FY26 and H1 FY27, and the subsidiary was incorporated on 3 December 2025.",
+    "numbers": {
+     "revenue_cr": 149,
+     "revenue_period": "H1 FY27 (Q2 FY27: ₹75 crore)",
+     "share_of_sales_pct": 17,
+     "growth_pct": 16,
+     "order_book_cr": 220,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY27 Transform revenue of about ₹300+ crore, growing around 20%.",
+     "market": null
+    },
+    "numbers_note": "Revenue is for the whole Transform segment, of which 93% was third-party in Q2 FY27. The ₹220 crore is 'order book and advance pipeline' together, not firm orders alone. Share of sales is ₹149 crore on reported H1 revenue of ₹864 crore. FY27 growth guidance was cut from 22-25% in May 2026 to about 20% from August.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "FY27 guidance of ₹300+ crore against total guided revenue of over ₹1,800 crore is about 17%, and management said in February 2026 the mix should settle near 80-20. Transform is guided to grow about 20% against 23-25% for co-working, so its share should hold in the mid-to-high teens.",
+    "earnings_effect": "Third-party work earns a gross margin of 18-20% against about 15% on landlord work (blended 17-18%); net margin was put at 7-8% in May 2026. It is a fixed-cost business, so margin falls when revenue slips, as in Q3 FY26.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Third-party clients now account for 93% of all Transform revenue, and the order book and advance pipeline stands at INR 220 crores, which gives us a good visibility for the second half of the year."
+     },
+     {
+      "doc": "T3",
+      "quote": "Third-party share has moved from 47% to 59%, and the average ticket size has nearly doubled."
+     },
+     {
+      "doc": "T2",
+      "quote": "And if I was to look at the third-party margin, that ranges anywhere between 18% to 20%."
+     }
+    ],
+    "watch": "Revenue is lumpy (Q2 FY27 grew only 8%, and FY26 fell short of plan), the subsidiary transfer has slipped by about ten months, and the move beyond office interiors is so far only stated intent."
+   },
+   {
+    "name": "Global capability centres (GCCs) as a customer class",
+    "kind": "customer_class",
+    "what": "Offshore centres of foreign companies, mostly North American, have become a distinct and growing customer group. GCC clients rose from 80-plus contributing 21% of space revenue in December 2025 to 105-plus contributing about 24% of rental revenue in September 2026. They typically start at 25 to 50 seats and grow into managed offices, and Awfis is now winning mandates of over 1,000 seats.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "First quantified in the Q3 FY26 call (February 2026); the company closed 14 major GCC mandates in FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "India hosts 2,100+ GCCs; GCCs leased about 28 million square feet in the first nine months of 2026, 42% of office space taken."
+    },
+    "numbers_note": "The 24% is a share of rental revenue, not of total company sales; no rupee figure is given.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "GCCs are about 24% of rental revenue, and co-working is about 83% of total sales, which implies up to roughly 20% of total sales today. The share has risen from 21% to 24% in three quarters.",
+    "earnings_effect": "Management says GCC clients bring longer tenures, larger mandates and more allied services spend; no separate margin is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On GCCs, we serve more than 105 unique GCC clients across 9 cities, contributing approximately 24% of rental revenue."
+     },
+     {
+      "doc": "T4",
+      "quote": "We are very happy to announce that we have 80-plus GCCs in our ecosystem, contributing 21% of our space revenue share."
+     },
+     {
+      "doc": "T1",
+      "quote": "In Chennai, a Fortune 500 group has signed a GCC mandate of more than 1,000 FTEs, with the first place going live in Q4 of FY '27."
+     }
+    ],
+    "watch": "Large single clients cut both ways: one enterprise client with nearly 3,000 seats left in May 2026, and only about 57-58% of that space had been re-sold or committed by November."
+   },
+   {
+    "name": "Developer partnerships (co-branded centres with Malpani Estates)",
+    "kind": "partnership",
+    "what": "Awfis signed its first co-branded partnership with an institutional developer, Malpani Estates of Pune, for two Grade A+ properties totalling about 1.4 lakh square feet. The developer puts capital into the fit-out, gives more favourable rent-free terms and shares in profit, under nine-year agreements. This gives Awfis premium supply with less of its own capital than a straight lease, and a couple more such deals are being negotiated.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Signed in Q1 FY27 (April to June 2026); the buildings go live in 6 to 12 months and the centres in 9 to 15 months from then.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No rupee value is stated; the only size given is about 1.4 lakh square feet.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "At the company's standard 50 square feet per seat, 1.4 lakh square feet is about 2,800 seats against about 164,000 operational seats, or under 2%. Further deals are in discussion but unsigned.",
+    "earnings_effect": "Lower capital outlay and shared occupancy risk; Awfis contributes around half of the fit-out value. No margin figure is stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "During the quarter we signed a partnership with Malpani Estates, a leading Pune-based institutional developer for two Grade A+ properties spanning across 1.4 lakh square feet."
+     },
+     {
+      "doc": "T2",
+      "quote": "So in terms of our capital contribution ranges from around 50-odd-percent of the overall fit-out value day one."
+     }
+    ],
+    "watch": "The buildings are not yet delivered, and the two marquee developer partnerships described as 'advanced discussions' in May 2026 have so far produced one signed deal."
+   },
+   {
+    "name": "Partial managed office format",
+    "kind": "product",
+    "what": "Awfis signs a new property only once an enterprise or GCC anchor has committed to about half or more of the seats, and fills the rest through co-working. This covers much of the fixed rent from day one and gives new centres higher starting occupancy. Clients signed so far include an auto components company, a mobility platform, a retail and luxury group and a technology talent company.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Described in May 2026 as followed for the last couple of quarters, with the first centres about to go live.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue, seat count or value is given for this format on its own.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no seats, revenue or target for partial managed office centres alone; the only figure is that they are one of three supply routes behind 12,000+ seats in H1 FY27.",
+    "earnings_effect": "Management says it reduces losses while occupancy builds, because part of the fixed rent is covered from day one; no figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And partial managed office where an enterprise anchor commits to half or more of the seats before we sign in is changing how we open new centers, anchor economics from day one and higher starting occupancy than in the past."
+     },
+     {
+      "doc": "T2",
+      "quote": "We have now signed partial MA clients spanning across auto components player, a mobility platform, a global retail and luxury group, and a technology talent company."
+     }
+    ],
+    "watch": "These are straight leases tied to one anchor tenant, so an anchor leaving after its lock-in would leave a customised centre to refill."
+   },
+   {
+    "name": "Frame by Awfis (furniture)",
+    "kind": "business_line",
+    "what": "Awfis is building a furniture business that uses five-plus contract manufacturers and no factory of its own. Frame furniture is being made the default in its new centres and is going into 30-40% of Transform projects. Management expected the first two or three stand-alone external mandates in H2 FY27 and called FY27 a year of building.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Built over the few quarters before May 2026; described as very nascent in February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "By H2 FY27, 2-3 large external mandates closed with corporate clients outside existing Flex or D&B relationships.",
+     "market": null
+    },
+    "numbers_note": "No revenue is disclosed; management said in February 2026 that it had invested essentially nothing in the business.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or target figure for Frame, and the two latest calls (August and November 2026) do not mention it.",
+    "earnings_effect": "Not stated; described only as capex-light.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We have also been building Frame by Awfis, our furniture business over the last few quarters."
+     },
+     {
+      "doc": "T3",
+      "quote": "And by H2, we expect to have 2-3 large external mandates closed with corporate clients where we are not engaged in Flex or D&B relationship, which is the first proof point of Frame as a stand-alone revenue channel."
+     }
+    ],
+    "watch": "There is no stated external revenue yet, and its absence from the last two calls leaves progress unconfirmed."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "A US-headquartered global e-commerce company that started with 100 seats in an Elite centre in Bangalore has grown to a 2,000-person captive operation with Awfis as sole partner.",
+    "customer": "US-headquartered global e-commerce major (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "A US-headquartered global e-commerce major entered India through 100 seats incubating in our Elite by Awfis in Bangalore, which we opened in 35 days, and hence since scaled to 2,000 FTEs captive operations with Awfis as its single partner."
+   },
+   {
+    "date": null,
+    "what": "GCC managed-office mandate of more than 1,000 people in Chennai, first phase live in Q4 FY27.",
+    "customer": "Fortune 500 group (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In Chennai, a Fortune 500 group has signed a GCC mandate of more than 1,000 FTEs, with the first place going live in Q4 of FY '27."
+   },
+   {
+    "date": null,
+    "what": "Transform fit-out mandates won in Q1 FY27: about 3 lakh square feet for a global IT consulting company and about 1 lakh square feet for a renewable energy group.",
+    "customer": "Global IT consulting major; renewable energy infrastructure group (both unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "A global IT consulting major 3 lakh square feet, a renewable energy infrastructure group 1 lakh square feet."
+   },
+   {
+    "date": null,
+    "what": "Transform fit-out mandates won in H1 FY27 in Gurgaon, Delhi and Noida, each 40,000 to 100,000 square feet.",
+    "customer": "A global technology centre, a renewable energy group, a diversified pharmaceutical group and a global customer experience company (all unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Mandates won during the first half include a global technology center in Gurgaon, a renewable energy group in Delhi, a diversified pharmaceutical group in Noida, and a global customer experience major in Gurgaon, each between 40,000 to 100,000 square feet."
+   }
+  ],
+  "order_book": {
+   "value_cr": 220,
+   "as_of": "2026-09-30 (Transform design-and-build only; order book and advanced pipeline combined)",
+   "doc": "T1",
+   "quote": "Third-party clients now account for 93% of all Transform revenue, and the order book and advance pipeline stands at INR 220 crores, which gives us a good visibility for the second half of the year."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Malpani Estates (Pune developer)",
+    "what": "Co-branded developer partnership for two Grade A+ properties in Pune of about 1.4 lakh square feet, signed in Q1 FY27, with the developer sharing fit-out capital and profit.",
+    "opens": "A lower-capital route to premium Grade A+ supply with institutional developers, which Awfis says is a first in Indian flexible workspace.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "During the quarter we signed a partnership with Malpani Estates, a leading Pune-based institutional developer for two Grade A+ properties spanning across 1.4 lakh square feet."
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "mou",
+    "with": "Government of Andhra Pradesh",
+    "what": "Partnership for a proposed investment of about ₹10 crore and 100 jobs in Visakhapatnam.",
+    "opens": "A presence in Visakhapatnam; the size is small against the company's sales.",
+    "value_cr": 10,
+    "doc": "F050",
+    "quote": "Awfis partners with the Andhra Pradesh Government for proposed Rs. 10 Crore Investment 100 Jobs in Visakhapatnam"
+   },
+   {
+    "date": "2026-08-19",
+    "kind": "partnership",
+    "with": "Zinnov",
+    "what": "Co-authored industry report on how GCCs in India use workspace.",
+    "opens": "Marketing reach to first-time GCC entrants; no revenue attached.",
+    "value_cr": null,
+    "doc": "F035",
+    "quote": "Awfis, in collaboration with Zinnov, launched the report - The Great Workplace Reset: How India GCCs are Redefining Work, Workforce, and Workspace"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Flexible workspace operators now take close to a quarter of all office leasing in India's top cities.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Flexible workspace operators leased 12.6 million square feet in nine months, close to a quarter of all leasing in the market."
+   },
+   {
+    "condition": "Global capability centres account for over 40% of office leasing, concentrated in Hyderabad, Bangalore, Chennai and NCR and in Grade A+ buildings.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "GCC leased about 8.7 million square feet in the September quarter, 41% of the market, and about 28 million square feet in nine months, which is 42% of the overall space taken."
+   },
+   {
+    "condition": "Record new office supply is being absorbed while vacancy falls, showing demand for quality space.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "What is striking is that this came in a quarter where new supply jumped 79% sequentially to 19.2 million square feet, and vacancy still fell by 42 basis points to 15.9%."
+   },
+   {
+    "condition": "Office rents are rising, and leases signed in 2021 are resetting upward after five years; Awfis passes this on to clients only with a lag of three to four quarters.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Second, specifically with respect to H1, we had been a bit under on margin pressure because a large portion of our portfolio was signed up in 2021."
+   },
+   {
+    "condition": "Union Budget 2026 gave foreign companies longer-term tax certainty for India-based operations, which supports GCC set-ups.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "Key among these is the introduction of the long-term tax holiday for the foreign companies delivering global digital and cloud services using India-based infrastructure"
+   }
+  ],
+  "summary": "Nothing at Awfis is a wholly new business of size; what is new is a shift in mix within flexible workspace. The three things that matter are the Gold and Elite premium centres (39 centres, about a fifth of seats, priced about 35% above the flagship product), GCC clients (105-plus, about 24% of rental revenue, up from 21% nine months earlier), and Transform's turn into a mostly third-party design-and-build business (₹149 crore in H1 FY27, about 17% of sales, 93% third-party, ₹220 crore order book and advanced pipeline). Each could plausibly be 10-25% of sales in three years, but they overlap heavily, since premium centres are largely filled by GCC and enterprise clients. Smaller and unproven are the Malpani developer partnership (about 1.4 lakh square feet, not yet live), the partial managed office format, and the Frame furniture business, which has no disclosed revenue. On earnings, management guides FY27 revenue past ₹1,800 crore and cash EBITDA of ₹190-200 crore, with margin rising from 10.8% in Q2 to about 11.5% in Q4 and a 12% floor into FY28. Against that, FY27 growth guidance was trimmed between May and August 2026 (co-working from 25-27% to 23-25%, Transform from 22-25% to about 20%). Still unproven are whether premium centres fill and lift margin as promised, blended occupancy that has sat near 76%, the refilling of nearly 3,000 seats vacated by one client in May 2026, and the Transform subsidiary transfer, now delayed to the end of calendar 2026.",
+  "nothing_new_because": null
+ }
+}

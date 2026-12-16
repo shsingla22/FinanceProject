@@ -1,0 +1,1658 @@
+{
+ "symbol": "BANKBARODA",
+ "stamp": "9fbd695dc3919d30d7733e534d4c9ba4",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:42:50",
+ "usage": {
+  "input": 187622,
+  "output": 13720,
+  "seconds": 127
+ },
+ "cost_usd": 2.049776,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 140250.0,
+   "sales_prev_ttm_cr": 131574.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 37021.0,
+   "sales_growth_latest_quarter": 0.11114112491746209,
+   "opm_pct": 1.0,
+   "industry": "Public Sector Bank",
+   "broad_industry": "Banks",
+   "market_value_rank": 81
+  },
+  "left_out": [
+   "the letters of 4 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106845008",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106717669",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106622882",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106519763",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — MCLR w.e.f 12.11.2025",
+    "doc_id": "106435250",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Cessation — Cessation of Mrs M Mini T as CGM- Zonal Head of the company w.e.f. November 24, 2025.",
+    "doc_id": "106453831",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "General Updates — Appointment/Re-Appointment of Statutory Central Auditors (SCAs)",
+    "doc_id": "106455913",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Appointment — Appointment of Mr SHARMA RAKESH KUMAR as CGM Stressed Asset Management of the company w.e.f. December 01, 2025.",
+    "doc_id": "106458439",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "General Updates — Newspaper Publication",
+    "doc_id": "106459208",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — Revision in BRLLR w.e.f 06.12.2025",
+    "doc_id": "106461837",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015",
+    "doc_id": "106465188",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — MCLR w.e.f. 12.12.2025",
+    "doc_id": "106465192",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — Group Investor Conference Intimation",
+    "doc_id": "106466327",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — Subscription of Shares of Indian Digital Payment Intelligence Corporation",
+    "doc_id": "106466377",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — Disclosure Under Regulation 30 of SEBI (LODR)",
+    "doc_id": "106472725",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-04",
+    "title": "General Updates — Provisional Business Figure Q3 31-12-2025",
+    "doc_id": "106487042",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — Standalone Primary Dealer",
+    "doc_id": "106492866",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — MCLR w. e.f 12.01.2026",
+    "doc_id": "106493203",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Updates — 'Corrigendum to intimation of Board Meeting- Trading Window Closure Date'.",
+    "doc_id": "106501231",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "General Updates — Re-designation of Key Managerial Personnel",
+    "doc_id": "106502418",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — Addendum to earlier intimation regarding fund raising",
+    "doc_id": "106506562",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — Notice of Strike",
+    "doc_id": "106506769",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Bank Of Baroda has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106513353",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — Investor Presentation",
+    "doc_id": "106513354",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — Outcome of Board Meeting- Fund Raising",
+    "doc_id": "106513374",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — Security Cover Certificate And Statement Of Utilization For Quarter Ended 31.12.2025",
+    "doc_id": "106513478",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — Link for Media Meet and Analyst Meet held on 30.01.2026",
+    "doc_id": "106514120",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — Transcript of Media Meet and Analyst Meet for Q3 (FY 2025-26).",
+    "doc_id": "106519763",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — Announcement under Regulation 30 (LODR)- Standalone Primary Dealer",
+    "doc_id": "106523225",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "General Updates — Newspaper Publication - Special Window for Transfer and Dematerialisation of Physical Securities",
+    "doc_id": "106524798",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — Notice of Strike",
+    "doc_id": "106526425",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — MCLR w.e.f. 12.02.2026",
+    "doc_id": "106528665",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "General Updates — Allotment of Bonds",
+    "doc_id": "106550501",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "General Updates — MCLR w.e.f 12.03.2026",
+    "doc_id": "106554004",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "General Updates — Disclosure under Regulation 30",
+    "doc_id": "106556714",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "General Updates — Incorporation of Subsidiary",
+    "doc_id": "106557072",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — Announcement under Regulation 30 (LODR)",
+    "doc_id": "106572348",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "News Verification — The Exchange has sought clarification from Bank Of Baroda with respect to recent news item captioned MP govt withdraws five-year ban on Bank of Baroda within 24 hours.. The response from the Company is awaited.",
+    "doc_id": "106574210",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — Disclosure under Regulation 30",
+    "doc_id": "106574961",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — Disclosure under Regulation 30",
+    "doc_id": "106574970",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — Disclosure under Regulation 30",
+    "doc_id": "106574981",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — clarification on News Item appearing In Media/Publication",
+    "doc_id": "106574995",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "News Verification — The Exchange has sought clarification from Bank Of Baroda with respect to recent news item captioned MP govt withdraws five-year ban on Bank of Baroda within 24 hours.. The response from the Company is attached.",
+    "doc_id": "106578411",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — Provisional Business Figures - March 2026",
+    "doc_id": "106578915",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106579322",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "Change in Management — Corrigendum to Change in Senior Management Personnel",
+    "doc_id": "106579709",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — Bank of Baroda outstanding bonds as on 31.03.2026",
+    "doc_id": "106580075",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "General Updates — Change in Management",
+    "doc_id": "106582679",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "General Updates — Annual Bond Disclosure 31.03.2026",
+    "doc_id": "106586549",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "General Updates — MCLR w.e.f 12.04.2026",
+    "doc_id": "106586888",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Cessation — Cessation of Mr Sushanta Kumar Mohanty as CGM and Head Treasury and Global Markets of the company w.e.f. April 15, 2026.",
+    "doc_id": "106591499",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Appointment — Appointment of Mr Mehrotra Manish Nath as Head (In Charge) Treasury & Global Markets Special Treasury Mumbai of the company w.e.f. April 18, 2026.",
+    "doc_id": "106593611",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Change in Management — Extension of Tenure- Shri Debadatta Chand, Managing Director & Chief Executive Officer",
+    "doc_id": "106598457",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Change in Management — Change in Management- Head legal & RTI- Agarwal Vivek",
+    "doc_id": "106598529",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106601578",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — Change in timing Of Media Meet And Analyst Meet",
+    "doc_id": "106609789",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — Disclosure under Regulation 30 - Sponsor of Pension Fund",
+    "doc_id": "106610950",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106611843",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Bank Of Baroda has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106614716",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — Investor Presentation",
+    "doc_id": "106614730",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — Outcome of Board Meeting- Capital Raising",
+    "doc_id": "106614741",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — MCLR w.e.f. 12.05.2026",
+    "doc_id": "106617406",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106617775",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — Investors Conference Intimation",
+    "doc_id": "106641055",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — Investor Conference intimation",
+    "doc_id": "106641061",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — Investor Conference Intimation",
+    "doc_id": "106641067",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Notice of 30th Annual General Meeting",
+    "doc_id": "106647586",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Business Responsibility and Sustainability Report (BRSR) 2025-26",
+    "doc_id": "106647667",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — Investor Conference Outcome",
+    "doc_id": "106652614",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — Investor Conference Outcome",
+    "doc_id": "106654048",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — Corrigendum to the Annual Report for the Financial Year 2025-2026.",
+    "doc_id": "106654130",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — Investor Conference Outcome",
+    "doc_id": "106655059",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106655348",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "General Updates — MCLR w.e.f. 12.06.2026",
+    "doc_id": "106660063",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — Investor Engagement Meeting",
+    "doc_id": "106666979",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "General Updates — Investor Presentation.",
+    "doc_id": "106668921",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "General Updates — Investor Engagement Meeting held on 22.06.2026",
+    "doc_id": "106669459",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — Proceedings and Voting Results of 30th AGM held on 23.06.2026",
+    "doc_id": "106671213",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — Disclosure under Regulation 30 - Settlement of Litigation",
+    "doc_id": "106684419",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — Provisional Business Figures Q1 30-06-2026",
+    "doc_id": "106684466",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — disclosure under regulation 30",
+    "doc_id": "106686209",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — Disclosure under Regulation 30",
+    "doc_id": "106686233",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — MCLR w.e.f 12.07.2026",
+    "doc_id": "106693922",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — Change in Management",
+    "doc_id": "106700606",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Board Meeting - Fund Raising",
+    "doc_id": "106701268",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106706603",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Bank Of Baroda has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106709898",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — Outcome of Board Meeting- Fund Raising",
+    "doc_id": "106709902",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — Investor Presentation",
+    "doc_id": "106709908",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — Disclosure under Regulation 30",
+    "doc_id": "106710504",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — Link For Media Meet And Analyst Meet Held On 24.07.2026",
+    "doc_id": "106710540",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "News Verification — The Exchange has sought clarification from Bank Of Baroda with respect to recent news item captioned Bank of Baroda data reportedly leaked on dark web. The response from the Company is awaited.",
+    "doc_id": "106712126",
+    "opened": false
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — Disclosure under Regulation 30",
+    "doc_id": "106712642",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "News Verification — The Exchange has sought clarification from Bank Of Baroda with respect to recent news item captioned Bank of Baroda data reportedly leaked on dark web. The response from the Company is attached.",
+    "doc_id": "106713714",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — transcript of Media Meet and Analyst Meet Q1 FY 2026-27",
+    "doc_id": "106717669",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106719721",
+    "opened": false
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Change in Management — change in Key Managerial Personnel",
+    "doc_id": "106720729",
+    "opened": false
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — 'Intimation of Capital Raising Committee Meeting'.",
+    "doc_id": "106724770",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Change in Management — change in Key Managerial Personnel",
+    "doc_id": "106727425",
+    "opened": false
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — Investor Conference Intimation",
+    "doc_id": "106729060",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — Outcome of Capital Raising Committee Meeting",
+    "doc_id": "106730667",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — MCLR w.e.f. 12.08.2026",
+    "doc_id": "106735137",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — Investor Conference Intimation",
+    "doc_id": "106737189",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — Investor Conference - Outcome",
+    "doc_id": "106740083",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106742509",
+    "opened": false
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — Raising of Senior Unsecured Fixed Rate Reg S Bond",
+    "doc_id": "106742922",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — rating",
+    "doc_id": "106747394",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — Investor Conference - Outcome",
+    "doc_id": "106748591",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — disclosure under regulation 30",
+    "doc_id": "106750180",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — Raising Of Senior Unsecured Fixed Rate Reg S Bond",
+    "doc_id": "106752925",
+    "opened": true
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — Investor Conference Intimation",
+    "doc_id": "106759265",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106763146",
+    "opened": false
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106763254",
+    "opened": false
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106763258",
+    "opened": false
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — Investor Conference - Outcome",
+    "doc_id": "106766369",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — Notice of Strike",
+    "doc_id": "106766791",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — Disclosure under Regulation 30",
+    "doc_id": "106775037",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106777007",
+    "opened": false
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106777037",
+    "opened": false
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106777039",
+    "opened": false
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — MCLR w.e.f 12th September 2026",
+    "doc_id": "106777803",
+    "opened": true
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — disclosure under regulation 30 - Incorporation Of Subsidiary",
+    "doc_id": "106786661",
+    "opened": true
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Change in Management — Extension of tenure Shri Lal Singh, Executive Director",
+    "doc_id": "106789798",
+    "opened": false
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — Disclosure under Regulation 30",
+    "doc_id": "106792253",
+    "opened": true
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — Disclosure under Regulation 30",
+    "doc_id": "106800000",
+    "opened": true
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "General Updates — Provisional Business Figures Q2 30-09-2026",
+    "doc_id": "106806317",
+    "opened": true
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "General Updates — Outstanding Bond as on 30.09.2026",
+    "doc_id": "106806982",
+    "opened": true
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — revision in Baroda Repo Based Lending Rate (BRLLR) w.e.f. 08.10.2026",
+    "doc_id": "106810286",
+    "opened": true
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — Credit Rating",
+    "doc_id": "106810330",
+    "opened": true
+   },
+   {
+    "id": "F126",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "General Updates — MCLR w.e.f. 12th October 2026",
+    "doc_id": "106813193",
+    "opened": true
+   },
+   {
+    "id": "F127",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — Clarification regarding Media Reports",
+    "doc_id": "106816668",
+    "opened": true
+   },
+   {
+    "id": "F128",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106826829",
+    "opened": false
+   },
+   {
+    "id": "F129",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — Disclosure under Regulation 30",
+    "doc_id": "106835315",
+    "opened": true
+   },
+   {
+    "id": "F130",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Bank Of Baroda has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836576",
+    "opened": false
+   },
+   {
+    "id": "F131",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Investor presentation - Q2",
+    "doc_id": "106836616",
+    "opened": true
+   },
+   {
+    "id": "F132",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Election of Shareholder Director- EGM and Notice for Specified Date",
+    "doc_id": "106836782",
+    "opened": true
+   },
+   {
+    "id": "F133",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "General Updates — Newspaper Publication regarding EGM specified date",
+    "doc_id": "106837944",
+    "opened": true
+   },
+   {
+    "id": "F134",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Intimation Regarding Shifting of Corporate Office of The Registrar and Share Transfer Agent (RTA) of the Bank",
+    "doc_id": "106842478",
+    "opened": true
+   },
+   {
+    "id": "F135",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "General Updates — Investor Conference Intimation",
+    "doc_id": "106853272",
+    "opened": true
+   },
+   {
+    "id": "F136",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "General Updates — Investor Conference Intimation",
+    "doc_id": "106853273",
+    "opened": true
+   },
+   {
+    "id": "F137",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "General Updates — MCLR w.e.f 12th November 2026",
+    "doc_id": "106853462",
+    "opened": true
+   },
+   {
+    "id": "F138",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — Investor Conference Update",
+    "doc_id": "106858665",
+    "opened": true
+   },
+   {
+    "id": "F139",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "General Updates — Newspaper Publication- EGM",
+    "doc_id": "106860327",
+    "opened": true
+   },
+   {
+    "id": "F140",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "General Updates — Investor Conference Intimation",
+    "doc_id": "106864849",
+    "opened": true
+   },
+   {
+    "id": "F141",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "General Updates — Disclosure under Regulation 30",
+    "doc_id": "106865314",
+    "opened": true
+   },
+   {
+    "id": "F142",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "General Updates — Notice of Extraordinary General Meeting- 21.12.2026",
+    "doc_id": "106868576",
+    "opened": true
+   },
+   {
+    "id": "F143",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "General Updates — Investor Conference Outcome",
+    "doc_id": "106868822",
+    "opened": true
+   },
+   {
+    "id": "F144",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "General Updates — Newspaper Publication - EGM",
+    "doc_id": "106869569",
+    "opened": true
+   },
+   {
+    "id": "F145",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — Investor Conference Intimation",
+    "doc_id": "106873085",
+    "opened": true
+   },
+   {
+    "id": "F146",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106873167",
+    "opened": false
+   },
+   {
+    "id": "F147",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — Notice of Strike",
+    "doc_id": "106874621",
+    "opened": true
+   },
+   {
+    "id": "F148",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — Investor Conference Outcome",
+    "doc_id": "106877863",
+    "opened": true
+   },
+   {
+    "id": "F149",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — Revision in Baroda Repo Based Lending Rate (BRLLR) w.e.f. 5.12.2026",
+    "doc_id": "106879167",
+    "opened": true
+   },
+   {
+    "id": "F150",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — Group Conference Intimation",
+    "doc_id": "106882529",
+    "opened": true
+   },
+   {
+    "id": "F151",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — Update on Extraordinary General Meeting",
+    "doc_id": "106883952",
+    "opened": true
+   },
+   {
+    "id": "F152",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — MCLR w.e.f 12th December 2026",
+    "doc_id": "106883980",
+    "opened": true
+   },
+   {
+    "id": "F153",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — Newspaper Publication - update on Extraordinary General Meeting",
+    "doc_id": "106884722",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bank of Baroda is a government-owned commercial bank that takes deposits and lends to retail, agriculture, MSME and corporate borrowers in India and through a large overseas network. At 30 September 2026 its global business was ₹32.58 lakh crore, with global advances up 18.3% and deposits up 16.4% year on year. Retail, agriculture and MSME (RAM) loans were about 61% of the domestic book at March 2026, and the overseas book was about 16-17% of global advances by July 2026. It also owns subsidiaries in insurance, mutual funds, capital markets, credit cards and, since 2026, primary dealing and pension fund management.",
+  "new": [
+   {
+    "name": "FCNR(B) deposit mobilisation under the RBI swap window, with leveraged NRI loans",
+    "kind": "product",
+    "what": "Under a special scheme window in 2026 the bank raised USD 8.08 billion of foreign-currency non-resident deposits, swapped into roughly ₹74,000-77,000 crore of rupee liquidity. About 70% of this came through loans its overseas branches gave NRIs against the deposits. Management says most of the money is still held as 'stored liquidity' to fund loan growth in the December and March quarters, and it raised full-year credit and deposit growth guidance by one percentage point each. Stripping the scheme out, advances grew 13.5% instead of 18.3% and deposits 11.2% instead of 16.4%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "June-September 2026 quarters; about USD 700 million had been raised by 24 July 2026 and USD 8.08 billion by 30 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In July 2026 management targeted USD 4 to 5 billion across FCNR(B), bonds and ECB, with at least USD 2 billion from FCNR(B); the actual FCNR(B) figure was USD 8.08 billion. Full-year guidance was raised to 13-15% credit growth and 11-13% deposit growth.",
+     "market": null
+    },
+    "numbers_note": "USD 8.08 billion is described by management as about ₹74,000-75,000 crore in the media meet and ₹77,000 crore in the analyst meet. These are deposit and liquidity amounts, not revenue; the documents give no income figure for the scheme.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "This band is my arithmetic, not a company figure: about ₹75,000 crore deployed at the reported 7.41% yield on advances would earn roughly ₹5,500 crore a year, about 4% of trailing sales of ₹140,250 crore. The documents do not state the deposit tenor or the yield on the overseas leveraged loans.",
+    "earnings_effect": "Management says the liquidity will fund loan growth and let it avoid repricing costly bulk deposits. Against that, interest on the deposits is USD 350-400 million a year, and the 30% not matched by leveraged-loan interest carries unhedged currency risk. The term-deposit inflow pulled the CASA ratio down to 36.37% (above 38% without it), and quarterly NIM was 2.74%, just under the 2.75-2.95% guidance band. Fee income from the scheme was not disclosed.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "mobilized USD 8.08 billion of FCNR(B) deposit and 70% of that would have been a leverage"
+     },
+     {
+      "doc": "T1",
+      "quote": "USD 350-USD 400 million would be the interest component per year, right."
+     },
+     {
+      "doc": "T1",
+      "quote": "the FCNR(B) has given, induced a significant liquidity within the Bank."
+     }
+    ],
+    "watch": "The money has not yet been deployed into loans, the deposits may leave when they mature, and the unhedged part of the dollar interest cost is exposed to the rupee."
+   },
+   {
+    "name": "International loan book expansion",
+    "kind": "geography",
+    "what": "Overseas lending is growing far faster than the domestic book: international advances rose 39.7% year on year at September 2026, against 24.4% at March 2026. The latest figure is inflated by the loans given to NRIs against FCNR(B) deposits. Management wants the overseas share of the global book to rise further, is looking at new geographies, and in July 2026 doubled its board limit for overseas loan borrowings to USD 10 billion.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Repositioned over the last five years, per management; growth accelerated in the September 2026 quarter",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 39.7,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Overseas book from about 16-17% of the global book to 19-20% in a couple of years",
+     "market": null
+    },
+    "numbers_note": "The 16-17% and 19-20% figures are shares of the loan book, not of sales. The 39.7% growth includes FCNR(B)-linked leveraged loans.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management targets the overseas book at 19-20% of global advances in a couple of years, from 16-17%. Its share of interest income should be lower than its share of the book because overseas margins are thinner; the documents give no income split.",
+    "earnings_effect": "Lower margin than the domestic business: management puts the international margin at about 1.4-1.5%, against a domestic NIM of 2.93% in the June 2026 quarter, so faster overseas growth dilutes the blended NIM.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "with domestic advances growing by 13.5% and international advances growing by 39.7%."
+     },
+     {
+      "doc": "T2",
+      "quote": "percentage of global book is almost like 16-17% now."
+     },
+     {
+      "doc": "T2",
+      "quote": "market is in the same state and a good state, I think we can increase up to 19-20% in couple of years"
+     }
+    ],
+    "watch": "The same overseas operations produced the USD 600 million NMC settlement in June 2026, a new suit by Dr. B. R. Shetty is reported but not yet served, and the Middle East exposure of ₹50,000-60,000 crore needs watching."
+   },
+   {
+    "name": "BOB Securities & Giltedge Limited (standalone primary dealer and debt capital markets subsidiary)",
+    "kind": "business_line",
+    "what": "The bank moved its primary dealer authorisation into a new wholly owned subsidiary, incorporated in March 2026 and operating from 1 April 2026. The subsidiary is also meant to build a debt capital markets business and make markets in debt instruments. RBI approved capital of up to ₹2,000 crore, of which ₹500 crore has been put in.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "RBI in-principle approval January 2026; incorporated March 2026; operational from 1 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 500,
+     "target": "Capital commitment of up to ₹2,000 crore; management has 'a significant expectation' but gives no revenue target",
+     "market": null
+    },
+    "numbers_note": "The ₹500 crore is equity capital infused into the subsidiary, not capital expenditure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only the capital committed (₹2,000 crore, ₹500 crore used) and no revenue, volume or profit figure. Against trailing sales of ₹140,250 crore the committed capital is small.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "the PD is already operational from 1st April 2026."
+     },
+     {
+      "doc": "T3",
+      "quote": "And currently they have only availed Rs. 500 crores."
+     },
+     {
+      "doc": "F025",
+      "quote": "subsidiary for undertaking Standalone Primary Dealer (SPD) business by infusing capital of up to"
+     }
+    ],
+    "watch": "The business had only just started and no income or volume has been disclosed; primary dealing earnings move with bond yields, which have been rising."
+   },
+   {
+    "name": "BOB Pension Fund Management Company Limited",
+    "kind": "business_line",
+    "what": "The bank received a letter of appointment from the pension regulator in May 2026 to sponsor a pension fund, incorporated the subsidiary on 21 September 2026 and put in ₹80.10 crore of capital in November 2026. This is a business the group did not have. In May 2026 management expected set-up to take about six to nine months, subject to further approvals.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "PFRDA letter of appointment May 2026; incorporated 21 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 80.1,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹80.10 crore is equity capital infused; authorised capital is ₹100 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The only figures are ₹80.10 crore of capital against authorised capital of ₹100 crore, set against trailing sales of ₹140,250 crore. No assets-under-management or fee target is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F141",
+      "quote": "has infused capital of INR 80.10 crores in its subsidiary"
+     },
+     {
+      "doc": "F053",
+      "quote": "inform that Bank has received Letter of Appointment from the Pension Fund Regulatory and"
+     }
+    ],
+    "watch": "The company has not started managing money and still needs regulatory approvals."
+   },
+   {
+    "name": "Domestic acquisition financing with Mizuho",
+    "kind": "partnership",
+    "what": "The bank has announced a partnership with the Japanese bank Mizuho to finance mergers and acquisitions, and in July 2026 said it was evaluating three or four deals jointly. It has done such lending overseas for years but had not funded any domestic deal by October 2026.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Tie-up referred to in July 2026; no domestic deal funded as of 30 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management hopes 'to have some traction on this in coming quarters'",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no deal size, pipeline value or target for acquisition finance.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, as of now, in domestic market we have not funded any acquisition finance."
+     },
+     {
+      "doc": "T1",
+      "quote": "one Japanese bank, Mizuho. And jointly as well as on our own, we are exploring."
+     }
+    ],
+    "watch": "Nothing has been lent yet, so this is intent and discussions only."
+   },
+   {
+    "name": "Sale of priority sector lending certificates (PSLC)",
+    "kind": "product",
+    "what": "The bank began selling priority sector lending certificates, a fee line it did not have in earlier quarters. It sold some in March 2026 and earned about ₹270 crore in the June 2026 quarter, which helped offset a fall in treasury income.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "March 2026",
+    "numbers": {
+     "revenue_cr": 270,
+     "revenue_period": "Q1 FY2026-27 (quarter ended 30 June 2026)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The figure is 'almost like 270 crores' as stated by the MD; it is other income, not interest income.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹270 crore in one quarter is under 1% of the latest quarter's sales of ₹37,021 crore, and no target is given.",
+    "earnings_effect": "It is fee income that goes straight to operating profit; the documents state no cost against it.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "almost like 270 crores we sold this quarter. That's something, a line item which was not there in earlier"
+     }
+    ],
+    "watch": "The September 2026 quarter call did not mention it, so whether it recurs every quarter is not established."
+   },
+   {
+    "name": "bob World 2.0 mobile banking app",
+    "kind": "product",
+    "what": "A new version of the bank's mobile app went live in the September 2026 quarter, with AI-powered, voice and personal-finance features. It is a refresh of an existing channel, not a new business.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Quarter ended 30 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no user, volume or revenue figure for the app.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "the bob World 2.0 has gone live in this quarter."
+     }
+    ],
+    "watch": "It comes after a cyber-security incident disclosed in July 2026, and no adoption numbers are given."
+   },
+   {
+    "name": "Indian Digital Payment Intelligence Corporation (IDPIC)",
+    "kind": "partnership",
+    "what": "The bank is the initial promoter of a not-for-profit (Section 8) company set up for a Digital Payments Intelligence Platform, subscribing one crore shares at ₹10 each for a 50% stake. It is not a revenue business.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Company set up 16 October 2025; RBI approval and subscription disclosed December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 10,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹10 crore is one crore shares multiplied by the ₹10 face value; it is an equity subscription, and the entity had not started business.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It is a Section 8 (not-for-profit) company with paid-up capital of ₹20 crore and no turnover.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "subscribe 1,00,00,000 (One crore) equity shares of Indian Digital Payment Intelligence Corporation"
+     }
+    ],
+    "watch": "The exemption allowing the bank to hold more than 30% ran only until 16 October 2026 and the documents do not say what followed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Mizuho",
+    "what": "Partnership to finance mergers and acquisitions, jointly and separately; three or four deals were under evaluation in July 2026.",
+    "opens": "Domestic acquisition financing, which the bank had not done before in India.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "one Japanese bank, Mizuho. And jointly as well as on our own, we are exploring."
+   },
+   {
+    "date": "2026-02-06",
+    "kind": "licence",
+    "with": "Reserve Bank of India",
+    "what": "Approval to set up a wholly owned subsidiary for standalone primary dealer business with capital of up to ₹2,000 crore.",
+    "opens": "A separate primary dealing and debt capital markets company, BOB Securities & Giltedge Limited.",
+    "value_cr": 2000,
+    "doc": "F025",
+    "quote": "subsidiary for undertaking Standalone Primary Dealer (SPD) business by infusing capital of up to"
+   },
+   {
+    "date": "2026-05-06",
+    "kind": "licence",
+    "with": "Pension Fund Regulatory and Development Authority",
+    "what": "Letter of appointment to act as sponsor of a pension fund.",
+    "opens": "Pension fund management, a business the group was not in.",
+    "value_cr": null,
+    "doc": "F053",
+    "quote": "inform that Bank has received Letter of Appointment from the Pension Fund Regulatory and"
+   },
+   {
+    "date": "2026-07-24",
+    "kind": "partnership",
+    "with": "BNP Paribas Cardif",
+    "what": "BNP Paribas Cardif agreed to buy the 25.96% stake in the bank's life insurance subsidiary, IndiaFirst Life, held by Caramel Point Investments, subject to approvals. The bank's own holding does not change.",
+    "opens": "A new global insurer as co-shareholder in the insurance subsidiary; the documents do not say what it brings to the bank.",
+    "value_cr": null,
+    "doc": "F086",
+    "quote": "25.96% stake held by Caramel Point Investments India Private Limited to BNP Paribas"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The special FCNR(B) deposit scheme with an RBI swap window brought a large one-time inflow of foreign-currency deposits to banks with overseas reach.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "the FCNR(B) has given, induced a significant liquidity within the Bank."
+   },
+   {
+    "condition": "Interest rates are rising: the repo rate was raised by 25 basis points from October 2026 and a further 50 basis points in December 2026, which reprices the 38% of the loan book linked to it. Management expects NIM to move up in the second half.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "from 5th October, already 38% of the book which is repo linked has already seen an upside in terms of"
+   },
+   {
+    "condition": "Banks move to expected credit loss (ECL) provisioning from 1 April 2027. In T1 management put the one-time capital impact at about 125 basis points, or ₹12,500 crore, spread over years (it said 110 basis points in July 2026), plus 20-35 basis points on recurring credit cost.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And that roughly translates to INR 12,500 crore on a thumb rule basis"
+   },
+   {
+    "condition": "The government's ECLGS guarantee scheme for MSMEs, announced amid the West Asia conflict, supports MSME borrowers and adds loan demand.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "scale, I think Rs. 12,000 crores plus would be an amount that we'll be disbursing on the ECLGS."
+   },
+   {
+    "condition": "The insurance regulator's draft norms would cut distribution commissions; management says the hit is smaller for it than for peers because its wealth income is small, and it cannot quantify it.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "there would be impact if there is a commission rationalization happening"
+   }
+  ],
+  "summary": "Little at Bank of Baroda is a truly new business; the largest new thing is the FCNR(B) deposit scheme. It brought in USD 8.08 billion (about ₹74,000-77,000 crore) and lifted reported advances growth to 18.3% from 13.5% without it. By my arithmetic it could add roughly 4% to interest income once the money is lent, but it costs USD 350-400 million a year in interest, diluted CASA and has not yet been deployed. The overseas book is growing fastest (39.7%) and is targeted at 19-20% of advances, but it earns thinner margins and carries the legacy NMC litigation risk. The genuinely new entities are small against sales of ₹140,250 crore, and none has disclosed revenue: a primary dealer subsidiary (₹500 crore of capital in), a pension fund manager (₹80 crore in) and a not-for-profit payments intelligence company. Domestic acquisition financing with Mizuho has funded nothing yet. Reported earnings in the last two quarters were swung by one-offs, not by anything new: a USD 600 million NMC settlement in June 2026, then an NSE share sale of ₹1,372 crore (about ₹3,600 crore including valuation gains) in September 2026, partly used for ₹1,600 crore of extra provisions. Excluding the NSE effect, operating profit was ₹7,749 crore, in line with the ₹7,000 crore-plus run rate of earlier quarters. Still unproven are how the FCNR(B) liquidity is deployed and whether NIM rises into the guided 2.75-2.95% band as rates rise, plus the cost of the ECL transition from April 2027.",
+  "nothing_new_because": null
+ }
+}

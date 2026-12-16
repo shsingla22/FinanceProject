@@ -1,0 +1,1110 @@
+{
+ "symbol": "BAJAJ-AUTO",
+ "stamp": "98aa0ade335ca84978de83cd74f03a79",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:27:34",
+ "usage": {
+  "input": 145814,
+  "output": 15126,
+  "seconds": 141
+ },
+ "cost_usd": 1.771552,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 80851.0,
+   "sales_prev_ttm_cr": 54683.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 25126.0,
+   "sales_growth_latest_quarter": 0.5968223705115983,
+   "opm_pct": 19.0,
+   "industry": "2/3 Wheelers",
+   "broad_industry": "Automobiles",
+   "market_value_rank": 27
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106839855",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106711969",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106618671",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106523845",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106444004",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106436234",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "General Updates — Redemption of Commercial Paper by Bajaj Auto Credit Limited, a wholly owned subsidiary of Bajaj Auto Limited.",
+    "doc_id": "106448736",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Acquisition — Acquisition - Update",
+    "doc_id": "106449469",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Press Release — a press release dated November 26, 2025, titled \"Bajaj Auto Ltd Launches Riki, Extending Its Partnership With 3W Drivers, and Redefining the E-Rickshaw Segment\".",
+    "doc_id": "106454887",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Press Release — a press release dated December 01, 2025, titled \"Sales for the month of November 2025\".",
+    "doc_id": "106457805",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "General Updates — issuance, allotment and listing of Non-convertible Debentures by Bajaj Auto Credit Limited, a wholly owned subsidiary of Bajaj Auto Limited.",
+    "doc_id": "106458940",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106459070",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Change in Management — change in Management - Update on intimation of Mr. Aditya Makharia",
+    "doc_id": "106460186",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106462238",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106465033",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106479742",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Press Release — a press release dated January 02, 2026, titled \"Sales for the month of December 2025\".",
+    "doc_id": "106485650",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Press Release — two press releases issued by Bajaj Mobility AG (formerly PIERER Mobility AG), a step-down subsidiary of Bajaj AutoLimited, titled: a) Continuation of consistent restructuring.b) Next steps in the restructuring as part of the efficiency program.",
+    "doc_id": "106496993",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — ad hoc announcement made by Bajaj Mobility AG (formerly PIERER Mobility AG), a step-down subsidiary of Bajaj Auto Limited titled - Preliminary unaudited figures 2025.",
+    "doc_id": "106510924",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Bajaj Auto Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106513259",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Board meeting held on January 30, 2026.",
+    "doc_id": "106513289",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Acquisition — Acquisition - Additional investment by Bajaj Auto Limited in Clean Max Godavari Private Limited for open access group captive power purchase arrangement.",
+    "doc_id": "106513446",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — Intimation regarding listing of Non-Convertible debentures by BACL, a WOS of BAL.",
+    "doc_id": "106513498",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — a press release dated February 03, 2026, titled \"Sales for the month of January 2026\".",
+    "doc_id": "106516938",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — General Updates - Change in official e-mail ID of Chief Financial Officer of the Company.",
+    "doc_id": "106518965",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Bajaj Auto Introduces WEGO P9018, the Largest Electric Three-Wheeler in the Industry, with India's Highest Range of 296 Kms in the Segment.\".",
+    "doc_id": "106526145",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "News Verification — The Exchange has sought clarification from Bajaj Auto Limited with respect to recent news item captioned Bajaj Auto Partners with VDO.AI and Dentsu India to Drive High-Impact DCO-Led CTV Campaign for Triumph Motorcycles.. The response from the Company is awaited.",
+    "doc_id": "106544526",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "News Verification — The Exchange has sought clarification from Bajaj Auto Limited with respect to recent news item captioned Bajaj Auto Partners with VDO.AI and Dentsu India to Drive High-Impact DCO-Led CTV Campaign for Triumph Motorcycles.. The response from the Company is attached.",
+    "doc_id": "106545292",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — ad-hoc announcement made by Bajaj Mobility AG (formerly PIERER Mobility AG), a step-down subsidiary of Bajaj Auto Limited titled - International banking consortium grants KTM AG a refinancing loan to strengthen its financial foundation.",
+    "doc_id": "106546320",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Agreements — loan agreement entered into by KTM AG, a step-down subsidiary of Bajaj Auto Limited.",
+    "doc_id": "106547099",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Press Release — a press release dated February 27, 2026, issued by Bajaj Mobility AG, a step-down subsidiary of Bajaj Auto Limited, titled: Its wholly-owned subsidiary, KTM AG, strengthened its financial base through a successful refinancing, setting a clear course for growth.",
+    "doc_id": "106547100",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Press Release — a press release dated March 02, 2026, titled \"Sales for the month of February 2026\".",
+    "doc_id": "106547753",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Agreements — termination of loan agreement entered into between Bajaj Auto International Holdings BV, a wholly owned subsidiary of Bajaj Auto Limited and KTM AG, a step-down subsidiary of Bajaj Auto Limited.",
+    "doc_id": "106550535",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Agreements — repayment of loans and resultant termination of loan agreements entered into by Bajaj Auto International Holdings BV, a wholly owned subsidiary of Bajaj Auto Limited.",
+    "doc_id": "106551802",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 18, 2026 - Re-appointment of Whole-time Director of the Company.",
+    "doc_id": "106560467",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Press Release — ad hoc announcement / press release issued by Bajaj Mobility AG (formerly PIERER Mobility AG), a step-down subsidiary of Bajaj Auto Limited titled: a. Bajaj Mobility AG confirms revenue and earnings for 2025 and publishes the annual report 2025. b. Bajaj Mobility AG annual financial report 2025 - Successful Turnaround Following an Intensive Year of Restructuring - Operational Stabilization and Rec",
+    "doc_id": "106569182",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Press Release — a press release dated April 03, 2026, titled \"Sales for the month of March 2026.\"",
+    "doc_id": "106579017",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Press Release — a press release dated May 04, 2026, titled \"Sales for the month of April 2026.\".",
+    "doc_id": "106607675",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — Bajaj Auto Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106611584",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 06, 2026 - Buyback.",
+    "doc_id": "106611608",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 06, 2026 - Appointment of Joint Managing Director.",
+    "doc_id": "106611635",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Buyback — Buyback",
+    "doc_id": "106611709",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — Annual General Meeting to be held on Tuesday, 21 July 2026.",
+    "doc_id": "106611740",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Appointment — Appointment of Mr Rakesh Sharma as Joint Managing Director of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106611780",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — General Updates, Reference our intimation dated 6 May 2026",
+    "doc_id": "106611987",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — General Updates, Reference our intimation dated 6 May 2026",
+    "doc_id": "106612125",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — ad hoc announcement and press release issued by Bajaj Mobility AG (formerly PIERER Mobility AG), a step-down subsidiary of Bajaj Auto Limited, titled Quarterly Report: 1st Quarter 2026.",
+    "doc_id": "106620038",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Agreements — termination of loan agreements entered into by Bajaj Auto International Holdings BV, a wholly owned subsidiary of Bajaj Auto Limited and Bajaj Auto International Holdings AG, a step-down wholly owned subsidiary of Bajaj Auto Limited.",
+    "doc_id": "106627932",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Cessation — Cessation of Baminee V as Other of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106650116",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Cessation — Cessation of Vijay Jerome as Other of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106650129",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Change in Management — change in Management - consequent to the change in reporting on account of organisational restructuring, Ms. Baminee Viswanat (General Counsel, redesignated as Chief Legal Officer) and Mr. Vijay Jerome (Chief Digital & Information Officer) will cease to form part of senior management, as defined under Regulation 16(1)(d) of the Listing Regulations, effective from 01 June 2026.",
+    "doc_id": "106650139",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Press Release — a press release dated Jun 01, 2026, titled \"Sales for the month of May 2026\".",
+    "doc_id": "106650471",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — Communication sent to Shareholders regarding Tax Deduction at Source (TDS) on Dividend.",
+    "doc_id": "106651685",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — intimation letter sent to shareholders regarding updation of KYC details",
+    "doc_id": "106654993",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106658529",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Updates — ''Shareholder Resolution for Buyback of Equity Shares''.",
+    "doc_id": "106669555",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Updates — \"Shareholder Resolution for Buyback of Equity Shares\" - Revised",
+    "doc_id": "106670087",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Updates — ' issuance, allotment and listing of Non-convertible Debentures by Bajaj Auto Credit Limited, a wholly owned subsidiary of Bajaj Auto Limited.'",
+    "doc_id": "106671160",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — Cyber Security Incident.",
+    "doc_id": "106671442",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the financial year ended 31 March 2026'.",
+    "doc_id": "106674285",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — update to the Cyber Security Incident.",
+    "doc_id": "106676866",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Updates — ''Letter of offer for the buyback of equity shares''.",
+    "doc_id": "106679236",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Action(s) taken or orders passed — Order passed",
+    "doc_id": "106681595",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Press Release — a press release dated July 02, 2026, titled \"Sales for the month of June 2026\".",
+    "doc_id": "106684049",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — newspaper advertisement for local transport arrangements for the 19th AGM of the Company scheduled on 21 July 2026.",
+    "doc_id": "106697273",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — ad hoc announcement made by Bajaj Mobility AG (formerly PIERER Mobility AG), a step-down subsidiary of Bajaj Auto Limited titled - Preliminary figures for Q2 / 2026.",
+    "doc_id": "106699726",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Bajaj Auto Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106704742",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — seventh grant of Stock Options pursuant to Bajaj Auto Employee Stock Option Scheme 2019",
+    "doc_id": "106704751",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — 'Reconciliation of share capital audit report for the quarter ended 30 June 2026'.",
+    "doc_id": "106709307",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Closure of Buy Back — completion of extinguishment of 46,94,000 shares & Closure of Buy Back with effect from July 24, 2026",
+    "doc_id": "106709710",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Sales for the month of July 2026\".",
+    "doc_id": "106721313",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — ad hoc announcement made by Bajaj Mobility AG (formerly PIERER Mobility AG), a step-down subsidiary of Bajaj Auto Limited titled Results of the First Half of 2026",
+    "doc_id": "106758580",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Press Release — a press release dated September 01, 2026, titled \"Sales for the month of August 2026\".",
+    "doc_id": "106763498",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Press Release — a press release dated October 01, 2026, titled \"Sales for the month of September 2026\".",
+    "doc_id": "106804176",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Bajaj Auto Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106830173",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting - Change in Directors held on October 27, 2026.",
+    "doc_id": "106830195",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106830209",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting - Change in Senior Management Personnel held on October 27, 2026.",
+    "doc_id": "106830220",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106830224",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Change in Management — intimation of change in designation of Senior Management Personnel",
+    "doc_id": "106830235",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106830503",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a press release dated November 02, 2026, titled \"Sales for the month of October 2026.\".",
+    "doc_id": "106838914",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — ad hoc announcement made by Bajaj Mobility AG (formerly PIERER Mobility AG), a step-down subsidiary of Bajaj Auto Limited titled Quarterly Report Q3/26",
+    "doc_id": "106841314",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Updates — 'Machine readable/legible copy of financial results'.",
+    "doc_id": "106862114",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — General Updates - Change in Corporate Office Address of Registrar and Share Transfer Agent (RTA) of the Company i.e. KFin Technologies Limited.",
+    "doc_id": "106866106",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Press Release — a press release dated November 26, 2026, titled \"Bajaj WEGO sets a record of 394.2 km on a single charge and becomes the first electric three-wheeler to complete the Kashmir-to-Kanyakumari journey.\"",
+    "doc_id": "106871652",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Press Release — a press release dated December 01, 2026, titled \"Sales for the month of November 2026.\".",
+    "doc_id": "106875409",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bajaj Auto makes motorcycles (Pulsar, Dominar, Platina, Boxer, plus KTM and Triumph bikes built in India), Chetak electric scooters and three-wheelers (petrol/CNG and electric), sold in India and exported to over 100 countries. Management says exports are about 40% of revenue and domestic two-wheelers about 40%; electric vehicles are more than a third of domestic revenue, and spares crossed ₹2,000 crore in the latest quarter. The consolidated accounts (₹80,851 crore of sales in the last four quarters) now also include KTM of Austria (Bajaj Mobility AG), the captive lender Bajaj Auto Credit (BACL) and a Brazilian subsidiary.",
+  "new": [
+   {
+    "name": "Electric vehicles: Chetak scooters and electric three-wheelers (WEGO)",
+    "kind": "business_line",
+    "what": "Bajaj re-entered scooters in 2020 only through the electric Chetak and has since added a full range of electric three-wheelers. Chetak holds about 23% of the electric scooter market and WEGO about 32% of e-autos. Combined electric volumes neared 2 lakh units in the latest quarter, more than double a year earlier, and sales are held back by capacity and supply. Small export shipments of Chetak to neighbouring countries have begun.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Chetak electric scooter since 2020; electric three-wheelers later (start date not stated); combined business reached double-digit EBITDA margin in FY26",
+    "numbers": {
+     "revenue_cr": 5500,
+     "revenue_period": "First half of FY27 (April-September 2026), as stated by the CFO",
+     "share_of_sales_pct": 20,
+     "growth_pct": 100,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Chetak capacity to 80,000 per month by quarter 4 from about 60,000; about 1,000 exclusive Chetak stores in roughly 12 months; intent to be number 1 in electric scooters",
+     "market": "Electric scooters are 25% of the scooter category and the industry grew 75% plus in Q2; management sees penetration possibly reaching 50% of scooters in about three years. Electric three-wheeler industry volumes grew more than 100%."
+    },
+    "numbers_note": "The share is management's 'over 20%' of standalone revenue, not of consolidated sales. The ₹5,500 crore first-half figure looks low against that share (about 15% of standalone first-half revenue of roughly ₹37,250 crore); the documents do not reconcile the two. Growth is the 'more than doubling' of unit volumes, not revenue. Chetak alone had ₹4,000 crore of revenue in FY26.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Already over 20% of standalone revenue by management's statement, or ₹5,500 crore in a half-year (about ₹11,000 crore annualised, roughly 14% of ₹80,851 crore consolidated sales). Volumes are doubling, Chetak capacity is going up by a third and a new site is planned, so the share could move to the top of this band or above it.",
+    "earnings_effect": "The combined electric business earns a double-digit EBITDA margin; Chetak moved from EBITDA-neutral in FY26 to double-digit profitability. In the latest quarter it was accretive to the domestic business but still dilutive to the company's roughly 21% margin. Part of the profit comes from the PLI incentive (about ₹900 crore claimed for FY26, now at the maximum 18% rate), which ends on 31 March 2028 on current terms.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The portfolio now contributes more than a third of domestic revenues and over 20% of our overall enterprise revenues."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are expanding Chetak capacity to 80,000 per month by quarter 4, which will help us get market share and unlock new reach."
+     },
+     {
+      "doc": "T3",
+      "quote": "In FY26, Chetak crossed the 5-lakh unit mark at INR4,000 crores in revenue."
+     }
+    ],
+    "watch": "Margins lean on the PLI incentive that expires in March 2028, supply and capacity have repeatedly capped sales (only 40,000 of a planned 60,000 Chetaks shipped in September 2026), and every rival is adding capacity."
+   },
+   {
+    "name": "Control of KTM (Bajaj Mobility AG, Austria)",
+    "kind": "acquisition",
+    "what": "On 18 November 2025 Bajaj moved from a minority holding to about 75% control of the listed parent of KTM, after funding its restructuring. KTM is now consolidated line by line with a one-quarter lag, which is a large part of why consolidated sales grew 60% while standalone revenue grew 34%. Bajaj has installed new management and a cost-reduction programme, and expects more KTM-branded bikes to be designed and built in India for export.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Control acquired 18 November 2025; first full quarter of consolidation in Q1 FY27",
+    "numbers": {
+     "revenue_cr": 7526,
+     "revenue_period": "First half of calendar 2026 (EUR 701 million)",
+     "share_of_sales_pct": null,
+     "growth_pct": 65,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Bring KTM back to its normative levels through cost reduction, a sharper product portfolio and synergies with Bajaj; no numeric target given",
+     "market": null
+    },
+    "numbers_note": "EUR 701 million converted at ₹107.36 per euro, the rate used in filing F025. KTM's EBITDA for the half was EUR 38 million against a loss of over EUR 180 million a year earlier. The year-ago base was depressed because production had halted during restructuring.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "EUR 701 million in a half-year is about ₹7,500 crore, or roughly ₹15,000 crore annualised, which is about 18-19% of the ₹80,851 crore consolidated sales.",
+    "earnings_effect": "Much lower margin than Bajaj's own business: EBITDA of EUR 38 million on EUR 701 million of revenue in the first half, with EBIT turning positive only in the second calendar quarter of 2026. It dilutes the consolidated margin (19% against about 21% standalone) but has swung from large losses to a small profit.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The recovery of the KTM business is gaining traction with significant improvements in both scale and profitability."
+     },
+     {
+      "doc": "T1",
+      "quote": "In fact, in Q2, the EBIT also returned to positive territory for the first time since the conclusion of the restructuring proceedings."
+     },
+     {
+      "doc": "T3",
+      "quote": "With the transaction completed on 18th of November, Bajaj moved from being a minority position to a controlling stake and BMAG and KTM are now step-down subsidiaries of the group."
+     }
+    ],
+    "watch": "The turnaround is early: profitability is thin, KTM carries a EUR 550 million refinancing loan, and the 65% growth is off a base when production had stopped."
+   },
+   {
+    "name": "Bajaj Auto Credit Limited (captive vehicle finance)",
+    "kind": "business_line",
+    "what": "A wholly owned lender that finances Bajaj's own two- and three-wheelers through its dealer network, built over about two years. Assets under management are nearly ₹21,000 crore, and it was financing about 40-50% of financed Bajaj vehicles a year ago. It went from a ₹58 crore profit in FY25 to ₹665 crore in FY26.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "About two years before May 2026, per management",
+    "numbers": {
+     "revenue_cr": 1200,
+     "revenue_period": "Quarter ended September 2026 (total income, 'nearly' ₹1,200 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Continue to build capability and deliver class-leading performance; no numeric target given",
+     "market": null
+    },
+    "numbers_note": "Quarterly profit after tax was ₹243 crore, up 85% year on year; return on equity 26%; capital adequacy about 19.5%. Bajaj had invested ₹2,900 crore cumulatively by November 2025 and called a ₹300 crore infusion in October 2025 the last one needed. Revenue growth is not stated.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Total income of nearly ₹1,200 crore a quarter is about ₹4,800 crore annualised, roughly 6% of ₹80,851 crore consolidated sales, and the loan book is still growing faster than vehicle sales.",
+    "earnings_effect": "Already a meaningful profit contributor: ₹243 crore of quarterly profit against consolidated profit of over ₹3,400 crore, at a 26% return on equity.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Total income stood at nearly INR1,200 crores while profit after tax for the quarter came in at INR243 crores, representing a strong growth of 85% year-on-year."
+     },
+     {
+      "doc": "T3",
+      "quote": "BACL has now moved to being a material earnings contributor within the group in a span of 2 years and is now firmly positioned to be a strategic enabler within the Bajaj Auto ecosystem."
+     }
+    ],
+    "watch": "The book has grown very fast and has not been through a credit downturn; management itself flags weakening lower-income buyers and drought-like conditions in several states."
+   },
+   {
+    "name": "Capacity expansion from 6.25 lakh to 7.75 lakh units a month",
+    "kind": "capacity",
+    "what": "Demand now exceeds capacity in electric vehicles, high-end motorcycles and some three-wheelers, and supply problems cut availability by 10-20% in recent quarters. Bajaj is raising total capacity by about a quarter (earlier described as 7 million to 9 million units a year), focused on those constrained lines, with a larger electric expansion at a new site under study.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Announced July 2026; to be completed in phases over 6 to 9 months from October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Overall capacity of 6,25,000 units per month to about 7,75,000 units per month over the next 6 to 9 months",
+     "market": null
+    },
+    "numbers_note": "No capex figure is given for the expansion; FY26 capex was about ₹500 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "A 24% rise in unit capacity (6.25 lakh to 7.75 lakh a month), if filled, would add up to about that proportion to standalone revenue, which is roughly three-quarters of consolidated sales.",
+    "earnings_effect": "Not stated directly; management credits operating leverage from higher volumes as a main support for the roughly 21% margin, and the constrained lines (premium bikes, three-wheelers, exports) are described as revenue-accretive.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The overall capacity of 6,25,000 units per month is being expanded to about 7,75,000 units per month over the next 6 to 9 months in a phased manner."
+     },
+     {
+      "doc": "T2",
+      "quote": "Capacities have emerged as a key constraint to growth."
+     }
+    ],
+    "watch": "The extra capacity only helps if component supply and logistics, which have been the actual bottleneck in several months, also improve."
+   },
+   {
+    "name": "Two new motorcycle brands in the 125cc to 250cc range",
+    "kind": "product",
+    "what": "Besides a full refresh of the Pulsar range (a routine makeover, not counted as new here), Bajaj plans two new non-Pulsar brands covering 125cc to 250cc for India and export markets. They are meant to win share in the large 125cc segment, where Bajaj has lost ground, and to pull 100cc buyers upward. Management called the launch imminent but gave no details.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "First mentioned in 2025; launch lined up for FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Launch of 2 new brands spanning 125cc to 250cc in FY27",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no volume, price or revenue target for the new brands; Bajaj-brand domestic motorcycles as a whole are about 25% of revenue.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In addition, we will have 2 new brands in the pipeline, spanning the 125cc to 250cc space getting lined up for launch in FY27."
+     }
+    ],
+    "watch": "Nothing has been launched yet, and Bajaj's share in the 125cc segment has been falling against entrenched competitors."
+   },
+   {
+    "name": "Triumph motorcycles made and sold by Bajaj",
+    "kind": "product",
+    "what": "Triumph-branded mid-size motorcycles, built by Bajaj under its partnership with Triumph, crossed 1 lakh cumulative units in about two and a half years. Sales run at about 11,000 units a quarter in India, with exports up 40% in Q1 FY27, new 350cc variants to fit the lower GST slab, and 120 joint KTM-Triumph showrooms.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "About 2.5 years before May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Adventure and high-performance street bikes are only 7% of the total motorcycle market but growing 4x faster"
+    },
+    "numbers_note": "No revenue is disclosed for Triumph; the 11,000 units a quarter are domestic and were held back about 20% by availability.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About 11,000 units a quarter against total company volumes of over 15 lakh units a quarter is under 1% of units; even at a much higher price per bike this stays a small share of ₹80,851 crore.",
+    "earnings_effect": "Premium motorcycles are described as revenue-accretive; Bajaj absorbed the GST increase on bikes above 350cc into its margin to keep prices steady.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Since inception, the brand has now crossed the 1 lakh unit milestone within a short span of 2.5 years."
+     },
+     {
+      "doc": "T1",
+      "quote": "Triumph also sustained its performance of 11,000 units in the quarter despite availability being impaired by as much as 20%."
+     }
+    ],
+    "watch": "Volumes are small and the higher GST rate on bikes above 350cc works against the original 400cc range."
+   },
+   {
+    "name": "Brazil manufacturing subsidiary",
+    "kind": "geography",
+    "what": "Bajaj entered Brazil about three years ago with its own subsidiary, local assembly and exclusive high-end stores, leading with its top Pulsar and Dominar models. Sales are near 10,000 units a quarter, the subsidiary is profitable, and capacity was raised to 60,000 units a year.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "About three years before May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 50,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Fill the current capacity (about 50,000 usable units a year) over 12 months, then look at more capacity for 2027-28",
+     "market": null
+    },
+    "numbers_note": "The 50% figure is retail growth in Brazil stated for Q1 FY27 ('50%-plus'); no revenue figure is given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Capacity of 60,000 units a year compares with company volumes of more than 5 million units a year, so about 1% of units.",
+    "earnings_effect": "Management says the subsidiary delivers a healthy bottom line; no margin is given.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The business reached the number 5 position in April in terms of share, and I believe we are the youngest company there to break into the top 5."
+     },
+     {
+      "doc": "T3",
+      "quote": "But in Brazil, we are only 3 years old."
+     }
+    ],
+    "watch": "Each capacity step in Brazil brings higher local-content requirements, so growth comes in costly steps."
+   },
+   {
+    "name": "Riki lithium-ion e-rickshaw",
+    "kind": "product",
+    "what": "Bajaj entered the largely unorganised e-rickshaw segment with Riki in late 2025, a segment it did not serve before. It has gone from 8 cities to nearly 150, and management says it leads the lithium-ion part of the segment. The aim is to move drivers up from cheap lead-acid vehicles as regulators clamp down on them.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched around November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "E-rickshaw segment of about 35,000 units a month, of which 10% is lithium-ion and the rest lead acid"
+    },
+    "numbers_note": "No sales or revenue figure is given beyond about 500 units sold in the first eight cities as of November 2025.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The lithium-ion part of the segment is only about 3,500 units a month for the whole industry, and e-rickshaws are low-priced vehicles, set against Bajaj's volumes of over 5 lakh units a month.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our Riki operates in the lithium-ion space and is already the market leader."
+     },
+     {
+      "doc": "T1",
+      "quote": "10% of this is lithium-ion based and the rest is lead acid."
+     }
+    ],
+    "watch": "The segment itself fell about 19% in the first half, and buyers struggle to get loans for a pricier lithium-ion vehicle."
+   },
+   {
+    "name": "CNG motorcycle",
+    "kind": "technology",
+    "what": "Bajaj sells a motorcycle that runs on CNG, aimed at heavy users who want lower fuel bills. After an initial burst, demand slowed because of gaps in the CNG pump network and under-filling of gas, which cuts range. Only the November 2025 call discusses it.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Not stated in the documents; already on sale by November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no volumes, revenue or target for it, and management describes a long, slow path to market development.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "The response, of course, has been much lower than the initial phase."
+     }
+    ],
+    "watch": "It depends on CNG pump density and fill quality, which Bajaj does not control, and it is absent from the three most recent calls."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-18",
+    "kind": "acquisition",
+    "with": "Pierer Bajaj AG / Pierer Mobility AG (now Bajaj Auto International Holdings AG and Bajaj Mobility AG), parent of KTM AG",
+    "what": "Bajaj's Netherlands subsidiary exercised call options to own 100% of the holding company that holds about 75% of the listed KTM parent, taking sole control.",
+    "opens": "Control of the KTM, Husqvarna and GASGAS motorcycle brands and their global network, with scope to design and build more KTM bikes in India.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "With the transaction completed on 18th of November, Bajaj moved from being a minority position to a controlling stake and BMAG and KTM are now step-down subsidiaries of the group."
+   },
+   {
+    "date": "2026-01-30",
+    "kind": "partnership",
+    "with": "Clean Max Godavari Private Limited",
+    "what": "Additional equity investment of up to ₹12 crore for a group captive renewable power purchase arrangement for the Akurdi and Chakan plants.",
+    "opens": "Captive power supply for two plants; it does not open a new business.",
+    "value_cr": 12,
+    "doc": "F017",
+    "quote": "have approved the additional investment in the equity share capital of Clean Max Godavari Private Limited of upto Rs. 12 Crores for Open Access Group Captive Power Purchase Arrangement"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Buyers are shifting rapidly from petrol scooters and autos to electric ones, driven by running costs and worries about fuel availability.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The industry continued to grow rapidly at 75% plus in Q2 and penetration of electric scooters is now 25% of the scooter category."
+   },
+   {
+    "condition": "Very steep input cost inflation for three quarters running (about 4.5% of revenue in Q1 and 3-3.5% in Q2), only 50-60% of it recovered through price rises.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Taken together, the impact of commodity and other input cost inflation in quarter 2 was in the whereabouts of between 3% and 3.5% of revenue."
+   },
+   {
+    "condition": "A weaker rupee has lifted export realisations (exports are about 40% of revenue and unhedged), though October 2026 realisations slipped below the prior quarter's rate.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The rupee depreciated through quarter 2 with our realized USD INR rate coming in at INR95.5 versus 94.4 in the previous quarter and 87.1 in the same quarter last year."
+   },
+   {
+    "condition": "The PLI incentive on electric vehicles is now at its maximum 18% rate and supports electric margins, but the scheme ends on 31 March 2028 on current terms.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So therefore, the rate for the second half is expected to remain at this maximum level"
+   },
+   {
+    "condition": "Two-wheeler growth is K-shaped: 150cc-plus bikes and electric scooters grow fast while the 100cc entry segment is weak. This suits Bajaj's premium focus but is costing it 100cc volume and overall market share.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But the K-shape may become even more accentuated is the way I would say, I would put it."
+   }
+  ],
+  "summary": "Three things are genuinely new and already large at Bajaj Auto. The electric business (Chetak scooters and electric three-wheelers) is by management's account over 20% of standalone revenue, more than doubling in volume, and earns a double-digit EBITDA margin, though it is still below the company's roughly 21% and is helped by a PLI incentive that ends in March 2028. Control of KTM since November 2025 adds about ₹15,000 crore of annualised revenue (roughly 18% of consolidated sales) at very thin but now positive margins, and explains much of the 60% consolidated sales growth against 34% standalone. The captive lender BACL, about two years old, earns nearly ₹1,200 crore of income and ₹243 crore of profit a quarter. Smaller new items are Brazil, Triumph, the Riki e-rickshaw and a CNG motorcycle, each likely under 2% of sales. A roughly 24% capacity expansion, two new 125-250cc brands and an unnamed new export segment are still to come. Unproven are KTM's turnaround, electric margins without PLI, whether supply can keep up with demand, and whether the new brands reverse the share loss in 125cc; exceptional cost inflation is being covered partly by a weak rupee that may not last.",
+  "nothing_new_because": null
+ }
+}

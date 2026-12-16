@@ -1,0 +1,119 @@
+--- CIM_370_WebXMLFile_20261201_155922839_2.xml (the exchange's structured disclosure) ---
+NSESymbol: SUNPHARMA ; Name Of The Company: SUN PHARMACEUTICAL INDUSTRIES LIMITED ; Scrip Code: 524715 ; MSEISymbol: NOTLISTED ; ISIN: INE044A01036 ; Whether Disclosure Filed For Listed Entity: true ; Relationship With The Listed Entity: Listed Entity (self) ; Whether Event Or Information Is An Outcome Of Board Meeting: false ; Date Of Occurrence Of Event Or Information: 2026-11-30 ; Time Of Occurrence Of Event Or Information: 19:01:00 ; Number Of Persons Or Entities For Whom Change Is Being Reported: 1 ; Date Of Report: 2026-12-01 ; Type Of Change: Cessation ; Category Of Cessation: Resignation ; Category For Change: Senior Management Personnel ; Designation Of Designated Person: CEO - API Business & Head - R&D Gx ; Salutation Of Designated Person: Mr. ; Name Of Designated Person: S. Damodharan ; Effective Date Of Reason Of Change: 2026-11-30 ; Salutation: Mr. ; Name Of The Person: S. Damodharan ; Designation Of Person: CEO - API Business & Head - R&D Gx ; Date On Which The Resignation Letter Was Received: 2026-08-02 ; Effective Date Of Resignation: 2026-11-30 ; Reason Of Resignation In Brief: Personal reasons
+
+--- CIMG_524715_01122026155858_1.pdf ---
+Sun Pharmaceutical Industries Limited
+
+SUN HOUSE, Plot No. 201 B/1,
+Western Express Highway, Goregaon (E),
+Mumbai 400063, India
+Tel.: (91-22) 4324 4324 Fax.: (91-22) 4324 4343
+Website: www.sunpharma.com
+Email: secretarial@sunpharma.com
+CIN: L24230GJ1993PLC019050
+
+01 December 2026
+National Stock Exchange of India Limited
+Scrip Symbol: SUNPHARMA
+
+BSE Limited
+Scrip Code: 524715
+
+Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015 – Change in Senior Management Personnel
+This is to inform you that Mr. S. Damodharan, CEO – API Business & Head – R&D Gx, a Senior
+Management Personnel of the Company, ceased to be in the services of the Company at the close of business
+hours on 30 November 2026, being his last working day.
+The particulars of the disclosure required under Regulation 30 of the SEBI (Listing Obligations
+and Disclosure Requirements) Regulations, 2015 and Part A of Schedule III are provided in
+Annexure A, enclosed herewith.
+For Sun Pharmaceutical Industries Limited
+
+Anoop
+Anjanikumar
+Deshpande
+
+Digitally signed by
+Anoop Anjanikumar
+Deshpande
+Date: 2026.12.01 11:17:17
++05'30'
+
+(Anoop Deshpande)
+Company Secretary and Compliance Officer
+ICSI Membership No.: A23983
+
+Registered Office: SPARC, Tandalja, Vadodara – 390 012, Gujarat, INDIA
+Reaching People. Touching Lives
+
+
+Sun Pharmaceutical Industries Limited
+
+SUN HOUSE, Plot No. 201 B/1,
+Western Express Highway, Goregaon (E),
+Mumbai 400063, India
+Tel.: (91-22) 4324 4324 Fax.: (91-22) 4324 4343
+Website: www.sunpharma.com
+Email: secretarial@sunpharma.com
+CIN: L24230GJ1993PLC019050
+
+Annexure A
+Disclosure under Para (A) of Part (A) of Schedule III to the Regulation 30 SEBI (Listing Obligation
+and Disclosure Requirements) Regulations, 2015
+Sr. No.
+1.
+2.
+3.
+4.
+5.
+6.
+
+Particulars
+
+Details
+
+Name
+Mr. S. Damodharan
+Reason for change viz. appointment, reResignation
+appointment, resignation, removal, death or
+otherwise;
+Date of appointment / re-appointment / cessation Close of business hours on 30 November
+(as applicable) & term of appointment / re2026
+appointment;
+Brief profile (in case of appointment);
+Not Applicable
+Disclosure of relationships between directors (in Not Applicable
+case of appointment of a director).
+Resignation letter
+Letter dated 2 August 2026 Attached as
+Annexure B
+[Note: The enclosed resignation letter is a systemgenerated copy downloaded from the Company’s
+HR system and, accordingly, does not bear a
+physical signature]
+
+Registered Office: SPARC, Tandalja, Vadodara – 390 012, Gujarat, INDIA
+Reaching People. Touching Lives
+
+
+Annexure B
+
+From
+S Damodharan (Emp No 372259)
+CEO – API and Head R&D
+
+To
+Mr, Aalok Shangvi
+COO – Sun Pharma
+
+Dear Aalok,
+After careful consideration and thought , I have decided to resign from my current position at Sun
+Pharma due to personal reasons. I take this opportunity to thank you and the entire Sun
+Management team to have enabled and supported me over my tenure at Sun Pharma.
+I wish you and the management team all the very best in your endeavaours and I am sure that Sun
+pharma would reach greater heights under your and Kirti’s leadership guided by Shri Dilip Shangvi.
+Thanks once again.
+Damodharan
+Place- Hyderabad
+Date – 2nd Aug 2026
+
+

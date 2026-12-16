@@ -1,0 +1,1000 @@
+{
+ "symbol": "MEESHO",
+ "stamp": "311d70c066ae6f28a409cdc40a3953a7",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:52:26",
+ "usage": {
+  "input": 76151,
+  "output": 15794,
+  "seconds": 141
+ },
+ "cost_usd": 1.240968,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 14894.0,
+   "sales_prev_ttm_cr": 10657.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4132.0,
+   "sales_growth_latest_quarter": 0.34417696811971377,
+   "opm_pct": -6.0,
+   "industry": "E-Retail/ E-Commerce",
+   "broad_industry": "Retailing",
+   "market_value_rank": 116
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106714355",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106618950",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106520148",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Updates — 'Disclosure under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106465228",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Updates — 'Intimation pursuant to Regulations 8(2) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106465229",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106465250",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Change in Management — change in Senior Management Personnel.",
+    "doc_id": "106490508",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106490792",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Updates — 'Outcome of Board Meeting held on January 12, 2026'.",
+    "doc_id": "106495174",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — Incorporation of Wholly Owned Subsidiary of the Company",
+    "doc_id": "106495177",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Appointment — Appointment of Ms BMP & Co. LLP as Other of the company w.e.f. January 12, 2026.",
+    "doc_id": "106495186",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106511129",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Meesho Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106513471",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — the Outcome of the Board Meeting held on January 30, 2026.",
+    "doc_id": "106513488",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — Shareholder's letter.",
+    "doc_id": "106513510",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Meesho Limited has informed the Exchange regarding Press Release for unaudited financial results (standalone and consolidated) for the quarter and nine months period ended December 31, 2025\".",
+    "doc_id": "106513528",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — the Key Performance Indicators.",
+    "doc_id": "106513762",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Updates — 'Change Of Corporate Identification Number (\"CIN\") Of The Company'.",
+    "doc_id": "106537863",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "General Updates — Meesho Limited has informed the Exchange - Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106551917",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Press Release — a press release dated March 24, 2026, titled \"Meesho Launches Vaani - Your Meesho Dost , India s first Gen-AI powered Conversational Voice Shopping Assistant\".",
+    "doc_id": "106565298",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106603985",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — Meesho Limited has submitted to the Exchange, the Audited Financial Results (Standalone and Consolidated) for the quarter and year ended March 31, 2026.",
+    "doc_id": "106611367",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 06, 2026.",
+    "doc_id": "106611371",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — Meesho Limited has informed the Exchange Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106611383",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — Shareholders' Letter for Q4 and year ended March 31, 2026.",
+    "doc_id": "106611404",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Press Release — Meesho Limited has informed the Exchange about",
+    "doc_id": "106611418",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — Key Performance Indicators (\"KPI\")",
+    "doc_id": "106611430",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "General Updates — additional investment through Rights Issue in a Subsidiary of the Company",
+    "doc_id": "106615661",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Press Release — a press release dated Jun 04, 2026, titled \"Meesho's PRISM Brings Intent-Driven Discovery to 264 Million Indians\".",
+    "doc_id": "106654928",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — acquisition under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106662111",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Press Release — a press release dated Jun 12, 2026, titled \"Meesho Acquires Kirana Club to Expand Digital Commerce Access for India s 13 million+ Kiranas\".",
+    "doc_id": "106662115",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Change in Management — change in Senior Management Personnel.",
+    "doc_id": "106674870",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106689491",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Resignation — Resignation of Ms. Megha Agarwal as General Manager - Business and Senior Management Personnel of the company w.e.f. July 07, 2026.",
+    "doc_id": "106689505",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — Meesho Limited has submitted to the Exchange, the Unaudited Financial Results (Standalone and Consolidated) for the quarter ended June 30, 2026.",
+    "doc_id": "106708226",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 23, 2026.",
+    "doc_id": "106708245",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — Meesho Limited has informed the Exchange Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106708247",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — Shareholders' Letter for Q1 FY 2026-27.",
+    "doc_id": "106708255",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — a press release for the unaudited financial results for the quarter ended June 30, 2026",
+    "doc_id": "106708258",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — Key Performance Indicators (\"KPI\")",
+    "doc_id": "106708263",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — Meesho Limited has informed the Exchange under Regulation 30 of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106708631",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — Meesho Limited has informed the Exchange intimation under Regulation 30 of SEBI (LODR) Regulations, 2015 - Updates on Acquisition.",
+    "doc_id": "106725089",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — 'Notice of Annual General Meeting and Annual Report for the Financial Year 2025-26. '.",
+    "doc_id": "106754303",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the financial year 2025-26'.",
+    "doc_id": "106754306",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — Communication sent to the shareholders with respect to the Annual Report including Notice of the Annual General Meeting of the Company for Financial Year 2025-26",
+    "doc_id": "106760707",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Change in Management — change in Senior Management Personnel.",
+    "doc_id": "106776426",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Press Release — a press release dated October 06, 2026, titled \"Meesho Content Commerce NMV Grows 152% YoY, Powered by Bharat s Homemakers and Young Graduates\".",
+    "doc_id": "106807995",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — update on acquisition under Regulation 30 of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106808954",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Press Release — a press release dated October 10, 2026, titled \"Meesho s Mega Blockbuster Sale Opens with approx 75% YoY Growth in Day 1 Orders\".",
+    "doc_id": "106813950",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Resignation — Resignation of Mr Surojit Chatterjee as Non- Executive Independent Director of the company w.e.f. October 16, 2026.",
+    "doc_id": "106818726",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106818752",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106818777",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Meesho Limited has submitted to the Exchange, the Unaudited Financial Results (Standalone and Consolidated) for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106832455",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 28, 2026.",
+    "doc_id": "106832460",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Appointment — Appointment of Mr Sudhir Ganesh Sitapati (DIN: 09197063) as an Additional Director in the capacity of Non-Executive Independent Director of the company w.e.f. October 28, 2026.",
+    "doc_id": "106832468",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — Meesho Limited has informed the Exchange under Regulation 30 of SEBI (LODR) Regulations, 2015 - Additional investment in Meesho Networks LLC (MNL), a wholly owned subsidiary of the Company.",
+    "doc_id": "106832476",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — Shareholders' Letter for Q2 FY 2026-27.",
+    "doc_id": "106832511",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release for the Unaudited Financial Results (Standalone and Consolidated) for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106832530",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — Key Performance Indicators (\"KPI\")",
+    "doc_id": "106832576",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — Meesho Limited has informed the Exchange under Regulation 30 of the SEBI (LODR) Regulations, 2015",
+    "doc_id": "106833190",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Meesho Limited has informed the Exchange under Regulation 30 of SEBI (LODR) Regulations, 2015 - Updates on Acquisition.",
+    "doc_id": "106841006",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "General Updates — Meesho Limited has informed the Exchange under Regulation 30 of SEBI (LODR) Regulations, 2015 - Update on acquisition",
+    "doc_id": "106852637",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "General Updates — Meesho Limited has informed the Exchange under Regulation 30 of SEBI (LODR) Regulations, 2015 - Update on acquisition",
+    "doc_id": "106868149",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "General Updates — Meesho Limited has informed the Exchange under Regulation 30 of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106871058",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "General Updates — Meesho Limited has informed the Exchange under Regulation 30 of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106871062",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Resignation — Resignation of Mr Rohit Bhagat (DIN: 02968574) as Non- Executive Independent Director of the company w.e.f. November 30, 2026.",
+    "doc_id": "106874008",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Resignation — Resignation of Mr Mohit Bhatnagar (DIN: 00381741) as Non- Executive Non Independent Director (Nominee Director ) of the Company w.e.f. November 30, 2026.",
+    "doc_id": "106874009",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106874188",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106874195",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — change in Corporate Office Address of Registrar and Share Transfer Agent of Meesho Limited ( the Company )",
+    "doc_id": "106875664",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "General Updates — Meesho Limited has informed the Exchange under Regulation 30 of the SEBI (LODR) - Reconstitution of the Committees of the Board",
+    "doc_id": "106880720",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Change in Management — appointment of Senior Management Personnel of the Company.",
+    "doc_id": "106883764",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Meesho runs a value-focused online marketplace in India where mostly small, unbranded sellers (and, through Meesho Mall, brands) sell low-priced goods such as apparel, home and kitchen, beauty and personal care to mass-market consumers. It earns money from the fulfilment and logistics services it charges sellers and from advertising sold to sellers, and about half its orders move through Valmo, its own asset-light logistics network. Sales were ₹14,894 crore in the four quarters to September 2026, against ₹10,657 crore in the four quarters before. The documents do not split sales by segment, but a small loss-making \"new initiatives\" bucket (grocery, local logistics, Kirana Club) is reported separately from the marketplace.",
+  "new": [
+   {
+    "name": "Kirana Club acquisition (B2B commerce for small retailers)",
+    "kind": "acquisition",
+    "what": "Meesho's board approved buying 100% of Kirana Club Pte. Ltd. and its Indian subsidiary Retail Pulse Labs in June 2026, and by 7 November 2026 had completed the first two tranches (92.74%). Kirana Club serves small neighbourhood retailers (kiranas) online at low cost, including in small towns and rural areas. This takes Meesho from selling to consumers into business-to-business supply for retailers, and management wants to extend it beyond grocery to all kinds of retailers.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Board approval on 12 June 2026; first and second tranche completed on 7 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "India's 13 million+ kiranas (press release title, F028)"
+    },
+    "numbers_note": "Total purchase consideration is ₹202.09 crore in three tranches (F027), of which ₹186.71 crore was paid for 92.74% (F059). The board also approved investing up to ₹50 crore more in Retail Pulse Labs (F045). The documents give no revenue figure for Kirana Club.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management calls the business \"really, really small\" and at early product-market fit, and keeps it inside new initiatives, whose EBITDA burn is capped at roughly ₹200 crore a year. No revenue or target is given, so against sales of ₹14,894 crore it is judged to stay small over three years.",
+    "earnings_effect": "It is an investment-phase business reported inside new initiatives; management says its contribution to the P&L will come only over the long term.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The business is really, really small. I think I would say like early product-market fit."
+     },
+     {
+      "doc": "F059",
+      "quote": "Consequent to the acquisition, Kirana Club has become a subsidiary of the Company, and RPLPL has become a step-down subsidiary of the Company."
+     },
+     {
+      "doc": "T1",
+      "quote": "We want to basically make it work for all kinds of B2B use cases in the long run."
+     }
+    ],
+    "watch": "The business is tiny and unproven at scale, and the documents give no revenue, margin or timeline for it."
+   },
+   {
+    "name": "Grocery and low-cost local logistics network",
+    "kind": "business_line",
+    "what": "Meesho is building a separate local supply chain for perishables, staples, food and very low-priced items (below ₹20–30) that cannot be shipped nationally through Valmo. The work sits in new initiatives and in the subsidiary Meesho Grocery Private Limited, which received a further rights-issue investment in August 2026. If it works, it opens the grocery category, which Meesho largely does not serve today.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Described as a new initiative on the Q1 FY27 call (July 2026); no start date stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Annual budget cap of roughly ₹200 crore of EBITDA burn across all new initiatives",
+     "market": null
+    },
+    "numbers_note": "F038 gives a net loss of ₹6,899.30 lakh (about ₹69 crore) for Meesho Grocery Private Limited; the period is not visible in the extract. An analyst on the Q1 FY27 call put new-initiative operating losses at about ₹39 crore for that quarter.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says the effort is still pre-product-market fit and in the experimentation stage, and gives no revenue, target or market size. The only figure is the ₹200 crore annual cap on new-initiative losses.",
+    "earnings_effect": "It is loss-making and in the investment phase, with losses limited by the roughly ₹200 crore annual EBITDA cap on new initiatives.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I would not say that we've been able to make it work at scale. We are still in the experimentation stage, but we believe it's again quite important for the long run."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, on the second part of the question in terms of annual budget capping, roughly about INR200 crores is kind of the annual budget cap that we have around new initiatives in terms of EBITDA."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are still pre-product-market fit."
+     }
+    ],
+    "watch": "Management itself says many assumptions must come true and it may take a long time to reach product-market fit."
+   },
+   {
+    "name": "Meesho Mall (branded goods on the marketplace)",
+    "kind": "business_line",
+    "what": "Meesho Mall is the section of the marketplace where national, regional and direct-to-consumer brands sell value packs and affordable products to mass-market buyers. It is growing much faster than the platform, with brands such as P&G and Nivea scaling up on it. It brings branded categories like beauty, personal care and baby care onto a platform built on unbranded goods, and brands spend more on ads than typical sellers.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Not dated; management says categories were a focus for the last few years and Mall made much progress over the last one year",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 70,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expected to be a large part of the growth story over the next three to five years or longer; no number given",
+     "market": null
+    },
+    "numbers_note": "The 70% figure is year-on-year growth in Meesho Mall's net merchandise value (not revenue) for the December 2025 quarter. The company declines to disclose Mall's share of NMV or of ad revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management calls Mall a substantial, not insignificant, part of the business growing much faster than the platform, but discloses no share of NMV or revenue. Without a base figure it cannot be sized against sales of ₹14,894 crore.",
+    "earnings_effect": "Its contribution margin is lower than the core marketplace because it is in an investment phase expected to last the next few years, though brands generate more ad revenue as a share of NMV than typical sellers.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Meesho Mall continues to grow at much faster pace as compared to the overall platform."
+     },
+     {
+      "doc": "T3",
+      "quote": "I think last quarter, it grew by roughly about 70% year-on-year."
+     },
+     {
+      "doc": "T2",
+      "quote": "So the contribution margin would be lower than the core marketplace, primarily because right now in the investment phase our goal is to on-board a lot more brands, a lot more selection across the country, introduce it to more of our consumers."
+     }
+    ],
+    "watch": "Its size is undisclosed and it dilutes contribution margin for as long as management keeps it in investment mode."
+   },
+   {
+    "name": "Advertising revenue from sellers (new return-on-ad-spend ad product)",
+    "kind": "product",
+    "what": "Meesho sells self-serve performance ads to its sellers, and a newer version of the product, built around the return the seller earns on ad spend, is being rolled out across the seller base. About two-thirds of sellers by GMV now advertise, the number of advertised catalogues rose more than 40% year-on-year, and seller ad budgets more than doubled in a year. Ads carry very little cost, so they are the main driver management names for higher contribution margin.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ad product has existed for some time; the simplified product was pushed over the two to three quarters before July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Steady-state ad revenue of 5.5% to 6% of NMV, which management says value commerce platforms globally reach",
+     "market": null
+    },
+    "numbers_note": "The company does not disclose ad revenue or its current share of NMV. The 5.5–6% figure is a steady-state aspiration with no date attached.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "In the December 2025 quarter direct costs were 29.7% of NMV and contribution margin 2.3%, implying revenue of about 32% of NMV. Ads at the 5.5–6% of NMV steady-state aim would therefore be roughly 17–19% of revenue, though no date is given and the current ad share is undisclosed.",
+    "earnings_effect": "Ads are described as a very high gross margin business whose revenue largely flows straight into contribution margin; management intends to keep these gains in the P&L while passing logistics savings on to customers.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "state we have in general shared that like 5.5% to 6% is something that a lot of value commerce platforms globally kind of at least get to and we also believe we should get there."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think close to about two-thirds of our GMV contributing sellers do ads."
+     },
+     {
+      "doc": "T2",
+      "quote": "And we today see that the budget over the last one year for us has grown more than double actually."
+     }
+    ],
+    "watch": "Management has deliberately not raised ad pricing yet, and expects the high returns sellers enjoy today to be competed away as it does, so seller response to higher pricing is untested."
+   },
+   {
+    "name": "Non-GST sellers allowed onto the platform",
+    "kind": "customer_class",
+    "what": "A change in law now lets sellers without GST registration sell online, and Meesho says it was the first to launch a product for them. This, plus a simpler onboarding flow, lifted annual transacting sellers 81% year-on-year to 846,000 by December 2025. It matters because a larger seller base widens selection and, management argues, raises long-run ad monetisation.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Law changed a few years ago; seller growth accelerated over the quarters before January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 81,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "About 60–70 million sellers in India, against fewer than a million annual transacting sellers on Meesho"
+    },
+    "numbers_note": "The 81% figure is growth in all annual transacting sellers, not only non-GST sellers. No sales figure is given for non-GST sellers.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give the seller count and its growth but no NMV or revenue attributable to non-GST sellers. An analyst noted NMV per seller fell about 25% year-on-year, which suggests the new sellers are small.",
+    "earnings_effect": "Not stated directly; management says more sellers increases competition for visibility and so the long-term willingness to spend on ads.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "And as that law changed, we were the first and only ones to kind of launch a product, which supports even getting non-GST sellers to be able to sell online."
+     },
+     {
+      "doc": "T3",
+      "quote": "And a lot of it comes on the back of the introduction that we made for non-GST sellers to be also able to sell on the platform."
+     }
+    ],
+    "watch": "Many new sellers are very small, and it is unproven that they will grow enough to lift NMV per seller or ad spend."
+   },
+   {
+    "name": "Valmo in-house logistics network and its new transport subsidiary",
+    "kind": "capacity",
+    "what": "Valmo is Meesho's own asset-light logistics network that aggregates small first-mile, mid-mile and last-mile operators, and it carried about 50% of orders in the June 2026 quarter. In January 2026 Meesho incorporated Valmo Transportation Private Limited, which now houses mid-mile and last-mile operations under a Goods and Transport Agency classification. Management plans sort-centre automation and expects cost per delivered order to keep falling, with savings passed on to customers.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Valmo predates listing; Valmo Transportation Private Limited was incorporated on 28 January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No target for Valmo's share of orders; logistics margin to be held at about 2% to 2.5% of NMV",
+     "market": null
+    },
+    "numbers_note": "The roughly 50% is Valmo's share of order volume, not of sales. An analyst on the January 2026 call cited an earlier share of 62% to 65%; management confirmed it had since declined.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Valmo is a captive network that lowers Meesho's own delivery cost; management says there is no plan to open it to third parties, so it has no separate external revenue to size.",
+    "earnings_effect": "Rushed capacity build-up after a logistics partner shut down cost about 145 basis points of contribution margin in the September and December 2025 quarters; contribution margin recovered from 2.3% to a 4% exit rate in the March 2026 quarter, and further logistics savings are to be passed on in pricing rather than kept as margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In terms of quantification, I think again last quarter was about 50%, similar to kind of the previous quarter before that."
+     },
+     {
+      "doc": "T1",
+      "quote": "So Valmo Transportation Private Limited or VTPL is the entity under which the middle-mile and last-mile operations are now housed under."
+     },
+     {
+      "doc": "T3",
+      "quote": "There is no plan of opening this up to other third parties."
+     }
+    ],
+    "watch": "A proxy advisory firm has raised the GST treatment of the Goods and Transport Agency structure with SEBI; management says no authority has questioned it and sees no risk exposure."
+   },
+   {
+    "name": "Vaani voice shopping assistant and other generative-AI products",
+    "kind": "technology",
+    "what": "In March 2026 Meesho launched Vaani, a generative-AI conversational voice shopping assistant, and in June 2026 announced PRISM for intent-driven product discovery. Management says Vaani converts more rural, first-time users and has brought down customer acquisition cost. AI is also used for seller onboarding, catalogue attributes, counterfeit checks and software development.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Vaani press release dated 24 March 2026; PRISM press release dated 4 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "About 30% of Indian smartphone users transact online, against more than 80% in other emerging markets"
+    },
+    "numbers_note": "These are features of the existing marketplace, not separate revenue lines; no usage or revenue figures are given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents describe the effect only qualitatively (lower acquisition cost, more rural conversions) and give no revenue or user numbers for these products.",
+    "earnings_effect": "Management says Vaani lowered customer acquisition cost, and that AI roughly doubles the number of problems its engineers can solve; no figure is put on either.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So, we saw that with Vaani, we were able to convert more rural customers on our platform, and because of that our CAC went down."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, products like these are now possible because I think with GenAI we can now sort of create experiences which were never possible earlier, which sort of bridges the gap further with offline shopping"
+     }
+    ],
+    "watch": "The benefit is unquantified, and analysts noted other e-commerce companies are making similar AI claims."
+   },
+   {
+    "name": "Payments, buy-now-pay-later and a new finance subsidiary",
+    "kind": "business_line",
+    "what": "Meesho is putting capital into Meesho Payments Private Limited: the board approved up to ₹100 crore in May 2026 and up to ₹400 crore more in October 2026, with rights-issue subscriptions made in May and November. It is also piloting buy-now-pay-later, and incorporated Meesho Finance Private Limited on 25 November 2026. The documents do not say what the finance subsidiary will do or what revenue these activities earn.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "BNPL described as early in May 2026; Meesho Finance Private Limited incorporated on 25 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 500,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹500 crore is the sum of two board-approved ceilings for equity investment in Meesho Payments (up to ₹100 crore in F021 and up to ₹400 crore in F057); it is an investment limit, not capital expenditure actually spent.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give approved investment ceilings but no revenue, target or description of the business plan for payments or finance.",
+    "earnings_effect": "Not stated for payments or finance as a business; separately, management says the shift from cash-on-delivery to prepaid orders lowers both revenue and cost per order and is neutral for contribution margin.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "I think, Gaurav, BNPL is still fairly early in its life cycle."
+     },
+     {
+      "doc": "F057",
+      "quote": "Further investment of up to INR 4,00,00,00,000 (Indian Rupees Four Hundred Crores) in Meesho Payments Private"
+     }
+    ],
+    "watch": "Up to ₹500 crore of approved investment has no stated revenue plan in these documents, and the purpose of the new finance subsidiary is not explained."
+   },
+   {
+    "name": "Content commerce",
+    "kind": "product",
+    "what": "Content commerce is shopping driven by creator content on the Meesho app. A company press release in October 2026 says its net merchandise value grew 152% year-on-year, and management credits it, with Mall, for raising first-year order frequency. The documents give no absolute size.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Described as being introduced on the May 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 152,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 152% is year-on-year growth in content commerce NMV from a press release title; the period and base are not given in the extract.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only a growth rate is stated, with no base NMV or revenue, so it cannot be sized against total sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F044",
+      "quote": "Meesho Content Commerce NMV Grows 152% YoY"
+     },
+     {
+      "doc": "T2",
+      "quote": "And again with propositions around Mall, content commerce, etcetera, also getting introduced and leading to more transactions, that also leads to higher frequency in the first year itself."
+     }
+    ],
+    "watch": "Fast growth off an undisclosed, possibly very small, base says little about its eventual weight."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-12",
+    "kind": "acquisition",
+    "with": "Kirana Club Pte. Ltd. (Singapore) and its subsidiary Retail Pulse Labs Private Limited",
+    "what": "Acquisition of 100% of Kirana Club and 0.41% of Retail Pulse Labs from selling shareholders in three tranches; the first two tranches (92.74%) were completed on 7 November 2026 for ₹186.71 crore.",
+    "opens": "Business-to-business commerce for kirana stores and other small retailers, and with it a route into grocery.",
+    "value_cr": 202.09,
+    "doc": "F027",
+    "quote": "for an aggregate consideration amounting to Rs. 2,02,08,52,202.40 (Rupees Two Hundred Two Crores Eight Lakhs Fifty-Two Thousand Two Hundred Two and Forty Paise Only), in three tranches."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Non-GST-registered sellers are now allowed to sell online, opening a far larger pool of small businesses to the platform.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "And as that law changed, we were the first and only ones to kind of launch a product, which supports even getting non-GST sellers to be able to sell online."
+   },
+   {
+    "condition": "Online shopping penetration in India is low, leaving a long runway to add first-time shoppers.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "If you look at overall, we've also mentioned in the letter, India has quite low in terms of number of people who are transacting online as a percentage of smartphone users."
+   },
+   {
+    "condition": "Fuel prices and minimum wages rose in the June 2026 quarter, raising delivery costs across Valmo and third-party logistics partners; Meesho passed some of it into pricing and still cut cost per delivered order by about a rupee.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So yes, I think like you rightly mentioned during the course of Q1, we did see fuel price hike coming through on both Valmo network as well as some of the other 3PLs."
+   },
+   {
+    "condition": "Competition from large horizontal e-commerce platforms in low-priced goods remains intense, though management sees no change in intensity.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But I would say like there is no change as such in the competitive environment. It has stayed high and we will always expect it to stay high."
+   },
+   {
+    "condition": "The Karnataka gig-worker law would impose a welfare fee; a court has stayed action, and Meesho is providing for the cost, which it calls immaterial.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "I think the Karnataka Gig Worker law is something that we are kind of currently seeking clarifications on and we have kind of also asked those in conjunction with many other players who are in the consumer internet space."
+   }
+  ],
+  "summary": "Most of what is new at Meesho extends its marketplace: seller advertising, Meesho Mall for brands, non-GST sellers, content commerce and AI tools such as the Vaani voice assistant. The genuinely new businesses are the Kirana Club acquisition (about ₹202 crore) and a grocery and local-logistics effort, plus payments and finance subsidiaries with up to ₹500 crore of approved investment. The new businesses are tiny today: management calls Kirana Club \"really, really small\", grocery is pre-product-market fit, and new-initiative losses are capped at roughly ₹200 crore a year against sales of ₹14,894 crore. Advertising matters most for earnings: management aims for 5.5% to 6% of NMV at steady state, which would be roughly a sixth to a fifth of revenue on the December 2025 quarter's cost structure, and it carries little cost. Meesho Mall is growing much faster than the platform but its size is undisclosed and its contribution margin is lower while it is in investment mode. Contribution margin recovered from 2.3% in the December 2025 quarter to a 4% exit rate in March 2026 after a logistics disruption, but the latest quarter's operating margin is still about -6% and management gives no break-even date. Still unproven are ad pricing power, whether grocery and Kirana Club reach scale, and what the payments and finance investments will earn.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,129 @@
+L&T Technology Services Limited
+A.M. Naik Tower,6th Floor, L&T Campus,
+Gate No.3, Jogeshwari-Vikhroli Link Road,
+Powai, Mumbai-400072.
+www.ltts.com
+
+December 2, 2026
+National Stock Exchange of India Limited
+Exchange Plaza, C-1, Block G,
+Bandra-Kurla Complex
+Bandra (East), Mumbai — 400 051
+
+BSE Limited
+Phiroze Jeejeebhoy Towers,
+Dalal Street,
+Mumbai – 400 001
+
+NSE Symbol: LTTS
+
+BSE Scrip Code: 540115
+
+Subject: Press Release
+Dear Sir/Madam,
+Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015, we are sending herewith a copy of the Press Release titled “L&T Technology
+Services Unveils Multi-Organ Digital Twin Platform Powered by NVIDIA” which is selfexplanatory.
+This is for your information and records.
+Thanking You,
+Yours sincerely,
+For L&T Technology Services Limited
+Digitally signed by PRASAD
+
+PRASAD VISHNU VISHNU SHANBHAG
+Date: 2026.12.02 15:40:39
+SHANBHAG
++05'30'
+
+Prasad Shanbhag
+Company Secretary & Compliance Officer
+(M. No. A 30254)
+Encl: As above
+
+Registered Office: L&T House, N. M. Marg, Ballard Estate, Mumbai - 400 001. INDIA
+Tel: +91 22 6892 5257 Fax: +91 2267525858
+L&T Technology Services is a subsidiary of Larsen & Toubro Limited
+
+CIN: L72900MH2012PLC232169
+
+
+L&T Technology Services Unveils Multi-Organ Digital Twin Platform
+Powered by NVIDIA
+Highlights:
+• Patient-specific digital twins can now support vital organs including brain, liver and heart
+• A major MedTech milestone integrating CT, MRI and physiological data for advanced clinical
+planning
+Chicago (Illinois, USA), December 2, 2026: L&T Technology Services Limited (BSE: 540115,
+NSE: LTTS), a global leader in Engineering Intelligence Solutions and ER&D Consulting Services,
+today unveiled an advanced multi-organ, multimodal digital twin platform that builds on its NVIDIApowered Lung Digital Twin.
+LTTS unveiled the platform at the Radiological Society of North America (RSNA) 2026,
+demonstrating its ability to create patient-specific digital twins of critical organs, including the lung,
+brain, liver and heart. The development marks a significant evolution of LTTS’ original CT-based Lung
+Digital Twin, bringing together multiple medical-imaging modalities and physiological data. It takes the
+technology from a single-organ model to a multimodal platform spanning four critical organs, enabling
+advanced visualization and supporting clinical diagnosis.
+The Multi-Organ Digital Twin consists of Structural, Diagnostic and Behavioural Twins to transform
+medical images into interactive, simulation-ready 3D models of vital organs. Clinicians can compare
+scans, assess structural and functional changes over time, and explore “what-if” scenarios to better
+understand how an organ may respond under different conditions. By supporting the lung, brain, liver
+and heart through a reusable digital twin framework, the platform can bring patient-specific
+visualization to a wider range of clinical needs and support more informed assessments with greater
+context.
+The Digital Twin brings together LTTS’ expertise in medical imaging, AI-driven diagnostics and
+connected healthcare systems along with NVIDIA technologies such as NVIDIA Omniverse and
+OpenUSD for interactive 3D visualization, NVIDIA MONAI for medical-image segmentation, and
+NVIDIA TensorRT for optimized AI performance. LTTS further enhances the platform with latest tools
+– Omniverse™ Physics and NVIDIA Isaac™ for simulation and synthetic data generation.
+“Patient-specific digital twins can help clinicians understand both an organ’s anatomy and how it may
+respond under different conditions,” said David Niewolny, Global Head of Business Development
+for Healthcare/MedTech at NVIDIA. "By combining medical imaging and physiological data using
+NVIDIA accelerated computing, AI and simulation technologies, LTTS is helping strengthen clinical
+interpretation and workflows. This marks an important step towards more informed and personalized
+patient care.”
+“Every advancement in how clinicians assess a patient’s condition can contribute to more timely and
+effective care. The response to our Lung Digital Twin reinforced the growing relevance of patientspecific models in clinical practice and across the medical device ecosystem. Our multi-organ,
+multimodal platform takes that vision forward by enabling a deeper understanding of critical organs
+and the changes within them,” said Alind Saxena, Executive Director & President – Strategic
+Initiatives & Growth Markets . “By combining LTTS’ Engineering Intelligence and MedTech expertise
+
+REGISTERED OFFICE: L&T House, N.M. Marg, Ballard Estate, Mumbai - 400 001
+www.LTTS.com
+
+info@LTTS.com
+
+IN: L72900MH2012PLC232169
+Copyright © L&T Technology Services
+
+
+with NVIDIA technologies, we aim to turn complex medical data into actionable insights that support
+clinical decision-making and better patient outcomes.”
+About L&T Technology Services Ltd
+L&T Technology Services (LTTS) is a global leader in Engineering Intelligence Solutions & ER&D Consulting
+Services. A listed subsidiary of Larsen & Toubro (L&T), we offer design, development, testing, and sustenance
+services across products and processes. Purposeful. Agile. Innovation. is how we drive growth across the
+Mobility, Sustainability and Tech segments.
+Our customer base includes 69 Fortune 500 companies and 57 top ER&D companies across industrial
+products, medical devices, transportation, telecom & hi-tech, and process industries. Headquartered in India,
+we have 24,035 employees across 21 global design centers, 31 global sales offices, and 111 innovation labs,
+as of September 30, 2026.
+For additional information about L&T Technology Services log on to https://www.ltts.com/.
+Media Contact:
+USA
+Aniruddha Basu
+L&T Technology Services Limited
+E: Aniruddha.Basu@LTTS.com
+
+INDIA
+Sayanti Chakraborty
+L&T Technology Services Limited
+E: Sayanti.Chakraborty@LTTS.com
+
+REGISTERED OFFICE: L&T House, N.M. Marg, Ballard Estate, Mumbai - 400 001
+www.LTTS.com
+
+info@LTTS.com
+
+IN: L72900MH2012PLC232169
+Copyright © L&T Technology Services
+
+

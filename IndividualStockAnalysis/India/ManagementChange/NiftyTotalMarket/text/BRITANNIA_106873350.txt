@@ -1,0 +1,31 @@
+--- CIM_761_WebXMLFile_20261128_104505598_2.xml (the exchange's structured disclosure) ---
+NSESymbol: BRITANNIA ; Name Of The Company: BRITANNIA INDUSTRIES LIMITED ; Scrip Code: 500825 ; MSEISymbol: NOTLISTED ; ISIN: INE216A01030 ; Whether Disclosure Filed For Listed Entity: true ; Relationship With The Listed Entity: Listed Entity (self) ; Whether Event Or Information Is An Outcome Of Board Meeting: false ; Date Of Occurrence Of Event Or Information: 2026-12-09 ; Time Of Occurrence Of Event Or Information: 17:30:00 ; Number Of Persons Or Entities For Whom Change Is Being Reported: 1 ; Date Of Report: 2026-11-27 ; Type Of Change: Cessation ; Category Of Cessation: Resignation ; Category For Change: Senior Management Personnel ; Designation Of Designated Person: Chief Marketing Officer ; Salutation Of Designated Person: Mr. ; Name Of Designated Person: Puneet Das ; Effective Date Of Reason Of Change: 2026-12-09 ; Salutation: Mr. ; Name Of The Person: Puneet Das ; Designation Of Person: Chief Marketing Officer ; Date On Which The Resignation Letter Was Received: 2026-11-26 ; Effective Date Of Resignation: 2026-12-09 ; Reason Of Resignation In Brief: Mr. Puneet Das, Chief Marketing Officer, has decided to pursue an opportunity outside Britannia and has resigned from the services of the Company.
+
+--- CIMG_500825_28112026104440_1.pdf ---
+Annexure I
+
+26th November 2026
+To,
+
+Mr. Rakshit Hargave
+CEO & Managing Director
+Britannia Industries Limited
+
+Subject: Resignation from the position of Chief Marketing Officer- Britannia
+Industries Limited.
+
+After due consideration, I have decided to move on from my role at Britannia to pursue
+opportunities outside the organisation. Please treat this letter as my formal resignation
+from the position of Chief Marketing Officer.
+I would like to request that I be relieved on 9th December 2026 and would appreciate
+your consideration of the same.
+
+Wishing Team Britannia, the very best.
+
+Warm regards,
+
+Puneet Das
+
+•
+
+

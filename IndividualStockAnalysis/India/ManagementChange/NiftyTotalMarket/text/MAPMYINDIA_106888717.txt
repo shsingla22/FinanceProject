@@ -1,0 +1,191 @@
+MAPP LS®
+16th December, 2026
+The Listing Department
+BSE Limited
+Phiroze Jeejeebhoy Towers
+Dalal Street
+Mumbai 400 001
+BSE SCRIP Code: 543425
+
+The Listing Department
+National Stock Exchange of India Limited
+Exchange Plaza
+Bandra Kurla Complex, Bandra (East)
+Mumbai 400 051
+NSE Symbol: MAPMYINDIA
+
+Subject: Submission of Press Release.
+Ref.: Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015
+Dear Madam / Sir,
+Please find attached the press release issued by C.E. Info Systems Limited
+announcing that Mappls launches Mappls World, a pioneering, breakthrough 3D
+World AI app, model and technology platform for consumers as well as developers,
+automotive OEMs, enterprises, government and defence organisations worldwide.
+Kindly acknowledge the receipt of the same.
+Thanking you.
+Yours faithfully,
+For C.E. Info Systems Limited
+signed by
+SAURABH Digitally
+SAURABH
+SOMANI
+SURENDR SURENDRA
+Date: 2026.12.16
+A SOMANI 16:07:11 +05'30'
+
+Saurabh Surendra Somani
+Company Secretary & Compliance Officer
+Encl:
+Press Release
+
+C.E. INFO SYSTEMS LIMITED
+(Previously known as C.E. Info Systems Pvt Ltd)
+
+237, Okhla Industrial Estate, Phase-Ill, New Delhi-110020, Mappls Pin: mappls.com/mmi000, e-Mail: contact@mapmyindia.com / contact@mappls.com
+Website:www.mapmyindia.com / www.mappls.com, Phone: +91-011-4600 9900, CIN: L74899DL1995PLC065551, A CMMl-3 & ISO Certified Company
+
+
+MAPPLS
+Mappls launches Mappls World, a pioneering, breakthrough 3D
+World AI app, model and technology platform for consumers as well
+as developers, automotive OEMs, enterprises, government and
+defence organisations worldwide
+• Christ the Redeemer
+
+-
+
+---I
+
+'
+
+--
+
+I!"'
+
+As seen on Mappls World, left to right: Navigation in the 3D World in Mumbai towards Marine Drive, Christ the Redeemer
+above Rio de Janeiro; Shibuya, Tokyo, at night; and Bora Bora, French Polynesia
+
+16 December 2026, Worldwide: Mappls, the global brand of CE Info Systems Ltd, a leading deep-tech
+multinational company, today launched the revolutionary Mappls World. Mappls World
+(https://about.mappls.world) is a pioneering and breakthrough 3D World AI app, model and
+technology platform, offering:
+•
+•
+
+•
+
+•
+
+•
+
+A realistic and rich AI-native 3D World of the whole Earth including detailed coverage in a growing
+list of cities, visualisable & navigable in high definition, at any time of day or night and in any
+weather, such as snow, clear skies, auroras & rain etc, included based on live local time & weather.
+3D high-definition real-time visual and voice navigation that feels like a highly realistic video game
+for immersive driving, flying and walking, with realistic multi-lane roads, flyovers and tunnels, and
+full 3D buildings and realistic trees and vegetation, with flowing water and moving vehicles and
+people, making this truly the most immersive, real-view navigation experience.
+Professional, hobbyists, creators, gamers, travel influencers, vibe coders, non-coders and
+advanced developers can easily build visually stunning and powerful, premium and valuable
+personal and professional apps, games, solutions, videos and use cases using the Mappls World
+Platform’s APIs and SDKs (https://developers.mappls.world) and advanced geospatial and location
+intelligence capabilities, and even direct AI agents to build incredible applications using just
+prompts, or custom hand-code extremely fine-tuned advanced games, simulations and software
+Mappls World is a unique, first-of-its-kind, breakthrough technology that benefits all people
+around the world – consumers, developers, digital and physical AI companies, gaming studios,
+enterprises including new-age consumer tech, enterprise SaaS and IT services companies,
+businesses across all traditional industries, automotive OEMs, government and defence.
+Mappls has filed patent applications in India for key technological innovations underpinning
+Mappls World, further strengthening its intellectual property portfolio.
+
+
+MAPPLS
+Mappls World is being launched starting today as a limited by-invite beta. Anyone can sign in at
+https://mappls.world to ask for an invitation, and users will be notified when access becomes available
+to them. The beta begins on the web. The apps for iPhone, iPad, Android, Android TV, Apple TV and
+Mac are in beta testing.
+Mappls World is an app and a platform, powered by the Mappls World Model - a foundational large
+world model grounded in accurate and rich reality, a digital twin of the physical world - with infinite
+consumer, enterprise, government and automotive OEM use cases. It is a breakthrough for individual,
+developers and organisations everywhere, built on more than thirty years of advanced and pioneering
+map data products and cutting-edge AI-infused technology platforms, capabilities and innovations
+from CE Info Systems Ltd, a global multinational leading Indian deep-tech company, which is publicly
+listed and popularly known globally as Mappls and in India as MapmyIndia. This occasion marks the
+entrance of a collaborative Indian company at the frontier of 3D World AI, ready and able to support
+the sovereign needs of India as well as other countries in the developed and developing world.
+The 3D World: Mappls World draws the whole Earth as one continuous, realistic scene: start in space,
+with the cities glowing on the night side of the planet and come down to a single street. Cities such as
+London, New York, San Francisco, Mumbai, Paris, Tokyo, Rio de Janeiro and many more are in detailed
+3D; everywhere else is real terrain and satellite imagery. The hour and the weather are the viewer's
+choice, from dawn to night and from a clear sky to rain, storm, snow or fog.
+The Earth from space, as seen on Mappls World: city lights on the night side, with the aurora in the north
+
+
+MAPPLS
+Navigation inside it: Search, directions and turn-by-turn guidance run in the same view. The route lies
+on the road itself, and the next turn stands in a banner: closer to a driving video game than to a line on
+a map. Directions cover cars, motorcycles, cycles, trucks and walking, with public transport where the
+map holds a timetable with support for 31 languages, most of them which are initial translations.
+A drive in the 3D World of Mappls World on the riverside road by the Eiffel Tower
+
+The technology platform: What a large language model is to text, the Mappls World Model is to the
+real physical world: a foundational model built on a large, organised body of real-world geospatial and
+associated data, with algorithms that reason over it - a place found, a route chosen, a world drawn.
+For developers: The Mappls World Platform offers everything the app is built on as one service with
+one key: maps, search, routing, navigation, public transport and the 3D World, with SDKs for
+JavaScript, Kotlin and Swift. The kits draw the 3D World inside a developer's own app and can show a
+drive through it. The documentation is public at https://developers.mappls.world. During the beta,
+approved developers can create projects and obtain API keys.
+How to ask for an invitation: Open https://mappls.world, sign in or create an account, and press "Ask
+for Invite". A short form asks you for your details, and you get access to Mappls World after internal
+review and approval.
+For more information, contact: contact@mappls.world.
+
+
+MAPPLS
+Mount Everest, as seen on Mappls World, at any time of day or night, in any weather conditions from clear skies to snow
+0,
+
+._
+@
+
+Q search places, pins, c
+Be Fuel
+
+A
+
+,} EV
+
+❖•
+
+(!) Parking
+
+Signin
+Home,workandsavedplacesonallyour ...
+
+A
+
+About the Company (CE Info Systems Ltd): C.E. Info Systems Ltd is a leading deep-tech AI-native
+multinational company founded in 1995 and headquartered and publicly listed in India (NSE:
+MAPMYINDIA; BSE: 543425), popularly known globally as Mappls and in India as MapmyIndia,
+providing advanced and market-leading digital map data, geospatial technologies and location-based
+IoT to enterprises, automotive OEMs, government, developers and consumers. The company’s latest
+release is the revolutionary Mappls World (https://about.mappls.world), a first-of-its-kind, unique,
+breakthrough 3D World AI app, model and technology platform for people, developers and
+organisations worldwide.
+For company information, contact:
+Media Contact:
+pr@mapmyindia.com
+
+Investor Relations:
+investor.relations@mapmyindia.com
+
+Note: Except for the historical information and discussion contained herein, statements included in this release may constitute
+forward-looking statements. These statements involve a number of risks and uncertainties that could cause actual results to
+differ materially from those projected by these forward-looking statements. These risks and uncertainties include, but are not
+limited to, such factors as competition, growth, pricing environment, recruitment and retention, technology, wage inflation,
+laws and regulatory policies, among others. C.E. Info Systems Ltd. undertakes no obligation to update forward looking
+statements to reflect events or circumstances after the date of this release.
+
+

@@ -1,0 +1,1184 @@
+{
+ "symbol": "PNB",
+ "stamp": "252adacef57e8b0606a0bf57b80c9ed9",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:40:58",
+ "usage": {
+  "input": 152853,
+  "output": 12315,
+  "seconds": 111
+ },
+ "cost_usd": 1.7154239999999998,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 134543.0,
+   "sales_prev_ttm_cr": 129503.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 35267.0,
+   "sales_growth_latest_quarter": 0.08470457970657885,
+   "opm_pct": 11.0,
+   "industry": "Public Sector Bank",
+   "broad_industry": "Banks",
+   "market_value_rank": 75
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106826336",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106709748",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106619103",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106508206",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-16",
+    "title": "Investor presentation",
+    "doc_id": "106820239",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-19",
+    "title": "Investor presentation",
+    "doc_id": "106749506",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "General Updates — Newspaper Publication- Notice to Shareholders regarding Transfer of Equity Shares of Punjab National Bank to Investor Education & Protection Fund (IEPF)",
+    "doc_id": "106447515",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Appointment — Appointment of Mr Amit Kumar Srivastava as Executive Director of the company w.e.f. November 24, 2025.",
+    "doc_id": "106453401",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106453404",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106454301",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106455187",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "General Updates — Interest Rate Updates",
+    "doc_id": "106457681",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106458507",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106462482",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "General Updates — Change in Interest Rates",
+    "doc_id": "106462645",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "General Updates — disclosure under Regulation 30 of SEBI (LODR)",
+    "doc_id": "106463338",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106479140",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106484348",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "General Updates — details of Compliance Officer and RTA",
+    "doc_id": "106485268",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106485271",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — Provisional Business Figures as on 31.12.2025",
+    "doc_id": "106486221",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106489377",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — disclosure under Regulation 30 of SEBI LODR Regulations, 2015",
+    "doc_id": "106492623",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Outcome of Board Meeting — Board meeting held on January 19, 2026.",
+    "doc_id": "106500734",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Press Release — a press release dated January 19, 2026, titled \"Press Release on the Unaudited Financial Results of the Bank\".",
+    "doc_id": "106500751",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Outcome of Board Meeting — Punjab National Bank has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106501234",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106506726",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106514825",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "General Updates — General Updates - Change in Interest Rate",
+    "doc_id": "106514841",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106516522",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — General Updates - Notice of Strike",
+    "doc_id": "106528474",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106546590",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — Change in Interest Rate",
+    "doc_id": "106547009",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106548800",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106550342",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106555047",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — Change in Interest Rates",
+    "doc_id": "106574828",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106576557",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — details of Compliance Officer and RTA",
+    "doc_id": "106577346",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106577682",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — Provisional Business Figures for the period ended 31.03.2026",
+    "doc_id": "106578659",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "General Updates — Disclosure under Regulation 31(4) and 31 (5) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011",
+    "doc_id": "106579674",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "General Updates — Disclosure under Regulation 31(4) and 31 (5) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011",
+    "doc_id": "106579677",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "General Updates — Disclosure under Regulation 31(4) and 31 (5) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011",
+    "doc_id": "106579678",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106579778",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106590692",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106596982",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — Change in Interest Rate",
+    "doc_id": "106606200",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Punjab National Bank has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106609359",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated May 05, 2026, titled \"Financial Results for the Quarter and Year Ended 31st March 2026\".",
+    "doc_id": "106609399",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — Annual Report for FY 2025-26",
+    "doc_id": "106644235",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — Business Responsibility and Sustainability Report for FY 2025-26",
+    "doc_id": "106644238",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Newspaper Publication",
+    "doc_id": "106646856",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "General Updates — review of interest rates",
+    "doc_id": "106649546",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — Newspaper Publication - Special Window for Transfer and Dematerialization of Physical Securities",
+    "doc_id": "106672444",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Change in Interest Rates",
+    "doc_id": "106682325",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Cessation — Cessation of Mr Bibhu Prasad Mahapatra as Executive Director of the company w.e.f. July 01, 2026.",
+    "doc_id": "106682912",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — Provisional Figures as on 30.06.2026",
+    "doc_id": "106684633",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106686704",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106691122",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106700260",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Punjab National Bank has informed the Exchange about Certificate of Compliance with Cybersecurity and Cyber Resilience Framework for SEBI Regulated Entities",
+    "doc_id": "106702079",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Outcome of Board Meeting — Punjab National Bank has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106702441",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Press Release — a press release dated July 18, 2026, titled \"Press Release on the Financial Results for the quarter ended 30.06.2026 \".",
+    "doc_id": "106702459",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 29, 2026.",
+    "doc_id": "106716049",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Review of Interest Rate",
+    "doc_id": "106719900",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106742020",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — Newspaper Publication - Special Window for Transfer and Dematerialization of Physical Securities",
+    "doc_id": "106749386",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106752777",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Review of Interest Rates",
+    "doc_id": "106763066",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106763741",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — General Updates - Notice of Strike",
+    "doc_id": "106776837",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106778153",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106778870",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106782619",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — Election of Shareholder Director",
+    "doc_id": "106783689",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106803217",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106805431",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106805531",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106806111",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106810197",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106813140",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106814254",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106817844",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — Punjab National Bank has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106820232",
+    "opened": false
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Press Release — a press release dated October 16, 2026, titled \"Press Release\".",
+    "doc_id": "106820247",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106821110",
+    "opened": false
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'General Updates'.",
+    "doc_id": "106832229",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106835160",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106838406",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106854187",
+    "opened": false
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "General Updates — Change in Corporate Office Address of RTA for Bank's Equity Share",
+    "doc_id": "106863804",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106865205",
+    "opened": false
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106870487",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — Review of Interest Rate",
+    "doc_id": "106874498",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106875233",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "General Updates — Notice of Strike",
+    "doc_id": "106876897",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-12-05",
+    "title": "General Updates — Change in Interest Rates",
+    "doc_id": "106879461",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — update on Institutional Investors /Analyst Meetings Scheduled on 10.12.2026 and 11.12.2026",
+    "doc_id": "106882849",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Punjab National Bank is a government-owned (70.08%) commercial bank that takes deposits (₹17.77 lakh crore at September 2026) and lends (₹13.41 lakh crore), across 10,481 domestic branches. Its domestic loan book is 42.6% corporate and others, 23.6% retail, 17.1% MSME and 16.7% agriculture; management wants retail, agriculture and MSME together (57.4% now) at 58-59% by year-end. In Q2 FY27 it earned ₹34,585 crore of interest income and ₹3,601 crore of other income (fees, treasury, recoveries from written-off loans), and made a net profit of ₹5,532 crore.",
+  "new": [
+   {
+    "name": "Gold loans (mostly agricultural)",
+    "kind": "product",
+    "what": "Gold loans are an existing product that management says was 'very subdued' and is now being pushed hard. The book roughly doubled from ₹18,300 crore in September 2025 to ₹36,000 crore in September 2026, after 3,400 more branches were enabled for gold lending on top of the earlier 3,000. About 74% is agricultural gold loans, which also count towards priority-sector targets and so cut the cost of buying priority-sector certificates (₹360 crore in Q1 FY27 against ₹893 crore a year earlier).",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Scale-up visible from FY26; 3,400 extra branches added in FY27 after RBI's gold loan guidelines gave clarity (Q1 FY27 call)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 97,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Around ₹59,000-60,000 crore portfolio by the end of FY27 (Q1 FY27 call); yield to move from about 8.6% to 8.75%-8.9% through the repo-linked reset",
+     "market": null
+    },
+    "numbers_note": "The documents give the loan book (₹36,000 crore) and its yield (about 8.6%), not the interest income; no revenue figure is stated. Growth is management's '97%, 98%' year on year.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The targeted book of about ₹60,000 crore at the stated 8.6%-8.9% yield implies roughly ₹5,200-5,300 crore of yearly interest, about 4% of the ₹134,543 crore of trailing sales. Today's ₹36,000 crore at 8.6% implies about ₹3,100 crore, or roughly 2.3%.",
+    "earnings_effect": "The 8.6% yield is above the 7.78% domestic yield on advances, so it lifts margin modestly. It also removes the need to buy priority-sector certificates; management expects to need none next year and to be a seller of ₹5,000-10,000 crore.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It is growing at almost 97%, 98% Y-o-Y. So, September '25, the figure was INR 18,300 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "And now we are at INR 36,000 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "So we are expecting that around INR59,000 crores INR60,000 crores our portfolio should be there by end of this financial year."
+     }
+    ],
+    "watch": "The book stood at ₹36,000 crore at the half-year against a ₹59,000-60,000 crore year-end target, pricing is at the bottom of the industry range, and agricultural slippages rose with management watching drought-hit districts."
+   },
+   {
+    "name": "End-to-end digital lending",
+    "kind": "technology",
+    "what": "The bank now sanctions retail, agriculture and MSME loans through fully digital journeys (Digi MSME Prime up to ₹10 crore, digital gold loan, Krishi Tatkal Rin, e-PM SVANidhi and others). Cumulative digital sanctions crossed ₹1 lakh crore earlier in 2026, and Q2 FY27 alone saw ₹22,018 crore across 5.89 lakh accounts. It is a new way of originating existing loan types, not a new business, but it is driving the MSME and agriculture growth.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Digital journeys were rolled out across most lending products through FY26; cumulative sanctions crossed ₹1 lakh crore by March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3400,
+     "target": "Add another ₹1 lakh crore of digital sanctions during FY27; H1 FY27 digital sanctions were over ₹41,500 crore",
+     "market": "SIDBI's rough estimate of a ₹25-27 lakh crore credit gap in MSME, as cited by management"
+    },
+    "numbers_note": "The capex figure is the bank's whole FY27 IT and digital budget of about ₹3,400 crore, not spending on digital lending alone. The amounts are loan sanctions, not revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give sanction volumes (₹22,018 crore in Q2 FY27, target ₹1 lakh crore for FY27) but not the outstanding balance or yield of digitally originated loans. Its share of interest income cannot be sized.",
+    "earnings_effect": "Not stated directly. Management links it to faster MSME growth (the highest-yielding segment at about 9%) and to a falling cost-to-income ratio (50.45% in Q2 FY27).",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Total Amount Sanctioned – Rs. 22,018 Crore"
+     },
+     {
+      "doc": "T2",
+      "quote": "today, every second loan is being sanctioned through the digital channel."
+     },
+     {
+      "doc": "T2",
+      "quote": "In Q1 alone, our digital credit sanctions are more than INR19,000 crores."
+     }
+    ],
+    "watch": "H1 sanctions of ₹41,500 crore are behind the pace needed for ₹1 lakh crore in the year, and the credit quality of fast, digitally sanctioned MSME and agriculture loans is not yet tested through a downturn."
+   },
+   {
+    "name": "Credit cards (including PNB LUXURA metal card)",
+    "kind": "product",
+    "what": "The bank set up a credit card vertical under a General Manager and launched its first metal card, PNB LUXURA, for wealthy customers on 3 December 2025. Cards in issue rose from 6 lakh in March 2025 to 8 lakh in March 2026 and about 11 lakh by October 2026. Management names it as one of the fee streams meant to replace falling recovery and treasury income.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Vertical created in FY26; PNB LUXURA launched 3 December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Around ₹200 crore of fee-based income from next financial year (FY28)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management's expected ₹200 crore of fee income is about 0.15% of the ₹134,543 crore of trailing sales.",
+    "earnings_effect": "Adds fee income (fee-based income grew 16% year on year in Q2 FY27); card margins or losses are not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And today, we are at around 11 lakh credit cards."
+     },
+     {
+      "doc": "T1",
+      "quote": "this particular activity itself will contribute around INR 200 crores of income, fee-based income to the bank."
+     }
+    ],
+    "watch": "The ₹200 crore is an expectation for next year, and the documents say nothing about card spends, receivables or credit losses."
+   },
+   {
+    "name": "Supply chain finance vertical",
+    "kind": "business_line",
+    "what": "A new vertical, headed by a General Manager, for dealer and vendor financing on a digital platform. The platform took five to six months to build and business began around November 2025. Sanctions rose from ₹4,500 crore in January 2026 to over ₹7,600 crore by October 2026, with ₹5,000 crore outstanding.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Vertical created in FY26; activity started from about November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Sanctions of over ₹7,600 crore and ₹5,000 crore outstanding are loan amounts, not revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹5,000 crore outstanding is about 0.4% of ₹13.41 lakh crore of advances. Even several times larger it would stay below 2% of interest income, and no yield or target is given.",
+    "earnings_effect": "Not stated beyond being grouped with the new streams lifting fee-based income.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "sanction itself is more than INR 7,600 crores and outstanding is INR 5,000 crores."
+     }
+    ],
+    "watch": "No yield, fee or growth target is given, so its profit contribution cannot be measured."
+   },
+   {
+    "name": "Cash management services vertical",
+    "kind": "business_line",
+    "what": "A fee-only cash management vertical created in Q2 FY26 on a new digital platform. Management says it has 'picked up very well' in FY27 and names it with credit cards and supply chain finance as a driver of the 16% growth in fee income. No separate figures are given.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Vertical created in Q2 FY26; activity from about November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, client or volume figure for it. Total fee-based income was ₹1,954 crore in Q2 FY27, of which this is an undisclosed part.",
+    "earnings_effect": "Pure fee income with no lending, so it should add to return on assets; the amount is not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Second vertical, which we have created is the cash management services, which is totally it is a fee-based income only."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our fee-based income grew by 16% on Y-o-Y basis, reflecting continued progress in diversifying revenue sources."
+     }
+    ],
+    "watch": "There is no disclosed number at all, so the claim of good traction cannot be checked."
+   },
+   {
+    "name": "Wealth management services",
+    "kind": "business_line",
+    "what": "Management says a wealth management vertical will be in place from January 2027, as one of two new activities started this year (the other is a revamped digital trade finance module). Nothing has been sold yet.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced on the Q2 FY27 call (October 2026); vertical expected from January 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, assets or target is stated.",
+    "earnings_effect": "Intended to add non-interest income as recoveries and treasury gains fall; not quantified.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "One is the wealth management services, I think from January onwards that vertical will be in place."
+     }
+    ],
+    "watch": "It has not started and the documents give no plan, team or target for it."
+   },
+   {
+    "name": "Acquisition (M&A) financing with Deutsche Bank",
+    "kind": "partnership",
+    "what": "The bank is moving into financing company acquisitions. In October 2026 management said an MoU with a foreign bank was imminent and that one or two transactions should happen in the quarter; on 25 November 2026 the bank signed an MoU with Deutsche Bank AG covering underwriting, arrangement, participation, syndication and referral. A similar arrangement is planned at the GIFT City branch.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "MoU signed 25 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expected one or two transactions in the October-December 2026 quarter and declined to give a size",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No deal value, pipeline or target is stated; asked for a ballpark number, management asked for more time.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F088",
+      "quote": "the Bank has entered into a Memorandum of Understanding (MoU) on 25.11.2026 with Deutsche Bank AG to establish a framework for cooperation in facilitating acquisition financing for clients in India."
+     },
+     {
+      "doc": "T1",
+      "quote": "M&A, we are very shortly we are going to have an MoU with one foreign bank, and I am expecting that one or two transactions should happen in this quarter."
+     }
+    ],
+    "watch": "The MoU is only a framework; no transaction has been reported and the bank must build deal skills and turnaround speed it has not needed before."
+   },
+   {
+    "name": "Overseas and GIFT City lending",
+    "kind": "geography",
+    "what": "Overseas advances grew 62.7% year on year to ₹84,110 crore at September 2026 (about 6.3% of global advances), far faster than the domestic book's 12.5%. The GIFT City branch has started new kinds of lending such as funding aircraft engine maintenance. Management says the foreign-bank arrangement will extend there, with traction expected from Q4 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Overseas book growth accelerated through FY26-FY27; new GIFT City activities described on the Q2 FY27 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 62.7,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹84,110 crore is overseas advances (P1), not revenue; the documents do not split out GIFT City or give overseas interest income.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Overseas advances are 6.3% of the loan book, but no yield or income is given. Global NIM (2.58%) is below domestic NIM (2.74%), which implies lower overseas margins, so the share of sales cannot be sized reliably.",
+    "earnings_effect": "Global NIM of 2.58% is below domestic NIM of 2.74%, which suggests the overseas book earns thinner margins than the domestic one; management does not comment on its profitability.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Even for the aircraft engines, their maintenance, that funding also we have started there."
+     },
+     {
+      "doc": "T1",
+      "quote": "you will see some good traction happening from the Q4 onwards."
+     }
+    ],
+    "watch": "The fast overseas growth comes at thinner margins, and the GIFT City plans are described only in general terms."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-25",
+    "kind": "mou",
+    "with": "Deutsche Bank AG",
+    "what": "Framework to cooperate on acquisition financing for clients in India through underwriting, arrangement, participation, syndication, referral and facilitation.",
+    "opens": "Acquisition (M&A) financing, a type of lending the bank has not done before.",
+    "value_cr": null,
+    "doc": "F088",
+    "quote": "the two banks will explore opportunities to collaborate in acquisition financing transactions through various modes, including underwriting, arrangement, participation, syndication, referral and facilitation, based on the specific requirements of clients."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Microsoft",
+    "what": "Large-scale artificial intelligence training and certification programme for the bank's officers.",
+    "opens": "Staff capability to use AI tools in service, credit and operations; no revenue is attached.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Bank has launched a large-scale Artificial Intelligence Enablement Program with Microsoft, which has trained 47,545 officers of the bank."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Government of Andhra Pradesh",
+    "what": "Quantum finance innovation lab at Amaravati working on three use cases for the bank and the wider financial sector.",
+    "opens": "Research into quantum-based cybersecurity and fraud detection; no revenue is attached.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We have also created a Quantum Financial Innovation Lab in Amaravati along with the Andhra government partnership."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "RBI has turned to raising rates: the repo rate rose 25 basis points on 7 October 2026 and, per the bank's 5 December filing, its repo-linked lending rate then rose a further 50 basis points to 8.85%. About 56% of the loan book is repo-linked and reprices the next working day, while management said it was not raising deposit rates.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "7 basis point improvement, minimum, it should happen in the NIM side."
+   },
+   {
+    "condition": "Expected credit loss (ECL) provisioning rules apply from 1 April 2027. The bank now puts the one-time requirement on loans at about ₹8,000 crore (earlier ₹9,000-10,000 crore), with about ₹5,000 crore still to be provided after floating and standard-asset buffers, and an ongoing credit cost increase of about 15 basis points. The effect on held-to-maturity investments is still under discussion with RBI.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "What we had envisaged earlier that it will be around INR 9,000 to INR 10,000, roughly it is going to come to around INR 8,000 crores now on the loan book."
+   },
+   {
+    "condition": "Government bond yields have hardened (10-year about 7.41%), causing mark-to-market losses. Q2 FY27 treasury income fell to ₹753 crore from ₹1,769 crore a year earlier, and the available-for-sale reserve swung from +₹463 crore to -₹1,286 crore in a quarter.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, because of that MTM loss, the profit from the treasury is subdued now."
+   },
+   {
+    "condition": "RBI's foreign-currency (FCNR) deposit window, exempt from CRR and SLR, let the bank raise USD 2.7 billion and use it to replace high-cost bulk deposits and certificates of deposit (CDs cut from ₹60,000 crore to ₹40,000 crore), lowering the cost of deposits.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The same has been utilized for shedding of our high-cost bulk deposits and CDs."
+   },
+   {
+    "condition": "Weak monsoon and drought declarations in some districts: agricultural slippages rose in Q2 FY27 (₹864 crore), and management says stress could show in the next two to three months, with restructuring possible if state bankers' committees decide.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As of now, the stress is not there, but yes, you are right. I think we need to be very careful and team is working on that."
+   }
+  ],
+  "summary": "PNB is a very large, mature lender, and nothing new here is big enough to change its sales on its own. The most material new growth engine is gold loans, which doubled to ₹36,000 crore in a year and are targeted at about ₹60,000 crore; at the stated 8.6%-8.9% yield that is roughly 4% of sales, and it also removes the cost of buying priority-sector certificates. The new fee businesses are small: credit cards (11 lakh cards, about ₹200 crore of fees expected next year, roughly 0.15% of sales), supply chain finance (₹5,000 crore outstanding) and cash management (no figures). Wealth management and acquisition financing under the Deutsche Bank MoU have not yet produced a reported transaction. What actually moves earnings is not new products but conditions and balance-sheet work: repo rate hikes on a 56% repo-linked book, cheap FCNR deposits replacing bulk deposits, and the shedding of low-yielding corporate loans and IBPC, which took global NIM from 2.47% to 2.58% in two quarters with a ₹1.58 lakh crore undisbursed sanction pipeline behind loan growth. Against that, recoveries from written-off loans and treasury gains are falling, ECL provisioning begins in April 2027, bond yields are hurting treasury income, and agricultural stress from drought is unresolved. The bank also set up a USD 1.5 billion medium-term note programme, but the investor meetings for it on 10-11 December 2026 were cancelled, and the new southern and western branches are more of the same rather than a new business.",
+  "nothing_new_because": null
+ }
+}

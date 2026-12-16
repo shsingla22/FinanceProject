@@ -1,0 +1,2215 @@
+CIN
+
+:
+
+L72100HR1999PLC103911
+
+Date: 04-12-2026
+To,
+The Manager
+Listing Department
+BSE Limited
+Phiroze Jeejeebhoy Towers Dalal Street
+Mumbai- 400001
+Scrip Code: 543945
+
+To,
+The Manager
+Listing Department
+National Stock Exchange of India Limited
+Exchange Plaza, Bandra Kurla Complex
+Bandra East, Mumbai- 400051
+Scrip Code: NETWEB
+
+SUB: DISCLOSURE UNDER REGULATION 30 READ WITH SCHEDULE III OF THE SEBI (LISTING
+OBLIGATIONS AND DISCLOSURE REQUIREMENTS) REGULATIONS, 2015
+We would like to inform you that SES ESG Research Private Limited (SES ESG), a SEBI registered
+Category-II Environmental, Social, and Governance (ESG) Ratings Provider (‘SES’) under Category II,
+as per the Securities and Exchange Board of India (Credit Rating Agencies) Regulations, 1999, based
+on the data pertaining to the Financial Year 2025-26 of the Company has assigned an ESG Score of
+71.6 to the Company.
+ESG ratings are shared with the Company on Thursday, 03rd December 2026 at 19:10 PM. After
+review of the rating report today i.e Friday, 04th December 2026, we are submitting this intimation.
+SES ESG has independently assigned the ESG rating based on public disclosures of the Company.
+This disclosure is in compliance with Regulation 30 of SEBI (Listing Obligations and Disclosure
+Requirements) Regulations, 2015 read with the applicable SEBI Master Circular.
+Thanking You
+Yours faithfully
+For Netweb Technologies India Limited
+Digitally signed
+Lohit
+by Lohit Chhabra
+2026.12.04
+Chhabra Date:
+11:07:44 +05'30'
+
+Lohit Chhabra
+Company Secretary & Compliance Officer
+
+Netweb Technologies India Limited
+Plot No. H-1, Block-H, Pocket No. 9, Faridabad Industrial Town, Sector-57, Faridabad, Haryana
+121004
+Tel. No. : +91-129-2310400
+Website : www.netwebindia.com ; E-mail : complianceofficer@netwebindia.com
+
+
+ESG
+SES Group Services :
+
+Proxy Advisory
+
+ESG
+
+BRSR Tool
+
+E - Ballot
+
+SES AIMS
+
+CGS & Research
+
+SES ESG Research Pvt. Ltd. (SES ESG) is registered with SEBI as an ESG Rating Provider under Category II
+
+SEBI REGISTRATION #:
+
+SES ESG is a wholly owned subsidiary of Stakeholders Empowerment Services, a not for profit organisation
+
+IN/ERP/Category-II/0002
+
+ESG REPORT
+2026
+
+Rating based on FY 2025-26 Data
+
+NETWEB TECHNOLOGIES INDIA LIMITED
+
+Last updated: 3rd Dec, 2026
+
+About: Netweb Technologies India Limited (“NTIL”) is in the business of “Computer Server” which includes
+transforming storage and computing with innovative Servers, Workstations, Storage, Cloud, HPC, AI and Big
+Data solutions. This class includes consultancy on type and configuration of hardware with or without
+associated software application.
+INDUSTRY CLASSIFICATION
+FOOTPRINT
+
+IT - Services (Basic: IT Enabled Services)
+
+HIGH
+
+MEDIUM
+A+
+A
+B+
+B
+C
+D
+RATING
+90-100 80-90 70-80 60-70 50-60 40-50
+RISK
+LOW
+MEDIUM
+Note: Scoring is out of 100 | For Scoring explanation – Refer Annexure
+
+SES ESG SCORE (ADJUSTED)
+YOY Change
+2025
+2026
+
+LOW
+E
+0-40
+HIGH
+
+www.netwebindia.com
+Standalone
+BRSR (FY 2025-26)
+Weblink
+# of Plants
+2
+# of Offices
+16
+Assurance (Core)
+Yes
+BRSR Reporting
+
+68.2
+
+
+
+71.6
+
+3.4
+
+Note: Wherever you see “Red” think of future improvement
+
+RATIONALE
+
+(Adjusted Scores
+& Weight)
+
+PILLARS
+
+The overall ESG score improved due to an improvement across all three ESG pillars.
+Environmental pillar improved due to enhanced disclosures and a reduction in
+energy, emission, water and waste intensities related to turnover, output or other
+relevant metrics in FY 2025-26 compared to FY 2024-25. Additionally, almost 90%
+of waste was recovered through recycling. However, the improvement was partly
+offset by zero energy consumption from renewable sources, discharge of 3,203.72
+KL of untreated wastewater and an increase in absolute energy consumption.
+Social pillar was supported by lower employee turnover compared to FY 2024-25,
+training provided to all employees on human rights, health and safety, zero
+fatalities, discrimination or data breaches, and relevant Quality and IT
+certifications.
+Governance pillar improved and supported by a compliant Board and its
+Committees, an unmodified statutory audit opinion, improved stakeholder
+engagement and zero complaints relating to whistleblower, bribery or corruption.
+
+46
+
+51
+
+74
+
+76
+
+Environment
+
+Social
+
+29.8%
+
+30.2%
+
+2025
+
+2026
+
+81
+
+84
+
+Governance
+
+40%
+
+WEIGHT
+Note: Industry Risk (IR) / Controversy Adjusted Score
+Refer ESG Scorecard for details
+For SES ESG Evaluation Methodology – Click here
+
+For further details on pillar wise information – Read more
+
+ESG RATING RELATIVE POSITION
+
+INDUSTRY RISK EXPOSURE (as per SASB/IFRS)
+
+Pillars
+
+Company
+
+Industry
+Median
+
+Company v. Industry Industry Company v. Industry
+Median Ratio
+Max
+Max Ratio
+
+ESG
+
+72
+
+68
+
+1.05
+
+74
+
+0.97
+
+E
+
+51
+
+45
+
+1.13
+
+59
+
+0.87
+
+S
+
+76
+
+73
+
+1.04
+
+79
+
+0.96
+
+G
+
+84
+
+80
+
+1.05
+
+84
+
+1.00
+
+Low
+Risk
+
+Medium
+Risk
+
+High
+Risk
+
+Company's
+Industry Risk
+
+Note: Industry Score is based on FY 2024-25 data of companies covered by SES (780)
+
+PARIVARTAN SCORE (Transition)
+
+RATING SENSITIVITY
+FACTORS
+
+[Based only on quantitative parameters)
+
+% WEIGHT
+OUT OF 100
+
+Water Consumption
+E
+4.85
+General Disclosure & Practices
+E
+4.81
+Cyber Security & Data Privacy
+S
+8.02
+CSR, Community Relations & Engagement
+S
+7.59
+Audit & Financial Reporting
+G
+10.00
+Board Independence & Diversity
+G
+8.00
+Note: Rating Sensitiveness refers to top two categories in a Pillar that could have the potential to
+impact the ESG profile of the entity. (Read More)
+
+2026
+53
+
+Weight: 12.3%
+Analyses y-o-y change on key quantitative parameters
+
+Note: ESG ratings / scores do not constitute recommendations to buy, hold or sell any securities
+
+1|P A G E
+
+
+2026
+
+NETWEB TECHNOLOGIES INDIA LIMITED
+ESG REPORT
+
+ESG SCORECARD
+
+– ADJUSTMENTS
+
+ESG ADJUSTMENTS
+
+ESG PILLARS
+
+AS PER SES MODEL (Year: 2026)
+
+AS PER
+
+(A)
+
+CONTROVERSY
+EXPOSURE (CE)
+(B)
+
+CE ADJUSTED
+SCORE
+(C) (A*B)
+
+INDUSTRY RISK
+EXPOSURE (IR)
+(D)
+
+SECTOR AGNOSTIC
+(Year: 2026)
+IR
+ADJUSTED SCORE
+(C*D)^
+
+75.8
+54.5
+86.4
+83.8
+
+-
+
+75.8
+54.5
+86.4
+83.8
+
+41.2
+44.0
+-
+
+71.6
+51.2
+75.8
+83.8
+
+RAW SCORE
+
+ESG
+ENVIRONMENT
+SOCIAL
+GOVERNANCE
+
+Note: For Score Adjustments – Refer to the explanation in the Annexure | ^Adjusted Score is calculated based on 75% (C) Score & 25% Risk Exposure (D)
+
+ESG SCORECARD SNAPSHOT
+
+(UNADJUSTED)
+
+ESG SCORE CARD
+
+ESG SCORE
+
+DISCLOSURES SCORE
+
+PERFORMANCE SCORE
+
+2026
+
+2026
+
+2026
+
+72
+
+76
+2025
+
+61
+
+84
+
+COMPLIANCE
+
+NO CONTROVERSY SCORE
+
+(Governance: Legal requirements)
+
+(100%= No controversy)
+
+66
+
+96
+
+91
+2025
+
+Represents overall
+unadjusted ESG score
+
+Analyses company’s
+disclosures level
+
+2026
+
+2026
+
+100
+
+98
+
+2025
+
+2025
+
+Analyses facts,
+performance, outcomes &
+yoy change etc
+
+Analyses company’s
+Governance Compliance
+
+2025
+
+100
+
+Analyses whether any
+Negative Controversy
+
+ESG Scores are result of disclosures as well as performance, scored separately. The above scores are based on overall ESG parameters.
+Detailed breakup E, S & G pillar wise score is given on subsequent pages.
+CORE
+
+CORE PARAMETERS
+
+ESG RATING HISTORY
+
+Core Score is based exclusively on SEBI BRSR Core parameters and is presented separately from
+the overall SES ESG Score.
+
+Assurance Applicability
+Provider Name
+Type of Assurance
+
+Yes
+CNK & Associates LLP
+Reasonable Assurance
+
+Note: Details of ESG Ratings as provided
+by SES ESG Research Private Limited.
+
+SCORE BASED ON DATA:
+PARTICULARS
+CORE ESG SCORE
+[Disclosure of Core Parameters] [Weight: 20%]
+
+CORE PARIVARTAN SCORE
+[y-o-y change / transition] [Weight: 80%]
+
+CORE COMBINED SCORE
+[combination of Core ESG & Core Parivartan Score]
+
+Impact on Scores (weightage):
+
+DATE
+ESG RATING CHANGE
+03-12-2026
+71.6
+
+18-11-2025
+68.2
+
+07-01-2025
+60.3
+
+
+FULLY
+
+PARTIALLY
+
+ASSURED
+
+ASSURED
+
+100
+
+NA
+
+NA
+
+77
+
+NA
+
+NA
+
+82
+
+NA
+
+NA
+
+8.6%
+
+NA
+
+NA
+
+UNASSURED
+
+For detailed indicator-level analysis, refer to the ‘Key Metrics’ section.
+
+Comments: NTIL has obtained reasonable assurance for BRSR Core attributes and has made adequate disclosures across key BRSR
+Core parameters.
+
+© SES ESG RESEARCH PVT. LTD. | ALL RIGHTS RESERVED
+
+2|P A G E
+
+
+2026
+
+NETWEB TECHNOLOGIES INDIA LIMITED
+ESG REPORT
+
+CONTROVERSY
+CONT ROVERSY
+
+SES ESG evaluates controversies at both Category and Pillar levels. Category-level controversies are assessed based on their severity, stakeholder
+impact, regulatory actions, financial and reputational implications, and are reflected within the relevant ESG category score. Pillar-level controversies
+are considered only in exceptional circumstances involving systemic failures, or issues that cannot be adequately captured through category-level
+assessment. Depending on the nature, severity, and materiality of the issue, SES ESG may apply negative score adjustments to appropriately reflect
+the associated ESG risks.
+
+EVALUATION CATEGORIES
+ENVIRONMENT
+Sustainable Product or Services
+Energy Consumption
+Renewable Energy
+Air Emissions
+Water Consumption
+Effluents / Waste Water Management
+Waste Management
+SOCIAL
+Workforce Diversity & Management
+Human Rights
+Health & Safety
+Customer Orientation & Welfare
+Product / Service Quality
+CSR & Community Relations
+Cyber Security / Data Privacy
+GOVERNANCE
+Board Independence & Diversity
+Board Committees
+Directors’ Remuneration
+Statutory & Secretarial Auditors
+Audit & Financial Reporting
+Stakeholders Engagement
+Ethics, Bribery & Other Governance
+
+CONTROVERSY
+
+IMPACT
+
+NET SCORE
+ADJUSTMENT
+
+No
+
+NA
+
+NA
+
+No
+
+NA
+
+NA
+
+No
+
+NA
+
+NA
+
+No
+
+NA
+
+NA
+
+No
+
+NA
+
+NA
+
+No
+
+NA
+
+NA
+
+No
+
+NA
+
+NA
+
+No
+
+NA
+
+NA
+
+No
+
+NA
+
+NA
+
+No
+
+NA
+
+NA
+
+No
+
+NA
+
+NA
+
+No
+
+NA
+
+NA
+
+No
+
+NA
+
+NA
+
+No
+
+NA
+
+NA
+
+No
+
+NA
+
+NA
+
+No
+
+NA
+
+NA
+
+No
+
+NA
+
+NA
+
+No
+
+NA
+
+NA
+
+No
+
+NA
+
+NA
+
+No
+
+NA
+
+NA
+
+No
+
+NA
+
+NA
+
+• No material controversies were identified across Environmental, Social and Governance categories. Accordingly, no controversy
+adjustments were applied to the ESG assessment.
+
+© SES ESG RESEARCH PVT. LTD. | ALL RIGHTS RESERVED
+
+3|P A G E
+
+
+2026
+
+NETWEB TECHNOLOGIES INDIA LIMITED
+ESG REPORT
+ESG SUMMARY: ENVI RON MENT
+
+ANALYSIS
+
+(UNADJUSTED SCORE)
+
+ENVIRONMENT SCORE
+
+ENVIRONMENT
+
+COMPANY
+
+SES evaluates a company’s disclosures concerning the
+environmental impact of its operations, along with measures
+undertaken to mitigate such impacts. The analysis also assesses
+whether the Company has made progress in reducing its
+environmental footprint and whether it is meeting the
+sustainability targets it has set for itself.
+
+EVALUATION CATEGORIES
+ENVIRONMENT
+General Disclosures & Practices
+Sustainable Product or Services
+Energy Consumption
+Renewable Energy
+Air Emissions
+Water Consumption
+Effluents / Waste Water Management
+Waste Management
+
+NO CONTROVERSY SCORE
+
+2026
+43
+
+54
+100
+
+SCORE & WEIGHT
+OVERALL
+WEIGHT
+2025 2026 YoY
+
+IND*
+
+
+
+
+
+
+
+
+
+
+
+43
+70
+66
+23
+18
+26
+43
+49
+38
+
+29.8%
+16.2%
+13%
+15.2%
+7.6%
+15.5%
+16.3%
+5.4%
+10.9%
+
+47
+71
+37
+22
+13
+17
+46
+49
+65
+
+54
+75
+54
+45
+9
+47
+60
+24
+86
+
+100
+
+2025
+
+INDUSTRY
+
+DISCLOSURE PERFORMANCE
+2025 2026 2025 2026
+76
+78
+76
+75
+85
+50
+72
+82
+78
+
+86
+84
+100
+89
+89
+79
+78
+80
+97
+
+40
+70
+27
+9
+0
+9
+40
+41
+62
+
+48
+73
+42
+34
+0
+39
+56
+18
+86
+
+*Refers to the Median Industry Score calculated as per the SES evaluation methodology using FY 2024-25 data. | Note: ⚫ 0-25, ⚫ 25-50, ⚫ 50-75, ⚫ 75-100 (Good Performance)
+
+• The manufacturing facility in Faridabad, Haryana is ISO 14001:2015 (Environmental Management System) certified.
+• NTIL has identified material issues related to environmental parameters.
+• The ESG Committee is responsible for decision-making on sustainability related issues.
+• Energy intensity (3.91 GJ/Crore), GHG emission intensity (0.59 MtCO₂e/Crore) and waste intensity (0.0163 MT/Crore)
+related to turnover are lower than the respective industry benchmarks of 11.14 GJ/Crore, 1.58 MtCO₂e/Crore and
+0.03 MT/Crore.
+• Energy, emission, water and waste intensities linked to output or other relevant metrics has decreased in FY 2025-26
+compared to FY 2024-25.
+• Scope 3 emission decreased in relative term as intensity linked to turnover and physical output in FY 2025-26
+compared to FY 2024-25.
+• Almost 90% of waste was recovered through recycled.
+• Disclosed target to recycle 50% of solid waste by 2030.
+• As per its disclosure, the Company has initiated steps toward reducing GHG emissions, including transitioning to
+electric vehicles and completing a plantation drive of 2,000 trees during the year.
+• Compliant with applicable environmental laws and regulations.
+• NTIL has not disclosed all specific environmental targets (except solid waste and renewable energy) with defined
+timelines, if any.
+• Although undertaken initiatives, no specific projects undertaken towards reducing Greenhouse Gas emissions.
+• Zero energy consumption from Renewable sources.
+• 3,203.72 KL water discharged without treatment.
+• 1.28 MT of waste was disposed of through landfilling, while 2.30 MT was disposed of through other disposal
+operations.
+
+-
+
+• The Company has disclosed that it is committed to increasing usage of renewable energy to 5% of total energy
+consumption by 2030, However, at present zero energy consumption is from renewable sources.
+
+© SES ESG RESEARCH PVT. LTD. | ALL RIGHTS RESERVED
+
+4|P A G E
+
+
+2026
+
+NETWEB TECHNOLOGIES INDIA LIMITED
+ESG REPORT
+
+ANALYSIS
+
+(UNADJUSTED SCORE)
+
+SOCIAL SCORE
+
+SOCIAL
+
+COMPANY
+
+SES analyses a company’s disclosures regarding its relationship
+with human capital and other stakeholders. This includes an
+evaluation of the practices and policies adopted to ensure fair and
+equitable treatment of all stakeholders, as well as an assessment
+of the company’s performance in implementing these policies and
+demonstrating tangible outcomes over time.
+
+EVALUATION CATEGORIES
+SOCIAL
+Workforce Diversity & Management
+Human Rights
+Health & Safety
+Customer Orientation & Welfare
+Product / Service Quality
+CSR & Community Relations
+Cyber Security / Data Privacy
+
+NO CONTROVERSY SCORE
+
+2026
+
+73
+INDUSTRY
+
+SCORE & WEIGHT
+OVERALL
+WEIGHT
+2025 2026 YoY
+30.2%
+18.6%
+6.6%
+7.7%
+7.7%
+7.7%
+25.1%
+26.6%
+
+100
+
+86
+
+84
+70
+84
+97
+94
+97
+73
+
+86
+74
+82
+95
+94
+97
+75
+
+
+
+
+
+
+92
+
+99
+
+2025
+
+IND*
+
+100
+
+DISCLOSURE PERFORMANCE
+2025 2026 2025 2026
+
+
+
+73
+76
+79
+90
+88
+85
+73
+
+91
+76
+100
+100
+97
+87
+100
+
+95
+90
+100
+100
+97
+87
+100
+
+82
+68
+80
+96
+94
+100
+66
+
+84
+70
+77
+94
+94
+100
+69
+
+
+
+92
+
+89
+
+93
+
+93
+
+100
+
+*Refers to the Median Industry Score calculated as per the SES evaluation methodology using FY 2024-25 data. | Note: ⚫ 0-25, ⚫ 25-50, ⚫ 50-75, ⚫ 75-100 (Good Performance)
+
+• Disclosed and set a targeting 25%+ women representation by 2030.
+• 100% of employees covered under PF, ESI and Gratuity scheme for last three FYs.
+• 100% plants and offices were assessed for human right issues, working conditions and health & safety practices.
+• All employees received training related to human rights related issues.
+• Training on skill upgradation and health & safety measures provided to 100% workforce.
+• No material gap (more than 20%) observed in the median remuneration comparison of male and female employees.
+• NTIL holds ISO 45001:2018 certification for all its manufacturing facilities, ISO 9001(Quality Management System) and
+ISO/IEC 27001: 2013(Information Security Management Systems) certification.
+• Over the past three years, zero complaints received regarding sexual harassment, discrimination at workplace, child
+labour, forced labour, wages and other human rights related issues.
+• Zero complaints on working conditions and health & safety in FY 2026.
+• Zero workplace safety related incidents reported in the last 3 FYs.
+• During the last three years, zero complaints received regarding data privacy, cyber security, delivery of essential
+services, restrictive trade practices and unfair trade practices.
+• Women representation (15.64%) in the workforce is lower than the industry benchmark of 21.69%.
+• Cost incurred on well-being benefits of employees as a percentage of total revenue declined to 0.10% in FY 2025-26
+and is significantly lower than the observed industry benchmark of 0.53%
+• Well-being benefits such as health, accident insurance and parental benefits was not provided to all workforce.
+• Gross wages paid to females as % of total wage is slightly decreased as compare to FY 2024-25.
+• 100% of other than permanent employees were paid only equal to minimum wage.
+• Number of days of accounts payable has increased as compare to FY 2024-25 i.e. 80 in FY 2026.
+• 0% job creation in rural and semi-urban areas.
+
+-
+
+• It ensures accessibility for differently abled employees through the installation of ramps, accessible washrooms and
+signage are being implemented across locations., However, the company has Zero differently abled workforce in the
+last three years.
+
+© SES ESG RESEARCH PVT. LTD. | ALL RIGHTS RESERVED
+
+5|P A G E
+
+
+2026
+
+NETWEB TECHNOLOGIES INDIA LIMITED
+ESG REPORT
+ESG SUMMARY: GOVERNAN CE
+
+ANALYSIS
+GOVERNANCE SCORE
+
+GOVERNANCE
+
+COMPANY
+
+SES analyses based on legal requirement as well as good
+governance practices. Analyses Company’s Board related practices
+such as Board Composition, remuneration, committee composition
+and performance. Further, section also analyses Statutory
+Auditors, Audits, Financial Reporting and Stakeholder Engagement
+functions.
+
+EVALUATION CATEGORIES
+GOVERNANCE
+Board Independence & Diversity
+Board Committees
+Directors’ Remuneration
+Statutory & Secretarial Auditors
+Audit & Financial Reporting
+Stakeholders Engagement
+Ethics, Bribery & Other Governance
+
+NO CONTROVERSY SCORE
+
+2026
+
+80
+INDUSTRY
+
+SCORE & WEIGHT
+OVERALL
+WEIGHT
+2025 2026 YoY
+40%
+20%
+10%
+12%
+8%
+25%
+15%
+10%
+
+81
+68
+66
+72
+100
+91
+88
+79
+
+84
+72
+70
+72
+100
+93
+93
+86
+
+100
+
+84
+
+
+
+
+
+
+
+
+
+2025
+
+IND*
+80
+75
+67
+71
+99
+82
+87
+91
+
+100
+
+COMPLIANCE GOVERNANCE
+2025 2026 2025 2026
+96
+100
+100
+100
+100
+100
+100
+71
+
+98
+100
+100
+100
+100
+100
+100
+88
+
+77
+59
+59
+66
+99
+90
+83
+83
+
+80
+63
+64
+66
+100
+92
+91
+85
+
+*Refers to the Median Industry Score calculated as per the SES evaluation methodology using FY 2024-25 data. | Note: ⚫ 0-25, ⚫ 25-50, ⚫ 50-75, ⚫ 75-100 (Good Performance)
+
+• The Composition of the Board & Committees are compliant with applicable laws.
+• The Company has a woman independent director on board ensuring gender diversity at board level.
+• During the FY 2025-26, there have been no instances when the Board had not accepted any recommendation of any
+Committee of the Board which is mandatorily required.
+• The Statutory Auditors have not made any qualification, reservation, adverse remark or disclaimer in their report for
+FY 2025-26.
+• During FY 2025-26, NTIL created awareness on ESG initiatives (including human rights) for its employees, including
+anti-corruption and bribery.
+• Zero whistle blower complaints reported during last three FYs.
+• Zero cases/ complaints received regrading bribery, corruption and conflict of interest in the last three FYs.
+• As disclosed, there was no non-compliance, penalties, strictures imposed by the Stock Exchanges or SEBI or any
+statutory authority, on any matters related to capital markets during the last two years.
+• Chairperson of the Board is not Independent. No designated Lead Independent director on board.
+• Three of the Promoter EDs; namely, Mr. Vivek Lodha, Mr. Navin Lodha and Mr. Niraj Lodha have been paid same
+remuneration during each of the last three years. (Refer SES PA report for more & details analysis on remuneration)
+• Not disclosed if Executive pay includes remuneration criterion relating to climate parameters / performance or if the
+Executive Directors remuneration terms & conditions include 'Clawback & Malus' Clause.
+• As per AR 2024-25, there was a violation of the Code of Conduct under Regulation 9 of SEBI (Prohibition of Insider
+Trading) Regulations, 2015 by one Designated Person (DP) regarding the execution of Trading without seeking preclearance for sell / purchase trades entered and Execution of contra trade for tranches entered for the total number
+of 8,660 equity shares. (Refer page#115 of Annual Report FY 2024-25)
+• Dividend Distribution Policy (Link) of the Company does not contain any objective criteria for dividend payment.
+
+© SES ESG RESEARCH PVT. LTD. | ALL RIGHTS RESERVED
+
+6|P A G E
+
+
+2026
+
+NETWEB TECHNOLOGIES INDIA LIMITED
+ESG REPORT
+KEY METRICS
+
+KEY METRICS
+The ESG assessment covers all relevant BRSR disclosures and ESG parameters. For the purpose of representation, only the key BRSR Core parameters,
+as disclosed by the Company, have been presented in this section.
+PARAMETERS
+Total Scope 1 emissions
+Total Scope 2 emissions
+GHG Emission Intensity (Scope 1 + 2)
+[Total Revenue from Operations adjusted for PPP]
+GHG Emission Intensity (Scope 1 + 2)
+[Total Output of Product or Services]
+
+GREEN-HOUSE GAS (GHG) FOOTPRINT
+UNIT
+FY 25
+MTCO2e
+147.05
+MTCO2e
+1,104.58
+
+FY 26
+235.30
+1,062.71
+
+CHANGE
+
+
+
+MTCO2e / 10 MN USD
+
+22.50
+
+12.08
+
+
+
+MTCO2e / FTE
+
+2.55
+
+1.95
+
+
+
+PARAMETERS
+Total water consumption
+Water consumption intensity
+[Total Revenue from Operations adjusted for PPP]
+Water consumption intensity
+[Total Output of Product or Services]
+
+WATER FOOTPRINT
+UNIT
+KL
+
+FY 25
+6,315.44
+
+FY 26
+4,004.65
+
+CHANGE
+
+
+KL / Crore
+
+113.55
+
+37.22
+
+
+
+Not disclosed
+
+12.91
+
+6.02
+
+
+
+WATER DISCHARGE BY DESTINATION AND LEVELS OF TREATMENT
+PARAMETERS
+UNIT
+FY 25
+(i) To Surface water
+- No treatment
+KL
+0.00
+(i) To Surface water
+- With treatment
+KL
+0.00
+(ii) To Groundwater
+- No treatment
+KL
+0.00
+(ii) To Groundwater
+- With treatment
+KL
+0.00
+(iii) To Seawater
+- No treatment
+KL
+0.00
+(iii) To Seawater
+- With treatment
+KL
+0.00
+(iv) Sent to third-parties
+- No treatment
+KL
+0.00
+(iv) Sent to third-parties
+- With treatment
+KL
+0.00
+(v) Others
+- No treatment
+KL
+3,148.02
+(v) Others
+- With treatment
+KL
+0.00
+Total water discharged
+KL
+3,148.02
+- No treatment
+KL
+3,148.02
+- With treatment
+KL
+0.00
+
+PARAMETERS
+Total energy consumed
+% of energy consumed from renewable sources
+Energy intensity
+[Total Revenue from Operations adjusted for PPP]
+Energy intensity
+[Total Output of Product or Services]
+
+© SES ESG RESEARCH PVT. LTD. | ALL RIGHTS RESERVED
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+3,203.72
+0.00
+3,203.72
+3,203.72
+0.00
+
+CHANGE
+
+
+
+-
+
+7,575.74
+0.00
+
+8,547.78
+0.00
+
+CHANGE
+
+-
+
+GJ / 10 MN USD
+
+136.20
+
+79.53
+
+
+
+GJ / FTE
+
+15.49
+
+12.85
+
+
+
+ENERGY FOOTPRINT
+UNIT
+GJ
+%
+
+FY 25
+
+FY 26
+
+FY 26
+
+7|P A G E
+
+
+2026
+
+NETWEB TECHNOLOGIES INDIA LIMITED
+ESG REPORT
+EMBRACING CIRCULARITY - DETAILS RELATED TO WASTE MANAGEMENT BY THE ENTITY
+PARAMETERS
+UNIT
+FY 25
+FY 26
+Plastic waste (A)
+MT
+6.00
+E-waste (B)
+MT
+92.56
+Bio-medical waste (C)
+MT
+0.00
+Construction and demolition waste (D)
+MT
+0.00
+Battery waste (E)
+MT
+0.01
+Radioactive waste (F)
+MT
+0.00
+Other Hazardous waste (G)
+MT
+0.00
+Other Non-hazardous waste (H)
+MT
+0.00
+Total waste generated
+MT
+98.57
+Waste intensity
+MT/ Crore
+1.77
+[Total Revenue from Operations adjusted for PPP]
+Waste intensity
+Not disclosed
+0.20
+[Total Output of Product or Services]
+
+3.00
+28.92
+0.00
+0.00
+0.004
+0.00
+0.00
+3.58
+35.51
+
+CHANGE
+
+
+
+
+
+
+0.33
+
+
+
+0.05
+
+
+
+Waste Recovered: Recycled
+Waste Recovered: Re-Used
+Waste Recovered: Others
+Total Waste Recovered
+
+MT
+MT
+MT
+MT
+
+98.57
+0.00
+0.00
+98.57
+
+31.93
+0.00
+0.00
+31.93
+
+
+
+
+Waste Disposed: Incineration
+Waste Disposed: Landfilling
+Waste Disposed: Others
+Total Waste Disposed
+
+MT
+MT
+MT
+MT
+
+0.00
+0.00
+0.00
+0.00
+
+0.00
+1.28
+2.30
+3.58
+
+
+
+
+
+ENHANCING EMPLOYEE WELLBEING AND SAFETY
+PARAMETERS
+UNIT
+FY 25
+Cost incurred on well-being measures as a % of
+%
+0.12
+total revenue of the company
+Number of Permanent Disabilities
+Number
+0
+Employees - Lost Time Injury Frequency Rate
+per one million0.00
+(LTIFR) [per one million-person hours worked]
+person hours worked
+Workers - Lost Time Injury Frequency Rate (LTIFR)
+per one millionNA
+[per one million-person hours worked]
+person hours worked
+Number of fatalities
+Number
+0
+
+PARAMETERS
+Gross wages paid to females as % of wages paid
+Total Complaints on Sexual Harassment (POSH)
+reported
+Complaints on POSH as a % of female workforce
+Complaints on POSH upheld
+
+PARAMETERS
+Directly sourced from MSMEs/ small producers
+Directly sourced from within India
+
+ENABLING GENDER DIVERSITY IN BUSINESS
+UNIT
+FY 25
+%
+10.82
+
+CHANGE
+0.10
+
+
+
+0
+
+-
+
+0.00
+
+-
+
+NA
+
+-
+
+0
+
+-
+
+FY 26
+10.22
+
+CHANGE
+
+
+Number
+
+0
+
+0
+
+-
+
+%
+Number
+
+0.00
+0
+
+0.00
+0
+
+-
+
+0.27
+30.13
+
+CHANGE
+
+
+
+0.00
+0.00
+
+-
+
+ENABLING INCLUSIVE DEVELOPMENT
+UNIT
+FY 25
+%
+%
+
+FY 26
+0.74
+42.97
+
+Job creation in smaller towns - Wages paid to persons employed in smaller towns as % of total wage cost
+- Rural
+%
+0.00
+- Semi-Urban
+%
+0.00
+
+© SES ESG RESEARCH PVT. LTD. | ALL RIGHTS RESERVED
+
+FY 26
+
+8|P A G E
+
+
+2026
+
+NETWEB TECHNOLOGIES INDIA LIMITED
+ESG REPORT
+FAIRNESS IN ENGAGING WITH CUSTOMERS AND SUPPLIERS
+PARAMETERS
+UNIT
+FY 25
+Percentage of data breaches involving personally
+%
+0.00
+identifiable information of customers
+Number of days of accounts payable
+Days
+78.00
+OPEN-NESS OF BUSINESS
+PARAMETERS
+UNIT
+FY 25
+Purchases from trading houses as % of total purchases
+%
+Number of trading houses where purchases are made from
+Number
+Purchases from top 10 trading houses as % of total purchases
+%
+from trading houses
+Sales to dealers / distributors as % of total sales
+%
+Number of dealers / distributors to whom sales are made
+Number
+Sales to top 10 dealers / distributors as % of total sales to
+%
+dealers / distributors
+Share in RPTs: Purchases
+%
+[Purchases with related parties / Total Purchases]
+Share in RPTs: Sales
+%
+[Sales to related parties / Total Sales]
+Share in RPTs: Loans & advances
+[Loans & advances given to related parties / Total loans &
+%
+advances]
+Share in RPTs: Investments
+%
+[Investments in related parties / Total Investments made]
+
+© SES ESG RESEARCH PVT. LTD. | ALL RIGHTS RESERVED
+
+FY 26
+
+CHANGE
+0.00
+
+-
+
+80.00
+
+
+
+0.00
+0
+
+0.00
+0
+
+CHANGE
+-
+
+0.00
+
+0.00
+
+-
+
+4.91
+4
+
+28.80
+3
+
+
+
+
+100.00
+
+100.00
+
+-
+
+0.00
+
+0.00
+
+-
+
+0.00
+
+0.00
+
+-
+
+0.00
+
+0.00
+
+-
+
+0.00
+
+0.00
+
+-
+
+FY 26
+
+9|P A G E
+
+
+2026
+
+NETWEB TECHNOLOGIES INDIA LIMITED
+ESG REPORT
+
+ANNEXURE
+UN DE R ST AN D IN G SE S E S G S CO RE S
+
+2025
+
+-
+
+
+
+-
+
+ESG
+
+This section provides disclosure on change in ESG Score / Ratings (referred as “ESG
+Score”) compared to last financial year. The change would ideally be based on
+change in disclosure and performance on E&S parameters; and deviations in
+governance practices.
+
+ESG SCORE (ADJUSTED)
+YOY Change
+2026
+
+-
+
+HIGH
+FOOTPRINT
+SCORE 90-100 80-90
+RISK
+LOW
+100 %
+
+ESG GRADE
+
+90%
+
+A+
+
+70-80
+80%
+
+A
+
+MEDIUM
+60-70
+MEDIUM
+70%
+
+B+
+
+LOW
+
+50-60
+
+0-40
+HIGH
+
+60%
+
+B
+
+40-50
+50%
+
+C
+
+40%
+
+D
+
+30%
+
+20%
+
+10%
+
+E
+
+•
+
+ESG Score Interpretation: Good (>80) | Above Average (70-80) | Average (60-70) | Below Average (50-60) | Poor (0-50)
+
+•
+
+ESG Ratings / Score (Final Adjusted ESG Score or Combined ESG Score): This represents the final ESG score of the company, derived
+after evaluating all relevant parameters under Environment, Social, and Governance themes. It incorporates all applicable adjustments,
+including controversy adjustments and industry risk exposure, to provide a comprehensive and objective assessment of the company’s
+ESG performance.
+
+•
+
+ESG Grade: The ESG score is presented in both a numeric format (on a scale of 0 to 100) and as an equivalent alphabetical grade (Alpha
+Grade), providing a simplified yet effective representation of the company’s ESG performance.
+
+In addition to the overall ESG Score and Grade, the following statutory scores are provided in alignment with SEBI’s CORE ESG Framework:
+Core ESG Score: This section evaluates the parameters identified or to be identified, by SEBI under CORE Framework. Core ESG Score is
+calculated based on the following criteria:
+o CORE ESG SCORE: This score is based on the disclosure of SEBI identified Core parameters. Full disclosure on all Core Parameters
+corresponds to a 100% score.
+o CORE PARIVARTAN SCORE: This score reflects the year-on-year progression or transition for Core Parameters. Positive improvements
+(such as reduction in Scope 1 Emission Intensity) or maintain optimal performance levels (such as Zero Fatalities) are awarded a full
+100% score.
+o CORE COMBINED SCORE: This score represents the weighted combination of the Core ESG Score (20%) and the Core Parivartan Score
+(80%). It reflects both the disclosure practices and the performance outcomes of the Core Parameters.
+Parivartan Score: This score evaluates the quantitative parameters and reflects the incremental changes that a company has made in its
+transition journey. However, it is limited to quantitative data where year-on-year change can be measured. Since, the SES ESG Model also
+incorporates qualitative parameter analysis, the percentage change in final ESG score may not directly align with the percentage change in
+Parivartan score; as Parivartan constitute only certain part of the overall ESG score.
+WHAT IS BEING SCORED? SES Model scores policy disclosures, targets set, adequacy of disclosure, initiatives taken and performance and
+for three factors viz. E S & G, through well researched questions (approx. 650+ indicators), these questions are aimed to get binary answers
+based on disclosures made by a company. These binary answers are used to give section wise numerical score and then finally giving the
+company a Rating / Grading. In order for model to work and reflect true picture, absolute precondition is that the relevant information or
+data on key ESG factors is disclosed properly.
+The SES ESG Model follows the concept of Double Materiality, recognizing that ESG factors must be assessed from two perspectives: the
+risks that environmental, social, and governance issues pose to the organization, and the impacts the organization has on the environment
+and society. This dual lens ensures a holistic evaluation of ESG performance capturing both financial materiality and societal materiality.
+SECTION WEIGHTAGE: A commonly raised question is how identical evaluation criteria can be applied uniformly across fundamentally
+different sectors, such as mining, services, or consumer products?
+Conscious of the fact that one size does not fit all, SES applies a carefully considered and logical framework to assign weightages to
+Environmental, Social, and Governance (E, S & G) factors in an objective manner. These weightages are tailored based on the specific industry
+classification.
+In establishing the weightages for the primary categories and their sub-components, SES references the standards and guidelines set forth
+by the Sustainability Accounting Standards Board (SASB) and its Materiality Map, which are now part of the IFRS Foundation and the
+International Sustainability Standards Board (ISSB). These sources serve as authoritative guidance.
+
+© SES ESG RESEARCH PVT. LTD. | ALL RIGHTS RESERVED
+
+10 | P A G E
+
+
+2026
+
+NETWEB TECHNOLOGIES INDIA LIMITED
+ESG REPORT
+
+Based on SASB Standards and SASB Materiality Map, SES ESG determines weightages that vary by industry, reflecting the materiality of
+sustainability issues pertinent to each sector.
+It is important to highlight that:
+“SES ESG licenses and applies the IFRS® Sustainability Disclosure Standards, SICS and the SASB® standards in ESG Work”
+For example, companies in the chemical industry typically have a higher weightage assigned to the Environmental pillar due to the nature
+of their operations, whereas pure service-based companies may have a greater emphasis on Social or Governance factors.
+ENVIRONMENT
+15-40%
+
+SOCIAL
+15-40%
+Varies from Industry to Industry
+
+GOVERNANCE
+35-45%
+
+RATING SENSITIVITIES: The factors mentioned in ‘Rating Sensitiveness’ refers to the factors that could have the potential to impact the ESG
+profile of the entity. These factors of environmental and/ or social and/or governance performance levels could trigger a rating change,
+upward and downward. However, there could be combination of other factors which may also trigger a rating change, upward and
+downward. The weightage of all factors is disclosed in summary section.
+EVALUATION MODEL - DYNAMIC
+With continuous changes in both regulatory and voluntary ESG requirements, SES has consistently adapted its evaluation model to
+incorporate relevant and significant developments. The SES ESG Model is not static, rather, it is dynamic and evolves over time to reflect
+the changing ESG landscape. As a result, when evaluations are conducted using updated or newly added parameters in addition to existing
+ones, a company’s score may vary compared to the previous year. For example: a company’s score may decline if it fails to address or comply
+with a newly added parameter.
+With introduction of BRSR and several other ESG related initiatives recommended and planned by SEBI in phased manner, SES expects that
+ESG disclosures will likely stabilize over the next few years. However, given the current pace of change in ESG domain, SES has no choice but
+to continuously adopt these developments to ensure its evaluations remain meaningful and relevant.
+SES firmly believes that ESG evaluation if conducted using outdated, historical or static models, would lack relevance and utility. Since, any
+updates made to the model is agnostic to any company in particular, its impact is uniform across all companies which ensures fairness and
+consistency across all evaluations.
+
+OTHER TERMS:
+
+E&S RISK EXPOSURE - SCALE
+0-100
+
+•
+
+Raw Score: The score arrived based on the pre-determined parameters set for the particular
+Industry based on SES Proprietary Model (without any exposure adjustments).
+
+•
+
+Risk Exposure: To determine the risk exposure of an Industry, SES has referred SASB
+HIGH MEDIUM LOW
+Materiality Map or Materiality Finder. Based on the issue materiality information and inputs
+from SES, SES through its methodology has arrived at E&S Risk Exposure Score of a particular Industry. Based on the E&S Risk Exposure
+score, the ESG Score of the Company will be accordingly adjusted.
+
+•
+
+Risk Exposure Score: Risk exposure scores showcase the inherit E&S risk of the particulars industry. SES has based on its methodology
+and information available as per SASB Materiality Map have arrived at the E&S Risk Exposure Score. Lower the Risk Exposure, higher is
+the risk of E&S in that particular industry. For instance, finance industry will have High E&S Risk Exposure Score vs. chemical industry
+having low E&S Risk exposure score, indicating that risk in finance industry is lessor as compared to chemical industry.
+
+•
+
+Controversy Exposure: As a policy, SES ESG applies negative score adjustment of up to 50% (depending on severity) whenever there is
+an extraordinary issue or concern that is highly subjective, and cannot be fully captured through the standard model evaluation (i.e. raw
+scores). This includes instances such as material irregularities, significant negative controversies, or regulatory actions.
+Note: Only authentic and verifiable information from credible sources (such as regulatory bodies, official filings, official disclosures,
+or court records) will be considered for controversy assessments. Unsubstantiated allegations, rumours, or unverified claims are
+excluded to maintain objectivity and fairness in the scoring process.
+
+•
+
+Benchmarks: Benchmarking is used to evaluate the Company's performance relative to industry peers on key ESG indicators based on
+previous FY data. Industry benchmark values are derived from comparable public disclosures and are intended to provide directional
+insights into the Company's relative ESG performance.
+
+© SES ESG RESEARCH PVT. LTD. | ALL RIGHTS RESERVED
+
+11 | P A G E
+
+
+NETWEB TECHNOLOGIES INDIA LIMITED
+
+2026
+
+ESG REPORT
+UN DE R ST AN D IN G S YM B OL S & T IC K M AR K S
+Legends - Following symbols are used across this report to represent company’s disclosures & practices:
+✓
+Criteria achieved/ Disclosures made
+Criteria not achieved/ No disclosure made
+
+No analyses possible: Prerequisite disclosures not made (Negative Score)
+•
+Not applicable / Not scored
+•
+Note: In case the Company has not disclosed information (E.g. No Policy related disclosure), SES has considered the same to be not in practice (E.g. Policy is not
+prepared)
+
+Following are examples of ‘Symbols’ used to represent company’s disclosures & practices:
+EXAMPLE 1: FATALITIES / INJURIES
+EXAMPLE 2: FATALITIES / INJURIES
+SALIENT PARAMETERS
+SALIENT PARAMETERS
+Disclosed number of fatalities
+Disclosed number of fatalities
+✓
+✓
+
+✓
+No fatalities in last 1 year
+No fatalities in last 1 year
+
+
+Disclosed number of injuries
+Disclosed number of injuries
+No injuries in last 1 year
+No injuries in last 1 year
+•
+•
+CONDITION
+SYMBOL
+CONDITION
+SYMBOL
+✓
+Fatalities data disclosed
+Fatalities data disclosed
+✓
+
+Fatalities = 1 i.e. criterion not met for no fatalities
+Fatalities = 0 i.e. criterion met for no fatalities
+✓
+
+Injuries data not disclosed
+Injuries data not disclosed
+
+Whether there are injuries or not could not be analysed
+Whether there are injuries or not could not be analysed
+•
+•
+Note: Above cited examples are just for reference purpose to understand presentation of symbols. Use of symbols largely depends on Company’s disclosures practices.
+
+EXAMPLE: FLOWCHART FOR ARIVING AT ENVIRONMENT SCORE
+
+•
+
+The above example highlights salient parameters related to ‘Energy Consumption’.
+
+•
+
+The weight assigned to a company varies across different sectors or industries, depending on the ESG impact relevant to that sector / industry.
+For instance, manufacturing companies will carry a higher weightage under the ‘Environmental’ factor, whereas for financial services companies,
+the weight will be comparatively lower.
+
+•
+
+Each category score is derived from set of questions and parameters within that category and is expressed on a scale of 0-100%.
+
+•
+
+The Weighted Score is calculated by applying the category weight to the category score [Example: If the category score is 75 and the weight
+assigned is 20%, the weighted score will be 15 (i.e. 75*20%)]
+
+•
+
+The sum of all weighted score within a section (such as sections within Environment, Social, or Governance pillars) constitutes the total score
+for that pillar. [Example: If Weighted Score 1 = 15, Weighted Score 2 = 20 and Weighted Score 3 = 30, then the total score for respective Section
+/ Factor / Pillar would be 65]
+
+•
+
+In the event of any significant negative controversies / incidents, up to 50% deduction will be applied to the relevant score based on severity.
+
+© SES ESG RESEARCH PVT. LTD. | ALL RIGHTS RESERVED
+
+12 | P A G E
+
+
+NETWEB TECHNOLOGIES INDIA LIMITED
+
+2026
+
+ESG REPORT
+
+SES ESG SCORES - INTENT AND CONSTRAINTS
+The SES ESG Model has been developed with utmost care, objectivity and diligence. Our intention is highlighting the importance of
+good ESG practices based on the concept of double materiality. SES understands that stakeholders take decisions based on variety
+of factors, ESG being an important factor. SES ESG scores alone cannot be used for decision to invest and are to be used as a
+supplement / an additional tool to help stakeholders to make a considered and holistic view about the company.
+SES ESG Ratings or Scores, when considered in isolation, are not intended to predict a company’s future performance or serve as the
+sole basis for investment decisions.
+⚠️ Note: ESG ratings / scores do not constitute recommendations to buy, hold or sell any securities
+
+The scores are derived from publicly available data and rely on the accuracy and completeness of information disclosed by the
+company, which is assumed to be true and accurate in good faith. Examples of such sources include the Business Responsibility and
+Sustainability Report (BRSR), Sustainability Reports, Auditor Reports, Certificates of Compliance with mandatory requirements,
+Directors' Statements, and other disclosures included in Annual Reports. These documents (sources of information) are accepted at
+face value, without any independent verification or forensic investigation.
+As an independent ESG rating provider, SES does not know the internal happenings of a company, nor do we have an inside view of
+the company’s practices. It may be possible that while on paper based on available information everything might appear to be in
+order but in reality, there could be concerns plaguing the company or vice versa. It is beyond scope of our work, nor we possess such
+expertise to cross verify the public documents and / or visit the company to check its internal controls, checks and practices. Users
+may take a note of same and read our Ratings / scores accordingly.
+
+DISCLOSURES
+Analyst(s): Vinod Kalbi
+SES ESG Research Pvt. Ltd. - SEBI ERP Registration No.: IN/ERP/Category-II/0002
+SES ESG / Analyst conflict disclosure: No conflict | SES follows ‘Subscriber Pay’ business model
+Research: SES ESG relies solely on publicly available information, in accordance with its ‘Policy on Source of Information for ESG
+Ratings’.
+Source: Annual Reports, Sustainability Reports, Business Responsibility & Sustainability Reports, Integrated Reports, Information
+disclosed to Stock Exchanges, information available on website, and any other authentic publicly available information relating to the
+Company.
+
+Link to Top
+
+© SES ESG RESEARCH PVT. LTD. | ALL RIGHTS RESERVED
+
+13 | P A G E
+
+
+2026
+
+NETWEB TECHNOLOGIES INDIA LIMITED
+ESG REPORT
+
+DISCLAIMER
+It is strongly recommended that users read "understanding SES ESG Rating" in order to understand the concept of our ESG scoring.
+While SES ESG has made full efforts to ensure that this Report is factual and objective, it should be noted that this Report is based on
+publicly available information, and SES ESG neither guarantees its accuracy, completeness, appropriateness or usefulness, nor
+assumes any liability whatsoever, express or implied, for any consequence(s) from its use. This Report does not have any approval,
+express or implied, from any authority, nor is it required to have such approval. The reader is strongly advised to exercise professional
+diligence, skill and care in using this Report.
+This Report in no manner constitutes an offer, solicitation or advice to buy or sell securities, nor solicits votes or proxies on behalf of
+any party.
+We shall not be liable for any costs, expenses or any other damages, whether direct, indirect or consequential including loss of
+opportunity that may be alleged to have arisen in connection with the contents of this Report.
+Our website contains disclosure of financial interest, if any, of our staff or associates involved in this Report. Such information ought
+not to be regarded as either a personal endorsement of the contents of this Report, or as an indicator of this Report conveying what
+is not believed in by us.
+The Report is released in India and SES has ensured that it is in accordance with Indian laws. This is not meant for persons resident
+outside India whose reading of this report would entail additional compliance requirements for SES ESG under the laws in any
+jurisdiction outside India.
+This report may not be reproduced in any manner without the written permission of SES ESG Research Private Limited.
+All disputes are subject to the exclusive jurisdiction of the courts in Mumbai.
+All rights reserved.
+
+Link to Top
+
+© SES ESG RESEARCH PVT. LTD. | ALL RIGHTS RESERVED
+
+14 | P A G E
+
+

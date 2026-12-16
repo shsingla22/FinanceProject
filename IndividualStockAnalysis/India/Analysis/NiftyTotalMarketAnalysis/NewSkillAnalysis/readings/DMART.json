@@ -1,0 +1,1149 @@
+{
+ "symbol": "DMART",
+ "stamp": "7b2b25547a15f8c682e0ac3b8fa47c80",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:29:05",
+ "usage": {
+  "input": 77535,
+  "output": 9248,
+  "seconds": 84
+ },
+ "cost_usd": 0.9902,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 74224.0,
+   "sales_prev_ttm_cr": 63881.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 19644.0,
+   "sales_growth_latest_quarter": 0.17798033101463173,
+   "opm_pct": 7.0,
+   "industry": "Diversified Retail",
+   "broad_industry": "Retailing",
+   "market_value_rank": 36
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106723582",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-07-24",
+    "title": "Investor presentation",
+    "doc_id": "106710354",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106444803",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106456941",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — ESG Rating By NSE Sustainability Ratings and Analytics Limited",
+    "doc_id": "106465063",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106465292",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106467196",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-14",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106467899",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — Redemption of Commercial Paper (CP)",
+    "doc_id": "106476797",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Updates — allotment of Commercial Paper of Rs. 200 crores",
+    "doc_id": "106478691",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Updates — Redemption of Commercial Paper (CP).",
+    "doc_id": "106481522",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — Company Update at the end of Quarter 3 (Q3) of Financial Year 2025-26.",
+    "doc_id": "106486270",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — allotment of Commercial Paper of Rs. 100 crores",
+    "doc_id": "106493154",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Outcome of Board Meeting — Avenue Supermarts Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106493853",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Press Release — a press release dated January 10, 2026.",
+    "doc_id": "106493855",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "General Updates — Investor Presentation of the Company for the quarter and nine months ended 31st December, 2025",
+    "doc_id": "106493857",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106493886",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106502426",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106505086",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106508378",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106522158",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106534367",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106540454",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106540456",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106542674",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106551654",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-08",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106552379",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106554632",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106555992",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Change in Management — Appointment of Ms. Kalpana Unadkat, Independent Director as Chairperson of the Company w.e.f. 1st April, 2026.",
+    "doc_id": "106557723",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Updates — 'Disclosure under Regulation 30(5) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106557741",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106561565",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106562451",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106564292",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106566130",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — 'Redemption of Commercial Paper '.",
+    "doc_id": "106566143",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106568207",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106569994",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106572279",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106573292",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-03-29",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106573428",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106574731",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Updates — 'Redemption of Commercial Paper'.",
+    "doc_id": "106574774",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106576364",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "General Updates — Company Update at the end of Quarter 4 (Q4) of Financial Year 2025-26",
+    "doc_id": "106579320",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Change in Management — change in Senior Management Personnel of the Company",
+    "doc_id": "106581010",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "General Updates — allotment of Commercial Paper of Rs. 500 crores",
+    "doc_id": "106586962",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Outcome of Board Meeting — Avenue Supermarts Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106607393",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Press Release — a press release dated May 02, 2026",
+    "doc_id": "106607413",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Updates — 'Investor Presentation of the Company for the year ended 31stMarch, 2026'.",
+    "doc_id": "106607424",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106607450",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106623159",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Change in Management — change in Senior Management Personnel of the Company",
+    "doc_id": "106623226",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Change in Management — Change in Senior Management Personnel of the Company",
+    "doc_id": "106625346",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "General Updates — Investment in Subsidiary Company",
+    "doc_id": "106657806",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — allotment of Commercial Paper of Rs. 300 crores",
+    "doc_id": "106658906",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-06-21",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106669022",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Updates — 'Receipt of request for reclassification from Promoter Group to Public category under Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 '.",
+    "doc_id": "106669841",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Updates — 'Store Opening '.",
+    "doc_id": "106677540",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Updates — 'Repayment of Commercial Paper '.",
+    "doc_id": "106679870",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — 'Store Opening'.",
+    "doc_id": "106681921",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — allotment of Commercial Paper of Rs. 200 crores",
+    "doc_id": "106681950",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'Company Update at the end of Quarter 1 (Q1) of Financial Year 2026-27'.",
+    "doc_id": "106684715",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — allotment of Commercial Paper of Rs. 300 crores",
+    "doc_id": "106687657",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106693951",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Outcome of Board Meeting — Avenue Supermarts Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106694798",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Press Release — a press release dated July 11, 2026.",
+    "doc_id": "106694807",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "General Updates — Investor Presentation for the quarter ended 30th June, 2026",
+    "doc_id": "106694815",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106694829",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Outcome of Board Meeting — issuance of Non-Convertible Debentures",
+    "doc_id": "106694854",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'Submission of application to Stock Exchanges seeking approval for reclassification from Promoter Group to Public category'.",
+    "doc_id": "106699862",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the financial year ended 31st March, 2026'.",
+    "doc_id": "106708482",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106710226",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Updates — 'Store Opening'.",
+    "doc_id": "106711963",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — letters sent to members pursuant to Regulation 36(1)(b) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106712009",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106724317",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — allotment of Commercial Paper of Rs. 300 crores",
+    "doc_id": "106737100",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Updates — 'Store Opening'.",
+    "doc_id": "106751369",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — allotment of Commercial Paper of Rs. 200 crores",
+    "doc_id": "106751409",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106752339",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106756935",
+    "opened": false
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — ESG Rating by SES ESG Research Pvt. Ltd.",
+    "doc_id": "106758924",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — 'Store Opening '.",
+    "doc_id": "106773190",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — 'Repayment of Commercial Paper'.",
+    "doc_id": "106773214",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — allotment of Commercial Paper of Rs. 300 crores",
+    "doc_id": "106774856",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — Receipt of no-objection letter for reclassification from Promoter Group to Public category under Regulation 31A of the SEBI (Listing Obligations",
+    "doc_id": "106778751",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106783184",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106785395",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-09-20",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106785627",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106787802",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Updates — 'Store Opening'.",
+    "doc_id": "106789521",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106791890",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106794469",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Updates — 'Repayment Of Commercial Paper'.",
+    "doc_id": "106798519",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Updates — 'Repayment of Commercial Paper'.",
+    "doc_id": "106800853",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — allotment of Commercial Paper of Rs. 500 crores",
+    "doc_id": "106802904",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Updates — 'Company Update at the end of Quarter 2 (Q2) of Financial Year 2026-27'.",
+    "doc_id": "106806181",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-10-10",
+    "title": "Outcome of Board Meeting — Avenue Supermarts Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106813548",
+    "opened": false
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-10-10",
+    "title": "Press Release — a press release dated October 10, 2026.",
+    "doc_id": "106813562",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-10-10",
+    "title": "General Updates — Investor Presentation for the quarter and half year ended 30th September, 2026",
+    "doc_id": "106813566",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106830481",
+    "opened": false
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — allotment of Commercial Paper of Rs. 200 crores",
+    "doc_id": "106834762",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — 'Store Opening'.",
+    "doc_id": "106837010",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106842251",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "General Updates — Repayment of Commercial Paper",
+    "doc_id": "106853499",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Change in Management — Changes in Senior Management Personnel of the Company",
+    "doc_id": "106858492",
+    "opened": false
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "General Updates — Repayment of Commercial Paper",
+    "doc_id": "106865032",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106868284",
+    "opened": true
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Updates — 'Store Opening Intimation'.",
+    "doc_id": "106877909",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "General Updates — Repayment of Commercial Paper",
+    "doc_id": "106880514",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — Repayment of Commercial Paper",
+    "doc_id": "106884993",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Avenue Supermarts runs the DMart chain of value supermarkets in India, selling everyday consumption goods at everyday low prices, mostly from stores it owns and builds itself (522 stores as of 3 December 2026, 68 of the 500 at March 2026 on long leases). The FY26 presentation splits revenue into Foods at about 58%, Non-Foods (FMCG) at about 20% and General Merchandise & Apparel at about 22%. Subsidiaries include Avenue E-Commerce (DMart Ready online grocery, FY26 sales ₹4,094 crore, loss ₹307 crore), Align Retail (grocery packing, ₹3,871 crore) and Avenue Food Plaza (ready food next to stores, ₹307 crore). FY26 standalone sales were ₹66,968 crore with an EBITDA margin of about 7.85% and a net margin of about 4.8%.",
+  "new": [
+   {
+    "name": "DMart Ready refocused on 11 cities with delivery within six hours",
+    "kind": "business_line",
+    "what": "DMart Ready is the existing online grocery business, run through the subsidiary Avenue E-Commerce Limited (AEL). What is new is the model: the company exited seven smaller cities, concentrated on the 11 cities that give most of its online sales, and now promises delivery within six hours for large planned baskets, down from a couple of days. It has chosen not to enter quick commerce and wants to prove this model is profitable before expanding again. The parent invested about ₹150 crore of fresh equity in AEL on 8 June 2026.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "The business is several years old; the 11-city focus appears in the Q1 2026-27 map of the July 2026 presentation and was explained on the 28 July 2026 call.",
+    "numbers": {
+     "revenue_cr": 4094,
+     "revenue_period": "FY26 (year ended 31 March 2026)",
+     "share_of_sales_pct": 5.9,
+     "growth_pct": 16.9,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Prove the six-hour delivery model in these 11 cities in a sustainable, profitable manner and reduce losses significantly, then expand further; no numerical target given.",
+     "market": null
+    },
+    "numbers_note": "The 5.9% share is my arithmetic: AEL's own FY26 sales of ₹4,094 crore against consolidated FY26 sales of ₹68,821 crore, before any inter-company eliminations. AEL made an EBITDA loss of ₹185 crore and a net loss of ₹307 crore in FY26. The ₹150 crore equity infusion (filing F053) is not shown as capex.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "AEL's FY26 sales of ₹4,094 crore are about 6% of consolidated sales and grew 16.9%, the same pace as the company's 15.9%. With the footprint cut to 11 cities and no growth target given, the documents point to the share staying around today's level.",
+    "earnings_effect": "Loss-making and a drag on consolidated profit: the FY26 EBITDA margin was -4.52% (84 bps worse than FY25) and the net loss widened to ₹307 crore from ₹247 crore. Management says gross margins are structurally lower online, and expects efficiency gains from the consolidation in FY27 and after.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We made a conscious choice to double down on DMart Ready in 11 key cities where the vast majority of our online business comes from."
+     },
+     {
+      "doc": "T1",
+      "quote": "We want to make sure that we are able to deliver to most of our customers within six hours of their ordering."
+     },
+     {
+      "doc": "T1",
+      "quote": "EBITDA declined by about 43%, so we had a bigger EBITDA drain of 84 bps, and PBT was about 24% lower, at a net loss of INR307 crore."
+     }
+    ],
+    "watch": "It is unproven that a slotted six-hour model can be run profitably while quick-commerce rivals deliver in minutes; losses grew as the business expanded in past years."
+   },
+   {
+    "name": "Entry into five new states",
+    "kind": "geography",
+    "what": "In FY26 the company opened 85 stores (against 50 the year before), reached 500 stores and entered five states it was not in before. Store-opening filings in the year include locations in Haryana, Uttar Pradesh, Uttarakhand, Goa and Odisha. The format is the same DMart store; the new part is the markets, where the plan for the coming year is to build store density.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY26 (year ended 31 March 2026); about 60 of the 85 stores opened in the January-March 2026 quarter.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Internal benchmark of opening around 15% of the store base each year, which could be a few percentage points higher or lower; build store density in the new states.",
+     "market": "Management says total organised trade in India, including quick commerce and e-commerce, is roughly in the early teens as a share of the market."
+    },
+    "numbers_note": "The documents give no sales figure for the new states. Company-wide capex was stated as upwards of ₹4,000 crore in FY26, not split by state. Fifteen of the 85 FY26 stores were leased.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state neither the sales of the new states nor how many stores sit in them. Management says only that new stores in new cities take a long time to ramp up and start with significantly lower productivity than metro stores.",
+    "earnings_effect": "Not stated for the new states specifically. Management says smaller-town stores have lower productivity at the start but also lower property and operating costs; staff cost was built ahead of growth (standalone employee cost up 33.5% in FY26) and return on capital employed slipped to 17.1%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So last year, we entered five new states, and we also hit the 500-store milestone."
+     },
+     {
+      "doc": "T1",
+      "quote": "So our focus in the coming year would be to now build store density in these new markets while continuing to expand further in our established ones."
+     },
+     {
+      "doc": "T1",
+      "quote": "But you need to also understand, Devanshu, that the stores new stores take a lot of time to ramp up, especially in a new city where we enter or a Tier 2, Tier 3 city."
+     }
+    ],
+    "watch": "Ramp-up in states where the DMart name is less known may be slow, and openings since April 2026 (500 to 522 stores by 3 December 2026) are so far well short of a 15% annual pace."
+   },
+   {
+    "name": "Avenue Food Plaza (ready food beside DMart stores)",
+    "kind": "business_line",
+    "what": "This subsidiary runs fast and ready-food counters next to DMart stores. It is not new, but it is the fastest-growing unit in the group: FY26 sales rose 35.5% to ₹307 crore and it moved from a loss of ₹10 crore to a profit of ₹9 crore. It remains very small against the group.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Not stated; described as having expanded in FY25, when it made a loss.",
+    "numbers": {
+     "revenue_cr": 307,
+     "revenue_period": "FY26 (year ended 31 March 2026)",
+     "share_of_sales_pct": 0.4,
+     "growth_pct": 35.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 0.4% share is my arithmetic: ₹307 crore against consolidated FY26 sales of ₹68,821 crore. The CFO said on the call it 'returned a PAT of 9%'; the presentation shows PAT of ₹9 crore, a 3.05% margin.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "At ₹307 crore it is about 0.4% of consolidated sales; even if it kept growing at 35% a year for three years it would be roughly ₹750 crore, still about 1% or less of group sales.",
+    "earnings_effect": "Higher margin than the core business (FY26 EBITDA margin 9.48% against 7.85% for the standalone company) and now profitable, but too small to move group profit.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It had a loss last year because of expansion that we were doing in certain parts of the business, but now it has turned around and is on course to turn in a healthy number."
+     }
+    ],
+    "watch": "The documents give no plan or target for it, and its size makes it immaterial to group earnings."
+   },
+   {
+    "name": "Fresh fruit pilots in stores",
+    "kind": "product",
+    "what": "The company is piloting fresh fruit in some stores, for example in Mumbai, and says the results are strong. Management was explicit that there is no plan for a full fresh range in DMart stores at this point.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Not stated; described as a current pilot on the 28 July 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figures are given for the pilot.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no sales, store count or target for the pilot, and management says there is no plan for a full fresh portfolio.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "There are some pilots that we are doing in some of our stores with some fresh fruits, for example, in Mumbai, which is giving some strong results."
+     },
+     {
+      "doc": "T1",
+      "quote": "But, is there a plan to have a full-fledged fresh portfolio in DMart stores at this point of time? No."
+     }
+    ],
+    "watch": "It is only a pilot in some stores with no commitment to roll it out."
+   },
+   {
+    "name": "Technology and data stack upgrade",
+    "kind": "technology",
+    "what": "The new managing director has made modernising the company's technology and data systems a priority, starting with the ERP system and extending to all operations. It is an internal efficiency programme, not a new source of sales, and the company is hiring technology talent for it.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Stated as a priority on the 28 July 2026 call; upgrades were described as under discussion.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No budget or figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an internal systems upgrade that brings no sales of its own, and the documents give no figure for its cost or benefit.",
+    "earnings_effect": "Management says any near-term margin effect will be very marginal and not worth flagging.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Another big priority for me will be modernizing our technology and data stack."
+     },
+     {
+      "doc": "T1",
+      "quote": "No, if at all, they will be very marginal, and therefore I don't think there is something that we would need to flag or highlight at this stage."
+     }
+    ],
+    "watch": "Scope, cost and timing are not stated, so the benefit cannot be judged from the documents."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Quick-commerce competition in large, dense metros is taking some small-basket purchases away from older DMart stores; more players (Amazon, Flipkart) entered in the past year. Management sees minimal impact outside the metros so far.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But I also think that there is a fair amount of impact also on account of competition, which also is making a dent in some of these stores."
+   },
+   {
+    "condition": "Old metro stores are reaching saturation, so like-for-like growth (8.1% in FY26, down from 24.2% in FY23) is expected to stay around the FY26 level and not return to double digits.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, a combination of capacity, saturation, high throughput that we are already getting from these stores, plus competition is what to our mind is the reason for some of the large metros to slow down as far as same-store growth is concerned."
+   },
+   {
+    "condition": "The new wage code, implemented from December 2025, together with general inflation is raising employee costs; standalone employee cost rose 33.5% in FY26.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We are indeed seeing some inflation on account of the wage code and also general inflation, but the throughput increase at this point of time that we see from these stores is taking care of some of that."
+   },
+   {
+    "condition": "Organised retail is still a small part of Indian retail, which management says leaves a long runway for store expansion, especially in Tier 1 and Tier 2 towns.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "total organized trade including quick commerce and e-commerce still is roughly in the early teens."
+   },
+   {
+    "condition": "Vendor price changes are passed straight through, so staples deflation or inflation swings reported growth (13%, 19% and 15% in the three quarters to June 2026).",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "In the quarter where we had the 13% growth, some of that was on account of the deflation that we had in our grocery business, staples business."
+   }
+  ],
+  "summary": "Little at Avenue Supermarts is truly new: it is a large retailer doing more of the same, and nothing in the documents opens a business it was not already in. The most meaningful change is the reshaping of DMart Ready, the online arm, which exited seven cities to concentrate on 11 with delivery within six hours. It is about 6% of consolidated sales (₹4,094 crore in FY26, up 16.9%) but lost ₹307 crore, so the near-term prize is smaller losses, not a larger share of sales. The company also entered five new states in FY26 while opening a record 85 stores, but the documents give no sales for these markets and management says new-city stores ramp up slowly. Avenue Food Plaza grew 35.5% and turned profitable but is only about 0.4% of sales, and the fresh fruit pilot and the technology upgrade carry no figures. Group margins are guided to stay near a 14-15% gross margin and about a 5% net margin, with like-for-like growth around the FY26 level of 8.1%, so growth depends on adding about 15% to the store base each year. Still unproven are whether online can be made profitable against quick commerce, how fast the new-state stores ramp up, and whether the 15% pace is met: stores went from 500 to 522 between April and early December 2026, while borrowing may rise to about ₹2,000 crore by year-end to fund capex.",
+  "nothing_new_because": null
+ }
+}

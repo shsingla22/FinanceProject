@@ -1,0 +1,802 @@
+{
+ "symbol": "TEAMLEASE",
+ "stamp": "f74a6bf08bd29b350c578b645fcf4ca0",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:38:48",
+ "usage": {
+  "input": 105900,
+  "output": 14248,
+  "seconds": 134
+ },
+ "cost_usd": 1.41712,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 12026.0,
+   "sales_prev_ttm_cr": 11702.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3076.0,
+   "sales_growth_latest_quarter": 0.014511873350923521,
+   "opm_pct": 1.2,
+   "industry": "Diversified Commercial Services",
+   "broad_industry": "Commercial Services & Supplies",
+   "market_value_rank": 1219
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854116",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106723918",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106636533",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526307",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106847580",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106715438",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Change in Management — Teamlease - Changes in Composition of the Board of Directors",
+    "doc_id": "106460612",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Press Release — TeamLease - Press Release pertaining to changes in Composition of the Board of Directors",
+    "doc_id": "106460613",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Updates — Disclosure under Regulation 31 (2) of the SEBI (Substantial Acquisition of Shares and Takeover)Regulations, 2011 and Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106471528",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — TeamLease - Disclosure under Regulation 30 read with Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106482501",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Appointment — TeamLease - Intimation with respect to appointment of Senior Management Personnel (SMP)",
+    "doc_id": "106490810",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — TeamLease - Intimation on shifting of the Registered Office of the Company within the local limits of city of Bangalore",
+    "doc_id": "106491925",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — TeamLease - Outcome of Q3 FY26 Board Meeting held on February 04, 2026",
+    "doc_id": "106519425",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"TeamLease - Press Release pertaining to the Unaudited Financial Results (Standalone and Consolidated) for Q3 FY26\".",
+    "doc_id": "106519436",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Receipt of Show Cause Notice from Employees Provident Fund Organisation (EPFO)",
+    "doc_id": "106602252",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Action(s) initiated or orders passed — TeamLease Appeal filed today with Hon ble High Court of Gujarat, pursuant to Receipt of Order from Employees Provident Fund Organisation (EPFO)",
+    "doc_id": "106611764",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — TeamLease Intimation on Order&#8209;in&#8209;Appeal received from Commissioner of CGST & Central Excise (Appeals&#8209;III), Mumbai",
+    "doc_id": "106611772",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Action(s) initiated or orders passed — TeamLease Appeal filed today with Hon ble High Court of Gujarat, pursuant to Receipt of Order from Employees Provident Fund Organisation (EPFO)",
+    "doc_id": "106612427",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Writ Petition filed on May 12, 2026, with Hon ble High Court of Karnataka in response to receipt of Show Cause Notice dated April 13, 2026, from Employees Provident Fund Organisation (EPFO)",
+    "doc_id": "106620933",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — TeamLease - Outcome of Q4 FY26 Board Meeting held on May 20, 2026",
+    "doc_id": "106631634",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — TeamLease - Outcome of Q4 FY26 Board Meeting held on May 20, 2026",
+    "doc_id": "106631639",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Buyback — TeamLease - Intimation with respect to Buyback of Securities",
+    "doc_id": "106631659",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — a press release dated May 20, 2026, titled \"TeamLease - Press Release pertaining to the Audited Financial Results (Standalone and Consolidated) for the quarter and Financial Year ended March 31, 2026\".",
+    "doc_id": "106631694",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Change in Management — TeamLease - Intimation with respect to Re-appointment of Independent Directors for a second term",
+    "doc_id": "106631713",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Change in Management — TeamLease - Intimation with respect to changes in Senior Management Personnel (SMP)",
+    "doc_id": "106631722",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — TeamLease Stay Order received from the Hon ble High Court of Karnataka in respect of Show Cause Notice received from Employees Provident Fund Organisation (EPFO)",
+    "doc_id": "106633188",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — TeamLease - Writ Petition filed on June 12, 2026, with Hon ble High Court of Karnataka in response to receipt of Order&#8209;in&#8209;Appeal from Commissioner of CGST & Central Excise (Appeals&#8209;III), Mumbai",
+    "doc_id": "106662201",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — TeamLease Intimation on receipt of Interim Order in respect of Writ Petition filed on June 12, 2026, with Hon ble High Court of Karnataka",
+    "doc_id": "106669460",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Public Announcement - Buyback of Shares — TeamLease - Intimation on submission of public announcement for buyback of equity shares of TeamLease through tender offer",
+    "doc_id": "106683256",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — TeamLease Services Limited (TeamLease/The Company) Disposal/Quash of Show Cause Notice issued by Employees Provident Fund Organisation (EPFO) by the Hon ble High Court of Karnataka",
+    "doc_id": "106685836",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Buyback — TeamLease Submission of Letter of Offer for Buyback of Equity Shares of the Company by way of tender offer from existing shareholders pursuant to the provisions of the Securities and Exchange Board of India (Buyback of Securities) Regulations, 2018, as amended ( Buyback Regulations ) and the Companies Act, 2013, as amended ( Buyback )",
+    "doc_id": "106689359",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — TeamLease - Outcome of Q1 FY27 Board Meeting held on July 29, 2026",
+    "doc_id": "106715381",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — TeamLease - Outcome of Q1 FY27 Board Meeting held on July 29, 2026",
+    "doc_id": "106715390",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"TeamLease - Press Release pertaining to the Unaudited Financial Results (Standalone and Consolidated) for Q1 FY27 \".",
+    "doc_id": "106715405",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — TeamLease - Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Divestment of entire stake in Joint Venture Company; Crystal HR and Securities Solutions Private Limited",
+    "doc_id": "106715422",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Update on appeal filed with Hon ble High Court of Gujarat by TeamLease Skills University (TLSU), pursuant to receipt of Order from Employees Provident Fund Organisation (EPFO)",
+    "doc_id": "106736703",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — TeamLease Execution of Exit Agreement with Joint Venture Company; Crystal HR and Securities Solutions Private Limited",
+    "doc_id": "106742650",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — TeamLease Divestment of entire stake in Joint Venture Company; Crystal HR and Securities Solutions Private ( Crystal HR )",
+    "doc_id": "106751420",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Outcome of Board Meeting — TeamLease - Outcome of Board Meeting held on August 25, 2026",
+    "doc_id": "106755261",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — TeamLease - Dispatch of Notice of Twenty Sixth (26th) Annual General Meeting",
+    "doc_id": "106757828",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — TeamLease - Change in hearing date in respect of Writ Petition filed on June 12, 2026, before the Hon ble High Court of Karnataka",
+    "doc_id": "106762693",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — TeamLease: Update on hearing date in respect of appeal filed with Hon ble High Court of Gujarat by TeamLease Skills University (TLSU), pursuant to receipt of Order from Employees Provident Fund Organisation (EPFO)",
+    "doc_id": "106767953",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — TeamLease Extinguishment of 1,200 Equity Shares pursuant to Buyback by Joint Venture Company, Crystal HR and Security Solutions Private Limited ( Crystal HR )",
+    "doc_id": "106787719",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — TeamLease - Intimation on incorporation of a step-down wholly owned foreign subsidiary of the Company in the United States of America",
+    "doc_id": "106791764",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — TeamLease Intimation on Environmental, Social and Governance (ESG) Ratings by SES ESG Research Pvt. Ltd.",
+    "doc_id": "106794583",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — TeamLease Update on hearing date in respect of appeal filed with Hon ble High Court of Gujarat by TeamLease Skills University (TLSU), pursuant to receipt of Order from Employees Provident Fund Organisation (EPFO)",
+    "doc_id": "106796640",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "General Updates — Intimation on Environmental, Social and Governance (ESG) ratings by Crisil ESG Ratings & Analytics Limited",
+    "doc_id": "106807012",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — TeamLease - Receipt of Show Cause Notice from the Department of Commercial Taxes, Government of Karnataka under Section 73(1) of the Karnataka Goods and Services Tax Act, 2017 ( KGST Act ) and the Central Goods and Services Tax Act, 2017 ( CGST Act ) for FY 2022-23",
+    "doc_id": "106816369",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — TeamLease - Intimation on receipt of Order dated October 22, 2026 passed by the Hon ble High Court of Gujarat on the Interlocutory Application (IA) filed by TeamLease Skills University (TLSU)",
+    "doc_id": "106826311",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"TeamLease - Press Release pertaining to the Unaudited Financial Results (Standalone and Consolidated) for Q2 FY27 \".",
+    "doc_id": "106847568",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — TeamLease: Outcome of Q2 FY27 Board Meeting held on November 05, 2026",
+    "doc_id": "106847600",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Resignation — TeamLease Services Limited (TeamLease/ Company) - Intimation with respect to resignation of Senior Management Personnel(s) (SMPs)",
+    "doc_id": "106847706",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Resignation — TeamLease Services Limited (TeamLease/ Company) - Intimation with respect to resignation of Senior Management Personnel(s) (SMPs)",
+    "doc_id": "106847707",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106847898",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — TeamLease Services Limited ( TeamLease / Company ) Intimation on extension received for filing reply to the Show Cause Notice received from the Department of Commercial Taxes, Government of Karnataka under Section 73(1) of the Karnataka Goods and Services Tax Act, 2017 ( KGST Act ) and the Central Goods and Services Tax Act, 2017 ( CGST Act ) for FY 2022-23",
+    "doc_id": "106847978",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — TeamLease Services Limited (TeamLease/The Company) Change in hearing date in respect of Writ Petition filed on June 12, 2026, before the Hon ble High Court of Karnataka",
+    "doc_id": "106847995",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — TeamLease - Update on ongoing contest with the Employees Provident Fund Organisation (EPFO)",
+    "doc_id": "106869688",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — TeamLease Update pertaining to hearing date in respect of Writ Petition filed on June 12, 2026, before the Hon ble High Court of Karnataka",
+    "doc_id": "106871878",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Outcome of Board Meeting — TeamLease - Outcome of Board Meeting held on December 01, 2026",
+    "doc_id": "106875136",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Press Release — a press release dated December 01, 2026, titled \"TeamLease - Press Release pertaining to the divestment of stake in TeamLease EdTech Limited, Subsidiary of the Company\".",
+    "doc_id": "106875139",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — TeamLease - Change in hearing date in respect of Writ Petition filed on June 12, 2026, before the Hon ble High Court of Karnataka",
+    "doc_id": "106879022",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — Update on the proposed sale of stake in TeamLease EdTech Limited (\"TL EdTech\"), Subsidiary Company",
+    "doc_id": "106885480",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Agreements — TeamLease Execution of Share Purchase Agreement ( SPA ) for sale of stake in TeamLease EdTech Limited (\"TL EdTech\"), Subsidiary Company",
+    "doc_id": "106887133",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "TeamLease is a staffing and talent-solutions company that places and payrolls temporary workers and apprentices at client companies across India, and earns a small monthly fee per worker (about ₹700 per associate per month in general staffing). In the September 2026 quarter, general staffing brought in ₹2,730 crore and apprenticeship ₹99 crore, together about 92% of sales, with roughly 2.85 lakh associates and 40,500 apprentices deployed. Specialised staffing of IT and other skilled professionals brought in ₹190 crore (about 6% of sales but about 30% of operating EBITDA). Other HR services (EdTech ₹39 crore, RegTech ₹15 crore, HR Tech ₹3.5 crore) made up about 2%, and the company signed an agreement on 14 December 2026 to sell its entire 77.67% stake in the EdTech subsidiary.",
+  "new": [
+   {
+    "name": "GCC-led specialised staffing (CapCube full-stack offering and build-operate-transfer model)",
+    "kind": "customer_class",
+    "what": "Global capability centres (GCCs, the India back-offices of multinationals) have become the main customers of the specialised staffing segment. TeamLease now serves more than 130 of them, up from 110 in March 2026, and they give about 69% of the segment's net revenue. Since early FY26 it has sold them build-operate-transfer teams and a full-stack offering called CapCube, on top of plain staffing. This matters because the segment earns about a 7% EBITDA margin against about 1% in general staffing.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The build-operate-transfer model with GCCs was a strategic move early in FY26 (T3); the GCC client count rose from over 100 in February 2026 to more than 130 by November 2026.",
+    "numbers": {
+     "revenue_cr": 190,
+     "revenue_period": "Q2 FY27 (quarter to September 2026), whole specialised staffing segment",
+     "share_of_sales_pct": 6.2,
+     "growth_pct": 15,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "At least another 20 basis points of specialised staffing EBITDA margin by Q4 FY27 (T1); in July 2026 management called 8% to 9% the stable margin, some 4 to 5 quarters away (T2), but in November declined to give a date for it.",
+     "market": "About 1,800 to 1,900 GCCs in India, as management stated in February 2026 (T4)."
+    },
+    "numbers_note": "The ₹190 crore, 6.2% share and 15% growth are for the whole specialised staffing segment; GCCs are about 69-70% of it, which works out to roughly ₹130 crore a quarter (my arithmetic, not a stated figure). The presentation spells the offering 'CapQ' while the call transcript says 'CapCube'.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The segment is ₹190 crore a quarter (about ₹760 crore annualised, 6.2% of sales) and growing 15% a year against 1.5% for the company. At that gap it would reach roughly 8-9% of sales in three years, with GCCs about 70% of it.",
+    "earnings_effect": "Much higher margin than the core business: 7.1% segment EBITDA margin (India 7.6%) against about 1% in general staffing. The segment's EBITDA of ₹13 crore was about 30% of operating EBITDA in Q2 FY27, and management expects group margin expansion to be led by it.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We now work with more than 130 GCCs across industries, up from 110 at the end of last financial year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Together, they make up for about 60% of our associate headcount and about 69% of our net revenues."
+     },
+     {
+      "doc": "T1",
+      "quote": "We believe that by Q4 of this year, we should be able to improve at least another 20 basis points in EBITDA margins of specialized staffing business."
+     }
+    ],
+    "watch": "Net headcount additions are small (40 in Q2 FY27), IT services clients are doing only replacement hiring, and the 8-9% margin target has no committed date."
+   },
+   {
+    "name": "ATLIS – AI Talent, Learning, Advisory and Services programme",
+    "kind": "product",
+    "what": "A programme launched in 2026 inside specialised staffing that bundles AI hiring, AI training and advisory work for companies adopting AI. It placed more than 800 AI professionals in the first half of FY27 and worked with over 25 clients. AI roles bill at higher rates, which management says lifted the segment's per-associate realisation by about 10% over the last year.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched 'earlier this year' per the November 2026 call (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "The Q2 FY27 presentation cites a demand of 2.3 million AI professionals in India by 2027 against a supply of 1.2 million."
+    },
+    "numbers_note": "No revenue is disclosed for ATLIS. The presentation spells it 'ATLAS' and cites 1,400 AI professionals placed at mid and senior level in the last 10 months.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give placements (800+ in H1 FY27) and clients (25+) but no revenue, pricing or target, so it cannot be sized against the ₹12,026 crore of sales. It sits inside a segment that is itself only about 6% of sales.",
+    "earnings_effect": "Management says AI and data hires come at a higher value and rate card and at higher margin than conventional IT roles; no figure is given for the programme.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Earlier this year, we launched our AI Talent Learning Advisory and Services program called ATLIS, which brings together everything we offer to help companies with their AI transformation."
+     },
+     {
+      "doc": "T1",
+      "quote": "Under the ATLIS program, we have placed more than 800 AI professionals in H1 and worked with over 25 clients on their AI learning, advisory, and transformation programs."
+     }
+    ],
+    "watch": "Higher-value AI hiring has so far offset, not outgrown, the fall in conventional IT hiring volumes, and no revenue has been disclosed."
+   },
+   {
+    "name": "International specialised staffing (Singapore, UAE and a new US subsidiary)",
+    "kind": "geography",
+    "what": "TeamLease bought small operations in Singapore and the Middle East around mid-2025 and has built a team of about 100 people outside India. Global revenue was 14.8% of specialised staffing revenue in Q2 FY27, up from 10% a year earlier. On 23 September 2026 it incorporated a wholly owned step-down subsidiary in Delaware, USA. Management names international geographies as a priority for capital and leadership attention.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Singapore and Middle East operations acquired 'about a year back' as of July 2026 (T2); US subsidiary incorporated 23 September 2026 (F038).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 51,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No rupee revenue is stated. 14.8% of the ₹190 crore segment revenue works out to roughly ₹28 crore in Q2 FY27, under 1% of company sales (my arithmetic). The global share fell from 17.3% in Q1 FY27 after the company stepped away from low-margin mandates. The CEO gave the global EBITDA margin as 4.3% while the segment head said it rose to 5% from 3%.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Roughly ₹28 crore a quarter (about ₹110 crore annualised) against sales of ₹12,026 crore is about 0.9%. Even at the stated 51% growth it would be near 2-3% in three years, and the latest quarter's share fell as low-margin work was dropped; no target is given.",
+    "earnings_effect": "Currently lower margin than the India specialised business (4.3-5% against 7.6%), and the front-loaded team build pulled segment margin down in Q1 FY27. Management calls it a higher-margin business in the long run than general staffing.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our global business is growing as well, with revenue up by about 51% over last year."
+     },
+     {
+      "doc": "T1",
+      "quote": "We stepped away from some low-margin mandates globally, and our global operating margin has gone up to 5%, up from 3% in the last quarter."
+     },
+     {
+      "doc": "F038",
+      "quote": "The Corporation is incorporated on September 23, 2026, under the laws of the State of Delaware, United States of America."
+     }
+    ],
+    "watch": "The base is tiny, the US entity has only just been incorporated with no business described, and the margin is still below the India business."
+   },
+   {
+    "name": "Associate care services (earned wage access, loans, learning, rewards sold directly to associates)",
+    "kind": "product",
+    "what": "TeamLease has rolled out paid services sold directly to its deployed associates: earned wage access, loans, learning and assessment, and curated rewards. Management describes this as revenue that does not rise in line with headcount. The Q2 FY27 presentation shows 31% of associates on these platforms as premium-paying.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described as the 'rollout of new direct-to-associate offerings' on the February 2026 call (T4).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue or profit figure is disclosed for these services.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, pricing or target. Against gross billings of about ₹12,000 crore that are mostly pass-through salaries, any fee income would be a very small share of sales; its relevance is to profit, not sales.",
+    "earnings_effect": "Management says the offerings strengthen pricing and margins, help retention and build non-linear revenue; no figures are given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our associate care offerings continue to expand and continue to build non-linear revenue."
+     },
+     {
+      "doc": "T2",
+      "quote": "Our direct associate offerings, be it earned wage access, loans, learning, assessment and curated rewards continue to build nonlinear revenue."
+     }
+    ],
+    "watch": "The contribution has never been quantified, so there is no way to tell from the documents whether it is material."
+   },
+   {
+    "name": "In-house hiring technology and associate lifecycle system overhaul",
+    "kind": "technology",
+    "what": "The company has invested in its own hiring technology (the presentation names Hiretech, an AI-based search engine) and is rebuilding its associate lifecycle system from the ground up, with full rollout expected in Q4 FY27. It is also joining its client and associate databases and automating process-heavy work. This is an internal cost and capability change, not a new revenue line.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Hire-tech investments made over the last 18 months to two years; the lifecycle system overhaul is partway through as of November 2026 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Double-digit year-on-year growth in the absolute profit of the general staffing vertical (T1).",
+     "market": null
+    },
+    "numbers_note": "Stated effects: cost per hire down almost 30% in general staffing and almost 40% in specialised staffing over 18 months; own sourcing was 31% of gross joinees in Q2 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It adds no sales of its own; the documents size it only through lower cost per hire, so there is nothing to set against sales.",
+    "earnings_effect": "Lower cost per hire and operating leverage in general staffing, though for now the related spending on technology, brand and people is weighing on margins: corporate cost was ₹8 crore in Q2 FY27 against ₹4 crore a year earlier.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But if I have to take it an average level over the last 18 months, through our investments in hire tech, we have brought down the cost per hire by almost 30% within general staffing business, and in specialized staffing by almost 40%."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are partway through a ground-up overhaul of our associate lifecycle system, with some elements already live, more going live in Q3, and a full rollout expected in Q4."
+     }
+    ],
+    "watch": "Operating leverage depends on volumes returning, and general staffing headcount fell by a net 5,500 in Q2 FY27 while the general staffing margin stayed near 1%."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-12-14",
+    "kind": "acquisition",
+    "with": "Broadllyne Infoservices Private Limited and Mr. Shantanu Rooj (buyers)",
+    "what": "This is a sale by TeamLease, not a purchase: it signed a share purchase agreement to sell its entire 77.67% stake in TeamLease EdTech, the largest part of its Other HR Services segment (₹39 crore of revenue in Q2 FY27). The filing excerpts give no sale price.",
+    "opens": "Nothing new; it takes the company out of EdTech and frees capital and management attention for higher-margin businesses, in line with the stated portfolio realignment.",
+    "value_cr": null,
+    "doc": "F057",
+    "quote": "a Share Purchase Agreement with Broadllyne Infoservices Private Limited and Mr. Shantanu Rooj for the sale of the Company's entire 77.67% shareholding in TL EdTech."
+   },
+   {
+    "date": "2026-09-21",
+    "kind": "joint_venture",
+    "with": "Crystal HR and Security Solutions Private Limited",
+    "what": "This is an exit from a joint venture: TeamLease used its put option to sell back its 30% stake, bought under an agreement dated January 2025, and recovered its original investment of about ₹10 crore.",
+    "opens": "Nothing new; it takes the company out of the SaaS side of HR tech, which management said is under pressure from AI.",
+    "value_cr": 10,
+    "doc": "T1",
+    "quote": "Amit, we have invested about INR10 crores to acquire the 30% stake, and we recovered that INR10 crores."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Small specialised staffing operations in Singapore and the Middle East (names not given)",
+    "what": "Bought around mid-2025, slightly more than a year ago, as the starting base for the international specialised staffing business.",
+    "opens": "A first presence outside India for specialised staffing, since extended with a US subsidiary incorporated in September 2026.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "So about a year back, we have acquired a small operations in Singapore and Middle East, which is like a very small opening balance that we got."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The four Labour Codes are being implemented. Management expects them to push work from unorganised contractors to large compliant staffing firms over time, but in November 2026 said it does not expect market consolidation in the immediate coming quarters.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "a single central license, uniform wage definitions, mandatory formal employment letter, all of these raise the compliance bar in a way that will structurally favor large organized players like us over unorganized contractors."
+   },
+   {
+    "condition": "Global capability centres keep setting up and hiring in India, and are the main source of demand for specialised staffing.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "GCCs are still the biggest driver of demand for us."
+   },
+   {
+    "condition": "Large BFSI clients are cutting outsourced headcount through their own productivity and cost programmes. This follows a regulation-driven in-sourcing of about 28,000 associates by one large NBFC client in FY26.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Sectorally, BFSI declined for us in aggregate, but not because we lost the ground commercially."
+   },
+   {
+    "condition": "AI is reducing volume hiring of conventional IT roles while raising demand for scarcer, higher-priced AI, data and cloud skills.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As companies move from trying out AI to actually using it at scale, they will need more specialized AI-ready talent."
+   },
+   {
+    "condition": "The EPF wage ceiling was raised in September 2026 with immediate effect. The cost passes through to clients, but it lowers associates' take-home pay, creating a retention risk, and it complicated clients' budgeting.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Both raise statutory employer cost, which is contractually recoverable from our clients under existing agreements."
+   }
+  ],
+  "summary": "Nothing at TeamLease is a wholly new business; what is new is a shift of weight towards specialised staffing for global capability centres, with an AI talent programme (ATLIS), a build-operate-transfer offering and a small international arm layered on top. Specialised staffing is about ₹190 crore a quarter, roughly 6% of sales, growing 15% a year against 1.5% for the company, and could reach about 8-9% of sales in three years. Its effect on profit is far larger than on sales, because it earns about a 7% EBITDA margin against about 1% in general staffing and already gives about 30% of operating EBITDA. The international business is under 1% of sales, and ATLIS and the associate care services have no disclosed revenue. The company is also shrinking its portfolio: it exited the Crystal HR joint venture at cost and, after the November call guided 15-20% growth for HR services, agreed in December 2026 to sell its 77.67% stake in TeamLease EdTech, the largest part of that segment; no price is given in the filing excerpts. It holds ₹350 crore of net free cash after a ₹238 crore buyback and says it is evaluating margin-accretive acquisitions, but nothing is at an advanced stage. Still unproven are a return to headcount growth in general staffing (92% of sales, net headcount down in Q2 FY27), the 8-9% specialised margin target, and any real benefit from the Labour Codes.",
+  "nothing_new_because": null
+ }
+}

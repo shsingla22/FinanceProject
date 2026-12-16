@@ -1,0 +1,946 @@
+{
+ "symbol": "LAURUSLABS",
+ "stamp": "a1edb62b85a8c82a059dce6450f31a29",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:17:33",
+ "usage": {
+  "input": 115319,
+  "output": 19472,
+  "seconds": 167
+ },
+ "cost_usd": 1.701432,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7822.0,
+   "sales_prev_ttm_cr": 6358.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2206.0,
+   "sales_growth_latest_quarter": 0.33454325468844526,
+   "opm_pct": 34.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 100
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106841291",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106716671",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106609869",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106510132",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106834256",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-18",
+    "title": "Investor presentation",
+    "doc_id": "106784786",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — Update on Acquisition",
+    "doc_id": "106475183",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — Update on Acquisition",
+    "doc_id": "106475377",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Laurus Labs Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106506165",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a press release dated January 23, 2026, titled \"Press Release on the Unaudited Financial Results for the quarter and nine-months endedDecember 31, 2025\".",
+    "doc_id": "106506175",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — ESG Score given by SES ESG Research Private Limited",
+    "doc_id": "106541363",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Updates — 'Laurus Labs recognized for Sustainability Leadership by S&P Global'.",
+    "doc_id": "106542484",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106543819",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Updates — 'Update on Meetings of Unsecured Creditors in relation to the Composite Scheme of Arrangement'.",
+    "doc_id": "106582342",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Laurus Labs Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106605644",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106605651",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated April 30, 2026, titled \"Press Release for Q4 FY26\".",
+    "doc_id": "106605665",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106605676",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106605687",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106605690",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106605788",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'Inclusion of Laurus Labs in Dow Jones Best-in-Class (DJ BIC) Indices'.",
+    "doc_id": "106634064",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Updates — 'Allotment of ESOP'.",
+    "doc_id": "106654997",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Updates — 'Business Responsibility and Sustainability Reporting (BRSR)'.",
+    "doc_id": "106657520",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "General Updates — Letter To Shareholders Regarding Annual Report",
+    "doc_id": "106657832",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — Appointment of Independent Directors at the 21st Annual General Meeting of the Company",
+    "doc_id": "106684966",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — Completion of tenure of Independent Director",
+    "doc_id": "106688054",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Laurus Labs Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106709663",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106709667",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"Press Release for Q1 FY27\".",
+    "doc_id": "106709674",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "General Updates — Update On Composite Scheme of Arrangement",
+    "doc_id": "106711080",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — Allotment of ESOP",
+    "doc_id": "106712390",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — Intimation of ESG Score given by NSE Sustainability Ratings and Analytics Limited",
+    "doc_id": "106735399",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — Update on Acquisition",
+    "doc_id": "106808684",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — Update on Acquisition",
+    "doc_id": "106817798",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — ESG rating by CARE ESG Ratings Limited",
+    "doc_id": "106817823",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Laurus Labs Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834184",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106834205",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — Acquisition",
+    "doc_id": "106834223",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — appointment of Mr. Kundan Kumar Jha as Joint Company Secretary of the Company w.e.f. November 1, 2026",
+    "doc_id": "106834235",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Press Release on the Financial Results for the quarter and half-year ended September 30, 2026 along with the acquisition of Galenvs Sciences.\".",
+    "doc_id": "106834315",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Updates — 'Clarification on sale of equity shares by Promoters of the Company'.",
+    "doc_id": "106864027",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'Change in the Corporate Office address of Registrar and Transfer Agent (RTA) of the Company'.",
+    "doc_id": "106875901",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Laurus Labs is a contract developer and manufacturer of drug ingredients and finished medicines, selling mainly to global pharma companies and generic customers; management says domestic sales are under 20% of the total. In the half year to September 2026 (revenue ₹4,233 crore, up 31%), CDMO work for innovator, on-patent drugs was 42% of sales (small molecules 40%, the fermentation unit Laurus Bio 2%). Affordable Medicines (generics) was 58%, split between APIs at 30% and finished formulations at 28%. Antiretroviral (HIV) products, once two-thirds of sales, were ₹1,404 crore, about a third of the half year's revenue.",
+  "new": [
+   {
+    "name": "Small-molecule CDMO moving into commercial supply",
+    "kind": "business_line",
+    "what": "Contract development and manufacture of APIs for innovator, on-patent drugs in human and animal health. The business is not new, but it has only now become large: three new-drug APIs went commercial in the 18 months to January 2026, and about 55% of its revenue came from commercial supplies in Q1 FY27. It is the main reason company sales and margins have jumped.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "CDMO share of sales rose from 13% six years ago to over 30% in FY26; three commercial new-drug APIs were supplied in the 18 months to January 2026",
+    "numbers": {
+     "revenue_cr": 1710,
+     "revenue_period": "H1 FY27 (April-September 2026)",
+     "share_of_sales_pct": 40,
+     "growth_pct": 77,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "At least 50% of company revenue from the CDMO segment by FY30",
+     "market": "Global small-molecule CDMO market about US$85 bn growing over 7% a year; Indian market about US$2 bn growing over 14% a year (2025-34)"
+    },
+    "numbers_note": "FY26 small-molecule CDMO revenue was ₹1,896 crore (up 38%); Q2 FY27 was ₹875 crore (up 86%). The company gives no order book and no segment margins.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "It is already 40% of H1 FY27 sales (₹1,710 crore of ₹4,233 crore) and management targets at least 50% of revenue from CDMO by FY30. Management says it has visibility for the next 18 to 24 months.",
+    "earnings_effect": "CDMO carries the highest gross margin of the three segments, and commercial supplies earn more than development work. The mix shift and operating leverage lifted gross margin to 63% and EBITDA margin to 34.5% in Q2 FY27, from 26.0% a year earlier. Management commits only to gross margin above 60% and EBITDA above 30%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Coming to the small molecule CDMO, the business has continued to deliver robust operational execution in Q2, reporting an 86% growth with the sales of INR875 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "So in the small molecule CDMO business, about 55% of revenue came from commercial supplies."
+     },
+     {
+      "doc": "T2",
+      "quote": "At this point, we are very comfortable to say that by FY '30, we will definitely reach our target of at least 50% of revenue come from CDMO segment."
+     }
+    ],
+    "watch": "Management itself calls the business lumpy, discloses no programme or customer detail, and Q1 to Q2 growth in CDMO was only about ₹40 crore, so the 77-86% growth rates will not persist on the larger base."
+   },
+   {
+    "name": "Peptide CDMO at commercial scale",
+    "kind": "technology",
+    "what": "Laurus has commissioned a commercial-scale peptide manufacturing block in Vizag covering synthesis, purification and isolation, with over 16,000 litres of solid-phase synthesis volume, and is expanding it further. It makes full peptide APIs, not just fragments, and says it has programmes in GLP-1 and non-GLP-1 classes at development, scale-up and validation stages. This is a new modality for the CDMO business and the one investors asked about most.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Block was due for validation in Q2 FY27 and was reported commissioned on the October 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Validation batches in broadly 12 to 18 months; commercial revenues around the '29 time frame",
+     "market": null
+    },
+    "numbers_note": "Management declined to disclose peptide capex, asset turn, committed capacity or customers.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only reactor volume (over 16,000 litres) and timing: validation in 12 to 18 months and commercial revenue around 2029. With no capex, revenue or contract figure, it cannot be sized, and commercial sales fall at the edge of a three-year view.",
+    "earnings_effect": "Not stated. It is in the investment phase now; management says utilisation of the block will be fairly high even during validation campaigns.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We commissioned commercial-scale peptide manufacturing block. Our current reactor volume for solid-phase peptide synthesis is over 16,000 liters, and we have taken up a significant further expansions to meet diverse program requirements."
+     },
+     {
+      "doc": "T1",
+      "quote": "For the commercial revenues, we expect somewhere around the '29 time frame for some of these peptide capacities that we are talking about today."
+     },
+     {
+      "doc": "T1",
+      "quote": "Broadly speaking, 12 to 18 months is the number that you can take."
+     }
+    ],
+    "watch": "The programmes are clinical-stage and can slip or fail, and no commercial peptide contract, customer or revenue has been disclosed."
+   },
+   {
+    "name": "Unit 7 greenfield API site and ₹3,000 crore capex programme",
+    "kind": "capacity",
+    "what": "Laurus is building a new large-scale API site in Vizag (Unit 7) with over 2,000 cubic metres of reactor volume, against just over 9,000 kilolitres now in operation. The first block was due for commercial validation by March 2027, with four more in FY28. It is part of more than ₹3,000 crore of capex over FY27 and FY28, which management says is tied to identified customers and products; a further 500-plus acre land parcel is being handed over by the state government.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "FY27 capex guidance was raised from ₹1,000 crore to ₹1,500 crore to ₹2,000 crore during 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3000,
+     "target": "More than ₹3,000 crore capex over FY27 and FY28, then around ₹1,500 crore a year; asset turnover of 1.1x in the medium term",
+     "market": null
+    },
+    "numbers_note": "The ₹3,000 crore is the company-wide capex for FY27-28 (API, peptides, formulations, fermentation, gene therapy and ADC), not Unit 7 alone. H1 FY27 capex was ₹864 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Unit 7 adds over 2,000 cubic metres to about 9,000 kilolitres in operation, roughly 22% more reactor volume. If the new volume earns in proportion to the existing volume, it would be in the 10-25% band three years out.",
+    "earnings_effect": "Heavy capex has made free cash flow slightly negative in H1 FY27 and holds back return on capital (22.5% in H1 against a 25% aim). Management expects asset turnover to rise from 1.0x towards 1.1x as assets fill.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We are creating a large manufacturing greenfield project, Unit 7, and the first production will be ready for commercial validation by March '27 and four additional manufacturing during the next financial year FY '28 with a combined reactor volume of over 2,000 cubic meters."
+     },
+     {
+      "doc": "T1",
+      "quote": "So as we guided INR3,000 crores capex for '27, '28 is the right number."
+     },
+     {
+      "doc": "T1",
+      "quote": "The company's total reactor volume for small molecules API in operation has now reached over 9,000 kiloliters, and we will continue to expand further."
+     }
+    ],
+    "watch": "The capacity is being built ahead of commercial approvals of customers' drugs; if programmes slip, asset turnover and return on capital fall as they did in FY24-25."
+   },
+   {
+    "name": "Finished-dose capacity expansion and integrated CMO for a European partner",
+    "kind": "capacity",
+    "what": "Formulation capacity was raised 20% to 12 billion units in FY26, largely for an existing European contract-manufacturing partner, alongside new launches in North America. Finished-dose revenue grew 27% in H1 FY27 and 31% in Q2. It is more of an existing business, but it is the second driver of current growth after CDMO.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "New oral-solid capacity became operational in Q3 FY26 and ramped from Q1 FY27",
+    "numbers": {
+     "revenue_cr": 1179,
+     "revenue_period": "H1 FY27 (all finished-dose formulations, ARV and non-ARV)",
+     "share_of_sales_pct": 28,
+     "growth_pct": 27,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The revenue figure is the whole formulations line, not the new capacity alone; the company does not split out the European CMO contract.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Formulations as a whole are already 28% of H1 FY27 sales (₹1,179 crore of ₹4,233 crore). The increment from the new capacity alone is not disclosed.",
+    "earnings_effect": "Formulations carry a higher gross margin than APIs but lower than CDMO, by management's ranking.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "The oral solid facility expansion is progressing well. A significant part of the plant capacity became operational during the quarter and is currently undergoing ramp-up activities in line with the plan."
+     },
+     {
+      "doc": "T1",
+      "quote": "Revenues from the affordable medicines stood at INR1,302 crores in Q2, which represents a strong 15% year-on-year growth."
+     }
+    ],
+    "watch": "ARV revenue is flat at about ₹2,500-2,800 crore a year and management declined to give a growth percentage for the generics division."
+   },
+   {
+    "name": "Laurus Bio commercial fermentation plant (LB-4, Vizag)",
+    "kind": "capacity",
+    "what": "Laurus Bio makes enzymes, animal-origin-free cell-culture ingredients and precision-fermentation products for customers. Its Bangalore fermenters are full, and a new Vizag plant of over 400 kilolitres (management said 500,000 litres on the latest call) was to be qualified in the December 2026 quarter, against about 240 kilolitres today. The first products are industrial, non-pharma ones moved from Bangalore, with room to expand beyond 1 million litres.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Majority stake acquired in 2021; the Vizag plant is due on stream at the end of 2026, with commercial supplies possibly from Q1 FY28",
+    "numbers": {
+     "revenue_cr": 64,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 2,
+     "growth_pct": -16,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Trials in Q4 FY27, commercial supplies may start in Q1 FY28; management wants about 18 months to judge which fermentation programmes take off",
+     "market": null
+    },
+    "numbers_note": "Management put the annual run-rate at give or take ₹200 crore in July 2026. Capex for LB-4 is not disclosed. Laurus invested a further ₹35 crore in Laurus Bio in December 2025 and holds 75.61%.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Revenue is about ₹200 crore a year, roughly 2.5% of trailing sales of ₹7,822 crore, and fermentation capacity is set to rise from about 240 kilolitres to more than 640 kilolitres. Even a full ramp stays small against total sales.",
+    "earnings_effect": "Revenue fell 16% in H1 FY27 on campaign phasing. In April 2026 management cited ₹35-40 crore EBITDA on ₹185-190 crore revenue; an investor's suggestion of a roughly ₹50 crore H1 net loss was not answered on the call.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Actual commercial supplies may start in Q1 FY28."
+     },
+     {
+      "doc": "T2",
+      "quote": "See, that business currently giving give or take INR200 crores right now."
+     },
+     {
+      "doc": "T3",
+      "quote": "Now they have gone up significantly we are closer INR185 crores, INR190 crores revenue with INR35 crores, INR40 crores EBITDA levels now."
+     }
+    ],
+    "watch": "Management says not all the fermentation products it is banking on will succeed, and the terms of customer capacity reservations were not disclosed."
+   },
+   {
+    "name": "KRKA joint-venture formulation plant, Hyderabad",
+    "kind": "partnership",
+    "what": "A 49:51 joint venture with KRKA d.d. of Slovenia is building a formulation plant in Hyderabad to supply European and some Asia-Pacific markets, with Laurus supplying the APIs. Phase 1 (3 billion general tablets plus 100 million high-potency units) is due to start in mid-2027, with a further 5 billion tablets in Phase 2. Laurus put in ₹49 crore in December 2025 and ₹107.8 crore in October 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Phase 1 blocks due to open in mid-2027; validation and filings follow",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 800,
+     "target": "Meaningful revenues in '28, '29",
+     "market": null
+    },
+    "numbers_note": "The ₹800 crore is the JV's plant cost as described in July 2026 (₹400 crore invested, another ₹400 crore needed, part funded by a loan from the partner). Laurus holds 49%, and the documents do not say how the JV's sales will show in Laurus's reported revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (3 billion tablets in Phase 1, against Laurus's own 12 billion) and timing, but no revenue target. Laurus holds only 49% and the accounting treatment of JV sales is not stated.",
+    "earnings_effect": "Not stated. It is in the investment phase until validations and filings are done.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So '28, '29, we should see meaningful revenues."
+     },
+     {
+      "doc": "T2",
+      "quote": "Currently, we have invested so far INR400 crores. And then that facility needs another INR400 crores."
+     },
+     {
+      "doc": "F029",
+      "quote": "Consequent to this investment, the total holding of the Company in KRKA is 262,150,000 equity shares of INR 10/- each and the percentage of shareholding by the Company shall remain same at 49%."
+     }
+    ],
+    "watch": "Revenue depends on validations and regulatory filings after mid-2027, and Laurus owns a minority of the venture."
+   },
+   {
+    "name": "Oligonucleotides through Galenvs Sciences (Canada)",
+    "kind": "acquisition",
+    "what": "On 29 October 2026 the board approved buying 60% of Galenvs Sciences, a Montreal contract research firm in custom oligonucleotide synthesis and magnetic-nanoparticle purification, for US$3.75 million. Laurus plans to pair Galenvs's early-stage know-how with its own large-scale manufacturing, to offer RNA/DNA drug development as a service. It has no oligonucleotide customer today.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval and definitive agreement on 29 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 32,
+     "capex_cr": null,
+     "target": null,
+     "market": "About US$11 bn-plus by 2030, growing 22-24% a year (company presentation)"
+    },
+    "numbers_note": "US$3.75 million converted at ₹85 per US$, as the documents give no rate; about ₹32 crore. This is the purchase price, not an order.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The purchase price is about ₹32 crore against trailing sales of ₹7,822 crore, and Laurus has no oligonucleotide customer. The CEO said he does not expect it to reach ARV scale in four to five years, but gave no figure.",
+    "earnings_effect": "Not stated. Management said only that it should add significant value in the near to medium term.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But our investment in oligo peptide start-up for Galenvs in Canada, we have no customer right now in oligos."
+     },
+     {
+      "doc": "F032",
+      "quote": "The Company proposes to invest a total of USD 3.75 million, which includes primary infusion of USD 2.75 million and a secondary acquisition of USD 1.00 million"
+     },
+     {
+      "doc": "T1",
+      "quote": "ARV is a mammoth, but I don't expect the oligos will go to ARV level in the next 4, 5 years."
+     }
+    ],
+    "watch": "This is a small early-stage platform with no Laurus customers yet, and manufacturing infrastructure in India still has to be built."
+   },
+   {
+    "name": "Peptide resins through SI & C Resins",
+    "kind": "acquisition",
+    "what": "The board approved buying 52% of SI & C Resins, a Hyderabad maker of solid-support resins and chromatography media, for ₹32.5 crore, with up to ₹30 crore more as needed. It brings in-house a raw material that management says is 10% to 20% of peptide raw-material cost. It is backward integration for the peptide business, not a revenue line.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval on 29 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 32.5,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹32.5 crore is the purchase price for 52%, at a pre-money valuation of ₹30 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The company was valued at ₹30 crore before the investment, and the CEO said the investment will not give much financial benefit; it is for supply security.",
+    "earnings_effect": "Little direct financial benefit, by management's own statement; it lowers supply risk and cost in peptide manufacturing.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our investment in peptide resins is not going to give so much a financial benefit, but it will strengthen our position in our peptide synthesis."
+     },
+     {
+      "doc": "F033",
+      "quote": "The Company proposes to invest a total of Rs. 32.50 Crores by way of primary acquisition of 10,833 equity shares, equivalent to 52% of post-issue equity capital on Closing"
+     }
+    ],
+    "watch": "Its value depends entirely on the peptide business reaching commercial scale."
+   },
+   {
+    "name": "Antibody-drug conjugates and gene therapy platform",
+    "kind": "technology",
+    "what": "Laurus is building a GMP facility in Hyderabad for ADCs and gene therapy, covering payload-linker, conjugation and fill-finish, with qualification expected by end 2027. Process-development labs are running, a high-potency (OEB 5) payload-linker facility has been commercialised, and two preclinical ADC assets were in-licensed from Aarvik Therapeutics for India. All spending is expensed, not capitalised.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Process-development labs operational in Q3 FY26; Aarvik agreement in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 213,
+     "target": "No meaningful ADC or gene therapy revenue for at least 24 months from January 2026; in-licensed ADCs need 3 to 4 years in India",
+     "market": null
+    },
+    "numbers_note": "US$25 million allocated to the GMP facility, converted at ₹85 per US$, as the documents give no rate.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management expects no meaningful revenue for two years from January 2026, the facility qualifies only by end 2027, and the in-licensed assets are preclinical, 3 to 4 years from any Indian launch.",
+    "earnings_effect": "A drag for now: it pushed R&D to 5.8% of sales in Q1 FY27 and 4.3% in H1, and management says this area will not give returns in the near term.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We have allocated $25 million to the GMP facility which is under construction right now."
+     },
+     {
+      "doc": "T2",
+      "quote": "The first one is we signed a development and commercial agreement with Aarvik Therapeutics for 2 ADC molecules for India markets."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we just commercialized OEB 5 facility for payload linker now."
+     }
+    ],
+    "watch": "There is no revenue and no disclosed third-party ADC manufacturing contract; the in-licensed assets have not yet started toxicity studies."
+   },
+   {
+    "name": "Animal health CDMO, with crop science behind it",
+    "kind": "customer_class",
+    "what": "Within CDMO, Laurus now supplies APIs commercially for a few animal-health programmes and is adding dedicated capacity (Unit 10, LSPL Unit 2, and a GMP fermentation plant due in the second half of next year). Crop-science work for discovery-based companies has one commercial supply but is still described as minuscule. Human health remains by far the largest part.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Meaningful animal-health API shipments in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Crop science needs one to two more financial years for meaningful revenue",
+     "market": null
+    },
+    "numbers_note": "The company does not split CDMO revenue between human health, animal health and crop science. In July 2026 management said Laurus Bio and crop science together gave about ₹250 crore of revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, contract or capacity figure is given for animal health or crop science separately.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "In the Animal Health space within this year as well we've had some meaningful API shipments that we had undertaken."
+     },
+     {
+      "doc": "T1",
+      "quote": "We're also building a GMP-grade fermentation facility for some of the products in animal health. That will be operational second half of next year."
+     }
+    ],
+    "watch": "Its size is undisclosed, and crop science is still at registration and development stage."
+   },
+   {
+    "name": "CAR-T cell therapy through ImmunoACT",
+    "kind": "product",
+    "what": "ImmunoACT, in which Laurus has invested, sells the CAR-T therapy NexCar19 in India. It has done more than 750 infusions to September 2026 and opened a second plant in Navi Mumbai in March 2026 that can make over 2,500 treatments. A second therapy (BCMA, for multiple myeloma) has moved to Phase 2, and Cipla is the partner for South Africa.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Second GMP facility operational in March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "South Africa opportunity meaningful only from FY28, after local trials and approval",
+     "market": null
+    },
+    "numbers_note": "Management calls ImmunoACT an associate company on one call and a subsidiary on another; the documents do not say whether its sales are in Laurus's reported revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only infusion counts (over 750 cumulative) and capacity (over 2,500 treatments) are given, with no revenue or price, and the accounting treatment is not stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "In the cell therapy, our associate company ImmunoACT is already having commercial revenues and when it comes to gene therapy, we are at very initial stage of investments in antibody drug conjugates and gene therapy."
+     },
+     {
+      "doc": "P1",
+      "quote": "Continued progress >750 infusions as on Sep 2026"
+     }
+    ],
+    "watch": "Volumes are small against the new capacity, and what it contributes to Laurus's own accounts is not disclosed."
+   },
+   {
+    "name": "OLED materials with LORDIN (South Korea)",
+    "kind": "partnership",
+    "what": "Laurus signed a memorandum of understanding with LORDIN of South Korea to make chemically synthesised OLED display materials, an end-market outside pharma. The partner's programme is still in development and application testing. Management expects no meaningful revenue this year or next.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "MoU discussed on the January 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or market figure is given; management said in April 2026 it needs a few more quarters to see the demand outlook.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "That is an MoU that we had agreed upon with LORDIN and we don't necessarily expect to see any meaningful revenues this year or the next, but that gives us an opportunity to potentially play in this very lucrative market."
+     }
+    ],
+    "watch": "It is an MoU on a partner's development-stage product, with no orders."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-07-24",
+    "what": "A new big-pharma client was onboarded for the CDMO business; no contract value, product or name was disclosed.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We have onboarded a big pharma client with significant opportunities ahead of us."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-29",
+    "kind": "acquisition",
+    "with": "Galenvs Sciences Inc. (Canada)",
+    "what": "Board approval to acquire 60% for US$3.75 million at a pre-money valuation of US$3.5 million.",
+    "opens": "Oligonucleotide (RNA/DNA) synthesis and magnetic-nanoparticle purification, a modality where Laurus has no customers yet.",
+    "value_cr": 32,
+    "doc": "F032",
+    "quote": "The Company proposes to invest a total of USD 3.75 million, which includes primary infusion of USD 2.75 million and a secondary acquisition of USD 1.00 million"
+   },
+   {
+    "date": "2026-10-29",
+    "kind": "acquisition",
+    "with": "SI & C Resins Private Limited (Hyderabad)",
+    "what": "Board approval to acquire 52% for ₹32.5 crore, with up to ₹30 crore of further investment as needed.",
+    "opens": "In-house supply of solid-support resins and chromatography media for peptide synthesis and purification.",
+    "value_cr": 32.5,
+    "doc": "F033",
+    "quote": "The Company proposes to invest a total of Rs. 32.50 Crores by way of primary acquisition of 10,833 equity shares, equivalent to 52% of post-issue equity capital on Closing"
+   },
+   {
+    "date": "2026-10-14",
+    "kind": "joint_venture",
+    "with": "KRKA d.d., Novo mesto (Slovenia)",
+    "what": "Laurus invested ₹107.8 crore by rights issue in KRKA Pharma Private Limited, keeping its 49% stake, to fund the Hyderabad formulation plant; it had invested ₹49 crore in December 2025.",
+    "opens": "A formulation plant for European and Asia-Pacific markets, using Laurus APIs, with high-potency and general oral-solid lines.",
+    "value_cr": 107.8,
+    "doc": "F029",
+    "quote": "Consequent to this investment, the total holding of the Company in KRKA is 262,150,000 equity shares of INR 10/- each and the percentage of shareholding by the Company shall remain same at 49%."
+   },
+   {
+    "date": "2026-07-24",
+    "kind": "licence",
+    "with": "Aarvik Therapeutics",
+    "what": "Development and commercial agreement in-licensing two preclinical antibody-drug conjugate assets for India.",
+    "opens": "Access to conjugation, purification and fill-finish know-how for ADCs, and two own oncology candidates for India.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "The first one is we signed a development and commercial agreement with Aarvik Therapeutics for 2 ADC molecules for India markets."
+   },
+   {
+    "date": "2025-12-23",
+    "kind": "acquisition",
+    "with": "Laurus Bio Private Limited (subsidiary)",
+    "what": "Further investment of about ₹35 crore in preference shares, taking the holding to 75.61% on a fully diluted basis.",
+    "opens": "Funds the fermentation business and its Vizag expansion.",
+    "value_cr": 35,
+    "doc": "F002",
+    "quote": "Upon this additional investment, the shareholding of the Company in Laurus Bio is 75.61% on fully diluted basis."
+   },
+   {
+    "date": "2026-01-23",
+    "kind": "mou",
+    "with": "LORDIN (South Korea)",
+    "what": "Memorandum of understanding to supply chemically synthesised OLED materials.",
+    "opens": "A non-pharma end-market, display materials.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "That is an MoU that we had agreed upon with LORDIN and we don't necessarily expect to see any meaningful revenues this year or the next, but that gives us an opportunity to potentially play in this very lucrative market."
+   },
+   {
+    "date": "2026-01-23",
+    "kind": "partnership",
+    "with": "Cipla (through ImmunoACT)",
+    "what": "Tie-up to take ImmunoACT's CAR-T therapy to South Africa; some milestone payments have been received.",
+    "opens": "A first overseas market for the cell therapy, meaningful only from FY28 after local trials and approval.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "But there are some milestones even already received from Cipla."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Innovator drug companies are outsourcing more complex API work to trusted contract manufacturers with large capacity.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "The underlying demand momentum for complex APIs remains strong, driving increase of outsourcing activities with trusted partners like Laurus, which operates in advanced technology platforms, offering leading solutions in both chemistry and biology with large manufacturing capacities."
+   },
+   {
+    "condition": "The global geopolitical landscape is helping new-business conversations with customers, though management says fundamentals decide the business.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "With that being said, I think the global landscape has been a tailwind for potential conversations with customers, but the fundamentals need to be sound and that will only drive the businesses, our understanding is this."
+   },
+   {
+    "condition": "Fast growth in peptide drugs, both GLP-1 and non-GLP-1, is driving demand for peptide manufacturing capacity.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Rapid expansion in GLP-1 and non-GLP-1 peptide drugs"
+   },
+   {
+    "condition": "Generic API prices, including antiretrovirals, have stabilised after earlier steep cuts.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And regarding the pricing for APIs, they have stabilized, though there is a lot of geopolitical pressure, our supply chain resilience has helped us stabilize those prices."
+   },
+   {
+    "condition": "Global conflicts raised solvent prices and put pressure on raw-material supply and logistics; the company reports no production disruption.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "In quarter 4 of FY '26 some impact was there because of the solvent price increase."
+   }
+  ],
+  "summary": "What is new at Laurus Labs is mostly a change of scale: its small-molecule CDMO business for innovator drugs has moved into commercial supply and reached ₹1,710 crore in H1 FY27, up 77% and 40% of sales. Management targets at least half of revenue from CDMO by FY30, and because CDMO is the highest-margin segment, EBITDA margin has risen to 34.5% in Q2 FY27 from 26.0% a year earlier. Behind that sits a capex programme of over ₹3,000 crore for FY27-28, including the Unit 7 API site (about 22% more reactor volume), a commissioned commercial-scale peptide block, a fermentation plant about to start, and the KRKA formulation joint venture due in mid-2027. The genuinely new modalities are all small or pre-revenue: peptides expect commercial revenue only around 2029, oligonucleotides (Galenvs, about ₹32 crore) have no customers, ADC and gene therapy expect no meaningful revenue before 2028, and Laurus Bio is about 2% of sales and shrank 16% in H1. So over three years the earnings case rests on existing commercial CDMO programmes and filling new API capacity, not on the new modalities. Still unproven are the peptide contracts (no customer, capex or volume disclosed), whether lumpy CDMO supply holds at the current run-rate, and returns on heavy capex that has made free cash flow slightly negative. The company discloses no order book and no programme-level detail, and commits only to gross margin above 60% and EBITDA margin above 30%.",
+  "nothing_new_because": null
+ }
+}

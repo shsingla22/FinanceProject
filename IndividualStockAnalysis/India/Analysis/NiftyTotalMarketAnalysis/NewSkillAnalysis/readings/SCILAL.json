@@ -1,0 +1,520 @@
+{
+ "symbol": "SCILAL",
+ "stamp": "3bc83bb826038773bc2dadf75fc59ddb",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:32:13",
+ "usage": {
+  "input": 98114,
+  "output": 9251,
+  "seconds": 80
+ },
+ "cost_usd": 1.1549520000000002,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 28.0,
+   "sales_prev_ttm_cr": 23.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 8.0,
+   "sales_growth_latest_quarter": 0.33333333333333326,
+   "opm_pct": -53.0,
+   "industry": "Investment Company",
+   "broad_industry": "Finance",
+   "market_value_rank": 1234
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.",
+    "doc_id": "106453212",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — 'Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'",
+    "doc_id": "106457058",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106481437",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106516383",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Shipping Corporation Of India Land And Assets Limited has submitted to the Exchange, the Unaudited Standalone Financial Results for the period ended December 31, 2025.",
+    "doc_id": "106520030",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Board meeting held on February 04, 2026.",
+    "doc_id": "106520058",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106542643",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106547277",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.",
+    "doc_id": "106548263",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Cessation — Cessation of Mr Som Raj as Executive Director of the company w.e.f. February 23, 2026.",
+    "doc_id": "106555977",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Appointment — Appointment of Mr Nitin Khamesra as Executive Director of the company w.e.f. March 11, 2026.",
+    "doc_id": "106555987",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — signing of Memorandum of Understanding (MOU) with Synergy Marine Group, Singapore.",
+    "doc_id": "106580583",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Cessation — Cessation of Mr K Jayaprasad as Non- Executive Independent Director of the company.",
+    "doc_id": "106589513",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Shipping Corporation Of India Land And Assets Limited has informed the Exchange that the Board at its Meeting held on 05.05.2026 considered and approved the Audited Standalone Financial Results for the Quarter and Year ended 31.03.2026. Further, the Board has recommended dividend of Re. 0.55/- per equity share of face value of Rs. 10 each i.e. 5.50% per equity share, subject to approval of shareho",
+    "doc_id": "106609898",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — signing of Memorandum of Understanding (MOU) between the Shipping Corporation of India Limited (SCI) and NBCC (India) Limited for MTI, Powai.",
+    "doc_id": "106611561",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.",
+    "doc_id": "106639485",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106644448",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "General Updates — Communication sent to Shareholders as a part of Second 100 days Saksham Niveshak Campaign.",
+    "doc_id": "106655820",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — Communication sent to Shareholders requesting them to claim back their entitled Equity Shares from Demat Unclaimed Securities Suspense Escrow Account of the Company.",
+    "doc_id": "106666988",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — communication to physical shareholders for updating their KYC details.",
+    "doc_id": "106683391",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Shipping Corporation Of India Land And Assets Limited has submitted to the Exchange, the Unaudited Standalone Financial Results for the period ended June 30, 2026.",
+    "doc_id": "106724527",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — 'Intimation with respect to 05th Annual General Meeting to be held on 21.09.2026'.",
+    "doc_id": "106742326",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — the letter sent to Shareholders providing the weblink including the exact path for the 05th Annual Report for Financial Year 2025-26.",
+    "doc_id": "106749676",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106756950",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.",
+    "doc_id": "106758852",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Shipping Corporation Of India Land And Assets Limited has submitted to the Exchange, the Unaudited Standalone Financial Results for the period ended September 30, 2026.",
+    "doc_id": "106832877",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Updates — ' Shipping Corporation Of India Land And Assets Limited has informed the Exchange regarding 'Board comments on fine levied by the Exchange.''.",
+    "doc_id": "106866301",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106873950",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "SCILAL is a government-owned company formed to hold the non-core assets demerged from Shipping Corporation of India (SCI). It earns revenue from the Maritime Training Institute (MTI) at Powai, Mumbai (education, 75.90% of FY 2025-26 turnover) and from renting flats and office buildings in Mumbai and Kolkata, mostly to SCI (real estate, 24.10%). Revenue from operations was ₹23.30 crore in FY 2025-26, against ₹83.47 crore of other income that the annual report attributes to interest on the demerger funds. The company has no permanent employees and is run by SCI under a service level agreement.",
+  "new": [
+   {
+    "name": "Synergy Marine MoU for sponsored cadet training at MTI",
+    "kind": "partnership",
+    "what": "On 6 April 2026 SCILAL signed an MoU with Synergy Marine Group, Singapore, described in the annual report as one of the world's leading ship management companies, covering maritime training, research and knowledge exchange. The first phase is a Diploma in Nautical Studies programme at MTI for Synergy-sponsored cadets, with the first batch due from August 2026. It matters because MTI's nautical diploma course ran at 39% of approved capacity in FY 2025-26, limited partly by the training berths available on SCI's own ships.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "MoU signed 6 April 2026; first sponsored batch stated to commence from August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The MoU is also to explore the establishment of a Global Centre of Excellence in India dedicated to maritime data science, digital fleet operations and future skill pathways; no revenue target is given.",
+     "market": null
+    },
+    "numbers_note": "The documents give no fee, cadet count or revenue figure for the Synergy programme.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The nautical diploma course had 77 participants against an approved capacity of 200 in FY 2025-26, so there is room to fill. The documents state no cadet numbers or fees for Synergy, so it cannot be sized against the ₹28 crore of sales.",
+    "earnings_effect": "Not stated. The MTI segment made a loss of ₹8.80 crore in FY 2025-26 (₹6.90 crore the year before), so higher utilisation would be working against an existing loss.",
+    "evidence": [
+     {
+      "doc": "F012",
+      "quote": "Shipping Corporation of India Land and Assets Limited (SCILAL) has signed a Memorandum of Understanding (MOU) with Synergy Marine Group, Singapore to collaborate in the areas of maritime training, research and knowledge exchange."
+     },
+     {
+      "doc": "R1",
+      "quote": "The first batch of Synergy sponsored cadets will commence from August 2026."
+     }
+    ],
+    "watch": "An MoU is not a contract; no batch size, fee or duration is disclosed, and no document confirms that the August 2026 batch actually started."
+   },
+   {
+    "name": "Vadhvan Port (VPPL) sponsored GP Rating training",
+    "kind": "customer_class",
+    "what": "SCILAL signed an MoU with Vadhvan Port Project Ltd on 24 October 2025 to run GP Rating pre-sea courses at MTI for candidates sponsored by VPPL. The first group of 11 local youths began a six-month residential course on 1 January 2026. It adds a port-sponsored customer to MTI, but the first batch is very small.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "MoU dated 24 October 2025; first batch from 1 January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No fee or revenue figure is stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The first batch is 11 trainees, against 3,674 seafarers trained at MTI in FY 2025-26. No fee is stated and no larger batch is committed in the documents.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "the Company entered into a Memorandum of Understanding with Vadhvan Port Project Limited (VPPL) for conducting GP Rating Pre-Sea Training Courses for VPPL-sponsored candidates."
+     }
+    ],
+    "watch": "It is a skill-development scheme for villages near the port, with no stated volume commitment beyond the first 11 trainees."
+   },
+   {
+    "name": "NBCC MoU to upgrade and renovate the MTI Powai campus",
+    "kind": "capacity",
+    "what": "On 6 May 2026 SCI signed an MoU with NBCC (India) Limited for upgradation, construction and renovation of the MTI campus, which SCILAL owns. The annual report lists ageing buildings, limited hostel capacity, no in-house workshops, an outdated simulator and no swimming pool as weaknesses the work is meant to address. More hostel capacity and facilities are what would let MTI take more trainees and add courses.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "MoU signed 6 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No project cost, scope, timeline or added capacity is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capex, added seats or revenue expectation. They say only that the upgrade will be phased and that hostel capacity (currently up to 300) limits course utilisation.",
+    "earnings_effect": "Not stated; the report says the properties and MTI need substantial investment, and MTI is already loss-making.",
+    "evidence": [
+     {
+      "doc": "F015",
+      "quote": "The Shipping Corporation of India (SCI) has signed a Memorandum of Understanding (MOU) with NBCC (India) Limited for upgradation, construction and renovation of Infrastructure of Maritime Training Institute, Powai, an asset owned by Shipping Corporation of India Land and Assets Limited (SCILAL)."
+     }
+    ],
+    "watch": "The MoU was signed by SCI, not SCILAL, and nothing is said about cost, who pays, or when work starts."
+   },
+   {
+    "name": "First third-party lease of Shipping House, Kolkata",
+    "kind": "customer_class",
+    "what": "SCILAL leased two floors of Shipping House, Kolkata to the Office of the Chief Electoral Officer, Government of West Bengal during FY 2025-26, and two more floors in April 2026. Until now nearly all its real estate was rented to SCI, so this is the first disclosed outside tenant. The rent is not disclosed.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Two floors during FY 2025-26; two more in April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No rent or lease term is stated. The Kolkata building is 86,510 sq ft in total; the area of the four floors is not given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No rent is given. For scale only: real estate was 24.10% of FY 2025-26 turnover of ₹23.30 crore, and rent from SCI was ₹4.31 crore.",
+    "earnings_effect": "Not stated; the report describes it as a steady source of rental income.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "In this direction, a part of Shipping House, Kolkata, has been leased to the Chief Electoral Officer, West Bengal."
+     },
+     {
+      "doc": "R1",
+      "quote": "SCILAL successfully leased two floors of its Shipping House building in Kolkata during FY 2025–26 and an additional two floors in April 2026 to the Office of the Chief Electoral Officer, Government of West Bengal"
+     }
+    ],
+    "watch": "Rent, tenure and renewal terms are undisclosed, and the tenant is a single government office."
+   },
+   {
+    "name": "Revised lease and licence terms with SCI from 1 April 2026",
+    "kind": "order",
+    "what": "On 4 February 2026 the board approved changes to the terms on which SCILAL licenses commercial premises, residential flats and related facilities to SCI, effective 1 April 2026. Management expects this to enhance the revenue from those assets. SCI paid SCILAL ₹4.31 crore in FY 2025-26, which was 18.50% of revenue from operations.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Approved 4 February 2026; effective 1 April 2026",
+    "numbers": {
+     "revenue_cr": 4.31,
+     "revenue_period": "FY 2025-26 sales to SCI, before the revision",
+     "share_of_sales_pct": 18.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The revised framework is expected to enhance and rationalise the revenue stream of the Company from its licensed assets.",
+     "market": null
+    },
+    "numbers_note": "₹431 lakh converted to ₹4.31 crore. The size of the rent revision is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "SCI rentals were ₹4.31 crore, or 18.50% of FY 2025-26 revenue, before the change, and the new rates are not disclosed. Latest-quarter sales were up 33.3% year on year, but the documents do not attribute that rise to any cause.",
+    "earnings_effect": "Not stated; a higher rent on the same assets would add to profit with little extra cost, but the documents do not quantify it.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The revised arrangements, effective from 01 April 2026, are aimed at rationalisation of the existing terms and optimisation of asset utilisation. The revised framework is expected to enhance and rationalise the revenue stream of the Company from its licensed assets."
+     }
+    ],
+    "watch": "It is a related-party repricing of unknown size, and the framework agreement with SCI is valid only until SCI's disinvestment is completed."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Lease of four floors of Shipping House, Kolkata (two in FY 2025-26, two in April 2026); rent not disclosed",
+    "customer": "Office of the Chief Electoral Officer, Government of West Bengal",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "In this direction, a part of Shipping House, Kolkata, has been leased to the Chief Electoral Officer, West Bengal."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-06",
+    "kind": "mou",
+    "with": "Synergy Marine Group, Singapore",
+    "what": "Collaboration in maritime training, research and knowledge exchange, starting with a Diploma in Nautical Studies programme at MTI for Synergy-sponsored cadets",
+    "opens": "An outside ship manager as a sponsor of cadets at MTI, and a possible centre of excellence in maritime data science and digital fleet operations",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "Shipping Corporation of India Land and Assets Limited (SCILAL) has signed a Memorandum of Understanding (MOU) with Synergy Marine Group, Singapore to collaborate in the areas of maritime training, research and knowledge exchange."
+   },
+   {
+    "date": "2026-05-06",
+    "kind": "mou",
+    "with": "NBCC (India) Limited (signed by SCI)",
+    "what": "Upgradation, construction and renovation of the infrastructure of MTI Powai, which SCILAL owns",
+    "opens": "Modernised and possibly larger training and hostel facilities at MTI",
+    "value_cr": null,
+    "doc": "F015",
+    "quote": "The Shipping Corporation of India (SCI) has signed a Memorandum of Understanding (MOU) with NBCC (India) Limited for upgradation, construction and renovation of Infrastructure of Maritime Training Institute, Powai, an asset owned by Shipping Corporation of India Land and Assets Limited (SCILAL)."
+   },
+   {
+    "date": "2025-10-24",
+    "kind": "mou",
+    "with": "Vadhvan Port Project Limited (VPPL)",
+    "what": "GP Rating pre-sea training courses at MTI for VPPL-sponsored candidates; first 11 trainees from 1 January 2026",
+    "opens": "A port-sponsored customer for MTI's ratings course",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "the Company entered into a Memorandum of Understanding with Vadhvan Port Project Limited (VPPL) for conducting GP Rating Pre-Sea Training Courses for VPPL-sponsored candidates."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Growth in the global fleet raises demand for trained seafarers",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The global increase in vessels presents a significant growth opportunity for MTI's maritime programs."
+   },
+   {
+    "condition": "Government maritime policy (Maritime India Vision 2030, Amrit Kaal Vision 2047) backs maritime skilling",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Maritime India Vision 2030 and Maritime Amrit Kaal Vision 2047 have laid a strong foundation for developing world-class maritime infrastructure, enhancing logistics efficiency and creating a highly skilled maritime workforce."
+   },
+   {
+    "condition": "Competition from private maritime training institutes with stronger marketing and newer infrastructure",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "MTI operates in a competitive environment alongside several private maritime training institutes that actively promote their courses"
+   },
+   {
+    "condition": "Changing international and Indian training regulations require continuing investment in simulators, curriculum and faculty",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Delays in adapting to these changes may affect the institute's competitiveness and regulatory compliance."
+   },
+   {
+    "condition": "Course intake is capped by the number of onboard training berths on SCI ships and by hostel capacity",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Utilisation has been reduced to meet the onboard training slots available in SCI fleet vessels and the availability of hostel accommodation at MTI"
+   }
+  ],
+  "summary": "Very little at SCILAL is new in the sense of a fast-selling new business; what is new is a set of early steps to make more of two existing assets, the training institute and the property portfolio. In training, it signed MoUs with Synergy Marine (sponsored cadets, first batch due from August 2026) and Vadhvan Port (11 trainees so far), and SCI signed an MoU with NBCC to renovate the campus. In property, it let four floors of its Kolkata building to a West Bengal government office and revised its rental terms with SCI from 1 April 2026. None of these comes with a stated rupee figure, so none can be sized against sales of about ₹28 crore; the 33.3% rise in latest-quarter sales is not attributed to any cause in the documents. On earnings, operating revenue is small next to interest income (₹83.47 crore in FY 2025-26), the training segment lost ₹8.80 crore that year, and the latest quarter's operating margin was -53%. The largest possible value, redevelopment of prime Mumbai properties, is still only under evaluation with no step taken, so it is not counted as new. Still unproven are whether the MoUs turn into paying volumes, what the NBCC upgrade costs and who funds it, and how much the revised SCI rents add. Legal title to the Maharashtra properties has not yet transferred from SCI, and the board has been fined every quarter for lacking independent and woman directors.",
+  "nothing_new_because": null
+ }
+}

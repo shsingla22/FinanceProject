@@ -1,0 +1,1113 @@
+{
+ "symbol": "MAXHEALTH",
+ "stamp": "cd496944bc32581469ef281f08abee5a",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:54:07",
+ "usage": {
+  "input": 162815,
+  "output": 18626,
+  "seconds": 169
+ },
+ "cost_usd": 2.04756,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 9146.0,
+   "sales_prev_ttm_cr": 7941.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2569.0,
+   "sales_growth_latest_quarter": 0.20327868852459008,
+   "opm_pct": 28.0,
+   "industry": "Hospital",
+   "broad_industry": "Healthcare Services",
+   "market_value_rank": 118
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "the end of P1 (it runs to 60,013 characters)",
+   "the end of P2 (it runs to 60,161 characters)",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853726",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106751655",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-08-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106727672",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106647541",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106532880",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-02",
+    "title": "Investor presentation",
+    "doc_id": "106876743",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106860041",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Max Healthcare Institute Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106445626",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — a press release dated November 14, 2025, titled \"Max Healthcare Q2 revenue soars to &#8377; 2,692 Cr, registering growth of +21% YoY; Network Operating EBITDA grows to &#8377; 694 Cr, +23% YoY; PAT grows by +59% YoY to &#8377; 554 Cr\".",
+    "doc_id": "106445664",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — Presentation on Earnings Update for the quarter and half year ended September 30, 2025",
+    "doc_id": "106445670",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — disclosure under regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106464494",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Outcome of Board Meeting — Board meeting held on December 18, 2025.",
+    "doc_id": "106471197",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Acquisition — Share Purchase Agreement to acquire equity stake in Yerawada Properties Private Limited and matters relating to setting up a approx. 450 bedded super speciality hospital in Pune",
+    "doc_id": "106471201",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Press Release — a press release dated December 18, 2025, titled \"Max Healthcare Announces Entry into Pune with a 450-Beds Hospital, Investment of over INR 1000 Cr\".",
+    "doc_id": "106471408",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106472784",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106483227",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106512112",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Max Healthcare Institute Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521277",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Max Healthcare Q3 revenue rises to Rs. 2,608 Cr, registering growth of +10% YoY; Network Operating EBITDA grows to Rs. 648 Cr; PAT grows by +9% YoY to Rs. 344 Cr\".",
+    "doc_id": "106521283",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — Presentation on Earnings Update for the quarter and nine months ended December 31, 2025",
+    "doc_id": "106521288",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-21",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106541844",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — Hon'ble National Company Law Tribunal order for voluntary liquidation of ET Planners Private Limited",
+    "doc_id": "106568667",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 08, 2026.",
+    "doc_id": "106583277",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Press Release — a press release dated April 08, 2026, titled \"Max Healthcare forays in Bhubaneswar, Odisha; to acquire controlling stake in 250 bed Kalinga Hospital\".",
+    "doc_id": "106583282",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Acquisition — Acquisition of controlling stake in 250 bed Kalinga Hospital Ltd.",
+    "doc_id": "106583288",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106583291",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106596118",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — Re-classification of Radiant Life Care Hospital Foundation (formerly known as Radiant Life Care Foundation) from Promoter Group to Public category.",
+    "doc_id": "106620228",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — update on acquisition of controlling stake in 250 bed Kalinga Hospital Ltd.",
+    "doc_id": "106628304",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — disclosure under regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106630448",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Max Healthcare Institute Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106633798",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Max Healthcare Q4 revenue rises to &#8377; 2,664 Cr, registeringgrowth of +10% YoY; Network Operating EBITDA rises to &#8377; 682 Cr; Q4 PAT grows to &#8377; 387 Cr\".",
+    "doc_id": "106633818",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — Presentation on Earnings Update for the quarter and financial year ended March 31, 2026",
+    "doc_id": "106633825",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106633884",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — ' approval of re-classification of Radiant Life Care Hospital Foundation from Promoter Group to Public category'.",
+    "doc_id": "106633891",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Capacity addition — construction of Phase-I of Max Super Specialty Hospital, Shaheed Path, Lucknow",
+    "doc_id": "106633900",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106636374",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-24",
+    "title": "Updates — update on re-classification of Radiant Life Care Hospital Foundation from Promoter Group to Public category.",
+    "doc_id": "106638424",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — Annual General Meeting, Record Date and Communication to members for deduction of tax at source on final dividend",
+    "doc_id": "106668512",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106678086",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106682296",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — update on Share Purchase Agreement to acquire equity stake in Yerawada Properties Private Limited",
+    "doc_id": "106682375",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — receipt of No-objection letters for re-classification of Radiant Life Care Hospital Foundation from Promoter Group to Public category",
+    "doc_id": "106683884",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "General Updates — communication to members - Second 100-Days Campaign - Saksham Niveshak",
+    "doc_id": "106686907",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — disclosure under regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106690111",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the financial year 2025-26'.",
+    "doc_id": "106691100",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — disclosure under regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106709353",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — disclosure under regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106716505",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — Transcript of 25th Annual General Meeting",
+    "doc_id": "106727672",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — disclosure under regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106732732",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Max Healthcare Institute Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106741444",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"Max Healthcare Q1 revenue rises to Rs 2,982 Cr registering growth of 16% YoY Network Operating EBITDA rises to Rs 704 Cr 15% YoY Q1 PAT was Rs 357 Cr\".",
+    "doc_id": "106741468",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — Presentation on Earnings Update for the quarter ended June 30, 2026",
+    "doc_id": "106741479",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Change in Management — Change in Senior Management Personnel",
+    "doc_id": "106741497",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106743043",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — disclosure under regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106745139",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — disclosure under regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106750241",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — disclosure under regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106757493",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Press Release — a press release dated September 03, 2026, titled \"Hon ble Union Home Minister and Cooperation Minister Shri Amit Shah Inaugurates New 400 Beds Tower at Max Smart Super Speciality Hospital, Saket\".",
+    "doc_id": "106767723",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Acquisition — infusion of funds in Kalinga Hospital Ltd.",
+    "doc_id": "106767843",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — update on infusion of funds in Kalinga Hospital Ltd.",
+    "doc_id": "106773701",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — disclosure under regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106778901",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — disclosure under regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106784520",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — disclosure under regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106801346",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — disclosure under regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106820133",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "General Updates — disclosure under regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106822468",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — disclosure under regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106835393",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Max Healthcare Institute Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836329",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Max Healthcare Q2 revenue rises to Rs 3219 Crore registering growth of 20% YoY Q2 PAT stood at Rs 448 Cr growth of 10% YoY\".",
+    "doc_id": "106836333",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Change in Management — appointment of Dr. Dharmender Kumar as Director & Chief - Public Affairs, identified as Senior Management Personnel with effect from November 1, 2026",
+    "doc_id": "106836348",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Presentation on Earnings Update for the quarter and half year ended September 30, 2026",
+    "doc_id": "106836357",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — disclosure under regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106843057",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Change in Management — change in Senior Management Personnel",
+    "doc_id": "106869165",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106869212",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 01, 2026.",
+    "doc_id": "106875082",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Press Release — a press release dated December 01, 2026, titled \"Max Healthcare announces its foray into Bengaluru and Kanpur\".",
+    "doc_id": "106875084",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — update on shifting of registered office of the Company",
+    "doc_id": "106881938",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — disclosure under regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106887890",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Max Healthcare runs a chain of private hospitals in India, concentrated in Delhi NCR, with 21 facilities and over 6,000 beds (71% in metros), plus a home-care arm (Max@Home) and a pathology arm (Max Lab). Its network gross revenue was ₹3,219 crore in the September 2026 quarter and ₹10,538 crore in FY26; these network figures include partner hospitals and are larger than the reported consolidated sales of ₹9,146 crore for the last four quarters. For the first half of FY27 the payor chart in the presentation reads as roughly 37.5% insurers and corporates, 33.3% self-pay, 19.6% institutional (government schemes such as CGHS) and 9.6% international patients. Oncology is the largest speciality at about 21% of in-patient revenue, and Max@Home and Max Lab together bring in about 5% of network revenue.",
+  "new": [
+   {
+    "name": "Brownfield towers opened in the last year (Max Smart Saket, Nanavati-Max Mumbai, Max Mohali, Lucknow)",
+    "kind": "capacity",
+    "what": "Over the last twelve months the company opened 1,019 beds, mostly new towers beside existing hospitals: a 400-bed tower at Max Smart in Saket, a 268-bed tower at Nanavati-Max in Mumbai, a 160-bed tower at Mohali and more beds at Lucknow. This is the same business, but it is the first large block of capacity in years for a chain that was running near full. Management says these towers fill within months and break even in the first quarter.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Phased commissioning began in the second half of FY26; the Max Smart tower was inaugurated on 3 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The balance 205 beds at Max Nanavati and Max Smart to open after Diwali; 100 more beds at Max Lucknow over the next two quarters",
+     "market": null
+    },
+    "numbers_note": "The company does not report revenue for the new towers separately, saying patients and specialities mix between old and new blocks. Network revenue grew 20% in Q2 FY27 on a 14% rise in operational beds, with occupancy steady at 77%.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "1,019 beds added in twelve months against about 6,024 total is about 17% of capacity, and the first beds opened are reported at about 80% occupancy. If the new beds earn like the rest of the network once full, they would carry a share of sales of that order; this is sized from bed counts, not from a stated revenue figure.",
+    "earnings_effect": "A drag in the quarter of opening because staff are hired ahead, then accretive: network operating margin dipped to 24.8% in Q1 FY27 and recovered to 26.8% in Q2. Management says brownfield beds break even within the first quarter and then give operating leverage; depreciation is higher as the towers are capitalised.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Excluding the Saket complex, revenue grew by 20% and EBITDA by 25%."
+     },
+     {
+      "doc": "T1",
+      "quote": "During the quarter, 202 brownfield beds were added to the operational capacity, mainly at Max Smart, Max Lucknow, Max Noida and Max Dwarka."
+     },
+     {
+      "doc": "P1",
+      "quote": "1,019 beds added in last 12m"
+     }
+    ],
+    "watch": "New beds are filled first with lower-paying institutional patients, so revenue and profit per bed lag occupancy until the payor mix improves."
+   },
+   {
+    "name": "Sector 56 Gurgaon greenfield hospital (500 beds)",
+    "kind": "capacity",
+    "what": "A new 500-bed hospital in Gurgaon, the company's first large one in that city, where it has only a small secondary-care hospital today. It will open in phases, starting with about 150 to 200 beds. The opening date has slipped twice: February 2026 said end of H1 FY27, May 2026 said end of the year, and the latest call says phased commissioning by the end of FY27.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Under construction; interior and facade works had started by May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Start phased commissioning by the end of this financial year; normally guide to a one-year breakeven; start-up EBITDA loss of around INR 40-50 crore",
+     "market": null
+    },
+    "numbers_note": "No revenue target or project cost is given in these documents. The ₹40-50 crore loss is management's rough 'line in the sand', not a firm figure.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "500 beds is about 8% of the current 6,024 beds, and management earlier described it as adding about 10% capacity. A share of sales in the 5-10% range three years out assumes all 500 beds are open and filling by then; the documents give no revenue figure, so this rests on bed share alone.",
+    "earnings_effect": "Loss-making at first: management estimates a cumulative EBITDA loss of about ₹40-50 crore before breakeven, against ₹30-35 crore at the 300-bed Dwarka hospital, which broke even in six months.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "500 beds at Sector-56, Gurgaon: We expect to start phase commissioning of this facility by the end of this financial year."
+     },
+     {
+      "doc": "T1",
+      "quote": "If I was to draw a line in the sand, it would be around INR 40-50 crore."
+     }
+    ],
+    "watch": "The opening has already been pushed back several times, a competitor has recently opened in Gurgaon, and the ramp depends on recruiting senior doctors."
+   },
+   {
+    "name": "Max Bhubaneswar (Kalinga Hospital) – entry into Eastern India",
+    "kind": "acquisition",
+    "what": "In May 2026 the company bought control of Kalinga Hospital Ltd, a 250-bed hospital on a 10-acre site in Bhubaneswar, its first hospital in Eastern India. It has since raised its stake to about 66% through a rights issue, put in a new leadership team, added doctors and begun renovating. It plans a further 250-bed tower on the site over two to three years.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Board approval 8 April 2026; became a subsidiary on 18 May 2026",
+    "numbers": {
+     "revenue_cr": 38,
+     "revenue_period": "Q2 FY27 (quarter to September 2026)",
+     "share_of_sales_pct": 1.2,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "You should be able to effectively have a 50% to 80% enhancement in both of these (occupancy and ARPOB); turn around the hospital over the next 12 months",
+     "market": null
+    },
+    "numbers_note": "The 1.2% share is ₹38 crore against network gross revenue of ₹3,219 crore for the quarter (calculated, not stated). The hospital had revenue of ₹154 crore and EBITDA of ₹7 crore in FY26. The company paid about ₹297.97 crore for 58.28% and put in a further ₹87.87 crore through a rights issue.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "FY26 revenue of ₹154 crore is about 1.5% of FY26 network revenue of ₹10,538 crore. A 50% to 80% lift in both occupancy and revenue per bed, as management suggests, would take it to roughly ₹350-500 crore before the extra 250-bed tower, which is about 2-4% of a network growing near 20% a year.",
+    "earnings_effect": "Profitable but well below the network: EBITDA of ₹4 crore on ₹38 crore of revenue in Q2 FY27 (about 10% against 26.8% for the network). Management named the acquisition as one reason for the muted Q1 FY27 margin and expects operating leverage as it fills.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The hospital reported a revenue of INR 38 crore and EBITDA of INR 4 crore for the quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "You should be able to effectively have a 50% to 80% enhancement in both of these."
+     },
+     {
+      "doc": "F022",
+      "quote": "acquired ~58.28% equity stake in KHL for an aggregate consideration of ~₹297.97 Crore."
+     }
+    ],
+    "watch": "About 80 beds are shut for renovation, and a minority shareholder group holding 39% before the rights issue has gone to court seeking to have its shares bought."
+   },
+   {
+    "name": "Medical education business (medical colleges attached to its hospitals)",
+    "kind": "business_line",
+    "what": "The company has decided to open for-profit medical colleges on its hospital campuses, starting at its 27-acre Lucknow site, after a draft rule change that would let for-profit companies run them. The board has given in-principle approval and management intends to fund it from internal cash and to offer postgraduate courses too. In October 2026 shareholders approved an alteration of the main objects clause, though the filing excerpt does not say whether this relates to education.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Announced on the Q1 FY27 call, 14 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 300,
+     "target": "We are seeing a more than 25% to 30% ROCE at present and we intend to do this at scale; commercial operations of medical colleges over the next few years",
+     "market": "Management says less than 2% of students who qualify in the NEET exam find places in medical colleges"
+    },
+    "numbers_note": "The ₹300 crore is management's back-of-the-envelope spend for one 150-seat college, not an approved budget. No revenue, fee or seat-count target is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only a cost per college (about ₹300 crore for 150 seats) and an expected return on capital of 25-30%. There is no revenue figure, no number of colleges and no start date, and the rule change is still a draft.",
+    "earnings_effect": "Management expects a return on capital employed of more than 25% to 30%; no margin or profit figure is stated and nothing is being earned yet.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Emboldened by the above and the change in recent guidelines of the National Medical Commission, we have decided to embark upon the medical education business and have received in-principle approval from the board for the same."
+     },
+     {
+      "doc": "T2",
+      "quote": "Now, we have done some back-of-the-envelope calculations and our take is that for a 150-seat medical college, you need around INR 300 crore of spend."
+     },
+     {
+      "doc": "T2",
+      "quote": "We are seeing a more than 25% to 30% ROCE at present and we intend to do this at scale."
+     }
+    ],
+    "watch": "The rule allowing for-profit medical colleges is only a draft notification, and nothing has been built or licensed."
+   },
+   {
+    "name": "Pune greenfield hospital (450 beds, Yerawada)",
+    "kind": "geography",
+    "what": "The company is entering Pune by buying Yerawada Properties Private Limited, which owns land in central Pune, and building a 450-bed hospital on it. It completed the first step on 30 June 2026, taking all voting rights and about 50.22% of the economic interest; the rest follows when the building gets its occupancy certificate. It would be the company's fourth facility in Western India.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval 18 December 2025; first tranche acquired 30 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1020,
+     "target": "Project is expected to be commissioned by FY30",
+     "market": null
+    },
+    "numbers_note": "₹1,020 crore is the approved ceiling for the whole project, including the share purchase, construction and equipment.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Commissioning is expected only by FY30, so three years from now the hospital will at best be in its first months and contribute little to sales.",
+    "earnings_effect": "Not stated for this project; management's general guidance is that a greenfield hospital takes six months to a year to break even.",
+    "evidence": [
+     {
+      "doc": "F007",
+      "quote": "450-beds super speciality hospital, involving an investment of over INR 1000 cr."
+     },
+     {
+      "doc": "T1",
+      "quote": "450 beds at Pune: We have received the IOD. Project is expected to be commissioned by FY30."
+     }
+    ],
+    "watch": "It is a new city with no existing Max doctors or patients, and revenue is at least three years away."
+   },
+   {
+    "name": "Foray into Bengaluru and Kanpur",
+    "kind": "geography",
+    "what": "On 1 December 2026 the board approved two new cities. In Kanpur it won an auction for 90-year leasehold rights over about 8.12 acres in Civil Lines at a bid of about ₹402 crore, with room for a hospital of about 650 beds in the first phase. In Bengaluru, its first step into South India, it approved an agreement for a built-to-suit hospital of about 275 beds, where a partner constructs the building.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board meeting of 1 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 402,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹402 crore is the Kanpur land bid only (upfront lease premium for the first 30 years, excluding stamp duty); construction cost and the Bengaluru terms are not in the excerpt provided.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Only land rights and an agreement have been approved and no commissioning date is given in the filing; the December presentation places these beds within a plan running to FY32, so little or no revenue is likely within three years.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F069",
+      "quote": "emerging as the highest bidder in an e-auction conducted by Kanpur Development Authority."
+     },
+     {
+      "doc": "F069",
+      "quote": "Agreement for establishing a ~275 bedded built-to-suit hospital in Bangalore, Karnataka"
+     }
+    ],
+    "watch": "Both are announcements with nothing built, in cities where the company has no presence."
+   },
+   {
+    "name": "Remaining expansion pipeline to FY32 (Zirakpur, Nagpur, Noida, Patparganj, Pitampura, Dwarka, Vaishali, Nanavati Phase 2, Shaheed Path Lucknow, Thane and others)",
+    "kind": "capacity",
+    "what": "Beyond Gurgaon, the company has a long list of new towers and new hospitals at or near cities it already serves. The latest presentation (2 December 2026) plans to go from about 6,000 beds to over 14,000 by FY32; the presentation three weeks earlier showed about 10,600 by FY30 and only a potential beyond that. Board approvals in the year include ₹1,400 crore for a 700-bed hospital at Shaheed Path in Lucknow, ₹425 crore for a 202-bed tower at Vaishali and ₹415 crore for 209 beds at Noida, Vaishali and BLK.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Projects at various stages; several approved during FY26 and FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 12682,
+     "target": "To go from 6,000+ beds currently to 14,000+ beds by FY32; 85 beds at Noida, 100 at Nagpur and 400 at Zirakpur by December 2027; Pitampura and Patparganj in FY29",
+     "market": null
+    },
+    "numbers_note": "₹12,682 crore is the estimated outflow to FY32 for projects underway in the 2 December 2026 presentation, excluding land and routine capex; it includes Gurgaon, Pune, Bengaluru and Kanpur, listed separately above. The 13 November 2026 presentation showed ₹7,362 crore up to FY30.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The presentation schedules about 500 beds in FY28 and 851 in FY29 on top of Gurgaon and Lucknow in FY27, roughly 1,450 beds or a quarter of today's capacity by FY29. Many will still be filling three years out, so the share of sales should be lower than the share of beds.",
+    "earnings_effect": "Management says brownfield additions add to returns and margins after one quarter. Greenfield hospitals lose money for six to twelve months; the Zirakpur start-up loss is put at around ₹30 crore. Net debt of ₹2,369 crore is under 1x EBITDA, and the CFO expects it to rise marginally as projects are funded.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "To go from 6,000+ beds currently to 14,000+ beds by FY32"
+     },
+     {
+      "doc": "T1",
+      "quote": "In this regard, the Board has approved an investment of INR 415 crore towards addition of 209 brownfield beds at Max Noida, Max Vaishali and BLK-Max, along with a multi-level car park (MLCP) tower at BLK at the cost of approximately INR 85 crore."
+     },
+     {
+      "doc": "T4",
+      "quote": "Further, the Board has approved an investment of INR 1,400 crore for the construction of a 700-bed greenfield hospital at Shaheed Path, Lucknow."
+     }
+    ],
+    "watch": "Timelines have slipped before on pollution curbs, labour shortages and approvals, and Shaheed Path still awaits environmental clearance and building plans."
+   },
+   {
+    "name": "International patients, with a new push into developed markets",
+    "kind": "customer_class",
+    "what": "Revenue from foreign patients is an existing business that has accelerated: it grew 33% in the latest quarter against 12-18% in the three quarters before, and is now about 10% of hospital revenue. What is new is that the company has set up an office in the UK and plans to draw patients from developed countries, beyond its patient-assistance centres in Asia and Africa.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "An older business; the UK office was disclosed at the AGM on 30 July 2026",
+    "numbers": {
+     "revenue_cr": 307,
+     "revenue_period": "Q2 FY27 (quarter to September 2026)",
+     "share_of_sales_pct": 10,
+     "growth_pct": 33,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "About 3.0 million medical tourists in India by 2030e (presentation, citing Ministry of Tourism and CRISIL)"
+    },
+    "numbers_note": "The 10% is of healthcare revenue from hospitals, as the company states it. No figure is given for patients or revenue from developed countries.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "It is already about 10% of hospital revenue at ₹307 crore a quarter and grew 33% against 20% for the network, so the share should hold or edge up. Management itself says the share has tended to stay static because the rest of the business grows at a similar pace.",
+    "earnings_effect": "Not stated as a margin. Management calls it a very attractive business; higher international revenue also raised facilitator fees within indirect costs.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "International patient revenue was INR 307 crore, registering significant growth of 33% year-on-year and now accounts for 10% of healthcare revenue from hospitals."
+     },
+     {
+      "doc": "T3",
+      "quote": "Yes, we have just set up an office in UK and we have plans to get inroads into the developed markets for getting patients for treatment in India."
+     }
+    ],
+    "watch": "The developed-market effort is one new office with no results reported, and one quarter of 33% growth may not last."
+   },
+   {
+    "name": "Max@Home and Max Lab (home care and outside-hospital pathology)",
+    "kind": "business_line",
+    "what": "These two capital-light units are not new but are growing faster than the hospitals. Max@Home provides 16 home-care services in 15 cities; Max Lab sells pathology tests outside the hospitals in over 60 cities. Management says both are already profitable and that it keeps investing in them.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Older businesses; the presentation charts them from FY19-FY20",
+    "numbers": {
+     "revenue_cr": 152,
+     "revenue_period": "Q2 FY27 (Max@Home ₹86 crore plus Max Lab ₹66 crore)",
+     "share_of_sales_pct": 4.7,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "It has been around 20-25% CAGR over many years; management is happy for their share of overall revenue to remain the same",
+     "market": "India home healthcare market of USD 6.4 billion in 2025, forecast at USD 16.8 billion in 2033 (presentation, citing Grand View Research); at 85 per US$ about ₹54,400 crore and ₹1,42,800 crore"
+    },
+    "numbers_note": "The 4.7% share is ₹152 crore against network gross revenue of ₹3,219 crore (calculated, not stated). Growth was 37% for Max@Home and 24% for Max Lab. Market sizes converted at 85 per US$ because the document gives no rate.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Together they are about 4.7% of network revenue today, and management says the share has stayed static because hospitals also grow about 20% a year. If Max@Home keeps growing 37%, the pair could move slightly above 5%.",
+    "earnings_effect": "Max Lab's EBITDA margin was about 15% in Q2 FY27 (₹10 crore), below the network's 26.8%; Max@Home's margin is not stated. Management describes both as already quite profitable.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Max@Home reported revenue of INR 86 crore, reflecting robust year-onyear growth of 37%."
+     },
+     {
+      "doc": "T1",
+      "quote": "Max Lab reported revenue of INR 66 crore, reflecting year-on-year growth of 24%."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are happy to see that percentage contribution of these businesses of the overall revenue remain the same, so long as our other businesses also keep growing at this pace."
+     }
+    ],
+    "watch": "They are small against the hospitals, and management itself does not expect their share of revenue to rise."
+   },
+   {
+    "name": "Robotic surgery",
+    "kind": "technology",
+    "what": "The company runs 42 robotic surgical systems, mostly Da Vinci platforms. Robotic procedures have gone from a small fraction of its work to nearly 6% of surgeries and are growing about 30% a year. This raises revenue per patient rather than opening a new business.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Not dated in the documents; described at the July 2026 AGM",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 30,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 6% is a share of the number of surgeries, not of revenue; no revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only the share of surgeries (nearly 6%) and volume growth (about 30% a year), with no revenue or price per procedure.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Robotic procedures, which once represented a small fraction of our work, now account for nearly 6% of surgeries across our network and continue to grow at around 30% annually."
+     }
+    ],
+    "watch": "There is no disclosure of what robotic surgery earns, so its effect on profit cannot be checked."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-18",
+    "kind": "acquisition",
+    "with": "Kalinga Hospital Ltd (Bhubaneswar, Odisha)",
+    "what": "Bought about 58.28% of the company that owns a 250-bed hospital, funded by an external commercial borrowing of up to ₹300 crore.",
+    "opens": "First hospital in Eastern India, on a 10-acre site with room for another 250-bed tower.",
+    "value_cr": 297.97,
+    "doc": "F022",
+    "quote": "acquired ~58.28% equity stake in KHL for an aggregate consideration of ~₹297.97 Crore."
+   },
+   {
+    "date": "2026-09-03",
+    "kind": "acquisition",
+    "with": "Kalinga Hospital Ltd (rights issue)",
+    "what": "Put in more money through a rights issue, lifting the stake from about 58.28% to about 66.15%.",
+    "opens": "Funds the renovation and upgrade of the Bhubaneswar hospital and raises the company's ownership.",
+    "value_cr": 87.87,
+    "doc": "F053",
+    "quote": "to infuse an additional amount of ~₹87.87 Crore, by way of subscription to equity shares on rights basis of"
+   },
+   {
+    "date": "2026-06-30",
+    "kind": "acquisition",
+    "with": "Yerawada Properties Private Limited (Pune)",
+    "what": "Completed the first tranche of a staged purchase of the land-owning company; the balance follows on the occupancy certificate for the hospital.",
+    "opens": "Entry into Pune with a planned 450-bed hospital, within a total approved spend of up to ₹1,020 crore.",
+    "value_cr": null,
+    "doc": "F035",
+    "quote": "representing 100% of the voting rights and ~50.22% of the economic interest in YPPL, upon completion of first tranche of"
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "partnership",
+    "with": "Not named in the excerpt provided",
+    "what": "Board approval to enter an agreement for a built-to-suit hospital of about 275 beds in Bengaluru.",
+    "opens": "First presence in Bengaluru and South India, with the building developed by a partner rather than by the company.",
+    "value_cr": null,
+    "doc": "F069",
+    "quote": "Agreement for establishing a ~275 bedded built-to-suit hospital in Bangalore, Karnataka"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The government has capped trade margins on non-scheduled drugs, which bears on hospital pharmacy and chemotherapy income; the matter is before a court and the company has not yet worked out the impact.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, once we get the new revised MRPs, we will be able to assess what the impact is on that proportion."
+   },
+   {
+    "condition": "CGHS (central government health scheme) rates were revised in late 2025 for the first time in 14 years: higher procedure rates but a forced 30% discount on drugs, which led the company to stop supplying some high-value chemotherapy drugs and cut oncology's revenue share from 26% to 21%. The net effect is a gain, and the drug loss drops out of year-on-year comparisons from Q3 FY27.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We said last time that the overall impact of chemotherapy drugs being discontinued is roughly around INR 100 crore in a year. But nevertheless, we had a net gain of INR 200 crore from the CGHS price revisions."
+   },
+   {
+    "condition": "A draft National Medical Commission notification would allow for-profit companies to open medical colleges, which is what opens the medical education business to the company.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So, basically, there has been a draft notification to say that now even for-profit companies can open medical colleges."
+   },
+   {
+    "condition": "After a stand-off in late 2025 in which four insurers suspended cashless services, the company secured pre-agreed annual tariff increases with those insurers.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So, last time when we had this stalemate with the insurance companies, we had agreed a 6% automatic price revision and that is what is going to happen."
+   },
+   {
+    "condition": "A Parliamentary Standing Committee report on healthcare affordability, mentioning foreign-investment caps among other things, has raised the risk of tighter policy on private hospitals; management says it does not change its expansion plans.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "I think the recent committee report speaks about affordability, but one needs to look at another important aspect, which is going to be the need for new hospital beds and viability."
+   }
+  ],
+  "summary": "Most of what is new at Max Healthcare is more of the same business in greater quantity: it opened 1,019 beds in the last twelve months (about 17% of capacity), which helped lift quarterly revenue growth to 20%. A 500-bed Gurgaon hospital is due to start opening by March 2027, and the plan has been raised to over 14,000 beds by FY32 at an estimated outflow of about ₹12,700 crore. The new territories are Bhubaneswar (bought in May 2026, about ₹38 crore a quarter, a little over 1% of revenue, and able to reach perhaps 2-4%), Pune (450 beds by FY30), and Bengaluru and Kanpur (approved only on 1 December 2026); the last three will add almost nothing to sales within three years. The one line genuinely new to the company is medical colleges, with in-principle board approval, a cost of about ₹300 crore per 150-seat college and a hoped-for 25-30% return on capital, but it rests on a draft rule and has no revenue or start date. International patients (about 10% of hospital revenue, up 33%) and the home-care and pathology units (about 5%, up 37% and 24%) are growing fast but are not expected by management to become a much larger share. The bed counts above overlap, so the shares should not be added together. On earnings, new towers dent margins for about a quarter and then add to them, greenfield hospitals lose roughly ₹30-50 crore each before breaking even, and net debt is under 1x EBITDA. Still unproven are the repeatedly delayed Gurgaon opening, the payor mix in new beds, the unquantified drug trade-margin cap, and the medical-education plan.",
+  "nothing_new_because": null
+ }
+}

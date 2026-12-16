@@ -1,0 +1,459 @@
+{
+ "symbol": "DIVISLAB",
+ "stamp": "0e8e9a6a82186ca62a639309ad2bc466",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:16:24",
+ "usage": {
+  "input": 91833,
+  "output": 11502,
+  "seconds": 98
+ },
+ "cost_usd": 1.194744,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 12191.0,
+   "sales_prev_ttm_cr": 10029.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3676.0,
+   "sales_growth_latest_quarter": 0.3539594843462246,
+   "opm_pct": 43.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 34
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106858239",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106728460",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106646454",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106535599",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106439661",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — US-FDA Inspection of Company s Unit-I manufacturing facility",
+    "doc_id": "106444263",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Divi's Laboratories Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106529657",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Draft Order issued under Section 144C(1) of the Income Tax Act, 1961 for FY2022-23.",
+    "doc_id": "106563097",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Outcome of Board Meeting — Divi's Laboratories Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106637615",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Divi's Laboratories Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106638455",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Updates — 'Information regarding deduction of Income tax at source from payment of Dividend for the financial year 2025-26'.",
+    "doc_id": "106660546",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Retirement — Retirement of Senior Management Personnel.",
+    "doc_id": "106718418",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Outcome of Board Meeting — Divi's Laboratories Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106720521",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Change in Management — change in Senior Management.",
+    "doc_id": "106720529",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Outcome of Board Meeting — Divi's Laboratories Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106852080",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Updates — 'change in the Corporate Office of the Registrar and Share Transfer Agent (RTA) of the Company'.",
+    "doc_id": "106872799",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Divi's Laboratories makes active pharmaceutical ingredients and intermediates, about 90% of which are exported, with Europe and North America together about 75% of standalone sales. In the first half of FY27 custom synthesis (contract manufacturing for innovator drug companies) was 62% of sales and generic APIs 38%; a year earlier the split was 55% and 45%. It also has a nutraceutical ingredients business that reported ₹571 crore of revenue in the first half against ₹492 crore a year earlier. It runs three manufacturing units, the newest being Unit 3 at Kakinada.",
+  "new": [
+   {
+    "name": "Three dedicated custom synthesis projects backed by long-term supply commitments",
+    "kind": "capacity",
+    "what": "Divi's has built three dedicated production blocks for three different innovator products, each needing specialised equipment such as flow chemistry, under long-term supply commitments. Validation quantities have been made and shipped. On the November 2026 call management said one project is very close to commercial supply and the other two should follow in the next one or two quarters, subject to regulatory approval of the customers' filings. This is earlier than the February 2026 call, which pointed to the third or fourth quarter of calendar 2027.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "The first dedicated contract was disclosed in April 2024, according to an analyst on the May 2026 call; validation batches were supplied during FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2000,
+     "target": "Commercialization 'in the next few quarters'; once approved, the dedicated facilities 'will be fully utilized'.",
+     "market": null
+    },
+    "numbers_note": "The ₹2,000 crore is management's recollection of the combined capex declared for the three projects, of which about 70% had been capitalized by August 2026. Management gives no revenue, volume or order value for them, citing confidentiality.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "This band is my arithmetic, not management guidance: about ₹2,000 crore of dedicated capex at the company-wide asset turn of about 1.5 that management cited would be roughly ₹3,000 crore, against trailing sales of ₹12,191 crore. Management has not said the dedicated blocks will earn the company-average asset turn.",
+    "earnings_effect": "Not stated for these projects. Management said a higher custom synthesis share lifted margins in recent quarters, but it declined to raise margin guidance and commits only to double-digit revenue growth.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Apart from the three projects where one of them is very close to commercialization, other two we expect in the next one or two quarters, slowly the commercialization factor will come in."
+     },
+     {
+      "doc": "T2",
+      "quote": "So that's about, I would say, one that we declared to the stock market earlier was the 3 projects together about, if I remember correctly, ₹2,000 crores."
+     },
+     {
+      "doc": "T5",
+      "quote": "We are currently executing three major capex programs backed by long-term supply commitments."
+     }
+    ],
+    "watch": "Commercial supply depends on regulators approving the customers' filings, possibly after an inspection, and management cannot say when; how much of recent growth came from one-off validation batches is undisclosed."
+   },
+   {
+    "name": "Peptide fragments for innovators (including GLP-1 programmes)",
+    "kind": "business_line",
+    "what": "Divi's has long made protected amino acids, the building blocks of peptides, and is now moving up to making peptide fragments for innovator companies. It has opened a peptide centre of excellence, built a pilot plant and a commercial block, and is installing several 3,000 litre solid-phase synthesis lines dedicated to customer programmes. Several fragments are validated or in customer qualification. It makes its own resins, protected amino acids and tags in-house, and says it does not make generic peptides or do final drug purification at commercial scale.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Protected amino acids since about 2005-06; customers returned for them 'in the last 5 years'; fragment validation and large SPPS lines discussed from the November 2025 call onward.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'with the futuristic capacity, we will be in the top three players'",
+     "market": null
+    },
+    "numbers_note": "No revenue, capacity or capex figure is given for peptides; management cites non-disclosure agreements.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order value, capacity or target in rupees for peptides. Only the installation of several 3,000 litre lines and a top-three capacity ambition are stated.",
+    "earnings_effect": "Not stated. Management declined to say whether peptides earn a higher asset turn or margin than small molecules.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We continue to add capacity and are currently installing several 3,000 litre SPPS lines to meet the requirements of the programs we are working on."
+     },
+     {
+      "doc": "T1",
+      "quote": "And for us, peptide is strictly only for innovation basis. We do not make generic peptides right now."
+     },
+     {
+      "doc": "T1",
+      "quote": "All I will say is, with the futuristic capacity, we will be in the top three players."
+     }
+    ],
+    "watch": "Fragments are still in validation or customer qualification, so commercial volumes, pricing and timing are all unproven and undisclosed."
+   },
+   {
+    "name": "Unit 3 at Kakinada: new plant used for backward integration",
+    "kind": "capacity",
+    "what": "The new Kakinada site has six production blocks making starting materials and intermediates in-house, with more blocks being added. Moving this early-stage chemistry out of Units 1 and 2 frees their regulator-approved space for new custom synthesis and generic products. Management names it as one of two main reasons material cost fell from about 40% to about 32% of sales. The longer-term plan is to get the site approved by regulators for finished products.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Became operational 'earlier this year', as stated on the November 2025 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1500,
+     "target": "Company-wide capex of '₹2,000 crores plus or minus 20%' a year for the next two to three years, spread across all three units.",
+     "market": null
+    },
+    "numbers_note": "₹1,500 crore is the Kakinada expansion plan, of which ₹600 crore had been capitalized by May 2026. A second phase of four blocks was 'under evaluation' in February 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Unit 3 currently makes inputs for the company's own products rather than selling to customers, so the documents give nothing to size its sales by. Its stated effect is on cost and on freed-up capacity elsewhere.",
+    "earnings_effect": "Positive for gross margin: net material consumption was about 32% of sales in the first half of FY27 against 40% a year earlier, which management attributes partly to Kakinada backward integration and partly to a higher custom synthesis share.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But also you need to realize we went into backward integration heavily in the Unit 3 Kakinada plant."
+     },
+     {
+      "doc": "T1",
+      "quote": "Net material consumption for the first half stood at approximately 32% of the sales revenue compared to 40% in the corresponding period of the previous financial year."
+     },
+     {
+      "doc": "T3",
+      "quote": "And in fact, at Kakinada, we did mention earlier that we are going to do a ₹1,500 crores expansion plan, out of which ₹600 crores has been capitalized."
+     }
+    ],
+    "watch": "Regulatory qualification of the site for finished products may take one to two years, and part of the margin gain reflects product mix and inventory build rather than Unit 3 alone."
+   },
+   {
+    "name": "Contrast media for innovators (iodine-based commercial, gadolinium in trials)",
+    "kind": "product",
+    "what": "Divi's supplies iodine-based contrast media ingredients to innovator companies in multi-tonne quantities. In August 2026 it said it was signing multi-year contracts with two customers, with supply to one started and the second due within months. Gadolinium-based compounds are only supplied for customers' Phase II and Phase III studies and that project is moving slowly.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Iodine-based products were in validation in November 2025 and in commercial sales by May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'this will be substantial quantities going forward'",
+     "market": null
+    },
+    "numbers_note": "No revenue or contract value is disclosed; management says it looks at the business as a whole.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or contract value for contrast media, only that quantities will be 'substantial'.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So on the Iodine-based contrast media, we are in the process of signing long-term contracts with 2 of the customers."
+     },
+     {
+      "doc": "T3",
+      "quote": "In the Iodine base, we are already in commercial sales."
+     },
+     {
+      "doc": "T2",
+      "quote": "Right now, the project is on slow phase with them on the Gadolinium side."
+     }
+    ],
+    "watch": "The latest call (November 2026) gave no update on contrast media, the contracts were still being signed in August 2026, and gadolinium depends on customers' trial approvals."
+   },
+   {
+    "name": "New generic APIs for products coming off patent",
+    "kind": "product",
+    "what": "Divi's has filed about four drug master files for newer generic APIs, naming Brivaracetam and Ticagrelor, and has supplied validation quantities to customers who are qualifying it. One customer is negotiating long-term exclusivity. In August 2026 management expected commercial volumes within three to six months of qualification.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Filed 'in the last few years'; launches expected in 2026-27 as products come off patent.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'we are expecting in the next 3 to 6 months, only commercial volumes will move out'",
+     "market": null
+    },
+    "numbers_note": "No revenue or volume is given for these products.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state only the number of filings and the expected timing, with no revenue or volume to size them against sales of ₹12,191 crore.",
+    "earnings_effect": "Not stated; the generic segment as a whole is under pricing pressure.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So in the last few years, as we have been validating and then we have filed about 4 DMF so far with various customers."
+     },
+     {
+      "doc": "T2",
+      "quote": "And once the qualification is done, we are expecting in the next 3 to 6 months, only commercial volumes will move out."
+     }
+    ],
+    "watch": "Customer qualification is not complete and these launch into a generic market where management says pricing pressure persists."
+   },
+   {
+    "name": "Flow chemistry and biocatalysis at commercial scale",
+    "kind": "technology",
+    "what": "Divi's is moving continuous flow chemistry, biocatalysis and automation from development into commercial manufacturing. Some of the dedicated innovator projects require these technologies, which is why whole blocks were dedicated to them. Management presents them as improving safety, consistency and productivity.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described as entering commercial manufacturing on the November 2025 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These are manufacturing methods, not a product line, and the documents give no sales figure attached to them.",
+    "earnings_effect": "Management cites better process efficiency and productivity but gives no figure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are further strengthening our flow chemistry platform through the addition of advanced technological capabilities, while simultaneously expanding our biocatalysis infrastructure to support usage of multiple enzymes at ton-scale manufacturing."
+     }
+    ],
+    "watch": "No financial benefit is quantified, so the contribution cannot be separated from the rest of the business."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Three dedicated custom synthesis projects under long-term supply commitments, with combined declared capex of about ₹2,000 crore; the contract value is not disclosed.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "We are currently executing three major capex programs backed by long-term supply commitments."
+   },
+   {
+    "date": "2026-08-01",
+    "what": "Multi-year supply contracts for iodine-based contrast media with two customers, being signed as of the August 2026 call.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "So on the Iodine-based contrast media, we are in the process of signing long-term contracts with 2 of the customers."
+   },
+   {
+    "date": "2026-08-01",
+    "what": "A generic API customer negotiating long-term exclusivity for one of the newly filed products.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "One of them actually is trying to look at having exclusivity with us long term."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "The West Asia conflict has pushed up the cost of petrochemical-based solvents and related raw materials; the company now holds a rolling three months of critical materials.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "While the availability of key raw materials and solvents has remained largely stable, we have witnessed increased volatility in input costs, particularly in petrochemical-based solvents, where prices have remained elevated."
+   },
+   {
+    "condition": "Shipping disruption around the Red Sea and Suez Canal has lengthened transit times and raised ocean and air freight costs.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Security concerns around the Red Sea and Suez Canal has led several major shipping lines to adopt alternate routes, resulting in extended transit times and higher ocean cost freight."
+   },
+   {
+    "condition": "Pricing pressure in generic APIs continues, though volumes are growing.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "While pricing pressures persist in certain product categories, we continue to maintain our focus on market competitiveness, manufacturing efficiencies, and disciplined capacity utilization."
+   },
+   {
+    "condition": "Innovator demand for contract manufacturing is rising, with more requests for proposals and sustained interest in peptide fragments.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "We continue to witness sustained customer interest and program activity across the peptide fragments, with several products currently under validation or progressing through customer qualification."
+   },
+   {
+    "condition": "Rupee depreciation helps a company that exports about 90% of sales and does not hedge; first-half FY27 constant-currency growth was 17%.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "See the currency benefit, because we are mostly an export-oriented company, it would definitely benefit is what we would foresee."
+   }
+  ],
+  "summary": "What is new at Divi's sits mostly inside custom synthesis: three dedicated innovator projects with about ₹2,000 crore of capex that have shipped validation batches, and a peptide fragment business for which it is installing several 3,000 litre synthesis lines. Alongside these are the new Kakinada plant, iodine-based contrast media contracts and a handful of newly filed generic APIs. Custom synthesis rose to 62% of first-half FY27 sales from 55% a year earlier, latest-quarter sales grew 35.4% and material cost fell to about 32% of sales from 40%. Management will not say how much of this came from validation batches, peptides or any single product. One dedicated project is described as very close to commercial supply and the other two are expected within one or two quarters, earlier than the late-calendar-2027 timing given in February 2026. No revenue is disclosed for any new item; my own arithmetic on the dedicated capex at the company's stated asset turn of about 1.5 suggests a tenth to a quarter of current sales, and peptides cannot be sized at all. Management guides only to double-digit revenue growth, declines to say the 40%-plus margin will hold, and plans capex of about ₹2,000 crore a year, plus or minus 20%. Still unproven are the regulatory approvals for the dedicated projects, the durability of validation-driven growth and the effect of a top product's reported loss of exclusivity (raised by an analyst, not addressed by management). Inventories have risen to ₹5,325 crore and cash has fallen to ₹2,181 crore.",
+  "nothing_new_because": null
+ }
+}

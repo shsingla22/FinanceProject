@@ -1,0 +1,1090 @@
+{
+ "symbol": "VBL",
+ "stamp": "ca19042a0801e01fe66e643f2e52be28",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:38:55",
+ "usage": {
+  "input": 99070,
+  "output": 21360,
+  "seconds": 185
+ },
+ "cost_usd": 1.64696,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 25931.0,
+   "sales_prev_ttm_cr": 21234.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 6608.0,
+   "sales_growth_latest_quarter": 0.33198951824228984,
+   "opm_pct": 22.0,
+   "industry": "Other Beverages",
+   "broad_industry": "Beverages",
+   "market_value_rank": 64
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106844447",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106725090",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106607933",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106527842",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106835992",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-28",
+    "title": "Investor presentation",
+    "doc_id": "106713268",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "General Updates — Intimation of change in Logo of the Company",
+    "doc_id": "106449159",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "General Updates — We would like to confirm that our Company has today incorporated a wholly-owned subsidiary company in Kenya i.e. VBL Industries (Kenya) Limited inter-alia to carry on the business of manufacturing, distribution and selling of Beverages.",
+    "doc_id": "106450261",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — Intimation of ESG Rating",
+    "doc_id": "106464969",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-21",
+    "title": "Outcome of Board Meeting — The Board of Directors at their meeting held today inter-alia considered and approved to acquire 100% Share Capital of Twizza Proprietary Limited as per details in the enclosed intimation.",
+    "doc_id": "106473265",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-21",
+    "title": "General Updates — Board Presentation on the proposed acquisition of 100% Share Capital of Twizza Proprietary Limited ( Twizza ) through our subsidiary company in South Africa i.e. The Beverages Company Proprietary Limited.",
+    "doc_id": "106473266",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106506451",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106506458",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Audited Financial Results (Standalone& Consolidated) for the Quarter and Financial year ended 31 December, 2025",
+    "doc_id": "106517270",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — Press Release",
+    "doc_id": "106517293",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Board of Directors at their meeting held today inter-alia approved to invest upto 30% of Equity Share Capital of FPEL HR2 Energy Private Limited as per enclosed intimation.",
+    "doc_id": "106517306",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — Board of Directors at their held today inter-alia approved to convene 31st AGM of the Company on Wednesday, April 1, 2026, through Video Conferencing / Other Audio Video Means ( VC/ OAVM ) facility, without the physical presence of the Members at a common venue",
+    "doc_id": "106517331",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106517358",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "General Updates — The Investment and Borrowing Committee of the Board of Directors at their meeting held today inter-alia approved to acquire additional share capital of Jager Renewables Two Private Limited as per details attached.",
+    "doc_id": "106554815",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Agreements — Intimation for execution of agreement by The Beverage Company Proprietary Limited, subsidiary of the Company as per details attached.",
+    "doc_id": "106559472",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — The Beverage Company Proprietary Limited, subsidiary of our Company in South Africa, has acquired 100% Share Capital of Twizza Proprietary Limited.",
+    "doc_id": "106560719",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "General Updates — Intimation of ESG Rating",
+    "doc_id": "106589327",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "General Updates — Varun Beverages Limited has acquired 29.99% of Equity Share Capital of FPEL HR2 Energy Private Limited.",
+    "doc_id": "106590386",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — The Board of Directors at their meeting held today (started at 11:00 A.M. and concluded at 11:55 A.M.) inter-alia considered and approved the following:(i) The Unaudited Financial Results of the Company (Standalone and Consolidated) for the Quarter ended March 31, 2026 (Copy of the same along-with Limited Review Report issued by M/s. O P Bagla & Co. LLP and M/s. J C Bhalla & Co., Chartered Account",
+    "doc_id": "106600893",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Press Release — a press release dated April 27, 2026, titled \"Presentation on Unaudited Financial Results (Standalone and Consolidated) for the Quarter ended March 31 2026\".",
+    "doc_id": "106600898",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Press Release — a press release dated April 27, 2026, titled \"Press Release\".",
+    "doc_id": "106600901",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — Revision of Exclusive Bottling Appointment and Trademark License Agreement with PepsiCo Inc. as per details enclosed.",
+    "doc_id": "106634617",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Press Release — News Release - Introducing the Calpis Brand in India through alliance between Asahi Group Holdings Ltd. & our Company",
+    "doc_id": "106666437",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — The Board of Directors of The Beverage Company Proprietary Limited ( Bevco , subsidiary company) and Twizza Proprietary Limited ( Twizza , step-down subsidiary company) have approved to merge Twizza with its holding company i.e. Bevco, subject to applicable laws in South Africa as per details in enclosed disclosure.",
+    "doc_id": "106684517",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Agreements — VBL Industries (Kenya) Limited (\"VBL Kenya\") wholly-owned subsidiary of our Company has entered into an agreement to acquire the value- added dairy Beverages, Juices and Packaged Drinking Water of Devyani Food Industries (Kenya) Limited (\"DFIL Kenya\")",
+    "doc_id": "106687586",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Resignation — Intimation of change in Senior Management Personnel of the Company",
+    "doc_id": "106689168",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106689177",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Appointment — Appointment of Senior Management Personnel of the Company as per enclosed intimation.",
+    "doc_id": "106703268",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Appointment — Appointment of Senior Management Personnel of the Company as per enclosed intimation.",
+    "doc_id": "106703269",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — The Board of Directors at their meeting held today inter-alia considered and approved the following:(i) The Unaudited Financial Results of the Company (Standalone and Consolidated) for the Quarter and Half Year ended June 30, 2026 (Copy of the same along-with Limited Review Report issued by M/s. O P Bagla & Co. LLP and M/s. J C Bhalla & Co., Chartered Accountants, Joint Statutory Auditors of the C",
+    "doc_id": "106713226",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — a press release dated July 28, 2026, titled \"Press Release\".",
+    "doc_id": "106713314",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — In continuation to our earlier disclosure dated July 6, 2026 wherein we had informed that VBL Industries (Kenya) Limited ( VBL Kenya ), a wholly-owned subsidiary of our Company entered into an agreement to acquire the value-added dairy Beverages, Juices and Packaged Drinking Water of Devyani Food Industries (Kenya) Limited ( DFIL Kenya ) for a consideration of USD 32 Million and transaction was ex",
+    "doc_id": "106720605",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — We would like to inform you that Varun Beverages (Zimbabwe) (Private) Limited, subsidiary company, has incorporated a joint venture company in Zimbabwe namely Varun Beverages Holding (Zimbabwe) (Private) Limited .",
+    "doc_id": "106724265",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — Intimation of ESG Rating",
+    "doc_id": "106737000",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — In continuation to our earlier disclosure dated July 2, 2026 wherein we had informed that the Board of Directors of The Beverage Company Proprietary Limited ( Bevco , a subsidiary of the company) and Twizza Proprietary Limited ( Twizza , a step-down subsidiary of the company) approved the merger of Twizza with its holding company i.e. Bevco, subject to applicable laws in South Africa, we would lik",
+    "doc_id": "106747478",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — The Board of Directors at their meeting held today inter-alia approved: (i) to incorporate a wholly-owned subsidiary company in India, (ii) appointment of Mr. Prathmesh Mishra as CEO & Managing Director of above-mentioned proposed wholly-owned subsidiary company in India; and (iii) to incorporate a joint venture company in Tunisia as per details in enclosed disclosure.",
+    "doc_id": "106755757",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Update on incorporation of KIVA Spirits and Company Limited as per details enclosed.",
+    "doc_id": "106761829",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Press Release — Press Release to be issued in Kenya by VBL Industries (Kenya) Limited, wholly-owned subsidiary of our Company.",
+    "doc_id": "106780112",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Adoption of new line(s) of business — Intimation for execution of an Exclusive Distribution Agreement by Varun Beverages (Zimbabwe) (Private) Limited, subsidiary of the Company as per details attached.",
+    "doc_id": "106790883",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Resignation — Intimation of change in Senior Management Personnel of the Company",
+    "doc_id": "106791603",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106791631",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Update on the Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 related to Crickley.",
+    "doc_id": "106803886",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — Update on the Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 related to Crickley.",
+    "doc_id": "106803890",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — Investment and Borrowing Committee of the Board of Directors at its meeting held today approved to invest upto 26% of Equity Share Capital of Jager Renewables Private Limited (a special purpose vehicle inter-alia engaged to generate & supply solar power to consumers in the state of Uttar Pradesh) for a consideration of upto Rs. 4.10 Crore to obtain solar power for captive consumption as per detail",
+    "doc_id": "106809775",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Unaudited Financial Results of the Company (Standalone and Consolidated) for the Quarter and Nine Months ended September 30, 2026",
+    "doc_id": "106835976",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — Press Release",
+    "doc_id": "106836002",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "General Updates — In continuation to previous intimation dated October 7, 2026, our Company has acquired 26% of Equity Share Capital of Jager Renewables Private Limited as per details in enclosed intimation.",
+    "doc_id": "106871742",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Intimation regarding change in address of Corporate Office of Registrar to an Issue and Share Transfer Agent of the Company",
+    "doc_id": "106875184",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding Settlement Order passed by SEBI",
+    "doc_id": "106875962",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Varun Beverages bottles and distributes PepsiCo drinks (Pepsi, Mountain Dew, Sting, 7UP, Mirinda, Tropicana, Aquafina and others) in India and in Africa, Nepal and Sri Lanka, with 54 plants and presence across 15 countries. By volume in the September 2026 quarter, carbonated soft drinks were 73.3%, juice-based drinks 4.8% and packaged water 21.9%. India is the largest market at about 67% of revenue in 2025. Nine-month CY2026 revenue was ₹21,815 crore and EBITDA ₹5,275 crore.",
+  "new": [
+   {
+    "name": "Twizza acquisition, South Africa",
+    "kind": "acquisition",
+    "what": "The South African subsidiary BevCo bought 100% of Twizza, a soft-drink maker with three plants and its own backward integration, in March 2026, and merged it into BevCo from 1 August 2026. It removed BevCo's capacity shortage in Africa's largest soft-drink market. Twizza contributed 11.8 million cases in the June quarter and 15.3 million cases in the September quarter.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Announced 21 December 2025; completed 18 March 2026; merged into BevCo from 1 August 2026",
+    "numbers": {
+     "revenue_cr": 800,
+     "revenue_period": "Twizza's last full year before acquisition, as stated on the April 2026 call",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1131.4,
+     "target": "Management said in February 2026 that organic plus inorganic capacity should give South Africa growth of around 80% or higher this year.",
+     "market": null
+    },
+    "numbers_note": "Capex is the inorganic capex of Rs 11,314 million stated in the H1 CY2026 presentation; the exchange filing gives enterprise value as ZAR 2,053 million (INR 11,398 million at 1 ZAR = 5.55 INR).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Twizza's stated revenue of about ₹800 crore is about 3% of the ₹25,931 crore trailing sales, and its 15.3 million cases were about 4% of September-quarter volume of 354.4 million cases.",
+    "earnings_effect": "Twizza initially ran at lower margins and pulled consolidated EBITDA margin down 76 basis points in the June quarter. By the September quarter management said its backward integration and merger synergies were improving international margins. Depreciation and finance cost rose 34.5% and 53.5% in that quarter, mainly because of the acquisition and its debt funding.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Well, revenue was Rs. 800 crore for Twizza and about Rs. 160 crore for Crickley."
+     },
+     {
+      "doc": "P1",
+      "quote": "International volumes includes 15.3 million cases during the quarter from the acquisition of Twizza in South Africa."
+     },
+     {
+      "doc": "T2",
+      "quote": "EBITDA margin declined by 76 basis points year-on-year primarily due to consolidation of Twizza business which currently operates at lower margins."
+     }
+    ],
+    "watch": "The promised synergies are not quantified, and the debt taken for the purchase has already pushed finance cost up by more than half."
+   },
+   {
+    "name": "Snack foods in Africa (PepsiCo snacks in Morocco, Zimbabwe, Zambia)",
+    "kind": "business_line",
+    "what": "The company now makes and distributes PepsiCo snack foods in Morocco (production from mid-2025) and Zimbabwe (plant started December 2025), and distributes them in Zambia. This is a food business next to the beverage franchise, using the same distribution. First-quarter 2026 snack revenue more than doubled and management said in July 2026 it was growing about 50%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Morocco manufacturing from May-June 2025; Zimbabwe plant from December 2025",
+    "numbers": {
+     "revenue_cr": 340,
+     "revenue_period": "CY2025",
+     "share_of_sales_pct": null,
+     "growth_pct": 50,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": "\"We think this is going to go close to a $100 million business\"",
+     "market": null
+    },
+    "numbers_note": "Capex is the roughly Rs 1,000 million capitalised in H1 CY2026 for the Zimbabwe snacks plant only. The $100 million aim is about ₹953 crore at the 95.30 per US$ rate the company's filings use. Q1 CY2026 snack revenue was ₹112 crore against ₹52 crore a year earlier.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Snack revenue of ₹340 crore was about 1.6% of CY2025 revenue of ₹21,685 crore; the stated aim of close to $100 million (about ₹953 crore) would be about 3.7% of the ₹25,931 crore trailing sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "The snack food revenue was ~ Rs. 340 crores in the year CY2025."
+     },
+     {
+      "doc": "T3",
+      "quote": "Anand, snack foods in the first quarter this year is Rs. 112 crore, which was last year Rs. 52 crore in the first quarter."
+     },
+     {
+      "doc": "T4",
+      "quote": "We think this is going to go close to a $100 million business, and this is not an unforeseen number that can happen with two of these three territories."
+     }
+    ],
+    "watch": "Snack margins are not disclosed, and the $100 million figure is an aspiration without a date."
+   },
+   {
+    "name": "Kenya entry (Devyani Food Industries Kenya business, own brands BOLT UP and XTREME FIZZ)",
+    "kind": "geography",
+    "what": "A new Kenyan subsidiary bought the dairy, juice and water business of Devyani Food Industries (Kenya), a promoter-group company, for US$32 million with effect from 1 August 2026. The company is using its existing distribution to add carbonated soft drinks and energy drinks. Beverage operations started in the September quarter with two own brands, and a CSD line was under construction at June 2026.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Subsidiary incorporated 19 November 2025; acquisition effective 1 August 2026; beverage operations started in the September 2026 quarter",
+    "numbers": {
+     "revenue_cr": 300,
+     "revenue_period": "Acquired business, financial year ended March 2026 (stated as over Rs. 3,000 million)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 305,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Purchase consideration US$32 million, stated by the company as about INR 3,050 million at 95.30 per US$. Prior-period figures were restated because this is a common-control purchase.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The acquired business had revenue of just over ₹300 crore, about 1.2% of the ₹25,931 crore trailing sales; the documents give no volume or revenue target for the new soft-drink and energy lines.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "During the quarter, we have also started beverage operations in Kenya and introduced two new beverage brands ‘BOLT UP’ and ‘XTREME FIZZ’, marking another step towards strengthening our footprint in the fast-growing Africa region."
+     },
+     {
+      "doc": "P2",
+      "quote": "DFIKL has net revenue of over Rs. 3,000 million for value added dairy, juices, packaged drinking water, etc. for the financial year ended March 2026. DFIKL also has an existing GTM infrastructure in place."
+     }
+    ],
+    "watch": "The soft drinks here are the company's own unproven brands, not PepsiCo's, and the business was bought from a promoter-group company."
+   },
+   {
+    "name": "Alcoholic and ready-to-drink beverages in India (KIVA Spirits and Company Limited)",
+    "kind": "business_line",
+    "what": "In May 2026 PepsiCo removed the clause that confined the company to PepsiCo business. The company then incorporated a wholly owned subsidiary, KIVA Spirits, on 29 August 2026 for ready-to-drink, alcoholic beverages and allied products, and appointed a chief executive for it. Management says it will start with ready-to-drink products, is in talks with global brands, wants to play in the premium end, and is open to acquisitions. Nothing has been sold yet.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval 25 August 2026; subsidiary incorporated 29 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"hopefully, in the next call, we will be able to give you more clarity\"",
+     "market": "Management says ready-to-drink products are growing at about 13%-15%."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity, investment or target for this business.",
+    "earnings_effect": "Management says it will not take margin-dilutive portfolios; no investment or loss figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The incorporation of KIVA Spirits and Company Limited marks an important step in exploring opportunities in ready-to-drink beverages, alcoholic beverages and allied products."
+     },
+     {
+      "doc": "T1",
+      "quote": "RTDs, if you see, they are growing at about 13%-15% and we are looking where we can partner up and get into RTDs."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we are not looking at margin dilutive portfolios."
+     }
+    ],
+    "watch": "There is no product, partner, plant or budget yet, and alcohol is a differently regulated business the company has not run in India."
+   },
+   {
+    "name": "Carlsberg beer in Africa (first brewery)",
+    "kind": "business_line",
+    "what": "Management said in February 2026 that it is starting alcoholic beverages with Carlsberg in Africa and is setting up its first greenfield brewery, hoped to be ready by the end of 2027. This is the company's first step into beer. The later calls give no update on it.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Stated on the February 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"We are putting our first Greenfield plant this year, which hopefully will be ready by the end of next year.\"",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, capex figure, country or revenue expectation is given in the documents.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We have just said that we are starting with Carlsberg in Africa. We are putting our first Greenfield plant this year, which hopefully will be ready by the end of next year."
+     },
+     {
+      "doc": "T4",
+      "quote": "Well, we are starting with Carlsberg in Africa, the capital allocation will not be so large."
+     }
+    ],
+    "watch": "The plant is not expected before end-2027 and the three later calls say nothing further about it."
+   },
+   {
+    "name": "CALPIS fermented dairy drink with Asahi",
+    "kind": "partnership",
+    "what": "In June 2026 the company signed a franchise arrangement with Japan's Asahi Group to make and sell the CALPIS fermented milk drink in India, in Original and Mango variants. It is the company's first non-PepsiCo franchise brand in India and its entry into fermented dairy drinks. Launch was being prepared for December 2026-January 2027 in selected markets.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Agreement dated 18 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no sales, capacity or target for CALPIS.",
+    "earnings_effect": "Not stated for CALPIS; management says dairy realisations are nearly three times the normal level and that new beverage launches are not margin-dilutive.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We also entered a strategic alliance with Asahi Group Holdings to introduce the iconic CALPIS brand in India, marking our entry into the value-added fermented dairy beverage category."
+     },
+     {
+      "doc": "T1",
+      "quote": "Calpis, we are still working on the marketing plans, and we will be ready during the December, January and launch the brand."
+     }
+    ],
+    "watch": "The brand is unknown in India and had not been launched at the time of the last call."
+   },
+   {
+    "name": "Value-added dairy, Nimbooz and premium launches in India (Ad Rush, Sting Classic, Evervess mixers)",
+    "kind": "product",
+    "what": "The older value-added dairy and Nimbooz lines are now growing several times faster than the core business. The company has also launched a mid-priced energy drink (Ad Rush at Rs 60), Sting Classic, a Nimbooz Jeera range and Evervess mixers. Management credits these for the turn in India realisation per case from a 4% fall in the December 2025 quarter to a 0.5% rise in the September 2026 quarter.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ad Rush launched late 2025; Sting Classic and Nimbooz Jeera in March-April 2026; dairy has been sold for several years",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 40,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Growth is the latest stated rate for value-added dairy (over 40% in July 2026; 60-70% was stated in April 2026). Nimbooz was growing at more than 30%. No revenue is disclosed for any of these lines.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given for dairy, Nimbooz or the new energy and mixer products; juice-based drinks as a whole were only 4.8% of volume in the September 2026 quarter.",
+    "earnings_effect": "Positive for realisation: dairy sells at nearly three times the normal realisation per case, and management says new beverage launches are not margin-dilutive.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We can also give you some numbers for your comfort that VAD is growing at over 40% for us and Nimbooz is growing at more than 30% for us."
+     },
+     {
+      "doc": "T3",
+      "quote": "New launches, along with the growth of around 60% in our dairy segment, where realisations are nearly 3x of the normal level, have helped."
+     },
+     {
+      "doc": "T1",
+      "quote": "We also saw improved realizations supported by growth in higher-value categories such as dairy and the introduction of premium offerings including ‘Ad Rush’ and the ‘Evervess’ mixers range."
+     }
+    ],
+    "watch": "The base is small and undisclosed, and energy drinks were hit in mid-2026 by a labelling ruling from which Sting was only just turning positive."
+   },
+   {
+    "name": "Shift of the India portfolio to low-sugar and no-sugar drinks",
+    "kind": "product",
+    "what": "The share of low-sugar and no-sugar products in India volume doubled from 44% in the September 2025 quarter to 88% a year later, including the main Pepsi and Mountain Dew brands. This is a reformulation of existing brands, not a new revenue stream. It mattered because it largely cancelled a roughly 16% rise in sugar prices.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Mix rose from about 59% of consolidated volume in CY2025 to 88% of India volume in Q3 CY2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 88% is a share of India sales volume, not of revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It already covers 88% of India volume but replaces existing sales; the documents do not attribute any incremental revenue to it.",
+    "earnings_effect": "It protects gross margin by saving sugar cost, after sharing part of the saving with PepsiCo through the concentrate price.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "The increase in sugar prices by about 16% were largely offset by an increase in mix of low sugar / no sugar products growing from 44% in Q3 CY2025 to 88% in Q3 CY2026 in India."
+     },
+     {
+      "doc": "T1",
+      "quote": "See, it has been accepted, we would say, largely, 85%-90% of the places, there is huge acceptance."
+     }
+    ],
+    "watch": "Management admits acceptance is weak in some places with a taste for high sugar, and the sugar saving is largely used up now that the portfolio is converted."
+   },
+   {
+    "name": "Four new India greenfield plants (Prayagraj, Buxar, Damtal, Meghalaya)",
+    "kind": "capacity",
+    "what": "The company commissioned four greenfield plants in India during 2025 and closed a couple of small old ones. The capacity went largely unused in the rain-hit 2025 season and is now carrying 2026 India volume growth of 14-22% a quarter. The new lines are much larger and run with the same manpower.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Commissioned during CY2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1700,
+     "target": "\"even if we get a 50% growth, we can comfortably do it without adding any capacity\"",
+     "market": null
+    },
+    "numbers_note": "Capex is the roughly Rs 17,000 million stated for the four greenfield plants.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management said capacity rose 20% or more in 2025 and 40-45% over two years; India is about 67% of revenue, so filling a 20% addition would be roughly 13% of company sales.",
+    "earnings_effect": "Depreciation rose about 30% on these plants. Management says the larger plants cut production cost, and India EBITDA margin improved in the first half of 2026 on operating leverage.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Depreciation increased by 30.9% on account of commissioning of 4 new plants last year in Buxar, Prayagraj, Damtal, and Meghalaya."
+     },
+     {
+      "doc": "T4",
+      "quote": "Between the last 2 years, we have added close to 40% - 45% capacity. So that capacity is available with us."
+     },
+     {
+      "doc": "T3",
+      "quote": "Just to give you an example, if we had a 200 bottles per minute line, now we have got a 1,000 bottles per minute line and the manpower is the same."
+     }
+    ],
+    "watch": "Use of the capacity depends on summer weather; 2025 showed that a wet season leaves it idle."
+   },
+   {
+    "name": "2027 capacity additions in Africa and India",
+    "kind": "capacity",
+    "what": "Management says most African operations are sold out. For 2027 it plans new lines in South Africa, Zimbabwe, Morocco and the DRC for about US$90-100 million. In India it plans about ₹1,000 crore, including a greenfield plant at Suratgarh, Rajasthan for visi-coolers and one PET line.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Stated on the October 2026 call for CY2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1858,
+     "target": "\"It is about Rs. 1,000 crore in India and about $90 million would be international.\"",
+     "market": null
+    },
+    "numbers_note": "Capex is ₹1,000 crore for India plus US$90 million converted at the 95.30 per US$ rate the company's filings use (about ₹858 crore).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give the spend but not the capacity or volume it adds.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "See, we are doing very well in Africa, in most of the places we are out of capacity."
+     },
+     {
+      "doc": "T1",
+      "quote": "It is about Rs. 1,000 crore in India and about $90 million would be international."
+     }
+    ],
+    "watch": "Until the lines are installed, African volume growth of about 40% may be held back by capacity in the peak season."
+   },
+   {
+    "name": "In-house recycled PET (rPET)",
+    "kind": "capacity",
+    "what": "The company has invested in recycled-PET capacity as backward integration and now uses about 25% rPET, mostly made in-house. With oil and virgin PET prices up, rPET is currently much cheaper and softened the packaging cost shock. Another plant is due in one or two quarters.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Not stated; about 25% of the PET mix by the September 2026 quarter",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The sustainability slide states \"50% rPET mix in packaging by 2030\".",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is a cost input, not a product sold; no revenue is attributed to it.",
+    "earnings_effect": "It lowers packaging cost while virgin PET is expensive; the saving is not quantified.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Around 25% is our rPET, which is much cheaper than the virgin PET and that has helped us to keep this pricing under control."
+     },
+     {
+      "doc": "T1",
+      "quote": "The next plant will be operational in 1 or 2 quarters, and this number will definitely go up."
+     }
+    ],
+    "watch": "An analyst noted that rPET cost more than virgin PET before the West Asia crisis, so the advantage may reverse when oil falls."
+   },
+   {
+    "name": "Mondelez confectionery distribution in Zimbabwe",
+    "kind": "partnership",
+    "what": "The Zimbabwe subsidiary became exclusive distributor of Mondelez chocolate, biscuit, candy and gum products in Zimbabwe from 1 October 2026. It adds confectionery to the snacks already carried on the same distribution network, with no capex planned.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Agreement signed 24 September 2026, effective 1 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Mondelez's existing business in Zimbabwe under its previous partner was about $11 million."
+    },
+    "numbers_note": "$11 million is about ₹105 crore at the 95.30 per US$ rate the company's filings use; it is the previous distributor's business, not yet the company's revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The existing Mondelez business of about $11 million (about ₹105 crore) is about 0.4% of the ₹25,931 crore trailing sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "They already have an existing business of about $11 million in Zimbabwe with the local partner they were working with"
+     },
+     {
+      "doc": "F038",
+      "quote": "As of now no capex is envisaged."
+     }
+    ],
+    "watch": "It is a single small market and management declined to give any target."
+   },
+   {
+    "name": "Tunisia joint venture",
+    "kind": "geography",
+    "what": "The board approved on 25 August 2026 setting up a joint venture company in Tunisia to produce and distribute soft drinks, juices, water and dairy. It is subject to approvals and nothing further is reported.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval 25 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No investment, partner or volume is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F035",
+      "quote": "To incorporate a joint venture company in Tunisia, inter-alia to carry on the business of"
+     }
+    ],
+    "watch": "It is only a board approval; an earlier plan to buy bottlers in Tanzania and Ghana was terminated in March 2025."
+   },
+   {
+    "name": "Bandhan retailer ordering app",
+    "kind": "technology",
+    "what": "The company launched a business-to-business app, Bandhan, through which retailers place orders when a salesperson is not present. About 0.5 million retailers order through it each month, against about 4.2 million outlets served.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Launched less than six months before the October 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is an ordering channel for existing products; no sales value through the app is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So we have just launched it not even 6 months back. And monthly, we have got 0.5 million retailers ordering from it now."
+     }
+    ],
+    "watch": "The value of orders through the app is not given."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-18",
+    "kind": "acquisition",
+    "with": "Twizza Proprietary Limited, South Africa",
+    "what": "BevCo bought 100% of Twizza, later merged into BevCo from 1 August 2026.",
+    "opens": "Three more plants, backward integration and owned distribution in South Africa, ending BevCo's capacity shortage.",
+    "value_cr": 1139.8,
+    "doc": "T3",
+    "quote": "During the quarter, we completed the acquisition of Twizza in South Africa, BevCo, at an enterprise value of ZAR 2,053 million."
+   },
+   {
+    "date": "2026-08-01",
+    "kind": "acquisition",
+    "with": "Devyani Food Industries (Kenya) Limited, a promoter-group company",
+    "what": "Purchase of its dairy, juice and packaged water business for US$32 million.",
+    "opens": "Entry into Kenya with ready distribution, to which soft drinks and energy drinks are being added.",
+    "value_cr": 305,
+    "doc": "T2",
+    "quote": "We also entered into an agreement to acquire the business of Devyani Food Industries (Kenya) Limited, which will provide us with the ready GTM in Kenya for expansion into carbonated soft drinks and energy drinks."
+   },
+   {
+    "date": "2026-05-21",
+    "kind": "licence",
+    "with": "PepsiCo Inc.",
+    "what": "Revised exclusive bottling and trademark licence for India, extended from April 2039 to April 2049, with the PepsiCo-only restriction removed.",
+    "opens": "Ten more years of the core franchise and freedom to take on non-PepsiCo businesses such as CALPIS and alcoholic beverages.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We also extended our exclusive bottling and trademark license agreement with PepsiCo in India until April 2049 and removed the earlier restrictions requiring VBL to operate solely as the SPV for PepsiCo business"
+   },
+   {
+    "date": "2026-06-18",
+    "kind": "licence",
+    "with": "Asahi Group Holdings",
+    "what": "Franchise arrangement to introduce the CALPIS fermented milk drink in India.",
+    "opens": "The fermented dairy drink category and a first non-PepsiCo franchise brand in India.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We also entered a strategic alliance with Asahi Group Holdings to introduce the iconic CALPIS brand in India, marking our entry into the value-added fermented dairy beverage category."
+   },
+   {
+    "date": "2026-09-24",
+    "kind": "partnership",
+    "with": "Mondelez South Africa Proprietary Limited",
+    "what": "Exclusive distribution of Mondelez chocolate, biscuit, candy and gum in Zimbabwe from 1 October 2026.",
+    "opens": "Confectionery distribution alongside snacks in Zimbabwe.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We also entered into an exclusive distribution agreement with Mondelez in Zimbabwe, further broadening our product offering in the market."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Carlsberg",
+    "what": "Start of alcoholic beverages in Africa with Carlsberg, with a first greenfield brewery being set up.",
+    "opens": "Beer, a category the company was not in.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We have just said that we are starting with Carlsberg in Africa. We are putting our first Greenfield plant this year, which hopefully will be ready by the end of next year."
+   },
+   {
+    "date": "2026-03-17",
+    "kind": "acquisition",
+    "with": "Crickley Dairy Proprietary Limited, South Africa",
+    "what": "Agreement for BevCo to buy 100% of Crickley Dairy at an enterprise value of ZAR 238 million. It was not completed: on 30 September 2026 the company said the transaction had been referred to arbitration because a condition was not met by the long stop date.",
+    "opens": "Would have added value-added dairy drinks in South Africa (about ₹160 crore of revenue); now in doubt.",
+    "value_cr": 131.5,
+    "doc": "F042",
+    "quote": "We would like to update that the above-mentioned transaction has been referred to The Arbitration"
+   },
+   {
+    "date": "2026-08-25",
+    "kind": "joint_venture",
+    "with": "Not named",
+    "what": "Board approval to incorporate a joint venture company in Tunisia for soft drinks, juices, water and dairy.",
+    "opens": "A new North African market, subject to approvals.",
+    "value_cr": null,
+    "doc": "F035",
+    "quote": "To incorporate a joint venture company in Tunisia, inter-alia to carry on the business of"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Packaging materials (preforms, shrink film, closures, cans) became much costlier after the West Asia conflict began around end-February 2026. Earlier calls said stocked inventory would shield margins; by the September quarter the stock was used up and gross margin fell 334 basis points. Management believes gross margin has troughed at present prices.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Gross margins declined by 334 bps to 53.1% in Q3 CY2026, as the packaging cost (preforms, shrink film, closures, can, etc.) has increased due to geopolitical issues resulting in about 300bps decline in Gross Margins."
+   },
+   {
+    "condition": "Competition from a new low-priced cola entrant (Campa) and Rs 10 packs led to heavy discounting and larger packs at the same price in late 2025, cutting India realisation per case by about 4%. This has eased: realisation rose 0.5% in the September 2026 quarter and the company's own Rs 10 packs are only 0.2-0.3% of volume.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "The year was challenging, and given the competitive scenario, everyone was trying to discount the product."
+   },
+   {
+    "condition": "The food regulator stopped the use of the word energy on drink labels, which unsettled retailers and distributors in June-July 2026 and cut energy drink volumes; management says Sting is now back to slightly positive growth.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "I am sure you are aware of the whole issue, which happened with FSSAI that they had banned the use of the word energy on labels."
+   },
+   {
+    "condition": "Low per-person consumption of packaged drinks in India and Africa, with all large players adding coolers and outlets; after a rain-hit 2025, India volume grew 14-22% a quarter in 2026 and international volume about 40% in the latest quarter.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "We are very bullish on the Indian market, and we believe the growth should continue in double-digits for the next 5-10 years at least."
+   },
+   {
+    "condition": "If input costs stay high, the industry is discussing smaller packs, price rises or lower trade margins; the company has already cut Sting from 300 ml to 250 ml. No industry-wide move has happened yet.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "But there is conversation if the pricing stays high, do they downsize certain packs, do they take certain pricing up or will there be a trade margin reduction."
+   }
+  ],
+  "summary": "Varun Beverages is still overwhelmingly a PepsiCo soft-drink and water bottler, and most of its 22% sales growth over the last four quarters came from the old business: a recovery in India after a rain-hit 2025, plants built in 2025, and fast growth in Africa. The new things that already show in the numbers are small against ₹25,931 crore of sales: Twizza in South Africa (about ₹800 crore of revenue, roughly 3%), African snack foods (₹340 crore in 2025, growing about 50%, with an aim of close to $100 million) and the Kenya entry (just over ₹300 crore). The things genuinely new to the company are still before revenue: an Indian alcoholic and ready-to-drink subsidiary (KIVA Spirits) made possible by PepsiCo lifting its exclusivity clause, a Carlsberg brewery in Africa due around end-2027, and the CALPIS dairy drink with Asahi due around the turn of the year. None of the three has a stated investment, target or margin, so their size cannot be judged. On earnings, the acquisitions have so far raised depreciation and finance cost (up 34.5% and 53.5% in the latest quarter), while the shift to low-sugar drinks and in-house recycled PET have protected margins. The main earnings swing today is not a new business but packaging inflation, which cut gross margin by 334 basis points in the September quarter after earlier calls said margins would hold. Still unproven are the Twizza synergies, the company's own soft-drink brands in Kenya, the Crickley Dairy purchase now in arbitration, and whether the industry can raise prices or shrink packs to recover costs.",
+  "nothing_new_because": null
+ }
+}

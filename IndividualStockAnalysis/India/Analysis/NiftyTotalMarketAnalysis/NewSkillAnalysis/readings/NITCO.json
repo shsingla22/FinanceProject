@@ -1,0 +1,651 @@
+{
+ "symbol": "NITCO",
+ "stamp": "ce8ab0233b29d435d34ff1b890a7b044",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:54:22",
+ "usage": {
+  "input": 99189,
+  "output": 10971,
+  "seconds": 97
+ },
+ "cost_usd": 1.2323520000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 555.87,
+   "sales_prev_ttm_cr": 436.09000000000003,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 155.77,
+   "sales_growth_latest_quarter": 0.44633240482822667,
+   "opm_pct": -2.3,
+   "industry": "Ceramics",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 1160
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Nitco Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439259",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "General Updates — Submission of Corporate Presentation for Q2 FY 2026 pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106454291",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Press Release — a press release dated January 09, 2026, titled \"Press Release\".",
+    "doc_id": "106492905",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Resignation — Resignation of Mr. Sitanshu Satapathy as Chief Financial Officer of the company w.e.f. January 13, 2026.",
+    "doc_id": "106496493",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 14, 2026.",
+    "doc_id": "106497641",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Appointment — Appointment of Mr Bikas Jain as Chief Financial Officer of the company w.e.f. January 16, 2026.",
+    "doc_id": "106497652",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Cessation — Cessation of Geeta Shah as Company Secretary & Compliance Officer of the company w.e.f. January 14, 2026.",
+    "doc_id": "106497655",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Resignation — Resignation of Mrs Geeta Shah as Company Secretary & Compliance Officer of the company w.e.f. January 14, 2026.",
+    "doc_id": "106497663",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Board meeting held on February 12, 2026.",
+    "doc_id": "106532353",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106532494",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "General Updates — General Updates Submission of Investors Presentation for Q3 FY 2026",
+    "doc_id": "106536042",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Outcome of Board Meeting — Nitco Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106538970",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 23, 2026.",
+    "doc_id": "106564484",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — Allotment of Equity Shares pursuant to exercise of share warrants",
+    "doc_id": "106564491",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Change in Management — resignation of Mr. Bikash Jain as a Chief Financial Officer (CFO) & Key Managerial Personnel (KMP) of the Company",
+    "doc_id": "106566032",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulation, 2015'.",
+    "doc_id": "106570192",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — 'Confirmation on \"Not Falling under the Large Corporate Criteria\" pursuant to SEBI Circular No. SEBI/HO/DDHS/DDHS-RACPOD1/P/CIR/2023/172 dated October 19, 2023'.",
+    "doc_id": "106605863",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — Update on another significant Marble Order amounting to INR 66.65 Crores, received from M/s. Prestige Estates Projects Limited",
+    "doc_id": "106619147",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Nitco Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106621390",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106621436",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106621455",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — submission of Investors presentation for Q4 FY 2026",
+    "doc_id": "106629212",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Resignation — Resignation of Mrs. Rupali Swami Kambli as Company Secretary & Compliance Officer of the company w.e.f. June 11, 2026.",
+    "doc_id": "106661178",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106661186",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106661187",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Cessation — Cessation of Mrs. Rupali Swami Kambli as Company Secretary & Compliance Officer of the company w.e.f. Jun 11, 2026.",
+    "doc_id": "106661197",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — clarification on Significant increase in volume",
+    "doc_id": "106667789",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106707932",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — Allotment of Equity Shares pursuant to exercise of share warrants",
+    "doc_id": "106708759",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — 'Disclosure under Regulation 7(2) SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106709871",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — Allotment of Equity Shares pursuant to exercise of share warrants",
+    "doc_id": "106710559",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106711874",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Updates — ''Disclosure under Regulation 7(2) SEBI (Prohibition of Insider Trading) Regulations, 2015",
+    "doc_id": "106713633",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106732533",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106732544",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Resignation — Resignation of Mr. Amit Dhawan as Senior Managerial Personnel of the company w.e.f. August 07, 2026.",
+    "doc_id": "106732558",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Nitco Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106739177",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Appointment — Appointment of Mr R. K. Bhandari proprietor of M/S. R .K. Bhandari as Cost Auditor of the company w.e.f. August 12, 2026.",
+    "doc_id": "106739248",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Agreements — Agreements",
+    "doc_id": "106739273",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — Dispatch of Letter to Shareholders Whose E-Mail Addresses Are Not Registered with The Company/RTA/ Depository Participants",
+    "doc_id": "106755006",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106755022",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — 'Intimation of receipt of capital advance from M/s. Soumya Buildcon Private Limited'.",
+    "doc_id": "106755027",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — Execution of Memorandum of Understanding ( MOU ) with M/s HOABL Impactum Land Private Limited",
+    "doc_id": "106755046",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Press Release — a press release dated August 25, 2026, made by The House of Abhinandan Lodha Estate Holdings Pvt Ltd.\".",
+    "doc_id": "106755804",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Press Release — a press release dated August 26, 2026, titled \"NITCO forms JV with House of Abhinandan Lodha for Rs 4,500-crore Alibaug project\".",
+    "doc_id": "106757604",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 15, 2026.",
+    "doc_id": "106780647",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Appointment — Appointment of Mr. Arihant Kothari as Company Secretary & Compliance Officer of the company w.e.f. September 15, 2026.",
+    "doc_id": "106780664",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — update on transaction with M/s. R Siddhatva Developers Private Limited, a step-down subsidiary of M/s. Runwal Construction Private Limited",
+    "doc_id": "106817861",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Nitco Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841651",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106875874",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "General Updates — submission of Investor Presentation for Q2/H1 FY 2026-2027",
+    "doc_id": "106880260",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "NITCO sells floor and wall tiles, marble and mosaics under its own brand to retail buyers through dealers and franchise stores and to large developers such as Prestige, and it also develops real estate on land it owns. Marble is processed at its Silvassa plant, while vitrified tiles are outsourced and the Alibaug tile factory has been locked out since 2020 and is being sold as scrap. Consolidated revenue from operations was Rs 542.00 crore in FY2025-26 against Rs 314.39 crore the year before. The documents supplied do not give the split of sales by segment.",
+  "new": [
+   {
+    "name": "Alibaug land joint development (Total Environment JDA, then HoABL MOU)",
+    "kind": "business_line",
+    "what": "NITCO is turning its former factory land at Alibaug into real-estate income through developers rather than building itself. In FY2025-26 it signed a joint development agreement with Total Environment Building Systems for plotted development and recognised Rs 58.42 crore of income as an advance for signing. On 24 August 2026 NITCO, its subsidiary Nitco Realties and the promoter signed an MOU with HOABL Impactum Land (House of Abhinandan Lodha) for joint development of land at Thal and Lonare villages, Alibaug. The sums stated are large against the company's Rs 556 crore of annual sales.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Members approved plotted development in FY2024-25; the JDA was signed in FY2025-26; the HoABL MOU was signed on August 24, 2026",
+    "numbers": {
+     "revenue_cr": 58.42,
+     "revenue_period": "FY2025-26 (recognised in the June 2025 quarter)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "JDA: \"a minimum consideration of Rs. 350 Crores over a period of three years\"; HoABL MOU: \"consideration of approximately Rs.1,300 Crore -1,500 Crore over a period of five years\"",
+     "market": null
+    },
+    "numbers_note": "Rs 5,842.00 lakh converted to Rs 58.42 crore; this is about 11% of FY2025-26 consolidated revenue of Rs 542 crore (my arithmetic). Of the advance, Rs 17.78 crore (Rs 1,778.00 lakh) had been received in cash, with the balance expected in FY2026-27. The HoABL press release cites about Rs 4,500 crore of project revenue over five years; the Rs 1,300-1,500 crore is the consideration to the owners. The documents do not say whether the HoABL MOU covers the same land as the Total Environment JDA or replaces it.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Rs 1,300-1,500 crore over five years is roughly Rs 260-300 crore a year, or about 47-54% of trailing sales of Rs 556 crore. The earlier JDA's minimum of Rs 350 crore over three years is roughly Rs 117 crore a year, about 21%.",
+    "earnings_effect": "The annual report credits the FY2025-26 turnaround mainly to the real-estate segment. The Rs 58.42 crore advance recognised as income exceeds the standalone profit before tax of Rs 34.22 crore, which suggests the rest of the business was not profitable. Margins on future receipts are not stated.",
+    "evidence": [
+     {
+      "doc": "F043",
+      "quote": "The transaction is expected to generate consideration of approximately Rs.1,300 Crore -1,500 Crore over a period of five years."
+     },
+     {
+      "doc": "R1",
+      "quote": "The transaction is expected to generate a minimum consideration of Rs. 350 Crores over a period of three years."
+     },
+     {
+      "doc": "R1",
+      "quote": "Pursuant to the JDA, the company had recognized income of Rs. 5,842.00 lakhs in June quarter, representing an interest free adjustable advance towards signing of the Joint Development Agreement."
+     }
+    ],
+    "watch": "The HoABL deal is only an MOU with a Rs 9 crore security deposit and definitive agreements still to be signed, and the auditor notes no further development on the earlier JDA after the June 2025 quarter."
+   },
+   {
+    "name": "Kanjurmarg (Mumbai) land monetisation with Runwal group",
+    "kind": "business_line",
+    "what": "NITCO is selling its 16,257.5 sq m Kanjurmarg land parcel, held as inventory, to R Siddhatva Developers, a step-down subsidiary of Runwal Construction. The deal was renegotiated in 2026 from Rs 232 crore cash plus office space to Rs 143 crore cash plus more office space. In October 2026 the conveyance for 75% of the land was registered against the Rs 143 crore already received. The remaining 25% will be conveyed when NITCO receives 1,00,000 sq ft of commercial carpet area plus 8,500 sq ft of basement space.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Shareholders first approved the sale on July 17, 2024; revised terms approved on June 27, 2026; conveyance of 75% registered by October 14, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 143,
+     "capex_cr": null,
+     "target": "\"The Company expects to realise revenue of approximately INR 250 crores from the sale of the commercial space.\"",
+     "market": null
+    },
+    "numbers_note": "The Rs 143 crore was held as a customer advance and not recognised as a sale at March 31, 2026. The documents supplied do not say in which quarter it is or will be recognised as revenue, nor when the commercial space will be delivered.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Rs 143 crore of cash plus about Rs 250 crore expected from selling the commercial space is about Rs 393 crore. Spread over three years that is roughly Rs 130 crore a year, about 23% of trailing sales of Rs 556 crore, but it is one-off and lumpy.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F048",
+      "quote": "The Company expects to realise revenue of approximately INR 250 crores from the sale of the commercial space."
+     },
+     {
+      "doc": "F048",
+      "quote": "against which consideration of INR 143 crores have already been received."
+     }
+    ],
+    "watch": "The Rs 250 crore depends on the developer building and handing over the commercial space and on NITCO then selling it, with no timeline given; the cash leg was cut from Rs 232 crore to Rs 143 crore on renegotiation."
+   },
+   {
+    "name": "Prestige Estates tiles and marble orders",
+    "kind": "order",
+    "what": "NITCO has won a series of supply orders for tiles and marble from Prestige Estates Projects, announced between December 2024 and May 2026. The latest is a Rs 66.65 crore marble order, taking the aggregate to about Rs 347.09 crore. This is the company's existing business, but the orders are large against annual sales and coincide with revenue rising from Rs 314 crore to Rs 542 crore in FY2025-26.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "First order intimated on December 16, 2024; latest on May 12, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 347.09,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Rs 347.09 crore is the aggregate value of orders received, excluding taxes, not an unexecuted backlog. The documents do not say how much has been billed or the execution period.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Rs 347.09 crore of orders is about 62% of trailing sales of Rs 556 crore. If executed over roughly three years it is about Rs 115 crore a year, around 20% of sales; the three-year period is my assumption, as none is stated.",
+    "earnings_effect": "Not stated; the company says only that the order should add to revenue over the execution period. Operating margin in the latest quarter was -2% despite 44.6% sales growth.",
+    "evidence": [
+     {
+      "doc": "F018",
+      "quote": "The Company is now pleased to announce the receipt of an additional marble order valued at INR 66.65 Crores (excluding taxes) from M/s. Prestige Estates Projects Limited, taking the aggregate order value to approximately INR 347.09 Crores."
+     },
+     {
+      "doc": "R1",
+      "quote": "This order represents a major business milestone for the Company and is expected to contribute positively to its revenue over the execution period."
+     }
+    ],
+    "watch": "This is concentrated on one developer, the margin is not disclosed, and receivables rose from Rs 64.44 crore to Rs 168.37 crore in FY2025-26 as sales grew."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Supply of tiles and marble; orders intimated between December 2024 and September 2025, so partly before the last year",
+    "customer": "Prestige Estates Projects Limited",
+    "value_cr": 280.44,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "During the Financial Year 2025-26, the Company secured a significant domestic order from Prestige Estates Projects Limited for the supply of tiles and marble aggregating to approximately Rs. 280.44 Crores."
+   },
+   {
+    "date": "2026-05-12",
+    "what": "Additional marble supply order, taking the aggregate from this customer to about Rs 347.09 crore",
+    "customer": "Prestige Estates Projects Limited",
+    "value_cr": 66.65,
+    "new_segment": false,
+    "doc": "F018",
+    "quote": "The Company is now pleased to announce the receipt of an additional marble order valued at INR 66.65 Crores (excluding taxes) from M/s. Prestige Estates Projects Limited, taking the aggregate order value to approximately INR 347.09 Crores."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-24",
+    "kind": "mou",
+    "with": "HOABL Impactum Land Private Limited (House of Abhinandan Lodha)",
+    "what": "MOU for joint development of land at Thal and Lonare villages, Alibaug, owned by NITCO, Nitco Realties and the promoter; a Rs 9 crore security deposit has been received and definitive agreements are pending.",
+    "opens": "A stream of real-estate consideration over five years from land that no longer houses a working factory.",
+    "value_cr": 1300,
+    "doc": "F043",
+    "quote": "The transaction is expected to generate consideration of approximately Rs.1,300 Crore -1,500 Crore over a period of five years."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Total Environment Building Systems Private Limited",
+    "what": "Joint development agreement signed in FY2025-26 granting development rights for plotted development of the company's Alibaug land.",
+    "opens": "Plotted-development income, stated as a minimum of Rs 350 crore over three years; Rs 58.42 crore was recognised on signing.",
+    "value_cr": 350,
+    "doc": "R1",
+    "quote": "In the current year, the Company has entered into a Joint Development agreement with the developer for the plotted Development of the said land."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Anti-dumping and countervailing duties on Indian tiles in the EU, US, Gulf states and South Africa may push exporters' volumes back into India.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Cumulatively, these raise the cost of India’s key export markets and could redirect exporter volumes back into the domestic market, intensifying local price competition."
+   },
+   {
+    "condition": "Intense price competition from the Morbi tile cluster.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Morbi’s 800+ manufacturing units continue to drive intense price competition in the organised and unorganised tile segments alike, compressing distributor and manufacturer margins even as overall category demand grows."
+   },
+   {
+    "condition": "Buyers are replacing imported marble with Indian-sourced stone.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Continued reduced reliance on Turkish and other imported marble creates room for NITCO to grow share with quality-assured, traceable Indian sourcing, supported by a global marble market growing at a 4.6% CAGR through 2031."
+   },
+   {
+    "condition": "Record housing launches skewed to premium and luxury homes, which is NITCO's positioning.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "JLL reported a record 90,023 housing units launched across India’s top seven cities in Q1 2026 (+13% YoY), increasingly skewed toward premium and luxury product"
+   },
+   {
+    "condition": "Interest-rate cuts expected to bring mid-segment homebuyers back.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Over 100 bps of RBI rate cuts through 2025 are expected to bring mid-segment homebuyers back into the market in 2026 (Cushman & Wakefield), widening NITCO’s addressable base beyond the ultra-premium segment."
+   }
+  ],
+  "summary": "What is new at NITCO is mostly the monetisation of its land, not a new product; no call transcript was supplied, so this rests on the annual report and exchange filings. At Alibaug it signed a joint development agreement (minimum Rs 350 crore over three years, Rs 58.42 crore recognised in FY2025-26) and then, in August 2026, an MOU with House of Abhinandan Lodha for about Rs 1,300-1,500 crore over five years. At Kanjurmarg it has conveyed 75% of the land for Rs 143 crore and expects about Rs 250 crore more from commercial space it will receive. In the core business, Prestige Estates orders totalling about Rs 347 crore have helped lift sales from Rs 314 crore to Rs 542 crore in FY2025-26 and to Rs 556 crore on a trailing basis. If the land deals deliver as stated, real-estate receipts could exceed a quarter of sales and would dominate earnings, since the FY2025-26 profit already leaned on the Alibaug advance and the latest quarter's operating margin was -2%. Still unproven are the HoABL definitive agreements, whether that MOU overlaps or replaces the earlier JDA, the timing of the Kanjurmarg commercial space, and the margin on the Prestige orders. Other risks in the documents are a request to raise related-party borrowing from Authum to Rs 250 crore to fund working capital, an unprovided Rs 170 crore DGFT penalty, and a Delhi High Court loss on interest on a Rs 15.17 crore duty.",
+  "nothing_new_because": null
+ }
+}

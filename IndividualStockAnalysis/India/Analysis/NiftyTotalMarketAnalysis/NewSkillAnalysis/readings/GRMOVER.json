@@ -1,0 +1,676 @@
+{
+ "symbol": "GRMOVER",
+ "stamp": "8dbfa389f36f6d1ec25688714567f7ed",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:29:05",
+ "usage": {
+  "input": 32502,
+  "output": 11648,
+  "seconds": 100
+ },
+ "cost_usd": 0.725936,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1960.0,
+   "sales_prev_ttm_cr": 1351.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 453.0,
+   "sales_growth_latest_quarter": 0.25138121546961334,
+   "opm_pct": 7.0,
+   "industry": "Other Agricultural Products",
+   "broad_industry": "Agricultural Food & other Products",
+   "market_value_rank": 1247
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-14",
+    "title": "Investor presentation",
+    "doc_id": "106861362",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106740092",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — GRM Overseas Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106442961",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Bonus — GRM Overseas Limited has informed the Exchange that the Board of Directors at its meeting held on November 13, 2025, have considered and approved bonus at the ratio of 2 : 1, i.e 2 Equity Shares for every 1 Equity Shares held.",
+    "doc_id": "106442975",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Board meeting held on November 13, 2025.",
+    "doc_id": "106442977",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Bonus — GRM Overseas Limited has informed the Exchange that the Board of Directors at its meeting held on November 13, 2025, have considered and approved bonus at the ratio of 2 : 1, i.e 2 Equity Shares for every 1 Equity Shares held.",
+    "doc_id": "106442983",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Appointment — Appointment of Mr Sumit Mittal as Non- Executive Independent Director of the company w.e.f. November 13, 2025.",
+    "doc_id": "106443016",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Resignation — Resignation of Mr Raj Kumar Garg as Non- Executive Independent Director of the company w.e.f. November 13, 2025.",
+    "doc_id": "106443020",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "General Updates — GRM Overseas Limited has informed the reconstitution of the Various Committees of the Board",
+    "doc_id": "106443062",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — a press release dated November 14, 2025, titled \"Press Release Financial Highlights for quarter and Half year ended September 30, 2025\".",
+    "doc_id": "106444639",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "General Updates — Intimation of Receipt of in-principle approval for bonus issue of 13,81,40,000 Equity shares having face value of Rs. 2/- each",
+    "doc_id": "106469587",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — GRM Overseas Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106520438",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Board meeting held on February 04, 2026.",
+    "doc_id": "106520439",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Press Release- Financial Highlights for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106520861",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Board meeting held on February 06, 2026.",
+    "doc_id": "106524293",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 06, 2026.",
+    "doc_id": "106524333",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — the acquistion of GRM ARABIA FZCO",
+    "doc_id": "106545696",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015: Appointment of Mrs. Nidhi ) as Additional Director in the category of Non -Executive Independent Women Director on the Board of GRM Foodkraft Private Limited, Subsidiary Company.",
+    "doc_id": "106557664",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 07, 2026.",
+    "doc_id": "106582022",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 07, 2026.",
+    "doc_id": "106582033",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Press Release — a press release dated April 21, 2026, titled \"GRM Launches 10X Basmati Rice for Diabetics\".",
+    "doc_id": "106595179",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — Receipt of In principal approval",
+    "doc_id": "106604688",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — the receipt of trading approval of 2,31,54,000 equity shares of face value of Rs. 2 each",
+    "doc_id": "106642402",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — GRM Overseas Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106648302",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Press Release — a press release dated May 30, 2026, titled \"Press Release Financial Highlights for Quarter and Financial Year endedMarch 31, 2026\".",
+    "doc_id": "106649941",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — GRM Overseas Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106739512",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Press Release Financial Highlights of the Company for the Quarter ended June30, 2026\".",
+    "doc_id": "106740024",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 27, 2026.",
+    "doc_id": "106759471",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-06",
+    "title": "General Updates — GRM Overseas Limited has informed the Submission of Business Responsibility & Sustainability Report (BRSR) for the Financial Year 2025-26",
+    "doc_id": "106772075",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106772085",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — GRM Overseas Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106861315",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Press Release — a press release dated November 14, 2026, titled \"Finacial Highlights of the Company for the half year ended 30th Sep, 2026\".",
+    "doc_id": "106861354",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 20, 2026.",
+    "doc_id": "106867467",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Appointment — Appointment of Mr Arvind Kumar sharma as Non- Executive Independent Director of the company w.e.f. November 20, 2026.",
+    "doc_id": "106867474",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Resignation — Resignation of Mr Mr. Sumit Mittal as an Independent Director of the company w.e.f. November 20, 2026.",
+    "doc_id": "106867479",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "General Updates — the variation in the allocation of the proceeds of the Preferential Issue and extension of the timeline for its utilisation",
+    "doc_id": "106867498",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106867582",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106867622",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "GRM Overseas processes and sells basmati rice and packaged staples. Its International business (₹854 crore, 54% of FY26 revenue) exports basmati to 55+ countries, about 95% as private label and about 5% under its own brands Himalaya River and Tanoush. Its India business (₹740 crore, 46% of FY26 revenue) sells rice, atta, edible oil, besan and other staples under the 10X brand through GRM Foodkraft, a 91.48% subsidiary. FY26 total income was ₹1,806 crore and the Q2 FY27 EBITDA margin was 7.0%.",
+  "new": [
+   {
+    "name": "India packaged-staples business under the 10X brand",
+    "kind": "business_line",
+    "what": "GRM was a basmati exporter until it set up GRM Foodkraft and launched the 10X brand in India in 2020. That business has grown from ₹58 crore in FY21 to ₹740 crore in FY26 and is now nearly half of sales. It sells through 176 distributors, 103K+ kirana touch points and modern-trade partners such as JioMart, Walmart India, Amazon.in and Swiggy Instamart, with Salman Khan as brand ambassador. It is no longer new in age, but it is the part of the company that is changing the sales mix.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "10X brand launched in India in 2020; Zarda King rice launched November 2022; atta and oil launched 2024",
+    "numbers": {
+     "revenue_cr": 740,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 46,
+     "growth_pct": 53,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "India business revenue of ₹2,000 Cr in FY28 (2.7x in two years), 57% of a ₹3,500 Cr group revenue target",
+     "market": "Indian packaged food market ₹10.2 Tn in 2024, ₹17.3 Tn by 2029E; target market about ₹7.4 Tn (packaged staples and other packaged foods)"
+    },
+    "numbers_note": "Growth of 53% is H1 FY27 over H1 FY26 (₹381 crore against ₹248 crore); Q2 FY27 alone was ₹171 crore, up 37%. P2 shows FY26 revenue from operations as 1,769.2 in one table and 1,796.2 in another.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "It was already 46% of FY26 revenue and ₹381 crore of ₹880 crore total income (about 43%) in H1 FY27. Management targets ₹2,000 crore of a ₹3,500 crore total in FY28, or 57%.",
+    "earnings_effect": "Not stated for the India business separately. Consolidated EBITDA margin fell from 8.0% in FY23 to 7.0% in FY26 as the India share rose, but the documents do not attribute the fall to it.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Launched the 10X brand in 2020 to focus on the domestic food FMCG market"
+     },
+     {
+      "doc": "P1",
+      "quote": "International +16% YoY India +53% YoY"
+     },
+     {
+      "doc": "P1",
+      "quote": "Vision FY28 : Targeting ₹3,500 Cr Of Revenue By FY28"
+     }
+    ],
+    "watch": "H1 FY27 India revenue of ₹381 crore is far below the run-rate needed for ₹2,000 crore in FY28, and the documents give no margin for this business."
+   },
+   {
+    "name": "10X atta and edible oil",
+    "kind": "product",
+    "what": "GRM extended 10X from rice into chakki atta and edible oil in 2024. It does not make these itself: it has tied up with 10 third-party units across 5 states. This takes the brand into flour and edible oil, which the company's own market table shows as far larger packaged categories than rice.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched 2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Packaged flour ₹0.37 Tn and edible oil ₹2.35 Tn in 2024, growing at 15.5% and 8.5% a year to 2029E"
+    },
+    "numbers_note": "The documents give no revenue for atta or oil separately from the India business. Third-party capacity is 4,800 MT of atta and 4,000 MT of edible oil per month.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state tied-up capacity in tonnes but give no revenue, price or sales volume for atta and oil, so their share cannot be sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "10 third-party units across 5 states, with installed capacity of 4,800 MT of Atta and 4,000 MT of Edible Oil per month"
+     },
+     {
+      "doc": "P1",
+      "quote": "Introduced 10X Classic Chakki Fresh Atta and edible oil"
+     }
+    ],
+    "watch": "Atta and edible oil are made by third parties and no sales or margin figure is disclosed, so their contribution to India growth is unknown."
+   },
+   {
+    "name": "10X Ventures and the 44% stake in Rage Coffee",
+    "kind": "acquisition",
+    "what": "GRM set up 10X Ventures to buy into digital-first D2C, lifestyle and wellness brands. Its first investment is a 44% stake, the single largest, in Swmabhan Commerce Pvt Ltd, parent of Rage Coffee. It raised ₹136.5 crore through preferential share warrants and plans ₹200 crore of first-phase investments. Coffee is a category the company was not in.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Not dated in the documents; listed among 2020–2026 milestones. Rage Coffee itself started in 2018.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Phase-1 investment plan of ₹200 Cr through cash and equity swaps, with ticket sizes of ₹20–40 Cr",
+     "market": null
+    },
+    "numbers_note": "The documents give neither the price paid for the stake nor Rage Coffee's revenue or profit. They do not say whether a 44% stake is consolidated in group sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is stated for Rage Coffee or any other 10X Ventures investment. The only figure is the ₹200 crore investment plan, which is not a sales figure.",
+    "earnings_effect": "Not stated; the company describes its aim as acquiring \"margin-accretive\" new-age businesses but gives no profit or loss figure for Rage Coffee.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Acquired a 44% stake in digital-first coffee brand Rage Coffee"
+     },
+     {
+      "doc": "P2",
+      "quote": "GRM plans to invest Rs 200 Crores through a combination of cash and equity swaps with a ticket size ranging from Rs. 20 Crores to Rs. 40 Crores"
+     },
+     {
+      "doc": "F034",
+      "quote": "the variation in the allocation of the proceeds of the Preferential Issue and extension of the timeline for its utilisation"
+     }
+    ],
+    "watch": "Only one investment is disclosed, and in November 2026 the board varied the use of the preferential-issue money and extended the time to spend it."
+   },
+   {
+    "name": "10X Basmati Rice for Diabetics",
+    "kind": "product",
+    "what": "In April 2026 GRM announced a 10X basmati rice positioned as suitable for diabetics, described as low GI and high fibre. It is to be rolled out in key domestic and international markets. It is the company's first step into health-focused staples.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Announced 21 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Diabetic food market expected to grow at about 10% a year in India and 6–8% globally over the next few years; no market size stated"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give market growth rates only; there is no sales figure, target or market size to judge it by.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F019",
+      "quote": "The product will be rolled out across key International and Domestic markets, marking an important step in GRM’s strategy to expand its health-focused product portfolio globally."
+     },
+     {
+      "doc": "P1",
+      "quote": "10X Basmati Rice for Diabetics : GRM’s Entry Into Health Focused"
+     }
+    ],
+    "watch": "It is a variant of the existing rice line with no disclosed sales, so it may stay a small niche."
+   },
+   {
+    "name": "Wider 10X range: premium besan, dalia, poha, maida, sooji and biryani kits",
+    "kind": "product",
+    "what": "GRM calls its premium besan, dalia, poha, maida and sooji its latest range, and has added Hyderabadi biryani kits as ready-to-cook products. Ready-to-eat and ready-to-cook launches are one of its three stated India growth strategies.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not dated; described as the latest range of products",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Packaged sooji and dalia ₹0.02 Tn in 2024, growing 19.7% a year to 2029E"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given for these products separately from the India business.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "The 10X Classic premium range broadens the brand across everyday kitchen staples."
+     },
+     {
+      "doc": "P1",
+      "quote": "Hyderabadi biryani kits extend 10X into convenience foods for busy urban households."
+     }
+    ],
+    "watch": "These are extensions of the staples range with no disclosed sales, so they may simply be more of the same."
+   },
+   {
+    "name": "10X Farms brand",
+    "kind": "product",
+    "what": "As part of building a 'house of brands', GRM presents a second brand, 10X Farms, covering organic honey, A2 desi cow ghee, sattu flour and khapli atta. The documents give no launch date and no sales for it.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Not dated in the documents",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents do not say whether 10X Farms products are on sale yet.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give nothing to size it by.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Now focusing on building a house of brands"
+     },
+     {
+      "doc": "P2",
+      "quote": "The brand ideology is “Proof over Poetry”"
+     }
+    ],
+    "watch": "There is no evidence in the documents of any sales, distribution or launch date for 10X Farms."
+   },
+   {
+    "name": "Own brands abroad: 10X in 12 international markets and new Tanoush distributors",
+    "kind": "geography",
+    "what": "GRM's exports are about 95% private label. It says it recently launched the 10X brand in 12 international markets and signed major distributors for Tanoush in Georgia, Chile and Morocco. The aim is to raise branded rice sales abroad.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described as recent in the August and November 2026 presentations",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "International business revenue of ₹1,500 Cr in FY28 from ₹854 Cr in FY26 (covers private label and own brands together)",
+     "market": "India's basmati exports (industry) rose from ₹29,848 Cr in FY21 to ₹50,137 Cr in FY26, an 11% CAGR"
+    },
+    "numbers_note": "No rupee figure is given for own-brand export sales; the documents only state that own brands are about 5% of international revenue.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Own brands are about 5% of the International business, which is 54% of sales, so roughly 3% of group sales today. The documents give no target for raising that share.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Recently launched the 10X brand in 12 international markets"
+     },
+     {
+      "doc": "P1",
+      "quote": "Expanded the reach of \"Tanoush\" through agreements with major distributors in Georgia, Chile and Morocco"
+     },
+     {
+      "doc": "P1",
+      "quote": "About 95% of export market offerings are private label brands; own brands make up the balance."
+     }
+    ],
+    "watch": "Own brands were launched abroad in 2018 and are still only about 5% of export revenue."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Private-label rice export orders from a government agency in Oman and from a group in Yemen; no value, volume or date is stated.",
+    "customer": "A government agency in Oman; AlNaqeeb Group, Yemen",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Received orders from a government agency in Oman and from AlNaqeeb Group in Yemen"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-26",
+    "kind": "acquisition",
+    "with": "GRM ARABIA FZCO (Dubai Multi Commodities Centre)",
+    "what": "GRM acquired this Dubai-registered company, which became a 100% wholly owned subsidiary.",
+    "opens": "A Dubai entity in the Middle East, already GRM's main export region; the purpose is not stated in the text provided.",
+    "value_cr": null,
+    "doc": "F015",
+    "quote": "has acquired GRM ARABIA FZCO, a company registered with the Company Regulations of the Dubai Multi Commodities Centre Authority and it becomes a 100% Wholly Owned Subsidiary"
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Swmabhan Commerce Pvt Ltd (Rage Coffee)",
+    "what": "A 44% stake, the single largest, in the parent of Rage Coffee, as the first 10X Ventures investment. The date is not given, so it may be more than a year old.",
+    "opens": "Coffee and digital-first D2C brands, categories GRM was not in.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Acquired a 44% stake in digital-first coffee brand Rage Coffee"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Major distributors in Georgia, Chile and Morocco (not named)",
+    "what": "Distribution agreements for the Tanoush brand; the date is not given.",
+    "opens": "Three new countries for GRM's own-brand basmati.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Expanded the reach of \"Tanoush\" through agreements with major distributors in Georgia, Chile and Morocco"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The Indian packaged food market is projected to grow from ₹10.2 Tn in 2024 to ₹17.3 Tn by 2029E, an 11.1% CAGR.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Packaged Foods: a ₹17.3 Tn Market by 2029E"
+   },
+   {
+    "condition": "Packaged staples are projected to grow 10.5% a year to ₹6.2 Tn by 2029E, with flour, spices, sooji and dalia growing faster than rice (7.0%).",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Sooji and dalia, spices and flour are expected to be the fastest-growing staple categories to 2029E."
+   },
+   {
+    "condition": "India's basmati exports grew from ₹29,848 crore in FY21 to ₹50,137 crore in FY26, an 11% CAGR.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "India Basmati Exports (Industry), ₹ Cr"
+   },
+   {
+    "condition": "Rising diabetes prevalence and health awareness are lifting demand for healthier staples; the company cites about 10% a year growth in India's diabetic food market.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "F019",
+    "quote": "This new launch addresses the rising demand for healthier dietary choices on account of rising diabetes prevalence, urban lifestyles, and health awareness across markets."
+   }
+  ],
+  "summary": "The one new thing that already matters at GRM Overseas is its India packaged-staples business under the 10X brand. It began in 2020, grew from ₹58 crore in FY21 to ₹740 crore in FY26 (46% of revenue), and grew 53% in H1 FY27 to ₹381 crore. Management targets ₹2,000 crore from India in FY28, or 57% of a ₹3,500 crore group target, against trailing sales of about ₹1,960 crore. The other new items carry no revenue figures in the documents: atta and edible oil (2024), a diabetic-friendly basmati (April 2026), premium besan, dalia, poha and biryani kits, the 10X Farms brand, 10X abroad in 12 markets, and a 44% stake in Rage Coffee through 10X Ventures. On earnings, the documents give no margin for any of these. Consolidated EBITDA margin slipped from 8.0% in FY23 to 7.0% in FY26 and was 7.0% in Q2 FY27, so the growth has not yet shown up as higher margins. Still unproven are the FY28 targets, which need far faster growth than the current run-rate, the profitability of the India business, and the use of the ₹136.5 crore raised, whose allocation and timeline the board varied in November 2026. No call transcript was among the documents, so this rests on the two presentations and the filings.",
+  "nothing_new_because": null
+ }
+}

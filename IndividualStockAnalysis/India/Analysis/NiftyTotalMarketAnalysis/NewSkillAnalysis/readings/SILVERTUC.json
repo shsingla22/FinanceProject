@@ -1,0 +1,628 @@
+{
+ "symbol": "SILVERTUC",
+ "stamp": "c5301728adda3973a1d1d7779f836d3b",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:42:29",
+ "usage": {
+  "input": 39572,
+  "output": 11501,
+  "seconds": 102
+ },
+ "cost_usd": 0.776616,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 376.0,
+   "sales_prev_ttm_cr": 309.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 101.0,
+   "sales_growth_latest_quarter": 0.17441860465116288,
+   "opm_pct": 21.0,
+   "industry": "Computers - Software & Consulting",
+   "broad_industry": "IT - Software",
+   "market_value_rank": 1203
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-01-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106502598",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-02-03",
+    "title": "Investor presentation",
+    "doc_id": "106517246",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2025-11-14",
+    "title": "Investor presentation",
+    "doc_id": "106444481",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Silver Touch Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435493",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Board meeting held on November 10, 2025 for approval of Financial Results for the Quarter and Half year ended 30th September, 2025.",
+    "doc_id": "106435520",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — Appointment of Nodal Officer under IEPF rules",
+    "doc_id": "106435566",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — a press release dated November 14, 2025, titled \"Media Release relating to the Financials for the quarter ended 30th September, 2025\".",
+    "doc_id": "106444254",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Press Release — a press release dated December 29, 2025, titled \"Press Release titled \"Silver Touch Wins Prestigious Indian Navy IPADSV2 Mandate: Major Defense Milestone to Drive Revenue Growth\"\".",
+    "doc_id": "106481104",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106493294",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Press Release — a press release dated January 12, 2026, titled \"Business Update Release titled, \"Silver Touch Technologies secures National Digital Transformation Platform Project.\"",
+    "doc_id": "106494789",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Bonus — Silver Touch Technologies Limited has informed the Exchange that the Board of Directors at its meeting held on January 16, 2026, have considered and approved bonus at the ratio of 1 : 1, i.e 1 Equity Shares for every 1 Equity Shares held.",
+    "doc_id": "106498959",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Stock split — Silver Touch Technologies Limited has informed the Exchange that the Board of Directors at its meeting held on January 16, 2026, has considered and approved subdivision of 1 equity shares of Rs. 10 each into 5 equity shares of Rs. 2 each.",
+    "doc_id": "106498962",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 16, 2026.",
+    "doc_id": "106498964",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Bonus — Silver Touch Technologies Limited has informed the Exchange that the Board of Directors at its meeting held on January 16, 2026, have considered and approved bonus at the ratio of 1 : 1, i.e 1 Equity Shares for every 1 Equity Shares held.",
+    "doc_id": "106498968",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Stock split — Silver Touch Technologies Limited has informed the Exchange that the Board of Directors at its meeting held on January 16, 2026, has considered and approved subdivision of 1 equity shares of 10 each into 5 equity shares of 2 each.",
+    "doc_id": "106498971",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Outcome of Board Meeting — Board meeting held on January 16, 2026.",
+    "doc_id": "106498973",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \"Enclosed herewith Business Update Release titled, \"Silver Touch Technologies Re-selected by the Ministry of External Affairs for Strategic Digital Platform Engagement.\"\".",
+    "doc_id": "106504473",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \" Silver Touch Technologies Selected for Major E-Governance Project by Transport Department, Government of Uttar Pradesh.\"\".",
+    "doc_id": "106504477",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Silver Touch Technologies Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106515817",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Board meeting held on February 02, 2026.",
+    "doc_id": "106515824",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Press Release — a \"Business Update Release, titled Silver Touch Technologies Receives Purchase Order from Food Safety and Standards Authority of India (FSSAI) .\".",
+    "doc_id": "106542611",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Press Release — a Business Update Release dated March 03, 2026, titled AI-Enabled Citizen-Centric Digital Transformation Initiative .",
+    "doc_id": "106548930",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Press Release — a Business Update Release dated March 04, 2026, titled Silver Touch Technologies Selected for Development of Digital Platform for Centre for Integrative Medicine & Research (CIMR), AIIMS New Delhi \".",
+    "doc_id": "106549236",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Press Release — a Business Update Release dated March 05, 2026, titled Silver Touch Technologies Secures Major AgriTech Transformation Project for CM-KISAN Portal, Government of Odisha\".",
+    "doc_id": "106550097",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Silver Touch Technologies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106606227",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 30, 2026.",
+    "doc_id": "106606233",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Resignation — Resignation of Ms Kashish Purohit as Company Secretary & Compliance Officer of the company w.e.f. April 30, 2026.",
+    "doc_id": "106606266",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Appointment — Appointment of Mr Rahul Girdharilal Advani as Company Secretary & Compliance Officer of the company w.e.f. May 01, 2026.",
+    "doc_id": "106606280",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106606415",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106689262",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Silver Touch Technologies Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106717826",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 30, 2026.",
+    "doc_id": "106717925",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — 'Investor Presentation'.",
+    "doc_id": "106773411",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Press Release — a press release dated September 11, 2026, titled \"Enclosed herewith Business Update Release titled \"Silver Touch Strengthens Digital Infrastructure Footprint in the Power & Energy Sector\"\".",
+    "doc_id": "106779043",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106787985",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106789121",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106795526",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106810262",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Silver Touch Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834955",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Resignation — Resignation of Mr Piyushkumar Mithileshkumar Sinha as Non- Executive Independent Director of the company w.e.f. October 30, 2026.",
+    "doc_id": "106839879",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106839923",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106839930",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts from Gujarat Urja Vikas Nigam Limited, Government of India.",
+    "doc_id": "106869499",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Silver Touch Technologies is a 30-year-old Ahmedabad-based IT services company that builds and runs software platforms and IT infrastructure, mainly for Indian central ministries, state governments and public-sector undertakings, plus enterprise clients in the US, UK and Canada. Management splits revenue as software services 51%, e-governance services 20%, system integration 15%, ERP implementation and business consulting 9%, and cloud and facility management 5%. About 85-90% of revenue is from India, and 50-60% is described as recurring. Sales for the four quarters to September 2026 were ₹376 crore, against ₹309 crore for the four quarters before.",
+  "new": [
+   {
+    "name": "Ai4Pharma Tech Ltd (AI compliance software for pharma plants)",
+    "kind": "product",
+    "what": "A subsidiary set up to sell five AI products to pharmaceutical manufacturers, sold as subscription software instead of as projects. The flagship product checks batch manufacturing records and alerts quality managers to compliance problems before a regulator's audit finds them. Management says it is now being implemented at large pharma manufacturers. It matters because it is the company's first owned-product, recurring-revenue business outside government IT services.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "The subsidiary was set up 'last year' as of the January 2026 call (the milestone chart puts it in 2024-2025); the flagship product was developed over about 15 months.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Annual recurring revenue of ₹1 crore to ₹5 crore per plant over the coming three years.",
+     "market": "About 25,000 pharmaceutical plants worldwide."
+    },
+    "numbers_note": "The documents give no current revenue, customer count or number of plants signed, and no total revenue target for the subsidiary.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "At the stated ₹1-5 crore a year per plant, each plant would be roughly 0.3% to 1.3% of the ₹376 crore of trailing sales. The documents do not say how many plants have signed or are expected, so the total cannot be sized.",
+    "earnings_effect": "It is sold as recurring subscription software, with annual maintenance revenue on enterprise contracts. The product's own margin and development cost are not stated. Management credits recent margin gains to high-margin software and AI-led work in general, not to this product.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we have set up a subsidiary called AI4 Pharma last year, and we have built about 5 AI products on the pharmaceutical manufacturing industry."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we see, like, revenue of, like, 1 CR to 5 CR on annual recurring basis."
+     },
+     {
+      "doc": "T1",
+      "quote": "now we are implementing this in large pharmaceutical manufacturing companies."
+     }
+    ],
+    "watch": "No customer names, signed plant numbers or revenue have been disclosed, and the claim that no similar product exists is management's own."
+   },
+   {
+    "name": "AI-led transformation work for government and existing clients",
+    "kind": "technology",
+    "what": "Existing clients are returning to ask for AI features to be added to platforms the company built earlier, and new government orders are being specified as AI-led. Examples are the Indian Navy personnel platform and an AI-native project-report appraisal platform for RITES. This extends the core software services business; it is not a separate line.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Generative AI products were launched in 2024-2025 according to the milestone chart; the Navy order was announced in December 2025 and the RITES order in July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue, order value or share of sales is given for AI-led work separately from software services (51% of revenue).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no value for any AI-led order and do not split AI revenue out of software services, so there is nothing to size it by.",
+    "earnings_effect": "Management describes it as higher margin. Consolidated EBITDA margin rose to 19.94% in the December 2025 quarter from 13.30% a year earlier, which management attributes partly to this mix.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, they are coming back to us and asking transformation, AI-led transformation in the existing, services and solutions delivered."
+     },
+     {
+      "doc": "P1",
+      "quote": "driven by disciplined execution and a growing contribution from high-margin software, AI-led solutions, and long-term digital transformation engagements."
+     },
+     {
+      "doc": "F027",
+      "quote": "Silver Touch Technologies Wins AI-Native DPR Appraisal Platform Order from RITES Limited, a Navratna Government Enterprise"
+     }
+    ],
+    "watch": "The AI label is not backed by any separate revenue or order figure, so it cannot be told apart from ordinary government software projects."
+   },
+   {
+    "name": "Build-operate-transfer e-governance infrastructure (Gujarat land records and automated testing centres)",
+    "kind": "capacity",
+    "what": "The company has taken build-operate-transfer contracts in which it pays for the equipment up front and earns over a long contract. One is the Gujarat government's land record registration, and the other is a set of government-recognised automatic testing centres in Gujarat. This is a more capital-heavy way of doing its existing e-governance work, and the testing centres are a new service in the transport vertical.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The plant and machinery was added in FY25.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 21,
+     "target": "Management said cash flow should be 'very good' after March 2026.",
+     "market": null
+    },
+    "numbers_note": "The question on the call cited a ₹21 crore addition to plant and machinery in FY25. Management's spoken breakdown was about ₹15 crore for land records and about ₹10 crore for testing centres, which does not add up to 21.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give the capital spent (about ₹21 crore) but no revenue or contract value for these projects. E-governance as a whole is 20% of revenue.",
+    "earnings_effect": "This is an investment phase. Management says these projects need a lot of capital and have hurt operating cash flow for the first one or two years. Margins on them are not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "one is the land record registration of Government of Gujarat. So, it consumes around 15 crore, Computers and printers and scanners and all."
+     },
+     {
+      "doc": "T1",
+      "quote": "we have set up some automatic testing centers, government-recognized automatic testing centers in Gujarat, so which consumes around 10 crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "Capital expenditure is increased, and the cash flow is suffered from there."
+     }
+    ],
+    "watch": "The promised cash-flow improvement after March 2026 is not confirmed in the documents, and finance cost had already roughly doubled year on year in the nine months to December 2025."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-07",
+    "what": "Supply of 80 high-performance enterprise servers with a 3-year warranty for a defence project whose end customer is the Indian Army. A possible 8-year maintenance contract of about ₹14.04 crore would take the lifecycle value to about ₹49.67 crore.",
+    "customer": "ITI Limited",
+    "value_cr": 35.63,
+    "new_segment": false,
+    "doc": "F035",
+    "quote": "The PO is valued at ₹35,63,18,292.20 (Rupees Thirty-Five Crore Sixty-Three Lakh Eighteen Thousand Two Hundred Ninety-Two and Paise Twenty only), inclusive of GST."
+   },
+   {
+    "date": "2025-12-29",
+    "what": "Digital transformation platform (IPADSV2) for personnel, leave, travel, asset and document management, replacing a 20-year-old system for about 1 lakh naval staff; value not stated.",
+    "customer": "Indian Navy",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F005",
+    "quote": "has been selected as the Digital Transformation Partner for the Indian Navy under the prestigious IPADSV2 initiative."
+   },
+   {
+    "date": "2026-01-12",
+    "what": "National Digital Transformation Platform, a standardised digital framework for Government of India portals; value not stated.",
+    "customer": "Government of India",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F007",
+    "quote": "Silver Touch Technologies Secures National Digital Transformation Platform Project"
+   },
+   {
+    "date": "2026-01-22",
+    "what": "Statewide smart card driving licence project covering personalisation, printing, dispatch and delivery; value not stated.",
+    "customer": "Transport Department, Government of Uttar Pradesh",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F015",
+    "quote": "Silver Touch Technologies Selected for Major E-Governance Project by Transport Department, Government of Uttar Pradesh"
+   },
+   {
+    "date": "2026-01-22",
+    "what": "Redesign, migration and long-term maintenance of the ministry's digital platforms, continuing a decade-long relationship; value not stated.",
+    "customer": "Ministry of External Affairs",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F014",
+    "quote": "Silver Touch Technologies Re-selected by the Ministry of External Affairs for Strategic Digital Platform Engagement"
+   },
+   {
+    "date": null,
+    "what": "Securing data transmission and communication networks between control towers, airport systems and flights at 15 airports; value not stated.",
+    "customer": "Airports Authority of India",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "we'll be securing about 15 projects, 15 airports across India on the data transmission and security network"
+   },
+   {
+    "date": null,
+    "what": "End-to-end digital transformation of medical college accreditation and monitoring, about 25 modules; value not stated.",
+    "customer": "National Medical Commission",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "The recent mandates from the Airports Authority of India and the National Medical Commission reaffirm our position as a trusted technology partner for critical national infrastructure and governance projects."
+   },
+   {
+    "date": "2026-03-05",
+    "what": "Agriculture technology transformation project for the CM-KISAN portal; value not stated.",
+    "customer": "Government of Odisha",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F021",
+    "quote": "Silver Touch Technologies Secures Major AgriTech Transformation Project for CM-KISAN Portal, Government of Odisha"
+   },
+   {
+    "date": "2026-07-07",
+    "what": "AI-native platform for appraising detailed project reports; value not stated.",
+    "customer": "RITES Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F027",
+    "quote": "Silver Touch Technologies Wins AI-Native DPR Appraisal Platform Order from RITES Limited, a Navratna Government Enterprise"
+   },
+   {
+    "date": "2026-11-24",
+    "what": "Design, supply, rollout and maintenance of a Microsoft Active Directory solution for the utility and its six subsidiaries; value not visible in the filing extract.",
+    "customer": "Gujarat Urja Vikas Nigam Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F040",
+    "quote": "Receipt of Contract from Gujarat Urja Vikas Nigam Limited for Microsoft Active Directory Solution"
+   }
+  ],
+  "order_book": {
+   "value_cr": 650,
+   "as_of": "31 December 2025 (date per the Q3 FY26 presentation; figure repeated on the 19 January 2026 investor call). No later figure appears in the documents provided.",
+   "doc": "T1",
+   "quote": "our current order book stands at about 650 core"
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Clients, mainly government, increasingly want AI-enabled platforms and AI upgrades to systems already delivered.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "We are witnessing increasing client preference for AI-enabled platforms, data-driven solutions, and end-to-end digital transformation initiatives, which enhance revenue visibility and long-term stability while optimizing cost structures."
+   },
+   {
+    "condition": "Growing cloud adoption supports the company's small cloud and security business (about 5% of revenue), where it says it is looking for an acquisition.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So that business will also grow with the proliferation of the cloud adopting, you know, adoption worldwide."
+   },
+   {
+    "condition": "Regulators' audits and warning letters that shut pharmaceutical plants create demand for compliance software, the problem Ai4Pharma targets.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "this is very common news and biggest threat to any pharma company, where their plant get, shut down."
+   },
+   {
+    "condition": "International turmoil affects overseas IT demand, but the company is largely insulated because 85-90% of its revenue is from India.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So that gives a lot of stability in this time, you know, when there is a lot of international turmoil."
+   }
+  ],
+  "summary": "The one thing that is new to the company is Ai4Pharma, a subsidiary selling five AI compliance products to pharmaceutical plants as subscription software. Management targets ₹1-5 crore of recurring revenue per plant across a stated market of 25,000 plants, but discloses no customers, plant count or revenue, so its size against ₹376 crore of trailing sales cannot be judged. The other two new items extend the existing government business: AI-led upgrades of platforms (Indian Navy, RITES), and capital-heavy build-operate-transfer projects in Gujarat that took about ₹21 crore of equipment and have hurt cash flow. The order book was ₹650 crore at 31 December 2025, and of the many government orders announced since, the only one with a stated value is a ₹35.63 crore server supply order from ITI Limited, about 9% of trailing sales. On earnings, management credits a higher share of software and AI-led work for lifting EBITDA margin to 19.94% in the December 2025 quarter from 13.30% a year earlier, and the latest quarter's operating margin is 21%. Still unproven are Ai4Pharma's commercial traction, the promised cash-flow recovery after March 2026, and the intended cloud and security acquisition, on which no step has been taken.",
+  "nothing_new_because": null
+ }
+}

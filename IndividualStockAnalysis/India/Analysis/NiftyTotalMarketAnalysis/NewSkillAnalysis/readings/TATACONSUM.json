@@ -1,0 +1,714 @@
+{
+ "symbol": "TATACONSUM",
+ "stamp": "e7ace9261ee1b2005114027290bf9e2c",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:54:12",
+ "usage": {
+  "input": 104270,
+  "output": 15920,
+  "seconds": 142
+ },
+ "cost_usd": 1.47096,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 21556.0,
+   "sales_prev_ttm_cr": 18797.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 5661.0,
+   "sales_growth_latest_quarter": 0.13995167136528397,
+   "opm_pct": 14.0,
+   "industry": "Tea & Coffee",
+   "broad_industry": "Agricultural Food & other Products",
+   "market_value_rank": 120
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106835012",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106714025",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106618867",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106513888",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-26",
+    "title": "Investor presentation",
+    "doc_id": "106828659",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-24",
+    "title": "Investor presentation",
+    "doc_id": "106709790",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106488847",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "General Updates — NSE Sustainability Ratings & Analytics Limited ESG Rating Update",
+    "doc_id": "106504490",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — TATA CONSUMER PRODUCTS LIMITED has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106507988",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — Board meeting held on January 27, 2026.",
+    "doc_id": "106507991",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "General Updates — Proposal for disposal of Property including sale of Stake in the Subsidiary Company",
+    "doc_id": "106507993",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Press Release — a press release dated January 27, 2026, titled \"Press Release on Unaudited Financial Results for the quarter and nine months period ended December 31, 2025\".",
+    "doc_id": "106507999",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Updates — 'Intimation Regarding Compromise of Company s Official X Account'.",
+    "doc_id": "106549580",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Outcome of Board Meeting — appointment of Statutory Auditors.",
+    "doc_id": "106551407",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Updates — 'Update on Compromise of Company s Official X Account'.",
+    "doc_id": "106556149",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106557549",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — MSCI ESG Ratings Updates",
+    "doc_id": "106565347",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106565364",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — Reminder letters to shareholders for claiming unclaimed dividends",
+    "doc_id": "106568074",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — TATA CONSUMER PRODUCTS LIMITED has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106614775",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106614810",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Press Release — a press release dated May 08, 2026, titled \"Press Release on Audited Financial Results for the quarter and year ended 31st March 2026\".",
+    "doc_id": "106614820",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106614854",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — setting up of new Instant Tea manufacturing facility in India",
+    "doc_id": "106614869",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — Communication to Shareholders - Intimation of Tax Deduction on Dividend",
+    "doc_id": "106615374",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — Grant of Third Tranche of Performance Share Units Under TCPL- SLTI Scheme 2024",
+    "doc_id": "106615391",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Updates — 'Intimation of Date of Annual General Meeting of the Company'.",
+    "doc_id": "106618651",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-17",
+    "title": "Updates — ''Business Responsibility and Sustainability Report for FY2025-26''.",
+    "doc_id": "106626890",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Updates — 'Letter sent to the Shareholders'.",
+    "doc_id": "106627486",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — about ESG Rating Update",
+    "doc_id": "106653319",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — ESG Rating Update",
+    "doc_id": "106661913",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Strike Off of Wholly Owned Subsidiary",
+    "doc_id": "106681270",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — ESG Rating Update",
+    "doc_id": "106708039",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — TATA CONSUMER PRODUCTS LIMITED has submitted to the Exchange, the unaudited Standalone and Consolidated financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106709766",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"Results for the quarter ended June 30, 2026\".",
+    "doc_id": "106709780",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — ESG Rating Update",
+    "doc_id": "106736266",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — KYC Circulars",
+    "doc_id": "106752505",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — 'Update on Acquisition of Capital Foods Private Limited '.",
+    "doc_id": "106764147",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Updates — 'the update on litigation'.",
+    "doc_id": "106811069",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — TATA CONSUMER PRODUCTS LIMITED has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106828588",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 26, 2026.",
+    "doc_id": "106828599",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"TATA CONSUMER PRODUCTS LIMITED has informed the Exchange regarding a press release dated October 26, 2026, titled \"Results for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106828647",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106828783",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — Niche Ninety-Nine Capability and Certifications (OPC) Private Limited - ESG Ratings Update",
+    "doc_id": "106839883",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — update on Tax litigation.",
+    "doc_id": "106875606",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Tata Consumer Products sells branded food and beverages: Tata Salt, Tata Tea and coffee in India, Tetley tea and Eight O'Clock-type coffee businesses abroad (UK, US, Canada), plus non-branded soluble coffee/tea extracts and plantations. In the September 2026 quarter, consolidated revenue was ₹5,661 crore. Of that, India Salt was ₹1,099 crore (about 19%), India Tea/Coffee ₹1,244 crore (about 22%), 'Growth businesses' ₹1,438 crore (about 25%), International ₹1,256 crore (about 22%) and Non-branded ₹659 crore (about 12%). The Growth businesses are Tata Sampann staples, Ready-to-Drink, Tata Soulfull, vending, Capital Foods and Organic India; they grew 40% and are now 38% of the India business. Starbucks in India (505 stores) is run through a joint venture.",
+  "new": [
+   {
+    "name": "Tata Sampann dry fruits and cold-pressed oils",
+    "kind": "product",
+    "what": "Two categories launched under the Tata Sampann / Tata Simply Better brands about two years ago. They went from roughly ₹250-300 crore annual run rate each in January 2026 to a combined run rate above ₹1,000 crore by October 2026. Management plans to move up the value ladder with roasted, salted and flavoured dry fruits, where it says the margins are.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched in the 18-24 months before January 2026 (about 2 years before May 2026)",
+    "numbers": {
+     "revenue_cr": 1000,
+     "revenue_period": "combined annualised run rate, stated on the Q2 FY27 call (October 2026)",
+     "share_of_sales_pct": 4.6,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Part of the 30% growth guidance for Sampann; management says 'we will start to cycle those bases as well'",
+     "market": null
+    },
+    "numbers_note": "The ₹1,000 crore is a run rate ('ARR of INR1,000 crores plus'), not reported revenue. The 4.6% share is that run rate divided by trailing four-quarter sales of ₹21,556 crore. These figures sit inside the Tata Sampann numbers in the next item.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "A ₹1,000 crore-plus run rate is already about 4.6% of trailing sales of ₹21,556 crore. It has roughly doubled since January 2026, and management guides Sampann to about 30% growth against company growth in the low-to-mid teens, which would lift the share above 5% within three years.",
+    "earnings_effect": "Sampann as a whole is described as lower-margin than the base business but improving. Management says dry-fruit margins are in the roasted, salted and flavoured variants now being added, and that the model is asset-light with no capex.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Dry fruits and cold-pressed oil now combined ARR of INR1,000 crores plus, and we will continue to expand the portfolio with margin expansion as we go forward."
+     },
+     {
+      "doc": "T4",
+      "quote": "All of these have been launched in the last 18-24 months, right."
+     }
+    ],
+    "watch": "Management itself says growth will slow as these categories start to lap their own high bases, and dry-fruit and oil input costs have been inflating."
+   },
+   {
+    "name": "Tata Sampann pantry-staples platform (pulses, spices, poha, makhana, ghee, dry fruits, oils)",
+    "kind": "business_line",
+    "what": "Sampann is a branded staples platform started about five to six years ago that is only now becoming a large, fast-growing part of the company. It ended FY26 at about ₹1,600 crore and grew 58% and 57% in the first two quarters of FY27, with the core categories growing about 30% and dry fruits and oils adding the rest. It is sold disproportionately through e-commerce and quick commerce.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Started about 5-6 years ago (margin was negative 5% in 2020); acceleration from FY26",
+    "numbers": {
+     "revenue_cr": 1600,
+     "revenue_period": "FY26 (year to March 2026)",
+     "share_of_sales_pct": 7.9,
+     "growth_pct": 57,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"A few quarters, we might hit it out of the park, but broadly, I think 30% is a good number to take.\"",
+     "market": "Pulses market of ₹2,20,000 crore with 6% branded penetration; Sampann pulses about ₹600-700 crore (Q1 FY27 call)"
+    },
+    "numbers_note": "The 7.9% share is ₹1,600 crore of FY26 consolidated revenue of ₹20.3 thousand crore. The 57% growth is for Q2 FY27. The figure includes the dry fruits and cold-pressed oils shown separately above. On the Q4 FY26 call the CEO first said about ₹1,400 crore and then corrected it to ₹1,600 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "FY26 revenue of ₹1,600 crore was about 8% of company sales, and it grew 57-58% in H1 FY27. Even at the guided 30% a year, against company growth of about 13-14%, it would pass 10% of total sales within three years.",
+    "earnings_effect": "Margin after advertising and promotion has risen from negative 5% at the start to the 14-15% range, up about 280-290 basis points on last year. Management says Sampann is dilutive to the base margin but asset-light, so return on capital is high.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "this is a INR1,600 crores is the actual number for Sampann for the full year, Percy."
+     },
+     {
+      "doc": "T1",
+      "quote": "Sampann, strong quarter, revenue up 57%, driven by strong volume growth as well."
+     },
+     {
+      "doc": "T1",
+      "quote": "Today, we are in the 14%, 15% ballpark, having expanded by close to 280, 290 bps versus last year."
+     }
+    ],
+    "watch": "It is a commodity-linked, lower-margin business that leans on quick-commerce growth and visibility spending, so a slowdown in that channel or a failure to pass on input inflation would hurt both growth and the margin gains."
+   },
+   {
+    "name": "Capital Foods (Ching's Desi-Chinese) and Organic India",
+    "kind": "acquisition",
+    "what": "Two higher-margin businesses acquired in early 2024, giving the company Desi-Chinese sauces and noodles and organic teas, foods and herbal supplements. After a slow start, the company rebuilt its distribution into separate 'growth' distributors by February 2026. Domestic revenue of the two grew 24% in Q2 FY27, but exports were hit by shipping disruption. On 1 September 2026 the company bought a further 5% of Capital Foods, taking its stake to 80%.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Board decision January 2024; 75% of Capital Foods acquired by February 2024; stake raised to 80% on 1 September 2026",
+    "numbers": {
+     "revenue_cr": 409,
+     "revenue_period": "Q2 FY27 (Capital Foods ₹264 crore, Organic India ₹145 crore)",
+     "share_of_sales_pct": 7.2,
+     "growth_pct": 15,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"I would continue to expect 25% to 30% growth that we had guided for Capital Foods and Organic India going forward.\"",
+     "market": null
+    },
+    "numbers_note": "The ₹409 crore is the sum of the two quarterly figures in the Q2 FY27 presentation. The 7.2% is that sum over Q2 consolidated revenue of ₹5,661 crore. Growth of 15% is combined (Capital Foods 18%, Organic India 9%); it was 35% combined in Q1 FY27. The price paid for the extra 5% stake is not stated.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The two together were ₹409 crore, about 7% of Q2 FY27 sales. At the guided 25-30% growth the share would edge toward 10%, but actual growth was 15% in Q2 and 12% in FY26, so the 5-10% band is the safer reading.",
+    "earnings_effect": "Higher margin than the base: combined gross margin of about 49-50%, described as accretive by almost 50% to the base. Brand amortisation from these acquisitions depresses reported EPS (Q2 reported 4.75 against adjusted 5.18).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Organic India and Capital Foods, very, very clearly accretive by almost 50% to the base, right?"
+     },
+     {
+      "doc": "F032",
+      "quote": "Consequent to the aforesaid acquisition, the Company now holds 27,95,533 equity shares of Rs. 10 each (representing 80% of the paid-up equity share capital of Capital Foods)."
+     },
+     {
+      "doc": "T1",
+      "quote": "But overall, I would continue to expect 25% to 30% growth that we had guided for Capital Foods and Organic India going forward."
+     }
+    ],
+    "watch": "Growth has repeatedly fallen short of the 25-30% guidance (12% in FY26, 15% in Q2 FY27) because of export tariffs, shipping disruption and distribution changes, and the remaining 20% of Capital Foods is still to be bought."
+   },
+   {
+    "name": "Ready-to-Drink beverages relaunch (Tata Gluco Plus, Tata Copper water, new functional waters and RTD tea/coffee)",
+    "kind": "business_line",
+    "what": "The ready-to-drink business is not new, but it was reset after a ₹10 price-point disruption and is growing fast again: revenue rose 41% in Q1 and 47% in Q2 FY27. The company is adding new products (Tata ION electrolyte drink, Tata Spring Alive mineral water, Tata Lyfe alkaline water, kombucha, canned and bottled coffee) and capacity. Water is still properly distributed in only about 40-50% of the country.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Existing business; growth returned from Q3 FY26 (+26%) after a reset",
+    "numbers": {
+     "revenue_cr": 260,
+     "revenue_period": "Q4 FY26 (January-March 2026)",
+     "share_of_sales_pct": 4.8,
+     "growth_pct": 47,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"But again, we've guided for a 30% growth.\"",
+     "market": null
+    },
+    "numbers_note": "The only revenue figures given are quarterly: about ₹200 crore in Q3 FY26 and ₹260 crore in Q4 FY26. The 4.8% is ₹260 crore over Q4 FY26 revenue of about ₹5,400 crore. Growth of 47% is Q2 FY27. No annual or FY27 quarterly revenue is stated.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Quarterly revenue of ₹200-260 crore was about 4-5% of company sales in FY26. Growing at the guided 30% (41-47% actual in H1 FY27) against company growth in the low teens would carry it above 5% within three years.",
+    "earnings_effect": "Management says RTD is dilutive to the base margin, but pricing and a richer mix (Tata Gluco Plus recovering, premium launches) are widening margins. Much of the capex and operations sit with dedicated co-packers.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "RTD, having reset the entire business, has now started delivering strong results, volume up 34%, revenue up 47%."
+     },
+     {
+      "doc": "T3",
+      "quote": "RTD, we've grown 28% on volume, 23% on revenue and INR260 crores total."
+     },
+     {
+      "doc": "T1",
+      "quote": "And Sampann and RTD, we knew would be dilutive to the base, but there we are playing for the TAM and the growth."
+     }
+    ],
+    "watch": "The business is weather-dependent (a hot, extended summer helped) and faces aggressive low-priced competition, which forced a reset once before."
+   },
+   {
+    "name": "New sales channels: food services (HoReCa), vending and pharmacy",
+    "kind": "customer_class",
+    "what": "Three channels the company incubated during FY26 to reach hotels, restaurants and caterers, offices through vending machines, and chemists. Food services has grown from a ₹170 crore run rate in March 2026 to ₹200-225 crore by October 2026 with over 10,000 outlets. Vending has gone from ₹100 crore to about ₹150 crore, and pharmacy was at ₹30 crore covering about 42,000 outlets.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Incubated during FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Only run rates are given, not reported revenue: HoReCa ₹200-225 crore and vending about ₹150 crore (Q2 FY27 call), pharmacy ₹30 crore (Q4 FY26 call). In the same answer the CEO also said 'close to INR250 crores run rate' for HoReCa. Added together these are roughly ₹380-405 crore, under 2% of trailing sales.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The stated run rates add to roughly ₹380-405 crore, about 1.8% of trailing sales of ₹21,556 crore. Food services and vending have each grown 30-50% in about six months, which would take the three past 2% of sales; no target is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We incubated 3 channels during this year."
+     },
+     {
+      "doc": "T1",
+      "quote": "So HoReCa is roughly at a INR200 crores, INR225 crores top line run rate, and we are upwards of 10,000 outlets right now."
+     },
+     {
+      "doc": "T3",
+      "quote": "Pharmacy exited at an ARR of INR30 crores, and we cover about 42,000 outlets nationally now."
+     }
+    ],
+    "watch": "The channels are still small, and no margin or target has been disclosed for any of them."
+   },
+   {
+    "name": "Solubles capacity expansion: new instant tea plant in India and soluble coffee expansion in Vietnam",
+    "kind": "capacity",
+    "what": "In May 2026 the board approved up to ₹160 crore for a new 2,000-tonne instant tea plant in India, roughly doubling existing capacity of 2,100 tonnes that runs at about 90% utilisation, to be added in about two years. Separately, the Vietnam soluble coffee plant was running at 99% utilisation and an expansion already under way is due on line very early in 2027. Both serve the non-branded business, where soluble volumes grew 21% in Q2 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Instant tea plant approved 8 May 2026; Vietnam expansion already started by May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 160,
+     "target": "Instant tea capacity to be added in about 2 years; Vietnam expansion 'online by, I think very early in 2027'",
+     "market": null
+    },
+    "numbers_note": "The ₹160 crore is the ceiling for the instant tea plant only, funded from internal accruals. Capex for the Vietnam expansion is not stated. Revenue of the solubles business alone is not given; the whole non-branded segment was ₹659 crore in Q2 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give tonnage (2,000 tonnes on top of 2,100) and utilisation but no revenue for instant tea or for the added Vietnam capacity, so the added sales cannot be sized. The whole non-branded segment is about 12% of sales.",
+    "earnings_effect": "Solubles is described as largely a pass-through business with steady margins. The non-branded segment margin was 14.8% in Q2 FY27, and the CFO expects that level to hold in the second half.",
+    "evidence": [
+     {
+      "doc": "F018",
+      "quote": "approved the proposal of capital investment of up to Rs. 160 Crores to set up a new 2000 MT Instant Tea manufacturing facility in India."
+     },
+     {
+      "doc": "T3",
+      "quote": "And we had already started a project to expand capacity out in Vietnam, which should be online by, I think very early in 2027."
+     }
+    ],
+    "watch": "Neither plant is producing yet, and non-branded revenue swings with coffee prices (it fell 7% in Q1 FY27 when prices dropped)."
+   },
+   {
+    "name": "AI-led sales and operations tools",
+    "kind": "technology",
+    "what": "The company has begun rolling out an AI sales companion to about 1,600-1,700 salesmen, aiming to cover all of them by December 2026, plus an AI voice agent that phones retailers for orders when a visit is missed. It also uses AI for tea-leaf grading, bottle inspection and invoice checking, and a trade-spend optimiser was rolled out nationally for tea in October 2026. Management frames it as a way to lift lines sold per call and free salesmen to open new outlets, not as a cost cut.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Described for the first time on the Q2 FY27 call (October 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "100% of salespeople on the AI companion by December 2026",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an internal tool, not a revenue line; the documents give no rupee figure for the sales uplift or the savings.",
+    "earnings_effect": "Management reports an improvement in lines per call in pilots and 'substantial savings' from the trade-spend optimiser, without figures.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The real differentiator comes in how do you bump up your revenue lines with AI."
+     },
+     {
+      "doc": "T1",
+      "quote": "We've started trade spend optimizer as a pilot, which we rolled out for tea for the entire country starting this month, and we have started to see substantial savings."
+     }
+    ],
+    "watch": "The benefits are unquantified pilot results, and management itself says cost savings from AI will be available to every competitor."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-01",
+    "kind": "acquisition",
+    "with": "Wildflower Private Trust (seller of a 5% stake in Capital Foods Private Limited)",
+    "what": "The company bought a further 5% of Capital Foods, raising its holding from 75% to 80%; the remaining stake was due to be acquired within three years of the initial 2024 purchase.",
+    "opens": "Nothing new; it increases ownership of the Desi-Chinese foods business already consolidated.",
+    "value_cr": null,
+    "doc": "F032",
+    "quote": "In this regard, we would like to inform you that the Company has today, i.e., September 1, 2026, acquired the residual stake held by Wildflower Private Trust in Capital Foods (representing 5% of its total share capital)."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Tea costs have risen about 7-10% this season after being benign in early 2026; the company has raised tea prices 8-10% since Q1, but India tea volumes are flat and the category is soft.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We have taken pricing roughly, I would say, between Q1 to now, you would have seen roughly around 8% to 10% pricing, which is in line with the inflation that we've seen in tea."
+   },
+   {
+    "condition": "Salt prices raised twice in 2026 (₹30 to ₹32 in May/June, ₹32 to ₹34 in October) to cover input inflation, while volume still grew 9% and share neared 40%.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "October first week, we moved another Rs. 2. So the INR32 has become INR34."
+   },
+   {
+    "condition": "Shoppers are shifting to quick commerce and e-commerce, where the company says it is growing in line with the leading platforms and holds number 1 or 2 positions in Sampann categories.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "So we are growing with the quick commerce players as they're expanding dark stores, number two."
+   },
+   {
+    "condition": "Global coffee prices are falling, which lifts margins in the US branded coffee business but lowers realisations in the non-branded plantations business; management calls it a net positive.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Commodities are starting to ease off, especially U.S. coffee, where now coffee is trending at, 3.10, 3.15 versus the 3.30, 3.50 of last year."
+   },
+   {
+    "condition": "High oil prices and Middle East disruption are inflating packaging, freight and fuel costs and rerouting shipping, which hit exports of Capital Foods and Organic India and squeezed India margins.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "If oil was not at USD115 and there was no huge swings on the entire packaging, freight, fuel, all these kind of pieces, I think we would be in a position to deliver."
+   }
+  ],
+  "summary": "What is new at Tata Consumer is a cluster of 'growth businesses' that together made ₹1,438 crore in the September 2026 quarter, about a quarter of company sales and 38% of the India business, growing 40% while salt and tea grow in single digits or not at all. The newest piece is dry fruits and cold-pressed oils under Tata Sampann, launched about two years ago and already above a ₹1,000 crore run rate. Sampann as a whole was ₹1,600 crore in FY26 and grew 57% last quarter, so it could exceed 10% of sales within three years. Capital Foods and Organic India, acquired in 2024, are about 7% of sales with roughly 50% gross margins, but have grown below the 25-30% guidance. The relaunched ready-to-drink business (up 47%) and three new channels (food services, vending, pharmacy, roughly ₹400 crore of run rate together) add further growth. On earnings, Sampann and ready-to-drink are lower-margin than the base, though Sampann's margin has climbed to 14-15%; EBITDA margin is 14% against guidance of 50-70 basis points of expansion this year and an aim of 17% or more in about three years. Still unproven are whether Sampann holds 30% growth once dry fruits and oils lap their base, whether Capital Foods and Organic India reach guided growth, and whether price increases in tea and salt fully restore India margins amid cost inflation.",
+  "nothing_new_because": null
+ }
+}

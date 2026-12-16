@@ -1,0 +1,1178 @@
+{
+ "symbol": "GAIL",
+ "stamp": "fb89923be2058cd7c9003e8a2b7676bc",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:46:58",
+ "usage": {
+  "input": 50397,
+  "output": 16702,
+  "seconds": 141
+ },
+ "cost_usd": 1.071256,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 159087.0,
+   "sales_prev_ttm_cr": 144123.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 47139.0,
+   "sales_growth_latest_quarter": 0.3264766299912767,
+   "opm_pct": 15.0,
+   "industry": "Gas Transmission/Marketing",
+   "broad_industry": "Gas",
+   "market_value_rank": 94
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106841471",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106725093",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643370",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106521680",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106836448",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-31",
+    "title": "Investor presentation",
+    "doc_id": "106719151",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "News Verification — The Exchange has sought clarification from GAIL (India) Limited with respect to recent news item captioned CNG outage cripples Mumbai during rush hours as autos, cabs stay off road. The response from the Company is awaited.",
+    "doc_id": "106449105",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106449851",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "News Verification — The Exchange has sought clarification from GAIL (India) Limited with respect to recent news item captioned Mumbai CNG Supply Hit: GAIL pipeline damage impacts auto services, stocks react. The response from the Company is attached.",
+    "doc_id": "106450580",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "Cessation — Cessation of Ms K C Ratan as Non- Executive Director of the company w.e.f. November 22, 2025.",
+    "doc_id": "106452551",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106457008",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106457010",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106465110",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106466107",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Press Release — a press release dated December 23, 2025, titled \"GAIL signs MoU with Government of Chhattisgarh to develop a gas-based fertilizer project in Chhattisgarh\".",
+    "doc_id": "106475114",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Updates — ''REVISION IN COMPLETION SCHEDULE FOR DURGAPUR HALDIA & DHAMRA HALDIA PIPELINE SECTIONS OF INTEGRATED JAGDISHPUR HALDIA BOKARO DHAMRA PIPELINE PROJECT",
+    "doc_id": "106486807",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Updates — 'REVISION IN COMPLETION SCHEDULE FOR DURGAPUR HALDIA & DHAMRA HALDIA PIPELINE SECTIONS OF INTEGRATED JAGDISHPUR HALDIA BOKARO DHAMRA PIPELINE PROJECT'.",
+    "doc_id": "106486810",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Updates — 'REVISION IN COMPLETION SCHEDULE FOR DURGAPUR HALDIA & DHAMRA HALDIA PIPELINE SECTIONS OF INTEGRATED JAGDISHPUR HALDIA BOKARO DHAMRA PIPELINE PROJECT'.",
+    "doc_id": "106486812",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106508091",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"GAIL and MOL Sign a Long-Term Charter Contract for an LNG Carrier\".",
+    "doc_id": "106509297",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \" GAIL, K LINE and J M Baxi Marine Services enter into Term Sheet for Equity in a Shipping Company .\".",
+    "doc_id": "106509332",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "General Updates — REVISION IN COMPLETION SCHEDULE FOR MUMBAI-NAGPUR-JHARSUGUDA PIPELINE (MNJPL) PROJECT",
+    "doc_id": "106514647",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — GAIL (India) Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106514655",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 31, 2026.",
+    "doc_id": "106514657",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"GAIL reports Nine-month PAT of &#8377;5,706 crores for FY2025-26\".",
+    "doc_id": "106515887",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106520989",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106532680",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — SETTING-UP OF A GREENFIELD 178.2 MW WIND PROJECT IN MAHARASHTRA",
+    "doc_id": "106546802",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Retirement — Retirement",
+    "doc_id": "106547601",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Appointment — Appointment of Mr as Chairman & Managing Director of the company w.e.f. March 01, 2026.",
+    "doc_id": "106547603",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106550201",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Press Release — a press release dated March 09, 2026, titled \"\"GAIL signs MoU with RailTel to explore telecom business opportunities\" \".",
+    "doc_id": "106552741",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Appointment — Appointment of Mr Rohit Mathur as Non- Executive Director of the company w.e.f. March 09, 2026.",
+    "doc_id": "106552962",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "General Updates — Information pertaining to appointment of Shri Rohit Mathur w.e.f. 09.03.2026, Government Nominee Director (DIN:08216731)",
+    "doc_id": "106553939",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106558395",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — Acquisition of equity shares in Leafiniti Bioenergy Private Limited",
+    "doc_id": "106560726",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106568621",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106568622",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106568623",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106572767",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Press Release — a press release dated April 07, 2026, titled \" GAIL and Alpha Gas Sign a Long-Term Charter Party Agreement for an LNG Carrier .\".",
+    "doc_id": "106582272",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "General Updates — SETTING-UP OF A GREENFIELD 600 MW SOLAR PROJECT IN UTTAR PRADESH",
+    "doc_id": "106588649",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Press Release — a press release dated April 15, 2026, titled \"\"GAIL to invest Rs. 3800 crore in 700 MW Solar Power Projects in UP and Maharashtra\"\".",
+    "doc_id": "106589841",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Press Release — a press release dated April 16, 2026, titled \" GAIL (India) Limited has informed the Exchange regarding a press release dated April 16, 2026, titled \"GAIL to set up 600 MW Solar Power Project in UP\".\".",
+    "doc_id": "106591335",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Cessation — Cessation of Mr Kushagra Mittal as Non- Executive Director of the company w.e.f. May 16, 2026.",
+    "doc_id": "106630081",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — GAIL (India) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106634349",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — GAIL (India) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106634415",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"GAIL reports PAT of &#8377;6,968 crore for FY2025-26; profitability moderated amid global headwinds, operations remain resilient\".",
+    "doc_id": "106634509",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106643886",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Appointment — Appointment of Mr Kushagra as Non- Executive Director of the company w.e.f. Jun 04, 2026.",
+    "doc_id": "106655051",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106659941",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106669818",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Appointment — Appointment of Mr S K Sinha as Executive Director of the company w.e.f. July 01, 2026.",
+    "doc_id": "106682852",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Appointment — Appointment of Mr S K Sinha as Chief Financial Officer of the company w.e.f. July 01, 2026.",
+    "doc_id": "106682856",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Cessation — Cessation of Mr R K jain as Executive Director of the company w.e.f. July 01, 2026.",
+    "doc_id": "106682857",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Cessation — Cessation of Mr R K Jain as Chief Financial Officer of the company w.e.f. July 01, 2026.",
+    "doc_id": "106682862",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Press Release — a press release dated July 01, 2026, titled \"Shri S.K. Sinha assumes charge as Director (Finance)\".",
+    "doc_id": "106683193",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106693999",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Press Release — a press release dated July 17, 2026, titled \" GAIL Inks Pact with KABIL to Strengthen Collaboration in Critical Minerals .\".",
+    "doc_id": "106701861",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106706687",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"GAIL and RCF Sign MoU for Setting up Gas-Based Fertilizer Project in Maharashtra\".",
+    "doc_id": "106715812",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"GAIL (India) Limited enters prestigious FTSE4Good Index Series\".",
+    "doc_id": "106717617",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106718953",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — GAIL (India) Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106718963",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \" GAIL reports Revenue from Operations of &#8377;38,982 crore and PAT of &#8377;4,292 crore for Q1 FY2026-27 \".",
+    "doc_id": "106719579",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — 'Business Responsibility and Sustainability Report of the Company for the Financial Year 2025-26'.",
+    "doc_id": "106726659",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Cessation — Cessation of Shri Kushagra Mittal as Non- Executive Director of the company w.e.f. August 11, 2026.",
+    "doc_id": "106736042",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106740872",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106746228",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106751319",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-08-23",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106753695",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Disclosure of material issue — GAIL (India) Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106757356",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Press Release — a press release dated September 07, 2026, titled \" GAIL (India) Limited and Petronet LNG Limited host MC² Plus Hyderabad Connect to Accelerate Innovation and Entrepreneurship in the Energy Sector \".",
+    "doc_id": "106775048",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Appointment — Appointment of Joint Statutory Auditor(s) for FY 2026-27",
+    "doc_id": "106776624",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Appointment — Appointment of Joint Statutory Auditor(s) for FY 2026-27",
+    "doc_id": "106776625",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106784146",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Appointment — Appointment of Mr Manoj Kumar Sharma as Executive Director of the company w.e.f. September 19, 2026.",
+    "doc_id": "106785397",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Press Release — a press release dated September 19, 2026, titled \" Shri Manoj Kumar Sharma assumes charge as Director (Projects) of GAIL (India) Limited\".",
+    "doc_id": "106785404",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — Nomination of Government Nominee Director",
+    "doc_id": "106801957",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Appointment — Appointment of Mr Rajeev Kumar as Non- Executive Director of the company w.e.f. October 01, 2026.",
+    "doc_id": "106807145",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — GAIL (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836308",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106836344",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106836347",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106836352",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Disclosure of material issue — GAIL (India) Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106836354",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106836356",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"GAIL reports Revenue from Operations of &#8377;45,924 crore and PAT of &#8377;4,650 crore for Q2 FY2026-27\".",
+    "doc_id": "106836732",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release (Revised) — a revised press release dated October 30, 2026, titled \" GAIL reports Revenue from Operations of &#8377;45,924 crore and PAT of &#8377;4,650 crore for Q2 FY2026-27 .\".",
+    "doc_id": "106839013",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"GMPL, A Wholly Owned Subsidiary of GAIL (India) Limited, Successfully Commissions 1.25 million tons per annum PTA Manufacturing Plant at Mangalore\".",
+    "doc_id": "106848915",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"Awareness session for 300 TPD MunicipalSolid Waste (MSW) based Compressed Biogas (CBG) Plant in Bengaluru organised\".",
+    "doc_id": "106856734",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"Signing of MoU between GAIL (India) Limited & Krishak Bharati Cooperative Limited for exploring the opportunity to setup a gas-based fertilizer project in the State of Andhra Pradesh\".",
+    "doc_id": "106857054",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"Signing of MoU by GAIL (India) Limited & Krishak Bharati Cooperative Limited with Andhra Pradesh Economic Development Board for exploring the opportunity to setup a gas-based fertilizer project in the State of Andhra Pradesh\".",
+    "doc_id": "106857791",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106872980",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Press Release — a press release dated November 27, 2026, titled \"Press Release on Signing of MoU between GAIL (India) Limited & Gujarat Narmada Valley Fertilizers & Chemicals Limited \".",
+    "doc_id": "106873213",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "General Updates — Receipt of Communication from Regulatory, Statutory, Enforcement or Judicial authority",
+    "doc_id": "106873417",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106879051",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106885060",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "GAIL (India) Ltd is a Government of India company that moves natural gas through its pipeline network and sells gas to fertiliser plants, power plants, city gas distributors, overseas buyers and others. It also makes and sells petrochemicals (polymers) and liquid hydrocarbons, transports LPG by pipeline, and runs city gas distribution, partly through its wholly owned subsidiary GAIL Gas. In the first half of FY2026-27 it marketed 95.53 MMSCMD of gas (fertilisers 31.18, power 10.68, city gas 32.19, overseas sales 7.42, others 14.06) and reported consolidated gross turnover of ₹88,521 crore. The documents do not give each segment's share of sales.",
+  "new": [
+   {
+    "name": "PTA plant at Mangalore (GAIL Mangalore Petrochemicals Ltd)",
+    "kind": "product",
+    "what": "GAIL's wholly owned subsidiary GMPL has commissioned a 1.25 million tonnes per annum Purified Terephthalic Acid (PTA) plant in the Mangalore Special Economic Zone. GAIL bought the plant out of insolvency in 2023 (formerly JBF Petrochemicals) and refurbished it. PTA is a product GAIL has not reported sales of before, so this adds a new downstream petrochemical line to the consolidated business.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Acquired through insolvency in 2023; plant commissioned on 5 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give the plant's capacity (1.25 MTPA) but no price, revenue, cost or utilisation figure for it.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the capacity of 1.25 million tonnes a year is stated. No selling price, revenue target or ramp-up schedule is given, so it cannot be sized against the ₹159,087 crore of trailing sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F083",
+      "quote": "GAIL Mangalore Petrochemicals Limited (GMPL), a wholly owned subsidiary of GAIL (India) Limited (GAIL) has successfully commissioned its 1.25 MTPA Purified Terephthalic Acid (PTA) manufacturing plant located in the Mangalore Special Economic Zone (MSEZ), Karnataka."
+     },
+     {
+      "doc": "F083",
+      "quote": "In the year 2023, GAIL acquired JBPL through the CIRP, pursuant to the Resolution Plan approved by the National Company Law Tribunal (NCLT) and subsequently undertook extensive revival and refurbishment of the plant."
+     }
+    ],
+    "watch": "The plant has only just been commissioned, and the documents say nothing about utilisation, PTA margins or whether it will earn a profit."
+   },
+   {
+    "name": "Gas-based urea (fertiliser) projects along new pipelines",
+    "kind": "business_line",
+    "what": "GAIL has signed three memoranda to study and set up urea plants of about 1.27 million tonnes a year each: with the Government of Chhattisgarh (non-binding), with Rashtriya Chemicals and Fertilizers in Maharashtra through a special purpose vehicle, and with KRIBHCO in Andhra Pradesh as a joint venture. Each plant would sit on one of GAIL's new pipelines (Mumbai–Nagpur–Jharsuguda or Srikakulam–Angul). GAIL sells gas to fertiliser makers today but does not make urea, so this would be a new business; no investment decision has been taken.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "First MoU signed 23 December 2025; further MoUs on 29 July 2026 and 12 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Urea plants of 12.7 lakh tonnes (1.27 MMTPA) each in Chhattisgarh, Maharashtra (Vidarbha) and Andhra Pradesh (Mulapeta, Srikakulam); investment decision to follow techno-economic evaluation",
+     "market": null
+    },
+    "numbers_note": "No project cost, revenue or timeline is stated for any of the three plants.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state only the capacities (about 1.27 million tonnes of urea a year per plant) and that studies will precede any investment decision. There is no cost, price or date to size it by, and plants not yet approved are unlikely to sell anything within three years.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F009",
+      "quote": "As per the MoU, GAIL will undertake detailed techno-economic studies for setting up a urea manufacturing plant of 12.7 Lacs Metric Ton (LMT), proposed to be strategically located along GAIL’s Mumbai–Nagpur–Jharsuguda Natural Gas Pipeline (MNJPL) corridor."
+     },
+     {
+      "doc": "F055",
+      "quote": "GAIL (India) Limited (GAIL) and Rashtriya Chemicals and Fertilizers Limited (RCF) have signed a Memorandum of Understanding (MoU) to jointly establish a gas-based fertilizer project in the state of Maharashtra through a Special Purpose Vehicle (SPV)."
+     },
+     {
+      "doc": "F085",
+      "quote": "GAIL and KRIBHCO have agreed to join hands for implementation of the project through Joint Venture mode."
+     }
+    ],
+    "watch": "These are MoUs and studies only; no investment has been approved and the projects may never be built."
+   },
+   {
+    "name": "Large captive solar and wind power projects with battery storage",
+    "kind": "capacity",
+    "what": "The Board has approved a 600 MW solar project with 550 MWh of battery storage at Jhansi, Uttar Pradesh (₹3,294.86 crore), a 100 MW solar project with 22 MWh of storage in Maharashtra, and a 178.2 MW wind project in Maharashtra (₹1,736.25 crore). Contract agreements for the Jhansi solar park were signed with TUSCO in April 2026. Existing capacity is about 29 MW of solar and 117.95 MW of wind, so this is a large step up, but the power is mainly for GAIL's own plants at Pata and Usar rather than for sale.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Wind project approved 27 February 2026; 600 MW solar project approved 13 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 5536.25,
+     "target": "600 MW solar within 15 months from award of EPC contract; 178.2 MW wind within 24 months from award of LSTK contract",
+     "market": null
+    },
+    "numbers_note": "Capex is the sum of the stated ₹3,800 crore for 700 MW of solar and ₹1,736.25 crore for the wind project. Net Zero/Renewables capex actually spent in H1 FY27 was ₹356 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The company says the solar projects will mainly meet the captive energy needs of its own petrochemical plants, so little outside revenue is implied. Total stated investment of about ₹5,536 crore is itself only about 3.5% of trailing sales of ₹159,087 crore.",
+    "earnings_effect": "Not stated; the documents present the projects as captive power for the Pata and Usar plants and as part of the Net Zero targets, with no figure for cost savings or returns.",
+    "evidence": [
+     {
+      "doc": "F037",
+      "quote": "GAIL (India) Limited has approved setting up of 700 MW of solar power projects with an investment of Rs 3800 crore in the states of Uttar Pradesh and Maharashtra."
+     },
+     {
+      "doc": "F037",
+      "quote": "The project will primarily cater to the captive energy requirements of GAIL’s Petrochemical Plant at Pata in Auraiya district."
+     },
+     {
+      "doc": "F022",
+      "quote": "SETTING-UP OF A GREENFIELD 178.2 MW WIND PROJECT IN MAHARASHTRA"
+     }
+    ],
+    "watch": "The projects are not yet built, and the documents give no figure for the saving in energy cost that would justify about ₹5,500 crore of spending."
+   },
+   {
+    "name": "Ownership stakes in LNG carriers and new long-term ship charters",
+    "kind": "partnership",
+    "what": "GAIL has moved from only chartering LNG ships to also owning part of them. It signed a long-term charter for the carrier \"GAIL BHUWAN\" with a joint venture in which it holds 26% alongside Mitsui O.S.K. Lines, and a term sheet with \"K\" LINE and J M Baxi Marine Services to take equity in a Singapore ship-owning company whose vessel it will charter from 2027. It also signed a long-term charter with Alpha Gas for the 174,000 cubic metre carrier \"Energy Fidelity\". This secures shipping for its imported LNG rather than adding a product to sell.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Agreements signed 27-28 January 2026 and 7 April 2026; charter from the Singapore ship-owning company starts in 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No value is given for the charters or the equity stakes. The presentation shows 'Operational Capex (including ship chartering)' of ₹4,776 crore in H1 FY27 (63% of total capex) but does not split out shipping.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, charter value or equity amount for the shipping stakes. The ships carry GAIL's own LNG, so the effect is on logistics cost and supply security, not on sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "this contract has been signed between GAIL (India) Limited and LNG Japonica Shipping Corporation Limited, a Joint Venture between GAIL (India) Limited (26%) and MOL (74%)."
+     },
+     {
+      "doc": "F015",
+      "quote": "With this equity investment, GAIL will be having ownership in two LNG ships in partnership with reputed Japanese Companies."
+     },
+     {
+      "doc": "F015",
+      "quote": "GAIL has signed a long-term charter with the ship-owning company starting from 2027."
+     }
+    ],
+    "watch": "The second equity stake is only a term sheet, needs DIPAM approval, and its vessel is still under construction."
+   },
+   {
+    "name": "Compressed biogas (CBG) plants",
+    "kind": "business_line",
+    "what": "GAIL has taken a 49% stake in Leafiniti Bioenergy, which runs a 10.2 tonnes-per-day compressed biogas plant in Karnataka and will be used to set up further plants. GAIL also proposes its own 300 tonnes-per-day municipal-waste-based plant in Bengaluru for ₹123.42 crore. The gas would be sold through GAIL Gas; the business is very small against the group.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Share subscription agreement for Leafiniti signed 11 August 2025; government concurrence conveyed 4 February 2026; acquisition disclosed 18 March 2026",
+    "numbers": {
+     "revenue_cr": 28.42,
+     "revenue_period": "FY2024-25 turnover of Leafiniti Bioenergy (GAIL holds 49%)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 123.42,
+     "target": "Bengaluru plant to process 300 tonnes of organic municipal waste daily to produce approximately 12.6 tonnes of CBG and 21.6 tonnes of Fermented Organic Manure every day",
+     "market": null
+    },
+    "numbers_note": "The revenue figure is the whole turnover of Leafiniti, a 49% investee, not GAIL's own revenue. The capex figure is for the proposed Bengaluru plant only.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Leafiniti's turnover of ₹28.42 crore and a ₹123.42 crore plant are each well under 0.1% of GAIL's trailing sales of ₹159,087 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F030",
+      "quote": "LBPL’s turnover in FY 2024-25 was Rs. 28.42 Crore."
+     },
+     {
+      "doc": "F084",
+      "quote": "The CBG plant is proposed to be set up with an investment of Rs. 123.42 crore and spread across approximately 18 acres and will process 300 tonnes of segregated organic municipal waste daily to produce approximately 12.6 tonnes of CBG and 21.6 tonnes of Fermented Organic Manure (FOM) every day."
+     }
+    ],
+    "watch": "The Bengaluru plant is still only proposed, and the whole activity is too small to matter to group results."
+   },
+   {
+    "name": "New trunk gas pipelines coming into service",
+    "kind": "capacity",
+    "what": "Several long pipelines are being completed and commissioned in sections. The 1,702 km Mumbai–Nagpur–Jharsuguda line is fully laid and was being commissioned progressively, and the 422 km Srikakulam–Angul main line was commissioned in September 2025. The eastern (Jagdishpur–Haldia–Bokaro–Dhamra), southern (Kochi–Koottanad–Bengaluru–Mangaluru) and Gurdaspur–Jammu lines are mostly laid, with completion dates pushed out to December 2026 or March 2027. This is more of GAIL's core transmission business, but it reaches regions it did not serve and anchors the proposed fertiliser plants.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Srikakulam–Angul main line commissioned 26 September 2025; Mumbai–Nagpur–Jharsuguda sections commissioned progressively through 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 655,
+     "target": "Revised completion: Gurdaspur–Jammu December 2026; Jagdishpur–Haldia–Bokaro–Dhamra balance sections and Kochi–Koottanad–Bengaluru–Mangaluru March 2027",
+     "market": null
+    },
+    "numbers_note": "Capex is the 'Pipelines' line of H1 FY27 capex (₹655 crore of ₹7,600 crore), not the total cost of these projects, which the documents do not state.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give pipeline lengths and completion dates but no volume or revenue expected from the new sections.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F016",
+      "quote": "The entire MNJPL Pipeline is completed, and pre-commissioning and commissioning activities are currently underway in various sections."
+     },
+     {
+      "doc": "F010",
+      "quote": "Main Line: Entire mainline of 422 Km has been commissioned on 26-09-2025."
+     },
+     {
+      "doc": "F078",
+      "quote": "Delay in availability of hindrance free fronts"
+     }
+    ],
+    "watch": "Completion dates have been pushed back repeatedly, and no document says how much gas the new lines will carry."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-27",
+    "kind": "mou",
+    "with": "Gujarat Narmada Valley Fertilizers & Chemicals Limited (GNFC)",
+    "what": "MoU to jointly evaluate the feasibility of downstream petrochemical projects.",
+    "opens": "Possible new downstream petrochemical products; feasibility stage only.",
+    "value_cr": null,
+    "doc": "F088",
+    "quote": "has signed a Memorandum of Understanding (MoU) for jointly evaluating the feasibility of development of downstream petrochemical projects."
+   },
+   {
+    "date": "2026-11-12",
+    "kind": "mou",
+    "with": "Krishak Bharati Cooperative Limited (KRIBHCO), and with the Andhra Pradesh Economic Development Board",
+    "what": "MoU to explore a 1.27 MMTPA gas-based urea plant at Mulapeta, Srikakulam district, along the Srikakulam–Angul pipeline, through a joint venture.",
+    "opens": "Entry into urea manufacturing, which GAIL does not do today.",
+    "value_cr": null,
+    "doc": "F085",
+    "quote": "GAIL and KRIBHCO have agreed to join hands for implementation of the project through Joint Venture mode."
+   },
+   {
+    "date": "2026-07-31",
+    "kind": "acquisition",
+    "with": "Konkan LNG Limited (KLL)",
+    "what": "GAIL's holding in KLL rose to 100% after a court-approved capital reduction removed MSEB Holding, and the Board then approved merging KLL into GAIL. KLL owns the Dabhol LNG regasification terminal and had FY2025-26 turnover of ₹741 crore.",
+    "opens": "Full ownership and direct integration of an LNG import terminal already in the group; not a new business.",
+    "value_cr": null,
+    "doc": "F057",
+    "quote": "To create a larger and stronger vertically integrated entity, simplify and rationalize group structure which will enhance operational efficiencies."
+   },
+   {
+    "date": "2026-07-29",
+    "kind": "mou",
+    "with": "Rashtriya Chemicals and Fertilizers Limited (RCF)",
+    "what": "MoU to jointly set up a 1.27 MMTPA urea plant in the Vidarbha region of Maharashtra through a special purpose vehicle, along the Mumbai–Nagpur–Jharsuguda pipeline.",
+    "opens": "Entry into urea manufacturing and a large gas customer on a new pipeline.",
+    "value_cr": null,
+    "doc": "F055",
+    "quote": "GAIL (India) Limited (GAIL) and Rashtriya Chemicals and Fertilizers Limited (RCF) have signed a Memorandum of Understanding (MoU) to jointly establish a gas-based fertilizer project in the state of Maharashtra through a Special Purpose Vehicle (SPV)."
+   },
+   {
+    "date": "2026-07-17",
+    "kind": "partnership",
+    "with": "KABIL",
+    "what": "Pact to strengthen collaboration in critical minerals; the filing gives no further detail.",
+    "opens": "A possible interest in critical minerals, an area GAIL is not in; nothing is quantified.",
+    "value_cr": null,
+    "doc": "F053",
+    "quote": "GAIL Inks Pact with KABIL to Strengthen Collaboration in Critical Minerals"
+   },
+   {
+    "date": "2026-03-18",
+    "kind": "acquisition",
+    "with": "Leafiniti Bioenergy Private Limited",
+    "what": "GAIL takes a 49% equity stake in a company that runs a 10.2 TPD compressed biogas plant in Karnataka (FY2024-25 turnover ₹28.42 crore) and will set up new CBG plants through it.",
+    "opens": "A vehicle for building compressed biogas plants.",
+    "value_cr": null,
+    "doc": "F030",
+    "quote": "Equity participation of 49 % in LBPL by GAIL."
+   },
+   {
+    "date": "2026-03-09",
+    "kind": "mou",
+    "with": "RailTel Corporation of India Limited",
+    "what": "MoU to explore telecom and digital infrastructure business opportunities together.",
+    "opens": "Possible telecom and digital infrastructure business; exploratory only.",
+    "value_cr": null,
+    "doc": "F026",
+    "quote": "GAIL (India) Limited entered into a Memorandum of Understanding (MoU) with RailTel Corporation of India Limited on 05.03.2026 to collaborate in the key sectors of the digital infrastructure in the country."
+   },
+   {
+    "date": "2026-01-28",
+    "kind": "partnership",
+    "with": "Kawasaki Kisen Kaisha (\"K\" LINE) and J M Baxi Marine Services",
+    "what": "Term sheet for GAIL, through GAIL Global IFSC Limited, to take equity in a Singapore ship-owning company whose LNG vessel is under construction; subject to DIPAM approval.",
+    "opens": "Part-ownership of a second LNG carrier that GAIL will also charter.",
+    "value_cr": null,
+    "doc": "F015",
+    "quote": "GAIL has signed a long-term charter with the ship-owning company starting from 2027."
+   },
+   {
+    "date": "2026-01-28",
+    "kind": "joint_venture",
+    "with": "Mitsui O.S.K. Lines Ltd (MOL)",
+    "what": "Long-term charter of the LNG carrier \"GAIL BHUWAN\" from LNG Japonica Shipping Corporation, a joint venture in which GAIL holds 26%.",
+    "opens": "Part-ownership of an LNG carrier alongside chartering it.",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "this contract has been signed between GAIL (India) Limited and LNG Japonica Shipping Corporation Limited, a Joint Venture between GAIL (India) Limited (26%) and MOL (74%)."
+   },
+   {
+    "date": "2025-12-23",
+    "kind": "mou",
+    "with": "Government of Chhattisgarh",
+    "what": "Non-binding MoU under which GAIL will study a 12.7 lakh tonne urea plant along the Mumbai–Nagpur–Jharsuguda pipeline, with the state helping on land and approvals.",
+    "opens": "Entry into urea manufacturing; an investment decision will follow the study.",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "As per the MoU, GAIL will undertake detailed techno-economic studies for setting up a urea manufacturing plant of 12.7 Lacs Metric Ton (LMT), proposed to be strategically located along GAIL’s Mumbai–Nagpur–Jharsuguda Natural Gas Pipeline (MNJPL) corridor."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The pipeline regulator PNGRB raised the tariff on GAIL's integrated natural gas pipeline network from ₹58.61 to ₹65.69 per MMBTU from 1 January 2026, as an interim measure.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F005",
+    "quote": "Compared to the previous levelized tariff of ₹58.61/MMBTU, this represents an increase of approximately 12% leading to positive impact of approximately Rs. 1,200 Crore."
+   },
+   {
+    "condition": "The tariff increase is interim; the factors behind it will be trued up at the next tariff review effective 1 April 2028, so the tariff could move again.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F005",
+    "quote": "These factors will be subject to true-up during the next tariff review exercise scheduled to take effect from 01.04.2028."
+   },
+   {
+    "condition": "Geopolitical headwinds cut gas marketing and polymer volumes in Q1 FY27. Gas marketed in H1 FY27 was 95.53 MMSCMD against 105.47 a year earlier, with overseas sales down from 13.58 to 7.42. By Q2 the company described volumes as robust.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F059",
+    "quote": "However, amid geopolitical headwinds, the company saw lower gas marketing and polymer volumes."
+   },
+   {
+    "condition": "Land access (right of use), forest permissions and site availability keep delaying new pipelines; several completion dates were pushed out again in October 2026.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F077",
+    "quote": "Delay in receipt of forest permission in Punjab Section of GJPL"
+   }
+  ],
+  "summary": "The four call transcripts supplied contain only covering letters with web links, so this reading rests on the two presentations and the year's exchange filings. The one new thing already operating is the 1.25 million tonne PTA plant at Mangalore, commissioned in November 2026 by a wholly owned subsidiary; the documents give no revenue or margin for it, so its size against sales of ₹159,087 crore cannot be judged. The other new items are either early or small: three MoUs for urea plants of about 1.27 million tonnes each (no investment decision), about ₹5,536 crore of solar and wind projects mainly for captive use, part-ownership of LNG carriers, and tiny compressed biogas ventures. The only change with a stated profit effect is regulatory: a roughly 12% rise in the integrated pipeline tariff from 1 January 2026, which the company puts at about ₹1,200 crore of positive impact, under 1% of sales. Standalone profit after tax rose to ₹8,943 crore in H1 FY27 from ₹4,104 crore a year earlier, but the filings do not explain the jump beyond citing resilient transmission and marketing. The Board has also approved in principle an IPO of GAIL Gas (diluting up to 25%) and the transfer of six city gas areas to it, which is a restructuring, not a new business. For a company this large, nothing in the documents is shown to be capable of moving total sales materially within three years.",
+  "nothing_new_because": null
+ }
+}

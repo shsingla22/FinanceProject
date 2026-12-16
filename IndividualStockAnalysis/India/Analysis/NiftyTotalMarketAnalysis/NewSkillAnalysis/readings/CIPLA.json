@@ -1,0 +1,1059 @@
+{
+ "symbol": "CIPLA",
+ "stamp": "78c417b87c6752df40c21d47e7a0bb5f",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:47:56",
+ "usage": {
+  "input": 153387,
+  "output": 17205,
+  "seconds": 153
+ },
+ "cost_usd": 1.915296,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 28138.0,
+   "sales_prev_ttm_cr": 28349.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 7404.0,
+   "sales_growth_latest_quarter": -0.024377388325207527,
+   "opm_pct": 19.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 96
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106836862",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106712042",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-07-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106686870",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-07-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106686173",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106625325",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106830018",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-23",
+    "title": "Investor presentation",
+    "doc_id": "106707778",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106461266",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106465012",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Product launch — Update on launch of Yurpeak® (Tirzepatide) in India for the treatment of Obesity and Type 2 Diabetes",
+    "doc_id": "106465109",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Cipla Limited has informed the exchange that it has entered into an exclusive Supply and Marketing Agreement for Pfizer s brands",
+    "doc_id": "106472198",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106474202",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106482548",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "News Verification — The Exchange has sought clarification from Cipla Limited with respect to recent news item captioned Cipla shares fall 4% as partner gets US FDA observations. The response from the Company is awaited.",
+    "doc_id": "106490298",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "News Verification — The Exchange has sought clarification from Cipla Limited with respect to recent news item captioned Cipla shares fall 4% as partner gets US FDA observations. The response from the Company is attached.",
+    "doc_id": "106490640",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106497854",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Cipla Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106506054",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a press release dated January 23, 2026, titled \"Q3 FY26 Results\".",
+    "doc_id": "106506071",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Cipla Limited has informed the Exchange that the Board has approved the re-appointment of Mr P R Ramesh as Independent Director of the Company for a second term of five consecutive years, subject to approval of the shareholders.",
+    "doc_id": "106506097",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106506102",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — Cipla Limited has informed the Exchange that the Board has approved the changes in the Key Managerial Personnels (KMPs) and Officers authorised under Regulation 30(5) of the SEBI Listing Regulations with effect from 1st April 2026.",
+    "doc_id": "106506118",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106515448",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106522200",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106525521",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106527416",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-21",
+    "title": "Updates — 'Update on US Food and Drug Administration (USFDA) inspection on Pharmathen International S.A. '.",
+    "doc_id": "106541840",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106545675",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Incorporation — incorporation of a wholly-owned step-down subsidiary named Cipla Middle East Company w.e.f. 1st March, 2026, in the Kingdom of Saudi Arabia.",
+    "doc_id": "106548508",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Acquisition — entering into a venture agreement with Kemwell Biopharma Private Limited ( Kemwell ) for incorporation of a joint venture company in India.",
+    "doc_id": "106548521",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106553156",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 19, 2026.",
+    "doc_id": "106561510",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 19, 2026 regarding:1. Approved investment upto USD 100 million in the equity share capital of Cipla (EU) Limited, a whollyowned subsidiary of the Company for the purpose of providing onward financial assistance to InvaGen Pharmaceuticals Inc., wholly-owned subsidiary of Cipla (EU) Limited, to meet its capital expenditure, working capital requirements and othe",
+    "doc_id": "106561517",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Updates — Mr Pradeep Bhadauria, Global Chief Scientific Officer has resigned to pursue interests outside Cipla and his last working day will be 31st March, 2026.",
+    "doc_id": "106570430",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106574664",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Resignation — Resignation of Mr. Umang Vohra as Managing Director & CEO of the company w.e.f. April 01, 2026.",
+    "doc_id": "106574676",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — USFDA inspection at Company's manufacturing facility in Goa, India",
+    "doc_id": "106592754",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — Cipla receives U.S. FDA approval for first AB Rated Generic of Ventolin® HFA",
+    "doc_id": "106597746",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Cipla Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106620140",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026.",
+    "doc_id": "106620196",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 13, 2026.",
+    "doc_id": "106620208",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Appointment — Appointment of Mr Sushrut Kulkarni as President & Global Chief Integrated Product Development of the company w.e.f. May 18, 2026.",
+    "doc_id": "106620218",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Appointment — Appointment of Ms Joshi Apte & Associates as Cost Auditors of the company w.e.f. April 01, 2026.",
+    "doc_id": "106620227",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — grant of stock options and the employee stock appreciation rights .",
+    "doc_id": "106620237",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Updates — BRSR for FY2025-26",
+    "doc_id": "106651829",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "General Updates — communication on tax deduction at source on final dividend for FY 2025-26.",
+    "doc_id": "106657909",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — corrigendum to the intimation dated 1st June, 2026 regarding Notice of the 90th Annual General Meeting ( AGM ) along with Integrated Annual Report for FY 2025-26",
+    "doc_id": "106659078",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — USFDA inspection at Company s manufacturing facility in Verna, Goa, India",
+    "doc_id": "106660922",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106664372",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Updates — 'Grant Of Stock Options and Employee Stock Appreciation Rights'.",
+    "doc_id": "106664378",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106674583",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'Transcript of the 90th Annual General Meeting '.",
+    "doc_id": "106686173",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Updates — corrigendum to the intimation dated 3rd July, 2026 regarding 'Transcript of the 90th Annual General Meeting'",
+    "doc_id": "106686870",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-12",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106695019",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "General Updates — USFDA inspection at InvaGen manufacturing facility in Central Islip, Long Island, NY, USA",
+    "doc_id": "106702390",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — Cipla Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106707724",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — a press release dated July 23, 2026, titled 'Q1 FY27 Results'",
+    "doc_id": "106707785",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 23, 2026.",
+    "doc_id": "106707873",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Change in Management — change in management.",
+    "doc_id": "106707879",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — 'Grant Of Stock Options and Employee Stock Appreciation Rights'.",
+    "doc_id": "106707884",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — Cipla Limited has informed the Exchange that the Board has approved the changes in the Key Managerial Personnels (KMPs) and Officers authorised under Regulation 30(5) of the SEBI Listing Regulations.",
+    "doc_id": "106707896",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Updates — 'Cipla Receives U.S. FDA Approval for Generic Advair Diskus®'.",
+    "doc_id": "106712776",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — Update on USFDA inspection at InvaGen manufacturing facility in Hauppauge, Long Island, New York, USA",
+    "doc_id": "106723192",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — ESG Ratings.",
+    "doc_id": "106736395",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Amalgamation/Merger — receipt of order from Hon'ble NCLT, Mumbai Bench.",
+    "doc_id": "106749787",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — USFDA inspection at Company s manufacturing facility in Pithampur, India",
+    "doc_id": "106755728",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Other Restructuring — Other Restructuring",
+    "doc_id": "106759658",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — Update on USFDA inspection at InvaGen manufacturing facility in Central Islip, Long Island, NY, USA",
+    "doc_id": "106760859",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Press Release — a press release dated August 31, 2026, titled \"Cipla and SBP Group sign exclusive licensing agreement for potential best-in-class HER2 bispecific ADC Rolditamig Deuderuxtecan (TQB2102)\".",
+    "doc_id": "106762377",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Notice to shareholders and creditors in accordance with NCLT Order dated 18th August, 2026 regarding merger of Inzpera Healthsciences Limited with the Company.",
+    "doc_id": "106768073",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Press Release — a press release dated September 03, 2026, titled \"Cipla Announces Exclusive Partnership with Qilu Pharmaceutical for the Licensing and Supply of Biosimilar to Keytruda® (Pembrolizumab) in the US\".",
+    "doc_id": "106768819",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — Intimation under Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106784657",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Change in Management — change in Senior Management Personnel.",
+    "doc_id": "106788429",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — USFDA inspection at InvaGen manufacturing facility in Hauppauge, Long Island, New York, USA.",
+    "doc_id": "106825743",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Cipla Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106830005",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Q2FY27 Financial Results\".",
+    "doc_id": "106830011",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Appointment — Appointment of Ms Rashmi Joshi as Independent Director of the company w.e.f. October 27, 2026.",
+    "doc_id": "106830024",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 27, 2026.",
+    "doc_id": "106830028",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Updates — 'Grant of stock option and employee stock appreciation rights '.",
+    "doc_id": "106830034",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106844228",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106863081",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "General Updates — Update on USFDA inspection at InvaGen manufacturing facility in Hauppauge, Long Island, NewYork, USA",
+    "doc_id": "106864330",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Press Release — a press release dated November 25, 2026, titled \"U.S. FDA Approves First ANDA Generic Flovent® HFA in 110 mcg and 220 mcgstrengths for the Treatment of Asthma\".",
+    "doc_id": "106869955",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Cipla makes and sells generic and branded medicines. In the September 2026 quarter, India (branded prescription, trade generics and consumer health) was 48% of revenue, North America 22%, Africa 16%, emerging markets and Europe 13%, and API and others 1%. It is strongest in respiratory (inhalers) in India and in the US, where it leads the albuterol inhaler market with a 22% share. Quarterly revenue was ₹7,404 crore, down 2.4% on a year earlier, and the EBITDA margin was 18.7% against 25.0% a year earlier.",
+  "new": [
+   {
+    "name": "US complex inhaler launches (generic Ventolin, Advair, Flovent and one more pending)",
+    "kind": "product",
+    "what": "Cipla is launching a set of large generic inhalers in the US. Generic Ventolin was approved in April 2026 and launched in the June 2026 quarter with six months of exclusivity. Generic Advair was approved in July 2026 and was to launch in the December 2026 quarter, and a press release in November 2026 announced approval of generic Flovent HFA. Management relies on these, plus one large peptide, to lift US sales from $172 million a quarter to a $1 billion annualised run rate by March 2027, after losing its cancer-drug exclusivity and Lanreotide supply.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Generic Ventolin approved 23 April 2026 and launched in Q1 FY27; generic Advair approved 27 July 2026; generic Flovent HFA approval announced 25 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Exit FY27 with a $1 billion annualised US revenue run rate (about ₹8,500 crore a year), against $172 million (about ₹1,460 crore) in Q2 FY27; a couple of the launches are described as $100 million-plus annualised opportunities.",
+     "market": "Generic Ventolin: approximately a 24 million unit market in which Cipla is the only generic."
+    },
+    "numbers_note": "The documents give no revenue for the new products themselves; $172 million is the whole North America business. US dollars are converted at ₹85, as the documents use no rate. Advair is no longer seen as a $100 million product because it has three or four competitors.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Moving from $172 million a quarter ($688 million a year) to a $1 billion run rate needs about $312 million a year, roughly ₹2,650 crore or 9% of the ₹28,138 crore of trailing sales. Most of that is to come from the inhalers, the rest from the peptide and smaller launches.",
+    "earnings_effect": "Management says the in-house respiratory products carry gross margins above the company average. The plant and staff costs are already in the accounts, so revenue should lift margins; FY27 EBITDA margin guidance is 18.5% to 20%, with sequential improvement in the second half.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So far this year, we have secured approvals for 2 key respiratory products with generic Ventolin approved in Q1 and generic Advair approved in Q2."
+     },
+     {
+      "doc": "T1",
+      "quote": "We continue to maintain the guidance to exit this fiscal year with $1 billion annualized revenue run rate."
+     },
+     {
+      "doc": "T1",
+      "quote": "This is approximately a 24 million unit market, right? So we can get to a much higher share of that market compared to Proventil given that we are the only generic in this."
+     }
+    ],
+    "watch": "Generic Ventolin share was still in single digits in October 2026 because supply from the new US plant had not ramped up, Advair launched months after approval, and the run-rate target also depends on approvals not yet received."
+   },
+   {
+    "name": "New US inhaler manufacturing (metered-dose and dry-powder inhalers made in the US)",
+    "kind": "capacity",
+    "what": "Cipla has built inhaler manufacturing in the US after its Indore (Pithampur) plant fell under an adverse FDA classification. Generic Ventolin is the first commercial metered-dose inhaler from the US facility and generic Advair the first dry-powder inhaler approved from the US network. In March 2026 the board approved up to $100 million of equity into a subsidiary to fund the US unit InvaGen's capital expenditure, working capital and other needs.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First product approval from the US facility in April 2026; first dry-powder inhaler approval in July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The $100 million (about ₹850 crore at ₹85) is an approved equity investment covering capital expenditure, working capital and other needs, not a stated capex figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity or revenue figure for the US plants; their contribution is the inhaler launches sized in the item above.",
+    "earnings_effect": "The plants are staffed and running ahead of revenue, which management gives as a main reason the EBITDA margin fell to 16.7% in Q1 FY27; margins should recover as launches fill them.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Notably, generic Advair approval marked our first DPI approval from U.S.-based manufacturing network, further validating our differentiated respiratory capabilities and reinforcing our commitment to complex rescue therapies."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes. Kunal, these are from our North America manufacturing site, which is a new facility. So it is a function of the supply ramp-up which are happening."
+     },
+     {
+      "doc": "T5",
+      "quote": "we had invested in our North America facilities for these complex products"
+     }
+    ],
+    "watch": "Supply ramp-up from the new site has been slower than normal, and the Pithampur plant drew seven FDA observations on re-inspection in August 2026, so US-bound products still depend on the US and Goa sites."
+   },
+   {
+    "name": "Yurpeak (tirzepatide) for obesity and type 2 diabetes in India",
+    "kind": "product",
+    "what": "Cipla markets Yurpeak, a second brand of Eli Lilly's tirzepatide, in India under a marketing and distribution agreement. This is its entry into the obesity segment. It launched in December 2025, with real sales from January 2026, and has become the second-largest GLP-1 brand in India. It helped Cipla's anti-diabetes sales grow 50% in the year to date to September 2026.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launch notified 10 December 2025; sales began in January 2026.",
+    "numbers": {
+     "revenue_cr": 80,
+     "revenue_period": "Q1 FY27 (April to June 2026), as per IQVIA market data",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Month-on-month growth of 5% to 10% expected to continue, with no saturation expected.",
+     "market": null
+    },
+    "numbers_note": "The ₹80 crore is market-audit data, not Cipla's reported revenue. On the October 2026 call an analyst put the GLP-1 portfolio at about 10% of domestic sales; management neither confirmed nor corrected this.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹80 crore a quarter is about ₹320 crore a year, or 1.1% of ₹28,138 crore. Sustained 5% to 10% monthly growth would take it past 2% within a year. If the analyst's 10%-of-domestic figure is right (about ₹350 crore a quarter), it is already near 5% of company sales.",
+    "earnings_effect": "Not stated. It is an in-licensed product, and management says it keeps in-licensed products at 10% to 15% of the business and controls them tightly.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And within that, as per IQVIA, approximately INR80 crores was from Yurpeak, right."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we are seeing month-on-month growth rates of somewhere between 5% to 10%. So we expect that trajectory to continue. Yurpeak has become the second largest brand in the rankings on GLP."
+     }
+    ],
+    "watch": "Low-priced Indian generic semaglutide is crowding the category, an analyst questioned patient adherence, and Cipla's margin on a licensed brand is not disclosed."
+   },
+   {
+    "name": "Large US peptide launch (unnamed) awaiting approval",
+    "kind": "product",
+    "what": "Cipla is waiting for US approval of one large, highly complex peptide, made at a partner's site, which it can launch as soon as approval arrives. Management says it has a good chance of being first and possibly the only generic. It has already launched liraglutide in the US and has eight peptide and complex generic filings in total.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Guided since May 2026 as an FY27 approval; still awaited at the October 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Approval expected within FY27; one of the launches behind the $1 billion US exit run rate.",
+     "market": null
+    },
+    "numbers_note": "The product is not named and no revenue figure is given; management only calls it big.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management calls the peptide large and lists it beside inhalers worth $100 million-plus a year each, but gives no figure for it.",
+    "earnings_effect": "Peptides are partnered products: gross margin can be high, but Cipla pays the partner a profit share, which lowers reported gross margin. They still add meaningfully to EBITDA because US selling costs are low.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And similar case for the peptide as well, we have a very good chance of being the first and potentially being the only one."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are getting closer to launch, but I think the exact time line is more a function of how the FDA reviews these files."
+     }
+    ],
+    "watch": "Approval timing is in the FDA's hands, and management declined to say whether the filing has previously received a complete response letter."
+   },
+   {
+    "name": "Biosimilars (Kemwell joint venture and US licence for a Keytruda biosimilar)",
+    "kind": "business_line",
+    "what": "Cipla is building a biosimilars business, which it did not have. In March 2026 it signed a 60:40 joint venture with Kemwell Biopharma, called Aspergen on the October call, to develop and manufacture biologics. It now has four biosimilars under development, up from two in May 2026, and plans to add one or two a year. In September 2026 it took an exclusive US licence from Qilu Pharmaceutical for a biosimilar of Keytruda (pembrolizumab), to be filed next year and launched around the 2029 patent expiry.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Joint venture agreement signed 2 March 2026; Qilu licence announced 3 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Six to eight in-house biosimilars over the next five to eight years; pembrolizumab to be among the first wave of US launches at patent expiry around 2029.",
+     "market": "Almost $200 billion, with around 100 biologics expected to lose exclusivity over the next decade."
+    },
+    "numbers_note": "No revenue, investment or deal value is disclosed; the spending sits inside the reported R&D budget.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is expected before the pembrolizumab launch around 2029, and the documents give no sales estimate for any biosimilar.",
+    "earnings_effect": "Investment phase: development cost is absorbed within R&D of 6% to 7% of revenue, and management expects most products to avoid costly Phase III trials in the US.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Additionally, we have four biosimilar programs under development for global markets, which continue to advance steadily through key development milestones."
+     },
+     {
+      "doc": "T1",
+      "quote": "Another important strategic milestone during the quarter was our exclusive partnership with Qilu Pharmaceutical for the U.S. commercialization of a biosimilar to Keytruda, Pembrolizumab."
+     },
+     {
+      "doc": "T5",
+      "quote": "We believe this to be an upcoming almost $200 billion opportunity with around 100 such biologics expected to lose exclusivity over the next decade."
+     }
+    ],
+    "watch": "Nothing is filed or approved yet, and Qilu, not Cipla, leads development, registration and supply of the pembrolizumab biosimilar."
+   },
+   {
+    "name": "Licensed innovative cancer drug (HER2 bispecific antibody-drug conjugate TQB2102)",
+    "kind": "partnership",
+    "what": "Cipla took an exclusive licence from CTTQ, part of the Sino Biopharm group, for a novel HER2 bispecific antibody-drug conjugate for breast cancer, covering India, South Africa and five other emerging markets. It is part of a stated move to license patent-protected innovative products for Cipla's branded markets.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Licensing agreement announced 31 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No deal value, launch date or sales estimate is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no approval timeline, price or sales figure to size it by.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We also entered into an exclusive licensing agreement with CTTQ, SinoBiopharma Group, company for an asset -- novel asset, HER2 bispecific antibody drug conjugate."
+     }
+    ],
+    "watch": "The drug is not yet approved in Cipla's licensed markets and the documents do not say when it could be sold."
+   },
+   {
+    "name": "Saudi Arabia subsidiary (Cipla Middle East Company)",
+    "kind": "geography",
+    "what": "A Cipla subsidiary incorporated a wholly owned company in Saudi Arabia from 1 March 2026. The documents give no business plan, product list or revenue for it, so it is an early step only.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Incorporated with effect from 1 March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give nothing to size it by.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F021",
+      "quote": "incorporation of a wholly-owned step-down subsidiary named Cipla Middle East Company w.e.f. 1st March, 2026, in the Kingdom of Saudi Arabia."
+     }
+    ],
+    "watch": "No operations, products or targets have been disclosed for the new entity."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-03",
+    "kind": "licence",
+    "with": "Qilu Pharmaceutical",
+    "what": "Exclusive US licensing and supply partnership for a biosimilar of Keytruda (pembrolizumab); Qilu develops, registers and supplies, Cipla sells in the US.",
+    "opens": "A first-wave US entry into a major cancer biologic at patent expiry around 2029.",
+    "value_cr": null,
+    "doc": "F063",
+    "quote": "Sub: Press Release - Cipla Announces Exclusive Partnership with Qilu Pharmaceutical for the Licensing"
+   },
+   {
+    "date": "2026-08-31",
+    "kind": "licence",
+    "with": "CTTQ (Sino Biopharm / SBP Group)",
+    "what": "Exclusive licence for the HER2 bispecific antibody-drug conjugate TQB2102 in India, South Africa and five other emerging markets.",
+    "opens": "A patent-protected innovative cancer drug for Cipla's branded markets.",
+    "value_cr": null,
+    "doc": "F061",
+    "quote": "Sub: Press Release - Cipla and SBP Group sign exclusive licensing agreement for potential best-in-class"
+   },
+   {
+    "date": "2026-03-02",
+    "kind": "joint_venture",
+    "with": "Kemwell Biopharma Private Limited",
+    "what": "A 60:40 joint venture company in India to develop, manufacture and commercialise biologic products.",
+    "opens": "In-house biosimilar development and manufacturing, which Cipla did not have.",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "Cipla Limited has entered into a 60:40 joint venture agreement with"
+   },
+   {
+    "date": "2025-12-10",
+    "kind": "partnership",
+    "with": "Eli Lilly and Company (India) Private Limited",
+    "what": "Marketing and distribution agreement under which Cipla launched Yurpeak (tirzepatide) in India.",
+    "opens": "Entry into the obesity and GLP-1 segment in India.",
+    "value_cr": null,
+    "doc": "F003",
+    "quote": "Yurpeak® (Tirzepatide) under the marketing and distribution agreement executed between the Company and"
+   },
+   {
+    "date": "2025-12-19",
+    "kind": "partnership",
+    "with": "Pfizer Products India Private Limited and Pfizer Limited",
+    "what": "Exclusive five-year supply and marketing agreement for four established Pfizer brands in India.",
+    "opens": "Additional established brands for Cipla's Indian sales force; an extension of the existing business, not a new one.",
+    "value_cr": null,
+    "doc": "F004",
+    "quote": "for marketing and distribution of four brands of Pfizer, viz., Corex, Dolonex, Neksium and Dalacin"
+   },
+   {
+    "date": "2025-12-04",
+    "kind": "acquisition",
+    "with": "Inzpera Healthsciences Limited",
+    "what": "Acquisition of 100% of Inzpera, described by management as a small company, which is now being merged into Cipla.",
+    "opens": "A wider paediatric and wellness product portfolio in India.",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "Company has completed acquisition of 100% stake in Inzpera Healthsciences Limited"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "MannKind Corporation",
+    "what": "Partnership that brought Afrezza, a rapid-acting inhaled insulin, to India during FY26.",
+    "opens": "A differentiated diabetes product; no sales figure is given.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "launched an inhaled insulin in this last one year"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Supply of Lanreotide, one of Cipla's top three US products, stopped after the FDA classified the Greek supplier's plant as Official Action Indicated, and Cipla recalled unexpired batches. In January 2026 resupply was expected in the first half of FY27; management now expects none in FY27 and excludes it from guidance.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "subsequent to which the supplies from that site have been halted for now."
+   },
+   {
+    "condition": "War-related disruption is raising sourcing and operating costs.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "But if you could assume about 1% to 2% of revenue in that kind of a range for the overall cost impact due to war."
+   },
+   {
+    "condition": "Rapid adoption of GLP-1 obesity and diabetes therapy in India, alongside crowding from low-priced generics.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So we are seeing very good adoption of GLP-1 as a therapy, particularly on tirzepatide as a molecule where Cipla is playing."
+   },
+   {
+    "condition": "US regulators are generally waiving Phase III trials for biosimilars, lowering the cost of developing them.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So for the U.S., there is a general acceptance that most products will have a waiver on Phase III."
+   },
+   {
+    "condition": "Pricing pressure in US generics, so growth must come from new complex products while older ones erode.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "We are looking at business growth from new products primarily because you rightly pointed out pricing pressures are there in the US generic business."
+   }
+  ],
+  "summary": "What is new at Cipla is mostly a replacement cycle in the US, plus one fast-growing licensed brand in India and an early move into biosimilars. In the US, generic Ventolin, Advair and Flovent inhalers made largely at new US plants, and one large peptide still awaiting approval, are meant to lift sales from $172 million a quarter to a $1 billion annualised run rate by March 2027. That is roughly ₹2,650 crore a year, or about 9% of company sales, but much of it refills the gap left by the lost cancer-drug exclusivity and the Lanreotide supply halt (US sales were $780 million in FY26). In India, Yurpeak (Eli Lilly's tirzepatide) sold about ₹80 crore in the June 2026 quarter by market data and is growing 5% to 10% a month, which could take it to a few percent of company sales. Biosimilars (the Kemwell joint venture, four programmes and a licensed Keytruda biosimilar for about 2029) and a licensed cancer antibody-drug conjugate are genuinely new but will not add sales within about three years. On earnings, the EBITDA margin has fallen to 18.7% from 25.0% a year earlier because launch and plant costs came before revenue; management guides 18.5% to 20% for FY27, improving as the higher-margin in-house inhalers ramp up. Still unproven are the supply ramp-up of generic Ventolin from the new US site, the timing of the pending approvals, how long Yurpeak's growth lasts against cheap generics, and the Pithampur plant, which drew seven FDA observations in August 2026.",
+  "nothing_new_because": null
+ }
+}

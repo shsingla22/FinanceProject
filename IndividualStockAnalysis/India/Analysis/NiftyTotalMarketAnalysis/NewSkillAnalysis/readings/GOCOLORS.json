@@ -1,0 +1,530 @@
+{
+ "symbol": "GOCOLORS",
+ "stamp": "8d096c8b15ffde57e93431ac82e0dcea",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:30:36",
+ "usage": {
+  "input": 125587,
+  "output": 11453,
+  "seconds": 102
+ },
+ "cost_usd": 1.4628160000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 831.44,
+   "sales_prev_ttm_cr": 866.54,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 217.59,
+   "sales_growth_latest_quarter": -0.02935272337957795,
+   "opm_pct": 24.18,
+   "industry": "Speciality Retail",
+   "broad_industry": "Retailing",
+   "market_value_rank": 1241
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106844843",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106726879",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106610937",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106517694",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106443800",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106836162",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106717019",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106472608",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Go Fashion (India) Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511245",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Board meeting held on January 29, 2026.",
+    "doc_id": "106511247",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Buyback — Buyback",
+    "doc_id": "106511270",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Q3 & 9M FY26 Financial & Business Performance\".",
+    "doc_id": "106511293",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Buyback — Board Resolution passed for Buyback",
+    "doc_id": "106514396",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Public Announcement - Buyback of Shares — Public Announcement - Buyback of Shares",
+    "doc_id": "106516074",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Buyback — dispatch of Letter of Offer to shareholders",
+    "doc_id": "106530333",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Buyback — Newspaper Advertisement pertaining to Dispatch of Letter of Offer",
+    "doc_id": "106534558",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Appointment — Appointment of Mr. S Zafir Ahmed as Chief Merchandising Officer of the company w.e.f. March 02, 2026.",
+    "doc_id": "106548053",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Post Buyback Public Announcement — post Buyback Public Announcement",
+    "doc_id": "106548451",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Closure of Buy Back — closure of the buyback pursuant to extinguishment of equity shares on March 09, 2026.",
+    "doc_id": "106554861",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "General Updates — Regulation 30 read with Regulation 31A (8) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Receipt of request for reclassification from Promoter and Promoter Group category to Public category",
+    "doc_id": "106597338",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — Regulation 30 read with Regulation 31A (8) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Receipt of request for reclassification from Promoter and Promoter Group category to Public category",
+    "doc_id": "106603030",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Go Fashion (India) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106605530",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Go Fashion (India) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106605549",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated April 30, 2026, titled \"Q4 & FY26 Financial & Business Performance\".",
+    "doc_id": "106605643",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "General Updates — Intimation under Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) - Submission of application to Stock Exchanges upon receipt of request for Re-classification from Promoter/Promoter Group Category to Public Category",
+    "doc_id": "106608619",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — 'Clarification on Spurt in Volume'.",
+    "doc_id": "106642541",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Go Fashion (India) Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106716992",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"Q1 FY27 Financial & Business Performance\".",
+    "doc_id": "106717011",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Intimation - Regulation 36(1)(b) of the SEBI Listing Regulations'.",
+    "doc_id": "106749786",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — withdrawal of Application for Reclassification by six Promoter Group Members.",
+    "doc_id": "106809528",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — Approval of Board of Directors for withdrawal of Reclassification Application",
+    "doc_id": "106810095",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Go Fashion (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836100",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Q2 & H1 FY27 Financial & Business Performance\".",
+    "doc_id": "106836154",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Shifting of Corporate Office of Registrar and Share Transfer Agent",
+    "doc_id": "106844763",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Go Fashion sells women's bottom wear (leggings, churidars, palazzos, trousers, jeggings, denims, athleisure) under the Go Colors brand, mostly priced below Rs. 1,000, with an average selling price of Rs. 827 in H1 FY27. In H1 FY27 its own exclusive brand outlets (EBOs) gave 71.4% of sales, large format stores (LFS) such as Reliance Trends and Pantaloons 23.0%, online 3.7%, and multi-brand outlets and others 1.9%. At 30 September 2026 it had 737 EBOs in 196 cities and 2,547 LFS doors. Value-added non-leggings products are now about 70% of revenue, and trailing four-quarter sales are Rs. 831 crore against Rs. 867 crore in the four quarters before.",
+  "new": [
+   {
+    "name": "Daily Wear concept stores (women's top wear and menswear alongside bottom wear)",
+    "kind": "business_line",
+    "what": "A new store format of roughly 1,500-2,000 sq. ft. that sells women's top wear and a small menswear range (10%-12% of the space) alongside the core bottom wear. It began as a pilot in two Chennai stores in 2025 and has grown to 10 stores by March 2026, 15 by June 2026 and 21 by September 2026. Management still calls it a pilot and says a sample of about 30 stores will decide whether top wear becomes a second growth engine.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "The first pilot store opened in the middle of August 2025 in Chennai.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We remain committed to our target of 25-30 daily stores by the end of FY '27.",
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue figure for the concept. They give only sales productivity of about Rs. 1,000 per sq. ft. per month (Rs. 12,000 a year) and a store size of 1,500-2,000 sq. ft.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "At the 30-store target, 30 stores x 1,500-2,000 sq. ft. x Rs. 12,000 per sq. ft. a year is about Rs. 54-72 crore, or 6.5%-8.7% of the Rs. 831 crore trailing sales. That figure includes the bottom wear sold in the same stores, so the genuinely new top wear and menswear part is smaller; no expansion plan beyond 30 stores has been stated.",
+    "earnings_effect": "Management says unit economics hold up: in Q1 FY27, 12-13 of the 15 stores were profitable and about 12 were double-digit EBITDA positive, and top wear carries a higher selling price. The concept has added to inventory days, and stores above about 1,200 sq. ft. carry higher staff and electricity costs. No margin figure for the concept is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We continue to scale our dailywear concept and now have 21 operational stores compared with 15 in Q1."
+     },
+     {
+      "doc": "T1",
+      "quote": "Like I mentioned in my previous calls, we continue to deliver about Rs. 1,000 of sales per square feet per month, which is a good number for us, which we think to begin with."
+     },
+     {
+      "doc": "T2",
+      "quote": "And out of the 15 stores, about 12 stores are double-digit EBITDA positive."
+     }
+    ],
+    "watch": "It is still a pilot that has not been through a full festive season at scale, and one analyst on the call challenged the move into menswear as outside the brand's strength."
+   },
+   {
+    "name": "Migration from small stores to larger 700+ sq. ft. EBOs",
+    "kind": "capacity",
+    "what": "The company is closing small stores (mostly under 300 sq. ft.) in catchments where a larger store exists or is opening, because small stores cannot display the wider non-leggings range. It closed 54 stores in FY26 and 89 in H1 FY27 while opening 24, yet retail area rose by 14,220 sq. ft. in the half. This is the same business in a different box, but it is the central change at the company and what management blames for, and expects to fix, the weak same-store sales.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Small-store consolidation started in FY25; the 700+ sq. ft. format was set out as the firm strategy on the Q4 FY26 call in April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Over the next 5 years, we aim to significantly expand our footprint with the potential to nearly double our square feet in terms of size.",
+     "market": null
+    },
+    "numbers_note": "The call puts retail space at about 4.4 lakh sq. ft. at 30 September 2026 against 4.34 lakh at March 2026; the presentation shows 4,48,199 sq. ft. Store write-offs booked as exceptional expense were Rs. 9.9 crore in H1 FY27. In July management guided to 8%-10% more square feet for FY27; only about 3% was added in H1.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This reshapes the existing EBO channel (71.4% of sales) rather than adding a new revenue stream. The only yardsticks given are same-store sales growth of 2%-3% in stores above 750 sq. ft. against negative growth in small stores, and the aim to nearly double retail area in five years; no revenue target is stated.",
+    "earnings_effect": "So far negative: write-offs of Rs. 9.9 crore in H1 FY27, and H1 EBITDA margin before exceptional items and before Ind AS 116 fell to 11.6% from 15.4%. Management says closed stores carried more than Rs. 25 crore of cost and that margins will rise as closures fall (23 in Q2, 15-20 expected in Q3). The margin recovery it promised 'from Q2' in April did not show in Q2.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, if I take stores which are greater than 750 square feet, they are about 2%-3% or higher SSSG, whereas my smaller stores continue to be negative."
+     },
+     {
+      "doc": "T1",
+      "quote": "For H1 FY '27, this takes us to 24 openings and 89 closures for the 6 months and we ended September with a grand total of 737 EBOs across 196 cities."
+     },
+     {
+      "doc": "T1",
+      "quote": "Over the next 5 years, we aim to significantly expand our footprint with the potential to nearly double our square feet in terms of size."
+     }
+    ],
+    "watch": "Same-store sales growth was only +0.6% in Q1 and -0.2% in Q2 FY27, and management still counts 20%-30% of stores as a problem, so the claim that store size alone explains the weakness is not yet proven."
+   },
+   {
+    "name": "Quick commerce and Amazon sale-or-return (online channel)",
+    "kind": "customer_class",
+    "what": "The company has gone live on quick-commerce platforms Blinkit and Zepto and has started selling through Amazon on a sale-or-return basis. Online remains small at 3.7% of H1 FY27 sales, and the new arrangements have pushed up receivables. Management has long described the category as a touch-and-feel, offline one.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Quick commerce on Blinkit and Zepto was described as live on the January 2026 call; the Amazon sale-or-return arrangement was first mentioned on the October 2026 call.",
+    "numbers": {
+     "revenue_cr": 16,
+     "revenue_period": "H1 FY27, whole online channel",
+     "share_of_sales_pct": 3.7,
+     "growth_pct": 41,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "All figures are for the whole online channel; quick commerce and Amazon are not split out. The +41% is the Q2 FY27 year-on-year growth as read from the presentation's highlights slide, whose layout is jumbled (H1 growth reads +20%). Online sales were Rs. 25.3 crore, 3.0% of sales, in FY26.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Online was Rs. 25.3 crore (3.0% of sales) in FY26 and Rs. 16 crore (3.7%) in H1 FY27. No target is stated, so the band assumes it stays a low-single-digit share even with continued growth.",
+    "earnings_effect": "Not stated for margins. Management says quick commerce and Amazon caused trade receivables to rise from Rs. 106 crore to Rs. 125 crore since March 2026.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Our quick commerce also we have been live on Blinkit and Zepto and we have seen very good traction there."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, quick commerce and Amazon put together has caused some spike in our online receivables from March."
+     },
+     {
+      "doc": "P1",
+      "quote": "Sales from online channels for Go Fashion is Rs. 25.3 crores in FY26 (3.0% of Sales)"
+     }
+    ],
+    "watch": "Management itself says customers prefer to buy this category in a physical store, and the sale-or-return model ties up working capital."
+   },
+   {
+    "name": "First international store (Dubai, Middle East)",
+    "kind": "geography",
+    "what": "The company opened its first store outside India, in Dubai, during FY26. It is one store out of 737, and management says it is studying the unit economics before scaling. No sales figure is given.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Opened during FY26; first mentioned as an international foray on the November 2025 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "There is one international store against 736 in India, and average yearly revenue per EBO is stated at Rs. 85-90 lakh. No plan for further overseas stores has been stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "On our international foray, Go Colors opened its first international store in the Middle East during FY '26, making a significant milestone in our brand's journey."
+     },
+     {
+      "doc": "T1",
+      "quote": "Even our export receivables for the Dubai store, we have some receivables pertaining to that."
+     }
+    ],
+    "watch": "It is a single store with no disclosed results and no stated plan to add more."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07",
+    "kind": "partnership",
+    "with": "Shraddha Kapoor (brand ambassador)",
+    "what": "The company's first brand ambassador; her first campaign went live in Q2 FY27. Advertising spend rose to Rs. 12.63 crore in H1 FY27 from Rs. 7.85 crore, and is guided at 2%-3% of revenue.",
+    "opens": "A younger audience and stronger brand recall. Management says the campaign can only be judged after the festive period.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "On the brand front, our first campaign featuring Shraddha Kapoor, who came on board as a Brand Ambassador in July, went live during the quarter and it has been very well executed and seen some good results."
+   },
+   {
+    "date": "2026-01",
+    "kind": "partnership",
+    "with": "A leading influencer (named on the call as Prajakta Koli)",
+    "what": "A co-branded bottom wear collection launched in January 2026.",
+    "opens": "Visibility among millennial and Gen Z buyers.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "In Jan 2026, we had collaborated with a leading influencer to launch a new collection, specifically aimed at enhancing brand visibility and relevance among younger audience."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Fabric and yarn costs have risen 8%-10% because of the geopolitical (Middle East) situation. This cut Q2 FY27 gross margin by about 200 basis points to 60.8%, with a further 100-200 basis points of impact expected in Q3. The company has started raising prices on some articles, reversing its July stance of taking no price hikes.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As I mentioned on the last call, fabric prices have gone up due to the geopolitical situation, and this higher-cost inventory has started flowing in Quarter 2."
+   },
+   {
+    "condition": "Customers increasingly buy value-added bottom wear (about 70% of revenue) and want a wider display, which very small stores cannot give. Management says this is why small stores have negative same-store sales and why it is closing them.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "When your store is very small, it carries an inherent perception that the range of what you are carrying in terms of products will be less, will be confined."
+   },
+   {
+    "condition": "A key large-format partner has been converting stores to a private-label format, which pushes external brands out; it also paused inventory intake for about 45 days in Q3 FY26. The latest call says supply to LFS partners is normalised, but the company cannot predict further conversions.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "So when that happened, all the external brands had to move out of those particular stores, including us."
+   },
+   {
+    "condition": "The women's bottom wear market is shifting from unbranded to branded sellers. The company cites a Technopak study showing the branded share rising from 42% in FY24 to a projected 50% in FY29, and puts its own share of the branded market at about 8%.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "The category is witnessing a steady shift from unbranded to branded players, supported by rising consumer awareness, quality differentiation and deeper retail penetration, driving faster growth for organized brands"
+   },
+   {
+    "condition": "A later festive calendar in 2026 moved pre-festive demand and LFS dispatches from September into October. This lowered Q2 FY27 sales by 3% and should help Q3; it is a timing effect.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "With the festive season starting later this year, a part of the pre-demand festive that falls in September last year has moved to October."
+   }
+  ],
+  "summary": "Little at Go Fashion is truly new; the company is mostly repairing its core women's bottom wear business, where sales have slipped to Rs. 831 crore over the last four quarters from Rs. 867 crore. The one new business is the Daily Wear concept, which adds women's top wear and some menswear in 1,500-2,000 sq. ft. stores: it has 21 stores doing about Rs. 1,000 of sales per sq. ft. per month, with a target of 25-30 stores by March 2027. Simple arithmetic from those stated figures puts it at roughly Rs. 54-72 crore a year at 30 stores including the bottom wear sold there, so the new categories are likely a low-single-digit share of sales unless the pilot is rolled out much further. The larger change is the move from small stores to 700+ sq. ft. stores (89 closures in H1 FY27): it has cost Rs. 9.9 crore of write-offs and has so far brought same-store sales only to about flat. Quick commerce, Amazon sale-or-return and a single Dubai store are small, and the Shraddha Kapoor tie-up and the 10-12 new styles planned for FY27 are brand and range refreshes, not new businesses. On earnings, the store migration and higher advertising have cut margins, and fabric cost inflation of 8%-10% took gross margin down to 60.8% in Q2 FY27, below the 62.5%-63.5% management guided to in April. Still unproven are positive same-store sales for FY27, the margin recovery promised from Q2, the price increases meant to restore gross margin, and whether top wear works beyond a pilot.",
+  "nothing_new_because": null
+ }
+}

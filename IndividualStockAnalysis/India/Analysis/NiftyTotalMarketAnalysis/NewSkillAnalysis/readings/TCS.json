@@ -1,0 +1,1566 @@
+{
+ "symbol": "TCS",
+ "stamp": "9c6c035be51de169be52866cde740c4e",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:21:45",
+ "usage": {
+  "input": 148102,
+  "output": 18397,
+  "seconds": 165
+ },
+ "cost_usd": 1.920696,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 283248.0,
+   "sales_prev_ttm_cr": 257688.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 73188.0,
+   "sales_growth_latest_quarter": 0.11229653946108598,
+   "opm_pct": 26.0,
+   "industry": "Computers - Software & Consulting",
+   "broad_industry": "IT - Software",
+   "market_value_rank": 6
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106817267",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106699212",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106589580",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106499156",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-12-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106475579",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2025-12-17",
+    "title": "Investor presentation",
+    "doc_id": "106470386",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Press Release - TCS and SINTEF Forge Partnership to Deploy Artificial Intelligence for Improving Elderly Care'.",
+    "doc_id": "106437024",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — 'Tata Consultancy Services Limited has informed the Exchange regarding 'Press Release - Lion Selects TCS to drive AI-Powered Transformation and Business Growth''.",
+    "doc_id": "106440909",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — 'Press Release - TCS, Sybyl, and iXAfrica Partner to Accelerate Sovereign Cloud Adoption in East Africa'.",
+    "doc_id": "106441215",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — 'Press Release - NHS Supply Chain Selects TCS to Transform Healthcare Delivery using AI & Cloud in a 5 Year Deal'.",
+    "doc_id": "106448695",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Updates — 'Press Release - TCS recognized as the Most Valuable IT Services Brand in Asia'.",
+    "doc_id": "106449697",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Outcome of Board Meeting — Outcome of the meeting of Investment Committee of the Board held on November 20, 2025.",
+    "doc_id": "106450999",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Press Release — a press release dated November 20, 2025, titled \"TCS Secures $1Bn Investment from TPG to Accelerate AI Data Center Business HyperVault\".",
+    "doc_id": "106451003",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Agreements — Agreements",
+    "doc_id": "106451007",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106452684",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Updates — 'Press Release - TCS to Power ALDI SOUTH's Digital Transformation Across Continents with AI-Enabled Cloud Solutions'.",
+    "doc_id": "106454703",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Updates — 'Press Release - SAP Selects TCS in 5-Year Deal to Transform its IT Landscape'.",
+    "doc_id": "106455827",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Updates — 'Press Release - AI Will Be Key Driver for Margin Gains in 2026 finds TCS Future-Ready Manufacturing Study'.",
+    "doc_id": "106460269",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 10, 2025.",
+    "doc_id": "106465441",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106465443",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Press Release — a press release dated December 10, 2025, titled \"TCS Acquires Coastal Cloud, a Leading US Salesforce Consulting Firm\".",
+    "doc_id": "106465447",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — 'Press Release - TCS Opens New Office in Romania to Power Up its European Delivery Network'.",
+    "doc_id": "106468333",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Updates — 'Press Release - TCS and CII unveil the 2025 Artificial Intelligence & IP Report for India'.",
+    "doc_id": "106469388",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Incorporation — Update on Incorporation",
+    "doc_id": "106469661",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106470189",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Updates — 'Press Release - TCS Strengthens Partnership with Aviva UK to Enhance Life and Pensions Customer Experience'.",
+    "doc_id": "106471357",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106471655",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Updates — 'Press Release - TCS BaNCS Gets AI Upgrade: New Core Tool to Supercharge Innovation'.",
+    "doc_id": "106472207",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Outcome of Board Meeting — Tata Consultancy Services Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106494677",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Press Release — a press release dated January 12, 2026, titled \"AI-led Growth and Strong Order Book highlight TCS Q3\".",
+    "doc_id": "106494691",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — Date of Payment of Dividend.",
+    "doc_id": "106494694",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Updates — 'Press Release-TCS and AMD Announce Strategic Collaboration to Drive AI Adoption at Scale'.",
+    "doc_id": "106497006",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106497725",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106497732",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — Completion of acquisition of Coastal Cloud Holdings, LLC.",
+    "doc_id": "106497735",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Incorporation — Incorporation of subsidiary",
+    "doc_id": "106500627",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Updates — 'Press Release - TCS and Rajarambapu Sahakari Bank Deepen Partnership; Integrate TCS BaNCS for Treasury to Enhance Operations'.",
+    "doc_id": "106503252",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Updates — 'Press Release - Kalmar Partners with TCS for Strategic AI-powered Transformation of its Enterprise IT Landscape'.",
+    "doc_id": "106504612",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — 'Press Release - TCS Deepens its LATAM Reach with a New Brazil Campus; To Add 1,600 Jobs'.",
+    "doc_id": "106508337",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106509646",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Updates — 'Press Release - TCS Global Study Identifies Critical Gaps in AI Adoption among Retailers'.",
+    "doc_id": "106510884",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — 'Press Release - Janata Sahakari Bank Selects TCS BaNCS to Power Next-Gen Banking Experience'.",
+    "doc_id": "106515580",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Updates — 'Press Release - Flight Centre Travel Group (FCTG) Taps TCS to Help Transform its Enterprise Technology Services'.",
+    "doc_id": "106525830",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — 'Press Release - TCS hosts AI Hackathon for 10,000 non-engineering students to boost India's AI fluency'.",
+    "doc_id": "106531925",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Updates — 'Press Release - TCS and AMD to bring state-of-the-art 'Helios' rack-scale AI architecture to India'.",
+    "doc_id": "106536578",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Updates — 'Press Release - TATA Group and OpenAI forge foundational partnership to advance AI transformation in India and globally'.",
+    "doc_id": "106539695",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Updates — 'Press Release - TCS and Cisco Launch Center of Excellence for Autonomous Enterprise to Reimagine Operations'.",
+    "doc_id": "106540952",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Updates — 'Press Release - TCS and ServiceNow partner to accelerate large-scale AI adoption for enterprises'.",
+    "doc_id": "106542336",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "News Verification — The Exchange has sought clarification from Tata Consultancy Services Limited with respect to recent news item captioned University of Bristol to open Mumbai campus in 2026; signs MoU with IIT-Bombay, TCS.. The response from the Company is awaited.",
+    "doc_id": "106544312",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Updates — 'Press Release - TCS and GitLab partner to bring AI-powered orchestration to accelerate software innovation at scale'.",
+    "doc_id": "106544380",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "News Verification — The Exchange has sought clarification from Tata Consultancy Services Limited with respect to recent news item captioned University of Bristol to open Mumbai campus in 2026; signs MoU with IIT-Bombay, TCS.. The response from the Company is attached.",
+    "doc_id": "106544420",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Outcome of Board Meeting — Appointment of Statutory Auditors for a term of 5 consecutive years from the conclusion of 32nd AGM to be held in the year 2027 till the conclusion of 37th AGM, to be held in the year 2032, subject to approval of the Members.",
+    "doc_id": "106547487",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Appointment — Appointment of Walker Chandiok & Co LLP, Chartered Accountants as Statutory Auditors of the company.",
+    "doc_id": "106547491",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106547492",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Updates — 'Press Release - TCS Expands Strategic Partnership with Zscaler to Redefine Enterprise Workspace Innovation with New AI-powered Solution'.",
+    "doc_id": "106547989",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Updates — 'Press Release - TCS launches Gemini Experience Center in the US to help accelerate AI-powered manufacturing'.",
+    "doc_id": "106552712",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106553104",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Updates — 'Press Release-TCS launches Rapid Outcome AI platform powered by NVIDIA'.",
+    "doc_id": "106559094",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Updates — 'Press Release - TCS and Pearson partner to accelerate AI-powered learning for global industries'.",
+    "doc_id": "106560213",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Updates — 'Press Release - Amadeus and TCS announce global strategic partnership to accelerate modern airline retailing'.",
+    "doc_id": "106561328",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Updates — 'Press Release -TCS and ABB strengthen strategic IT, AI, and engineering partnership'.",
+    "doc_id": "106561467",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Updates — 'Press Release - TCS and Swissport extend strategic partnership to accelerate AI-led transformation'.",
+    "doc_id": "106562134",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Outcome of Board Meeting — Tata Consultancy Services Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106585123",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Press Release — a press release dated April 9, 2026, titled \"TCS closes FY26 with Improving Sequential Growth Momentum and Strong Deal Wins\".",
+    "doc_id": "106585131",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Updates — 'Press release - TCS renews its strategic partnership with Marks and Spencer'.",
+    "doc_id": "106585543",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Updates — 'TCS and University of Cincinnati Announce 'My First AI Job' Program to Prepare Students for Entry-Level AI Careers'.",
+    "doc_id": "106590022",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Updates — 'Statement by Chief Executive Officer and Managing Director'.",
+    "doc_id": "106593078",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Updates — 'Press Release - TCS and Siemens Energy AG Forge Strategic AI Partnership to Drive Intelligent Operations'.",
+    "doc_id": "106600880",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Updates — 'Press Release - TCS and Australian Securities Exchange (ASX) go-live with CHESS Release 1 for cash clearing & settlement'.",
+    "doc_id": "106602254",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — 'Intimation of date of Annual General Meeting of the Company'.",
+    "doc_id": "106609870",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — Date of Payment for Final Dividend on Equity Shares for the Financial Year 2025-26",
+    "doc_id": "106609885",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Updates — 'Press Release - TCS and Rezolve Ai forge first-of-its-kind partnership to scale Agentic Commerce globally'.",
+    "doc_id": "106618106",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the financial year 2025-26'.",
+    "doc_id": "106625970",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — letter sent to Members providing web link of Integrated Annual Report 2025-26.",
+    "doc_id": "106628280",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — 'Press Release - TCS launches SovereignSecure Cloud in Europe'.",
+    "doc_id": "106640837",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Press Release - SKF awards global AI-led business transformation contract to TCS'.",
+    "doc_id": "106642937",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Updates — 'Press Release - TCS Partners with Mistral; becomes the first Global Systems Integrator (GSI) to bring Mistral Forge to enterprises worldwide'.",
+    "doc_id": "106645072",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106646940",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — 'Credit Rating'.",
+    "doc_id": "106648104",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Updates — 'Press Release - TCS expands partnership with Euroclear to modernize Sweden's central securities depository'.",
+    "doc_id": "106653323",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Updates — 'Press Release - Nokian Tyres advances IT transformation with AI-led modernization in collaboration with TCS'.",
+    "doc_id": "106654595",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Updates — 'Press Release - TCS wins multimillion-euro AI powered services transformation deal with Canada Life'.",
+    "doc_id": "106657240",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Updates — 'Press Release - TCS Launches Dedicated Business Unit to Help Enterprises Build AI-Native Global Capability Centres (GCCs)'.",
+    "doc_id": "106657796",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Updates — 'Press Release - TCS and Anthropic launch Global Premier Partnership to drive Enterprise AI scaling'.",
+    "doc_id": "106660672",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Updates — 'Press Release - TCS launches India's first Oracle AI Data Platform Lab and Center of Excellence in Kolkata'.",
+    "doc_id": "106661854",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — Disclosure Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106663998",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Updates — 'Press Release - Tottenham Hotspur announces TCS as Digital Transformation Partner'.",
+    "doc_id": "106664539",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Updates — 'Press Release - TCS wins multi-year deal to transform Elopak's IT Operations'.",
+    "doc_id": "106665306",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Outcome of Board Meeting — Tata Consultancy Services Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106692052",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Press Release — a press release dated July 9, 2026, titled \"TCS begins FY27 with continued growth; wins multiple AI transformation deals\".",
+    "doc_id": "106692063",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — Date of Payment of Dividend.",
+    "doc_id": "106692067",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-07-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106695036",
+    "opened": false
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Updates — 'Press Release - TCS and ABB sign multi-million, multi-year deal to transform global network operations with AI'.",
+    "doc_id": "106695270",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Updates — 'TCS Becomes Technology and Innovation Partner to New York s New Terminal One at JFK Airport'.",
+    "doc_id": "106696698",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Updates — 'TCS named India s most valuable IT Services brand;7 out of 10 Indians use technology built by TCS every day'.",
+    "doc_id": "106696979",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Updates — 'Press Release - TCS Launches Industrial AI Solutions Lab in Bengaluru Powered by NVIDIA'.",
+    "doc_id": "106698208",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'Press Release - TCS and Google Cloud launch Gemini Experience Center in Kolkata'.",
+    "doc_id": "106699790",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Updates — 'Press Release - TCS study reveals Physical AI is now mainstream as manufacturers scale AI implementation'.",
+    "doc_id": "106706625",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106734573",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'Press Release - TCS and Google Cloud launch Gemini Experience Center in Mexico to help drive AI adoption'.",
+    "doc_id": "106736162",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "News Verification — The Exchange has sought clarification from Tata Consultancy Services Limited with respect to recent news item captioned N Chandrasekaran may step down as Tata Sons chairman ahead of AGM. The response from the Company is awaited.",
+    "doc_id": "106738477",
+    "opened": false
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "News Verification — The Exchange has sought clarification from Tata Consultancy Services Limited with respect to recent news item captioned N Chandrasekaran may step down as Tata Sons chairman ahead of AGM. The response from the Company is attached.",
+    "doc_id": "106738946",
+    "opened": false
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — 'Press Release - TCS and Vodafone join forces to drive AI-led digital transformation for UK enterprises'.",
+    "doc_id": "106740953",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Updates — 'Pursuant to Regulation 30 read with Schedule III Part A Para A of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we enclose the communication sent to the identified shareholders pursuant to SEBI Master Circular no. HO/38/13/(4)2026-MIRSD-POD/l/4298/2026 dated February 6, 2026.'.",
+    "doc_id": "106745500",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — 'Press Release - TCS launches Agentic AI platform to transform drug development'.",
+    "doc_id": "106746570",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106754350",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Press Release — a press release dated August 24, 2026, titled \"TCS and Porsche AG Partner to Accelerate the Future of AI-Powered Mobility\".",
+    "doc_id": "106754353",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106754356",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'Press Release - TCS to harmonise Metro's IT application landscape and support scalable growth'.",
+    "doc_id": "106767489",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — Press Release titled TCS HyperVault to establish large-scale AI data center campus in Telangana being issued by HyperVault AI Data Center Limited, a subsidiary of the Company.",
+    "doc_id": "106771191",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — 'Press Release - TCS launches AI-native creative engineering studio in the UK'.",
+    "doc_id": "106772375",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Updates — 'Press Release - TCS wins Rs 122 crore bid to build AI-enabled digital governance platform for Odisha Government'.",
+    "doc_id": "106774229",
+    "opened": true
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Updates — 'Press Release - TCS launches India's first lights-out factory lab to advance AI-first manufacturing'.",
+    "doc_id": "106776023",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Updates — 'Press Release - DGCX partners with TCS to advance and upgrade derivatives market infrastructure'.",
+    "doc_id": "106780366",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Updates — 'Press Release - TCS to Accelerate AI-Led Technology Transformation for Germany's Aareal Bank'.",
+    "doc_id": "106780560",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Updates — 'Press Release - TCS renews title partnership with Jaguar TCS Racing and expands role as official AI partner ahead of Formula E's GEN4 era'.",
+    "doc_id": "106789054",
+    "opened": true
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Outcome of Board Meeting — Outcome of Meeting of Investment Committee, as empowered by the Board, held on October 01, 2026.",
+    "doc_id": "106805363",
+    "opened": false
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106805372",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Press Release — a press release dated October 01, 2026, titled \"Best Buy s Global Capability Center in India to transition to TCS\".",
+    "doc_id": "106805688",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Outcome of Board Meeting — Tata Consultancy Services Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106811186",
+    "opened": false
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Press Release — a press release dated October 8, 2026, titled \"International Growth and Strategic Wins Underpin TCS Q2\".",
+    "doc_id": "106811193",
+    "opened": true
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "General Updates — Date of Payment of Dividend.",
+    "doc_id": "106811194",
+    "opened": true
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Updates — 'Statement of the Company regarding the announcement by the US Government on the Permanent Labor Certification Program'.",
+    "doc_id": "106811955",
+    "opened": true
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Updates — 'Press Release -MyState Limited selects TCS BaNCSTM to transform core banking operations'.",
+    "doc_id": "106816882",
+    "opened": true
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Updates — 'Press Release - TCS launches Industrial Intelligence Foundry to accelerate AI-led autonomy and engineering'.",
+    "doc_id": "106818319",
+    "opened": true
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "General Updates — completion of acquisition of BBY Services India LLP",
+    "doc_id": "106818480",
+    "opened": true
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Updates — 'Press Release - TCS BaNCS for Treasury marks its entry into Sri Lanka with Indian Bank'.",
+    "doc_id": "106821698",
+    "opened": true
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Press Release - TCS Enterprise AI Study: 84% say productivity is AI s top benefit; just 10% let AI act without human oversight'.",
+    "doc_id": "106843544",
+    "opened": true
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Updates — 'Press Release-HFS Research ranks TCS as a leader in agentic application management services'.",
+    "doc_id": "106863353",
+    "opened": true
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Updates — 'Press Release - TCS SAP Future-Ready Skies Study: 51% of aerospace and defense companies see manufacturing as a leading source of AI value'.",
+    "doc_id": "106878553",
+    "opened": true
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — 'Press Release - TCS selected as the first systems integrator to bring Mistral s Crash Dynamics model to global auto-makers'.",
+    "doc_id": "106881155",
+    "opened": true
+   },
+   {
+    "id": "F126",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Updates — 'Press release - TCS to reimagine Bureau of Indian Standards Manakonline as an AI-powered digital platform'.",
+    "doc_id": "106882374",
+    "opened": true
+   },
+   {
+    "id": "F127",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — 'Press release - TCS selected by Agfa to support the AI-led transformation of its global IT operations'.",
+    "doc_id": "106883527",
+    "opened": true
+   },
+   {
+    "id": "F128",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Updates — 'Press Release - TCS launches 10th Gemini Experience Center globally and first in UK&I and Europe to help accelerate agentic AI transformation'.",
+    "doc_id": "106886046",
+    "opened": true
+   },
+   {
+    "id": "F129",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Updates — 'Enterprise Cyber Resilience TCS PoV'.",
+    "doc_id": "106886511",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "TCS sells IT services, consulting, business process services and its own software platforms (such as TCS BaNCS and ignio) to large enterprises worldwide. It reports by industry vertical: BFSI (the largest contributor to growth), Consumer Business, Manufacturing, Technology and Services, Life Sciences and Healthcare, Communications and Media, Energy/Resources/Utilities, and Regional Markets including India. Its main markets are North America, the UK and Continental Europe; the documents provided do not give each segment's share of sales. Revenue for the quarter to September 2026 was ₹73,188 crore (US$7,642 million) with 598,056 employees; management stated the operating margin as 24% on the call.",
+  "new": [
+   {
+    "name": "AI services revenue (AI-led business transformation and AI-led modernisation)",
+    "kind": "business_line",
+    "what": "TCS began disclosing a separate 'annualized AI services revenue' in December 2025, counting only AI programmes for business transformation and AI-led modernisation, not AI used inside ordinary delivery. It has risen from US$1.5 billion (mid-December 2025) to US$1.8 billion, US$2.3 billion, US$2.6 billion and now US$3.1 billion in the September 2026 quarter, crossing 10% of revenue. It matters because it is the one part of the company growing fast while total constant-currency revenue grew only 2.8% year on year.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Generative AI work began after late 2022; the annualized AI revenue figure was first published at the Analyst Day on 17 December 2025.",
+    "numbers": {
+     "revenue_cr": 29689,
+     "revenue_period": "Annualized run-rate, quarter ended 30 September 2026 (Q2 FY27)",
+     "share_of_sales_pct": 10,
+     "growth_pct": 19,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No numeric target; the stated aspiration is to become the world's leading (earlier 'largest') AI-led technology services company.",
+     "market": null
+    },
+    "numbers_note": "US$3.1 billion converted at about ₹95.8 per US$, the rate implied by T1 (₹73,188 crore = US$7,642 million). Share is 'crossed 10%' as stated. Growth of about 19% is quarter on quarter (US$2.6 billion to US$3.1 billion), a figure an analyst put on the call and the run-rates confirm; earlier quarters were stated as 13.6% and 17.3%.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "It is already just over 10% of revenue (US$3.1 billion annualized against quarterly revenue of US$7,642 million) and has roughly doubled from US$1.5 billion in about nine months. Management gives no target and warns the work is short-cycle and lumpy, so the band assumes continued but slower growth; it would exceed 25% only if the recent pace held for three years.",
+    "earnings_effect": "The CFO says AI revenue comes at a much higher margin than the company average and with better pricing. But total operating margin is 24%, below FY26's 25%, because of investments in partnerships, niche talent, a larger bench and subcontractors. AI productivity gains of about 10% to 15% are also being passed back to clients on existing work.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Annualized AI revenue reached $3.1 billion and crossed 10% of our overall revenue."
+     },
+     {
+      "doc": "T1",
+      "quote": "the $3.1 billion AI revenues which we have are coming in at a much higher margin than our company average."
+     },
+     {
+      "doc": "T2",
+      "quote": "Many of these projects tend to be one quarter, two quarter projects, where we complete and we have to win new projects again to deliver and accrue the revenue."
+     }
+    ],
+    "watch": "The revenue is non-recurring and partly replaces traditional work (an analyst noted non-AI revenue declined in the quarter), and management would not say AI-led deflation is over, so it has not yet lifted total growth."
+   },
+   {
+    "name": "HyperVault AI data centres",
+    "kind": "business_line",
+    "what": "TCS is building gigawatt-scale AI data centre capacity in India through HyperVault AI Data Center Limited, a break from its asset-light services model. TPG agreed to invest US$1 billion and has held 49% of HyperVault since 9 March 2026. OpenAI has committed to 100 MW with an option to scale to 1 GW, and a large campus in Telangana was announced in September 2026. Target customers are hyperscalers and AI companies, and the venture is also meant to deepen TCS's services relationships with them.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced October 2025; TPG agreement 20 November 2025; TPG subscription completed 9 March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Build 1GW+ AI data center capacity, funded by a mix of equity and debt; revenue about 18 to 24 months after a contract comes in.",
+     "market": "India data centre market of 1.7 GW in 2025, expected at 10-12 GW by 2030, with very limited AI-ready capacity (P1)."
+    },
+    "numbers_note": "No revenue or total capex figure is given. TPG's investment is US$1 billion; the CFO said TCS's own investment would be not more than US$1 billion over seven years. The OpenAI commitment is stated in megawatts, not in money.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (100 MW committed, 1 GW planned) but no price, contract value or revenue per megawatt, so there is nothing to size revenue against sales of ₹283,248 crore. Revenue starts only 18 to 24 months after a contract, so little is likely within three years.",
+    "earnings_effect": "Investment phase with no revenue yet. Management says the structure with TPG and debt keeps the effect on TCS's balance sheet and return ratios marginal; margins for the business are not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We have partnered with Open AI to build 100 MW capacity, with an option to scale to 1 GW."
+     },
+     {
+      "doc": "T1",
+      "quote": "it will take about 18 to 24 months before the revenues start kicking in"
+     },
+     {
+      "doc": "F051",
+      "quote": "TPG Terabyte has, on March 9, 2026 subscribed to and has been allotted shares of HyperVault and as of the date hereof, holds 49% of the total paid-up share capital of HyperVault on a fully diluted basis."
+     }
+    ],
+    "watch": "This is a capital-heavy business TCS has never run, and no contract value, pricing or revenue date has been disclosed."
+   },
+   {
+    "name": "Porsche partnership and acquisition of MHP",
+    "kind": "acquisition",
+    "what": "In August 2026 a TCS subsidiary agreed to buy 100% of MHP, Porsche AG's automotive and industrial consulting arm, for an enterprise value of €320 million. Alongside it, Porsche signed a five-year, €1.25 billion deal with MHP and TCS, effective from closing. It gives TCS automotive consulting depth in Germany and a base for an AI centre of excellence for mobility. Closing awaits regulatory approvals.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Share purchase agreement and Porsche deal signed 24 August 2026; not yet closed as of the October 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Figures are in euros (€320 million enterprise value; €1.25 billion contract over five years). The documents give no euro exchange rate, so no ₹ crore conversion is made. MHP's own revenue is not stated in the documents provided.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The Porsche contract is €1.25 billion over five years, about €250 million a year, against TCS's annual sales of roughly US$30 billion (₹283,248 crore), which is around 1%. MHP's revenue from other clients is not stated and would add to this.",
+    "earnings_effect": "Dilutive at first: the CFO expects acquisition-related dilution, particularly from MHP, of about 50 basis points on operating margin in the second half of FY27, depending on closing and integration timing.",
+    "evidence": [
+     {
+      "doc": "F102",
+      "quote": "has executed a five-year strategic deal with MHP and the Company amounting to € 1.25 billion."
+     },
+     {
+      "doc": "F100",
+      "quote": "for an enterprise value of € 320 million."
+     },
+     {
+      "doc": "T1",
+      "quote": "The acquisition-related dilution, particularly in MHP, is likely to impact by about 50 basis points depending on the timing of closure and when the integration starts."
+     }
+    ],
+    "watch": "The deal still needs regulatory approval, and auto is a vertical management itself described as soft in 2026."
+   },
+   {
+    "name": "Salesforce consulting practice (Coastal Cloud and ListEngage acquisitions)",
+    "kind": "acquisition",
+    "what": "TCS bought two US Salesforce consulting firms, ListEngage and Coastal Cloud (completed 14 January 2026), adding over 500 specialists, advisory capability and US mid-market clients. Management says the combined practice is driving significant growth and analysts now rank TCS the number one Salesforce services partner. It is TCS's first deliberate use of acquisitions to build a practice, under its 'Build, Partner, Acquire' approach.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Coastal Cloud agreement 10 December 2025, completed 14 January 2026; ListEngage acquired shortly before.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Leverage M&A to become a top 5 global Salesforce advisory firm (P1).",
+     "market": "Salesforce services market of US$20 billion in 2025, rising to US$30 billion by 2030 (P1)."
+    },
+    "numbers_note": "The documents provided give no purchase price or revenue for the acquired firms or the practice.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is stated for the Salesforce practice or the acquired firms. The only sizing given is the total market (US$20 billion in 2025), which does not show TCS's share.",
+    "earnings_effect": "Integration costs of about 10 basis points of margin were called out in Q4 FY26; the practice's own margin is not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Recently, leading analysts have recognized this progress, ranking TCS as the #1 Salesforce Services partner."
+     },
+     {
+      "doc": "T4",
+      "quote": "Together with ListEngage, we are now among the top 5 global Salesforce consultants, gaining over 500 experts"
+     },
+     {
+      "doc": "F029",
+      "quote": "Completion of acquisition of Coastal Cloud Holdings, LLC."
+     }
+    ],
+    "watch": "With about 500 people against a workforce of nearly 600,000, the practice is small and its revenue contribution is undisclosed."
+   },
+   {
+    "name": "AI-native Global Capability Centre (GCC) business, starting with Best Buy",
+    "kind": "business_line",
+    "what": "In June 2026 TCS set up a dedicated business unit to help enterprises build, operate, transform or divest their captive centres in India. Its first visible transaction is taking over Best Buy's India centre (BBY Services India LLP, about 450 employees), completed on 15 October 2026, to be turned into an AI capability centre. This targets work clients had kept in-house.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Business unit launched June 2026; Best Buy agreement 1 October 2026, completed 15 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No contract value or purchase price is stated; the Best Buy deal is excluded from the US$9.6 billion Q2 bookings figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only figure is about 450 employees transferred from Best Buy; no contract value, revenue or pipeline is stated.",
+    "earnings_effect": "Not stated for this business; an analyst asked whether such deals dilute margin and management answered only that they are about AI transformation, not productivity.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Best Buy GCC engagement highlights our ability to help clients build and transform AI-native global capability centers."
+     },
+     {
+      "doc": "F120",
+      "quote": "we wish to inform you that the Company has completed the acquisition today i.e. October 15, 2026."
+     }
+    ],
+    "watch": "There is one small transaction so far and no disclosed economics."
+   },
+   {
+    "name": "TCS SovereignSecure Cloud for Europe",
+    "kind": "product",
+    "what": "In May 2026 TCS launched a sovereign cloud offering in Europe for governments and regulated enterprises that want data residency and operational control. It sits in the infrastructure layer of the company's 'Infrastructure to Intelligence' strategy, and the CFO names sovereign cloud among the new growth areas being funded.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in Europe on 26 May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, customers, capacity or target for the sovereign cloud offering.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F069",
+      "quote": "Press Release - TCS launches SovereignSecure Cloud in Europe"
+     }
+    ],
+    "watch": "No customer or revenue has been disclosed for it."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-24",
+    "what": "Five-year strategic deal of €1.25 billion to industrialise AI across Porsche's engineering, manufacturing, operations and customer experience, effective when the MHP acquisition closes. Value is in euros and not converted because the documents give no euro rate; it is excluded from the Q2 bookings figure.",
+    "customer": "Porsche AG",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F102",
+    "quote": "has executed a five-year strategic deal with MHP and the Company amounting to € 1.25 billion."
+   },
+   {
+    "date": "2026-07-09",
+    "what": "Net-new US$800 million AI-led business transformation mega deal (announced 27 May 2026) covering infrastructure, applications, S/4HANA and business processes. Converted at about ₹94.8 per US$, the rate implied by T2.",
+    "customer": "SKF",
+    "value_cr": 7584,
+    "new_segment": false,
+    "doc": "F084",
+    "quote": "US$ 800 million mega deal with SKF"
+   },
+   {
+    "date": "2026-04-09",
+    "what": "Three mega deals in the March 2026 quarter (individual values not stated), part of US$12 billion of bookings that quarter; two were renewals or expansions with long-standing clients.",
+    "customer": "Marks and Spencer; a leading UK telecom operator; a leading American healthcare and pharmacy retailer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Our order book performance was also very strong in Q4, with $12 billion in TCV including three mega deal wins from Marks and Spencer, a leading telecom operator in the UK, and a leading American healthcare & pharmacy retailer."
+   },
+   {
+    "date": "2026-10-01",
+    "what": "Transition of Best Buy's India global capability centre to TCS, to be turned into an AI capability centre; value not stated.",
+    "customer": "Best Buy",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F113",
+    "quote": "Global Capability Center in India to transition to TCS"
+   },
+   {
+    "date": "2025-11-18",
+    "what": "Five-year deal to transform healthcare supply chain delivery using AI and cloud; value not stated.",
+    "customer": "NHS Supply Chain",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "NHS Supply Chain Selects TCS to Transform Healthcare Delivery using AI & Cloud in a 5 Year Deal"
+   },
+   {
+    "date": "2025-11-27",
+    "what": "Five-year deal to transform SAP's own IT landscape; value not stated.",
+    "customer": "SAP",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F011",
+    "quote": "SAP Selects TCS in 5-Year Deal to Transform its IT Landscape"
+   },
+   {
+    "date": "2026-07-13",
+    "what": "Multi-million, multi-year deal to transform ABB's global network operations with AI; value not stated.",
+    "customer": "ABB",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F087",
+    "quote": "TCS and ABB sign multi-million, multi-year deal to transform global network operations with AI"
+   },
+   {
+    "date": "2026-06-08",
+    "what": "Multimillion-euro AI-powered services transformation deal; value not stated.",
+    "customer": "Canada Life",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F076",
+    "quote": "TCS wins multimillion-euro AI powered services transformation deal with Canada Life"
+   },
+   {
+    "date": "2026-09-08",
+    "what": "₹122 crore bid won to build an AI-enabled digital governance platform; small against the company's sales but one of the few wins with a stated value.",
+    "customer": "Odisha Government",
+    "value_cr": 122,
+    "new_segment": false,
+    "doc": "F106",
+    "quote": "TCS wins Rs 122 crore bid to build AI-enabled digital governance platform for Odisha Government"
+   }
+  ],
+  "order_book": {
+   "value_cr": 91940,
+   "as_of": "Total contract value signed in the quarter ended 30 September 2026 (US$9.6 billion at about ₹95.8 per US$). This is one quarter's bookings, not a cumulative backlog; the company states no backlog figure.",
+   "doc": "T1",
+   "quote": "Third, our order book remained healthy. TCV for the quarter was US$9.6 billion. This excludes the Porsche and Best Buy deals."
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-20",
+    "kind": "joint_venture",
+    "with": "TPG (TPG Terabyte Bidco Pte. Ltd.)",
+    "what": "TPG agreed to invest US$1 billion in HyperVault AI Data Center Limited and has held 49% since 9 March 2026. The ₹ value uses ₹85 per US$ because the filing gives no rate.",
+    "opens": "Outside equity funding for the gigawatt-scale AI data centre business, limiting the call on TCS's own balance sheet.",
+    "value_cr": 8500,
+    "doc": "F007",
+    "quote": "TCS Secures $1Bn Investment from TPG to Accelerate AI Data Center Business HyperVault"
+   },
+   {
+    "date": "2026-02-19",
+    "kind": "partnership",
+    "with": "OpenAI",
+    "what": "Tata Group and OpenAI partnership covering ChatGPT Enterprise for Tata employees, industry-specific agents, joint go-to-market and AI infrastructure, including 100 MW of HyperVault capacity with an option to scale to 1 GW.",
+    "opens": "An anchor customer for the data centre business and a frontier-model partner for AI services.",
+    "value_cr": null,
+    "doc": "F040",
+    "quote": "TATA Group and OpenAI forge foundational partnership to advance AI transformation in India and globally"
+   },
+   {
+    "date": "2026-06-11",
+    "kind": "partnership",
+    "with": "Anthropic",
+    "what": "Global premier partnership giving early access to Claude models, 50,000 licences, a joint go-to-market campaign and co-created industry solutions.",
+    "opens": "Early access to frontier models and joint selling for enterprise AI work.",
+    "value_cr": null,
+    "doc": "F078",
+    "quote": "TCS and Anthropic launch Global Premier Partnership to drive Enterprise AI scaling"
+   },
+   {
+    "date": "2026-05-28",
+    "kind": "partnership",
+    "with": "Mistral AI",
+    "what": "TCS became the first global systems integrator for Mistral, to build sovereign and custom AI models for enterprises with a dedicated centre of excellence.",
+    "opens": "Sovereign and custom-model AI work, especially for European and regulated clients.",
+    "value_cr": null,
+    "doc": "F071",
+    "quote": "TCS Partners with Mistral; becomes the first Global Systems Integrator (GSI) to bring Mistral Forge to enterprises worldwide"
+   },
+   {
+    "date": "2026-01-14",
+    "kind": "technology_tie_up",
+    "with": "AMD",
+    "what": "Strategic collaboration on AI adoption, followed in February 2026 by a plan to bring AMD's Helios rack-scale AI architecture to India.",
+    "opens": "High-density AI compute design for the HyperVault data centres.",
+    "value_cr": null,
+    "doc": "F026",
+    "quote": "TCS and AMD Announce Strategic Collaboration to Drive AI Adoption at Scale"
+   },
+   {
+    "date": "2026-08-24",
+    "kind": "acquisition",
+    "with": "MHP Management- und IT-Beratung GmbH (subsidiary of Porsche AG)",
+    "what": "Agreement to acquire 100% of MHP for an enterprise value of €320 million, subject to regulatory approvals. Not converted to ₹ because no euro rate is given.",
+    "opens": "Automotive and industrial consulting capability in Germany and the €1.25 billion Porsche contract.",
+    "value_cr": null,
+    "doc": "F100",
+    "quote": "for an enterprise value of € 320 million."
+   },
+   {
+    "date": "2026-01-14",
+    "kind": "acquisition",
+    "with": "Coastal Cloud Holdings, LLC",
+    "what": "Acquisition of 100% of a US Salesforce consulting firm, completed 14 January 2026; price not stated in the documents provided.",
+    "opens": "Salesforce advisory capability and US mid-market clients.",
+    "value_cr": null,
+    "doc": "F029",
+    "quote": "Completion of acquisition of Coastal Cloud Holdings, LLC."
+   },
+   {
+    "date": "2026-10-01",
+    "kind": "acquisition",
+    "with": "BBY Services India LLP (Best Buy's India capability centre)",
+    "what": "Acquisition of 100% partnership interest, completed 15 October 2026; price not stated.",
+    "opens": "The first transaction for the new GCC business unit.",
+    "value_cr": null,
+    "doc": "F112",
+    "quote": "The entity has an employee base of ~450 employees engaged in Engineering, Data & Analytics and AI capabilities."
+   },
+   {
+    "date": "2026-02-23",
+    "kind": "partnership",
+    "with": "ServiceNow",
+    "what": "Strategic partnership to speed large-scale enterprise AI adoption; management later reported a multi-million-dollar deal with ServiceNow in Q1 FY27.",
+    "opens": "A two-way relationship in which ServiceNow is both a partner and a client.",
+    "value_cr": null,
+    "doc": "F042",
+    "quote": "TCS and ServiceNow partner to accelerate large-scale AI adoption for enterprises"
+   },
+   {
+    "date": "2026-03-17",
+    "kind": "technology_tie_up",
+    "with": "NVIDIA",
+    "what": "Launch of a Rapid Outcome AI platform powered by NVIDIA, followed by NVIDIA-powered industrial and autonomous-engineering labs in Bengaluru.",
+    "opens": "Physical and industrial AI solutions for manufacturing clients.",
+    "value_cr": null,
+    "doc": "F052",
+    "quote": "TCS launches Rapid Outcome AI platform powered by NVIDIA"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Enterprises are moving from AI experiments to scaled, governed deployments, creating demand for AI-led transformation, modernisation and agent-governance work.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "We believe clients are moving toward a new phase of enterprise AI adoption."
+   },
+   {
+    "condition": "AI-driven productivity gains are passed back to clients on existing and renewed work, deflating traditional services revenue.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "there is an overall productivity we are able to achieve, about 10% to 15%, when we leverage AI for client engagements."
+   },
+   {
+    "condition": "Client spending remains selective; discretionary projects without near-term payback are held back.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The demand environment has not materially changed since last quarter, and discretionary programs without near-term value remain under scrutiny."
+   },
+   {
+    "condition": "Clients are consolidating vendors, which lets large providers take market share in traditional services.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "there are tailwinds on the back of vendor consolidation in those traditional areas as well."
+   },
+   {
+    "condition": "Tighter US work-visa and labour-certification rules (a visa fee hike and suspension of the PERM programme); the company says the PERM suspension will not affect it, though subcontractor costs have risen partly on visa fees.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F117",
+    "quote": "Our PERM applications were in single digits in the last two years and hence we do not expect the suspension of the program to impact our workforce strategy and customer engagements."
+   }
+  ],
+  "summary": "The most important new thing at TCS is its separately reported AI services revenue, which has doubled from US$1.5 billion annualized in December 2025 to US$3.1 billion (about ₹29,700 crore) in the September 2026 quarter and now exceeds 10% of sales. Management says it earns a much higher margin than the company average, but total revenue grew only 2.8% in constant currency and the operating margin stated on the call slipped to 24% from 25% in FY26, because AI work is partly replacing traditional work and the company is spending heavily on partnerships, talent and subcontractors. The one truly new business is HyperVault, a gigawatt-scale AI data centre venture with TPG as 49% partner and OpenAI committed to 100 MW, but it has no revenue yet and none is expected until 18 to 24 months after a contract. TCS has also started buying capability: Salesforce firms Coastal Cloud and ListEngage, Best Buy's India centre, and (pending approval) Porsche's MHP for €320 million with a €1.25 billion five-year Porsche contract, which is about 1% of annual sales and is expected to cost about 50 basis points of margin at first. Other additions (the GCC unit, sovereign cloud in Europe, frontier-model partnerships with Anthropic, OpenAI and Mistral) have no disclosed revenue. For a company with ₹283,248 crore of sales, only the AI revenue is large enough to move the total, and it could reach somewhere between 10% and 25% of sales in three years if growth continues. Still unproven are whether AI revenue adds to total growth or merely offsets the decline in traditional services, whether margins recover toward the 26%-28% aspiration, and whether the data centre business earns an adequate return.",
+  "nothing_new_because": null
+ }
+}

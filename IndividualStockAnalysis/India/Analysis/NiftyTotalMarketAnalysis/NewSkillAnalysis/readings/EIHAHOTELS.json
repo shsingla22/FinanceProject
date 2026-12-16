@@ -1,0 +1,404 @@
+{
+ "symbol": "EIHAHOTELS",
+ "stamp": "c4172b9b3ccbd3d2bfd2c70ee95dd522",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:37:38",
+ "usage": {
+  "input": 15694,
+  "output": 6894,
+  "seconds": 63
+ },
+ "cost_usd": 0.401312,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 391.23,
+   "sales_prev_ttm_cr": 399.99,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 68.59,
+   "sales_growth_latest_quarter": 0.17589576547231278,
+   "opm_pct": 7.39,
+   "industry": "Hotels & Resorts",
+   "broad_industry": "Leisure Services",
+   "market_value_rank": 1218
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-21",
+    "title": "Investor presentation",
+    "doc_id": "106868148",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-17",
+    "title": "Investor presentation",
+    "doc_id": "106747119",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — EIH Associated Hotels Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435006",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — EIH Associated Hotels Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526198",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106526213",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106554756",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106572582",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106599989",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106628314",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — EIH Associated Hotels Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106636492",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106656354",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Appointment — Appointment of Mr. Atul Hiralal Shah as Independent Director of the company w.e.f. Jun 20, 2026.",
+    "doc_id": "106663267",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 15, 2026.",
+    "doc_id": "106663275",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — Letter Dispatched To The Members Of The Company- Weblink Of The Annual Report FY 2025-26",
+    "doc_id": "106694267",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — EIH Associated Hotels Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106723600",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Closure of operations — the update on Closure of operations of Trident Jaipur",
+    "doc_id": "106723603",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106723606",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106723662",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Outcome of Board Meeting — EIH Associated Hotels Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106855322",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106855326",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "General Updates — Acquisition",
+    "doc_id": "106855572",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "EIH Associated Hotels owns seven hotels in India with 784 keys, run under the Oberoi and Trident brands. They are The Oberoi Rajvilas, Jaipur (71 keys), The Oberoi Cecil, Shimla (75), and Tridents at Agra (135), Jaipur (132, closed for renovation since 1 July 2025), Udaipur (142), Bhubaneshwar (62) and Chennai (167). Room revenue comes from corporate, direct, leisure and MICE (meetings and events) guests; the documents give no percentage split. In the September 2026 quarter revenue from operations was ₹68.6 crore (₹58.3 crore a year earlier), EBITDA ₹9.7 crore and profit after tax ₹3.8 crore, with occupancy at 71% and average room rate at ₹10,592.",
+  "new": [
+   {
+    "name": "Trident Visakhapatnam (new hotel)",
+    "kind": "geography",
+    "what": "A new 124-key Trident hotel in Visakhapatnam is listed in the company's project table; the August 2026 presentation showed it at 125 keys. It would be the company's first hotel in that city and its only wholly new property in the pipeline. The documents give no opening date, cost or progress report.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Listed in the project pipeline in the August 2026 presentation and again in November 2026; no start date is stated.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Key count changed from 125 (August 2026 presentation) to 124 (November 2026 presentation). No capex, opening date or revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "124 keys against 784 existing keys is about 16% more rooms, so a fully open hotel could be a sizeable addition. The documents give no opening date, room rate or revenue expectation, so its share of sales three years out cannot be placed in a band.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Trident Vishakhapatnam (New Hotel)"
+     },
+     {
+      "doc": "P1",
+      "quote": "Projects are subject to various risks and uncertainties beyond the Company’s control, including but not limited to market conditions, regulatory changes, and development challenges."
+     }
+    ],
+    "watch": "There is no stated opening date or budget, and the company's two other dated projects (the Udaipur tents and the Agra banquet) have each had their opening dates reset."
+   },
+   {
+    "name": "Trident Jaipur renovation and reopening",
+    "kind": "capacity",
+    "what": "Trident Jaipur (132 keys) has been closed for renovation since 1 July 2025 and is listed to return with 127 keys. This is an existing hotel, not a new business, but its closure removes about a sixth of the company's rooms from current sales. Reopening would restore that capacity as a refurbished product; no reopening date is given.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Closed for renovation effective 1st July 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The hotel's past revenue, the renovation cost and the reopening date are not stated. A filing of 4 August 2026 is titled as an update on the closure, but its text is not in the documents provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "127 keys is about 16% of the 784-key portfolio, so the hotel could be a meaningful share of sales once reopened. The documents state neither what it earned before closing nor when it reopens, so no band can be supported.",
+    "earnings_effect": "The documents do not quantify it. Sales of the last four quarters (₹391 crore) are slightly below the four quarters before (₹400 crore) while the hotel has been shut.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "* Trident Jaipur is closed for renovation effective 1st July 2025"
+     },
+     {
+      "doc": "P1",
+      "quote": "Trident Jaipur (Renovation)"
+     }
+    ],
+    "watch": "No reopening date is given, and the benefit depends on the renovated hotel earning higher rates than before, which the documents do not address."
+   },
+   {
+    "name": "10 luxury tents at Trident Udaipur",
+    "kind": "capacity",
+    "what": "In March 2026 the board approved building 10 luxury tents at Trident Udaipur, a 142-room hotel the company says runs at 100% capacity utilisation. The cost is ₹15 crore, funded from internal accruals. In November 2026 the opening was pushed back a year, from 1 October 2026 to 1 October 2027.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval on 11 March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 15,
+     "target": "Opening now 1st October 2027 (earlier 1st October 2026)",
+     "market": null
+    },
+    "numbers_note": "The ₹15 crore is the stated investment; no revenue expectation is given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "10 tents against 784 keys is about 1.3% more accommodation. Even at rates above the portfolio average this stays a small part of roughly ₹391 crore of annual sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "meeting held today, has approved the construction of 10 luxury tents at Hotel Trident, Udaipur."
+     },
+     {
+      "doc": "F018",
+      "quote": "were scheduled to open on 1st October 2026, will now open on 1st October 2027."
+     }
+    ],
+    "watch": "The opening has already slipped by a full year with no reason given."
+   },
+   {
+    "name": "New banquet facility at Trident Agra",
+    "kind": "capacity",
+    "what": "The company is adding a banquet facility at Trident Agra, which would let that hotel host events and MICE business. In February 2026 the board set the expected opening to April 2027. No cost or revenue figure is given.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Expected opening date set by the board on 9 February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expected opening April 2027",
+     "market": null
+    },
+    "numbers_note": "No investment or revenue figure is stated. The April 2027 date sits on the line after the quoted sentence in the filing.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no size, cost or revenue expectation for the banquet facility. It is a single facility at one of seven hotels.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F003",
+      "quote": "The Board also approved the expected date of Opening of Banquet Facility at Trident Agra to"
+     },
+     {
+      "doc": "P1",
+      "quote": "Banquet at Trident Agra (New)"
+     }
+    ],
+    "watch": "The filing's wording points to a reset opening date, and nothing is said about how much event business it can win."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-11",
+    "kind": "acquisition",
+    "with": "Avaada Indsolar Private Limited",
+    "what": "The board approved an investment of up to 26% of the paid-up capital of a renewable power developer. Electricity rules require a captive power user to hold at least 26% of the special purpose vehicle. It is not a related-party transaction.",
+    "opens": "Captive renewable power for the company's hotels. It is a power-sourcing arrangement, not a new source of sales.",
+    "value_cr": null,
+    "doc": "F019",
+    "quote": "has approved an investment representing upto 26% of paid up capital of M/s Avaada Indsolar"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Industry revenue per available room rose 13-15% year on year in the September 2026 quarter (11-13% in the June quarter), on higher occupancy and room rates up 8-10%.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "RevPAR growth of 13-15% YoY"
+   },
+   {
+    "condition": "Domestic leisure demand held up and corporate and MICE travel picked up, offsetting the monsoon season and geopolitical uncertainty.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Resilient domestic leisure demand and a pickup in corporate"
+   },
+   {
+    "condition": "Domestic air traffic fell about 6% year on year in the September 2026 quarter, after growing about 1.4% in the June quarter, on higher jet fuel prices and airline capacity constraints.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Domestic air traffic observed contraction by ~6% YoY in Q2"
+   },
+   {
+    "condition": "Management expects foreign tourist arrivals to revive over the rest of FY27; this is an expectation, not yet a reported fact.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "expected revival in foreign tourists for the rest of"
+   },
+   {
+    "condition": "Limited new hotel supply supported the industry in the June 2026 quarter.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Domestic demand, limited supply additions, and MICE"
+   }
+  ],
+  "summary": "Little here is truly new: the company is adding and refurbishing hotel capacity in the business it already runs, and none of it earns revenue yet. No call transcript was among the documents, so this rests on two presentations and the year's filings. The largest item is a planned 124-key Trident in Visakhapatnam, about 16% more rooms than the current 784, but no opening date, cost or revenue expectation is given. Trident Jaipur has been shut for renovation since July 2025 and should return with 127 keys, again with no date. The two smaller projects are dated but delayed: the 10 luxury tents at Udaipur (₹15 crore) moved from October 2026 to October 2027, and the Agra banquet is now expected in April 2027. The earnings effect of all four is not stated, and the 26% stake in a solar power company is for captive power, not sales. Meanwhile the existing hotels are benefiting from firm rates: September-quarter revenue per available room was ₹7,467 against ₹6,402 a year earlier (excluding Jaipur), and revenue from operations rose to ₹68.6 crore from ₹58.3 crore.",
+  "nothing_new_because": null
+ }
+}

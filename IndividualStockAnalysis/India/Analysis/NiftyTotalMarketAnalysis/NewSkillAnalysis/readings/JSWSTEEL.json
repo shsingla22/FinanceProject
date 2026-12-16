@@ -1,0 +1,1154 @@
+{
+ "symbol": "JSWSTEEL",
+ "stamp": "5587066cb827d9f6d7e0ab16b4b4c0ff",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:28:44",
+ "usage": {
+  "input": 63489,
+  "output": 20976,
+  "seconds": 185
+ },
+ "cost_usd": 1.346952,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 199021.0,
+   "sales_prev_ttm_cr": 174496.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 54486.0,
+   "sales_growth_latest_quarter": 0.2067239546420978,
+   "opm_pct": 19.0,
+   "industry": "Iron & Steel",
+   "broad_industry": "Ferrous Metals",
+   "market_value_rank": 28
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106834683",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106708739",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106630964",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-11",
+    "title": "Investor presentation",
+    "doc_id": "106854745",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-23",
+    "title": "Investor presentation",
+    "doc_id": "106826359",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a press release dated November 10, 2025, titled \"JSW Steel reports Consolidated Crude Steel Production of 24.95 Lakh Tonnes for October 25\".",
+    "doc_id": "106434170",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106447711",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "General Updates — outcome of Board meeting held today i.e. 3rd December, 2025",
+    "doc_id": "106460026",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106460031",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Press Release — a press release dated December 03, 2025, titled \"JSW Steel announces a strategic transaction with JFE Steel Corporation, Japan\".",
+    "doc_id": "106460034",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Disclosure of material issue — Update on 50:50 Joint Venture between JSW Steel Limited and JFE Steel Corporation, Japan for Bhushan Power and Steel Limited Steel business",
+    "doc_id": "106460368",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "General Updates — Update on Acquisition of 100% equity interest in Saffron Resources Private Limited by the Company",
+    "doc_id": "106460402",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Press Release — a press release dated December 09, 2025, titled \"JSW Steel reports Consolidated Crude Steel Production of 24.39 Lakhs Tonnes for November 2025\".",
+    "doc_id": "106463760",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Press Release — a press release dated January 09, 2026, titled \"JSW Steel reports quarterly Consolidated Crude Steel Production of7.48 million Tonnes for Q3 FY26\".",
+    "doc_id": "106492341",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "General Updates — an Update on 50:50 Joint Venture between JSW Steel Limited and JFE Steel Corporation, Japan for the business undertaking of Bhushan Power and Steel Limited",
+    "doc_id": "106504012",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — JSW Steel Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106506221",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 23, 2026.",
+    "doc_id": "106506243",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"JSW Steel secures the Highest S&P CSA Score in the Global Steel Sector, demonstrating its commitment to sustainable value creation.\".",
+    "doc_id": "106510304",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — JSW Steel reports Consolidated Crude Steel Production of 24.75 Lakh Tonnes for January 26",
+    "doc_id": "106527447",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Press Release — a press release dated March 10, 2026, titled \"JSW Steel reports Consolidated Crude Steel Production of 23.66 Lakh Tonnes for February 26\".",
+    "doc_id": "106553444",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Press Release — a press release dated March 14, 2026, titled \"JSW Steel Announces the Minas de Revuboè (MDR) Coking Coal MiningProject in Mozambique\".",
+    "doc_id": "106557491",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — Update on Acquisition of 92.19% equity stake and shareholders loans of Minas de Revuboe Limitada",
+    "doc_id": "106568610",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — Update on 50:50 JV between JSW Steel Limited and JFE Steel Corporation, for the Steel Business of Bhushan Power and Steel Limited.",
+    "doc_id": "106571642",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — Update on 50:50 Joint venture between JSW Steel Limited and JFE SteelCorporation, Japan for the Steel Business of Bhushan Power and Steel Limited",
+    "doc_id": "106573468",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Press Release — a press release dated April 09, 2026, titled \"JSW Steel reports Combined Crude Steel Production of30.14 million Tonnes for FY26, 8% growth YoY\".",
+    "doc_id": "106585495",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "General Updates — Updates on Resolution Plan submitted by JSW Steel Coated Products Limited in the Corporate Insolvency Resolution Process ( CIRP ) of Colour Roof (India) Limited",
+    "doc_id": "106589635",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Joint Venture Agreement between JSW Steel Limited and POSCO Group through which Saffron Resources Private Limited, a wholly owned subsidiary of the Company would become a 50:50 Joint Venture between the Company and POSCO Group",
+    "doc_id": "106592604",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Sale or disposal — Sale or disposal - Joint Venture Agreement between JSW Steel Limited and POSCO Group through whichSaffron Resources Private Limited, a wholly owned subsidiary of the Company wouldbecome a 50:50 Joint Venture between the Company and POSCO Group",
+    "doc_id": "106592606",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Press Release — a press release dated April 17, 2026, titled \"JSW Steel Named 2026 'Sustainability Champion' by the World Steel Association\".",
+    "doc_id": "106592979",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "General Updates — Update on Joint Venture Agreement between JSW Steel Limited and POSCO Group",
+    "doc_id": "106594389",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — 5.95% fixed rate senior unsecured notes issued by Periama Holdings LLC, have matured in the normal course as per the terms of their issuance, and have been fully redeemed on April 20, 2026 by the Issuer.",
+    "doc_id": "106595080",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Press Release — a press release dated April 24, 2026, titled \"JSW & JFE Unveil JSW JFE Steel Ltd : A New Chapter in India s SteelStory\".",
+    "doc_id": "106599371",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — Declaration as a Preferred Bidder for Pissurlem Mineral Block No. XV in the State of Goa.",
+    "doc_id": "106615367",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release — a press release dated May 12, 2026, titled \"JSW Steel reports Consolidated Crude Steel Production of 21.18 Lakh Tonnes for April 26",
+    "doc_id": "106618259",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — JSW Steel Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106622458",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 14, 2026.-Change of Directorate",
+    "doc_id": "106622469",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106622471",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Long Term Fund Raising of the Company",
+    "doc_id": "106622473",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Updates — 'The Board has decided convene the 32nd AGM of the Members on July 24, 2026'.",
+    "doc_id": "106622482",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — \"JSW Steel, Bharatia and Carbon Iceland International Sign Strategic MoU during the 3rd India Nordic Summit to Implement Large-Scale Green Methanol Development in India \".",
+    "doc_id": "106638885",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — press release dated May 27, 2026, titled \"JSW Steel Commences Project Development of 13.2 MTPA Integrated Steel Plant at Paradeep, Odisha\".",
+    "doc_id": "106643316",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Updates of Resolution Plan of Colour Roof India Limited",
+    "doc_id": "106647233",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Intimation of notice sent to equity shareholders for transfer of Equity Sharesand Unpaid/Unclaimed Dividend to the Investor Education and ProtectionFund (IEPF)",
+    "doc_id": "106648268",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Press Release — a press release dated Jun 09, 2026, titled \"JSW Steel reports Consolidated Crude Steel Production of 22.93 Lakh Tonnes for May 26\".",
+    "doc_id": "106658186",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Updates — 'Communication to Shareholders Dividend for FY 2025-26 Intimation on Tax Deduction at Source'.",
+    "doc_id": "106658916",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Update on 50:50 Joint Venture between JSW Steel and JFE Steel Corporation for the Steel Business of Bhushan Power and Steel Limited.",
+    "doc_id": "106681084",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Appointment — Appointment of Mr. Dev Bajpai (DIN: 00050516) , as an Additional Director in the category of Non-Executive Independent Director on the Board of the Company with effect from July 2, 2026. .",
+    "doc_id": "106683819",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — BRSR REPORT FOR THE FY 2025-26",
+    "doc_id": "106685011",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — Communication sent to Shareholders for providing theweb link to the Company s website from where the Integrated Annual Report for FY 2025-26 can be accessed.",
+    "doc_id": "106685017",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Amalgamation/Merger — Receipt of final order issued by Hon ble National Company Law Tribunal in respect of Scheme of Amalgamation of ARCL and MCL and JRDL with JSW Steel Limited.",
+    "doc_id": "106685359",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Press Release — a press release dated July 03, 2026, titled \"JSW Steel Begins Work on Rayalaseema Steel Project in Andhra Pradesh\".",
+    "doc_id": "106685774",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Press Release — a press release dated July 09, 2026, titled \"JSW Steel reports Consolidated Crude Steel Production of 6.59 million Tonnes for Q1 FY27\".",
+    "doc_id": "106691469",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Outcome of Board Meeting — JSW Steel Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106701404",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 17, 2026.",
+    "doc_id": "106701405",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Disclosure of material issue — The Board has approved participation in the Company in the proposed initial public offering of JSW One Platforms Limited as a Promoter Selling Shareholder by offering for sale.",
+    "doc_id": "106701411",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Cessation — Cessation of Mr. Seturaman Mahalingam, Independent Director of the company w.e.f. July 21, 2026.",
+    "doc_id": "106705421",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — \"JSW Steel Achieves Global Investment Grade Status with Moody s Baa3 Rating\".",
+    "doc_id": "106719388",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — Effectiveness of the Scheme of Amalgamation of Amba River Coke Limited and Monnet Cement Limited and JSW Retail and Distribution Limited with JSW Steel Limited and their respective shareholders.",
+    "doc_id": "106720696",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106732750",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106732781",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"JSW Steel reports Consolidated Crude Steel Production of 24.02 Lakh Tonnesfor July 26\".",
+    "doc_id": "106734767",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Press Release — a press release dated September 05, 2026, titled \"JSW Steel reports Consolidated Crude Steel Production of 24.65 Lakh Tonnes for August 26\".",
+    "doc_id": "106770852",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — Intimation under Regulation 30 of the Securities Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )",
+    "doc_id": "106792547",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — Early redemption of US$500,000,000, 3.95% Notes due 2027",
+    "doc_id": "106810403",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Press Release — a press release dated October 08, 2026, titled \"JSW Steel reports Consolidated Crude Steel Production of 7.27 million Tonnes for Q2 FY27\".",
+    "doc_id": "106811222",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Amalgamation/Merger — Order ofHon ble National Company Law Tribunal sanctioning the Scheme of Amalgamation of Piombino Steel Limited with JSW Steel Limited and theirrespective shareholders under Sections 230 to 232 and other applicable provisions of the Companies Act, 2013",
+    "doc_id": "106820950",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-18",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Intimation under Regulation 30 of SEBI Listing Regulations",
+    "doc_id": "106821408",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — JSW Steel Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106826279",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 23, 2026.",
+    "doc_id": "106826287",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Amalgamation/Merger — the Effectiveness of the Scheme of Amalgamation of Piombino Steel Limited with JSW Steel Limited and their respective shareholders",
+    "doc_id": "106838739",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Disclosure of material issue — Disclosure regarding incorporation of a step down wholly-owned subsidiary.",
+    "doc_id": "106850106",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Press Release — a press release dated November 11, 2026, titled \"JSW Steel reports Consolidated Crude Steel Production of 25.73 Lakh Tonnes for October 2026\"",
+    "doc_id": "106854568",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — Incorporation of step-down wholly owned subsidiary i.e. Acre Point Developers Private Limited.",
+    "doc_id": "106858426",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Change in Corporate Office of KFin Technologies Limited, RTA",
+    "doc_id": "106875661",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Press Release — a press release dated December 08, 2026, titled \"JSW Steel crude steel production at 24.40 lakh tonnes in November 2026, up 16% YoY\".",
+    "doc_id": "106881312",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "JSW Steel makes and sells flat and long steel products, mainly in India, with smaller operations in the USA (Ohio steelmaking, a plate and pipe mill) and Italy (Piombino rolled products and rails). In Q2 FY27 consolidated revenue was ₹54,486 crore, of which India operations were ₹50,188 crore (about 92%); 87% of India volumes were sold domestically and 13% exported. Value-added and special products were 56% of India sales volume (4.11mt of 7.27mt), sold to construction and infrastructure, industrial, auto and retail customers. FY27 guidance is 29.75mt of production and 28.6mt of sales, excluding the JSW JFE Steel joint venture.",
+  "new": [
+   {
+    "name": "JSW JFE Steel joint venture (Bhushan Power and Steel business moved into a 50:50 JV with JFE Steel, Japan)",
+    "kind": "partnership",
+    "what": "JSW Steel transferred the steel business of its subsidiary Bhushan Power and Steel (4.5 MTPA, Odisha) by slump sale into a 50:50 joint venture with JFE Steel for cash of ₹24,483 crore, and JFE invested ₹15,750 crore in two tranches (completed 30 June 2026). The business has been de-consolidated since 27 March 2026, so its sales no longer appear in JSW Steel's revenue and only a share of its profit is reported. It matters mainly through the balance sheet: net debt fell to ₹44,482 crore from ₹79,153 crore a year earlier, and Moody's moved the company to investment grade. An expansion of the JV has also been announced.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Board approval and JV agreement on 3 December 2025; slump sale completed 27 March 2026; JFE's second tranche paid 30 June 2026",
+    "numbers": {
+     "revenue_cr": 12839,
+     "revenue_period": "H1 FY27 (the JV's own revenue, not consolidated into JSW Steel's sales)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 24483,
+     "capex_cr": null,
+     "target": "Key New Projects Announced: JJSL Joint Venture: 5mtpa expansion (the growth chart elsewhere says 5.5mt expansion at JSW JFE Steel)",
+     "market": null
+    },
+    "numbers_note": "The ₹12,839 crore is the JV's revenue for H1 FY27 (Q2 FY27: ₹6,818 crore, adjusted EBITDA ₹1,137 crore, loss after tax ₹28 crore). The order value shown is the slump-sale cash consideration; JFE's investment was ₹15,750 crore at an equity value of ₹31,500 crore. The presentation gives the JV expansion as 5mtpa on one slide and 5.5mt on another.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The JV is equity-accounted, so it adds nothing to consolidated sales; its H1 FY27 revenue of ₹12,839 crore sits outside the ₹199,021 crore of reported sales. Its effect is through share of JV profit and lower interest cost.",
+    "earnings_effect": "The JV made a loss after tax of ₹28 crore in Q2 FY27 after a profit of ₹176 crore in Q1. Share of profit of all joint ventures was ₹292 crore in Q2 FY27. Consolidated interest cost fell 29% YoY, which the company attributes mainly to lower debt and lower interest rates, and net debt to EBITDA fell to 1.28x from 2.97x.",
+    "evidence": [
+     {
+      "doc": "F005",
+      "quote": "of INR 24,483 crore. JFE will invest a total amount of INR 15,750 crore in two tranches, for a 50%"
+     },
+     {
+      "doc": "P2",
+      "quote": "Deleveraging of ~₹37,000 crore completed with Net Debt reducing to ₹44,482 crore as on September 30, 2026"
+     },
+     {
+      "doc": "F041",
+      "quote": "In this connection, we would like to update you that JFE has, on June 30, 2026, acquired a"
+     }
+    ],
+    "watch": "The JV swung to a small loss in Q2 FY27, and the documents give no cost, timing or funding for its announced expansion."
+   },
+   {
+    "name": "Dolvi Phase-III expansion from 10 to 15 mtpa",
+    "kind": "capacity",
+    "what": "The company is adding 5 mtpa of steelmaking capacity at its Dolvi plant, with civil work and equipment erection under way and commissioning due by September 2027. Additional facilities and a caster and plate processing facility of ₹2,000 crore each were approved in FY27. It is the largest block of new volume that arrives within the next three years.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Under construction; commissioning stated as by Sep'27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Project to be commissioned by Sep'27",
+     "market": null
+    },
+    "numbers_note": "The total project cost is not given separately; only two FY27 additions of ₹2,000 crore each (additional facilities; caster and plate processing facility) are itemised. Group capex for FY27 is expected at ₹22,000-24,000 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "5 mtpa of new capacity against FY27 sales guidance of 28.6mt is about 17% more volume if fully ramped up within three years of the September 2027 commissioning.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Dolvi Phase-III - Expansion from 10 to 15mtpa"
+     },
+     {
+      "doc": "P2",
+      "quote": "Capex spend for FY27 expected at ₹22,000-24,000 crores."
+     }
+    ],
+    "watch": "Commissioning by September 2027 and the pace of ramp-up are not yet proven, and the documents say nothing about what margin the added tonnes will earn."
+   },
+   {
+    "name": "Blast Furnace 3 upgrade at Vijayanagar (3.0 to 4.5 mtpa)",
+    "kind": "capacity",
+    "what": "Blast Furnace 3 was shut from end-September 2025 for enlargement from 3.0 to 4.5 mtpa and restarted hot-metal production on 23 June 2026. It reached about 90% utilisation in Q2 FY27, and the December 2026 release says operations have stabilised. This is already lifting volumes: Q2 FY27 sales were a record 7.46mt, and October and November 2026 production rose 19% and 16% YoY.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Shutdown from end of September 2025; hot-metal production restarted 23 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Guidance for JSW Steel Consolidated Volumes for FY27: Production 29.75mt & Sales 28.6mt",
+     "market": null
+    },
+    "numbers_note": "No revenue or capex figure is given for the furnace alone.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The added 1.5 mtpa is about 5% of FY27 sales guidance of 28.6mt; the return of the original 3.0 mtpa also flatters year-on-year growth while the shutdown is in the base.",
+    "earnings_effect": "Not stated for the furnace itself. In Q2 FY27 higher volume added to adjusted EBITDA quarter on quarter, while costs rose on coking coal and other inputs.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "BF-3 ramped up well, reaching ~90% utilisation following light up in June 2026"
+     },
+     {
+      "doc": "F067",
+      "quote": "The capacity utilisation for Indian operations for the month of October 2026 was at 92%."
+     },
+     {
+      "doc": "P2",
+      "quote": "Highest ever consolidated steel sales of 7.46mt, up 13% YoY"
+     }
+    ],
+    "watch": "Part of the reported growth is a recovery from the shutdown, so growth rates will fade once the shutdown months leave the comparison base."
+   },
+   {
+    "name": "Next wave of steelmaking capacity: JVML Vijayanagar Phase-II (5 mtpa) and the Utkal/Paradeep greenfield plant in Odisha",
+    "kind": "capacity",
+    "what": "The company has approved a 5 mtpa Phase-II at JVML Vijayanagar (₹26,000 crore, plus ₹4,950 crore for a pellet plant, BOF and caster), due by FY30 with equipment ordering in progress. It is also building a wholly owned greenfield plant at Paradeep, Odisha, planned at 13.2 MTPA in phases for about ₹65,000 crore; Phase-I of 5 mtpa is due by Q3 FY30, and Phase-II of 5 mtpa (₹16,150 crore) was approved with the Q2 FY27 results. Odisha is a new production site for the wholly owned business, and these projects underpin the target of 62 mtpa plus joint ventures by FY32.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Utkal project commencement ceremony 27 May 2026; JVML Phase-II and Utkal Phase-II approved since 1 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 47100,
+     "target": "Target of 62mtpa (+JVs) by FY32, described as a 13% capacity CAGR; JVML Phase-II to be commissioned by FY30; Utkal Phase-I blast furnace, SMS and HSM-2 by Q3 FY30",
+     "market": "Draft India National Steel Policy 2047: 604mtpa capacity; 531mtpa production; 505mtpa consumption"
+    },
+    "numbers_note": "₹47,100 crore is the sum of the three items approved since 1 April 2026 (₹26,000 crore, ₹4,950 crore and ₹16,150 crore). Utkal Phase-I spending sits inside the ₹96,888 crore carried forward and is not itemised. The Paradeep press release gives about ₹65,000 crore for the full 13.2 MTPA plant. Total balance capex across all projects is ₹148,402 crore, to be spent over 5-6 years.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Both projects are due only around FY30, so they add almost nothing to sales within three years. Once running, 10 mtpa from JVML Phase-II and Utkal Phase-I compares with FY27 sales guidance of 28.6mt, roughly a third more volume.",
+    "earnings_effect": "This is an investment phase. Balance capex is ₹148,402 crore against net debt of ₹44,482 crore, and the documents do not state a margin for the new sites.",
+    "evidence": [
+     {
+      "doc": "F036",
+      "quote": "JSW Steel Commences Project Development of 13.2 MTPA Integrated Steel Plant at Paradeep, Odisha"
+     },
+     {
+      "doc": "P2",
+      "quote": "5mtpa Blast Furnace, 6mtpa SMS and 6mtpa HSM-2: to be commissioned by Q3 FY30"
+     },
+     {
+      "doc": "P2",
+      "quote": "Note: The above capex will be spent over 5-6 years."
+     }
+    ],
+    "watch": "A greenfield build of this size can slip in time and cost, and the capex bill is more than three times current net debt."
+   },
+   {
+    "name": "POSCO joint venture for a 6 MTPA greenfield steel plant in Odisha",
+    "kind": "partnership",
+    "what": "The board approved, and the parties signed on 20 April 2026, a share subscription and joint venture agreement under which Saffron Resources (acquired in December 2025, holding 887 acres in Odisha) becomes a 50:50 joint venture with POSCO Group. The JV is to set up a greenfield 6 MTPA integrated steel plant. The deal still needs Competition Commission and other approvals.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval 17 April 2026; agreement executed 20 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "6mt Greenfield at POSCO JV, listed among growth options in the portfolio",
+     "market": null
+    },
+    "numbers_note": "No project cost, timeline or revenue is given in the documents provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "As a 50:50 JV it would likely be reported as a share of profit, not sales, and the documents give no commissioning date.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F022",
+      "quote": "greenfield 6 MTPA integrated steel plant at Odisha."
+     },
+     {
+      "doc": "F025",
+      "quote": "today executed the Share Subscription and Joint Venture Agreement in this regard."
+     }
+    ],
+    "watch": "The transaction is still subject to regulatory approvals and nothing has been built."
+   },
+   {
+    "name": "BMM Ispat (about 1 MTPA integrated steel plant near Vijayanagar)",
+    "kind": "acquisition",
+    "what": "The growth chart shows BMM as an acquisition, and on 14 May 2026 the board approved a scheme to amalgamate BMM Ispat into JSW Steel. BMM runs an integrated steel facility of about 1 MTPA in Karnataka close to the Vijayanagar plant. The company says its surplus expansion-ready land allows capacity to be nearly doubled quickly at low cost, and that it strengthens the long-products portfolio. FY27 guidance already includes BMM volumes.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Scheme of amalgamation approved by the board on 14 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "India Operations guidance includes BMM Ispat production of 0.75mt and sales of 0.70mt",
+     "market": null
+    },
+    "numbers_note": "No purchase price or revenue for BMM is given in the documents provided.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Guided BMM sales of 0.70mt are about 2.4% of FY27 sales guidance of 28.6mt; a near-doubling of its roughly 1 MTPA capacity would take it toward 5-7% of volume, but no date is given.",
+    "earnings_effect": "Not stated beyond expected operational synergies with Vijayanagar and a low specific investment cost for expansion.",
+    "evidence": [
+     {
+      "doc": "F032",
+      "quote": "BMMIL operates ~1 MTPA integrated steel facility in the State of Karnataka in close proximity to"
+     },
+     {
+      "doc": "P2",
+      "quote": "India Operations guidance includes BMM Ispat production of 0.75mt and sales of 0.70mt; excludes JSW JFE Steel JV"
+     }
+    ],
+    "watch": "The amalgamation needs statutory approvals and the expansion on BMM's land is an opportunity described, not an approved project."
+   },
+   {
+    "name": "Downstream value-added lines: CRNO electrical steel, automotive galvanising, ZAM coatings, tinplate, and a structural and rail mill",
+    "kind": "product",
+    "what": "The company is building a set of downstream lines: a 0.55 mtpa CRNO (electrical steel) plant at Vijayanagar by March 2028, a 0.5 mtpa galvanising line for high-strength automotive steel by Q2 FY29, cold rolling and galvanising lines at Khopoli including zero-spangle and zinc-aluminium-magnesium coatings, tinplate and galvanising at Rajpura by FY28, and a 1 mtpa structural and rail mill at Raigarh (section mill Q3 FY29, rail capability Q1 FY30). A 1.8 mtpa cold rolling complex at Vasind (₹2,600 crore) was approved with Q2 FY27 results. Equipment is ordered or civil work is under way on most of these lines.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Projects under way; Vasind CRM complex announced with Q2 FY27 results (October 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Maintain >50% share of VASP in total sales",
+     "market": null
+    },
+    "numbers_note": "Only two downstream capex items are itemised: ₹2,600 crore for the Vasind complex and ₹2,350 crore for capacity enhancement at various locations. Value-added product facilities are 12% of the total capex plan. Today value-added and special products are 4.11mt, 56% of India sales volume.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Lines with stated dates total about 3.8 mtpa of product capacity against 28.6mt of guided sales (about 13% by volume). Much of this further processes steel the company already sells, and several lines start only in FY29-FY30, so the genuinely added sales within three years are smaller.",
+    "earnings_effect": "Not stated; the documents do not give margins for these products.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "0.55mtpa CRNO plant in Vijayanagar"
+     },
+     {
+      "doc": "P2",
+      "quote": "1mtpa Structural and Rail mill in Raigarh"
+     },
+     {
+      "doc": "P2",
+      "quote": "Maintain >50% share of VASP in total sales"
+     }
+    ],
+    "watch": "None of these lines is commissioned yet, and the documents give no customer commitments or pricing for the new grades."
+   },
+   {
+    "name": "JSW One (B2B commerce and embedded finance platform, heading for an IPO)",
+    "kind": "business_line",
+    "what": "JSW One is a technology platform selling steel, cement and construction materials to businesses, with financing, logistics, processing and private brands; JSW Steel holds 66.15%. Its gross merchandise value was ₹6,989 crore in Q2 FY27, up 77% YoY, against ₹18,597 crore for all of FY26, and it reported EBITDA profitability. It filed a draft prospectus in September 2026, and JSW Steel's board approved selling shares worth up to ₹811 crore in the offer.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Start date not stated; DRHP filed 24 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 77,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The figures are gross merchandise value, not revenue: ₹6,989 crore in Q2 FY27, ₹5,950 crore in Q1 FY27, ₹18,597 crore in FY26. The chart appears to show Q2 FY27 EBITDA of ₹21.7 crore and profit before tax of ₹14.1 crore, excluding ESOP cost and the NBFC. Its finance arm had assets under management of ₹370 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Q2 GMV annualises to about ₹28,000 crore against company sales of ₹199,021 crore, but GMV is not revenue and the documents do not say how much is JSW's own steel already counted in sales.",
+    "earnings_effect": "It is EBITDA-profitable but tiny against group EBITDA of ₹10,120 crore in the quarter; the offer for sale of up to ₹811 crore would bring cash to JSW Steel.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "₹6,989 cr GMV in Q2 FY27, up 77% YoY"
+     },
+     {
+      "doc": "P2",
+      "quote": "JSW One Continued to Deliver EBITDA Profitability in Q2 FY27"
+     },
+     {
+      "doc": "F050",
+      "quote": "sale, such number of equity shares of face value of Rs. 10 each of JOPL aggregating up to Rs. 811"
+     }
+    ],
+    "watch": "The IPO is subject to approvals and market conditions, and profit is very small relative to the merchandise value handled."
+   },
+   {
+    "name": "Captive raw materials: MdR coking coal mine in Mozambique and the Pissurlem iron ore block in Goa",
+    "kind": "acquisition",
+    "what": "A wholly owned subsidiary completed the purchase of 92.19% of Minas de Revuboe (MdR), a coking coal project in Mozambique's Moatize basin, on 25 March 2026 for US$74.24 million, and capex has since been approved for a mine of about 9mt. In May 2026 the company was also declared preferred bidder for an iron ore block in Goa with projected resources of 96 million tonnes. Both aim at raw material security, as coking coal was the main reason costs rose in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "MdR acquisition completed 25 March 2026; Goa block preferred bidder 7 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 631,
+     "capex_cr": 3150,
+     "target": "MdR Mozambique: Capex approved for ~9mt coking coal mine",
+     "market": null
+    },
+    "numbers_note": "US$74.24 million is converted at ₹85 per US$ (about ₹631 crore), as the document gives no rate. The ₹3,150 crore capex covers MdR expansion to 9mtpa together with iron ore and coking coal mines in India, not MdR alone. The Goa bid was won at 118.10% of value of mineral dispatched.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents frame these as raw material security and cost projects, and give no plan for outside sales of coal or ore.",
+    "earnings_effect": "Intended to lower cost and secure supply (mining and cost-saving projects are 11% of the capex plan); no saving per tonne is stated.",
+    "evidence": [
+     {
+      "doc": "F017",
+      "quote": "with the definitive agreements transferred an amount of USD 74.24 million to the designated"
+     },
+     {
+      "doc": "P2",
+      "quote": "MdR Mozambique: Capex approved for ~9mt coking coal mine"
+     },
+     {
+      "doc": "F028",
+      "quote": "The projected Iron Ore Resources is 96 million tonnes."
+     }
+    ],
+    "watch": "The Mozambique mine is yet to be developed and the Goa block still needs a letter of intent and statutory clearances; the Goa premium of 118.10% is high."
+   },
+   {
+    "name": "Kadapa (Rayalaseema) electric arc furnace steel plant in Andhra Pradesh",
+    "kind": "capacity",
+    "what": "A wholly owned subsidiary began work in July 2026 on a 2 million tonne steel plant in Andhra Pradesh, to be built in phases. The first phase is a 1 MTPA electric arc furnace and structural mill for ₹4,500 crore, due by FY29. It is a new site and a scrap-based, lower-emission route alongside the company's blast furnaces.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Project commencement ceremony 3 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 4500,
+     "target": "1mtpa EAF and Structural mill at Kadapa; to be commissioned by FY29",
+     "market": null
+    },
+    "numbers_note": "The ₹4,500 crore is the planned investment for the first 1 MTPA phase only.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "1 mtpa against FY27 sales guidance of 28.6mt is about 3.5% of volume once the first phase is running.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F046",
+      "quote": "subsidiary of JSW Steel Ltd., in phases. The 1st phase, with a planned investment of ₹4,500 crore,"
+     },
+     {
+      "doc": "P2",
+      "quote": "1mtpa EAF and Structural mill at Kadapa"
+     }
+    ],
+    "watch": "Only civil work is under way, and the second million tonnes has no stated date or cost."
+   },
+   {
+    "name": "First scrap processing centre (Khopoli, 0.5 mtpa)",
+    "kind": "business_line",
+    "what": "The company has built its first mechanised scrap processing centre at Khopoli, Maharashtra. The baler was commissioned in Q2 FY27 and the shredder is due in Q3, and more centres are planned at other locations. It supplies clean scrap for the company's own steelmaking; scrap use rose 10% in H1 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Baler commissioned in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Setting up mechanised scrap processing centres across various locations",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "0.5 mtpa of scrap is an input to the company's own furnaces, against 28.6mt of steel sales; no outside sales are described.",
+    "earnings_effect": "Not stated; the aims given are resource circularity, decarbonisation and lower import dependency.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "0.5mtpa Scrap Processing Centre at Khopoli, Maharashtra: Baler commissioned"
+     }
+    ],
+    "watch": "It is small, and its economics depend on sourcing clean scrap, which the documents do not quantify."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-03",
+    "kind": "joint_venture",
+    "with": "JFE Steel Corporation, Japan",
+    "what": "50:50 joint venture for the Bhushan Power and Steel business, transferred by slump sale for ₹24,483 crore; JFE invested ₹15,750 crore in two tranches, completed 30 June 2026.",
+    "opens": "A Japanese steel partner in the Odisha plant, about ₹37,000 crore of deleveraging, and a platform for a stated JV expansion.",
+    "value_cr": 15750,
+    "doc": "F005",
+    "quote": "of INR 24,483 crore. JFE will invest a total amount of INR 15,750 crore in two tranches, for a 50%"
+   },
+   {
+    "date": "2026-04-17",
+    "kind": "joint_venture",
+    "with": "POSCO Co., Ltd and POSCO-India Private Limited",
+    "what": "Share subscription and joint venture agreement making Saffron Resources a 50:50 JV, executed 20 April 2026 and subject to regulatory approvals.",
+    "opens": "A greenfield 6 MTPA integrated steel plant in Odisha with a Korean partner.",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "greenfield 6 MTPA integrated steel plant at Odisha."
+   },
+   {
+    "date": "2026-05-14",
+    "kind": "acquisition",
+    "with": "BMM Ispat Limited",
+    "what": "Board-approved scheme to amalgamate BMM Ispat into JSW Steel.",
+    "opens": "About 1 MTPA of integrated capacity next to Vijayanagar, expansion-ready land and a stronger long-products range.",
+    "value_cr": null,
+    "doc": "F032",
+    "quote": "BMMIL operates ~1 MTPA integrated steel facility in the State of Karnataka in close proximity to"
+   },
+   {
+    "date": "2026-03-25",
+    "kind": "acquisition",
+    "with": "Minas de Revuboe Limitada (MdR), Mozambique",
+    "what": "Purchase of 92.19% of the equity and the shareholder loans through JSW Natural Resources, completed with a payment of US$74.24 million.",
+    "opens": "An owned coking coal resource in the Moatize basin, with capex approved for a mine of about 9mt.",
+    "value_cr": 631,
+    "doc": "F017",
+    "quote": "with the definitive agreements transferred an amount of USD 74.24 million to the designated"
+   },
+   {
+    "date": "2025-12-03",
+    "kind": "acquisition",
+    "with": "Saffron Resources Private Limited",
+    "what": "Completed acquisition of 100% of Saffron Resources, which holds 887 acres of land in Odisha.",
+    "opens": "The land and vehicle later used for the POSCO joint venture.",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "has now become a wholly-owned subsidiary of the Company."
+   },
+   {
+    "date": "2026-05-28",
+    "kind": "acquisition",
+    "with": "Colour Roof (India) Limited (insolvency resolution)",
+    "what": "Subsidiary JSW Steel Coated Products received a letter of intent after creditors approved its revised resolution plan, following a tribunal order that had reopened bidding.",
+    "opens": "An addition to the coated products business; size not stated.",
+    "value_cr": null,
+    "doc": "F037",
+    "quote": "Pursuant thereto, JSWSCPL has received a letter of intent on May 28, 2026 issued by the"
+   },
+   {
+    "date": "2026-05-25",
+    "kind": "mou",
+    "with": "Bharatia and Carbon Iceland International",
+    "what": "Memorandum of understanding to jointly explore a large-scale green methanol project in India.",
+    "opens": "A possible decarbonisation and green fuel project; exploratory only.",
+    "value_cr": null,
+    "doc": "F035",
+    "quote": "the development of a large-scale green methanol (eMethanol) project in India."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Indian steel consumption is growing strongly (43.37mt in Q2 FY27, up 6.8% YoY), though India remains a net importer of finished steel.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P2",
+    "quote": "Strong steel demand growth continues; however, India remains a net importer of finished steel"
+   },
+   {
+    "condition": "Steel realisations were higher than a year earlier, lifting revenue, though they eased quarter on quarter.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Revenue from operations up 31% YoY driven by higher realisations and sales volumes."
+   },
+   {
+    "condition": "Coking coal and other input costs rose in Q2 FY27, raising costs at the India operations.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Costs at India operations increased mainly due to higher coking coal and other input costs on a QoQ basis"
+   },
+   {
+    "condition": "Global cost inflation and trade policies are causing steel prices to diverge by region.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Positive World ex-China demand outlook for CY27. Significant cost inflation; regional divergence in prices due to trade policies"
+   },
+   {
+    "condition": "The draft National Steel Policy 2047 envisages a very large rise in Indian steel capacity and consumption, which supports the company's expansion plans.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Draft India National Steel Policy 2047: 604mtpa capacity; 531mtpa production; 505mtpa consumption at 302 kg per capita"
+   }
+  ],
+  "summary": "The three call transcripts supplied are only cover letters with links, so this reading rests on the Q2 FY27 results presentation and the year's exchange filings. The biggest change is the 50:50 joint venture with JFE Steel for the Bhushan Power and Steel business: it removed that business from reported sales but cut net debt to ₹44,482 crore from ₹79,153 crore a year earlier and helped earn a Moody's investment-grade rating. Most of the rest is more steel capacity, not a new business. The enlarged Blast Furnace 3 is already lifting volumes (record sales of 7.46mt in Q2 FY27), and Dolvi's extra 5 mtpa, due by September 2027, could add about 17% to volumes against FY27 guidance of 28.6mt. The much larger Odisha greenfield plant, JVML Phase-II and the POSCO joint venture arrive only around FY30 or later, with balance capex of ₹148,402 crore to be spent over 5-6 years. Genuinely different but small or early are the JSW One B2B platform (merchandise value ₹6,989 crore in the quarter, up 77%, barely profitable, IPO filed), the Mozambique coking coal mine, new downstream lines such as electrical steel and rails, and a first scrap centre. On earnings, the documents show lower interest cost and higher volumes helping, and higher coking coal cost hurting. Still unproven are the margins on the new tonnes, on-time delivery of a very large project pipeline, and the profitability of the JFE joint venture, which made a small loss in Q2 FY27.",
+  "nothing_new_because": null
+ }
+}

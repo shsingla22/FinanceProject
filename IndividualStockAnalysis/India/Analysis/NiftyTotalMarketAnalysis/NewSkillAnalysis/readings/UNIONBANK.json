@@ -1,0 +1,860 @@
+{
+ "symbol": "UNIONBANK",
+ "stamp": "80c42f3d4004c3e29983ec43f6fe2029",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:40:21",
+ "usage": {
+  "input": 135846,
+  "output": 12044,
+  "seconds": 112
+ },
+ "cost_usd": 1.568528,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 109300.0,
+   "sales_prev_ttm_cr": 107893.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 28378.0,
+   "sales_growth_latest_quarter": 0.08292310627742805,
+   "opm_pct": 8.0,
+   "industry": "Public Sector Bank",
+   "broad_industry": "Banks",
+   "market_value_rank": 73
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-07-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106705459",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-04-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106604569",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-01-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106502072",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-19",
+    "title": "Investor presentation",
+    "doc_id": "106821771",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-21",
+    "title": "Investor presentation",
+    "doc_id": "106752085",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106451027",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Appointment — Appointment of Mr Amresh Prasad as Executive Director of the company w.e.f. November 24, 2025.",
+    "doc_id": "106453962",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106455044",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106472748",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — Intimation under SEBI (Listing Obligations and Disclosure Requirements) Regulations,2015.",
+    "doc_id": "106486277",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — Intimation under SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106486301",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Outcome of Board Meeting — Union Bank of India has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106497120",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Press Release — a press release dated January 14, 2026, titled \"Press Release on the Financial Results of the Bank for the Third Quarter/Nine Months ended on December 31, 2025\".",
+    "doc_id": "106497137",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106507264",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Appointment — Appointment of Mr Dhirendra Jain as Chief Financial Officer of the company w.e.f. February 01, 2026.",
+    "doc_id": "106510282",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Cessation — Cessation of Mr Avinash Vasant Prabhu as Chief Financial Officer of the company w.e.f. February 01, 2026.",
+    "doc_id": "106510298",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106515034",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106529862",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106530037",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — Union Bank of India has informed the Exchange disclosures pertaining to Analysts/Investors meet/Call Outcome",
+    "doc_id": "106541385",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — Union Bank of India has informed the Exchange Disclosures pertaining to Analysts/Investors meet/Call Outcome",
+    "doc_id": "106541395",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — Disclosures pertaining to Analysts/Investors meet/Call Outcome.",
+    "doc_id": "106541408",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Updates — 'Outcome of the Meeting of the Committee of Directors for fund raising (Non-Capital) held on March 16, 2026'.",
+    "doc_id": "106558018",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — Fund raising through issue of Long-Term Bonds for financing of infrastructure & affordable housing of &#8377;7,500 crore (Base issue size of &#8377;3,000 Crore and Green shoe option of &#8377;4,500 Crore)",
+    "doc_id": "106562594",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015, as amended.",
+    "doc_id": "106572065",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106577302",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — 'Disclosure under Regulation 31(4) of SEBI (SAST) Regulations, 2011 as of March 31, 2026.'.",
+    "doc_id": "106578491",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — Provisional Business Figure for the period ended 31.03.2026.",
+    "doc_id": "106578795",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Cessation — Cessation of Mr Shri Suraj Srivastava as Non- Executive Independent Director of the company w.e.f. April 11, 2026.",
+    "doc_id": "106587065",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Outcome of Board Meeting — Union Bank of India has submitted to the Exchange Audited Financial Results (Standalone and Consolidated) of the Bank for the Quarter/Year ended March 31, 2026.",
+    "doc_id": "106597966",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Press Release — a press release dated April 23, 2026, titled \"Press Release on the Financial Results of the Bank for the Quarter/Year ended on March 31, 2026\".",
+    "doc_id": "106598008",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Press Release (Revised) — a revised press release dated April 23, 2026, titled \"Press Release on the Financial Results of the Bank for the Quarter/Year ended on March 31, 2026.\".",
+    "doc_id": "106598016",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106604849",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — General Updates - Disclosures pertaining to investment in ASREC (I) Ltd",
+    "doc_id": "106619448",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Appointment — Appointment of Mr Debasish Prusty as Government Nominee Director of the Bank w.e.f. May 13, 2026.",
+    "doc_id": "106622865",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Change in Management — change in Management -Appointment of Chief Risk Officer (CRO) of the Bank.",
+    "doc_id": "106628270",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 26, 2026.",
+    "doc_id": "106641104",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 26, 2026.",
+    "doc_id": "106641111",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 26, 2026.",
+    "doc_id": "106641147",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — -Convening of 24th Annual General Meeting (AGM) of the Shareholders of the Bank, Book Closure for the purpose of AGM and Payment of Dividend.",
+    "doc_id": "106644438",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106659987",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "General Updates — Notice of the 24th Annual General Meeting of the Bank.",
+    "doc_id": "106666068",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — Integrated Annual Report of the Bank for FY 2025-26.",
+    "doc_id": "106667203",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106667206",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Cessation — Cessation of Mr Sanjay Rudra as Executive Director of the company w.e.f. July 01, 2026, on completion of his tenure on 30th June 2026.",
+    "doc_id": "106683004",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Retirement — Retirement",
+    "doc_id": "106683355",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106684582",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106684953",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Outcome of Board Meeting — Union Bank of India has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106698326",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106698336",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Press Release — a press release dated July 15, 2026, titled \"Press Release on the Financial Results of the Bank for the Quarter ended on June 30, 2026.\".",
+    "doc_id": "106698373",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 30, 2026.",
+    "doc_id": "106717488",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106748661",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'Disclosure under SEBI LODR Regulation 2015'.",
+    "doc_id": "106755102",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Updates — 'Disclosures under SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106760458",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Change in Management — change in Senior Management of the Bank.",
+    "doc_id": "106764662",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — Intimation of Strike",
+    "doc_id": "106776472",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106779325",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Provisional Financial figures for Qtr 30.09.2026",
+    "doc_id": "106805749",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Outcome of Board Meeting — Union Bank of India has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106821746",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106821757",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Press Release — a press release dated October 19, 2026, titled \"Press Release on the Financial Results of the Bank for the Quarter ended on September 30, 2026\".",
+    "doc_id": "106821770",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Appointment — Appointment of Mr Shiv Dayal as Non- Executive Independent Director of the company w.e.f. November 03, 2026.",
+    "doc_id": "106843950",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — Disclosure pertaining to investment in Star Union Dai-ichi Life Insurance Co. Ltd (SUD Life).",
+    "doc_id": "106857008",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106863451",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106866473",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106867521",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Change In Corporate Office Address of the Bank's Registrar And Share Transfer Agent (RTA)",
+    "doc_id": "106875765",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Intimation of Strike.",
+    "doc_id": "106875783",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106879325",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-12-05",
+    "title": "General Updates — Revision of Bank s External Benchmark Lending Rate (EBLR) with effect from 05.12.2026",
+    "doc_id": "106879528",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106883000",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Union Bank of India is a government-owned bank (the Government of India holds 74.76%) that takes deposits and lends to retail, farm, small-business and corporate borrowers through 8,713 branches. At 30 September 2026 it had global advances of ₹11,55,876 crore and deposits of ₹13,19,455 crore. Retail, agriculture and MSME loans together were 57% of domestic advances (retail 23.99%, agriculture 17.17%, MSME 16.31%), and large corporate and other loans were 43%. Overseas advances were ₹50,123 crore, about 4% of the loan book.",
+  "new": [
+   {
+    "name": "Ecosystem Banking vertical for low-cost deposits",
+    "kind": "business_line",
+    "what": "The bank has built a separate sales organisation of about 1,200 relationship staff, in 118 business centres and 10 to 12 hubs, that does only deposit sourcing. It targets current and savings (CASA) balances, salary accounts and payment flows from government bodies, public-sector units and corporates. Management credits it with holding and raising the CASA ratio while the bank shed costly bulk deposits. It matters because cheaper deposits are the main lever management cites for improving the net interest margin.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Described as newly created on the January 2026 call; in July 2026 management said it was achieved 'within last six to seven months'.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 14.65,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Sustain the CASA gain and bring bulk deposits down as a share of total deposits over one to three years; the target level is garbled in the transcript.",
+     "market": null
+    },
+    "numbers_note": "Growth is the year-on-year rise in domestic CASA deposits to ₹4,60,728 crore at September 2026; the CASA ratio rose from 32.56% to 34.93%. These are deposit balances, not revenue, and the documents do not say how much of the rise came from this vertical. Staff count is given as about 1,600 in January 2026 and 1,200 plus in July 2026; hubs as 12 on the call and 10 in the October presentation.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a deposit-gathering unit, not a revenue line, so it cannot be sized against the ₹109,300 crore of sales. Its effect shows in funding cost: CASA plus retail term deposits grew 11.42% year on year while bulk deposits fell 9.29%.",
+    "earnings_effect": "Lowers funding cost and lifts margin: cost of deposits fell 18 basis points in the June 2026 quarter, and net interest margin rose from 2.64% (March 2026 quarter) to 2.80% (June) and 2.86% (September).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So these people are neither related to administrative work or nor related to the branch work."
+     },
+     {
+      "doc": "T3",
+      "quote": "Probably, the only bank which we have created is ecosystem banking, which is headed by a very senior official at the general manager level."
+     },
+     {
+      "doc": "T1",
+      "quote": "So this is where we are trying to build because -- actually because of this strategy only the deposit cost has reduced by 18 bps."
+     }
+    ],
+    "watch": "The CASA ratio slipped 17 basis points in the September 2026 quarter and deposits are growing 6.87% against 18.53% for advances, so the credit-deposit ratio has climbed to 88.13% globally."
+   },
+   {
+    "name": "Overseas lending push funded by first US dollar notes and a US$2 billion MTN programme",
+    "kind": "geography",
+    "what": "Overseas advances jumped from ₹35,203 crore in June 2026 to ₹50,123 crore in September 2026, up 42% in one quarter and 52% year on year. In August 2026 the bank issued US$600 million of 3-year and 5-year senior notes through its Dubai (DIFC) branch to fund and expand that branch. In December 2026 it set up a US$2 billion medium-term note programme. The bank already had overseas branches, so this is a step-up in scale and not a new market.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The jump came in the quarter to September 2026; notes were allotted on 28 August 2026 and the MTN programme was established on 4 December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 52.19,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The US$600 million of notes is about ₹5,680 crore and the US$2 billion programme about ₹18,930 crore at the ₹94.6626 per US$ rate used in the bank's August 2026 presentation. Overseas advances are about 4.3% of global advances (₹50,123 crore of ₹11,55,876 crore); the documents give no overseas interest income.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Overseas loans are about 4.3% of the loan book, and loans earn most of the bank's interest income. The documents give no overseas income figure or growth target, so the band rests on loan-book share only.",
+    "earnings_effect": "Lower margin than domestic lending: management says foreign-branch loans are syndicated at spreads of about 100 to 140 basis points, and the global yield on advances (7.90%) is below the domestic yield (8.01%).",
+    "evidence": [
+     {
+      "doc": "F049",
+      "quote": "(ii) develop and expand business of the Bank’s DIFC Branch;"
+     },
+     {
+      "doc": "F065",
+      "quote": "we wish to inform that Union Bank of India has, today, established its USD 2.00 Billion Medium Term Note (MTN) Programme."
+     },
+     {
+      "doc": "T1",
+      "quote": "Foreign branches as you know more are syndicated and the down-selling is there. It varies from sometimes 100 to 130-140 levels."
+     }
+    ],
+    "watch": "No call transcript covers the September 2026 quarter, so the sudden 42% jump is unexplained, and thin-spread overseas loans dilute the margin."
+   },
+   {
+    "name": "Emergency credit line (ECLGS) lending under the new government guarantee scheme",
+    "kind": "product",
+    "what": "After the West Asia disruption the government launched a guaranteed emergency credit line, and the bank moved quickly to sanction and disburse it. By July 2026 it had sanctioned about ₹12,000 crore and disbursed about ₹10,000 crore. Management says much of it went to large and healthy borrowers who used it to pay down cash-credit limits and hold cash, so it did not add an equal amount to net loan growth.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "The scheme followed the West Asia crisis of early 2026; disbursement figures were first given on the July 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expected to disburse around ₹14,000 crore to ₹15,000 crore overall.",
+     "market": null
+    },
+    "numbers_note": "On the same call one executive gave expected disbursement of ₹14,000–15,000 crore and the MD gave a sanctioned book of ₹12,000 crore; both said about ₹10,000 crore was disbursed.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "A full ₹15,000 crore would be about 1.3% of global advances of ₹11,55,876 crore, and management says it largely replaced existing cash-credit balances.",
+    "earnings_effect": "Not stated; management presents it as protection for MSME asset quality, with government guarantee cover, and not as a profit source.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And regarding ECLGS, if I can say that we are expected to disburse around INR14,000 crores to INR15,000 crores on the overall and already we have completed around INR10,000 crores disbursement in that."
+     },
+     {
+      "doc": "T1",
+      "quote": "So ECLGS when you asked INR12,000 crores is our sanctioned book and disbursed is INR10,000 crores"
+     }
+    ],
+    "watch": "The scheme exists because of stress; management admits MSME stress 'is going to be there', concentrated in low-ticket loans."
+   },
+   {
+    "name": "Digital business vertical and straight-through digital loan and deposit journeys",
+    "kind": "product",
+    "what": "The bank is setting up a digital business vertical to sell loans and deposits through self-service, assisted and branch-digital channels. In the September 2026 quarter it launched 14 initiatives, including straight-through gold and dairy loans, online fixed deposits for new customers and instant overdraft against deposits. Digital channels in that quarter produced over ₹740 crore of retail loans, ₹150 crore of agriculture loans, ₹490 crore of MSME loans and ₹7,100 crore of deposits.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The vertical was announced on the January 2026 call; the 14 initiatives were launched in the July–September 2026 quarter.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Quarter-on-quarter growth in digital business was 23% for retail loans, 79% for agriculture, 53% for MSME loans and 9% for deposits. These are business volumes, not revenue. The technology capital budget for FY26 was about ₹1,600 crore, covering all technology and not this vertical alone.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Digital loan sourcing of about ₹1,380 crore in the quarter compares with a loan book of ₹11,55,876 crore; the documents give no target for digital share.",
+    "earnings_effect": "Management expects cost savings and lower risk once the digital platform is used at 60–70% of capacity; no figure is given.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So, we are setting up a digital business vertical, which will ensure that we are approaching our customer and serving them digitally through the three approaches."
+     },
+     {
+      "doc": "P1",
+      "quote": "14 New Initiatives Launched in Q2 FY 2026-27"
+     }
+    ],
+    "watch": "Volumes are tiny against the balance sheet and the documents do not show that digital sourcing adds business beyond what branches would have done."
+   },
+   {
+    "name": "Union Sudarshan centralised banking intelligence hub",
+    "kind": "technology",
+    "what": "Union Sudarshan is an in-house monitoring centre in Mumbai that watches business, operations, risk, compliance, security and technology around the clock from one place, with over 240 use cases. It is an internal control and efficiency tool, not a product sold to customers.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First presented in the October 2026 investor presentation.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The presentation gives hub staff as both '60+' and 75.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It produces no sales; the documents list only qualitative benefits such as early risk detection and higher ATM and digital uptime.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Union Sudarshan is Union Bank of India's first centralized fully automated banking intelligence hub"
+     }
+    ],
+    "watch": "No measured saving or loss reduction is attributed to it."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-12",
+    "kind": "joint_venture",
+    "with": "Star Union Dai-ichi Life Insurance Co. Ltd (SUD Life)",
+    "what": "The bank put a further ₹336.51 crore into its existing life-insurance joint venture, raising its stake from 25.10% to 26.24%.",
+    "opens": "Nothing new; a slightly larger share of an existing life-insurance venture.",
+    "value_cr": 336.51,
+    "doc": "F059",
+    "quote": "This is to inform that the Bank has invested an additional amount of ₹336.51 Crores in"
+   },
+   {
+    "date": "2026-05-12",
+    "kind": "joint_venture",
+    "with": "ASREC (India) Ltd",
+    "what": "The bank put a further ₹22.64 crore into its existing asset-reconstruction joint venture, raising its stake from 26.02% to 27.30%.",
+    "opens": "Nothing new; a slightly larger share of an existing bad-loan resolution company.",
+    "value_cr": 22.64,
+    "doc": "F029",
+    "quote": "This is to inform that the Bank has invested an additional amount of ₹ 22.64 Crores in ASREC (I)"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "System credit growth is running at 18–19% and the bank aims to grow at the industry rate plus 1%. Its own advances growth rose from 7.13% in December 2025 to 18.53% in September 2026.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Sir, the industry is now growing at 18%, 19%, right? So, we are currently at 13%, 14%."
+   },
+   {
+    "condition": "The repo rate rose from 5.50% to 6.00% and the bank raised its external benchmark lending rate by 50 basis points on 5 December 2026. About 54% of its loans are benchmark-linked and reprice at once, while deposits reprice with a lag. The filing does not state the margin effect, and the bank's own bond coupon rose from 7.16% in March 2026 to 7.94% in December 2026.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F066",
+    "quote": "has been revised upwards by 50 bps (i.e. to 8.75%) with effect from 05.12.2026."
+   },
+   {
+    "condition": "Expected credit loss (ECL) provisioning applies from 1 April 2027. The bank's one-time requirement is about ₹11,300 crore, of which about ₹6,000 crore is still to be provided; it had set aside ₹1,000 crore of extra provisions by September 2026. Management says absorbing all of it in one year would cut capital adequacy only from 18.10% to 17.54%.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The second one, ECL is around INR6,000 crores total, the total requirement is around INR11,300 crore, but we are carrying INR5,500 crores of additional provision."
+   },
+   {
+    "condition": "The West Asia conflict and higher energy and input costs are stressing small businesses. MSME gross NPAs were 3.74% at September 2026 and micro-loan NPAs 5.37%, though overall slippages fell.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Regarding the stress in MSME, yes, it was there -- it is there and it's going to be there because the MSME are depending on mainly on our economy."
+   },
+   {
+    "condition": "The Reserve Bank and government opened a foreign-currency (FCNR) deposit scheme running to September 2026. The bank had raised US$106 million by mid-July and aimed for US$1.5–2 billion (about ₹20,000 crore by management's own conversion), which would help fund loan growth.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The FCNR we have already done 106 million up till now and we have not done any leveraging up till now, but we are in talk and we'll be going forward with that."
+   }
+  ],
+  "summary": "Nothing at Union Bank is new in the sense of a business it was not already in; it is a very large, old bank and each new item is small against ₹109,300 crore of sales. The change that matters most is the Ecosystem Banking vertical, a dedicated deposit-sourcing sales force that has helped lift the CASA ratio from 32.56% to 34.93% in a year. Together with shedding bulk deposits, this took net interest margin from 2.64% to 2.86% and September-quarter net profit to ₹5,537 crore, up 30%. The second is a sharp step-up in overseas lending to ₹50,123 crore, backed by US$600 million of dollar notes and a US$2 billion note programme; it is only about 4% of loans and earns thinner spreads. Guaranteed emergency credit lines (about ₹10,000 crore disbursed) and digital loan journeys are each under 2% of the business. The bank has no order book, but management cited over ₹1,00,000 crore of corporate loans sanctioned and not yet disbursed. Still unproven are whether deposits can keep pace with 18.5% loan growth (the credit-deposit ratio is already 88%), the roughly ₹6,000 crore still to be provided for ECL by April 2027, and MSME stress.",
+  "nothing_new_because": null
+ }
+}

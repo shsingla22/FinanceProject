@@ -1,0 +1,383 @@
+{
+ "symbol": "GAJA",
+ "stamp": "bc9853bb43a2d746b345167a8876e08e",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:48:51",
+ "usage": {
+  "input": 61082,
+  "output": 9648,
+  "seconds": 86
+ },
+ "cost_usd": 0.874576,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 143.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 38.0,
+   "sales_growth_latest_quarter": -0.4492753623188406,
+   "opm_pct": 68.0,
+   "industry": "Asset Management Company",
+   "broad_industry": "Capital Markets",
+   "market_value_rank": 1176
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855104",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-09-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106783311",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106843542",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-10",
+    "title": "Investor presentation",
+    "doc_id": "106777493",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — 'Disclosure under Regulation 30(5) of SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015'.",
+    "doc_id": "106757202",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — 'Intimation under Regulation 8(2) of the Securities and Exchange Board of India(Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106757203",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+    "doc_id": "106763641",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 03, 2026.",
+    "doc_id": "106767528",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106767599",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106767625",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Outcome of Board Meeting — Gaja Alternative Asset Management Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106777478",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Press Release — a press release dated September 10, 2026, titled \"Q1 FY27 RESULTS \".",
+    "doc_id": "106777479",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106804864",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106833095",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Gaja Alternative Asset Management Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106843505",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press Release Q2 FY 27\".",
+    "doc_id": "106843507",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Communication to Shareholder'.",
+    "doc_id": "106847214",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106864765",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Gaja Alternative Asset Management is a listed manager of private equity funds (alternative investment funds, AIFs) and an adviser to offshore funds that invest in mid-market Indian companies. It has raised four flagship funds since 2005 with more than ₹4,200 crore of committed capital, from about 300 limited partners in over 20 countries. For the 12 months to September 2026, total income was ₹164.8 crore: management fees ₹61.3 crore (37%), performance income (carried interest plus gains on its own sponsor commitments) ₹85.4 crore (52%) and treasury income ₹18.1 crore (11%). It listed on 26 August 2026 through a ₹550 crore IPO, of which ₹450 crore was fresh capital.",
+  "new": [
+   {
+    "name": "Eastgate Secondaries Fund I (entry into secondaries)",
+    "kind": "business_line",
+    "what": "Eastgate is a second strategy alongside the flagship private equity funds. The fund would buy stakes in portfolios of private companies from other Indian private equity and venture capital managers who need liquidity. The fund has SEBI approval, is raising ₹1,500 crore for a 5+2 year term, and added a senior investment hire in the September 2026 quarter. It matters because it would take the manager from one strategy to two and add fee-paying capital.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "SEBI approval was reported on the September 2026 call; the fund is in the market in FY2026-27, and the Q2 presentation shows its vintage (year of final close) as 2027-28.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Seeking commitments of ₹1,500 crore; management says only that the fund is making steady progress towards its fundraising target.",
+     "market": "The documents call India's secondaries market nascent and give no size for it."
+    },
+    "numbers_note": "The company's own planned sponsor commitment to this fund is ₹105 crore (7.0% of target size), to be paid from IPO proceeds. No amount raised so far, no first-close date and no fee rate is disclosed.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Existing fee income of ₹61.3 crore is earned on roughly ₹3,200 crore of fee-paying capital, so ₹1,500 crore would add about 47% to that base if fully raised. At a similar fee rate, which the documents do not state for this fund, that is under ₹30 crore a year against ₹143 crore of trailing sales, before any sponsor gains.",
+    "earnings_effect": "Not stated for this fund. In general, management says fees start at first close, sponsor capital earns the fund's gross return without fees or carry, and carried interest comes only in the exit period. Management also says the shorter tenure can support better internal rates of return.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are seeking commitments of INR1,500 crores for a fund with a close-ended term of 5 years, extendable by another 2years."
+     },
+     {
+      "doc": "T1",
+      "quote": "During this quarter that we are reviewing, we've strengthened the Eastgate investment team with a senior hire who brings over 20 years of full-cycle private equity investing experience."
+     },
+     {
+      "doc": "T2",
+      "quote": "Our second strategy on secondaries, Eastgate, has one fund, which has also received SEBI approval."
+     }
+    ],
+    "watch": "No commitments or first close have been disclosed, and the company has no track record in secondaries."
+   },
+   {
+    "name": "Gaja Capital India Fund V (fifth flagship fund)",
+    "kind": "product",
+    "what": "Fund V continues the existing flagship strategy of growth-stage minority stakes and management buyouts in mid-market companies with enterprise value up to ₹2,000 crore. SEBI registration as a Category II AIF was received around 1 September 2026 and the fund is raising ₹2,500 crore for a 10+2 year term. It would be the largest fund the firm has raised; Fund IV closed at ₹1,775 crore.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "SEBI approval was disclosed on 1 September 2026; the fund is in the market in FY2026-27, and the Q2 presentation shows its vintage (year of final close) as 2027-28.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Seeking commitments of ₹2,500 crore (management said in September it may increase a bit); making steady progress towards its capital raising target. Management declines to give a first-close date.",
+     "market": "AIF commitments in India of ₹16.9 trillion in FY26, projected by CRISIL at ₹41-44 trillion by FY30."
+    },
+    "numbers_note": "The company's own planned sponsor commitment to Fund V is ₹210 crore (8.4% of target size), to be paid from IPO proceeds. No amount raised so far and no fee rate is disclosed.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Fee income of ₹61.3 crore is earned on roughly ₹3,200 crore of fee-paying capital, so ₹2,500 crore would add about 78% to that base if fully raised. At a similar fee rate, which the documents do not state for Fund V, that is under ₹50 crore a year against ₹143 crore of trailing sales; fees start only at first close and older funds' fees fall as they exit.",
+    "earnings_effect": "Not quantified. Management fees begin at first close, and later investors pay catch-up fees back to first close. Sponsor gains accrue over the investment period and carried interest arrives only in the exit years. Management points to operating leverage, with the cost-to-income ratio at 29% for the half year against 38% a year earlier.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have received SEBI approval for seeking commitments of INR2,500 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Please note that funds of these kinds typically take 18 months from launch to final close, but start earning management fee from their first close."
+     },
+     {
+      "doc": "F003",
+      "quote": "the Company has obtained approval for registration of Gaja Capital India Fund V, a Category II Alternative Investment Fund"
+     }
+    ],
+    "watch": "No first close or amount raised is disclosed, and Fund III's 9% gross IRR, which an analyst questioned, could weigh on fundraising."
+   },
+   {
+    "name": "IPO capital and capacity to sponsor larger funds",
+    "kind": "capacity",
+    "what": "The August 2026 IPO raised ₹450 crore of fresh capital, on top of pre-IPO money (₹575 crore of primary capital in total). Net worth rose to ₹1,106 crore at 30 September 2026, with ₹690 crore in cash and liquid investments and almost no debt. Management says this lets it sponsor about ₹8,000 crore of new funds at an 8.4% sponsor commitment, and it plans to raise its commitment to 10% of fund size over time. Of the fresh issue, ₹372 crore is earmarked for sponsor commitments to Fund IV, Fund V and Eastgate.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Listed on 26 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 372,
+     "target": "Capacity to sponsor approximately ₹8,000 crore of new funds at an 8.4% sponsor commitment; plan to raise sponsor commitment to 10% of fund size over time.",
+     "market": null
+    },
+    "numbers_note": "The ₹372 crore shown as capex is the IPO money earmarked for sponsor commitments, not plant spending; about 10% of it had been used by 30 September 2026. The ₹8,000 crore is management's back-of-the-envelope capacity figure, not a fundraising target.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The capital produces income only through the funds it backs (sponsor gains, and the fees and carry on funds it helps raise) and through treasury returns meanwhile. The documents give no return or timing figure to size this by.",
+    "earnings_effect": "Return on equity fell to 13% for the 12 months to September 2026 from 19% a year earlier, because the IPO money is earning treasury returns rather than fund returns until it is drawn. Sponsor capital, once invested, earns the fund's full return without fees or carry.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "At a sponsor commitment of 8.4% of fund size, which is the level of our commitment to Fund IV, that capital gives us the capacity to sponsor approximately INR8,000 crores of new funds."
+     },
+     {
+      "doc": "T1",
+      "quote": "The offer was INR550 crores including a fresh issue of INR450 crores and was subscribed 32.8x."
+     },
+     {
+      "doc": "T1",
+      "quote": "The sponsor commitment capital will be drawn as the new funds close and call capital and until then it is held in Treasury."
+     }
+    ],
+    "watch": "The capacity is worth nothing unless outside investors actually commit to the new funds; until then the cash dilutes return on equity."
+   },
+   {
+    "name": "Treasury income as a fourth income stream",
+    "kind": "business_line",
+    "what": "Returns on surplus cash and liquid investments on the company's own balance sheet are now reported as a separate income line, which management calls a fourth pillar. It was ₹18.1 crore for the 12 months to September 2026 against ₹3.1 crore a year earlier. The money is held conservatively in liquid and debt investments until it is drawn into sponsor commitments.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Management said it emerged as a fourth pillar in the September 2026 quarter, after the IPO.",
+    "numbers": {
+     "revenue_cr": 18.1,
+     "revenue_period": "12 months to September 2026",
+     "share_of_sales_pct": 11,
+     "growth_pct": 475,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 11% share is of the company's total income of ₹164.8 crore, which differs from the ₹143 crore sales figure supplied. Quarterly treasury income fell to ₹4.3 crore in Q2 FY27 from ₹6.5 crore in Q1, even though IPO money arrived five weeks before quarter-end.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "It is 11% of total income today on ₹690 crore of cash and liquid investments. About ₹335 crore of the ₹372 crore earmarked for sponsor commitments is still to be drawn into funds, so the cash base and this income should shrink as a share over three years.",
+    "earnings_effect": "It is low-return income compared with fund returns, which is why return on equity has dropped. Management notes that fee income plus treasury income more than covers total expenses of ₹63.4 crore.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For the 12 months to September 2026, fee income was INR61.3 crores or 37% of total income. Performance income was INR85.4 crores or 52%, and treasury income was INR18.1 crores, 11%."
+     },
+     {
+      "doc": "T1",
+      "quote": "The IPO proceeds were on the balance sheet for only five weeks of the period and are currently earning treasury returns rather than fund returns."
+     },
+     {
+      "doc": "T1",
+      "quote": "We managed this capital rather conservatively in liquid and debt investments."
+     }
+    ],
+    "watch": "This is interest on idle IPO cash, not an operating business, and it will decline as the cash is called into funds."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "AIF commitments in India are growing much faster than bank deposits or mutual funds, and CRISIL projects 25-27% annual growth to FY30.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "AIF commitments in India reached INR16.9 trillion in FY26, having grown at a compound rate of 29% a year since FY19."
+   },
+   {
+    "condition": "The National Pension System has been allowed to invest in Category I and II AIFs and has begun committing, opening a large domestic pool to managers like Gaja.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The NPS has been permitted to invest in Category 1 and Category 2 AIFs since January 2026 and it started making active commitments to AIFs in October 2026."
+   },
+   {
+    "condition": "The RBI eased norms for banks investing in AIFs in January 2026, and the number of ultra-wealthy individuals is rising.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Banks are permitted to invest and the RBI is easing of norms in Jan '26 is driving penetration and the number of ultra-wealthy individuals in India has grown 63% in the last five years, with managed wealth expected to nearly double by 2030."
+   },
+   {
+    "condition": "India's secondaries market for private equity and venture stakes is at an early stage, with a large cohort of maturing investments needing liquidity.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "A secondary market in India that is nascent and, therefore, an opportunity for us to be a first."
+   },
+   {
+    "condition": "Swings in financial markets move the fair value of the company's fund holdings and so its quarterly performance income.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "In last quarter of previous financial year, which is March 2026, the financial markets were at quite low, and there was a multiple re-ratings happening in the markets, which kind of impacted the Q4 March 2026 performance from the performance income perspective."
+   }
+  ],
+  "summary": "What is new at Gaja is mostly capital and pipeline, not revenue yet. The August 2026 IPO lifted net worth to ₹1,106 crore with ₹690 crore in cash, and two SEBI-approved funds are being raised: Fund V (₹2,500 crore, the existing flagship strategy) and Eastgate Secondaries Fund I (₹1,500 crore, a new strategy). Neither fund has reported a first close or any income. If fully raised, they would add ₹4,000 crore to about ₹3,200 crore of fee-paying capital that now yields ₹61.3 crore of fees, so each could reach 10-25% of sales in three years at a similar fee rate, which the documents do not state. The only new item visible in the numbers is treasury income of ₹18.1 crore (11% of total income), which is interest on undeployed cash and has pulled return on equity down from 19% to 13%. The underlying earnings are weaker than the headline: Q2 profit after tax of ₹64.7 crore includes a ₹15 crore deferred tax write-back, performance income fell 11% over the trailing 12 months, and management says carried interest from Fund II is coming to an end while Fund III (9% gross IRR) and Fund IV are not yet paying carry. Still unproven are the pace and size of the two fundraises, whether Fund III ever clears its hurdle, and what the three exchange filings titled 'Action(s) initiated or orders passed' (October and November 2026) concern, since their content is not in the documents; management gives no forward guidance.",
+  "nothing_new_because": null
+ }
+}

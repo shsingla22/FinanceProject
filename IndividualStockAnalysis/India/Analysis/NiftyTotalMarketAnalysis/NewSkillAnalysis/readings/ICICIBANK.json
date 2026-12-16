@@ -1,0 +1,1266 @@
+{
+ "symbol": "ICICIBANK",
+ "stamp": "512a6006ac575f507cb02aa8a5bcbfa4",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:19:50",
+ "usage": {
+  "input": 189597,
+  "output": 13138,
+  "seconds": 119
+ },
+ "cost_usd": 2.042296,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 206191.0,
+   "sales_prev_ttm_cr": 192685.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 55992.0,
+   "sales_growth_latest_quarter": 0.1621178472841991,
+   "opm_pct": -16.0,
+   "industry": "Private Sector Bank",
+   "broad_industry": "Banks",
+   "market_value_rank": 4
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106826781",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106708594",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-07-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106708461",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-04-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106599361",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-01-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106505033",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-17",
+    "title": "Investor presentation",
+    "doc_id": "106821197",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-22",
+    "title": "Investor presentation",
+    "doc_id": "106705946",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — Disclosures under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106439471",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106444535",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "General Updates — disclosure under Regulation 30 of the Securities Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106455226",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "General Updates — disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106455240",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106456895",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106457083",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106462372",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106462450",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106463261",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106464462",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106464503",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106465014",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106470126",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015",
+    "doc_id": "106471279",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015",
+    "doc_id": "106472204",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Updates — 'Filing of Semi- Annual Report with Director of Kanto Local Finance Bureau'.",
+    "doc_id": "106475619",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106483829",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "General Updates — Disclosures under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106488884",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106494265",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106495172",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "General Updates — Call with media on financial results for the quarter and nine months ended December 31, 2025",
+    "doc_id": "106496367",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Outcome of Board Meeting — ICICI Bank Limited has submitted to the Exchange, the unaudited financial results (standalone and consolidated) for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106499905",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Outcome of Board Meeting — ICICI Bank Limited has informed the Exchange that the Board at its meeting held on January 17, 2026 has approved the re-appointment of Mr. Sandeep Bakhshi as Managing Director and CEO for a period of two years and Mr, Ajay Kumar Gupta as the Executive Director of the Bank for a period of two years.",
+    "doc_id": "106499907",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106511601",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106519305",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Approval from the RBI to ICICI Prudential Asset Management Company Limited, along with group entities of ICICI Bank Limited, to acquire shares or voting rights in Banking companies",
+    "doc_id": "106530795",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "General Updates — disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106537831",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-22",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106542012",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held from February 26-28, 2026.",
+    "doc_id": "106547301",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "General Updates — ICICI Bank Limited has informed the Exchange that the Board of Directors of ICICI Bank Limited (the Bank), at its meeting which concluded today, approved purchase of up to 2.0 percent additional shareholding in its subsidiary, ICICI Prudential Life Insurance Company Limited (ICICI Life). This purchase will primarily be towards maintaining Bank's majority shareholding in the event of exercise of st",
+    "doc_id": "106547303",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Updates — 'Update on ICICI Prudential Asset Management Company Limited and ICICI Venture Funds Management Company Limited'.",
+    "doc_id": "106548561",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "General Updates — disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106549585",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "General Updates — disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106552974",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "General Updates — Disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106558444",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — the Redemption of USD 800,000,000 notes issued under Global Medium TermNote Programme.",
+    "doc_id": "106560508",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106561386",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106568370",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — disclosure under Regulation 30 read with para A Schedule III and Regulation 46(2) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106568563",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'Update on ICICI Prudential Asset Management Company Limited and ICICI Venture Funds Management Company Limited'.",
+    "doc_id": "106577631",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "General Updates — about Call with media on financial results for the quarter and financial year ended March 31, 2026",
+    "doc_id": "106588675",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Outcome of Board Meeting — ICICI Bank Limited has submitted to the Exchange, the audited financial results (standalone and consolidated) for the quarter and year ended March 31, 2026.",
+    "doc_id": "106593458",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 18, 2026.",
+    "doc_id": "106593469",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106607264",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106609636",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106612694",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — Disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106618785",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106626909",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — Disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations ,2015",
+    "doc_id": "106632134",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - This is further to our letter dated January 17, 2026 intimating the Board s unanimous approval for the re-appointment of Mr. Sandeep Bakhshi (DIN: 00109206) as Managing Director & CEO of the Bank for a further period of two years with effect from October 4, 2026 to October 3, 2028, subj",
+    "doc_id": "106637179",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — Disclosure under Regulation 30 read with para A of Schedule lll and Regulation 46(2) of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106639345",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — Disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations ,2015",
+    "doc_id": "106641598",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106651372",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — Disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106652656",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106655040",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — Disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106664639",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — Disclosure under Regulation 30 read with para A of schedule III and Regulation 46(2) of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106667143",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106673345",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 29, 2026.",
+    "doc_id": "106679506",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — Re-appointment of Ms. Vibha Paul Rishi, Independent Director, for a second term commencing from January 23, 2027 till December 31, 2028",
+    "doc_id": "106679559",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'Intimation on Tax Deduction at Source (TDS)/Withholding Tax on Dividend for FY 2025-26'.",
+    "doc_id": "106685993",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (Listing Regulations)",
+    "doc_id": "106686920",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — 'Notice of Annual General Meeting - Newspaper Publication'.",
+    "doc_id": "106689675",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — Call with media on financial results for the quarter ended June 30, 2026",
+    "doc_id": "106697317",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Outcome of Board Meeting — ICICI Bank Limited has submitted to the Exchange, the unaudited financial results of the Bank (standalone and consolidated) for the quarter ended June 30, 2026.",
+    "doc_id": "106702524",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 18, 2026.",
+    "doc_id": "106702531",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Outcome of Board Meeting — appointment of Mr. Mrugank Paranjape (DIN: 02162026) as a Non-executive Independent Director",
+    "doc_id": "106702535",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Updates — 'Filing of Annual Report in Form 20-F for the year ended March 31, 2026'.",
+    "doc_id": "106703685",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — Disclosure under Regulation 30 read with Para A of Schedule III and Regulation 46(2) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106705817",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 - This is to inform you that ICICI Bank Limited (Bank), acting through its IFSC Banking Unit, has today at 1:33 a.m. IST priced USD 1 billion Senior Unsecured Fixed Rate Notes (Notes) under the USD 7.5 billion Global Medium Term Note Programmme of the Ban",
+    "doc_id": "106709049",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — ICICI Bank Limited has informed the Exchange that under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 and in continuation to our earlier letters dated July 24, 2026, please note that ICICI Bank Limited ( Bank ), acting through its IFSC Banking Unit, has today completed the issuance of USD 1 billion Senior Unsecured F",
+    "doc_id": "106718004",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — ICICI Bank Limited has informed the Exchange that RBI has, vide its letter dated July 31, 2026, approved the re-appointment of Mr. Ajay Kumar Gupta for a period of two years from November 27, 2026. The approval of the shareholders is being sought in the ensuing Annual General Meeting scheduled on August 21, 2026.",
+    "doc_id": "106719958",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106729955",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106730175",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — Disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106737096",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — ICICI Bank Limited has informed the Exchange that under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and in continuation to our earlier letters dated August 6, 2026 and August 12, 2026, please note that ICICI Bank Limited ( Bank ), acting through its IFSC Banking Unit, has today completed the issuance of USD 300 million Senior Unsecured Fixed Rate N",
+    "doc_id": "106743020",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - This is to inform you that ICICI Bank Limited (Bank), acting through its IFSC Banking Unit, has, today at 1:39 a.m. IST priced USD 750 million Senior Unsecured Fixed Rate Notes under the USD 7.5 billion Global Medium Term Note Programme of the Bank.",
+    "doc_id": "106747945",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — Presentation by Managing Director & Chief Executive Officer 32nd Annual General Meeting August 21, 2026",
+    "doc_id": "106751963",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 21, 2026.",
+    "doc_id": "106752075",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — In continuation to our earlier letters dated August 18, 2026, please note that ICICI Bank Limited, acting through its IFSC Banking Unit, has today completed the issuance of USD 750 million Senior Unsecured Fixed Rate Notes (Notes) under the USD 7.5 billion Global Medium Term Note Programme of the Bank. The Notes are rated BBB by S&P Global Ratings and Baa3 by Moody s Ratings. The Notes will be lis",
+    "doc_id": "106753078",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106754103",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - This is to inform you that ICICI Bank Limited, acting through its IFSC Banking Unit, has today at 10:45 a.m. IST priced USD 1 billion Senior Unsecured Fixed Rate Notes under the USD 7.5 billion Global Medium Term Note Programme of the Bank. Moody's Ratings and S&P Global Ratings have vi",
+    "doc_id": "106754594",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106759735",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — Disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106760532",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 -This is to inform you that ICICI Bank Limited (Bank), acting through its IFSC Banking Unit, has, today at 9:55 a.m. IST priced USD 500 million Senior Unsecured Fixed Rate Notes under the USD 7.5 billion Global Medium Term Note Programme of the Bank.",
+    "doc_id": "106762397",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106765436",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106766407",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — Disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106766485",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - In continuation to our earlier letter dated August 31, 2026, please note that ICICI Bank Limited (Bank), acting through its IFSC Banking Unit, has today completed the issuance of USD 500 million Senior Unsecured Fixed Rate Notes (Notes) under the USD 7.5 billion Global Medium Term Note ",
+    "doc_id": "106769069",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106770896",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — Disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106773134",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106776694",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — Disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulation, 2015",
+    "doc_id": "106780653",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — Disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106782823",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Updates — 'Filing of Annual Securities Report with Director of Kanto Regional Finance Bureau'.",
+    "doc_id": "106784816",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI( Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106795115",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Updates — 'Filing of amendment to the Annual Securities Report filed with Director of Kanto Regional Finance Bureau on September 18, 2026'.",
+    "doc_id": "106801199",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106805014",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106806060",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — Call with media on financial results for the quarter and six months ended September 30, 2026.",
+    "doc_id": "106814796",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Outcome of Board Meeting — ICICI Bank Limited has submitted to the Exchange, the unaudited financial results of the Bank (standalone and consolidated) for the quarter and six months ended September 30, 2026.",
+    "doc_id": "106821125",
+    "opened": false
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Outcome of Board Meeting — ICICI Bank Limited has informed the Exchange that the Board at its meeting held today, inter alia, approved the filing of an application with RBI seeking its approval for the continuation of Mr. Pradeep Kumar Sinha as a Non-executive Part-time Chairperson of the Bank for a further period from July 1, 2027 till February 16, 2029 which is within his tenure as Independent Director approved by the Boa",
+    "doc_id": "106821131",
+    "opened": false
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106838744",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "General Updates — Disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106853322",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — Disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106857193",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "General Updates — Disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulation, 2015.",
+    "doc_id": "106870358",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106872569",
+    "opened": true
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — 'Intimation regarding shifting of Corporate Office of the RTA of the Bank'.",
+    "doc_id": "106874377",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — Disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106882580",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - This is to inform you that ICICI Bank Limited, acting through its IFSC Banking Unit, has, today, at 3:25 p.m. IST priced USD 60 million Senior Unsecured Floating Rate Notes under the USD 7.5 billion Global Medium Term Note Programme of the Bank.",
+    "doc_id": "106884003",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "ICICI Bank is a large Indian private-sector bank that takes deposits and lends to retail, rural, small-business and corporate customers, and owns life insurance, general insurance, asset management, broking and housing finance subsidiaries. At 30 September 2026 its loan book of ₹18,315.80 billion was 51.6% retail and rural (mortgages are 56.2% of that), 21.2% business banking, 19.4% domestic corporate and 7.8% overseas. Deposits were ₹20,498.74 billion, of which 36.1% were current and savings accounts. Retail, rural and business banking customers produced about 75% of fee income in the latest quarter.",
+  "new": [
+   {
+    "name": "FCNR (B) deposit mobilisation and loans against those deposits",
+    "kind": "product",
+    "what": "Under a Reserve Bank of India swap facility the bank raised about US$18 billion of three-to-five-year foreign-currency deposits from non-resident Indians between late June and August 2026, more than management first expected. About US$10 billion came with loans from the bank's own overseas branches, about US$3.6 billion with loans from partner banks, and over US$4 billion was customers' own money. The bank funded its loans partly with about US$3.55 billion of dollar bonds. This lifted total deposits 11.8% and total loans 12.3% in one quarter and took the overseas loan book from 3.1% to 7.8% of loans.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Activity started towards the end of June 2026; deposits were raised during the July-September 2026 quarter, with mobilisation up to 31 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The excess liquidity is to be 'deployed over the next two quarters'; management expects a further fall in margin in the December 2026 quarter and a pickup from the March 2027 quarter. No revenue target is given.",
+     "market": null
+    },
+    "numbers_note": "The filing of 2 September 2026 gives gross mobilisation of about US$17.88 billion (about ₹1,702 billion, or ₹1,70,200 crore) and loans against the deposits of about US$9.00 billion (about ₹856 billion, or ₹85,600 crore), at the exchange rate of 31 August 2026 and described as provisional and unaudited. The documents give no interest income or profit figure for the programme. Landed cost is stated as about 6.5% including hedging.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The documents give no revenue figure, so this is sized from the balance sheet: the ₹1,702 billion of deposits is about 8% of total deposits of ₹20,498.74 billion, and the deposits plus the ₹856 billion of loans against them equal roughly 9% of total assets of ₹27,252.87 billion. The money stays for three to five years, and the overseas part earns a much thinner margin than the domestic book, so the share of income should be somewhat below the share of the balance sheet.",
+    "earnings_effect": "Management calls it earnings accretive but dilutive to margin. Net interest margin fell to 4.18% from 4.28% (excluding tax-refund interest), and a further fall is expected in the December quarter before recovery. The overseas book earns about a 1% margin against 4%-plus domestically. The deposits are exempt from SLR, CRR and priority-sector requirements. Processing fees on the loans were broadly offset by the cost of the wholesale funds raised.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Bank has mobilised gross FCNR (B) deposits of about $18 billion, pursuant to Reserve Bank of India’s swap facility"
+     },
+     {
+      "doc": "T1",
+      "quote": "The FCNR (B) deposits were raised during Q2. So, the full impact of this on the average balance sheet will come in Q3, and we will see a further moderation in margins, offset a little bit by the rate hike, which has already taken place."
+     },
+     {
+      "doc": "F085",
+      "quote": "Loans provided by international branches and subsidiaries of the Bank against such deposits are ~ USD 9.00 billion (~ ₹ 856 billion)."
+     }
+    ],
+    "watch": "This was a one-off scheme; the profit it adds depends on deploying the surplus funds at good rates over the next two quarters, and the bank has declined to quantify the margin drag or the bulk deposits it replaced."
+   },
+   {
+    "name": "Jewel (gold) loans",
+    "kind": "product",
+    "what": "Loans against gold jewellery have been a focus area for a little over a year and the book grew 79.4% in a year to ₹557.94 billion. Management says the product is no longer only rural and is spreading across urban customers and all geographies. Growth slowed to 4.5% in the latest quarter while the bank aligned its processes with new RBI guidelines.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "A focus area 'for about a little over a year' as of October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 79.4,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No target; management says 'it's a matter of time, and we would expect volumes to pick up there.'",
+     "market": null
+    },
+    "numbers_note": "The loan book was ₹557.94 billion (₹55,794 crore) at 30 September 2026 against ₹311.03 billion a year earlier; this is a loan balance, not revenue. It is 5.9% of the retail and rural book and about 3% of total loans (₹557.94 billion over ₹18,315.80 billion). The growth figure is growth in the loan book.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The book is about 3% of total loans today and grew 79.4% in a year, but only 4.5% in the latest quarter. The documents give no yield or income figure, so the band rests on its share of the loan book.",
+    "earnings_effect": "Not stated, beyond management saying the portfolio is fully secured and it is comfortable growing it.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The gold loan has been a sort of focus area for us for about a little over a year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Jewel loans grew by 79.4% year-on-year and 4.5% sequentially."
+     },
+     {
+      "doc": "T1",
+      "quote": "The sequential growth has come off as we have been aligning our processes and the distribution as well as various operational risk management measures towards the new RBI guidelines and making sure that we do the business in full compliance."
+     }
+    ],
+    "watch": "Growth has already slowed sharply under the new RBI rules, and the high yearly figure partly reflects a small base."
+   },
+   {
+    "name": "ICICI Prudential Pension Funds Management becomes a direct, wholly owned subsidiary",
+    "kind": "acquisition",
+    "what": "The bank bought 100% of the pension fund manager from its own life insurance subsidiary on 12 January 2026, after RBI and pension-regulator approvals. It was previously a step-down subsidiary. Management's reason is that selling pension products to the bank's own customers should work better with the bank as direct owner.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Proposed 19 July 2025; completed 12 January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The October 2026 presentation shows the bank's equity investment in ICICI Pension Funds Management at ₹2.04 billion (₹204 crore). No revenue or profit figure is given for the business.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The bank's investment is ₹2.04 billion against consolidated sales of ₹206,191 crore, and the documents give no revenue, assets or target for the pension business.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F020",
+      "quote": "The Bank now holds 100% shareholding in ICICI PFM and ICICI PFM has become a wholly owned subsidiary of the Bank."
+     },
+     {
+      "doc": "T5",
+      "quote": "We do believe that the synergy with the Bank will be better and the business will be able to expand in a much better fashion."
+     }
+    ],
+    "watch": "The business already existed in the group; nothing in the documents shows it growing faster under the bank."
+   },
+   {
+    "name": "Enterprise AI platform",
+    "kind": "technology",
+    "what": "The bank has built an in-house platform on which teams develop and run AI and generative-AI tools. Stated uses include software development, cybersecurity, customer onboarding, fraud detection, portfolio monitoring, document extraction and customer service. Management describes this as early days, with the present emphasis on governance and controls, and gives no cost or saving figure.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "First described on the July 2026 results call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No spend, revenue or saving is given for AI. Total technology expenses were about 11.2% of operating expenses in the first half of FY2027.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an internal efficiency tool, not a product that is sold, and the documents give no figure to size its effect on revenue or cost.",
+    "earnings_effect": "Not stated. Management says the result must eventually show in profit before tax and that it does not expect a material effect on employee numbers.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have built an enterprise AI platform that enables teams to develop and deploy AI and Generative AI solutions in a secure environment."
+     },
+     {
+      "doc": "T2",
+      "quote": "If the cost becomes too high, we will recalibrate our strategy."
+     }
+    ],
+    "watch": "No measurable benefit has been reported, and management has said it will pull back if costs run too high."
+   },
+   {
+    "name": "Co-lending arrangements",
+    "kind": "product",
+    "what": "The bank has recently begun lending jointly with partner lenders. Management said in April 2026 that the portfolio was under ₹1,500 crore, not material, and that it would continue to pursue these opportunities. The later calls do not mention it.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described in April 2026 as 'a relatively recent thing which has started'",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The portfolio was stated as less than ₹1,500 crore in April 2026, against retail plus SME portfolios of close to ₹9 lakh crore; this is a loan balance, not revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "A portfolio of under ₹1,500 crore is well under 0.1% of a loan book of ₹18,315.80 billion, and management gives no growth target.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "I think this is a relatively recent thing which has started."
+     },
+     {
+      "doc": "T4",
+      "quote": "In terms of the portfolio, it is not material at all, and I think we would continue to pursue these co-lending opportunities and see how it pans out."
+     }
+    ],
+    "watch": "A journalist on the April 2026 call put bad loans in this portfolio at close to 5%; management did not confirm or dispute the figure and said it was too early to judge."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-02",
+    "kind": "partnership",
+    "with": "Other banks (unnamed partner banks)",
+    "what": "Partner banks lent to non-resident customers who placed FCNR (B) deposits with ICICI Bank, backed by standby letters of credit issued by ICICI Bank.",
+    "opens": "It let the bank take in about US$3.63 billion of deposits without funding the loans itself.",
+    "value_cr": 34600,
+    "doc": "F085",
+    "quote": "Further, standby letters of credit issued by the Bank to other banks in respect of loans against such deposits would amount to ~ USD 3.63 billion (~ ₹ 346 billion)."
+   },
+   {
+    "date": "2026-09-02",
+    "kind": "acquisition",
+    "with": "ICICI Prudential Life Insurance (shares bought on the stock exchange)",
+    "what": "The bank bought about 2.00% more of its life insurance subsidiary for about ₹14.70 billion between 22 July and 2 September 2026.",
+    "opens": "Nothing new; it keeps the bank's holding above 50% as employee stock options are exercised.",
+    "value_cr": 1470,
+    "doc": "F086",
+    "quote": "Following this, the Bank’s shareholding in ICICI Life stands at approximately 52.8%."
+   },
+   {
+    "date": "2025-12-09",
+    "kind": "acquisition",
+    "with": "Prudential Corporation Holdings Limited",
+    "what": "The bank bought up to 2% more of ICICI Prudential Asset Management from its joint-venture partner just before the asset manager's stock-market listing on 19 December 2025.",
+    "opens": "Nothing new; it raises the bank's majority holding in a listed asset manager.",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "In accordance with the SPA, all the closing conditions have been completed today at 8:42 p.m. and the Bank now holds 53.0% of ICICI AMC’s paid-up equity share capital."
+   },
+   {
+    "date": "2026-01-12",
+    "kind": "acquisition",
+    "with": "ICICI Prudential Life Insurance Company Limited (seller)",
+    "what": "The bank bought 100% of ICICI Prudential Pension Funds Management from its life insurance subsidiary.",
+    "opens": "Direct ownership of the pension fund manager, intended to improve selling to the bank's customers.",
+    "value_cr": null,
+    "doc": "F020",
+    "quote": "The Bank now holds 100% shareholding in ICICI PFM and ICICI PFM has become a wholly owned subsidiary of the Bank."
+   },
+   {
+    "date": "2026-04-01",
+    "kind": "acquisition",
+    "with": "ICICI Venture Funds Management (transfer within the group to ICICI Prudential Asset Management)",
+    "what": "Investment management rights for five private equity, real estate and venture funds moved from the bank's wholly owned venture arm to its listed asset management subsidiary.",
+    "opens": "It gives the asset manager an alternative-funds business; this is a reorganisation inside the group, not a new business for the group.",
+    "value_cr": null,
+    "doc": "F039",
+    "quote": "Accordingly, IPru AMC will be providing investment management services to the following AIFs with effect from April 1, 2026."
+   },
+   {
+    "date": "2026-07-04",
+    "kind": "partnership",
+    "with": "Prudential Corporation Holdings Limited",
+    "what": "A Letter of Undertaking under which Prudential will not exercise certain rights relating to the life insurance joint venture, after Prudential said it was repositioning its India operations through a controlling stake in Bharti Life Insurance.",
+    "opens": "Nothing new commercially; it changes the partner's rights in ICICI Prudential Life, subject to approvals.",
+    "value_cr": null,
+    "doc": "F061",
+    "quote": "ICICI Bank Limited (Bank) has entered into a Letter of Undertaking today i.e. July 4, 2026 at 3:26 p.m. with Prudential Corporation Holdings Limited (Prudential) (Undertaking) pertaining to non-exercise of certain rights by Prudential relating to our subsidiary ICICI Prudential Life Insurance Company Limited"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Multiple AI startups (unnamed)",
+    "what": "The bank is working with startups to explore and develop AI-based banking solutions.",
+    "opens": "Possible new tools for the enterprise AI platform; no detail or value is given.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "The Bank is also working with multiple startups in the area of AI to explore and develop banking solutions."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The RBI's swap facility for FCNR (B) deposits let banks raise long-term foreign-currency deposits from non-residents that are free of reserve and priority-sector requirements.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "As you are aware, these deposits are exempt from SLR, CRR, and PSL requirements, which ensures that these incremental deposits are earning accretive."
+   },
+   {
+    "condition": "Companies are shifting borrowing from bond markets and overseas loans to banks, and are building liquidity buffers; domestic corporate loans grew 30.6% in a year.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Yes, there has been some demand shift from bond market, ECBs, towards bank borrowing."
+   },
+   {
+    "condition": "A rate-hike cycle has begun; about 57% of the bank's domestic loans are linked to the repo rate and other external benchmarks and reprice faster than deposits.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Our house view is that there will probably be two more rate hikes."
+   },
+   {
+    "condition": "Expected-credit-loss provisioning rules take effect from 1 April 2027; management expects the transition to be absorbed by existing provision buffers, with some extra ongoing provisions on stage 2 loans.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "ECL is effective from 1st of April next year."
+   },
+   {
+    "condition": "New RBI measures on the foreign-exchange market, aimed at curbing speculation, are expected to reduce foreign-exchange volumes and add documentation for clients.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Given these measures, we do expect moderation in volumes."
+   }
+  ],
+  "summary": "Little at ICICI Bank is a new business; the one large new thing is the roughly US$18 billion of FCNR (B) deposits raised in the September 2026 quarter under an RBI swap facility. That programme is already significant: the deposits are about 8% of total deposits, and loans against them pushed the overseas book from 3.1% to 7.8% of loans. On balance-sheet share it could be 5-10% of sales for the three to five years the money stays, though the documents give no revenue figure. Management says it adds to earnings but cuts margin, which fell to 4.18% and is expected to fall again in the December quarter before recovering. Jewel loans are the second new growth area, up 79.4% in a year to about 3% of loans, but growth has slowed sharply under new RBI rules. The pension fund subsidiary, the AI platform and co-lending are small or unsized. Still unproven are how profitably the surplus FCNR funds are deployed, whether 30% corporate loan growth lasts once bond markets reopen, and when the ₹12.83 billion agricultural provision is written back.",
+  "nothing_new_because": null
+ }
+}

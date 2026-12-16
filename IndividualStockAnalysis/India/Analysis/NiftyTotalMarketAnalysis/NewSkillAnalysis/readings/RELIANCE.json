@@ -1,0 +1,1417 @@
+{
+ "symbol": "RELIANCE",
+ "stamp": "5ea0f715b57f2a212c7579bad3e0094e",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:20:56",
+ "usage": {
+  "input": 191095,
+  "output": 23233,
+  "seconds": 205
+ },
+ "cost_usd": 2.45808,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1199033.0,
+   "sales_prev_ttm_cr": 999629.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 330601.0,
+   "sales_growth_latest_quarter": 0.2983940963699272,
+   "opm_pct": 17.0,
+   "industry": "Refineries & Marketing",
+   "broad_industry": "Petroleum Products",
+   "market_value_rank": 1
+  },
+  "left_out": [
+   "P2 and older presentations (the pack is full)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106838897",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106702876",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106600643",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106500300",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106837413",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — This is further to the disclosure dated November 8, 2025 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - UBS Annual India Summit and no unpublished price sensitive information was shared/discussed in the said one-on-one meeting.",
+    "doc_id": "106440124",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106443072",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Updates — This is further to the disclosure dated November 12, 2025 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - CLSA India Forum and no unpublished price sensitive information was shared/discussed in the said one-on-one meeting.",
+    "doc_id": "106447959",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Updates — This is further to the disclosure dated November 14, 2025 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting -Morgan Stanley 24th Annual Asia-Pacific Summit and no unpublished price sensitive information was shared/discussed in the said one-on-one meeting.",
+    "doc_id": "106451188",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Updates — This is further to the disclosure dated November 18, 2025 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - JM Financial India Conference and no unpublished price sensitive information was shared/discussed in the said one-on-one meeting.",
+    "doc_id": "106452158",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106456442",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Other Restructuring — Merger of Star Television Productions Limited, a subsidiary of the Company with Star India Private Limited (now known as Jiostar India Private Limited), another subsidiary of the Company, effective November 30, 2025.",
+    "doc_id": "106458344",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Other Restructuring — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 is attached.",
+    "doc_id": "106458666",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Updates — Please find attached a media release by the Company, titled Reliance Industries Limited and Surrey announce their partnership in Oval Invincibles franchise in The Hundred.\"",
+    "doc_id": "106460351",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Acquisition — Investment in Oval Invincibles Limited",
+    "doc_id": "106460547",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Action(s) taken or orders passed — Update to Company s disclosure dated May 03, 2025",
+    "doc_id": "106461214",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Updates — Please find attached a media release by Reliance Consumer Products Limited, asubsidiary of the Company, titled RELIANCE CONSUMER PRODUCTS ACQUIRESTAMIL NADU S HERITAGE NUTRITION BRAND UDHAIYAM .",
+    "doc_id": "106471411",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Other Restructuring — Cessation of Abraham & Thakore Private Limited as subsidiary of the Company",
+    "doc_id": "106472909",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 is attached.",
+    "doc_id": "106476922",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Updates — A media statement issued by the Company is attached.",
+    "doc_id": "106481744",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "News Verification — The Exchange has sought clarification from Reliance Industries Limited with respect to recent news item captioned Reliance denies receiving Russian oil at its Jamnagar refinery in recent weeks. The response from the Company is awaited.",
+    "doc_id": "106488492",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "News Verification — The Exchange has sought clarification from Reliance Industries Limited with respect to recent news item captioned Reliance denies receiving Russian oil at its Jamnagar refinery in recent weeks. The response from the Company is attached.",
+    "doc_id": "106489087",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Outcome of Board Meeting — Reliance Industries Limited has submitted to the Exchange, the consolidated and standalone unaudited financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106499452",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Press Release — a press release dated January 16, 2026, titled \"In continuation of our letter of today's date on the Consolidated and Standalone Unaudited Financial Results for the quarter and nine months ended December 31, 2025, we attach a copy of Media Release being issued by the Company.\".",
+    "doc_id": "106499466",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Other Restructuring — Please find attached disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106505314",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — We wish to inform that the Hon ble National Company Law Tribunal, Amaravati Bench ( NCLT ) vide its order dated January 19, 2026 (order uploaded on the NCLT website on January 28, 2026) has approved the resolution plan submitted by Capri Global Holdings Private Limited with the Company / Reliance Strategic Business Ventures Limited as the Equity Support Provider, for the resolution of SevenHills H",
+    "doc_id": "106511490",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — Please find attached a media release by the Company, titled RELIANCE S JIO STUDIOS BETS ON OSCAR-WINNING SIKHYA ENTERTAINMENT TO DEEPEN CONTENT PLAY .",
+    "doc_id": "106516939",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Acquisition — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 Acquisition of 50.1% equity stake in Sikhya Entertainment Private Limited",
+    "doc_id": "106516972",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Updates — Please find attached a media release by Reliance Consumer Products Limited, a subsidiary of the Company, titled RELIANCE CONSUMER PRODUCTS ACQUIRES MAJORITY STAKE IN AUSTRALIA S GOODNESS GROUP - FOUNDER OF NEXBA .",
+    "doc_id": "106524797",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — Please find attached a media release by Reliance Consumer Products Limited, a subsidiary of the Company, titled RELIANCE CONSUMER PRODUCTS ACQUIRES TAMIL NADU S SOUTHERN HEALTH FOODS .",
+    "doc_id": "106528105",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Acquisition — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 Acquisition of 100% equity stake in Southern Health Foods Private Limited is attached.",
+    "doc_id": "106528134",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — This is further to the disclosure dated February 5, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - Nuvama India Conference 2026 and no unpublished price sensitive information was shared/discussed in the said one-on-one meeting.",
+    "doc_id": "106528768",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Updates — This is further to the disclosure dated February 6, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - Axis Capital Flagship India Conference and no unpublished price sensitive information was shared/discussed in the said one-on-one meeting.",
+    "doc_id": "106530682",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Updates — Please find attached a media release by Reliance Consumer Products Limited, a subsidiary of the Company, titled RELIANCE CONSUMER PRODUCTS PARTNERS WITH NIGERIA S LEADING BUSINESS TGI GROUP.",
+    "doc_id": "106537051",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Updates — This is further to the disclosure dated February 18, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - Kotak Chasing Growth 2026 Investor Conference and no unpublished price sensitive information was shared/discussed in the said one-on-one meeting.",
+    "doc_id": "106542736",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Updates — This is further to the disclosure dated February 19, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - IIFL Global Investors Conference and no unpublished price sensitive information was shared/discussed in the said one-on-one meeting.",
+    "doc_id": "106543773",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Other Restructuring — Reliance Enterprise Intelligence Limited ceasing to be a step-down wholly owned subsidiary and becoming a step-down subsidiary of the Company",
+    "doc_id": "106544803",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Updates — Please find attached a media release by Reliance Consumer Products Limited, a subsidiary of the Company, titled RELIANCE CONSUMER PRODUCTS SIGNS MOU WITH FINNISH FOODS MAJOR FAZER.",
+    "doc_id": "106551333",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Updates — Please find attached a media release by Reliance Retail Limited, a subsidiary of the Company, titled Reliance Retail Limited Acquires Pahadi Local Brand along with Business, Strengthening Its Commitment to Purpose-Led Beauty and Wellness Brands.",
+    "doc_id": "106552900",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Updates — This is further to the disclosure dated March 4, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - JP Morgan India Forum and no unpublished price sensitive information was shared/discussed in the said one-on-one meeting.",
+    "doc_id": "106554098",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Updates — 'Media Statement'.",
+    "doc_id": "106554163",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Updates — Please find attached a media release by the Company, titled RELIANCE INDUSTRIES SIGNS LANDMARK GREEN AMMONIA BINDING LONG-TERM OFFTAKE AGREEMENT WITH SAMSUNG C&T.",
+    "doc_id": "106558512",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 is attached.",
+    "doc_id": "106559913",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Updates — Statement",
+    "doc_id": "106570493",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 is attached.",
+    "doc_id": "106575513",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Sale or disposal — Sale of 100% stake in Reliance Projects & Property Management Services Limited",
+    "doc_id": "106588915",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Other Restructuring — Please find attached a disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106597365",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — Please find attached a media release by the Company, titled TIME to Bring TIME100 Next to India for the First Time in Partnership with Reliance.",
+    "doc_id": "106599111",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Outcome of Board Meeting — In continuation of our letter dated April 17, 2026, we wish to inform you that the Board of Directors of the Company, at its meeting held today, has inter alia:1. approved the Audited Financial Statements (Consolidated and Standalone) for the financial year ended March 31, 2026 and the Audited Financial Results (Consolidated and Standalone) for the quarter and year ended March 31, 2026, as recomme",
+    "doc_id": "106599908",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Press Release — In continuation of our letter of today's date on the Audited Financial Results (Consolidated and Standalone) for the quarter and and year ended March 31, 2026, we attach a copy of Media Release being issued by the Company.",
+    "doc_id": "106599923",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — Please find attached a media release by Reliance Retail Limited, a subsidiary of the Company, titled Reliance Retail Acquires Priyanka Chopra Jonas s Anomaly, Accelerating Expansion of Its Beauty Portfolio.",
+    "doc_id": "106605758",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Acquisition — Update on acquisition of 100% equity stake of Kandla GHA Transmission Limited",
+    "doc_id": "106612734",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Sale or disposal — BAM DLR Kolkata Private Limited (BAM DLR) was an associate of the Company. BAM DLR was a non-operating company.BAM DLR has informed us, on May 19, 2026 at 2:30 p.m., that pursuant to the approval of its Board, BAM DLR has been voluntarily struck by the Register of Companies with effect from May 19, 2026.Accordingly, BAM DLR has ceased to be an associate of the Company.",
+    "doc_id": "106631294",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Sale or disposal — Roptonal Limited (Roptonal), a step-down subsidiary of the Company, incorporated in the Republic of Cyprus commenced member s voluntary liquidation and the affairs of Roptonal have been wound up. Necessary report for dissolution of Roptonal has been filed under The Companies Law with the Department of Insolvency, Ministry of Energy, Commerce and Industry, Republic of Cyprus on May 18, 2026. In ter",
+    "doc_id": "106631777",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Updates — Please find attached a media release by RISE Worldwide Limited, a subsidiary of the Company, titled MLB ANNOUNCES PARTNERSHIP WITH RISE WORLDWIDE TO ACCELERATE GROWTH OF BASEBALL IN INDIA.",
+    "doc_id": "106632307",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — The Forty-ninth Annual General Meeting (Post - IPO) of the members of the Company will be held on Friday, June 19, 2026 at 2:00 P.M. (IST) through Video Conferencing / Other Audio Visual Means.",
+    "doc_id": "106643838",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Updates — The Business Responsibility and Sustainability Report of the Company for the financial year 2025-26, is attached.",
+    "doc_id": "106645103",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Updates — This is further to the disclosure dated May 26, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - BofA India Conference 2026 and no unpublished price sensitive information was shared/discussed in the said one-on-one meeting.",
+    "doc_id": "106651492",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — Update to disclosures dated 24-03-2017 and 05-11-2020 under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106652580",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Updates — This is further to the disclosure dated May 27, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - Morgan Stanley India Investment Forum 2026 and no unpublished price sensitive information was shared/discussed in the said one-on-one meeting.",
+    "doc_id": "106652817",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — This is further to the disclosure dated June 2, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - Citi India Conference 2026 and no unpublished price sensitive information was shared/discussed in the said one-on-one meeting.",
+    "doc_id": "106656297",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Updates — 'Presentation on Item Nos. 6 and 7 of the notice of the 49th Annual General Meeting (Post-IPO) of the Company'.",
+    "doc_id": "106657488",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Updates — This is further to the disclosure dated June 4, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - ICICI Securities India Investor Conference 2026 and no unpublished price sensitive information was shared/discussed in the said one-on-one meeting.",
+    "doc_id": "106659088",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Updates — Please find attached a media release by the Company, titled Reliance and Meta to Develop AI-Enabled Data Centre in Jamnagar, Gujarat.",
+    "doc_id": "106659397",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-06-14",
+    "title": "Updates — Please find attached a media release by Jio Platforms Limited, a subsidiary of the Company, titled Jio Platforms Surges into Global Top 20 in latest WIPO Patents Ranking.",
+    "doc_id": "106662906",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — Proposed Initial Public Offer of Jio Platforms Limited",
+    "doc_id": "106667822",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Updates — Chairman's Statement delivered at the Forty-ninth Annual General Meeting (Post-IPO) of the Company",
+    "doc_id": "106668083",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — Proposed Initial Public Offer of Jio Platforms Limited",
+    "doc_id": "106668105",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Updates — Please find attached a media release by Karkinos Healthcare Private Limited, a subsidiary of the Company, titled Reliance-owned Karkinos Healthcare crosses one lakh HPV DNA tests, strengthening India s cervical cancer prevention efforts.",
+    "doc_id": "106672617",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106687695",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Other Restructuring — This is to inform that REC US Holdings, Inc., a step-down wholly owned subsidiary of the Company, had voluntarily filed a certificate of dissolution with the Secretary of State of Delaware on July 6, 2026 and has been dissolved effective the said date. Accordingly, REC US Holdings, Inc. has ceased to be a subsidiary of the Company with effect from the aforesaid date.REC US Holdings, Inc. was a non",
+    "doc_id": "106691045",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Outcome of Board Meeting — Please find attached Consolidated and Standalone unaudited financial results for the quarter ended June 30, 2026.",
+    "doc_id": "106701986",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Press Release — In continuation of our letter of today''s date on the Consolidated and Standalone Unaudited Financial Results for the quarter ended June 30, 2026, we attach a copy of media release being issued by the Company",
+    "doc_id": "106702014",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Updates — Presentation on the resolutions proposed for shareholders approval vide Postal Ballot Notice dated July 17, 2026 is attached.",
+    "doc_id": "106710951",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Other Restructuring — Radisys Cayman Limited, a step-down subsidiary of the Company, incorporated under the laws of Cayman Islands, has been merged with its holding company Radisys International LLC (incorporated in the State of Delaware), w.e.f. July 31, 2026.",
+    "doc_id": "106721173",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Updates — This is further to the disclosure dated August 7, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - Emkay Confluence 2026 and no unpublished price sensitive information was shared/discussed in the said one-on-one meeting.",
+    "doc_id": "106740135",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Updates — Please find attached a media release by the Company, titled Reliance Industries and Rolls-Royce announce strategic intent to partner and develop India's indigenous combat engine for the Advanced Medium Combat Aircraft (AMCA) programme.",
+    "doc_id": "106744908",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "News Verification — The Exchange has sought clarification from Reliance Industries Limited with respect to recent news item captioned SC slaps Rs 10 lakh fine on Reliance Industries for delaying NTPC gas supply suit. The response from the Company is awaited.",
+    "doc_id": "106747081",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "News Verification — The Exchange has sought clarification from Reliance Industries Limited with respect to recent news item captioned SC slaps Rs 10 lakh fine on Reliance Industries for delaying NTPC gas supply suit. The response from the Company is attached.",
+    "doc_id": "106748525",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — This is further to the disclosure dated August 13, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - Motilal Oswal's 22nd Annual Global Investor Conference and no unpublished price sensitive information was shared/discussed in the said one-on-one meeting.",
+    "doc_id": "106748842",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Updates — Observation Letter on the Draft Red Herring Prospectus for the proposed Initial Public Offer of Jio Platforms Limited",
+    "doc_id": "106760743",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Updates — Media Statement",
+    "doc_id": "106760809",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Other Restructuring — Roptonal Limited (Roptonal), a step-down subsidiary of the Company, stands dissolved with effect from August 18, 2026, as per the certificate dated September 4, 2026 issued by the Department of Insolvency, Republic of Cyprus.",
+    "doc_id": "106771467",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Updates — This is further to the disclosure dated September 7, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - UBS India Summit 2026 and no unpublished price sensitive information was shared/discussed in the said one-on-one meeting.",
+    "doc_id": "106778096",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Updates — This is further to the disclosure dated September 11, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - Jefferies India Forum 2026 and no unpublished price sensitive information was shared/discussed in the said one-on-one meeting.",
+    "doc_id": "106783625",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Updates — This is further to the disclosure dated September 16, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - J.P. Morgan India Conference 2026 and no unpublished price sensitive information was shared/discussed in the said one-on-one meeting.",
+    "doc_id": "106786607",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Updates — This is further to the disclosure dated September 17, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - CITIC CLSA Investors' Forum 2026 and no unpublished price sensitive information was shared/discussed in the said one-on-one meeting.",
+    "doc_id": "106789883",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Updates — This is further to the disclosure dated September 21, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - BofA Asia Pacific Conference 2026 and no unpublished price sensitive information was shared/discussed in the said one-on-one meeting.",
+    "doc_id": "106792186",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 is attached.",
+    "doc_id": "106810410",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — Proposed Initial Public Offer of Jio Platforms Limited - filing of the Red Herring Prospectus.",
+    "doc_id": "106817653",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — Proposed Initial Public Offer of Jio Platforms Limited.",
+    "doc_id": "106817804",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Updates — The newspaper clippings of the advertisement on the captioned subject published today are enclosed.",
+    "doc_id": "106821332",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Updates — Please find attached a media statement issued by the Company.",
+    "doc_id": "106823997",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "General Updates — Initial Public Offer of Jio Platforms Limited",
+    "doc_id": "106827783",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "General Updates — Trading in equity shares of Jio Platforms Limited (JPL) will commence from October 28, 2026.Further, a meeting of board of directors of JPL is scheduled to be held on Friday, October 30, 2026, inter alia, to consider and approve the standalone and consolidated unaudited financial results of JPL for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106831152",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Other Restructuring — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 Voluntary strike off of Hamleys (Franchising) Limited",
+    "doc_id": "106833561",
+    "opened": false
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — In continuation of our letter dated October 27, 2026, we wish to inform you that the Board of Directors of the Company, at its meeting held today, has, inter alia:1. approved the unaudited Financial Results (Consolidated and Standalone) for the quarter and half year ended September 30, 2026; and2. passed an enabling resolution authorising the issuance of listed, secured / unsecured, redeemable non",
+    "doc_id": "106837394",
+    "opened": false
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — In continuation of our letter dated October 27, 2026, we wish to inform you that the Board of Directors of the Company, at its meeting held today, has, inter alia:1. approved the unaudited Financial Results (Consolidated and Standalone) for the quarter and half year ended September 30, 2026; and2. passed an enabling resolution authorising the issuance of listed, secured / unsecured, redeemable non",
+    "doc_id": "106837395",
+    "opened": false
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — In continuation of our letter of today's date on the Unaudited Financial Results (Consolidated and Standalone) for the quarter and half year ended September 30, 2026, we attach a copy of media release being issued by the Company.",
+    "doc_id": "106837406",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Updates — This is further to the disclosure dated November 6, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - CLSA India Forum and no unpublished price sensitive information was shared/discussed in the said one-on-one meeting.",
+    "doc_id": "106862826",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Updates — This is further to the disclosure dated November 12, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - JM Financial India Conference and no unpublished price sensitive information was shared/discussed in the said one-on-one meeting.",
+    "doc_id": "106864030",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Updates — This is further to the disclosure dated November 13, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - Morgan Stanley 25th Annual Asia-Pacific Summit and no unpublished price sensitive information was shared/discussed in the said one-on-one meeting.",
+    "doc_id": "106866520",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — Change in the Corporate Office address of KFin Technologies Limited, Registrar and Transfer Agent (RTA) of the Company with effect from December 1, 2026.",
+    "doc_id": "106874756",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106875584",
+    "opened": false
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — Update to disclosure dated March 4, 2025 on the KG D6 Gas Migration Claims against RelianceIndustries Limited (RIL) by Government of India (GoI)",
+    "doc_id": "106884602",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Press Release — a press release dated December 11, 2026, titled Gas Migration Dispute Settlement Agreement with RIL restores Govt. with principal and interest at current exchange rate .",
+    "doc_id": "106884613",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Reliance Industries is a conglomerate selling refined fuels and petrochemicals (Oil to Chemicals, O2C), telecom and digital services (Jio Platforms), retail (Reliance Retail), upstream gas (KG D6 and coal-bed methane), media (JioStar) and packaged consumer goods (Reliance Consumer Products). In the September 2026 quarter consolidated gross revenue was ₹362,268 crore and EBITDA ₹62,409 crore. Of that EBITDA, O2C was ₹25,203 crore (about 40%), Digital Services ₹22,223 crore (about 36%), Retail ₹6,120 crore (about 10%), Oil and Gas ₹4,901 crore (about 8%) and Others ₹3,962 crore (about 6%). O2C revenue was ₹231,601 crore, Retail gross revenue ₹91,716 crore and Jio Platforms operating revenue ₹40,475 crore.",
+  "new": [
+   {
+    "name": "New Energy giga complex (solar, batteries, Kutch renewable power, green fuels)",
+    "kind": "business_line",
+    "what": "Reliance is building an integrated solar manufacturing chain (polysilicon, ingot, wafer, cell, module, glass) and a battery storage factory at Jamnagar, and will install the output on about 550,000 acres at Kutch to make round-the-clock renewable power for its own refinery, data centres and green ammonia. By October 2026 module capacity was over 6 gigawatt and cell capacity near 5 gigawatt, both heading to 20 gigawatt in the first half of 2027, with the battery pack facility (up to 40 gigawatt-hour) due in the same half and cells late in 2027. A binding long-term green ammonia offtake has been signed with Samsung C&T.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Module and cell lines were commissioned during FY26; management expects revenue and earnings contribution from FY28.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 75000,
+     "target": "20 gigawatt of integrated solar manufacturing and 40 gigawatt-hour of battery capacity (to be scaled to 100 gigawatt-hour or more); earnings contribution starting in FY2028",
+     "market": null
+    },
+    "numbers_note": "₹75,000 crore is the amount management said in January 2026 was committed for the manufacturing ecosystem, mostly spent or committed. Expansion and Kutch generation capex are not given, and no revenue figure is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacities in gigawatts and a start year (FY28) but no revenue, price or rupee target. Most of the power is meant for captive use, which would show up as lower energy cost, not as sales.",
+    "earnings_effect": "Investment phase with no earnings yet; management says earnings contribution starts in FY28 and that captive round-the-clock green power should lower power cost across the chain.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And on new energy, I just wanted to say that it is accelerating and we see the benefit, earnings contribution definitely starting in FY 2028."
+     },
+     {
+      "doc": "T1",
+      "quote": "When it comes to the solar value chain, as indicated, I think our module capacity is now six plus gigawatt, and we will be achieving up to 20 gigawatt early next year."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think we have already given the indication that we will see the revenues for FY2028 from the new energy complex."
+     }
+    ],
+    "watch": "As of October 2026 the first module had not yet been installed at Kutch, the upstream plants (polysilicon, ingot, wafer, glass) and battery cells were still to be commissioned, and no revenue or return figure has been given."
+   },
+   {
+    "name": "Reliance Consumer Products (FMCG brands: Campa, Independence and others)",
+    "kind": "business_line",
+    "what": "Reliance's own packaged consumer goods business was demerged from Retail and became a direct subsidiary on 1 December 2025. It sells beverages (Campa), daily essentials (Independence, Good Life, Udhaiyam), home and personal care, biscuits and, from Q2 FY27, ice cream (Bombay Creamery). It reaches about 3 million outlets through 5,000+ distributors and is building beverage lines and integrated food parks. It has also entered Australia, Kenya, Nigeria, the Gulf and Malaysia.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "RCPL's inception was in 2022; it became a direct subsidiary of RIL on 1 December 2025.",
+    "numbers": {
+     "revenue_cr": 8266,
+     "revenue_period": "Q2 FY27 (quarter to September 2026), gross revenue",
+     "share_of_sales_pct": 2.5,
+     "growth_pct": 60,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "take this to Rs.1 lakh Crores on FY2030",
+     "market": null
+    },
+    "numbers_note": "The share is RCPL gross revenue of ₹8,266 crore against the latest-quarter sales of ₹330,601 crore given above, so it is only approximate. Growth is the stated 1.6 times year on year. H1 FY27 revenue was ₹16,900 crore and FY26 revenue ₹22,000 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The stated target of ₹1 lakh crore by FY2030 is about 8% of the trailing sales of ₹1,199,033 crore. Today's run rate (H1 FY27 ₹16,900 crore, about ₹33,800 crore annualised) is under 3%.",
+    "earnings_effect": "About breakeven at EBITDA; management is prioritising market share and capacity and says EBITDA will improve with scale.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, in Q2, we delivered a revenue of Rs.8,266 Crores, which is 1.6 times year-on-year growth right now."
+     },
+     {
+      "doc": "T2",
+      "quote": "we have anyway announced the target is to kind of take this to Rs.1 lakh Crores on FY2030."
+     },
+     {
+      "doc": "T2",
+      "quote": "yes, we are breakeven on EBITDA terms, but EBITDA will improve as a scale and all the supply chain is kind of put it across"
+     }
+    ],
+    "watch": "Reaching ₹1 lakh crore needs roughly a tripling from the current run rate in about three years, much of today's revenue is low-margin staples, and profitability is not yet demonstrated."
+   },
+   {
+    "name": "Retail digital and quick commerce (JioMart hyperlocal, Ajio Rush, Shein)",
+    "kind": "business_line",
+    "what": "Reliance Retail is deliberately giving up near-term profit to build online and quick-delivery commerce on top of its roughly 20,000 stores and added dark stores. More than 5,000 stores in 1,000+ cities are on the JioMart network, grocery is delivered in under 30 minutes and electronics and fashion in about two hours. Management calls FY27 the investment year and expects the scale to turn into profit in FY28 and FY29.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Margins began to fall as quick commerce scaled from Q3 FY26 (October to December 2025); the three-year plan was set out in July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 42,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "What we are saying is we are looking to double our absolute EBITDA number.",
+     "market": null
+    },
+    "numbers_note": "Growth is grocery B2C online revenue, year on year, in Q2 FY27. No rupee figure for online revenue is disclosed. Total Retail gross revenue was ₹91,716 crore in the quarter. The EBITDA doubling target is for Retail as a whole over about three years.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only growth rates and share gains (online share of grocery B2C up 270 basis points, apparel and footwear up 100 basis points), not online revenue. Retail as a whole is ₹91,716 crore a quarter, growing 6.4%.",
+    "earnings_effect": "Negative for now: Q2 FY27 Retail EBITDA fell 10.2% year on year to ₹6,120 crore, margin fell 120 basis points to 7.8% and profit after tax fell 24.3%. Management expects it to add to absolute EBITDA from next year and says online is structurally lower margin but needs less capital.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have been trading off short term earnings growth to build a very scalable digital commerce platform."
+     },
+     {
+      "doc": "P1",
+      "quote": "Grocery B2C online revenue up 42% YoY; online share up 270 bps in Grocery B2C, 100 bps in Apparel & Footwear"
+     },
+     {
+      "doc": "T1",
+      "quote": "Once you set up infrastructure every incremental order is accretive."
+     }
+    ],
+    "watch": "Online grocery growth slowed to 42% (an analyst called it underwhelming against quick-commerce peers), discounting among six players is steep, and management itself says the EBITDA-doubling target could slip by a year."
+   },
+   {
+    "name": "AI data centres at Jamnagar (Meta and own capacity)",
+    "kind": "business_line",
+    "what": "Reliance's intelligence business is building AI data centres at Jamnagar, powered by its own green energy. It announced a 168-megawatt data centre for Meta in June 2026, for which it provides building, power, network and managed services while the hyperscaler pays for the GPUs. It is also completing 44 megawatt of its own capacity and planning another 120 megawatt.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "The Meta data centre was announced on 10 June 2026; the 44 megawatt is expected within four to six months of October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No contract value, capex or revenue is stated; the Meta commissioning timeline is described as commercially sensitive.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only megawatts (168 for Meta, 44 under way, 120 planned) and no price, revenue or return.",
+    "earnings_effect": "Not stated; it is funded on Reliance's own balance sheet for now, with partners possible later.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "the development of a data center, 168-megawatt data center in Jamnagar, where we as a group would be providing end-to-end services."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, on capex 44 megawatt is something that we are in the process of getting it done, so I think the next four to six months that will be done."
+     },
+     {
+      "doc": "T1",
+      "quote": "Plan wise, we are thinking about another 120-megawatt, but that will take some time"
+     }
+    ],
+    "watch": "Nothing is commissioned yet and the economics are undisclosed."
+   },
+   {
+    "name": "Jio fixed wireless home broadband (JioAirFiber)",
+    "kind": "product",
+    "what": "Jio connects homes and offices wirelessly over the last mile using its 5G network and its own proprietary radio technology, which is faster and cheaper to roll out than fibre. It reached about 15.1 million connections by September 2026, more than half of Jio's 30 million fixed broadband base, with over 78% of India's fixed wireless market. Jio says it is adding every second new broadband home in India.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The documents do not give a launch date; AirFiber homes grew from 11.5 million in December 2025 to about 15.1 million in September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we see visibility of high teen growth for Jio",
+     "market": null
+    },
+    "numbers_note": "Revenue from fixed wireless is not disclosed. The high-teen growth statement is for Jio as a whole.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "As an illustration only: 15.1 million connections at the connectivity ARPU of ₹218.8 a month is roughly ₹4,000 crore a year, about 0.3% of trailing sales of ₹1,199,033 crore, and management says home ARPU is not necessarily higher than mobile. Even several times that stays under 2%.",
+    "earnings_effect": "Not stated separately. Jio Platforms' EBITDA margin rose 250 basis points to 54.1% in Q2 FY27, but promotional offers in the Homes business were said to be holding back ARPU.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "30 Mn fixed broadband subscriber base; FWA accounts for more than 50% of the current base"
+     },
+     {
+      "doc": "T1",
+      "quote": "And we do expect that to ramp up in the coming quarters."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are able to, in our minds at least, we see visibility of high teen growth for Jio"
+     }
+    ],
+    "watch": "Home broadband is being sold on promotional offers and its revenue and margin are not disclosed, so its contribution to group sales cannot be verified."
+   },
+   {
+    "name": "Jio digital services beyond connectivity (cloud, managed services, IoT, content, technology exports)",
+    "kind": "product",
+    "what": "On top of connectivity, Jio Platforms sells cloud, managed Wi-Fi and security, IoT, content and other services to homes and enterprises, built on its own technology stack. This layer was growing about 20% a year, faster than connectivity, and Jio now also intends to take its technology to international markets. Jio Platforms listed on 28 October 2026 after a ₹30,188 crore IPO.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Described as outpacing connectivity growth over the last several quarters as of July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 20,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Digital services revenue is not stated as such. As an indicator, Jio Platforms' consolidated operating revenue (₹40,475 crore) less that of its connectivity subsidiary RJIL (₹35,307 crore) was about ₹5,170 crore in Q2 FY27. The 20% growth is the figure given for Q1 FY27.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The roughly ₹5,170 crore quarterly gap is about ₹20,700 crore a year, or 1.7% of trailing sales of ₹1,199,033 crore. Three years of 20% growth would take it to about ₹36,000 crore, or about 3%.",
+    "earnings_effect": "Currently lower margin than connectivity because Jio is investing; management expects margins to rise with scale and says technology products normally earn more than connectivity.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The digital services growth is 20% year-on-year, which outpaces the connectivity growth, which has been the trend over the last several quarters."
+     },
+     {
+      "doc": "T2",
+      "quote": "normally tech services and products would have much higher margin than connectivity, but for now we are investing in those and the margin is therefore still low or lower than connectivity"
+     },
+     {
+      "doc": "P1",
+      "quote": "Leveraging Technology IP for international markets"
+     }
+    ],
+    "watch": "Revenue and margin for this layer are not disclosed and international sales of Jio's technology are an intention with no figures."
+   },
+   {
+    "name": "JioStar (merged media business and JioHotstar streaming)",
+    "kind": "business_line",
+    "what": "JioStar is the merged television and streaming business that began on 14 November 2024, combining entertainment channels, sports rights and the JioHotstar app. The app had about 440 million monthly users in Q2 FY27 and peaked above 700 million during IPL 2026. It has added in-app food ordering with Swiggy, ChatGPT-based search and a micro-drama hub, and launched in Singapore, the UK and Canada.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The merger took effect on 14 November 2024.",
+    "numbers": {
+     "revenue_cr": 6806,
+     "revenue_period": "Q2 FY27 (quarter to September 2026), operating revenue",
+     "share_of_sales_pct": 2.1,
+     "growth_pct": 10,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The share is against the latest-quarter sales of ₹330,601 crore. Revenue is seasonal: ₹10,946 crore in the IPL quarter (Q1 FY27) and ₹6,896 crore in Q3 FY26.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Three of the last four quarters add to ₹24,648 crore (Q4 FY26 is not stated), already about 2% of trailing sales of ₹1,199,033 crore. At the stated 10 to 14% growth it stays in the 2 to 5% band.",
+    "earnings_effect": "Profitable: Q2 FY27 EBITDA was ₹1,502 crore, but that was down 14% year on year with margin at 22.1% against 28.1%. Linear TV advertising is weak and digital advertising and subscription are growing.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In this quarter, we exited the quarter with a total MAU of 440 million, comparable to 400 million in the same quarter last year."
+     },
+     {
+      "doc": "P1",
+      "quote": "Launched JioHotstar in Singapore, the UK and Canada"
+     },
+     {
+      "doc": "T1",
+      "quote": "IPL and marquee properties like this are a very core part of our strategic agenda, but we will address this objectively once the tender comes out"
+     }
+    ],
+    "watch": "The IPL rights come up for renewal in early 2027 and IPL is the platform's biggest acquisition funnel; management says it will bid, but with discipline on price."
+   },
+   {
+    "name": "Three new ethane carriers (more US ethane for the crackers)",
+    "kind": "capacity",
+    "what": "Reliance ordered three additional very large ethane carriers to bring more US ethane to its crackers. One is operating, the second was delivered in October 2026 and the third is due shortly. Ethane and refinery off-gas already feed about 70% of its ethylene, and ethane was far cheaper to crack than naphtha in the quarter.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "The first new vessel was delivered around July 2026 and the second in October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "with all the three ships are there we will be substantially higher than that number",
+     "market": null
+    },
+    "numbers_note": "The number referred to in the target is the original system design of about 1.6 million tonnes of ethane a year, which had been running 7 to 8% short because ships were routed round the Cape of Good Hope. No cost or profit figure is given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This lowers feedstock cost and adds little to sales; the documents give the cracking differential ($557 a tonne in Q2 FY27) but no volume or rupee benefit for the new ships.",
+    "earnings_effect": "Positive for petrochemical margins: management says the three vessels will significantly add to the bottom line while the ethane-naphtha gap stays wide.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "out of the three new ethane vessels that we had ordered we have got delivery of one which has started operating, the second delivery has also happened, the second vessel is now on its way to US for the first load"
+     },
+     {
+      "doc": "P1",
+      "quote": "Ethane vs Naphtha cracking differential widened to $557/MT in Q2 FY27, up 2.3x from CY 2025 avg"
+     }
+    ],
+    "watch": "The benefit depends on the ethane-naphtha gap, which is unusually wide because of the Middle East supply disruption and could narrow if naphtha supply normalises."
+   },
+   {
+    "name": "Vinyl (PVC) and PTA expansion projects",
+    "kind": "capacity",
+    "what": "Reliance is building two large petrochemical projects, one in the vinyl chain and one in PTA, the polyester raw material. Management named timely execution as a key priority and noted that India imports about 65% of its PVC. Capacities, cost and start dates are not given in these documents.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Under execution as of January and April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "O2C-related expansion capex was about ₹9,000 crore in Q3 FY26, but it is not split by project.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, timing or revenue is stated for either project.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We are in the midst of two very large projects, the vinyl project and the PTA project."
+     }
+    ],
+    "watch": "The latest call (T1) gave no update on these projects, and PVC margins were under pressure from coal-based Chinese supply."
+   },
+   {
+    "name": "Jio low-earth-orbit satellite constellation",
+    "kind": "technology",
+    "what": "Jio has made an application for a low-earth-orbit satellite constellation, which an analyst described as 1,600 satellites and which Jio mentions in its IPO draft prospectus. Management treats satellite as complementary to its network and declined to give investment or monetisation plans.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Discussed on the July 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 1,600-satellite figure comes from an analyst's question, not from management.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No investment, timeline or revenue is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Complementary technologies also need to be focused on, and we have to work on every technology that is available and we will invest when the economics is proven."
+     }
+    ],
+    "watch": "This is an application and an intention only; management says it will invest only when the economics are proven."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-03-16",
+    "what": "Binding long-term green ammonia offtake agreement, described by management as probably one of the world's largest green ammonia supply contracts",
+    "customer": "Samsung C&T",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "We had a very significant event in the last quarter where we have signed probably one of the world's largest green ammonia supply contract with Samsung C&T."
+   },
+   {
+    "date": "2026-06-10",
+    "what": "Development and end-to-end operation (building, power, network, managed services) of a 168-megawatt AI data centre at Jamnagar",
+    "customer": "Meta",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "the development of a data center, 168-megawatt data center in Jamnagar, where we as a group would be providing end-to-end services."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-10",
+    "kind": "partnership",
+    "with": "Meta",
+    "what": "Development of an AI-enabled data centre at Jamnagar, Gujarat",
+    "opens": "A hyperscaler data-centre infrastructure business for Reliance's intelligence arm",
+    "value_cr": null,
+    "doc": "F059",
+    "quote": "Reliance and Meta to Develop AI-Enabled Data Centre in Jamnagar, Gujarat"
+   },
+   {
+    "date": "2026-08-14",
+    "kind": "mou",
+    "with": "Rolls-Royce",
+    "what": "Stated strategic intent to partner on an indigenous combat engine for India's Advanced Medium Combat Aircraft programme",
+    "opens": "Aerospace engines and defence manufacturing, a field Reliance is not shown to be in; it is an intent only",
+    "value_cr": null,
+    "doc": "F072",
+    "quote": "Reliance and Rolls-Royce will explore the formation of a dedicated Aerospace Gas Turbine Complex that will be a centre of excellence for power and propulsion technology in India."
+   },
+   {
+    "date": "2026-02-16",
+    "kind": "joint_venture",
+    "with": "Tropical General Investments (TGI) Group, Nigeria",
+    "what": "Majority-owned joint venture for Reliance Consumer Products in Nigeria, subject to clearances",
+    "opens": "A presence in one of Africa's largest consumer markets for the FMCG business",
+    "value_cr": null,
+    "doc": "F029",
+    "quote": "has signed a definitive agreement to form a majority-owned Joint Venture with Tropical General Investments (TGI) Group, a leading business conglomerate in Nigeria."
+   },
+   {
+    "date": "2026-02-07",
+    "kind": "acquisition",
+    "with": "Goodness Group Global Pty. Ltd. (Australia; Nexba and PACE brands)",
+    "what": "Reliance Consumer Products acquired a majority stake in the Australian healthy-beverage company",
+    "opens": "Entry into Australia with local manufacturing (Campa cans are now made there) and a health beverage portfolio",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "beverages brands like Nexba and PACE - a hydration brand co-created with Australian cricket captain Pat Cummins, across newer markets including India."
+   },
+   {
+    "date": "2025-12-18",
+    "kind": "acquisition",
+    "with": "Udhaiyams Agro Foods Private Limited",
+    "what": "Reliance Consumer Products took a majority stake in the Tamil Nadu staples brand Udhaiyam",
+    "opens": "A branded pulses and staples position in South India",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "has acquired a majority stake in Udhaiyams Agro Foods Private Limited."
+   },
+   {
+    "date": "2026-02-10",
+    "kind": "acquisition",
+    "with": "Southern Health Foods Private Limited (Manna brand)",
+    "what": "Reliance Consumer Products bought 100% of the Tamil Nadu health foods maker",
+    "opens": "Millet-based health foods",
+    "value_cr": 156.42,
+    "doc": "F026",
+    "quote": "has acquired 100% equity stake in Southern Health Foods Private Limited (SHFPL) for an aggregate cash consideration of Rs. 156.42 crore from existing shareholders of SHFPL."
+   },
+   {
+    "date": "2026-03-06",
+    "kind": "mou",
+    "with": "Fazer (Finland)",
+    "what": "MoU to produce, market and distribute Fazer's premium chocolates in India",
+    "opens": "Premium chocolate for the FMCG business",
+    "value_cr": null,
+    "doc": "F033",
+    "quote": "RELIANCE CONSUMER PRODUCTS SIGNS MOU WITH FINNISH FOODS MAJOR FAZER"
+   },
+   {
+    "date": "2026-02-03",
+    "kind": "acquisition",
+    "with": "Sikhya Entertainment Private Limited",
+    "what": "A Reliance subsidiary acquired 50.1% of the film production house for Jio Studios",
+    "opens": "More film content for Jio Studios",
+    "value_cr": 150,
+    "doc": "F023",
+    "quote": "50.1% equity stake in SEPL for an aggregate cash consideration of Rs. 150 crore."
+   },
+   {
+    "date": "2025-12-03",
+    "kind": "acquisition",
+    "with": "Oval Invincibles Limited (England and Wales Cricket Board as seller; Surrey as partner)",
+    "what": "A Reliance subsidiary acquired 49% of the cricket franchise in The Hundred, to be renamed MI London from 2026; the price was GBP 60.27 million and no rupee value is stated",
+    "opens": "A UK cricket franchise for the sports business",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "has today acquired 49% shareholding in Oval Invincibles Limited (Oval Invincibles) from England and Wales Cricked Board (ECB), for an aggregate consideration of GBP 60,270,000."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Google (Gemini)",
+    "what": "Jio offers its unlimited 5G users an 18-month Gemini Pro subscription under a value-share arrangement",
+    "opens": "AI services distributed on Jio's network; management says such offers earn revenue for Jio and cost it nothing",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Effectively, every Jio user today gets unlimited, or every Jio 5G user today gets access to 18-month subscription on the Gemini Pro plan"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The Middle East conflict and the Strait of Hormuz disruption, plus attacks on Russian refineries, have cut global fuel supply and inventories and pushed refining margins to multi-decade highs; management does not expect this to normalise soon.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The cracks actually of gasoline were about 3x year-on-year, and diesel about 3.5, and jet at 3.7."
+   },
+   {
+    "condition": "The government's export levy (SAED) on petrol, diesel and jet fuel, unraised domestic pump prices, an LPG control order and much higher crude premiums, freight and insurance all take back part of the refining windfall.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And what is dragging the margin down is the SAED levy that is contributed to the negative margins."
+   },
+   {
+    "condition": "US ethane stayed cheap and steady while naphtha became scarce and expensive across Asia, which widened the cost advantage of Reliance's ethane-fed crackers.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "US ethane price remained rangebound and continues to support superior cracker economics"
+   },
+   {
+    "condition": "Quick commerce competition among six players with steep discounting is forcing Reliance Retail to match prices and invest margin.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "See on the retail side, the competition, I would say still quite intense on the online side."
+   },
+   {
+    "condition": "Inflation at a two-year high, a weaker rupee and a monsoon deficit are squeezing consumers' discretionary spending, and Retail has absorbed part of the input-cost inflation.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Inflation is on a two year high, which is impacting the purchasing power for people."
+   }
+  ],
+  "summary": "The biggest change at Reliance in the last year is an industry condition, not a new product: the Middle East and Russia supply shock lifted O2C EBITDA 67.9% to a record ₹25,203 crore in the September 2026 quarter, and management says the first half is tracking annualised O2C EBITDA of over ₹80,000 crore and calls the change structural. The genuinely new businesses are still small against trailing sales of ₹1,199,033 crore. The FMCG arm (₹8,266 crore in the quarter, growing 1.6 times, about breakeven) is the only one with a stated size target, ₹1 lakh crore by FY2030, or about 8% of today's sales. New Energy (₹75,000 crore committed to manufacturing, revenue and earnings from FY28) and the AI data centres (168 megawatt for Meta, 44 megawatt under way) have no revenue figures, so their size cannot be judged from these documents. Retail is deliberately lowering profit to build quick commerce, with EBITDA down 10.2% and profit after tax down 24.3% in the quarter, and aims to double absolute EBITDA over about three years, a target that may slip by a year. Jio Platforms listed on 28 October 2026 after a ₹30,188 crore IPO at a market value of about ₹13.1 lakh crore, and management sees high-teen growth from fixed wireless homes and digital services. Still unproven are how long the refining windfall lasts, whether Retail's online investment pays back, and what New Energy and data centres will earn. Separately, Reliance agreed on 11 December 2026 to pay the government ₹16,371 crore in two instalments (December 2026 and April 2027) to settle the KG D6 gas migration dispute.",
+  "nothing_new_because": null
+ }
+}

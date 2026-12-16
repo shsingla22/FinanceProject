@@ -1,0 +1,795 @@
+{
+ "symbol": "GENESYS",
+ "stamp": "5a7cf6fdbefcdda0580c531f325e9445",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:44:35",
+ "usage": {
+  "input": 98964,
+  "output": 13921,
+  "seconds": 119
+ },
+ "cost_usd": 1.348552,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 349.31,
+   "sales_prev_ttm_cr": 331.07,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 87.95,
+   "sales_growth_latest_quarter": 0.142949967511371,
+   "opm_pct": 32.02,
+   "industry": "IT Enabled Services",
+   "broad_industry": "IT - Services",
+   "market_value_rank": 1196
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Genesys International Corporation Limited has submitted to the Exchange, the financial results for the second quarter and half year ended September 30, 2025.",
+    "doc_id": "106442723",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Un-audited Financial Results (Standalone and Consolidated) for the second quarter and half year ended September 30, 2025\".",
+    "doc_id": "106442762",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Updates — Press Release titled 'Genesys launches India's first subsurface 3D mapping and wins prestigious order'.",
+    "doc_id": "106461661",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts in the ordinary course of business",
+    "doc_id": "106461891",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — press release titled Genesys Digital Twin Map Platform for Varanasi Wins Prestigious GovConnect Award\"",
+    "doc_id": "106463029",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Updates — 'Press Release titled Genesys launches India s first High definition ADAS maps for all National Highways leveraging Survey of India s CORS Network '.",
+    "doc_id": "106471130",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106475523",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Cessation — Cessation of Mr Manish Patel as Non- Executive Independent Director of the company w.e.f. December 23, 2025.",
+    "doc_id": "106475527",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Updates — 'Press Release'.Please find attached a copy of the press release titled Prestigious SKOCH Award Conferred on Genesys Digital Twin Implementation in Varanasi .You are requested to take the information on record and oblige.",
+    "doc_id": "106495727",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — 'Intimation on conversion of Statutory Auditor s Firm into an LLP'.We would like to inform that the Statutory Auditors of the Company, M S K A &Associates, Chartered Accountants have informed the Company that the Firm hasconverted itself into a Limited Liability Partnership (LLP) under the provisions ofthe Limited Liability Partnership Act, 2008 and is now known as M S K A &Associates LLP, Charter",
+    "doc_id": "106499196",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — 'Press Release'.Please find attached a copy of the press release titled Genesys International WinsUrban Digital Twin Map Platform Project for Guwahati, Expands Presence intoAssam .",
+    "doc_id": "106512802",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contractsWe would like to inform that the Company has been awarded the Urban Digital Twin Map Platform project for Guwahati valued at INR 12.78 crore in normal course of business.",
+    "doc_id": "106513325",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Genesys International Corporation Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.In terms of Regulation 30 of the SEBI (Listing Obligations and DisclosureRequirements) Regulations, 2015 ( SEBI Listing Regulations ), we wish to informthat the Board of Directors of the Company at its meeting held today i.e. onThursday, February 12, 2026, inter ali",
+    "doc_id": "106532634",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — In continuation to our letter dated February 12, 2026 on the Un-audited Financial Results(Standalone and Consolidated) for the third quarter and nine months ended December 31,2025, please find enclosed a copy of the Press Release being issued by the Company in thisregard.",
+    "doc_id": "106532643",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — 'Resubmission of Limited review report with UDIN'.",
+    "doc_id": "106533954",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passedPursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, (SEBI LODR Regulations) we hereby inform you that the Company has received notices dated February 27, 2026 from National Stock Exchange of India Limited (NSE) and BSE Ltd. (BSE) regarding non-compliance with the provisions of Reg 17(1), 19(1)/19(2),",
+    "doc_id": "106547440",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Updates — 'Press Release'. Genesys Introduces Advanced IDS GeoRadar GPR System for 3D Underground Utility Mapping in India .",
+    "doc_id": "106551166",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106557124",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 23, 2026.Pursuant to Regulation 30 read with Part A of Schedule III of the SEBI (ListingObligations and Disclosure Requirements) Regulations, 2015, we wish to inform youthat the Board of Directors of the Company at its meeting held today i.e. April 23,2026, which commenced at 04.30 p.m. and concluded at 05.15 p.m. have discussed,considered and approved the fo",
+    "doc_id": "106598351",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Updates — 'Press Release titled Genesys International Secures Another Historic Project Win from NMCG for Aerial LiDAR Survey and Geotagged Videography Along the Ganga Corridor .",
+    "doc_id": "106621960",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contractsIn continuation of our press release dated May 14, 2026 read with the circularmentioned above, we would like to inform that the Company has received an award inan ordinary course of business from National Mission for Clean Ganga, Ministry of JalShakti, for GIS related survey services valued at INR 28 million.",
+    "doc_id": "106623015",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Action(s) taken or orders passed — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015, as amended, (SEBI LODR Regulations) we hereby inform you that theCompany has received a notice dated May 27, 2026 from BSE Ltd. (BSE) and National StockExchange of India Limited (NSE) regarding non-compliance with the provisions of Reg 17(1) ofthe SEBI LODR Regulations. In view of the said non",
+    "doc_id": "106645048",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Genesys International Corporation Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.In terms of Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ), we wish to inform that the Board of Directors of the Company at its meeting held today i.e. on Friday, May 29, 2026, inter alia, cons",
+    "doc_id": "106648444",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Press Release — a press release dated May 29, 2026, titled \"Press Release - Audited Financial Results (Standalone and Consolidated) for the quarter and financial year ended March 31, 2026.\".",
+    "doc_id": "106648449",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Genesys International Corporation Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.In terms of Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ), we wish to inform that the Board of Directors of the Company at its meeting held today i.e. on Friday, May 29, 2026, inter alia, cons",
+    "doc_id": "106648474",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.This is in reference to our intimation letter dated May 28, 2026 and notice of non-compliancereceived from Stock Exchanges i.e. BSE Ltd. (BSE) and National Stock Exchange of India Limited(NSE) on May 27, 2026 wherein both exchanges have imposed a fine of Rs. 4,18,900/- each(inclusive of GST) for non-compliance under Regulation 17(1) of the Listing Re",
+    "doc_id": "106649074",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Rights Issue — In furtherance to our prior intimation dated June 23, 2026 and pursuant toRegulation 30 of the Securities and Exchange Board of India (Listing Obligationsand Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ),the Board of Directors of Genesys International Corporation Limited ( theCompany ) at their meeting held today i.e. Friday, June 26, 2026 has consideredand, inter alia, a",
+    "doc_id": "106676552",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Rights Issue — Genesys International Corporation Limited has informed the Exchange that Rights Issue Committee of the Board of Directors of the Company at its meeting held on July 31, 2026, has decided to issue equity shares on rights basis in the ratio of 3 : 5, i.e 3 Equity Shares for every 5 Equity Shares held. Issue Price is Rs. 50 per share.",
+    "doc_id": "106719522",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — 'Letter of Offer'.",
+    "doc_id": "106719929",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Genesys International Corporation Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106745519",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 14, 2026.On the Basis of recommendation of the Nomination and Remuneration Committee, the Board atits meeting held on August 14, 2026 has approvedThe appointment of Mr. Nikhil Alulkar, as the Chief Executive Officer (CEO) and KeyManagerial Personnel (KMP), designated as Senior Management Personnel of theCompany with effect from August 14, 2026.The re-designa",
+    "doc_id": "106745539",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — Press Release titled Genesys International Appoints Nikhil Alulkar as Chief Executive Officer .",
+    "doc_id": "106746377",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Press Release'.Please find attached a copy of the press release titled Genesys International Appoints Dhiman Basu Ray as Chief Technology Officer .",
+    "doc_id": "106758436",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 02, 2026.",
+    "doc_id": "106766765",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — '3. ESOP Grant adjustment due to rights issue corporate action '.",
+    "doc_id": "106766789",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Updates — 'Communication sent to the Members with respect to the Annual Report including Notice of the Annual General Meeting for FY 2025-26'.",
+    "doc_id": "106770359",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Press Release — a press release dated September 24, 2026, titled \" Genesys International wins &#8377;283 crore contract for Ahmedabad s 3D Digital Twin and Spatial Intelligence Platform - One of India s largest Digital Twin initiatives .\".",
+    "doc_id": "106790478",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Bagging/Receiving of orders/contracts — - Genesys International wins contract valued at INR 283 crore for Ahmedabad''s 3D Digital Twin and Spatial intelligence platform in normal course of business",
+    "doc_id": "106791646",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Genesys International Corporation Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106859833",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"Press Release - Un-audited Financial Results (Standalone and Consolidated) for the quarter and half year ended September 30, 2026.\".",
+    "doc_id": "106859852",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — General Updates Grant of 3,65,000 (Three Lakhs Sixty Five Thousand) Employee Stock Options to the eligible employees of the Company under Genesys Employee Stock Option Scheme, 2022 ( Scheme ), including 4,640 (Four Thousand Six Forty) Employee Stock Options being re-granted out of the options previously lapsed under the Scheme.",
+    "doc_id": "106859863",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Resignation — Resignation of Mr Bala Pavan Kumar Tsunduru Chief Growth Officer & Senior Management Personnel of the Company, has tendered his resignation from the services of the Company, w.e.f. close of business hours on November 27, 2026, due to personal reasons.",
+    "doc_id": "106873036",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106873043",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106873069",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106873072",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Genesys International is a geospatial company: it surveys and maps (LiDAR, aerial and street imagery, 3D city data) and builds Digital Twin and location platforms on its own Genesys Map Stack. Its customers are mainly government bodies such as municipal corporations, planning authorities and infrastructure agencies, plus telecom, utilities, railways, defence and now carmakers. It reports a single segment (mapping, survey and geospatial solutions, 100% of turnover), with exports at 20.77% of standalone turnover. Consolidated revenue for the year to March 2026 was ₹327.81 crore against ₹311.03 crore, while net profit fell to ₹32.80 crore from ₹56.10 crore.",
+  "new": [
+   {
+    "name": "In-vehicle navigation and HD ADAS maps (Tata Motors contract)",
+    "kind": "business_line",
+    "what": "Genesys has entered automotive mapping, a market it was not in. It won a six-year contract from Tata Motors Passenger Vehicles to supply navigation (SD) maps and ADAS (HD) maps for Tata's software-defined vehicle platform, paid as a licence fee per vehicle sold. In December 2025 it launched HD ADAS maps covering more than 1 lakh km of national highways and expressways. It matters because it is recurring, per-unit licence income rather than one-off government project revenue.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "FY 2025-26; HD ADAS maps launched in December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no contract value, licence fee per vehicle or vehicle volumes.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The contract runs six years and pays a licence fee per vehicle sold, but the documents state neither the fee nor the expected volumes, so it cannot be sized against sales of ₹349 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Genesys was awarded a six-year contract by Tata Motors Passenger Vehicles Limited to supply Native Navigation (SD Maps) and ADAS (HD Maps) solutions"
+     },
+     {
+      "doc": "R1",
+      "quote": "with compensation structured as a licence fee per vehicle sold, reinforcing the Company's role as a long-term technology supplier to India's automotive sector."
+     },
+     {
+      "doc": "F006",
+      "quote": "Genesys launches India’s first High definition ADAS maps for all National Highways leveraging Survey of India’s CORS Network"
+     }
+    ],
+    "watch": "Revenue depends entirely on how many Tata vehicles ship with the maps and on a fee that is not disclosed, and only one carmaker is named so far."
+   },
+   {
+    "name": "Ahmedabad 3D Digital Twin and Spatial Intelligence Platform (₹283 crore)",
+    "kind": "order",
+    "what": "In September 2026 Genesys won a ₹283 crore World Bank-funded contract to build a GIS 3D digital map platform of Ahmedabad. Digital Twins are an existing business (Varanasi, Guwahati, Kochi), so the business is not new, but the order is very large: about 81% of the last four quarters' sales of ₹349 crore.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "Awarded 24 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 283,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The execution period is not visible in the filing excerpt provided.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹283 crore is about 81% of trailing sales of ₹349 crore. If it is executed over roughly three to four years (the Guwahati project runs four years) it would be about ₹70-95 crore a year, or 20-27% of current sales; the actual schedule is not stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F038",
+      "quote": "has been awarded one of India’s largest Digital twin Spatial intelligence contracts, a ₹283 crore World Bank-funded contract to develop a comprehensive Geographic Information System (GIS) 3D digital map platform of Ahmedabad."
+     }
+    ],
+    "watch": "The execution timeline, payment milestones and margin on this single government contract are not disclosed, and it is far larger than any other order the company has reported."
+   },
+   {
+    "name": "3D subsurface (underground utility) mapping with Ground Penetrating Radar",
+    "kind": "product",
+    "what": "Genesys has added underground mapping to its surface and aerial mapping. It won a ₹17.38 crore contract from Bureau Veritas to map the subsurface of six Adani-operated airports and in March 2026 introduced an advanced GPR system from IDS GeoRadar. Management plans to take this from airports to city-scale underground utility mapping and fold it into its Digital Twins.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "December 2025 (first order); GPR system introduced March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 17.38,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Only the first order value is stated; no revenue or capex figure is given for this line.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The only sizing figure is the first order of ₹17.38 crore, about 5% of trailing sales of ₹349 crore if it were all booked in one year. The city-scale extension is a stated plan with no figures.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "we would like to inform that the Company has received an award in an ordinary course of business from Bureau Veritas, a global leader in testing, inspection and certification services enabling infrastructure development worldwide valued at INR 17.38 crore."
+     },
+     {
+      "doc": "R1",
+      "quote": "Beginning with airport environments, we plan to progressively extend this capability to city-scale underground utility mapping."
+     }
+    ],
+    "watch": "There is one order so far, and city-scale underground mapping is an intention with no announced customer."
+   },
+   {
+    "name": "Climate-resilience and environmental geospatial services",
+    "kind": "business_line",
+    "what": "The company identifies climate-linked services (flood-risk modelling, river-basin monitoring, forest digital twins, smart-city climate dashboards) as an opportunity it is investing in, with outreach to agencies such as NMCG and state forest departments. A small NMCG order for aerial LiDAR survey along the Ganga corridor came in May 2026. It is the only new line for which the company itself gives a revenue expectation.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Described in the FY 2025-26 annual report; NMCG order May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 2.8,
+     "capex_cr": null,
+     "target": "Climate-linked service lines expected to contribute 12-18% incremental revenue over a three-year horizon",
+     "market": null
+    },
+    "numbers_note": "The NMCG order is INR 28 million, which is ₹2.8 crore. The report's text prints the range as '1218%' because a hyphen was dropped; it is read here as 12-18%.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The annual report's sustainability section expects climate-linked service lines to add 12-18% incremental revenue over three years. The only order evidenced is ₹2.8 crore, under 1% of sales.",
+    "earnings_effect": "Not stated for margins; the report says only that it diversifies revenue beyond traditional survey and mapping contracts.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "climate-linked service lines expected to contribute 1218% incremental revenue over a three-year horizon"
+     },
+     {
+      "doc": "F021",
+      "quote": "we would like to inform that the Company has received an award in an ordinary course of business from National Mission for Clean Ganga, Ministry of Jal Shakti, for GIS related survey services valued at INR 28 million."
+     }
+    ],
+    "watch": "The 12-18% figure sits in a sustainability disclosure rather than in guidance, and the orders shown so far are tiny against it."
+   },
+   {
+    "name": "GeoAI products and platforms",
+    "kind": "product",
+    "what": "Genesys says it is turning its map data into GeoAI-powered products and platforms for urban development, infrastructure, utilities, mobility and land. This is a shift from project work towards products. No product names, customers or revenue are given, though QIP money is being spent on the technology platform and map content.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Stated in the FY 2025-26 annual report",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 39.56,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The capex figure is QIP money earmarked for the technology platform and map content combined: ₹1,516.88 lakh spent to 2 September 2026 plus ₹2,438.96 lakh planned for FY27 and FY28, converted at ₹ lakh ÷ 100. It is not all GeoAI-specific.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or target for GeoAI products; only the spending on the technology platform and map content is stated.",
+    "earnings_effect": "Investment phase. The sustainability section cites R&D and compliance spend of 2-4% of AI-product revenues and an expected 2-5% margin uplift on smart-city and infrastructure intelligence contracts where responsible-AI credentials are evaluated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "We are developing GeoAI-powered products and platforms across urban development, infrastructure, utilities, mobility, land, and other sectors, enabling customers to better understand, predict, and act on changes in the physical world."
+     }
+    ],
+    "watch": "No GeoAI product is shown to be selling yet."
+   },
+   {
+    "name": "Digital Twin entry into Assam and Kerala",
+    "kind": "geography",
+    "what": "Genesys won its first project in North-East India, an Urban Digital Twin Map Platform for Guwahati, and a ₹9.13 crore Digital Twin for Kochi Municipal Corporation. These are the same product in new states.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "January 2026 (Guwahati); FY 2025-26 (Kochi)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 21.91,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Order value is Guwahati ₹12.78 crore (per the exchange filing; the annual report rounds it to ₹13 crore) plus Kochi ₹9.13 crore. Guwahati is to be executed from February 2026 to February 2030.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹21.9 crore in total, with Guwahati spread over four years, is roughly ₹5-6 crore a year, or under 2% of trailing sales of ₹349 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F012",
+      "quote": "We would like to inform that the Company has been awarded the Urban Digital Twin Map Platform project for Guwahati valued at INR 12.78 crore in normal course of business."
+     },
+     {
+      "doc": "R1",
+      "quote": "In Kerala, Genesys was awarded a ₹9.13 crore Digital Twin implementation for the Kochi Municipal Corporation, incorporating LiDAR data, high-resolution base maps and a web-based GIS covering all municipal wards."
+     }
+    ],
+    "watch": "These are small city projects and do not on their own change the size of the company."
+   },
+   {
+    "name": "Saudi Arabia subsidiary (Genesys Middle East)",
+    "kind": "geography",
+    "what": "Genesys Middle East Company Limited, a wholly owned Saudi subsidiary held since May 2023, reported turnover of ₹19.88 crore in FY 2025-26. Management says it plans to strengthen international business using its surveying, Digital Twin and automotive mapping capabilities.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Subsidiary since 22 May 2023",
+    "numbers": {
+     "revenue_cr": 19.88,
+     "revenue_period": "FY 2025-26",
+     "share_of_sales_pct": 6.1,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Turnover is ₹1,987.69 lakh from Form AOC-1; the share is my calculation against consolidated revenue of ₹327.81 crore, before inter-company eliminations (₹2.85 crore of purchases from the parent). Profit after tax was only ₹0.18 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The subsidiary's turnover of ₹19.88 crore is already about 6% of FY26 consolidated revenue of ₹327.81 crore. No growth target is given.",
+    "earnings_effect": "Barely profitable so far: profit before tax of ₹22.44 lakh on turnover of ₹1,987.69 lakh in FY 2025-26.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Genesys Middle East Company Limited, situated in the Kingdom of Saudi Arabia, is a wholly owned subsidiary of the Company."
+     }
+    ],
+    "watch": "The subsidiary earns almost no profit, and the documents name no Middle East contracts or prior-year figure to show growth."
+   },
+   {
+    "name": "Own aerial survey capability (aircraft under a Non-Scheduled Operator's Permit)",
+    "kind": "capacity",
+    "what": "In September 2025 shareholders amended the company's objects so it can carry out aerial surveys and aerial photography with airborne sensors and aircraft under a Non-Scheduled Operator's Permit. This is an enabling step towards in-house aerial data capture; no aircraft, permit or spending is reported.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Approved at the AGM on 30 September 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only the change to the objects clause, with no revenue, capacity or capex figure.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The amendment is intended to facilitate and strengthen the Company’s capabilities in aerial data acquisition and geospatial surveying and is complementary to its existing geospatial mapping and technology business."
+     }
+    ],
+    "watch": "Nothing beyond the legal enabling step is reported, and QIP money earmarked for sensor capacity is now being redirected to repay a bank loan."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-24",
+    "what": "World Bank-funded GIS 3D digital map platform (3D Digital Twin and Spatial Intelligence Platform) for Ahmedabad",
+    "customer": null,
+    "value_cr": 283,
+    "new_segment": false,
+    "doc": "F038",
+    "quote": "has been awarded one of India’s largest Digital twin Spatial intelligence contracts, a ₹283 crore World Bank-funded contract to develop a comprehensive Geographic Information System (GIS) 3D digital map platform of Ahmedabad."
+   },
+   {
+    "date": "2025-12-05",
+    "what": "3D subsurface mapping of six Adani-operated airports using Ground Penetrating Radar and LiDAR",
+    "customer": "Bureau Veritas India Private Limited",
+    "value_cr": 17.38,
+    "new_segment": true,
+    "doc": "F004",
+    "quote": "we would like to inform that the Company has received an award in an ordinary course of business from Bureau Veritas, a global leader in testing, inspection and certification services enabling infrastructure development worldwide valued at INR 17.38 crore."
+   },
+   {
+    "date": "2026-01-30",
+    "what": "Urban Digital Twin Map Platform for Guwahati, to be executed February 2026 to February 2030",
+    "customer": "WAPCOS Limited",
+    "value_cr": 12.78,
+    "new_segment": false,
+    "doc": "F012",
+    "quote": "We would like to inform that the Company has been awarded the Urban Digital Twin Map Platform project for Guwahati valued at INR 12.78 crore in normal course of business."
+   },
+   {
+    "date": null,
+    "what": "Digital Twin implementation for Kochi",
+    "customer": "Kochi Municipal Corporation",
+    "value_cr": 9.13,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "In Kerala, Genesys was awarded a ₹9.13 crore Digital Twin implementation for the Kochi Municipal Corporation, incorporating LiDAR data, high-resolution base maps and a web-based GIS covering all municipal wards."
+   },
+   {
+    "date": "2026-05-14",
+    "what": "Aerial LiDAR survey and geotagged videography along the Ganga corridor",
+    "customer": "National Mission for Clean Ganga, Ministry of Jal Shakti",
+    "value_cr": 2.8,
+    "new_segment": false,
+    "doc": "F021",
+    "quote": "we would like to inform that the Company has received an award in an ordinary course of business from National Mission for Clean Ganga, Ministry of Jal Shakti, for GIS related survey services valued at INR 28 million."
+   },
+   {
+    "date": null,
+    "what": "Six-year contract to supply navigation (SD) and ADAS (HD) maps for a software-defined vehicle platform, paid per vehicle sold; value not stated",
+    "customer": "Tata Motors Passenger Vehicles Limited",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "Genesys was awarded a six-year contract by Tata Motors Passenger Vehicles Limited to supply Native Navigation (SD Maps) and ADAS (HD Maps) solutions"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-06",
+    "kind": "technology_tie_up",
+    "with": "IDS GeoRadar",
+    "what": "Genesys introduced IDS GeoRadar's advanced Ground Penetrating Radar system in India for 3D underground utility mapping.",
+    "opens": "High-resolution subsurface imaging of pipelines, sewers and cables, which is the basis of its new underground mapping service.",
+    "value_cr": null,
+    "doc": "F017",
+    "quote": "Genesys Introduces Advanced IDS GeoRadar GPR System for 3D Underground Utility Mapping in India"
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Tata Motors Passenger Vehicles Limited",
+    "what": "Six-year supply of navigation and ADAS maps, paid as a licence fee per vehicle sold.",
+    "opens": "Entry into in-vehicle navigation and automotive mapping, with recurring per-vehicle income.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "with compensation structured as a licence fee per vehicle sold, reinforcing the Company's role as a long-term technology supplier to India's automotive sector."
+   },
+   {
+    "date": "2025-12-18",
+    "kind": "technology_tie_up",
+    "with": "Survey of India (CORS network)",
+    "what": "Genesys's HD ADAS maps use Survey of India's Continuously Operating Reference Stations network for positioning accuracy; the documents describe use of the network, not a formal agreement.",
+    "opens": "The centimetre-level accuracy needed for ADAS Level 2 maps of national highways.",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "Genesys launches India’s first High definition ADAS maps for all National Highways leveraging Survey of India’s CORS Network"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "ADAS and software-defined vehicles are creating demand for high-precision maps in India.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The convergence of mobility, mapping and digital intelligence is creating new requirements for precision geospatial data."
+   },
+   {
+    "condition": "AI, Digital Twins and location intelligence are converging, which management sees as the industry's next phase.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The Company believes that the convergence of highprecision geospatial data, Digital Twins, AI and location intelligence will shape the next phase of the industry and create new opportunities across domestic and international markets."
+   },
+   {
+    "condition": "Governments, utilities and companies want geospatial inputs for climate and ESG work.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Growing demand from governments, utilities, and corporates for geospatial inputs that underpin flood-risk modelling, urban heat-island mapping, green-infrastructure planning, and ESG reporting."
+   },
+   {
+    "condition": "Data-protection rules (DPDP Act 2023, GDPR) raise compliance exposure for a company holding large volumes of imagery and infrastructure data.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Full enforcement of India’s Digital Personal Data Protection (DPDP) Act 2023, stricter client contractual obligations and growing global privacy regulations (GDPR, etc.) heighten exposure."
+   }
+  ],
+  "summary": "No call transcripts or presentations were supplied, so this reading rests on the opening part of the FY 2025-26 annual report and the exchange filings; there is no stated order book. Two things are genuinely new: automotive mapping, through a six-year Tata Motors contract for navigation and HD ADAS maps paid per vehicle, and underground 3D mapping, which starts with a ₹17.38 crore airport contract. Neither has disclosed revenue, and the Tata contract cannot be sized because the fee and volumes are not given. The largest item by far is not a new business but a ₹283 crore Ahmedabad Digital Twin order, about 81% of trailing sales of ₹349 crore; it could add roughly a fifth to a quarter to annual sales if executed over three to four years, though the schedule is not stated. The report's sustainability section also expects climate-linked services to add 12-18% incremental revenue over three years, against only a ₹2.8 crore order so far, while GeoAI products and own aerial survey capability are still at the building or enabling stage. On earnings, consolidated net profit fell to ₹32.80 crore in FY26 from ₹56.10 crore as expenses rose faster than revenue (up 5.4%), and the documents do not give margins for any new line. The company raised ₹110 crore by QIP and about ₹125.37 crore by a rights issue at ₹50, and is redirecting ₹40 crore of QIP money from a data centre, sensors and IT to loan repayment, which it expects to save ₹3.2 crore of finance cost a year. Still unproven are Tata vehicle volumes, the timing and margin of the Ahmedabad order, and whether GeoAI and climate services turn into paying products.",
+  "nothing_new_because": null
+ }
+}

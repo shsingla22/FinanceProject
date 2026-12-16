@@ -1,0 +1,700 @@
+{
+ "symbol": "CAMLINFINE",
+ "stamp": "7853e342f5096943bce315ad968efbd0",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:42:14",
+ "usage": {
+  "input": 117791,
+  "output": 13186,
+  "seconds": 121
+ },
+ "cost_usd": 1.4697680000000002,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1877.0,
+   "sales_prev_ttm_cr": 1721.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 491.0,
+   "sales_growth_latest_quarter": 0.09111111111111114,
+   "opm_pct": 0.5,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 1204
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850322",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106747319",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106647018",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539053",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106444032",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106841908",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106736848",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Camlin Fine Sciences Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106434942",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Appointment — Re-appointment of Mr Mahabaleshwar Palekar as Non- Executive Independent Director of the company w.e.f. December 24, 2025 for a second term of 5 consecutive years.",
+    "doc_id": "106434977",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "General Updates — press release issued by the Company.",
+    "doc_id": "106454848",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — press release issued by the Company.",
+    "doc_id": "106456685",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-30",
+    "title": "General Updates — outcome of the meeting of the Securities Issue and Allotment Committee held on November 30, 2025.",
+    "doc_id": "106457710",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-30",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106457715",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — press release issued by the Company.",
+    "doc_id": "106476099",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106483893",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Acquisition — Update on acquisition of new ordinary shares of Vinpai SA pursuant to conversion of convertible bonds.",
+    "doc_id": "106492960",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — an appeal filed by the Collegio Sindacale (Board of Statutory Auditors) of CFS Europe S.p.A., a wholly owned subsidiary of the Company for Liquidation.",
+    "doc_id": "106499564",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — Update on previous intimation regarding receipt of an Order from the Office of the Commissioner of CGST & Central Excise, Palghar Commissionerate.",
+    "doc_id": "106518148",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Disruption of Operations — intimation regarding a fire incident occurred at CFS do Brasil Indústria, Comércio, Importação e Exportação de Aditivos Alimentícios LTDA., wholly owned subsidiary of the Company.",
+    "doc_id": "106525466",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Camlin Fine Sciences Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106533983",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106548023",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106558790",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — press release issued by the Company.",
+    "doc_id": "106558827",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Sale or disposal — Opening of Judicial Liquidation Proceedings of CFS Europe S.p.A., a wholly owned subsidiary of the Company.",
+    "doc_id": "106560453",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106575950",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106586709",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "General Updates — press release issued by the Company.",
+    "doc_id": "106608803",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-24",
+    "title": "Disruption of Operations — Disruption of Operations",
+    "doc_id": "106638408",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-24",
+    "title": "Closure of operations — Closure of operations",
+    "doc_id": "106638410",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Camlin Fine Sciences Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106641497",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106641569",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — Press Release issued by the Company.",
+    "doc_id": "106667285",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Resignation — Resignation of Mr Anvarhusen Bilakhiya as Senior Management Personnel of the company w.e.f. July 07, 2026.",
+    "doc_id": "106689746",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106689785",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — Press Release issued by the Company.",
+    "doc_id": "106691695",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "General Updates — letters sent to Shareholders.",
+    "doc_id": "106702624",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Camlin Fine Sciences Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736728",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Appointment — Appointment of Mr Atul Pradhan as an Additional Non- Executive Independent Director of the company w.e.f. September 11, 2026.",
+    "doc_id": "106776413",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-18",
+    "title": "Retirement — Retirement",
+    "doc_id": "106821397",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106836739",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Camlin Fine Sciences Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841852",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting for raising of fund by way of issue of equity shares held on November 03, 2026.",
+    "doc_id": "106841858",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 07, 2026.",
+    "doc_id": "106880450",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106880464",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Rights Issue — Camlin Fine Sciences Limited has informed the Exchange that Securities Issue and Allotment Committee at its meeting held on December 15, 2026, has decided to issue equity shares on rights basis in the ratio of 51 : 290, i.e 51 Equity Shares for every 290 Equity Shares held. Issue Price is Rs. 74 per share.",
+    "doc_id": "106887739",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Rights Issue — issue of Rights Equity Shares.",
+    "doc_id": "106887755",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Rights Issue — Camlin Fine Sciences Limited has informed the Exchange that Securities Issue and Allotment Committee at its meeting held on December 15, 2026, has decided to issue equity shares on rights basis in the ratio of 51 : 290, i.e 51 Equity Shares for every 290 Equity Shares held. Issue Price is Rs. 74 per share. (Revised Outcome)",
+    "doc_id": "106887804",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Updates — 'Submission of Letter of Offer for Rights Issue of Equity Shares of the Company.'",
+    "doc_id": "106887845",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Camlin Fine Sciences sells shelf-life (antioxidant) ingredients, vanillin and diphenol-based chemicals to food, pet food, animal feed, biodiesel, flavour and fragrance and industrial customers in over 80 countries. In FY26 (sales Rs 1,723 crore from continuing operations) value-added blends were 58% of sales, straight antioxidants such as TBHQ and BHA 18%, aroma ingredients (vanillin and ethyl vanillin) 14% and performance chemicals 10%. In the September 2026 quarter sales were Rs 491 crore, but EBITDA margin was 0.45% because raw material costs rose, could not be passed on, and the company was short of working capital. Its Dahej diphenol plant has been shut since May 2026 and it now buys hydroquinone from China.",
+  "new": [
+   {
+    "name": "Vanillin (Aroma segment) for the US and Europe",
+    "kind": "business_line",
+    "what": "The company makes vanillin at a plant with 6,000 tonnes a year of capacity (about 5,000 achievable) and sells it mainly into the US and Europe, where anti-dumping duties keep Chinese vanillin out. It grew to 14% of sales in FY26 but has stalled: volumes fell to about 358 tonnes in the September 2026 quarter and the segment lost money. Management now says large US distributors that were buying rerouted Chinese material have turned to it, and it expects about 1,000 tonnes a quarter from the March 2027 quarter.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Aroma revenue was only Rs 13.5 crore in FY22 and Rs 34.7 crore in FY24; it scaled in FY25-FY26. In August 2026 an analyst put the anti-dumping duty at almost 14 months old, and management said Europe's duty was levied only in July 2025.",
+    "numbers": {
+     "revenue_cr": 239.1,
+     "revenue_period": "FY26 (Aroma segment); Rs 47.2 crore in Q2 FY27 and Rs 124.6 crore in H1 FY27",
+     "share_of_sales_pct": 14,
+     "growth_pct": 36,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About 1,000 tonnes a quarter at a net price of about $12 a kg from Q4 FY27, adding Rs 65-70 crore of revenue and about Rs 23 crore of gross margin a quarter over Q2 FY27; visibility of 2,500-2,700 tonnes in the US and 1,300-1,500 tonnes in Europe for calendar 2027.",
+     "market": "US and Europe together about 16,000 tonnes a year against about 10,000 tonnes of local capacity, leaving a gap of about 6,000 tonnes to be imported (T4); T2 puts the gap at 5,000 to 6,000 tonnes."
+    },
+    "numbers_note": "Rupee figures converted from Rs million in the presentation. The 36% growth is computed from the FY25 (Rs 1,758 million) and FY26 (Rs 2,391 million) Aroma figures in P1; in Q2 FY27 Aroma revenue fell 41% year on year. FY27 volume guidance was cut from about 4,000 tonnes (T3, T4) to about 3,000 tonnes (T2); H1 FY27 sales were only about 940 tonnes.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "At 1,000 tonnes a quarter and $12, management's own arithmetic gives Aroma revenue of roughly Rs 112-117 crore a quarter (Rs 47 crore in Q2 plus Rs 65-70 crore), about Rs 450-470 crore a year. That is about 24% of the last four quarters' sales of Rs 1,877 crore, or about 19% of the Rs 600 crore a quarter management targets for Q4 FY27.",
+    "earnings_effect": "Loss-making now: Aroma EBITDA margin was minus 23.1% in Q2 FY27, with about Rs 11 crore lost on roughly 300 tonnes because fixed costs of about Rs 20 crore a quarter were not absorbed. At 70% utilisation management puts cost at $10 a kg against about $12 net realisation, roughly $2 a kg of EBITDA.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we can push at least 1,000 metric tons per quarter at a reasonable price of $12-odd"
+     },
+     {
+      "doc": "T1",
+      "quote": "From the U.S., we have visibility of about 2,500 to 2,700 tons for the next calendar year."
+     },
+     {
+      "doc": "T1",
+      "quote": "we lost around INR11 crores on 300 metric tons"
+     }
+    ],
+    "watch": "Management has missed its vanillin volume and price guidance for several quarters; the ramp-up depends on the rights issue money arriving, rerouted Chinese material staying blocked, and net prices holding near $12 while raw material costs are high."
+   },
+   {
+    "name": "Ethyl vanillin",
+    "kind": "product",
+    "what": "Until early 2026 the company made and sold only methyl vanillin. It converted the plant and ran its first large ethyl vanillin campaign from early 2026; management said 95% of customers approved the product. It sold about 350 tonnes in Q1 FY27 and about 334 tonnes in Q2 FY27, when Aroma revenue was almost entirely ethyl vanillin.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Methyl vanillin production stopped on 15 January 2026 for the changeover; ethyl vanillin production was reported from April 2026.",
+    "numbers": {
+     "revenue_cr": 47.2,
+     "revenue_period": "Q2 FY27 (Aroma segment revenue, which management said was almost entirely ethyl vanillin)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "A first campaign of about 750 tonnes; management said margins in the next ethyl run would be similar to methyl vanillin.",
+     "market": null
+    },
+    "numbers_note": "The documents do not separate ethyl from methyl vanillin revenue; the Q2 FY27 figure is the whole Aroma segment. Ethyl vanillin is part of the vanillin business above, not additional to it.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no target for the split between ethyl and methyl vanillin; ethyl sells for $1 to $1.5 a kg more but costs about $1 more, and it shares the same plant and the same volume targets.",
+    "earnings_effect": "Management says margin per kg is the same as methyl vanillin in steady state, but the first campaign used high-cost materials, ran at low utilisation and only reached breakeven; each campaign switch costs about a month of production.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We are happy to announce that we have almost -- 95% of our customers have approved our ethyl vanillin."
+     },
+     {
+      "doc": "T3",
+      "quote": "Till now we were producing methyl and selling methyl."
+     },
+     {
+      "doc": "T1",
+      "quote": "Almost our revenue in Aroma reduced from INR774 million to INR472 million, and this is entirely almost ethyl vanillin sale."
+     }
+    ],
+    "watch": "The first campaign was slow and unprofitable, and switching between methyl and ethyl cuts annual output, which is why FY27 volume guidance fell."
+   },
+   {
+    "name": "Vinpai (France) – functional food ingredients",
+    "kind": "acquisition",
+    "what": "The company bought a majority of Vinpai, a listed French maker of algae, plant, mineral and fibre-based functional ingredients such as emulsifier and processed-cheese systems, by issuing its own shares, and now holds about 95%. It was a stressed business; its products are being launched through the company's sales teams in India, Mexico, Central America and Brazil. Management expects more than half of blends growth to come from functional ingredients.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Block acquisition completed on 27 November 2025 and consolidated from 1 December 2025; tender offer for the remaining shares closed in July 2026.",
+    "numbers": {
+     "revenue_cr": 24.7,
+     "revenue_period": "Q1 FY27 (contribution to consolidated revenue); about Rs 12.5-13 crore a month was stated at acquisition",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 101.7,
+     "capex_cr": null,
+     "target": "Scale up revenue of about 11 million euros by at least 40% to 50% in FY27 and be above EBITDA breakeven in FY27.",
+     "market": null
+    },
+    "numbers_note": "The Rs 101.7 crore is the value of shares issued for the block acquisition (F005); the company also converted EUR 3.3 million of bonds into Vinpai shares and paid Rs 20.1 crore for a further 11% stake. Q1 FY27 revenue of Rs 24.7 crore is below the Rs 12.5 crore a month run-rate stated earlier.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "At the stated Rs 12.5 crore a month Vinpai is about Rs 150 crore a year, 8% of the Rs 1,877 crore of sales; the Q1 FY27 run-rate of Rs 24.7 crore a quarter is about 5%. The 40-50% growth target, if met, would keep it within or just above this band as total sales grow.",
+    "earnings_effect": "A drag so far: Vinpai made an EBITDA loss of about Rs 10 crore in Q4 FY26 and was still EBITDA negative in Q1 FY27, held back by lack of working capital. It adds about Rs 3.5-4 crore a month of operating cost and Rs 1.5-2 crore a month of employee cost.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Vinpai, which is doing about 11 million euros of topline."
+     },
+     {
+      "doc": "P2",
+      "quote": "Vinpai contributed Rs 247 mn for the quarter"
+     },
+     {
+      "doc": "T3",
+      "quote": "the Vinpai acquisition, there was an EBITDA loss -- a loss at EBITDA level of INR10 crores"
+     }
+    ],
+    "watch": "It was bought as a stressed asset, is still loss-making and has undershot its first-quarter projections; growth depends on working capital the parent has not had."
+   },
+   {
+    "name": "Vitafor (Belgium) – animal feed additives",
+    "kind": "acquisition",
+    "what": "Vitafor is a Belgian animal-feed ingredient maker and trader near the Port of Antwerp, 100% owned, bought for a cash consideration of 1 million euros. It gives the company a European and African feed network; since the acquisition the company has obtained product registrations in several countries and launched Vitafor products in the US, Mexico and India, with Brazil planned.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described as 'the new Vitafor acquisition in Belgium' on the November 2025 call; the documents give no completion date.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Scale up from roughly 12-13 million euros of revenue to about 17-18 million euros in FY27, a 40-50% growth.",
+     "market": null
+    },
+    "numbers_note": "The documents give Vitafor's revenue only in euros and state no rupee figure or exchange rate, so no rupee value is entered. The purchase price was 1 million euros (P1).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Vitafor's 12-13 million euros is slightly larger than Vinpai's 11 million euros, which the documents equate to about Rs 12.5 crore a month (about Rs 150 crore a year, 8% of sales). The band rests on that comparison because no rupee figure is stated.",
+    "earnings_effect": "Management said in February 2026 that Vitafor had already broken even with a small positive EBITDA, and expects it to be above breakeven in FY27; management says blends margins could move to 13-14% if the two European subsidiaries get working capital.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "the push on Vitafor is going to be in the coming year in FY'27 is to scale up from where we are currently at roughly 12 million to 13 million euros topline to take it to about 17 million to 18 million euro topline in the next financial year"
+     },
+     {
+      "doc": "T4",
+      "quote": "Vitafor is already broke even"
+     }
+    ],
+    "watch": "The growth target was set before the liquidity squeeze, and management has said it deliberately did not push blends growth in Europe for lack of working capital."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-03",
+    "what": "Large US vanillin distributors that had been buying rerouted Chinese material stopped doing so and began buying from the company; supplies have started and are to grow from the March 2027 quarter. No value is stated.",
+    "customer": "Unnamed large US distributors",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "have reached out to us and now we are in the process of starting -- we've already started some supplies"
+   },
+   {
+    "date": "2026-05-26",
+    "what": "Orders in hand for about 300 tonnes of ethyl vanillin for Q1 FY27, of which about 150 tonnes from Europe.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Of course, ethyl vanillin, we have orders on hand for the quarter 1 of around 300 metric ton."
+   },
+   {
+    "date": "2025-11-10",
+    "what": "Vanillin contract bids won for the first half of the following calendar year; volume and value are not disclosed.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "we did win some contracts for the next first half of the next year, all at these prices that we are discussing"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-30",
+    "kind": "acquisition",
+    "with": "Vinpai S.A. (France)",
+    "what": "Acquisition of 78.68% of Vinpai by issuing 41,06,181 equity shares at Rs 247.69 each to the sellers.",
+    "opens": "Natural and functional food-ingredient systems (emulsifiers, processed-cheese solutions) and a French manufacturing base.",
+    "value_cr": 101.7,
+    "doc": "F005",
+    "quote": "being consideration towards the acquisition of ordinary shares of Vinpai"
+   },
+   {
+    "date": "2026-01-09",
+    "kind": "acquisition",
+    "with": "Vinpai S.A. (France)",
+    "what": "Conversion of 3,300 convertible bonds worth EUR 3.3 million into 11,00,000 new Vinpai shares, raising the company's stake.",
+    "opens": "A larger holding in Vinpai.",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "these bonds have been converted into 11,00,000 new ordinary shares of Vinpai"
+   },
+   {
+    "date": "2026-07-09",
+    "kind": "acquisition",
+    "with": "Vinpai S.A. minority shareholders",
+    "what": "Simplified cash tender offer for the remaining Vinpai shares at EUR 3.60 a share, completed without a squeeze-out.",
+    "opens": "Near-full ownership of Vinpai.",
+    "value_cr": null,
+    "doc": "F028",
+    "quote": "the successful completion of the simplified cash tender offer for the acquisition of the remaining shares Vinpai without implementation of the squeeze-out procedure"
+   },
+   {
+    "date": "2026-11-03",
+    "kind": "acquisition",
+    "with": "Minority shareholder of Vinpai",
+    "what": "Purchase of an additional 11% stake in Vinpai for Rs 201 million, taking the holding to 94.82%.",
+    "opens": "A larger holding in Vinpai.",
+    "value_cr": 20.1,
+    "doc": "P1",
+    "quote": "Acquired additional 11% stake from the minority shareholder of Vinpai at Rs 201 mn leading to total holding at 94.82%."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Vitafor Invest NV (Belgium)",
+    "what": "100% acquisition of a Belgian animal-feed ingredient maker and trader for a cash consideration of 1 million euros.",
+    "opens": "European and African animal-feed and pet-food additive markets and cross-selling of feed products through the company's network.",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "the new Vitafor acquisition in Belgium"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Anti-dumping duties on Chinese vanillin in the US and Europe leave a supply gap that non-Chinese producers such as the company can fill.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "Europe, the anti-dumping duty on Chinese material is 131%, whereas in the US, it's effectively with the tariffs at about 265%."
+   },
+   {
+    "condition": "Chinese vanillin has been rerouted through Thailand and Malaysia into the US and Europe, holding down prices and the company's volumes; management expects this to stop over the next three to four quarters.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Chinese material is flowing through Asia, through Thailand, Malaysia into U.S. and Europe"
+   },
+   {
+    "condition": "Raw material prices, led by phenol, have roughly doubled since February 2026 because of the war, and the company has not been able to raise selling prices to match.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "most raw materials have doubled and the selling prices, we've not been able to pass on"
+   },
+   {
+    "condition": "Chinese diphenol (hydroquinone and catechol) capacity is expanding and priced far below the company's cost; its Dahej diphenol plant has been shut since May 2026 with no visibility of a restart.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "the Chinese production is on a rampage, which is far excess of what the global markets can absorb"
+   },
+   {
+    "condition": "Freight costs and transit times have risen sharply because of the war and shipping disruptions, lengthening the working capital cycle.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "we had freight cost, which has almost doubled in this quarter because of the war situation"
+   }
+  ],
+  "summary": "The genuinely new things at Camlin Fine Sciences are its vanillin business (including a first large ethyl vanillin campaign in 2026) and two European blends acquisitions, Vinpai and Vitafor. Vanillin was 14% of FY26 sales (Rs 239 crore) and could reach roughly a fifth to a quarter of sales if management delivers 1,000 tonnes a quarter at $12 a kg. So far it has repeatedly missed its targets: only about 358 tonnes were sold in the September 2026 quarter and the segment's EBITDA margin was minus 23%. Vinpai and Vitafor together could be around a tenth or more of sales, but Vinpai is still loss-making. Against this, raw material costs have doubled, the diphenol plant is shut because Chinese material is far cheaper, and a liquidity squeeze pushed EBITDA margin to 0.45% in the latest quarter. Management abandoned its FY27 target of about Rs 200 crore of EBITDA and is raising about Rs 250 crore through a rights issue at Rs 74 a share (51 for every 290 held) to fund working capital. It now expects Rs 600 crore of sales and Rs 60 crore-plus of EBITDA in the March 2027 quarter; that rests on the rights money arriving, vanillin volumes tripling and input costs not worsening, none of which is yet proven.",
+  "nothing_new_because": null
+ }
+}

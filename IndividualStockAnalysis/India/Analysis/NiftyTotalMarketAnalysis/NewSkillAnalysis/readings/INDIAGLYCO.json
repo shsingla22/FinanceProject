@@ -1,0 +1,904 @@
+{
+ "symbol": "INDIAGLYCO",
+ "stamp": "d58d0d30baf8b6e40f07d1dd28a26293",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:53:03",
+ "usage": {
+  "input": 147334,
+  "output": 12020,
+  "seconds": 106
+ },
+ "cost_usd": 1.659472,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2797.0,
+   "sales_prev_ttm_cr": 3970.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 362.0,
+   "sales_growth_latest_quarter": -0.6684981684981686,
+   "opm_pct": 11.0,
+   "industry": "Breweries & Distilleries",
+   "broad_industry": "Beverages",
+   "market_value_rank": 1164
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106869691",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106751010",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106636152",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538129",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106452070",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-18",
+    "title": "Investor presentation",
+    "doc_id": "106864903",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-02",
+    "title": "Investor presentation",
+    "doc_id": "106766973",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — India Glycols Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106444827",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "General Updates — General Updates on the Scheme of Arrangement.",
+    "doc_id": "106450895",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Updates — 'Successful allotment of Equity Shares on Preferential Basis.'.",
+    "doc_id": "106455063",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106461848",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106482952",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — 'NCLT Order '.",
+    "doc_id": "106499052",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106518145",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — India Glycols Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528401",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Appointment — Appointment of Mr Rakesh Kumar Srivastava as Other of the company w.e.f. February 10, 2026.",
+    "doc_id": "106528411",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Updates — 'Revised Order - NCLT'.",
+    "doc_id": "106539173",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Updates — 'Notice of Meeting of the Unsecured Creditors of India Glycols Limited convened by the Hon'ble National Company Law Tribunal, Allahabad Bench, Prayagraj'.",
+    "doc_id": "106541026",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106557208",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Updates — 'Business Update- Interim Dividend from Joint Venture'.",
+    "doc_id": "106559248",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Updates — 'Communication on deduction of Tax at source on Interim Dividend for theFinancial Year 2025-26'.",
+    "doc_id": "106559489",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — 'Outcome of Court Convened Meeting of Unsecured Creditors along with Voting Results and Scruitiniser Report'.",
+    "doc_id": "106566226",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Updates — 'Please refer to attachment.'.",
+    "doc_id": "106587093",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106590739",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106613257",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — India Glycols Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106622838",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106622855",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Updates — 'Outcome of the Board Meeting'.",
+    "doc_id": "106622868",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — Update on NCLT Hearing''.",
+    "doc_id": "106634765",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106634796",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'Appointment Of Chief Operating Officer By IGL Spirits Limited (Wholly Owned Subsidiary Of India Glycols Limited)'.",
+    "doc_id": "106684733",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — General Updates on the Scheme of Arrangement.",
+    "doc_id": "106686271",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — 'Update on hearing before NCLT, Allahabad Bench at Prayagraj'.",
+    "doc_id": "106701894",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Updates — 'Update on Scheme of Arrangement'.",
+    "doc_id": "106703875",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Updates — 'Intimation of 42nd Annual General Meeting'.",
+    "doc_id": "106706608",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Updates — 'Intimation of web-link of the Annual Report for FY 2025-26'.",
+    "doc_id": "106710823",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Cessation — Cessation of Mr Akshay Bansal as Other of the company w.e.f. July 30, 2026.",
+    "doc_id": "106719402",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — 'Material Update in connection with Ennature Bio Pharma Limited with reference toObservation letter no. NSE/LIST/48932 dated 17th November, 2025 and no.DCS/AMAL/TS/R37/3905/2025-26 dated 19th November, 2025 (\"Observation Letters\"), issuedby the National Stock Exchange of India Limited and BSE Limited (collectively the \"StockExchanges\"), respectively, received in relation to the Scheme of Arrangeme",
+    "doc_id": "106719409",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — ''.",
+    "doc_id": "106724648",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106728751",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — India Glycols Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106739321",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106739333",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Updates — 'Outcome of the Board Meeting'.",
+    "doc_id": "106739343",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — 'Reminder For Mandatory Furnishing Of PAN, KYC Details And Nomination For Holders Of Physical Securities.'.",
+    "doc_id": "106742661",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Clarification on BSE Query for Volume Movement'.",
+    "doc_id": "106749548",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Updates — 'Receipt of NCLT Order'.",
+    "doc_id": "106751553",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106752840",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — 'Material Update in Connection with Ennature Bio Pharma Limited with reference toObservation letter no. NSE/LIST/48932 dated 17t November, 2025 and no.DCS/AMAL/TS/R37/3905/2025-26 dated 19\" November, 2025 (\"Observation Letters ),issued by the National Stock Exchange of India Limited and BSE Limited (collectively the\"Stock Exchanges ), respectively, received in relation to the Scheme of Arrangement",
+    "doc_id": "106752941",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — 'Material Update in Connection with IGL Spirits Limited with reference to Observationlefter no. NSE/LIST/48932 dated 17t November, 2025 and no.DCS/AMAL/TS/R37/3905/2025-26 dated 19\" November, 2025 (\"Observation Letters ),issued by the National Stock Exchange of India Limited and BSE Limited (collectively the\"Stock Exchanges ), respectively, received in relation to the Scheme of Arrangement.'.",
+    "doc_id": "106752944",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Updates — 'Effectiveness of the Scheme of Arrangement'.",
+    "doc_id": "106764323",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106764839",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — 'Material Update in Connection with IGL Spirits Limited with reference to Observation letter no. NSE/LIST/48932 dated 17th November, 2025 and no. DCS/AMAL/TS/R37/3905/2025-26 dated 19th November, 2025 (\"Observation Letters\"), issued by the National Stock Exchange of India Limited and BSE Limited (collectively the \"Stock Exchanges\"), respectively, received in relation to the Scheme of Arrangement.'",
+    "doc_id": "106773296",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — 'Material Update in Connection with Ennature Bio Pharma Limited with reference to Observation letter no. NSE/LIST/48932 dated 17th November, 2025 and no. DCS/AMAL/TS/R37/3905/2025-26 dated 19th November, 2025 (\"Observation Letters\"), issued by the National Stock Exchange of India Limited and BSE Limited (collectively the \"Stock Exchanges\"), respectively, received in relation to the Scheme of Arran",
+    "doc_id": "106773320",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Updates — 'Material Update in Connection with IGL Spirits Limited'.",
+    "doc_id": "106775208",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Updates — 'Material Update in Connection with Ennature Bio Pharma Limited'.",
+    "doc_id": "106775251",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106787778",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106804924",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106808664",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Updates — 'Apportionment of Cost of Acquisition of Equity Shares of India GlycolsLimited ( Demerged Company / the Company ), Ennature Bio PharmaLimited ( Resulting Company 1 ) and IGL Spirits Limited ( ResultingCompany 2 ) pursuant to Scheme of Arrangement amongst theCompany, Resulting Company 1 and Resulting Company 2 and theirrespective shareholders ( Scheme / Scheme of Arrangement )'.",
+    "doc_id": "106808685",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106813720",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Updates — 'Material Update'.",
+    "doc_id": "106840830",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Updates — 'Material Update'.",
+    "doc_id": "106840877",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106850439",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — India Glycols Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106859137",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106859145",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106859156",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Press Release — a press release dated November 17, 2026, titled \"Press Release on Financial Results\".",
+    "doc_id": "106863597",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Updates — 'Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) Intimation regarding receipt of amount under One Time Settlement Scheme by IGL Finance Limited, wholly owned subsidiary.'.",
+    "doc_id": "106869703",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Updates — 'Notice of Postal Ballot dated 13th November, 2026.'.",
+    "doc_id": "106880205",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106883951",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Since the demerger took effect on 1 September 2026, India Glycols is a pure chemicals company; the spirits, biofuel, biopharma and guar businesses now sit in the separately listed IGL Spirits and Ennature Bio Pharma, so the 'Breweries & Distilleries' label and the 66.8% sales fall above are artefacts of the split. It turns ethanol into bio-based ethylene oxide and derivatives at Kashipur, and sells to packaging, textile, coatings, personal care, crop care and oil and gas customers, about 45% exported excluding the joint venture. It reports Bio-based Specialty Materials (glycols, glycol ethers and gases, 55% of H1 FY27 revenue) and Sustainable & Performance Chemicals (ethylene oxide sold to the 49%-owned Clariant joint venture plus new performance chemicals). Chemicals revenue was ₹1,164 crore in FY26 and ₹720 crore in H1 FY27, with EBITDA margin near 11% before the joint-venture share.",
+  "new": [
+   {
+    "name": "New performance chemicals portfolio (New Specialty Unit)",
+    "kind": "business_line",
+    "what": "A range of application-led specialty chemicals (surfactants, esters, amines, oilfield, crop, paper, coatings and personal-care ingredients) made in a 7,500 MTPA New Specialty Unit and in converted older assets. It was ₹56 crore of sales in FY26, about 5% of revenue, and management says it may nearly triple this year. It is the stated growth engine of the demerged company and works with customers such as BASF, L'Oréal, Unilever and Dow.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "New Specialty Unit Phase 1 is dated 2022 on the company timeline; management said in February 2026 that the units really started coming up about 1.5 years earlier.",
+    "numbers": {
+     "revenue_cr": 56,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 5,
+     "growth_pct": 90,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 60,
+     "target": "Aspiration of ₹150 crore plus in FY27 and ₹600-700 crore in 4 or 5 years (August 2026 call); in November 2026 management expected top-line growth of 2.5x to 3x this year and hoped to beat both aspirations.",
+     "market": null
+    },
+    "numbers_note": "Growth of 90% is volume growth in Q2 FY27 against the same quarter last year; Q1 FY27 value growth was stated as 40%. Capex is the stated ₹50-60 crore of new plant addition to August 2026, shown at the upper end. Management calls the targets aspirations, not projections.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹56 crore in FY26 was about 5% of ₹1,164 crore; the FY27 aspiration of ₹150 crore plus is about 10% of the roughly ₹1,440 crore annualised H1 FY27 revenue. The ₹600-700 crore aspiration in 4-5 years is 30-35% of the ₹2,000 crore company aspiration, so three years out it sits in the upper part of 10-25%.",
+    "earnings_effect": "Absolute profit is growing but percentage margins fell this year because the company chased volume at lower margins and raw materials (propylene oxide, lauryl alcohol, phenol) became costly. In August management put the business at close to 16-17% now and aspired to gross margins nearer 30% in 5-6 years; in November it expected slower top-line growth and richer margins ahead.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So all in all, actually, our performance chemicals business has grown very well in terms of the top line, we may be nearly tripling our new chemicals business in terms of top line this year with a healthy growth in overall margins as well, but percent margins have suffered."
+     },
+     {
+      "doc": "T2",
+      "quote": "And we aspire that in 4 or 5 years, we see this business to be possibly INR600 crores to INR700 crores business."
+     },
+     {
+      "doc": "P1",
+      "quote": "Performance chemicals are ~5% of revenue today — a large runway for mix shift"
+     }
+    ],
+    "watch": "Growth this year was partly bought with low-margin volume to fill assets, and the ₹600-700 crore figure is an aspiration that depends on customer approvals that take two to three years."
+   },
+   {
+    "name": "Bio-based amines",
+    "kind": "product",
+    "what": "The company says it is the first to make bio-based amines commercially, co-developed with L'Oréal over three to four years, and has started commercial supplies to L'Oréal. It is now modifying an old glycol ether asset to make amines and adding amine capacity. Amines are part of the new performance chemicals portfolio, and no separate revenue is given.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "First commercial sale reported in the Q3 FY26 call (February 2026); commercial supplies to L'Oréal confirmed in May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue, capacity or capex figure is given for amines alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or capacity for amines; management only says quantities are small now and margins on initial sales are good.",
+    "earnings_effect": "Management said margins on bio-based amines are good but it is too early to predict them for the longer term, as it is still scaling up and improving the technology.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "IGL became the first manufacturer of a green bio-based amine for certain applications, and our first customer, we are proud to say, is L'Oreal with whom we also did some co-development over the last three-four years, and we've started commercial supplies for them."
+     },
+     {
+      "doc": "T1",
+      "quote": "For example, we are modifying one old glycol ethers to make some amines, etc."
+     }
+    ],
+    "watch": "It had a slow start, has one named customer so far, and management calls it a longer-term bet."
+   },
+   {
+    "name": "Debottlenecking and amine capacity projects (₹114 crore work in progress)",
+    "kind": "capacity",
+    "what": "Capital work in progress rose from ₹37 crore in March 2026 to ₹114 crore in September 2026 across 14-15 projects, including amine capacity enhancement and small debottlenecking of the specialty unit, which is running full in some areas. Most are due to complete by December 2026-January 2027 and some by June 2027.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Underway in H1 FY27; most completions stated for December 2026-January 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 114,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹114 crore is the closing capital-work-in-progress balance at September 2026 for all 14-15 projects, not a budget for any one of them.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents do not state the added capacity or the revenue these projects can support; they feed the performance chemicals aspiration sized above.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "CWIP of INR 114 crores, there are, say, about 14-15 capexes, which is going on, which Mr. Rupark has already told regarding the capacity enhancement in amine manufacturing and some other capexes."
+     },
+     {
+      "doc": "T1",
+      "quote": "In some areas, actually, we are running full. We are doing small debottlenecking investments to continue to get those volumes up."
+     }
+    ],
+    "watch": "In August management expected only ₹5-20 crore of incremental capex this year, so the ₹114 crore balance is larger than that guidance and its payback is not spelled out."
+   },
+   {
+    "name": "CarbonSmart chemicals from captured carbon (with LanzaTech)",
+    "kind": "product",
+    "what": "Ethoxylates and glycols made from ethanol derived from captured industrial carbon, which the company says it was first in the world to supply. It sells regularly to multinational customers, but volumes have picked up more slowly than hoped.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Not dated in these documents; described as an ongoing collaboration with LanzaTech.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or volume is given; management says only that the business is not very significant in volume today.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Similarly, we also became the first company in the world to supply carbon smart ethoxylates and glycols, though small right now, but these are technologies for the future and that is something we look at."
+     },
+     {
+      "doc": "T1",
+      "quote": "As you know, we have some work that we do with captured carbon, though it is not very significant in terms of business volumes."
+     }
+    ],
+    "watch": "Volumes are below what management originally expected, and demand depends on customers paying a premium for low-carbon products."
+   },
+   {
+    "name": "Novel technologies (carbon utilisation, novel catalysis, biotechnology-based chemicals)",
+    "kind": "technology",
+    "what": "The third leg of the company's roadmap: laboratory and pilot-plant projects with global collaborators on using captured CO2, new catalysis and biotechnology-based chemicals. Management gives no numbers for these and has not built them into its ₹2,000 crore aspiration.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Described as ongoing lab and pilot work in 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Part of the aspiration to become 10x in sales and EBITDA in 10 years; no separate figure.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says it is not in a position to give numbers and that the projects are some way off.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And I'm talking about projects that either are ongoing in the lab or we are working in the pilot plant, and we have global collaborations, which we are working on."
+     },
+     {
+      "doc": "T2",
+      "quote": "we are working on new technologies we've not built in because we are not in a position to develop numbers there."
+     }
+    ],
+    "watch": "Nothing is commercial, and management does not expect a large technology investment for about two years."
+   },
+   {
+    "name": "Bio-DEG for polyurethane and resin customers",
+    "kind": "customer_class",
+    "what": "The company has started offering bio-based diethylene glycol to new segments such as polyurethane and unsaturated polyester resin, and has begun trials with some companies. This would widen the glycols business beyond its niche bio-MEG export customers.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Trials reported in the Q3 FY26 call (February 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only trials are reported; no volume, revenue or target is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We've started to look at bio-DEG, which is different from MEG for new segments like PU, UPR etcetera."
+     }
+    ],
+    "watch": "It is at trial stage with no reported sales."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "First commercial supplies of bio-based amines after a three-to-four-year co-development; no value stated.",
+    "customer": "L'Oreal",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "IGL became the first manufacturer of a green bio-based amine for certain applications, and our first customer, we are proud to say, is L'Oreal with whom we also did some co-development over the last three-four years, and we've started commercial supplies for them."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "L'Oreal",
+    "what": "Multi-year co-development of a bio-based amine, now in commercial supply.",
+    "opens": "Entry into bio-based amines for personal care, a product the company did not make before.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We've worked on this project with them for several years together."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "BASF, L'Oreal, Unilever, Mibelle and others",
+    "what": "Collaborative development partnerships, beyond plain supply, for new performance chemicals.",
+    "opens": "A pipeline of co-developed specialty products that underpins the performance chemicals growth plan.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "we've got strong collaborative partnership, not merely supply partnerships, are BASF, L'Oreal, Unilever, Mibelle, and many others so that continues."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "LanzaTech",
+    "what": "Continuing collaboration to make CarbonSmart chemicals from ethanol derived from captured carbon.",
+    "opens": "Circular-carbon products alongside the bio-based range; volumes are small so far.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "as far as LanzaTech is concerned, we are working very closely with LanzaTech."
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Clariant (Clariant IGL Specialty Chemical, set up in 2021 and 49% held by the company)",
+    "what": "Existing joint venture, not new this year: the company supplies bio-based ethylene oxide (₹419 crore of sales in FY26) and takes its return through profit share and dividends. In May 2026 the CFO said a further 24% stake is to be sold in 2028-29 under the agreement, with proceeds used to repay debt.",
+    "opens": "Nothing new this year; it is a large part of profit (₹33 crore share of profit in H1 FY27), with ₹50-60 crore of dividend expected this year.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "JV is completely dependent on a unique material that we supply, which is bio-based ethylene oxide."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "War-driven jump in crude made imported petroleum-based glycol ethers and substitutes dearer, letting the company sell much more glycol ether in India.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So because crude-based prices went up, so imports of glycol ethers into India became more expensive, not only glycol ethers, but other alternatives like butyl and propyl ethers."
+   },
+   {
+    "condition": "Higher crude briefly erased the cost disadvantage of the company's bio-based ethylene oxide against Reliance's; a modest gap has since returned and management expects no big swing for the rest of the year.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "For a very short time, it also gave us some advantage in the market because the differential, which was generally in favour of Reliance's EO, was kind of neutralized."
+   },
+   {
+    "condition": "Bio-glycol export prices are linked to US ethanol, not crude, so margins shrank while costs and freight rose.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So while the crude prices went up and people thought MEG was in short supply and people will make more money in MEG, our margins were actually under pressure because prices were linked to ethanol."
+   },
+   {
+    "condition": "Raw materials for performance chemicals (propylene oxide, lauryl alcohol, phenol) became scarce and very expensive.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Some of our raw materials like propylene oxide prices went up very high, which makes some of our products unviable and the volumes reduced."
+   },
+   {
+    "condition": "Oilfield chemical exports to the Middle East were badly hit by the war and by freight costs.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Those significant headwinds were our oil and gas business, particularly where we sell materials and export materials to the Middle East and other countries suffered quite badly."
+   }
+  ],
+  "summary": "The biggest change is structural: from 1 September 2026 India Glycols is a pure chemicals company of about ₹360 crore of revenue a quarter, so the 66.8% sales fall is the demerger of spirits, biofuels and biopharma, not a collapse. What is genuinely new inside it is the performance chemicals portfolio, ₹56 crore or about 5% of sales in FY26, which management says may nearly triple this year and aspires to take to ₹600-700 crore in 4-5 years. Within it, bio-based amines have begun commercial supply to L'Oréal, and ₹114 crore of capital work in progress covers amine capacity and debottlenecking. For the whole company management aspires to about ₹2,000 crore of revenue and ₹400 crore of EBITDA (including the joint-venture share) in 4-5 years; in August it had said about ₹2,500 crore, and FY26 EBITDA on that basis was ₹169 crore. The earnings effect is so far mixed: performance chemicals grew by taking lower-margin volume, and EBITDA margin before the joint-venture share was about 11% in H1 FY27. CarbonSmart products, novel carbon technologies and bio-DEG for new segments are small or pre-commercial with no figures. Unproven are the margin recovery, the conversion of the customer pipeline into volume, and all the multi-year figures, which management repeatedly calls aspirations rather than projections.",
+  "nothing_new_because": null
+ }
+}

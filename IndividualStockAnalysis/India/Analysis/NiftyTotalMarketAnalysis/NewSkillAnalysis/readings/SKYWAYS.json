@@ -1,0 +1,868 @@
+{
+ "symbol": "SKYWAYS",
+ "stamp": "98624ad81ca14bc48fa226dd3ed90f76",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:41:32",
+ "usage": {
+  "input": 79703,
+  "output": 17349,
+  "seconds": 153
+ },
+ "cost_usd": 1.3315839999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4005.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1311.0,
+   "sales_growth_latest_quarter": 0.9027576197387519,
+   "opm_pct": 4.4,
+   "industry": "Logistics Solution Provider",
+   "broad_industry": "Transport Services",
+   "market_value_rank": 1208
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106868976",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-09-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106789083",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-07",
+    "title": "Investor presentation",
+    "doc_id": "106880769",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-11-17",
+    "title": "Investor presentation",
+    "doc_id": "106863702",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106764680",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106764721",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106777858",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106780466",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106782509",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Outcome of Board Meeting — Skyways Air Services Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106783657",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Appointment — Appointment of Mr Yashpal Sharma as Chief Executive Officer of the company w.e.f. September 17, 2026.",
+    "doc_id": "106783672",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Change in Management — change in Designation of Senior Management Personnel",
+    "doc_id": "106783673",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Agreements — Agreement with Media Company",
+    "doc_id": "106783746",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Press Release — a press release dated September 18, 2026, titled \"Press Release on Financial Results of the Company for the Quarter ended June 30, 2026\".",
+    "doc_id": "106784195",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Press Release (Revised) — a revised press release dated September 18, 2026, titled \"Revised Press Release on Financial Results of the Company for the Quarter ended June 30, 2026\".",
+    "doc_id": "106784479",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — General Updates about receiving of Appreciation Award from Air India Cargo in Vietnam",
+    "doc_id": "106787839",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — General Updates i.e. Disclosure under Regulation 30 of SEBI (Listing Obligations & Disclosure) Regulations, 2015- Skyways Air Services Vietnam Overseas Office Received Air India Cargo Appreciation Award Across Two Stations: Ho Chi Minh City and Hanoi",
+    "doc_id": "106799885",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Appointment — Appointment of Mr. Yashpal Sharma as Chairman & Managing Director of the company w.e.f. January 01, 2027.",
+    "doc_id": "106805573",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Appointment — Appointment of M/s. MSTR & Associates as Secretarial Auditor of the company w.e.f. September 30, 2026.",
+    "doc_id": "106805581",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Disclosure under Regulation 7(2)(b) of the Securities and Exchange Board of India (Prohibition ofInsider Trading) Regulations, 2015'.",
+    "doc_id": "106805630",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Disclosure under Regulation 7(2)(b) of the Securities and Exchange Board of India (Prohibition ofInsider Trading) Regulations, 2015'.",
+    "doc_id": "106805631",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 15, 2026.",
+    "doc_id": "106819304",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106819324",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "General Updates — Skyways Air Services Limited has informed the Exchange that Skyways Air Services Limited Strengthens International Cargo Leadership with 6.3% Market Share and Advances to 42nd",
+    "doc_id": "106827907",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Acquisition — Acquisition by Brace Port Logistics Limited, a Material Subsidiary of the Company",
+    "doc_id": "106832839",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106835239",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations & Disclosure) Regulations, 2015-Skyways Air Services Limited received Singapore Airlines Cargo Top Partner Pan India Award 2025 2026",
+    "doc_id": "106836105",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Cessation — Cessation of Mr. Kamal Kant Virthare as Associate Vice President-Human Resource (HR) Classifies as Senior Management Personnel of the Company w.e.f. October 31, 2026.",
+    "doc_id": "106841543",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Agreements — Renewal of Global Annual Agreement with Qatar Airways",
+    "doc_id": "106851595",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Acquisition — allotment of additional 16,96,791 equity shares by Forin Container Line Private Limited, Material Subsidiary",
+    "doc_id": "106857730",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — a press release of Brace Port Logistics Limited, Material Subsidiary providing updates on its financial performance for the half year ended September 30, 2026, along with its future business outlook and growth prospects.",
+    "doc_id": "106857736",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Skyways Air Services Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106860736",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Press Release — a press release dated November 14, 2026, titled \"Press Release on Financial Results of the Company for the Quarter and Half year ended September 30, 2026\".",
+    "doc_id": "106861274",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Updates — 'Disclosure under Regulation 7(2)(b) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015 received from Mr. Yashpal Sharma'.",
+    "doc_id": "106867740",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Updates — 'Disclosure under Regulation 7(2)(b) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015 received from Mr. Tarun Sharma'.",
+    "doc_id": "106867743",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Updates — 'Disclosure under Regulation 7(2)(b) of the Securities and Exchange Board of India (Prohibition ofInsider Trading) Regulations, 2015 received from Mr. Himanshu Chhabra'.",
+    "doc_id": "106867750",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Updates — 'Disclosure under Regulation 7(2)(b) of the Securities and Exchange Board of India (Prohibition ofInsider Trading) Regulations, 2015 received from Rohit Sehgal (HUF)'.",
+    "doc_id": "106868275",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Updates — 'Disclosure under Regulation 7(2)(b) of the Securities and Exchange Board of India (Prohibition ofInsider Trading) Regulations, 2015 received from Rohit Sehgal (HUF)'.",
+    "doc_id": "106868282",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Updates — 'Disclosure under Regulation 7(2)(b) of the Securities and Exchange Board of India (Prohibition ofInsider Trading) Regulations, 2015 received from Rohit Sehgal (HUF)'.",
+    "doc_id": "106868283",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Updates — 'Disclosure Under Regulation 7(2)(B) Of The Securities And Exchange Board Of India (Prohibition Of Insider Trading) Regulations, 2015 Received From Mr. Himanshu Chhabra'.",
+    "doc_id": "106869122",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106870394",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 25, 2026.",
+    "doc_id": "106870824",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106870834",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Updates — 'Disclosure under Regulation 7(2) (b) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015 received from Mr. Tarun Sharma'.",
+    "doc_id": "106872931",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — 'Disclosure under Regulation 7(2) (b) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015 received from Mr. Yashpal Sharma'.",
+    "doc_id": "106874511",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — 'Disclosure under Regulation 7(2) (b) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015 received from Mr. Himanshu Chhabra'.",
+    "doc_id": "106874519",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — 'Disclosure under Regulation 7(2) (b) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015 received from Rohit Sehgal (HUF)'.",
+    "doc_id": "106874523",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Updates — 'Disclosure Under Regulation 7(2)(B) Of The Securities And Exchange Board Of India (Prohibition Of Insider Trading) Regulations, 2015 received from Himanshu Chhabra'.",
+    "doc_id": "106876959",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Updates — ' Disclosure Under Regulation 7(2)(B) Of The Securities And Exchange Board Of India (Prohibition Of Insider Trading) Regulations, 2015 received from Akshita Sehgal'.",
+    "doc_id": "106877935",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Updates — 'Disclosure Under Regulation 7(2)(B) Of The Securities And Exchange Board Of India (Prohibition Of Insider Trading) Regulations, 2015 Received From Mr. Himanshu Chhabra'.",
+    "doc_id": "106878016",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Skyways Air Services is a freight forwarder and integrated logistics provider that books cargo space on airlines and shipping lines for more than 9,500 customers, without owning the aircraft or ships. It calls itself India's No. 1 air export forwarder, with a 6.3% share of India's export air cargo, ranked 42nd globally by WorldACD. On the presentation's H1 FY27 revenue of ₹2,528 crore, air cargo is about 77.5%, ocean cargo 15.8%, express cargo and parcel 4.8%, trucking 1.3% and value-added services (warehousing, e-commerce) 0.5%; these shares are calculated from the service-wise table. Exports dominate, with imports only about 5% to 6% of the business, and pharmaceuticals were about 23% of the business last year.",
+  "new": [
+   {
+    "name": "ASAP online booking platform for small-town exporters",
+    "kind": "technology",
+    "what": "ASAP is a forthcoming self-service platform on which customers, especially MSMEs in Tier 2, 3 and 4 towns, can see prices and carrier capacity, book air, ocean and express cargo in real time and pay through payment gateways. It is in final testing and has not been launched. It matters because it would open a customer class that today reaches carriers through several intermediaries, without Skyways opening branches.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "In September 2026 management expected launch in 30 to 60 days; in November 2026 it said final testing was on and launch would be in the early part of Q4 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management said it is \"very confident of getting, adding at least 15% to 20% in these markets, just from these smaller markets into our product portfolio\"; launch \"in the early part of Q4 of this year\".",
+     "market": "Management says almost 45% of India's exports come from the MSME sector, much of it in smaller towns."
+    },
+    "numbers_note": "No revenue, user or cost figure is given for ASAP. The 15% to 20% statement does not say what it is a percentage of, or by when. The launch date slipped between the September call (T2) and the November call (T1).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only sizing is management's remark about adding at least 15% to 20% from smaller markets, with no base, rupee figure or time frame. For context, only about 15% to 20% of all bookings come through the existing digital platforms today.",
+    "earnings_effect": "Not stated for ASAP itself. Management says that once customers use online platforms, efficiency improves by 15% to 20% overall, and that technology lets volumes grow without a proportionate increase in costs.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And we are looking forward to launching this in the early part of Q4 of this year."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, when they will be -- we are very confident of getting, adding at least 15% to 20% in these markets, just from these smaller markets into our product portfolio."
+     },
+     {
+      "doc": "T1",
+      "quote": "They will be able to use the payment gateways to complete their transactions as well."
+     }
+    ],
+    "watch": "The platform is not live, the launch has already slipped once, and small-town customers who are used to working offline may be slow to adopt it."
+   },
+   {
+    "name": "Five new Asian country offices (China, Malaysia, Indonesia, Singapore, Philippines)",
+    "kind": "geography",
+    "what": "The board approved expansion into five new Asian countries in September 2026, through wholly owned or joint-venture subsidiaries, with ₹30 crore to be invested over time. Management expects the first office to be operating in Q4 FY27 and the rest over the following two to three quarters. These are manufacturing markets from which most of India's imports come, so the offices are meant to feed both the import business and customer acquisition close to the point of production.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval on 17 September 2026; first office expected in Q4 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 30,
+     "target": "First geography operational in Q4 FY27 and the rest over the next 2 to 3 quarters; management aims to beat the historical break-even period of 3 to 4 years.",
+     "market": null
+    },
+    "numbers_note": "The ₹30 crore is the total planned investment. Management said only about 10% to 15% of it is capex in the strict sense; the rest is set-up cost and working capital. A separate ₹20 crore was approved for existing overseas subsidiaries (UAE, Saudi Arabia, Vietnam).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue target for the new offices. They state only the ₹30 crore investment against trailing sales of ₹4,005 crore, and that such offices have historically taken 2 to 4 years to break even.",
+    "earnings_effect": "This is an investment phase. The CFO said EBITDA break-even generally comes in 15 to 18 months and profit-after-tax break-even in 2 to 3 years (the latest call says 3 to 4 years historically). He also said international offices earn better margins than Indian exports once they break even.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Out of the INR30 crores that we are going to invest over a period of time, generally the capex in our industry is very low."
+     },
+     {
+      "doc": "T2",
+      "quote": "But on the on the EBITDA break-even side, it generally happens in a in a scenario of 15 to 18 months is what we look at."
+     },
+     {
+      "doc": "T1",
+      "quote": "Gradual process will continue and as more and more scale and more and more geographies will get added, eventually the international offices margins is better than the India export margin per se."
+     }
+    ],
+    "watch": "No office is open yet, and the new offices will carry start-up losses for one to four years before they contribute."
+   },
+   {
+    "name": "Import business",
+    "kind": "customer_class",
+    "what": "Skyways has been mainly an export forwarder and is now pushing imports, largely by cross-selling to customers already using its other services. Air import volume rose from about 2,500 tons in FY24 to about 7,600 tons in FY26. Management calls it a low-hanging fruit and expects the new Asian offices to add to it.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Management says it has focused on imports for the last 5 to 6 years; air import volume roughly tripled between FY24 and FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 5.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management anticipates \"almost a 40% to 42% growth this year\" in import numbers; the presentation states a target of \"5x by 2031 on the FY26 base\".",
+     "market": null
+    },
+    "numbers_note": "The share is the midpoint of management's \"roughly around 5% to 6% of our business\". No rupee revenue is given for imports, and the 5x target does not say whether it refers to volume or revenue.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Imports are 5% to 6% of the business today. Management expects them to grow 40% to 42% this year, against 25% to 30% volume growth guided for the whole company, so the share should rise slowly from the current level.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So currently our import is roughly around 5% to 6% of our business, and which we expect to keep growing year on year."
+     },
+     {
+      "doc": "T1",
+      "quote": "And this year we are looking at a very sizable -- even a sizable, almost a 40% to 42% growth this year is what we are anticipating on the import numbers."
+     },
+     {
+      "doc": "P1",
+      "quote": "5x by 2031 on the FY26 base"
+     }
+    ],
+    "watch": "The share is still small, and the 5x target depends on overseas offices that are not yet open."
+   },
+   {
+    "name": "Pharmaceutical logistics through the Odyssey Logistics acquisition",
+    "kind": "acquisition",
+    "what": "Odyssey Logistics, an acquired material subsidiary, lifted pharmaceuticals from about 8% to 9% of the business to about 23% last year. Management says that share held through the West Asia disruption. Odyssey's own quarterly revenue has risen from about ₹130 crore to ₹182 crore.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "The documents do not give the acquisition date; pharma focus dates from the COVID period and the 23% share refers to last year (FY26).",
+    "numbers": {
+     "revenue_cr": 182,
+     "revenue_period": "Odyssey Logistics standalone, one quarter, as stated on the Q1 FY27 call",
+     "share_of_sales_pct": 23,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "The presentation gives India's pharma exports as US$31.1 bn in FY26."
+    },
+    "numbers_note": "The 23% is pharmaceuticals' share of the whole group's business last year, not Odyssey alone. The CFO described Odyssey's rise from ₹130-odd crore to ₹182 crore as quarter-on-quarter without naming the base period, so no growth rate is entered.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Pharmaceuticals were already about 23% of the business last year, and management expects the segment to keep consolidating rather than gave a higher target.",
+    "earnings_effect": "The CFO said pharmaceutical gross margins are higher than the gross margin of the overall business.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Before Odyssey had come into our portfolio, we were about 8% to 9% of our business was pharmaceutical, and which grew to 23% last year."
+     },
+     {
+      "doc": "T2",
+      "quote": "And from a INR130-odd crores revenue, quarter-on-quarter, it is now to INR182 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, the pharmaceutical, the gross margins are higher than the overall gross margin profile of the business, which includes all kinds of commodities."
+     }
+    ],
+    "watch": "The pharma share was last stated in September 2026 and not updated on the November call, and no pharma margin figure is disclosed."
+   },
+   {
+    "name": "Express and cross-border e-commerce (sKart Edge), with an India Post tie-up",
+    "kind": "product",
+    "what": "The express cargo and parcel business, run on the sKart Edge platform, lets MSMEs, individual sellers and corporates ship internationally, with nearly all bookings made digitally. Revenue grew from ₹58.8 crore in FY24 to ₹162.8 crore in FY26 and was ₹121.38 crore in H1 FY27. Skyways recently tied up with India Post to reach Tier 3 towns and beyond.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The documents do not date the start; the service-wise table shows express revenue from FY24, and the India Post tie-up is described as recent in November 2026.",
+    "numbers": {
+     "revenue_cr": 121.38,
+     "revenue_period": "H1 FY27 (April to September 2026)",
+     "share_of_sales_pct": 4.8,
+     "growth_pct": 48.2,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "The presentation gives Indian e-commerce as US$125 bn in 2024 and US$345 bn by 2030."
+    },
+    "numbers_note": "The share is calculated from the presentation: ₹1,213.8 million of ₹25,279.9 million H1 FY27 revenue. Shipment growth was much slower than revenue growth, at 8.4% in Q2 and 17.7% in H1.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Express was about 5.8% of FY26 revenue and 4.8% of H1 FY27 revenue. It grew 48.2% in H1 against 90.3% for the company, so its share has been drifting down around the 5% mark.",
+    "earnings_effect": "Management says the gross margin profile of all service lines is very similar and does not disclose segment margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Revenue was INR58.79 crores in Q2, which is up 34.6%, and INR121.38 crores in H1, which is up 48.2%."
+     },
+     {
+      "doc": "T1",
+      "quote": "We recently even tied up with India Post to strengthen this very penetration."
+     }
+    ],
+    "watch": "Express shipment growth slowed to 8.4% in Q2 FY27, and no terms or volumes are given for the India Post tie-up."
+   },
+   {
+    "name": "Sageroute Logistics: road and project logistics for renewable energy",
+    "kind": "acquisition",
+    "what": "Brace Port Logistics, a listed material subsidiary, agreed on 28 October 2026 to buy 76% of Sageroute Logistics for a token price, with a planned capital infusion to support its operations. Sageroute handles complex land-side road freight, especially for the renewable energy sector. That is an end-market the documents do not show Skyways serving before.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Share Purchase Agreement dated 28 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 0.0076,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The purchase consideration is capped at ₹76,000, which is ₹0.0076 crore. The size of the planned capital infusion and Sageroute's own revenue are not stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The purchase price is only ₹76,000 and no revenue is given for Sageroute. The whole trucking line was ₹33.56 crore in H1 FY27, about 1.3% of sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F021",
+      "quote": "The aggregate purchase consideration for the proposed acquisition shall not exceed ₹76,000 (Rupees Seventy-Six Thousand only)."
+     },
+     {
+      "doc": "T1",
+      "quote": "They have created a very solid landside operation capabilities for many complex logistics needs for sectors especially like the renewable energy."
+     }
+    ],
+    "watch": "The token price suggests a very small or early-stage business, and it will need capital of an undisclosed amount."
+   },
+   {
+    "name": "Delhi cold chain facility for healthcare and perishables",
+    "kind": "capacity",
+    "what": "Skyways is finishing a cold chain warehouse in Delhi with about 200,000 cubic feet of temperature-controlled capacity for healthcare and for food and vegetables. The cold storage business sits in Forin Container Line, an ocean freight subsidiary that is moving into cold storage warehousing. It supports the push into pharmaceuticals, where customers need temperature-controlled storage.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "In September 2026 the CFO said it would be operational during the next quarter; in November 2026 the CEO said it was just being concluded.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The cost of the facility is not stated. The ₹42.42 crore put into Forin Container Line in November 2026 was to repay that subsidiary's borrowings, not capex for this facility.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "No revenue target is given. All value-added services, which include warehousing, were ₹13.53 crore in H1 FY27, about 0.5% of sales, and management says it intends to stay largely asset-light.",
+    "earnings_effect": "Not stated for the facility; management presents it as a way to make pharma customers sticky and to cross-sell.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "To answer your question exactly on what we've built, so we've just recently concluding our cold chain facility here in Delhi, which will enable us to get about 200,000 cubic feet of cold chain capacity for the healthcare sector as well as the food and vegetable sector."
+     },
+     {
+      "doc": "F039",
+      "quote": "The Company is currently engaged into the business of Ocean Freight Forwarding and foraying its business into the cold storage warehousing for pharmaceutical, healthcare and perishable industry."
+     }
+    ],
+    "watch": "The facility is not confirmed as operating, and no customer commitment or utilisation figure is disclosed."
+   },
+   {
+    "name": "Warehouse in Birmingham, UK",
+    "kind": "capacity",
+    "what": "Skyways has set up and started operating a warehouse in Birmingham, aimed at a specific automotive customer segment. Management links it to the India-UK free trade agreement and to serving global customers who need logistics in the UK.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described as recently established and operationalised on the November 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no size, cost, revenue or target for the UK warehouse.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We also established a warehouse in UK, Birmingham, ladies and gentlemen, recently enhancing our presence and service capability in a very important international market."
+     },
+     {
+      "doc": "T1",
+      "quote": "With the India-UK FTA now in place, we are confident that this step will further boost our business volumes, not just on India-UK trade lane but also for global customers seeking logistics solutions in UK."
+     }
+    ],
+    "watch": "Nothing is disclosed on its scale or customers, so its contribution cannot be judged."
+   },
+   {
+    "name": "Odyssey Logistics entering defence and automotive logistics",
+    "kind": "business_line",
+    "what": "On 25 November 2026 Skyways said Odyssey Logistics, until now focused on air and sea freight and pharmaceutical supply chains, has decided to set up defence and automotive logistics verticals. The filing describes end-to-end services including specialised handling, customs clearance, warehousing and domestic distribution. So far this is a decision, with no customers or revenue disclosed.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Announced 25 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Only the opening of the filing is available in the documents; no figures appear in it.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or target for the defence and automotive verticals.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F037",
+      "quote": "has decided to expand its business into the Defence Logistics and Automotive Logistics business segments."
+     }
+    ],
+    "watch": "This is stated intent only, and the group already lists automotive and defence equipment among the commodities it handles, so it may be more a reorganisation of focus than a new market."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-06",
+    "what": "Renewal of the one-year Global Annual Agreement under which Skyways acts as cargo agent for Qatar Airways, effective from 1 January 2026; no value is disclosed and it is an existing relationship.",
+    "customer": "Qatar Airways Group Q.C.S.C.",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F025",
+    "quote": "The agreement aims to further increase mutual air cargo volumes handled."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-28",
+    "kind": "acquisition",
+    "with": "Sageroute Logistics Private Limited (bought by subsidiary Brace Port Logistics Limited)",
+    "what": "Agreement to acquire 76% of Sageroute, which then becomes a step-down subsidiary of Skyways.",
+    "opens": "Road freight and complex land-side logistics for the renewable energy sector.",
+    "value_cr": 0.0076,
+    "doc": "F021",
+    "quote": "The aggregate purchase consideration for the proposed acquisition shall not exceed ₹76,000 (Rupees Seventy-Six Thousand only)."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "India Post",
+    "what": "A tie-up to carry the express and cross-border e-commerce offering into Tier 3 cities and beyond; no terms are disclosed.",
+    "opens": "Reach to small-town sellers and MSMEs for international shipping.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We recently even tied up with India Post to strengthen this very penetration."
+   },
+   {
+    "date": "2026-11-12",
+    "kind": "acquisition",
+    "with": "Forin Container Line Private Limited (existing material subsidiary)",
+    "what": "Skyways subscribed to 16,96,791 further shares at ₹250 each, about ₹42.42 crore, out of IPO proceeds; on 25 November 2026 the board also approved buying shares from Forin's other shareholders to consolidate its holding.",
+    "opens": "Nothing new by itself; it cuts the subsidiary's debt and interest, and Forin is the entity moving into cold storage warehousing.",
+    "value_cr": 42.42,
+    "doc": "F026",
+    "quote": "The investment is being made with the objective of providing financial support to the Material Subsidiary, enabling it to repay its outstanding loan/borrowings and thereby reducing its debt obligations and interest burden."
+   },
+   {
+    "date": "2026-10-15",
+    "kind": "partnership",
+    "with": "Core Operating Team of Avito Global Freight Private Limited",
+    "what": "Sale of 40% of subsidiary Avito Global Freight to its operating team for ₹92.12 lakh; Avito is also setting up a subsidiary in an Abu Dhabi free zone.",
+    "opens": "An owner-operator structure for the UAE and Middle East business.",
+    "value_cr": 0.92,
+    "doc": "F019",
+    "quote": "Upon completion of the proposed transaction, Avito Global Freight Private Limited will cease to be a wholly owned subsidiary of the Company but will continue to remain a subsidiary, with the Company retaining 60% of its paid-up equity share capital."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Swissport",
+    "what": "An alliance to bid for airport cargo projects; the first bid was lost, with the alliance placed second.",
+    "opens": "Possible entry into airport cargo handling projects if a future bid is won.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "And going forward, other projects, we will be bidding with the alliance that we have created with Swissport."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Freight rates per unit have jumped because fuel surcharges rose with the West Asia conflict; fuel is passed through to customers, so most of the 90% revenue growth is price rather than volume.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "The whole bucket of the way you look at the revenue, almost 23% to 25% of that comes through the volumes, and the rest is coming through the increase in the per-unit cost for the logistics."
+   },
+   {
+    "condition": "The same pass-through works in reverse: if fuel prices fall, yield per kilo and reported revenue fall with them even if volumes keep growing.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "If the fuel goes up, this yield slightly goes up. If it comes down, the yield also comes down slightly."
+   },
+   {
+    "condition": "Airline and shipping capacity tightened during the West Asia disruption, which management says favoured forwarders with contracted capacity such as Skyways.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So it really separates when the market gets tough, you are very clearly able to see who is the one, who is the service provider who can get capacity for the customers and who cannot."
+   },
+   {
+    "condition": "Indian export demand is growing, and Skyways says it is growing about three times as fast as the market.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The Indian export market grew roughly around 8% in this quarter, while Skyways grew 3x of this."
+   },
+   {
+    "condition": "The government aims to lift India's air cargo volume about 2.5 times, with new airports and airline capacity.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The Ministry of Civil Aviation has set out a very strong vision of getting to 10 million metric tons from last year's 3.96 million metric tons over the next 5 years."
+   }
+  ],
+  "summary": "The biggest new factor at Skyways is an industry condition, not a product: fuel-driven freight rates pushed H1 FY27 revenue up 90.3% to ₹2,528 crore while air volumes rose only 25.2%, and management says fuel is a pass-through that can reverse. Among company-specific items, the one already large is pharmaceuticals, which the Odyssey acquisition took from 8-9% to about 23% of the business at higher gross margins. Imports (5-6% of business, guided to grow 40-42% this year) and express e-commerce (₹121 crore in H1, about 4.8% of sales) are growing but small. Everything else is early: the ASAP platform is still in testing and its launch has slipped to early Q4 FY27, the five new Asian offices (₹30 crore) are not yet open, and the Sageroute renewable-energy logistics deal, the Delhi cold chain and the UK warehouse have no revenue figures. On earnings, the Q2 EBITDA margin was 4.46% and the profit-after-tax margin 2.53%; the gain came mainly from employee and overhead costs falling as a share of revenue and from lower finance cost after IPO proceeds repaid about ₹140 crore of debt. Management now targets revenue of over ₹5,000 crore for FY27 and 25% to 30% yearly volume growth for four to five years; in September it had said it does not give revenue guidance. Still unproven are whether yields hold, whether ASAP delivers the 15% to 20% addition management talks of, and how long the new offices take to break even (2 to 4 years historically).",
+  "nothing_new_because": null
+ }
+}

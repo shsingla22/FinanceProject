@@ -1,0 +1,121 @@
+TCS/PR/SE/39/2026-27
+December 8, 2026
+National Stock Exchange of India Limited
+Exchange Plaza, C-1, Block G,
+Bandra Kurla Complex, Bandra (East)
+Mumbai - 400051
+Symbol - TCS
+
+BSE Limited
+P. J. Towers,
+Dalal Street,
+Mumbai - 400001
+Scrip Code No. - 532540
+
+Dear Sirs,
+Sub: Press Release
+We are sending herewith copy of the Press Release titled “TCS selected as the first systems
+integrator to bring Mistral’s Crash Dynamics model to global auto-makers” which will
+be disseminated shortly.
+The Press release is self-explanatory.
+Thanking you,
+Yours faithfully,
+For Tata Consultancy Services Limited
+YASHASWI Digitally signed by
+YASHASWIN
+N
+NARENDRA SHETH
+NARENDRA Date: 2026.12.08
+11:14:19 +05'30'
+SHETH
+
+Yashaswin Sheth
+Company Secretary
+ACS 15388
+Encl: as above
+
+9th Floor Nirmal Building Nariman Point Mumbai 400 021
+Tel 91 22 6778 9595 Fax 91 22 6630 3672 e-mail corporate.office@tcs.com website www.tcs.com
+Registered Office 9th Floor Nirmal Building Nariman Point Mumbai 400 021
+Corporate Identity No. (CIN): L22210MH1995PLC084781
+
+
+TCS Confidential
+
+TCS selected as the first systems integrator to bring Mistral’s
+Crash Dynamics model to global auto-makers
+Collaboration combines Mistral’s Crash Dynamics model with TCS’ automotive engineering expertise to
+accelerate vehicle development and improve engineering efficiency
+London, December 08, 2026: Tata Consultancy Services (TCS) (BSE: 532540, NSE: TCS), a global leader in IT
+services, consulting, and business solutions, has become the first systems integrator to build custom solutions
+with Mistral’s Crash Dynamics model, a capability demonstrator showcasing the application of Physics AI in
+automotive engineering. The collaboration is aimed at helping automotive manufacturers accelerate
+engineering simulations, evaluate design alternatives, and reduce the time and effort involved in vehicle
+development.
+Physics AI uses artificial intelligence to model and predict the behaviour of physical systems, such as how
+materials and structures respond to forces, motion, and other real-world conditions. Mistral’s Crash
+Dynamics model is a Physics AI model developed specifically for automotive crash engineering applications,
+where engineers use simulations to assess how vehicle structures, materials, and safety systems perform
+under different impact conditions.
+This partnership builds on TCS’ existing foundational collaboration with Mistral to accelerate and scale the
+adoption of generative AI. One of the aspects of the broader partnership is leveraging Mistral’s frontier
+models to develop customised AI models tailored to industries. TCS is now bringing Mistral’s Crash Dynamics
+model to develop a capability demonstrator for the automotive sector.
+Through this capability demonstrator, TCS will bring its engineering-domain expertise, computer-aided
+engineering (CAE) capabilities, and simulation capabilities to evaluate, benchmark, and validate Mistral
+models against relevant engineering scenarios, including crash performance, material behaviour, and
+occupant safety. This will help assess the model’s potential for real-world automotive engineering
+applications and check the validation requirements for deployment of Physics AI in safety-critical
+environments.
+Johannes Brandstetter, Vice President of AI for Engineering, Mistral, said, “Crash testing is one of the most
+difficult simulations in manufacturing and a good test of what physics AI models can do. The stakes are high,
+and the data is complex. We are exploring how to pair Mistral Crash Dynamics with TCS’ automotive expertise
+to help automakers build models tuned to their own vehicles and data, so engineers can test more designs in
+less time.”
+Sreenivasa Chakravarti, Vice President & Global Head - Industrial Autonomy and Engineering, TCS, said,
+“Bringing AI deeper into engineering requires advanced models as much as it requires deep domain expertise
+and rigorous validation. Physics AI has the potential to fundamentally change how complex engineering work
+can be carried out while meeting the necessary safety and performance requirements. Through our
+collaboration with Mistral AI, we at TCS aim to translate this potential into real-world engineering
+applications that help manufacturers innovate faster while maintaining the rigour that safety-critical
+engineering demands.”
+Adding a capability in Physics AI extends the collaboration between TCS and Mistral into engineeringintensive applications. TCS will help clients identify high-value use cases, tailor technologies to industryspecific needs and develop governed AI solutions aligned with their business and engineering requirements.
+Page 1 of 2
+
+
+TCS Confidential
+
+Starting with crash engineering, the companies could extend the collaboration into aerodynamics, thermal
+engineering, injection moulding, electronics and semiconductor engineering, and robotics.
+
+Tata Consultancy Services Ltd (TCS)
+Tata Consultancy Services (BSE: 532540, NSE: TCS) is the technology partner of choice for industry-leading
+organizations worldwide. Since its inception in 1968, TCS has upheld the highest standards of innovation,
+engineering excellence and customer service.
+It has set an aspiration to become the world's largest AI-led technology services company and is enabling its
+clients to transform themselves across the full AI stack, from infrastructure to intelligence.
+Rooted in the heritage of the Tata Group, TCS is focused on creating long term value for its clients, its
+investors, its employees, and the community at large. With a highly skilled workforce spread across 56
+countries and 194 service delivery centers across the world, the company has been recognized as a top
+employer in six continents. With the ability to rapidly apply and scale new technologies, the company has
+built long-term partnerships with its clients. Many of these relationships have endured into decades and
+navigated every technology cycle, from mainframes in the 1970s to artificial intelligence today.
+TCS sponsors 14 of the world’s most prestigious marathons and endurance events, including the TCS New
+York City Marathon, TCS London Marathon, Tata Mumbai Marathon, and TCS Sydney Marathon with a focus
+on promoting health, sustainability, and community empowerment.
+TCS generated consolidated revenues of over US $30 billion in the fiscal year ended March 31, 2026. For
+more information, visit www.tcs.com
+Follow TCS on LinkedIn | Instagram | YouTube | X
+TCS Media Contacts:
+
+Email: corporate.communications@tcs.com
+Corporate Communication & India
+
+Email: santosh.castelino@tcs.com| Phone:
++91 22 6778 9999
+Email: rhea.mistry@tcs.com | Phone: +91
+22 6778 9098
+
+Page 2 of 2
+
+

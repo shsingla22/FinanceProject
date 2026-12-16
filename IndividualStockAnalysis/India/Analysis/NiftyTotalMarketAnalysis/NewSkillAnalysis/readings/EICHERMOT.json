@@ -1,0 +1,1094 @@
+{
+ "symbol": "EICHERMOT",
+ "stamp": "1a00ff96b5f8e3b9a326671a0dc268ef",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:32:40",
+ "usage": {
+  "input": 169789,
+  "output": 15556,
+  "seconds": 139
+ },
+ "cost_usd": 1.9805519999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 26248.0,
+   "sales_prev_ttm_cr": 21428.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 7422.0,
+   "sales_growth_latest_quarter": 0.2025275437459495,
+   "opm_pct": 24.0,
+   "industry": "2/3 Wheelers",
+   "broad_industry": "Automobiles",
+   "market_value_rank": 44
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106863968",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106723840",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106642055",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106536732",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449796",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106859143",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106715989",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Eicher Motors Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106441679",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Board meeting held on November 13, 2025.",
+    "doc_id": "106441686",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"EICHER MOTORS LTD ANNOUNCES FINANCIAL RESULTS FOR QUARTER ENDED SEPTEMBER 30, 2025; RECORDS BEST EVER QUARTERLY PERFORMANCE\".",
+    "doc_id": "106441714",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — 'Intimation of Opening of Trading Window of Eicher Motors Limited'.",
+    "doc_id": "106441736",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "General Updates — E-Way Bill Penalty Order",
+    "doc_id": "106451919",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of November 2025 of VE Commercial Vehicles Limited, an unlisted material subsidiary of Eicher Motors Limited",
+    "doc_id": "106458166",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of November 2025",
+    "doc_id": "106458177",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106482397",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed against the Company s material subsidiary.",
+    "doc_id": "106482415",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of December 2025 of VE Commercial Vehicles Limited, an unlisted material subsidiary of Eicher Motors Limited",
+    "doc_id": "106484987",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of December 2025",
+    "doc_id": "106485119",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of January 2026",
+    "doc_id": "106515024",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of January 2026 of VE Commercial Vehicles Limited, an unlisted material subsidiary of Eicher Motors Limited",
+    "doc_id": "106515099",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Eicher Motors Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528293",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Board meeting held on February 10, 2026.",
+    "doc_id": "106528297",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106528323",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"EICHER MOTORS LTD ANNOUNCES FINANCIAL RESULTS FOR QUARTER ENDED DECEMBER 31, 2025. COMPANY SET TO EXPAND ROYAL ENFIELD MANUFACTURING CAPACITY UPTO 20 LAKH OVER THE NEXT TWO YEARS.\".",
+    "doc_id": "106528352",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — Intimation of Opening of Trading Window of Eicher Motors Limited",
+    "doc_id": "106528376",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of February 2026 of VE Commercial Vehicles Limited, an unlisted material subsidiary of Eicher Motors Limited",
+    "doc_id": "106547621",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of February 2026",
+    "doc_id": "106547638",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "General Updates — General Updates on VE Commercial Vehicles Ltd appoints B Srinivas as Managing Director and CEO & Vinod Aggarwal as Chairman",
+    "doc_id": "106554017",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Press Release — a press release dated March 27, 2026, titled \"THE 2026 ROYAL ENFIELD GUERRILLA 450: SPORTIER PERFORMANCE MEETS URBAN AGILITY\".",
+    "doc_id": "106571567",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of March 2026 of VE Commercial Vehicles Limited, an unlisted material subsidiary of Eicher Motors Limited",
+    "doc_id": "106577073",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of March 2026",
+    "doc_id": "106577357",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "Press Release — a press release dated April 04, 2026, titled \"Eicher Motors Limited has informed the Exchange regarding a press release dated April 04, 2026, titled \"HUNT IN NEW COLOURS: ROYAL ENFIELD ADDS EDGY NEW COLOURWAYS & AN EXCITING NEW VARIANT TO THE 2026 HUNTER 350 LINEUP\"\".",
+    "doc_id": "106579637",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Press Release — a press release dated April 09, 2026, titled \"FLYING FLEA C6 IS HERE - UNLOCKING A WHOLE NEW LEVEL OF CITY+CAPABILITY\".",
+    "doc_id": "106585256",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of April 2026 of VE Commercial Vehicles Limited, an unlisted material subsidiary of Eicher Motors Limited",
+    "doc_id": "106606779",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of April 2026",
+    "doc_id": "106606818",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106627630",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Press Release — a press release dated May 18, 2026, titled \"ROYAL ENFIELD PLANS A STRATEGIC MANUFACTURING EXPANSION TO ACQUIRE A LAND PARCEL IN ANDHRA PRADESH FOR A GREENFIELD FACILITY\".",
+    "doc_id": "106627672",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — General Updates VE Commercial Vehicles Limited board approves increase in shareholding in VE Connected Solutions Private Limited",
+    "doc_id": "106628446",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Acquisition — Acquisition - Investment in Volvo Financial Services (India) Private Limited",
+    "doc_id": "106634073",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Eicher Motors enters Financial Services business with Volvo Group\".",
+    "doc_id": "106634141",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Change in Management — Intimation of appointment of Senior Management Personnel",
+    "doc_id": "106634311",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Appointment — Appointment of Mr. Vinod Kumar Aggarwal as Executive Director Vice-Chairman of the company w.e.f. May 21, 2026.",
+    "doc_id": "106634361",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Eicher Motors Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106636316",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Press Release — a press release dated May 22, 2026, titled \"EICHER MOTORS LTD. RECORDS HIGHEST-EVER Q4 AND FY 26 REVENUE, PAT AND EBITDA\".",
+    "doc_id": "106636427",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Opening of Trading Window of Eicher Motors Limited",
+    "doc_id": "106636540",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106636834",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Press Release — a press release dated May 28, 2026, titled \"OLD SCHOOL FOREVER: ROYAL ENFIELD BULLET 650 LAUNCHED IN INDIA\".",
+    "doc_id": "106644843",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of May 2026 of VE Commercial Vehicles Limited, an unlisted material subsidiary of Eicher Motors Limited.",
+    "doc_id": "106650810",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of May 2026",
+    "doc_id": "106650962",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106654980",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of June 2026 of VE Commercial Vehicles Limited, an unlisted material subsidiary of Eicher Motors Limited",
+    "doc_id": "106683125",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of June 2026",
+    "doc_id": "106683230",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — Eicher Motors Limited has informed the Exchange that the 44th Annual General Meeting of the Company will be held on Thursday, August 20, 2026 at 4:30 p.m. IST, through Video Conferencing/Other Audio Visual means",
+    "doc_id": "106687908",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Updates — 'Letters to shareholders - Integrated Annual Report 2025-26'.",
+    "doc_id": "106711003",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Eicher Motors Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715837",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"EICHER MOTORS DELIVERS OUTSTANDING Q1 FY 27 PERFORMANCE WITH 32% REVENUE GROWTH AND 21% PROFIT SURGE\".",
+    "doc_id": "106715904",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106715965",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — 'Opening of Trading Window'.",
+    "doc_id": "106716009",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Appointment of Cost Auditor of the Company",
+    "doc_id": "106716059",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of July 2026 of VE Commercial Vehicles Limited, an unlisted material subsidiary of Eicher MOtors Limited",
+    "doc_id": "106720515",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of July 2026",
+    "doc_id": "106720672",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Press Release — a press release dated August 14, 2026, titled Royal Enfield brings new updates to the iconic Continental GT 650",
+    "doc_id": "106744416",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Press Release — a press release dated August 18, 2026, titled \"A Tribute to a Time-Honoured tradition of Valour: The Royal Enfield Classic 350 Gorkha Edition\".",
+    "doc_id": "106748322",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — Newspaper advertisement- special window for transfer of physical securities",
+    "doc_id": "106749661",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — Appointment/Re-appointment of Director at 44th AGM",
+    "doc_id": "106751822",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of August 2026",
+    "doc_id": "106763922",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of August 2026 of VE Commercial Vehicles Limited, an unlisted material subsidiary of Eicher Motors Limited",
+    "doc_id": "106763956",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Press Release — a press release dated September 04, 2026, titled \"RETURN OF THE MOUNTAIN G.O.A.T. - THE OG HIMALAYAN IS BACK BY COMMUNITY DEMAND WITH THE LAUNCH OF HIMALAYAN 440\".",
+    "doc_id": "106770301",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Press Release — a press release dated September 17, 2026, titled \"Flying Flea C6 launches in five cities in Europe and the UK: Paris, Barcelona, Rome, Berlin and London\".",
+    "doc_id": "106782666",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Press Release — a press release dated September 22, 2026, titled \"INTRODUCING THE CLASSIC 350 SIGNATURE WHITE EDITION\".",
+    "doc_id": "106787224",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — Reminder Letter to holders of physical securities for furnishing of KYC details",
+    "doc_id": "106788077",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of September 2026",
+    "doc_id": "106804401",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of September 2026 of VE Commercial Vehicles Limited, an unlisted material subsidiary of Eicher Motors Limited",
+    "doc_id": "106804519",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of October 2026 of VE Commercial Vehicles Limited, an unlisted material subsidiary of Eicher Motors Limited",
+    "doc_id": "106838761",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of October 2026",
+    "doc_id": "106838808",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Royal Enfield at EICMA 2026: The new frontier of Pure Motorcycling and Launch of Royal Enfield Himalayan 750\".",
+    "doc_id": "106841569",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Eicher Motors Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106859004",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"EICHER MOTORS DELIVERS BEST-EVER QUARTER WITH HIGHEST-EVER REVENUE AND EBITDA\".",
+    "doc_id": "106859058",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — 'Intimation of Opening of Trading Window'.",
+    "doc_id": "106859078",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Press Release — a press release dated November 25, 2026, titled \"ROYAL ENFIELD SIGNS RS. 1,000 CRORE MoU WITH TAMIL NADU GOVERNMENT FOR EV ECOSYSTEM EXPANSION\".",
+    "doc_id": "106870373",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106871485",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Press Release — a press release dated November 27, 2026, titled \"Return to Pure Adventure: The Royal Enfield Himalayan 750\".",
+    "doc_id": "106873171",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of November 2026 of VE Commercial Vehicles LImited, an unlisted material subsidiary of Eicher Motors Limited",
+    "doc_id": "106875412",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of November 2026",
+    "doc_id": "106875514",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Change in Management — appointment of a Senior Management Personnel",
+    "doc_id": "106880303",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Eicher Motors sells Royal Enfield mid-size motorcycles (250cc–750cc), with about 84% of India's mid-size segment in H1 FY27. Consolidated sales are essentially Royal Enfield: motorcycles in India, international business (about 15% of revenue in Q1 FY27) and allied businesses of spares, service, accessories and apparel (about 15% of revenue). Its 54.4% commercial-vehicle venture with Volvo, VECV (Eicher and Volvo trucks and buses), is not in consolidated revenue or EBITDA and comes in only as a share of profit (₹186 crore in Q2 FY27).",
+  "new": [
+   {
+    "name": "Royal Enfield capacity expansion (Cheyyar brownfield and Andhra Pradesh greenfield)",
+    "kind": "capacity",
+    "what": "Royal Enfield is supply-constrained: festive retail was limited by supply, and dealer stock is 7–8 days against a normal 3–4 weeks. Capacity went from about 1.5 million to 1.65 million motorcycles a year in Q2 FY27 as Cheyyar module 1 started. Module 2 has been brought forward to Q4 FY27 (1.8 million) and module 3 is due Q2 FY28 (2.0 million). A greenfield plant at Tada, Andhra Pradesh, would add 4.5 lakh units by 2029-30, taking capacity to about 2.45 million.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Brownfield approved by the Board on 10 February 2026; module 1 started in Q2 FY27; greenfield Phase I approved on 29 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2275,
+     "target": "1.8 million units a year by Q4 FY27, 2.0 million from Q2 FY28, about 2.45 million with Andhra Pradesh by 2029-30",
+     "market": null
+    },
+    "numbers_note": "Capex is the latest call's about ₹1,050 crore for Cheyyar plus ₹1,225 crore for greenfield Phase I. The February 2026 filing and earlier calls put the brownfield at ₹958 crore, and the May 2026 filing put the greenfield at up to ₹2,500 crore in total, subject to Board approval.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Brownfield capacity rises from 1.5 million to 2.0 million units by Q2 FY28, so the added 0.5 million units would be about a quarter of output if fully used. The further 0.45 million units in Andhra Pradesh arrive only by 2029-30, beyond three years.",
+    "earnings_effect": "Management confirmed operating-leverage benefits come on top of cost measures and says it steers by absolute profit, not margin percentage. Depreciation rose in Q1 FY27 with new capitalisation. No margin figure is given for the added volume.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Honestly, the retail for the season was limited only by the supplies."
+     },
+     {
+      "doc": "T1",
+      "quote": "With this combined capacity of Oragadam, Vallam, and Cheyyar, we will take our capacity to 2 million, which will be ahead of the festive season for 2027."
+     },
+     {
+      "doc": "T1",
+      "quote": "It means almost 2.5 million capacity per year with the AP. That capacity will be expected to complete by 2029-2030."
+     }
+    ],
+    "watch": "An analyst on the latest call said April–October wholesales ran about 55,000 units ahead of Vahan retail registrations, which management could not explain, and monthly volume growth slowed to 7% in October and 10% in November 2026."
+   },
+   {
+    "name": "Flying Flea electric motorcycle brand (C6)",
+    "kind": "technology",
+    "what": "Flying Flea is Royal Enfield's first electric brand, positioned as a city-plus motorcycle. The C6 was launched in Bengaluru in April 2026 with deliveries from June, then extended to Hyderabad and Pune and, in September 2026, to Paris, Barcelona, Rome, Berlin and London. A second model, the S6 scrambler, has been shown, and a non-binding ₹1,000 crore, seven-year MoU for the EV ecosystem was signed with Tamil Nadu in November 2026.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Launched in Bengaluru in the first week of April 2026; customer deliveries from June 2026; Europe and UK from September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1000,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹1,000 crore is a non-binding MoU with the Tamil Nadu government over seven years for EV development and manufacturing, not a committed capex figure. The only volume stated is 100-plus deliveries in the first two months from one store.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, price or volume target for Flying Flea; the only figure is 100-plus deliveries in two months against over 1.1 lakh motorcycles sold a month. Management says adoption will take time and it is in no rush.",
+    "earnings_effect": "Investment phase: Q1 FY27 depreciation rose mainly because Flying Flea went into production and sale. Margins on the product are not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And in two months' time, we have delivered about 100-plus electric vehicles Flying Flea C6."
+     },
+     {
+      "doc": "T1",
+      "quote": "Bookings are slower because we have to give more experience ride to them, so people are also taking time."
+     },
+     {
+      "doc": "F073",
+      "quote": "ROYAL ENFIELD SIGNS RS. 1,000 CRORE MoU WITH TAMIL NADU GOVERNMENT FOR EV ECOSYSTEM EXPANSION"
+     }
+    ],
+    "watch": "Management itself says there is no sign that electric motorcycle adoption will happen within three or five years, and bookings are slower than enquiries."
+   },
+   {
+    "name": "Vehicle-financing joint venture with Volvo Group (Volvo Financial Services India)",
+    "kind": "business_line",
+    "what": "Eicher's Board approved up to ₹750 crore to subscribe to 50% of Volvo Financial Services (India), creating a 50:50 captive financing venture for Eicher, Volvo and, later, Royal Enfield customers. The existing business has assets under management of ₹1,806 crore, and management sees room to reach ₹9,000–10,000 crore over five years without more capital. It is subject to Reserve Bank of India approval.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval on 21 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 750,
+     "capex_cr": null,
+     "target": "Assets under management of maybe up to INR 9,000 crores, INR 10,000 crores over a period of next 5 years",
+     "market": null
+    },
+    "numbers_note": "₹750 crore is the maximum equity investment for the 50% stake, not revenue. Existing assets under management are ₹1,806 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give loan-book figures, not revenue, and do not say how a 50:50 venture would be accounted for. Nothing stated lets it be sized against ₹26,248 crore of sales.",
+    "earnings_effect": "Not stated beyond management expecting the investment to create value in the long term and to act as a sales aid; it says no further capital should be needed for at least five years.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Basically, our intent is to set up a 50-50 joint venture for financing, leasing and other financial services business."
+     },
+     {
+      "doc": "T3",
+      "quote": "And our investment in this will be up to INR750 crores for the 50% stake in this Volvo Financial Services India."
+     },
+     {
+      "doc": "T3",
+      "quote": "So therefore, we don't think that we will be required to put in any additional money at least for the next 5 years."
+     }
+    ],
+    "watch": "It still needs regulatory approval, lending carries credit risk the company has not run before, and Royal Enfield financing is only planned for a later date."
+   },
+   {
+    "name": "Himalayan 440 (return of the original Himalayan at a lower price)",
+    "kind": "product",
+    "what": "Launched on 4 September 2026 at ₹2.29 lakh ex-showroom, about ₹45,000–50,000 below the Himalayan 450. Bookings were stopped on the 18th day because six months of its capacity had sold out, and management says it lifted Himalayan 450 bookings too rather than cannibalising them. Management has not decided whether the model continues long term, and is evaluating it for developing export markets.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched 4 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No unit or revenue figures are given for the model; the capacity that was sold out is not quantified.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volumes or capacity are stated for it. For scale, all models above 350cc were 104,550 of 953,307 units in April–November 2026 (about 11%), so a single model within that group is a small share.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We stopped the booking for Himalayan 440 because it has touched a number where six months of our capacity is sold out."
+     },
+     {
+      "doc": "T1",
+      "quote": "But Himalayan 440 actually propelled the growth of even Himalayan 450."
+     }
+    ],
+    "watch": "Management says it has not decided whether to continue the 440 or make only the 450."
+   },
+   {
+    "name": "750cc twin platform (Himalayan 750, Continental GT 750)",
+    "kind": "product",
+    "what": "At EICMA in November 2026 Royal Enfield launched the Himalayan 750 with a 743cc twin engine and unveiled the Continental GT 750. This takes the range to the top of its stated 250cc–750cc focus, above the existing 650cc twins. The documents give no price, volume or booking figures.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched at EICMA, Milan, on 3 November 2026; India launch release 27 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No price, booking or volume figure is stated. For scale, the 650cc twins sell about 4,200 a month against total sales of over 1.1 lakh a month.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "You all had seen the Himalayan launch in EICMA, which is also a 750cc adjacent piece."
+     },
+     {
+      "doc": "F069",
+      "quote": "Unveiled the Continental GT 750, a sportier expression of its popular café racer."
+     }
+    ],
+    "watch": "Motorcycles above 350cc carry a 40% GST rate in India, and volumes of above-350cc models were down 2% in April–November 2026."
+   },
+   {
+    "name": "Brazil and Latin America as a second home market",
+    "kind": "geography",
+    "what": "Brazil is now Royal Enfield's largest market outside India: FY26 growth was about 71%, it is number two in the middleweight segment, and one in four exported motorcycles goes there. The company is setting up its own CKD (local assembly) facility in Brazil. International revenue crossed ₹1,000 crore in a quarter for the first time in Q1 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Retail volume in Brazil has grown over about 3x in the last three years, per the Q1 FY27 call",
+    "numbers": {
+     "revenue_cr": 1000,
+     "revenue_period": "Q1 FY27, all international business (not Brazil alone)",
+     "share_of_sales_pct": 15.3,
+     "growth_pct": 71,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "The total market size is almost about 0.8 million to 1 million outside India; Royal Enfield's share is about 8% to 9%"
+    },
+    "numbers_note": "Revenue and share are for the whole international business in Q1 FY27; Brazil's own revenue is not given. The 71% is Brazil's FY26 growth.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "International business is about 15% of revenue and every fourth exported motorcycle goes to Brazil, which puts Brazil at roughly 4% of sales today on volume. With 71% growth in FY26 and an own CKD plant coming, it could reach the 5–10% band.",
+    "earnings_effect": "Management says its subsidiary structure is helping profitability in international markets; no margin figure is given. Consolidated average selling price dipped in Q2 FY27 because of geographic mix.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Brazil is now our largest and the fastest-growing international market, second only to India, in our overall global footprint."
+     },
+     {
+      "doc": "T2",
+      "quote": "Every fourth motorcycle, which we are exporting by Royal Enfield is shipped to Brazil now."
+     },
+     {
+      "doc": "T2",
+      "quote": "And now it is accounting for almost about 15% of our overall revenue."
+     }
+    ],
+    "watch": "Total international volumes were down 1% in April–November 2026 and down 14% in November, so Brazil's growth is being offset elsewhere."
+   },
+   {
+    "name": "VECV entry into small commercial vehicles (Eicher Pro X, including electric)",
+    "kind": "product",
+    "what": "The commercial-vehicle venture entered the 2–3.5 tonne small truck segment with the Eicher Pro X, first electric and then diesel. Q2 FY27 sales were 1,763 units against 244 a year earlier, and cumulative sales have crossed 5,000, of which over 1,400 are electric. Its share of the segment is still only 1.5%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Pro X electric deliveries from FY26; Pro X diesel launched in Q3 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 622.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Growth is Q2 FY27 unit growth year on year. These are VECV figures, and VECV is not in Eicher's consolidated revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "VECV revenue is not included in Eicher's consolidated sales, so Pro X adds nothing to reported sales and reaches Eicher only through its share of VECV profit. Within VECV it was 2,804 of 52,886 units in H1 FY27.",
+    "earnings_effect": "Not stated for Pro X; VECV's EBITDA margin was 8.0% in Q2 FY26 and 7.9% in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The recently launched Eicher Pro X crossed 5,000 in cumulative sales, reflecting encouraging customer acceptance and confidence in the Eicher brand."
+     },
+     {
+      "doc": "P1",
+      "quote": "Note : Revenues & EBITDA from VE Commercial Vehicles are not included in EML consolidated Revenue & EBITDA respectively."
+     }
+    ],
+    "watch": "The segment share is 1.5% and the profitability of the new range is not disclosed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-21",
+    "kind": "joint_venture",
+    "with": "Volvo Group (Volvo Financial Services India)",
+    "what": "Proposed 50:50 venture for financing, leasing and other financial services, with Eicher investing up to ₹750 crore for 50%, subject to Reserve Bank of India approval.",
+    "opens": "A captive vehicle-financing business for Eicher, Volvo and later Royal Enfield customers.",
+    "value_cr": 750,
+    "doc": "T3",
+    "quote": "And our investment in this will be up to INR750 crores for the 50% stake in this Volvo Financial Services India."
+   },
+   {
+    "date": "2026-11-25",
+    "kind": "mou",
+    "with": "Government of Tamil Nadu",
+    "what": "Non-binding MoU to invest ₹1,000 crore over seven years in EV product development, technology and manufacturing.",
+    "opens": "State support for building out the Flying Flea electric business.",
+    "value_cr": 1000,
+    "doc": "F073",
+    "quote": "ROYAL ENFIELD SIGNS RS. 1,000 CRORE MoU WITH TAMIL NADU GOVERNMENT FOR EV ECOSYSTEM EXPANSION"
+   },
+   {
+    "date": "2026-05-18",
+    "kind": "mou",
+    "with": "Government of Andhra Pradesh",
+    "what": "Land parcel of about 216 acres at Tada for a greenfield motorcycle plant; Phase I of ₹1,225 crore approved in July 2026.",
+    "opens": "Manufacturing outside Tamil Nadu and a further 4.5 lakh units of capacity by 2029-30.",
+    "value_cr": 1225,
+    "doc": "T1",
+    "quote": "As part of our long-term growth strategy, we are acquiring almost 216 acres in Andhra Pradesh, you all know."
+   },
+   {
+    "date": "2025-10-08",
+    "kind": "technology_tie_up",
+    "with": "Volvo Group (through VECV)",
+    "what": "VECV is investing ₹544 crore in a greenfield factory near Ujjain to make Volvo Group's 12-speed automated manual transmission, mostly for export.",
+    "opens": "A second make-in-India-for-the-world line for VECV after its medium-duty engines.",
+    "value_cr": 544,
+    "doc": "T5",
+    "quote": "And of course, on October 8, VECV announced an investment of INR544 crores for the production and final assembly of Volvo Group's globally state-of-the-art 12-speed automated manual transmission."
+   },
+   {
+    "date": "2026-05-18",
+    "kind": "acquisition",
+    "with": "VE Connected Solutions Private Limited",
+    "what": "VECV's board approved raising its stake in its connected-vehicle solutions company from 51% to 74%.",
+    "opens": "Greater control of VECV's telematics and connected-fleet services.",
+    "value_cr": null,
+    "doc": "F031",
+    "quote": "VE Commercial Vehicles Limited board approves increase in shareholding in VE Connected Solutions Private Limited"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Amazon India and Flipkart",
+    "what": "Online sale of the 350cc range in select cities, run as a pilot.",
+    "opens": "An e-commerce sales channel alongside dealerships.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "To improve ease of purchase, we announced a partnership with Amazon India, enabling customers in select cities to buy Royal Enfield Motorcycles online through seamless end-to-end digital journey for the 350cc range."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Ministry of Road Transport and Highways (through VECV)",
+    "what": "MoU under the PARIVARTAN fleet-modernisation scheme to replace old trucks and buses in Delhi-NCR with CNG, electric and BS-VI diesel vehicles.",
+    "opens": "A replacement opportunity of over 2 lakh vehicles for VECV, with implementation still being finalised.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "The scheme targets over 2 lakh vehicles, while implementation is being finalized."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The September 2025 GST change cut tax on motorcycles up to 350cc, which lifted demand for Royal Enfield's core range; models above 350cc moved to 40% and dipped, but are now back to pre-GST volumes.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T5",
+    "quote": "The GST reforms by the Government of India have made motorcycles under 350cc more accessible and the customer's response is a clear testament to this during this window."
+   },
+   {
+    "condition": "Buyers continue to move up to premium motorcycles; the mid-size segment has grown to about 1.3 lakh units a month, with Royal Enfield at about 1.2 lakh.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "I think premium motorcycle growth is continuing."
+   },
+   {
+    "condition": "Royal Enfield cannot make enough motorcycles: festive sales were capped by supply and channel stock is about a week against a normal three to four weeks.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Post Diwali, our channel stock is, we are acting, is almost about seven to eight days, including the transit."
+   },
+   {
+    "condition": "Commodity costs (aluminium, steel, copper, precious metals, crude) have risen sharply in 2026; four price increases this year have covered only about half the impact.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "we have done almost about 50% of the commodity impact that has been covered through the price increases."
+   },
+   {
+    "condition": "The India–US trade deal sets an 18% tariff, though steel and aluminium tariffs kept the weighted rate at about 41–42% when last discussed; the US is only about 3% of Royal Enfield's market.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "With the latest trade deal, which has been done, the rate is 18%."
+   }
+  ],
+  "summary": "Most of what is driving Eicher Motors is more of the same: strong demand for existing Royal Enfield 350cc motorcycles after the GST cut, with the company short of supply. The largest new item by size is capacity: Cheyyar takes Royal Enfield from 1.5 million to 2.0 million units a year by Q2 FY28, and an Andhra Pradesh plant adds 0.45 million by 2029-30, for about ₹2,275 crore approved so far. The genuinely new businesses are the Flying Flea electric brand (launched April 2026, about 100 deliveries in its first two months, now in three Indian cities and five European ones) and a proposed 50:50 financing venture with Volvo for up to ₹750 crore. Neither is large enough yet to move sales of ₹26,248 crore, and the documents give no revenue figures for either. New products (Himalayan 440, which sold out six months of capacity in 17 days, and the new 750cc twins) and Brazil (about 71% growth in FY26, one in four exports) extend the existing franchise. On earnings, added volume brings operating leverage, but commodity inflation is only about half recovered through pricing and management declines to guide on margins. Still unproven are electric adoption, regulatory approval and execution of the financing venture, whether demand fills the new capacity given slower October–November growth and an unexplained wholesale–retail gap, and the weak international volumes outside Brazil.",
+  "nothing_new_because": null
+ }
+}

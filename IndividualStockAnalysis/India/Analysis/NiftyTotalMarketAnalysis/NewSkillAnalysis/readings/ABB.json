@@ -1,0 +1,697 @@
+{
+ "symbol": "ABB",
+ "stamp": "a8e5dde8a55ff2d56ab78a4be6ab07b1",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:37:50",
+ "usage": {
+  "input": 118751,
+  "output": 14173,
+  "seconds": 131
+ },
+ "cost_usd": 1.516928,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 13904.0,
+   "sales_prev_ttm_cr": 12445.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3738.0,
+   "sales_growth_latest_quarter": 0.1942492012779553,
+   "opm_pct": 15.0,
+   "industry": "Heavy Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 63
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106867637",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106730432",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106624216",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106546917",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106441953",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-14",
+    "title": "Investor presentation",
+    "doc_id": "106861044",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-31",
+    "title": "Investor presentation",
+    "doc_id": "106719695",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Press Release — a press release dated December 03, 2025, titled \"ABB India launches next-gen machinery drive built for high performance, connectivity, and cybersecurity\".",
+    "doc_id": "106460027",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Product launch — Product launch",
+    "doc_id": "106460033",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106466902",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106482246",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Press Release — a press release dated January 19, 2026, titled \"ABB accelerates renewables focus with wind power converter dispatch in India\".",
+    "doc_id": "106500540",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106500797",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Press Release — a press release dated January 20, 2026, titled \"ABB India modernizes BPCL pipeline to support uninterrupted operations and national energy security\".",
+    "doc_id": "106502091",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a press release dated January 23, 2026, titled \"ABB India launches 'ArTu Formula' Low Voltage Switchgear for Smarter, Safer Power Distribution and Control\".",
+    "doc_id": "106505964",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Product launch — Product launch",
+    "doc_id": "106505987",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106507514",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Press Release — a press release dated January 27, 2026, titled \"ABB secures major traction order for Mumbai Metro expansion\".",
+    "doc_id": "106508495",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106508548",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "News Verification — The Exchange has sought clarification from ABB India Limited with respect to recent news item captioned ABB gives confident 2026 outlook, launches $2 billion share buyback after record year.. The response from the Company is awaited.",
+    "doc_id": "106511266",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "News Verification — The Exchange has sought clarification from ABB India Limited with respect to recent news item captioned ABB gives confident 2026 outlook, launches $2 billion share buyback after record year.. The response from the Company is attached.",
+    "doc_id": "106513117",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106529020",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Outcome of Board Meeting — ABB India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106540275",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Press Release — a press release dated February 19, 2026, titled \"Order growth accelerates, supported by broad-based sector demand in Q4\".",
+    "doc_id": "106540312",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Updates — Update",
+    "doc_id": "106542581",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106543745",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106547954",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Press Release — a press release dated March 09, 2026, titled \"ABB invests 75 million US Dollar in India to expand manufacturing and R&D for critical segments\".",
+    "doc_id": "106552798",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106568244",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106577406",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — ABB India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106614853",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Press Release — a press release dated May 08, 2026, titled \"ABB India posts solid start to CY2026 with strong order momentum in first (Jan-Mar) quarter\".",
+    "doc_id": "106614888",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Appointment — Appointment of Mr TK Sridhar as Managing Director of the company w.e.f. January 01, 2027 subject to shareholders' approval.",
+    "doc_id": "106614952",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Appointment — Appointment of Mr Sanjeev Sharma as Non- Executive Director of the company w.e.f. January 01, 2027 subject to shareholders' approval.",
+    "doc_id": "106614967",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Press Release — a press release dated Jun 24, 2026, titled \"Kolkata Metro adopts ABB s electrification and motion control solutions to enhance efficiency and reliability\".",
+    "doc_id": "106672008",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106678246",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — ABB India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106719466",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"Record orders, robust revenue and resilient profitability in Q2 CY2026\".",
+    "doc_id": "106719586",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Appointment — Appointment of Mr. Suneel Kumar Munaga as Chief Financial Officer of the company w.e.f. January 01, 2027.",
+    "doc_id": "106808917",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — ABB India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106859256",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Appointment — Appointment of Mr. N V Sivakumar as Independent Director of the company w.e.f. January 01, 2027.",
+    "doc_id": "106859276",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"Expanding demand across segments; solid execution\".",
+    "doc_id": "106859328",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106869111",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "ABB India makes electrical and automation equipment for industry, infrastructure, utilities and data centres, sold through about 750 channel partners and directly to end users, OEMs and EPC contractors. It reports three segments: Electrification (about 50% of nine-month 2026 revenue), with Motion (motors, drives, rail traction) and Automation sharing the rest. In the September 2026 quarter, products were 83% of revenue, projects 7% and services 10%; 87% of revenue was domestic and 13% export. The Robotics business was sold in 2026 to a group company by slump sale for ₹1,568.2 crore and is no longer in the reported figures.",
+  "new": [
+   {
+    "name": "Data-centre demand (hyperscale and co-location)",
+    "kind": "customer_class",
+    "what": "ABB India supplies low- and medium-voltage switchgear, UPS, motors and drives to data centres, directly to hyperscalers and through panel builders to co-location operators. This end-market was already served, but it has moved from about 10-11% of the order backlog in February 2026 to 15-20% in November 2026. It drove the 117% rise in Electrification orders in the September 2026 quarter. Hyperscale orders are frame contracts delivered over six to eight quarters with price variation clauses; co-location orders execute in three to four quarters.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Named an emerging segment throughout 2025 and 2026; the large orders came in the December 2025, March 2026 and September 2026 quarters.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No rupee figure is given for data-centre revenue or backlog. Management gives only shares: 15-20% of the ₹12,927 crore backlog at September 2026 (arithmetically about ₹1,940-2,590 crore), and 15-17% of June 2026 quarter orders.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management puts data centres at 10-15% of the backlog in a steady state and 15-20% now, against a backlog of ₹12,927 crore and trailing sales of ₹13,904 crore. As the backlog converts over the next four to eight quarters, a similar share of sales follows.",
+    "earnings_effect": "Management says data-centre orders carry reasonably better margins than orders from established segments. Overall margins are nonetheless still below last year because of commodity costs and the rupee.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I think the data centers typically, I think in a steady state is roughly around about 10%-15%. And in times when cyclical orders are high, it goes up to 20%, which at this point of time is between 15%-20%."
+     },
+     {
+      "doc": "T1",
+      "quote": "Therefore, the data center orders are reasonably better than the normal segment orders."
+     },
+     {
+      "doc": "T2",
+      "quote": "And we are investing quite heavily in increasing our capacity, because we are definitely seeing that picking up which will come -- the demand will multifold in the coming quarters and maybe like 2027, 2028, we will be struggling to meet those demand."
+     }
+    ],
+    "watch": "Management itself calls big data-centre orders \"one and zero\" and cyclical, so the share could fall back to 10-15% if hyperscale ordering pauses."
+   },
+   {
+    "name": "US$75 million capacity programme and second Nelamangala factory",
+    "kind": "capacity",
+    "what": "In March 2026 ABB announced about US$75 million of investment in India to expand manufacturing and R&D, of which about US$60 million belongs to the listed company. It is mostly new factories for Motion and Electrification products, with a small part for Automation. A second factory at Nelamangala opened in the March 2026 quarter for new data-centre products. The rest is under construction, with completion expected from end-2027 into late 2028. This sits on top of routine capex of about ₹300 crore a year.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Announced 9 March 2026; second Nelamangala factory opened in the March 2026 quarter.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 504,
+     "target": "Construction takes 8 to 10 quarters; completion at end of 2027 and the later part of 2028. Capex is meant to keep 15% to 20% headroom for sales growth.",
+     "market": null
+    },
+    "numbers_note": "Capex is the listed company's roughly US$60 million converted at ₹84 per US$, the rate the company uses in its July 2026 call; the full group programme of US$75 million is about ₹630 crore. An analyst on the November call referred to US$50 million and management corrected this to US$60 million.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management does not size the capex by revenue. It says this and the annual capex let it keep 15-20% headroom for sales growth, and that the capacity is for domestic demand, not exports. The band is therefore a judgement on that headroom statement and is not a company target.",
+    "earnings_effect": "Not stated for the new plants. Management says scale benefits are the main lever for margin recovery, and that fixed costs are not yet fully absorbed.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So according to me, I think we did announce during the earlier part of this particular year, a $75 million investment program, out of which $60 million pertains to the listed entity."
+     },
+     {
+      "doc": "T2",
+      "quote": "And this capex, what we are doing at this point of time and every year will help us maintain that momentum of 15% to 20% headroom of increase in sales, which we could cater."
+     },
+     {
+      "doc": "T2",
+      "quote": "We have also, if you remember, launched a factory in the first quarter, which is the second factory in Nelamangala."
+     }
+    ],
+    "watch": "Most of the new capacity is not ready until late 2027 or 2028, and management has said it may struggle to meet data-centre demand in 2027-28."
+   },
+   {
+    "name": "Locally made wind power converter",
+    "kind": "product",
+    "what": "ABB India dispatched its first wind power converter manufactured in India from the Nelamangala plant in January 2026. Management describes it as opening another revenue and order stream within renewables, which was about 6% of orders in the June 2026 quarter. No orders or revenue are given for the product itself.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First dispatch announced 19 January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or capacity figure for wind converters. The only related figure is that all renewables were 6% of June 2026 quarter orders.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "And we also dispatched first locally manufactured wind power converter from the Nelamangala facility, which is, again, one milestone and also opens up another revenue and order stream for the future."
+     },
+     {
+      "doc": "F005",
+      "quote": "ABB accelerates renewables focus with wind power converter dispatch in India"
+     }
+    ],
+    "watch": "There is no stated order book or customer for the locally made converter, so its size is unproven."
+   },
+   {
+    "name": "Direct-current (800 VDC) data-centre power architecture, 'Infinitus'",
+    "kind": "technology",
+    "what": "ABB has launched globally a direct-current power solution called Infinitus, relevant to the 800 VDC architecture coming into AI data centres, and has introduced the products in India. Management says adoption in India depends on market acceptance. It expects DC technology to take some time to arrive and to coexist with AC, not replace it.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described as recently launched on the November 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No Indian orders, revenue or targets are stated for it.",
+    "earnings_effect": "Not stated for this product. Management says new data-centre products with high value to customers should support margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have recently launched globally a solution called Infinitus, and this solution is across segments of the market."
+     },
+     {
+      "doc": "T1",
+      "quote": "But when it comes to the medium-voltage, the DC technology which has already been started working with the hyperscales at a global level, but I think it will take little time to come into India."
+     }
+    ],
+    "watch": "No Indian customer has been named and management says acceptance in India is still to be established."
+   },
+   {
+    "name": "Marine and ports systems competence",
+    "kind": "business_line",
+    "what": "Indian marine and ports customers are placing main system orders on ABB companies outside India because the Indian company does not yet have the system or the competence. ABB India does the support, service and installation, and says it will build the capability over time as it did in earlier system businesses. This was one reason ABB Group's India orders grew 82% in the June 2026 quarter against 50% for the listed company.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Discussed on the July 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The July 2026 presentation shows orders from Indian customers booked by ABB companies outside India of US$124 million in the June 2026 quarter against US$5 million a year earlier. This includes a one-off novated order as well as marine and ports, and none of it is the listed company's.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no figure for what share of this work could move to the listed company or when.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And number two, was more from a sector of marine and ports, where we don't have the system in this particular country at this point of time or the competency."
+     },
+     {
+      "doc": "T2",
+      "quote": "So the journey on marine and ports has started in that way."
+     }
+    ],
+    "watch": "For now the main orders go to the parent's other companies, and there is no timetable for the listed company to take them."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Large data-centre orders in the September 2026 quarter, mainly Electrification switchgear for hyperscale data centres. Management mentions roughly ₹500 crore on a net basis against last year, but part of the remark is inaudible, so no value is recorded.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We did have large orders from some data centers in this particular quarter, right?"
+   },
+   {
+    "date": "2026-01-27",
+    "what": "Traction converters, auxiliary converters, traction motors and train control software for 40 six-car trainsets for Mumbai Metro Lines 5 and 6. Value is not stated in the filing.",
+    "customer": "Titagarh Rail Systems Ltd",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F012",
+    "quote": "covering 18 six-car trainsets for Line 6 and 22 six-car trainsets for Line 5"
+   },
+   {
+    "date": null,
+    "what": "Large orders in the March 2026 quarter from data-centre and railway customers; values not disclosed.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "And it was from the data center space and the railway space, right?"
+   },
+   {
+    "date": null,
+    "what": "Very large low-voltage switchgear order for a data centre in the December 2025 quarter; value not disclosed.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "And you also saw in the opening comment made by Sanjeev that we have also secured a very large low-voltage switchgear order for one of the largest of the data centers."
+   },
+   {
+    "date": "2026-06-24",
+    "what": "Electrification and motion control solutions for Kolkata Metro; value not stated.",
+    "customer": "Kolkata Metro",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F028",
+    "quote": "electrification and motion control solutions to enhance efficiency and reliability"
+   },
+   {
+    "date": "2026-01-20",
+    "what": "Modernisation of a BPCL pipeline; value not stated.",
+    "customer": "BPCL",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F007",
+    "quote": "ABB India modernizes BPCL pipeline to support uninterrupted operations and national energy security"
+   }
+  ],
+  "order_book": {
+   "value_cr": 12927,
+   "as_of": "2026-09-30",
+   "doc": "F035",
+   "quote": "Strong Order backlog at INR 12,927 Crores up 36%"
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Mitsubishi Electric (joint venture announced by the ABB parent, which takes 51%)",
+    "what": "The parent announced a joint venture covering Mitsubishi Electric's low-voltage power distribution business, focused on Japan. For ABB India nothing has changed yet.",
+    "opens": "Nothing for the Indian company so far; management says it will report back over the next few quarters.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "So when we look at India, well, at this point of time, it's business as usual, and we will come back to you over the next few quarters on what exactly could be done here."
+   },
+   {
+    "date": "2026-11-23",
+    "kind": "acquisition",
+    "with": "Ziehl-Abegg (acquisition by the ABB parent)",
+    "what": "The parent announced it will acquire Ziehl-Abegg to expand its offering for HVAC and industrial cooling. The Indian board will assess any implications later.",
+    "opens": "Possibly cooling products for the Indian company, but nothing is decided.",
+    "value_cr": null,
+    "doc": "F036",
+    "quote": "ABB to acquire Ziehl-Abegg, expanding offering for HVAC and industrial"
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Rotork (acquisition by the ABB parent, pending Rotork shareholder approval as of July 2026)",
+    "what": "The parent announced the acquisition of Rotork. ABB India management said it was too early to comment on any benefit for India.",
+    "opens": "Nothing stated for the Indian company.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "So we have no other information other than that which has been announced by the group."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Data-centre and AI infrastructure build-out in India is driving switchgear, UPS and drive orders, with fast customer decisions.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Of course, data centers, AI infrastructures is playing a big part, but then manufacturing as such is picking up, which is also good for us."
+   },
+   {
+    "condition": "Copper, silver and aluminium prices and a weaker rupee have pushed material cost to about 63% of revenue and cut margins.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "So elevated commodity prices and continued rupee depreciation will be extended as what our research says."
+   },
+   {
+    "condition": "The company has raised list prices twice in 2026 and customers are accepting them, but price recovery lags cost increases.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "At the same time, what we have done is we have passed on two price lists into the market."
+   },
+   {
+    "condition": "Quality Control Orders (mandatory BIS certification) forced costlier imports in 2025; deadlines have since been extended and the company has adapted.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "So at this moment, I will not say it is completely behind, but it is definitely relaxed and we got an extension of time, and we also learned how to meet those type of requirements."
+   },
+   {
+    "condition": "India's peak electricity demand, non-fossil capacity and battery storage are expected to grow severalfold, lifting demand for power distribution and control equipment.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I think the key driver for this is around demand, which is likely to go up by 2x from 270 gigawatts, 450 gigawatts."
+   }
+  ],
+  "summary": "Little at ABB India is new in kind; the change is that data centres, an end-market it already served, have become large. Data centres are now 15-20% of the ₹12,927 crore backlog, up from about 10-11% in February 2026, and helped orders grow 56% in the September 2026 quarter and 43% over nine months. On management's steady-state range of 10-15% of the backlog, this could be 10-25% of sales as the backlog converts, at margins it calls reasonably better than established segments. The company is spending about US$60 million (about ₹504 crore) on new Motion and Electrification factories, but most of that capacity arrives only in late 2027 or 2028. A locally made wind converter, a direct-current data-centre product and marine and ports systems are early, and the documents give no figures to size them; the year's ArTu Formula switchgear and ACS380-E drive launches are routine refreshes. Earnings have not yet followed orders: nine-month operational EBITA margin fell to 12.9% from 14.3% on commodity and rupee costs, and management guides only to a 13-15% EBITDA range if those stay constant. Still unproven are whether data-centre ordering holds at this level, whether price increases catch up with costs, and whether the parent's Mitsubishi Electric, Rotork and Ziehl-Abegg deals bring anything to the listed company.",
+  "nothing_new_because": null
+ }
+}

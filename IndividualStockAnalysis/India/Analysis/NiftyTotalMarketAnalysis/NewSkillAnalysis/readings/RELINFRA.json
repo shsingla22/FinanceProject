@@ -1,0 +1,776 @@
+{
+ "symbol": "RELINFRA",
+ "stamp": "5ede13f43779a991d1b9f4fed38b21de",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:40:49",
+ "usage": {
+  "input": 102749,
+  "output": 10687,
+  "seconds": 95
+ },
+ "cost_usd": 1.249472,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 21596.0,
+   "sales_prev_ttm_cr": 21284.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 6954.0,
+   "sales_growth_latest_quarter": 0.11531676022453885,
+   "opm_pct": 0.0,
+   "industry": "Integrated Power Utilities",
+   "broad_industry": "Power",
+   "market_value_rank": 1206
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Board meeting held on November 11, 2025.",
+    "doc_id": "106438150",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Reliance Infrastructure Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106438167",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Media Release\".",
+    "doc_id": "106442163",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — Report for the month of October, 2025 Special Window for Re-lodgement of Transfer Requests of Physical Shares",
+    "doc_id": "106442842",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106450362",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Press Release — a press release dated November 19, 2025, titled \"Media Release\".",
+    "doc_id": "106450441",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Press Release — a press release dated November 20, 2025, titled \"Media Release\".",
+    "doc_id": "106451213",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "General Updates — Newsletter to Shareholders",
+    "doc_id": "106460365",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Press Release — a press release dated December 05, 2025, titled \"Media Release\".",
+    "doc_id": "106462175",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-07",
+    "title": "General Updates — Presentation to Shareholders and Investors",
+    "doc_id": "106462801",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106464727",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — 'Report for the month of November, 2025 Special Window for Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106468657",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — Newspaper Publications -Special Window for Re-lodgement of Transfer Requests of Physical Shares",
+    "doc_id": "106471723",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — 'Report for the period from December 01, 2025 to January 06, 2026 Special Window for Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106493353",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106508917",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106510363",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — Board meeting held on January 31, 2026.",
+    "doc_id": "106514835",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — Reliance Infrastructure Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106514844",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106524599",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106544866",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — Newspaper Publication Special Window for transfer and dematerialisation of physical shares",
+    "doc_id": "106544897",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "News Verification — The Exchange has sought clarification from Reliance Infrastructure Limited with respect to recent news item captioned ED attaches Anil Ambani s &#8377;3,716 cr Pali Hill property Abode in bank fraud probe. The response from the Company is awaited.",
+    "doc_id": "106545382",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "News Verification — The Exchange has sought clarification from Reliance Infrastructure Limited with respect to recent news item captioned ED attaches Anil Ambani s &#8377;3,716 cr Pali Hill property Abode in bank fraud probe. The response from the Company is attached.",
+    "doc_id": "106545569",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and DisclosureRequirements) Regulations, 2015",
+    "doc_id": "106574952",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Press Release — a press release dated April 16, 2026, titled \"Media Statement\".",
+    "doc_id": "106591396",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106596125",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Conversion — Conversion",
+    "doc_id": "106600044",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "General Updates — Newspaper Publication Special Window for transfer and dematerialisation of physical shares",
+    "doc_id": "106600072",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Conversion — Conversion",
+    "doc_id": "106604710",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — Report of the Monitoring Agency for the quarter ended March 31, 2026",
+    "doc_id": "106625544",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Outcome of Board Meeting — Reliance Infrastructure Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106638182",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106638185",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Updates — 'Authorization to determine materiality of information and disclosures to the Stock Exchanges'.",
+    "doc_id": "106638245",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-07",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106657009",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-07",
+    "title": "Press Release — a press release dated Jun 07, 2026, titled \"Media Release\".",
+    "doc_id": "106657010",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Updates — 'Update by the Company'.",
+    "doc_id": "106657086",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106661555",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106662841",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106671692",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — Newspaper Publication Special Window for transfer and dematerialisation of physical shares",
+    "doc_id": "106671743",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106689778",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Agreements — Agreements",
+    "doc_id": "106693632",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106694990",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106702828",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — Letter sent to Members",
+    "doc_id": "106708980",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106715119",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106715690",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Change in Management — Cessation of Shri Ivan Saha as Senior Management Personnel of the Company",
+    "doc_id": "106720371",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106720389",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106724951",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106727714",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106737947",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Reliance Infrastructure Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106745464",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106747607",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "General Updates — Newspaper Publication Special Window for transfer and dematerialisation of physical shares",
+    "doc_id": "106753610",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106766849",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Agreements — Agreements",
+    "doc_id": "106803950",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106803957",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106805766",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "General Updates — Newspaper Publication Special Window for transfer and dematerialisation of physical shares",
+    "doc_id": "106825372",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Reliance Infrastructure Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106859865",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — 'Disclosure under Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106859920",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Updates — Submission of the reclassification application under Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106865412",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — 'Change in Corporate Office Address of Registrar and Transfer Agent of the Company '.",
+    "doc_id": "106874589",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Reliance Infrastructure is mainly a Delhi electricity distributor: its two subsidiaries BSES Rajdhani and BSES Yamuna serve about 54 lakh consumers and reported aggregate income of ₹18,534.85 crore in FY2025-26. On a consolidated basis, sale of electrical energy was ₹23,254 crore of total income (including regulatory income) of ₹25,826 crore. It also runs Mumbai Metro Line-1 (74% owned), six operational toll roads, and a small engineering and construction (E&C) division. Defence sits in Reliance Defence and its aerospace and radar ventures with Dassault and Thales, and the company promotes its associate Reliance Power.",
+  "new": [
+   {
+    "name": "Dhirubhai Ambani Defence City, Ratnagiri: ammunition, explosives and propellants complex",
+    "kind": "capacity",
+    "what": "Reliance Defence plans a greenfield, integrated complex at Watad, Ratnagiri to make artillery ammunition, explosives, propellants and small arms, largely for export. The company has been offered 1,000 acres and says it has a strategic partnership with unnamed EU equipment makers, but it is still 'in the process of finalizing' the facility. It matters because the listed company says it is not currently engaged in any manufacturing activity, so this would be its first large manufacturing business.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Described in the FY2025-26 annual report (Board report dated May 23, 2026); the Board 'noted' defence investments in November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Annual capacity of up to 200,000 artillery shells, 10,000 tonnes of explosives and 2,000 tonnes of propellants; 'expected to position the Company among the top three defence exporters in India'.",
+     "market": "Global large-calibre ammunition demand projected at approximately ₹4,00,000 crore over the next decade."
+    },
+    "numbers_note": "The documents give planned capacity in units and tonnes only; no revenue, order value, capex or commissioning date is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state planned capacity (200,000 shells, 10,000 tonnes of explosives, 2,000 tonnes of propellants) but no price, revenue, order or timeline, so it cannot be sized against trailing sales of ₹21,596 crore.",
+    "earnings_effect": "Not stated. It is at the investment stage; the company sought approval to raise up to ₹3,000 crore of equity partly to fund its energy and defence expansion.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company has been offered 1,000 acres of land at the Watad Industrial Area in Ratnagiri, Maharashtra, for the development of an integrated manufacturing complex for explosives, ammunition, and small arms."
+     },
+     {
+      "doc": "R1",
+      "quote": "As part of this initiative, Reliance Defence will establish a greenfield facility at Watad, with an annual production capacity of up to 200,000 artillery shells, 10,000 tonnes of explosives, and 2,000 tonnes of propellants."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Company intends to venture into, strengthen and expand its presence across the value chain of energy businesses and in defence sector, including manufacturing and expanding its business in the renewable energy segment."
+     }
+    ],
+    "watch": "Nothing is built, no orders or funding are disclosed, and the company faces enforcement attachments, charge sheets and insolvency litigation that could make raising the money difficult."
+   },
+   {
+    "name": "155 mm artillery ammunition developed with ARDE",
+    "kind": "product",
+    "what": "Reliance Defence is the development-cum-production partner of the Armament Research & Development Establishment for advanced 155 mm artillery ammunition for the Indian Army. Several variants have been developed and have completed flight trials; proof firing and quality-assurance evaluation come next before any induction. The company says it holds joint intellectual property rights and sees export opportunities.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Not dated in the documents; status is as described in the FY2025-26 annual report.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Global large-calibre ammunition demand projected at approximately ₹4,00,000 crore over the next decade."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no order, price, volume or revenue for this ammunition; it is still in trials and has not been inducted.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Multiple variants of bourrelet ammunition have been developed and are have undergone successful flight trials."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Company holds joint intellectual property rights for these systems and is well-positioned to leverage export opportunities."
+     }
+    ],
+    "watch": "The ammunition still has to pass proof firing and quality-assurance evaluation, and no production order has been disclosed."
+   },
+   {
+    "name": "New energy: solar manufacturing and battery energy storage",
+    "kind": "business_line",
+    "what": "The company says it is expanding into integrated solar manufacturing and battery energy storage systems. The only concrete steps in the documents are the Board noting planned investments in November 2025, an associate forming a solar joint venture in Bhutan, and the proposed equity raise that names renewable energy as a use. No plant, capacity, order or revenue is disclosed.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board noted the planned investments on November 19, 2025; described as a proposed expansion in the FY2025-26 annual report.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The solar and battery project awards described in the annual report belong to the associate Reliance Power, not to this company's sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no capacity, capex, order or revenue target for solar or battery manufacturing, so there is nothing to size it by.",
+    "earnings_effect": "Not stated; the company says only that it 'is expected to create long-term value'.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company is expanding into new energy solutions, with a focus on integrated solar manufacturing and battery energy storage systems."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Company’s associate, Reliance Enterprises Private Limited has formed a Joint Venture namely GDL - Reliance Solar Pte Ltd at Bhutan with Green Digital Private Limited, a State Owned Enterprise of Royal Government of Bhutan."
+     }
+    ],
+    "watch": "This is stated intent with no disclosed plant, funding or customers, and it depends on the same uncertain capital raising as the defence plan."
+   },
+   {
+    "name": "Artificial intelligence subsidiaries",
+    "kind": "business_line",
+    "what": "In June 2026 the company said it had, through subsidiaries, taken 'enabling steps' to enter artificial intelligence and related technology services. The step consists of adding AI objects to three subsidiaries and renaming them Reliance AI World, Reliance AI Apex and Reliance AI One. No product, investment, customer or revenue is described.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "June 8, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The filing gives only the renaming of three subsidiaries and a change in their objects; there are no figures of any kind.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F036",
+      "quote": "Pursuant thereto, relevant objects covering Artificial Intelligence and technology-enabled services have been incorporated including adoption of the following new names of the subsidiaries:"
+     }
+    ],
+    "watch": "So far this is a change of names and objects only, with no business activity disclosed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": 363.25,
+   "as_of": "FY2025-26 annual report (year ended March 31, 2026); E&C division only",
+   "doc": "R1",
+   "quote": "The E&C Division has a pending order book position of Rs. 363.25 crore (USD 38 million)."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Unnamed original equipment manufacturers in the European Union",
+    "what": "Strategic partnership by Reliance Defence linked to the planned Watad (Ratnagiri) ammunition, explosives and propellants facility.",
+    "opens": "Export supply of artillery ammunition, explosives and propellants to European equipment makers.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Reliance Defence has also entered into a strategic partnership with OEMs in EU."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Armament Research & Development Establishment (ARDE)",
+    "what": "Reliance Defence is the development-cum-production partner for advanced 155 mm artillery ammunition for the Indian Army.",
+    "opens": "Jointly owned ammunition designs that could be supplied to the Indian Army and exported once they clear evaluation.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "The Company holds joint intellectual property rights for these systems and is well-positioned to leverage export opportunities."
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Green Digital Private Limited (a state-owned enterprise of the Royal Government of Bhutan), through the associate Reliance Enterprises Private Limited",
+    "what": "Formation of the joint venture GDL - Reliance Solar Pte Ltd in Bhutan during FY2025-26.",
+    "opens": "A solar presence in Bhutan, held through an associate and not through the company's own consolidated sales.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "The Company’s associate, Reliance Enterprises Private Limited has formed a Joint Venture namely GDL - Reliance Solar Pte Ltd at Bhutan with Green Digital Private Limited, a State Owned Enterprise of Royal Government of Bhutan."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The Supreme Court has ordered that the Delhi distributors' accumulated regulatory assets (past under-recovered costs) be recovered over seven years from April 2024; the appellate tribunal has told the Delhi regulator to start. A provisional ₹38,552 crore liquidation plan is under dispute, and the documents do not split it between BSES and Tata Power Delhi.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Subsequently, by its clarificatory order dated October 28, 2025, SC increased the period of liquidation from 4 years to 7 years."
+   },
+   {
+    "condition": "Delhi tariffs have not been reset since 2021, so the distributors are still charging under an old tariff order while regulatory assets build up.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "During the Financial Year 2025-26, tariffs have been recovered in terms of the last Tariff Order dated September 30, 2021."
+   },
+   {
+    "condition": "India's defence budget reserves most capital procurement for domestic manufacturers, which favours private defence makers.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Nearly three quarters of the capital acquisition budget has been ring fenced for Indian manufacturers, thereby encouraging localisation and greater private sector participation."
+   },
+   {
+    "condition": "European defence spending is rising and ammunition stocks are being rebuilt, lifting global demand for the large-calibre ammunition the company plans to make.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The current geopolitical landscape has significantly increased demand for defence equipment, with major European Union (EU) nations expected to raise defence spending from approximately 2% to 3% of GDP."
+   },
+   {
+    "condition": "Engineering and construction contractors face aggressive bidding and rising input costs.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Profitability across the sector remains under pressure due to intense competition and rising input costs."
+   }
+  ],
+  "summary": "Very little that is new is yet visible in Reliance Infrastructure's numbers: about nine-tenths of income still comes from distributing electricity in Delhi. The most concrete new thing is defence manufacturing — a planned ammunition, explosives and propellants complex at Ratnagiri (up to 200,000 artillery shells a year) and 155 mm ammunition that has passed flight trials — but nothing is built and no order, revenue or capex is disclosed. Solar and battery manufacturing and the AI subsidiaries are stated intentions only. None of these can be sized against trailing sales of ₹21,596 crore, and their effect on earnings is not stated. The change most likely to matter for cash and earnings is regulatory: court-ordered recovery of the Delhi distributors' regulatory assets over seven years, which the regulator is still contesting on timing and amounts. Against this, the company reports enforcement attachments of its subsidiary shareholdings, charge sheets naming it as an accused, a stayed insolvency admission, a qualified or disclaimed audit opinion and the resignation of its statutory auditor. In addition, the Mumbai Metro debt restructuring signed in July 2026, which was to cut debt by more than ₹1,100 crore, was revoked in September 2026. No earnings-call transcripts were among the documents, so this rests on the annual report and exchange filings alone.",
+  "nothing_new_because": null
+ }
+}

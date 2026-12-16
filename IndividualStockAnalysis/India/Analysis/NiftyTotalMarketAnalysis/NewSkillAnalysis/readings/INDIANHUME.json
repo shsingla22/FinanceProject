@@ -1,0 +1,489 @@
+{
+ "symbol": "INDIANHUME",
+ "stamp": "51769baba30281b24effcd2c7e780dee",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:42:59",
+ "usage": {
+  "input": 103598,
+  "output": 11429,
+  "seconds": 103
+ },
+ "cost_usd": 1.285944,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1223.0,
+   "sales_prev_ttm_cr": 1445.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 287.0,
+   "sales_growth_latest_quarter": -0.2136986301369863,
+   "opm_pct": 12.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 1201
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Board meeting held on November 10, 2025.",
+    "doc_id": "106435229",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Indian Hume Pipe Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435429",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a press release dated November 10, 2025, titled \"Press Release as per attached letter\".",
+    "doc_id": "106435477",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "General Updates — Disclosure as required under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Sale of Land situated at Azamabad Industrial Area, Azamabad, Hyderabad, Telangana.",
+    "doc_id": "106455672",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — Disclosure as required under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Sale of Land situated at Azamabad Industrial Area, Azamabad, Hyderabad, Telangana.",
+    "doc_id": "106482459",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Press Release — a press release dated December 30, 2025, titled \"Regulation 30 of SEBI (LODR) Regulations, 2015 Press Release\".",
+    "doc_id": "106482460",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Board meeting held on February 12, 2026.",
+    "doc_id": "106532025",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — a press release dated February 12, 2026, titled \"Regulation 30 of SEBI (LODR) Regulations, 2015 Press Release \".",
+    "doc_id": "106532084",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Indian Hume Pipe Company Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532137",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — Announcement Under Regulation 30 Of SEBI (LODR), Regulations, 2015 - Release Of Shares Pledged In Favour Of SBICAP Trustee Company Limited (As Pledgee)",
+    "doc_id": "106566869",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106577263",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Updates — 'Submission of Initial / Annual Disclosure '.",
+    "doc_id": "106594082",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106599702",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106604092",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106606805",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Indian Hume Pipe Company Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106622955",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Regulation 30 of SEBI (LODR) Regulations, 2015 - Press Release\".",
+    "doc_id": "106622997",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Indian Hume Pipe Company Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106623145",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Regulation 30 of Press Release - SEBI (LODR) Regulations, 2015\".",
+    "doc_id": "106623180",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106685531",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Indian Hume Pipe Company Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106739368",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Press Release under Regulation 30 of SEBI (LODR) Regulations, 2015 as per attached letter\".",
+    "doc_id": "106739450",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106746156",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106787583",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106806936",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held on 5th November, 2026 for the financial results for 2nd quarter and 1st half year ended 30-09-2026.",
+    "doc_id": "106847638",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Press Release \".",
+    "doc_id": "106847654",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106874339",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Indian Hume Pipe makes concrete and steel pipes (PSC, PCCP, BWSC, RCC, MS) and builds water supply, lift-irrigation and sewerage schemes on a turnkey EPC basis, almost entirely for state and central government agencies. It also makes concrete railway sleepers for Indian Railways (₹57.63 crore supplied in FY2025-26). A second segment, land development, earns a revenue share from housing projects built by developers on its old factory land. Revenue from operations was ₹1,305.57 crore in FY2025-26 against ₹1,491.23 crore the year before; the documents provided do not give the segment split of sales.",
+  "new": [
+   {
+    "name": "Land development: revenue-share housing projects on old factory land",
+    "kind": "business_line",
+    "what": "The company is turning factory land bought since the 1930s into housing projects built and sold by developers, taking a share of sale proceeds: 38% at Hadapsar, Pune (Dosti Realty), 32.5% at Vadgaon, Pune (Kalpataru) and 36.5% at Badarpur, Delhi (Birla Estates, not yet launched). A slum-rehabilitation project at Wadala, Mumbai is still at the approvals stage. At 31 March 2026 its share of booked flat sales was ₹211.93 crore at Hadapsar and about ₹119.92 crore at Vadgaon, of which ₹150.35 crore and ₹36.91 crore had been received as advances. Alongside this it sells some plots outright: the Hyderabad plot fetched ₹173.96 crore in December 2025.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Reported as a new segment from FY2023-24; Hadapsar development started in 2024 and Vadgaon in 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 331.85,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹331.85 crore is the sum of the two stated company shares of booked flat sales (₹211.93 crore and about ₹119.92 crore) at 31 March 2026; it is not a figure the company states, and the segment's recognised revenue is not given in the pages provided. The Hyderabad sale showed up as an exceptional item of about ₹64.33 crore in FY2025-26, not as sales, after ₹107.38 crore of freehold conversion charges.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The company's share of flats already booked is about ₹332 crore; spread over roughly three years that is about ₹110 crore a year, or about 9% of trailing sales of ₹1,223 crore. Unsold launched flats, Vadgaon Plot B and Badarpur (about 13 lakh sq ft saleable) could take it higher, but the documents give no timetable for recognising this revenue.",
+    "earnings_effect": "The margin of the segment is not stated. Management says land monetisation is strengthening the balance sheet, and the interest coverage ratio improved on lower interest cost. The Hyderabad sale added an exceptional gain of about ₹64 crore to FY2025-26 profit before tax, and the prior year carried a ₹545.22 crore exceptional gain. Inventory turnover fell because the company bought FSI/TDR for the real estate segment.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company is monetizing its land parcels. It is a new segment activity which was started in the financial year 2023-24 which is in accordance with applicable Accounting Standards."
+     },
+     {
+      "doc": "R1",
+      "quote": "As on 31st March, 2026, 188 flats having Sale value of ` 368.98 Crores have been booked out of which the share of the Company is approx. ` 119.92 Crores."
+     },
+     {
+      "doc": "F006",
+      "quote": "Following 94 years of holding the Hyderabad property on leasehold, we obtained ownership recently this year and successfully concluded its sale within a short timeframe."
+     }
+    ],
+    "watch": "Timing of revenue recognition is not stated, Badarpur and Wadala still await approvals, and the land bank is finite, so this is a monetisation of old assets and not a recurring business."
+   },
+   {
+    "name": "Long-tenure operation and maintenance attached to EPC contracts",
+    "kind": "product",
+    "what": "Recent large contracts carry multi-year operation and maintenance obligations after commissioning: five years on the Dhule and Jalgaon irrigation networks and the Odisha rural schemes, and ten years on the July 2026 Rajasthan order. Management calls O&M the natural direction for the company. It extends the existing EPC business rather than opening a new one.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Not dated in the documents; O&M periods appear in contracts currently under execution and in the 2026 order wins.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents do not separate the O&M value from the construction value of any contract.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No O&M revenue, order value or target is stated, so there is nothing to size it by.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The operation and maintenance contracts already in IHP’s portfolio are the natural direction of a company confident in what it builds."
+     },
+     {
+      "doc": "F020",
+      "quote": "basis to be completed in 24 months with one-year Defect Notification period & 10 years O&M."
+     }
+    ],
+    "watch": "The size and profitability of the O&M portion are undisclosed, and long obligations to government clients carry payment and cost risk."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-07-03",
+    "what": "Design and build of a Narmada-based water supply project for 275 villages in Barmer district under the JICA-funded Rajasthan Rural Water Supply & Fluorosis Mitigation Project Phase II, with 10 years O&M.",
+    "customer": "Public Health Engineering Department, Government of Rajasthan",
+    "value_cr": 738.61,
+    "new_segment": false,
+    "doc": "F020",
+    "quote": "order value of Rs.738.61 Crores (including GST) from Public Health"
+   },
+   {
+    "date": "2026-04-29",
+    "what": "Water Supply Improvement Scheme in Greater Warangal Municipal Corporation under UIDF funding.",
+    "customer": "Public Health & Municipal Engineering Department, Government of Telangana",
+    "value_cr": 458.69,
+    "new_segment": false,
+    "doc": "F014",
+    "quote": "of Acceptance with order value of Rs.458.69 Crores (excluding GST) from Public Health & Municipal"
+   },
+   {
+    "date": "2026-04-24",
+    "what": "Head works and closed pipe distribution system of the Ner Direct Gravity main under the Guruvarya late Laxmanraoji Inamdar Lift Irrigation scheme, Maharashtra.",
+    "customer": "Jihe Kathapur Lift Irrigation Division, Maharashtra Krishna Valley Development Corporation, Satara",
+    "value_cr": 417.97,
+    "new_segment": false,
+    "doc": "F013",
+    "quote": "of Intent with order value of Rs.417.97 Crores (excluding GST) from Jihe Kathapur Lift Irrigation"
+   },
+   {
+    "date": "2026-05-01",
+    "what": "Company's share of the Bhagpur Lift Irrigation Scheme Stage 2 and gravity pipe distribution network, won through a joint venture (total work order ₹1,716.70 crore), with 5 years O&M.",
+    "customer": "Lift Irrigation Construction Division, Tapi Irrigation Development Corporation, Jalgaon",
+    "value_cr": 343,
+    "new_segment": false,
+    "doc": "F015",
+    "quote": "(1) The Company’s share of Rs. 343 Crores in the joint venture work {Prathmesh Construction & IHP(JV)}"
+   },
+   {
+    "date": "2026-05-01",
+    "what": "Company's share of a second joint-venture Letter of Intent (total ₹536.59 crore); the filing excerpt does not show the awarding authority.",
+    "customer": null,
+    "value_cr": 118,
+    "new_segment": false,
+    "doc": "F015",
+    "quote": "(2) The Company’s share of Rs. 118 Crores in the joint venture work {S.V. Jadhav Cont. P. Ltd. & IHP"
+   },
+   {
+    "date": null,
+    "what": "Work order received during FY2025-26 for manufacture of 1,55,000 concrete railway sleepers (₹4,321.40 lakh).",
+    "customer": "Ministry of Railways, Railway Board",
+    "value_cr": 43.21,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "Board, New Delhi, for the manufacture of 1,55,000 sleepers."
+   }
+  ],
+  "order_book": {
+   "value_cr": 4118.97,
+   "as_of": "2026-05-06",
+   "doc": "R1",
+   "quote": "The order book position was ` 4,118.97 Crores as on"
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-01",
+    "kind": "joint_venture",
+    "with": "Prathmesh Construction",
+    "what": "Joint venture that won the Bhagpur Lift Irrigation Scheme Stage 2 work order of ₹1,716.70 crore; the company's share is ₹343 crore.",
+    "opens": "Access to a lift-irrigation contract far larger than the company's usual single-order size.",
+    "value_cr": 343,
+    "doc": "F015",
+    "quote": "(1) The Company’s share of Rs. 343 Crores in the joint venture work {Prathmesh Construction & IHP(JV)}"
+   },
+   {
+    "date": "2026-05-01",
+    "kind": "joint_venture",
+    "with": "S.V. Jadhav Contractors Pvt. Ltd. and Yogiraj Power Ltd. / Pruthviraj Desai",
+    "what": "Joint venture that received a Letter of Intent of ₹536.59 crore; the company's share is ₹118 crore.",
+    "opens": "A share in a larger project in the company's existing line of work.",
+    "value_cr": 118,
+    "doc": "F015",
+    "quote": "(2) The Company’s share of Rs. 118 Crores in the joint venture work {S.V. Jadhav Cont. P. Ltd. & IHP"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Kalpataru Ltd.",
+    "what": "Revenue-share development of the \"Kalpataru Blossoms\" housing project on the company's Vadgaon, Pune land, started in 2025; the company takes 32.5% of sale proceeds.",
+    "opens": "Real estate income from surplus land without the company building or selling itself.",
+    "value_cr": 119.92,
+    "doc": "R1",
+    "quote": "As on 31st March, 2026, 188 flats having Sale value of ` 368.98 Crores have been booked out of which the share of the Company is approx. ` 119.92 Crores."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Dosti Realty Ltd.",
+    "what": "Revenue-share development of the \"Dosti Greenscapes\" housing project on the company's Hadapsar, Pune land, started in 2024 and with further phases launched; the company takes 38% of sale proceeds.",
+    "opens": "Real estate income from surplus land; the company's share of booked sales was ₹211.93 crore at 31 March 2026.",
+    "value_cr": 211.93,
+    "doc": "R1",
+    "quote": "The revenue generated from the sale of the project will be shared in the ratio of 38% to the Company and 62% to M/s. Dosti Realty Ltd."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The Jal Jeevan Mission (rural tap water) programme has been extended to 2028, keeping rural water supply tendering alive.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Har Ghar Jal (Water to Every Household) is a Scheme announced in the Union Budget 2019 by the Government of India with the aim to provide tap water to every rural household by the year 2024 at a cost of ` 5 Lakhs crores has been extended till 2028."
+   },
+   {
+    "condition": "Government funds for Jal Jeevan Mission projects have not been released on time, slowing execution and risking working-capital strain.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "In case of non-release of funds by the Government under Jal Jeevan Mission (JJM) Projects contractors hesitated to book and lift raw materials."
+   },
+   {
+    "condition": "The government's push to interlink rivers is expected to expand lift irrigation schemes, which need large-diameter pipes of the kind the company makes.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The government’s focus on interlinking rivers is expected to significantly expand lift irrigation schemes across the country."
+   },
+   {
+    "condition": "Input prices rose sharply in the last quarter of FY2025-26 after the West Asia conflict: steel up 14%, HDPE pipes 57%, DI pipes 22% and cement 3%, by the company's account.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "This has impacted profit margin of Company."
+   },
+   {
+    "condition": "Makers of ductile iron, HDPE and spirally welded steel pipes are competing hard against the company's concrete pipe products.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "There is a severe competition observed during the year from various competitors who are the manufactures of alternate pipes like Ductile Iron Pipes, HDPE Pipes and Spirally Welded Steel Pipes, which may impact the Company’s prospects in form of reduction in demand of Pipe products of the Company."
+   }
+  ],
+  "summary": "Little is genuinely new at this hundred-year-old pipe maker and water EPC contractor; the pack contains no call transcripts or presentations, only the annual report and exchange filings. The one new line is land development, a segment since FY2023-24, in which developers build housing on old factory land and the company takes 32.5% to 38% of sale proceeds. Its share of flats already booked is about ₹332 crore, with about ₹187 crore received as advances, which could plausibly make this 5-10% of sales over three years, though the documents give no revenue or margin for the segment and no timetable for recognition. Outright land sales have mattered more to reported profit than to sales: Hyderabad brought ₹173.96 crore and an exceptional gain of about ₹64 crore in FY2025-26. The core business is shrinking for now, with FY2025-26 revenue down to ₹1,305.57 crore from ₹1,491.23 crore and September 2026 quarter revenue of ₹286.76 crore against ₹364.78 crore a year earlier. Against that, the order book was ₹4,118.97 crore at 6 May 2026 and about ₹2,000 crore of orders were won between April and July 2026, all in existing water supply and irrigation work. Still unproven are how quickly those orders turn into sales given government funding delays, how raw-material price rises affect margins, and when real estate income is recognised.",
+  "nothing_new_because": null
+ }
+}

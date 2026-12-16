@@ -1,0 +1,44 @@
+{
+ "symbol": "FREDUN",
+ "stamp": "8a1dfab871db1c6e6ed112f7cea56298",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:17:35",
+ "usage": {
+  "input": 4321,
+  "output": 538,
+  "seconds": 6
+ },
+ "cost_usd": 0.056088,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 870.0,
+   "sales_prev_ttm_cr": 535.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 268.0,
+   "sales_growth_latest_quarter": 0.8482758620689654,
+   "opm_pct": 16.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": null
+  },
+  "left_out": [],
+  "sections": []
+ },
+ "answer": {
+  "business_today": "The data source labels Fredun Pharmaceuticals Limited as a pharmaceuticals company. No filing, call transcript, presentation or annual report of the company is on file, so the documents do not state what it sells, to whom, or how its sales split by segment. The reported results show sales of ₹870 crore in the four quarters to September 2026 against ₹535 crore in the four quarters before, with the latest quarter at ₹268 crore (up 84.8% on the same quarter a year earlier) and an operating margin of 16%.",
+  "new": [],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [],
+  "summary": "Nothing new can be identified for this company because no documents were supplied: there are zero exchange filings from the last year and no call transcript, presentation or annual report on file. The reported figures show sales growing fast, from ₹535 crore to ₹870 crore over the last four quarters (about 63% higher), and by 84.8% in the latest quarter, at a 16% operating margin. The documents give no explanation of what is driving that growth, so it cannot be attributed to a new product, business, geography, capacity, order or industry condition. No order book, partnership or industry condition is stated. Whether the growth comes from something genuinely new, and what it does to earnings, is unproven until the company's own documents are read.",
+  "nothing_new_because": "No filings, call transcripts, presentations or annual reports of the company are on file, so there is no document from which anything new can be stated or quoted."
+ }
+}

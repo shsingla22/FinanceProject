@@ -1,0 +1,987 @@
+{
+ "symbol": "ADANIPOWER",
+ "stamp": "0d87477b962c6ccc7ac4accc4b77cba5",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:24:11",
+ "usage": {
+  "input": 146811,
+  "output": 18355,
+  "seconds": 162
+ },
+ "cost_usd": 1.908688,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 65015.0,
+   "sales_prev_ttm_cr": 55474.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 19439.0,
+   "sales_growth_latest_quarter": 0.44452701196403366,
+   "opm_pct": 42.0,
+   "industry": "Integrated Power Utilities",
+   "broad_industry": "Power",
+   "market_value_rank": 16
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106837594",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106716246",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106611851",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106519872",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-17",
+    "title": "Investor presentation",
+    "doc_id": "106863349",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-25",
+    "title": "Investor presentation",
+    "doc_id": "106827849",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106435855",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of Letter of Award For 3200 MW Thermal Power Project from Assam Power Distribution Company Limited",
+    "doc_id": "106443380",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — a press release dated November 14, 2025, titled \"Adani to Invest Rs 63,000 Cr in Two Transformative Energy Projects in Assam\".",
+    "doc_id": "106443548",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held on November 21, 2025.",
+    "doc_id": "106451859",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Appointment — Appointment of Mr. Narendra Nath Misra as Independent Director of the company w.e.f. December 04, 2025.",
+    "doc_id": "106451866",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "General Updates — Intimation of ESG Rating by NSE Sustainability Ratings & Analytics",
+    "doc_id": "106468909",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Press Release — a press release dated December 16, 2025, titled \"Adani Power Recognized for Outstanding ESG Performance by NSE Sustainability\".",
+    "doc_id": "106469436",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "General Updates — Change in Senior Management Personnel.",
+    "doc_id": "106479848",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "News Verification — The Exchange has sought clarification from Adani Power Limited with respect to recent news item captioned US regulator seeking measures to serve Gautam, Sagar Adani legal summons, Bloomberg reports. The response from the Company is awaited.",
+    "doc_id": "106506143",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "News Verification — The Exchange has sought clarification from Adani Power Limited with respect to recent news item captioned US regulator seeking measures to serve Gautam, Sagar Adani legal summons, Bloomberg reports. The response from the Company is attached.",
+    "doc_id": "106507067",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "General Updates — Allotment of Non-Convertible Debentures on Private Placement Basis",
+    "doc_id": "106508722",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Adani Power Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511139",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — incorporation of wholly owned subsidiary company",
+    "doc_id": "106531051",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Updates — 'Press Release'.",
+    "doc_id": "106543008",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-15",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of Letter of Award for the long-term supply of 1600 MW Thermal Power",
+    "doc_id": "106557831",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Cessation — Cessation of Mr. Deepak S Pandya as Company Secretary & Compliance Officer of the company w.e.f. March 31, 2026.",
+    "doc_id": "106559608",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Appointment — Appointment of Mr Puneet Bansal as Company Secretary & Compliance Officer of the company w.e.f. April 01, 2026.",
+    "doc_id": "106559611",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Updates — 'Resolution Plan Of Jaiprakash Associates Limited - Intimation Regarding In-Principle Interest To Be One Of The Implementing Entities'.",
+    "doc_id": "106561649",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106565422",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — Intimation under Regulation 30(5) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106577568",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Bagging/Receiving of orders/contracts — Letter of Award from Maharashtra State Electricity Distribution Co. Limited",
+    "doc_id": "106578754",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-19",
+    "title": "General Updates — Incorporation of Step-down Wholly Owned Subsidiary",
+    "doc_id": "106593693",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — Incorporation of Step-Down Wholly Owned Subsidiary of Adani Power Limited",
+    "doc_id": "106594999",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — Adani Power Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106604085",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "News Verification — The Exchange has sought clarification from Adani Power Limited with respect to recent news item captioned Adani Power gets CCI nod to acquire GVK Energy. The response from the Company is awaited.",
+    "doc_id": "106620469",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "News Verification — The Exchange has sought clarification from Adani Power Limited with respect to recent news item captioned Adani Power gets CCI nod to acquire GVK Energy. The response from the Company is attached.",
+    "doc_id": "106622723",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-17",
+    "title": "General Updates — Incorporation of Wholly Owned Subsidiary of Adani Power Limited",
+    "doc_id": "106626851",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — Acquisition of certain power assets and investments of Jaiprakash Associates Limited",
+    "doc_id": "106632844",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — Updated Disclosure for Acquisition of certain power assets and investments of Jaiprakash Associates Limited",
+    "doc_id": "106633656",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — completion of acquisition of certain power related assets and investments of Jaiprakash Associates Limited.",
+    "doc_id": "106634799",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Adani Power Limited has submitted to the Exchange the 'Business Responsibility and Sustainability Report' for the year 2025-26",
+    "doc_id": "106648418",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — 'Book Closure dates'.",
+    "doc_id": "106648425",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — Incorporation of Step-Down Subsidiary",
+    "doc_id": "106675861",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106680617",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — Certificate under regulation 74(5) of the SEBI (Depositories and Participants) Regulation, 2018 for the quarter ended June 30, 2026.",
+    "doc_id": "106685500",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — Signing of Power Supply Agreement for the long-term supply of 1600 MW Thermal Power",
+    "doc_id": "106698683",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Updates — 'Raising of Funds'.",
+    "doc_id": "106702750",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Adani Power Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106706370",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 22, 2026.",
+    "doc_id": "106706376",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — Update on the Scheme of Amalgamation.",
+    "doc_id": "106726020",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — Update on pending litigation",
+    "doc_id": "106751551",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — Signing of Agreement for sale of a Subsidiary",
+    "doc_id": "106759189",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Press Release — a press release dated September 07, 2026, titled \"Adani Power Recognized for Outstanding ESG Performance by NSE Sustainability\".",
+    "doc_id": "106772822",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — Declaration of the Successful Resolution Applicant and issuance of Letter of Intent for acquiring GVK Energy Limited",
+    "doc_id": "106772838",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — Assignment of Maharashtra State Electricity Distribution Co. Limited s 2500 MW RE RTC Power Supply Contract by Adani Power Limited to Powerpulse Trading Solutions Limited",
+    "doc_id": "106775630",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Updates — 'Clarification on news item appearing in media article'.",
+    "doc_id": "106785196",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — Update on the Scheme of Amalgamation",
+    "doc_id": "106793348",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — Update on the Scheme of Amalgamation",
+    "doc_id": "106794813",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106799343",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Memorandum of Understanding/Agreements — Memorandum of Understanding/Agreements",
+    "doc_id": "106807748",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Updates — 'Certificate under regulation 74(5) of the SEBI (Depositories and Participants) Regulation, 2018 for the quarter ended September 30, 2026'.",
+    "doc_id": "106808075",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — Letter of Award",
+    "doc_id": "106816853",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Adani Power Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106826249",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Signing of Power Supply Agreement",
+    "doc_id": "106845492",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — resignation of Company Secretary",
+    "doc_id": "106874312",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — Intimation under Regulation 30(5) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106874352",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — 'Change In Corporate Office Address Of Registrar And Share Transfer Agent Of The Company'.",
+    "doc_id": "106874692",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — Incorporation of step-down Subsidiary Company",
+    "doc_id": "106881536",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "General Updates — incorporation of step-down subsidiary company",
+    "doc_id": "106886057",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Adani Power is India's largest private thermal (coal-based) power producer, with 18,330 MW of installed capacity across 13 plants. It sells mostly to state distribution companies under long- and medium-term power purchase agreements (PPAs) with two-part tariffs (a fixed capacity charge plus an energy charge), and to Bangladesh from its 1,600 MW Godda plant. About 95% of operating capacity is tied up under PPAs and about 5% is sold in the merchant and short-term market; in Q2 FY27, 88% of volume was contracted and 12% merchant. The documents give no other segment split.",
+  "new": [
+   {
+    "name": "23.7 GW thermal expansion pipeline (first unit at Korba Phase-II synchronised)",
+    "kind": "capacity",
+    "what": "The company is building 23,720 MW of new coal-based capacity across 13 projects, mostly brownfield, to take capacity from about 18 GW to 42 GW by FY32 (45 GW including a further 3 GW at proposal stage). Land is secured and boiler-turbine-generator sets are ordered. The first 660 MW unit at Korba Phase-II has been synchronised to the grid, and the 1,600 MW Mahan Phase-II is targeted for early FY28. Long-term PPAs covering about 62% of the pipeline (14,640 MW) have been won, at higher capacity charges than the legacy contracts.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Projects have been under execution for one to two-plus years; the first unit was synchronised shortly before the October 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200000,
+     "target": "42 GW by FY 2031-32 from the organic pipeline, 45 GW including 3 GW of further additions; expansion capex of about ₹25,000 crore in FY27, about ₹33,000 crore in FY28 and more than ₹35,000 crore a year thereafter; EBITDA of ₹50,000 crore 'conservatively by FY 2031'; peak debt of around ₹1 lakh crore by FY30 or FY31.",
+     "market": "The presentations cite 97 GW of additional coal-based capacity required by FY35, and 16,660 MW of long-term thermal PPA bids ongoing or awaited across Uttar Pradesh, Gujarat, West Bengal, Rajasthan and Andhra Pradesh."
+    },
+    "numbers_note": "Capex is the ₹2 lakh crore (₹2 trillion) programme total as stated, spread over several years. The documents give no revenue figure for the new capacity; the CFO's estimate (April 2026) was an EBITDA contribution of about ₹1,000 crore from Korba Phase-II in FY27.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management guided 1,320 MW of additions in FY27, 1,600 MW in FY28 and 4 GW or more a year from FY29 to FY32, and said about 34 GW by FY30 is on track, against 18.33 GW today. On that schedule new units would be roughly a quarter of capacity by end-FY29 and approaching half by FY30; this is a capacity ratio, not a stated sales figure, and it assumes no further slippage.",
+    "earnings_effect": "Management says the new PPAs carry materially higher capacity charges than legacy PPAs, with fuel a pass-through, so EBITDA per MW should be better. The build is funded mainly from internal accruals of about ₹20,000 crore a year, with debt expected to roughly double to about ₹1 lakh crore at peak.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "At Korba Phase-II, the first 660 MW unit has been achieved grid synchronization. Commercial commissioning is expected shortly."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have now secured long-term PPAs for 62% of our upcoming 24 gigawatt thermal pipeline."
+     },
+     {
+      "doc": "T4",
+      "quote": "These new PPAs have much better, higher capacity charges than our legacy PPAs."
+     }
+    ],
+    "watch": "Timelines have already slipped (Mahan Phase-II moved from FY27 to early FY28, with labour and LPG availability cited), about 38% of the pipeline has no PPA yet, and Korba Phase-II's Uttarakhand PPA starts only after about four years, so its output goes to the merchant or medium-term market until then."
+   },
+   {
+    "name": "Open and revived capacity moved into medium-term PPAs (Butibori, Tuticorin, Raipur)",
+    "kind": "customer_class",
+    "what": "Over the past year the company tied previously open (merchant) capacity into medium-term PPAs. These include a 5-year PPA with Maharashtra for the 600 MW Butibori plant (acquired shut in July 2025 and revived), a 5-year, 558 MW PPA with Tamil Nadu for the second Tuticorin unit from 1 April 2026, and a Karnataka PPA from Raipur. Contracted capacity rose from about 84% to about 95%, and management names this as a main reason continuing EBITDA is growing on a largely unchanged capacity base.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Butibori was acquired in July 2025 and was fully operational by the January 2026 call; the Tamil Nadu supply began on 1 April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management said it would like to tie up almost everything through medium-term or long-term PPAs to reduce the volatility inherent in merchant prices.",
+     "market": null
+    },
+    "numbers_note": "No revenue is disclosed for these contracts separately. Company-wide, PPA volume rose 29.7% to 23.4 billion units in Q2 FY27 and continuing EBITDA rose 20.1% to ₹13,304 crore in H1 FY27. Stated tariffs are ₹5.910 per unit (Tamil Nadu) and ₹5.78 per unit (Karnataka, of which ₹4.5 fixed).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Butibori (600 MW), Tuticorin unit 2 (558 MW) and the Karnataka tie-up (about 570 MW) total roughly 1,700 MW, about 9% of the 18,330 MW fleet. This is a capacity ratio; the documents give no revenue for these contracts.",
+    "earnings_effect": "Positive and already visible: management attributes the rise in continuing EBITDA to full-year use of acquired capacity, capacity charges under the new PPAs and, at Tuticorin, lower fuel cost from using 35% to 40% domestic coal. The trade-off is less benefit from high merchant prices.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Merchant and short-term volume were 43% lower year-on-year as we strategically tied up previously-open capacities under medium-term contract."
+     },
+     {
+      "doc": "T4",
+      "quote": "We have tied up its capacity in a 5-year PPA with Maharashtra DISCOM, which is being supplied at full capacity now."
+     },
+     {
+      "doc": "F014",
+      "quote": "offering a tariff of Rs 5.910 per unit, with supply starting 1 April 2026."
+     }
+    ],
+    "watch": "These are five-year contracts that must be renewed or replaced, and locking in tariffs gives up merchant upside in strong-demand periods such as the current one."
+   },
+   {
+    "name": "Hydropower in Bhutan with Druk Green Power (Wangchhu 570 MW, Chamkharchhu 770 MW)",
+    "kind": "geography",
+    "what": "The company is entering international hydropower through 49:51 joint ventures with Bhutan's state utility Druk Green Power Corporation, which holds the 51%. Agreements are signed for two projects totalling 1,340 MW under a memorandum of understanding covering 5,000 MW. This is a new fuel type and a new country for a company that has been almost entirely Indian coal-based.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "An SPV for the 570 MW project was reported on the April 2026 call; the shareholders' agreement for the 770 MW project was signed on 5 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management: 'As of now, our target is to reach to this 5,000 MW hydro capacity.'",
+     "market": null
+    },
+    "numbers_note": "No capex, tariff, commissioning date or revenue is given for the Bhutan projects.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no cost, tariff, PPA or commissioning date, and the company holds 49% of each project company, so it is not stated whether any revenue would be consolidated at all.",
+    "earnings_effect": "Not stated; the PPA and even the tariff structure (bidding or cost-plus) are not finalised.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We signed a shareholders' agreement with Druk Green Power, our project partner, for a 770-megawatt hydropower project. The project will be developed through a 49:51 joint venture."
+     },
+     {
+      "doc": "T1",
+      "quote": "From that perspective, we have already signed a memorandum of understanding with Bhutan for 5,000 MW of hydro projects."
+     },
+     {
+      "doc": "T2",
+      "quote": "PPA is yet not finalized. As and when it is finalized, we will certainly share."
+     }
+    ],
+    "watch": "Nothing is built, no power sale agreement or tariff exists, and the company is the minority partner."
+   },
+   {
+    "name": "Nuclear power (Adani Atomic Energy Ltd, target 10 GW by 2035)",
+    "kind": "business_line",
+    "what": "The company incorporated a wholly owned subsidiary, Adani Atomic Energy Limited, in February 2026, followed by several state-specific step-down subsidiaries through December 2026. It has stated a target of 10 GW of nuclear capacity by 2035 (raised from 5 GW) and says sites are identified. No technology, fuel, equipment order or capital plan is fixed because the government has not yet notified the rules.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Adani Atomic Energy Limited was incorporated in February 2026; the 10 GW target was first stated on the July 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Targeting capacity of 10 GW by 2035.",
+     "market": "The CFO referred to a national target for nuclear energy going from 9 gigawatt to 100 gigawatt."
+    },
+    "numbers_note": "No investment figure or tariff is given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The CEO said any nuclear project takes about 7 to 8 years from planning to commissioning (elsewhere, at least 5 years by the company's own standard) and nothing has been ordered, so no nuclear sales are possible within three years.",
+    "earnings_effect": "Not stated; no capital allocation plan exists until the rules are notified.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Targeting capacity of 10 GW by 2035; sites identified for project location"
+     },
+     {
+      "doc": "T1",
+      "quote": "Once the rules and regulations will be notified, we will take the capacity expansion forward."
+     },
+     {
+      "doc": "T2",
+      "quote": "Any nuclear power project is going to take let us say, 7, 8 years from the stage of planning to commissioning."
+     }
+    ],
+    "watch": "This is a stated intention only: it depends on government rules that had not been notified as of October 2026, and the company has never built a nuclear plant."
+   },
+   {
+    "name": "GVK Energy acquisition (330 MW Alaknanda hydro plant, Uttarakhand)",
+    "kind": "acquisition",
+    "what": "The creditors of GVK Energy Limited approved the company's resolution plan under the insolvency process and a Letter of Intent was received on 7 September 2026. GVK Energy owns an operating 330 MW hydroelectric plant in Uttarakhand through a subsidiary. Management calls this its entry into hydro generation; completion still needs approval from the National Company Law Tribunal.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Letter of Intent received on 7 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No acquisition price, revenue or profit of the plant is given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "330 MW is about 1.8% of the 18,330 MW operating fleet; no revenue figure is given, so this rests on the capacity ratio alone.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We were declared the successful resolution applicant for GVK Energy Limited under the CIRP process. This marks our entry into hydro generation through the operational 330-megawatt Alaknanda plant in Uttarakhand."
+     },
+     {
+      "doc": "F044",
+      "quote": "GVKEL owns and operates a 330 MW hydroelectric power plant located in Uttarakhand"
+     }
+    ],
+    "watch": "Tribunal approval is pending, and the CEO said on the same call that within India hydro projects are meant to sit with Adani Green, so it is unclear whether this is a one-off."
+   },
+   {
+    "name": "Jaiprakash Associates power assets (24% of Jaiprakash Power Ventures, 180 MW Churk plant, 11.49% of Prayagraj Power)",
+    "kind": "acquisition",
+    "what": "On 21 May 2026 the company completed the purchase, under the Jaiprakash Associates insolvency resolution, of a 24% stake in listed Jaiprakash Power Ventures (JPVL), the non-operational 180 MW Churk thermal plant, and an 11.49% stake in Prayagraj Power Generation. JPVL is accounted as an associate, so only a share of its profit comes through. Management points to large land banks at JPVL's Bina and Nigrie sites as future thermal or nuclear options.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Agreements signed and completed on 21 May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The presentations show 3 GW of 'Proposed Addition' on top of the 42 GW organic target; management said a higher JPVL stake could count towards it, with nothing firmed up.",
+     "market": null
+    },
+    "numbers_note": "No purchase price is given in the supplied text. The H1 FY27 profit and loss table shows share of profit from associate / joint venture of ₹115 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "JPVL is not consolidated, so it adds nothing to sales; Churk is 180 MW, about 1% of the fleet, needs revival and has no PPA.",
+    "earnings_effect": "Adds a share of JPVL's profit below EBITDA; Churk is not expected to contribute much in FY27 and management expects a good contribution from it next year.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "This strategic move adds 180-MW Churk power plant to our portfolio, alongside a 24% stake in Jaiprakash Power Ventures and an 11.49% stake in Prayagraj Power Generation Company."
+     },
+     {
+      "doc": "T2",
+      "quote": "So P&L and balance sheet is not getting consolidated. It is only the share of profit that is getting consolidated."
+     },
+     {
+      "doc": "T2",
+      "quote": "It is not operational. It's like something like what we acquired in Butibori, more or less in the same condition."
+     }
+    ],
+    "watch": "The company holds only a minority of JPVL, said in October 2026 there was no change in status, and formally denied a September 2026 media report that it sought 51%."
+   },
+   {
+    "name": "Entry into commercial coal mining (four mines, 14 MTPA)",
+    "kind": "business_line",
+    "what": "The November 2026 presentation says the company is developing four coal mines with 14 million tonnes a year of production capacity, described as its entry into commercial mining. The stated purpose is fuel security for capacity without PPAs, with no end-use restrictions. The company handles about 74 million tonnes of coal a year.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Not dated in the documents; described as under development in the November 2026 presentation.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no production start date, cost or sales plan, and present the mines as fuel security for the company's own untied capacity rather than as a source of external sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Entry in commercial mining with 14 MTPA capacity"
+     }
+    ],
+    "watch": "No timeline, cost or output is disclosed, and the calls do not discuss it."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-11-14",
+    "what": "Letter of Award for long-term supply from the entire capacity of a 3,200 MW (4x800 MW) greenfield ultra-supercritical plant to be built in Assam; a group press release puts the investment at about ₹48,000 crore.",
+    "customer": "Assam Power Distribution Company Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "So, Assam PPA for 3,200 megawatts. The Total charge is INR 6.30/ kWh. Out of that, capacity charge is INR 4.16/ kWh."
+   },
+   {
+    "date": "2026-04-02",
+    "what": "Letter of Award for 2,500 MW of renewable round-the-clock power for 25 years; on 8 September 2026 the company assigned this award to Powerpulse Trading Solutions Limited, a subsidiary of Adani Energy Solutions, so it is no longer the company's contract.",
+    "customer": "Maharashtra State Electricity Distribution Co. Limited",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F045",
+    "quote": "has been decided to assign the LOA to M/s Powerpulse Trading Solutions Limited"
+   },
+   {
+    "date": "2026-03-15",
+    "what": "Letter of Award for 1,600 MW long-term thermal supply; the 25-year Power Supply Agreement was signed on 15 July 2026, from a 2x800 MW ultra-supercritical plant.",
+    "customer": "Maharashtra State Electricity Distribution Company Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "As regards to the tariff is concerned, it is INR5.30/unit, which consists of INR4.11 as the capacity charge and INR1.19 as the energy charge."
+   },
+   {
+    "date": "2026-10-14",
+    "what": "Letter of Award for a 25-year PPA of 1,320 MW installed (1,234 MW net), to be supplied from Korba Phase-II; the agreement was signed on 4 November 2026 and the CEO stated a fixed charge of ₹4.30.",
+    "customer": "Uttarakhand Power Corporation Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We received a letter of award for a 25-year PPA of 1,320 megawatts from Uttarakhand Power Corporation Limited during this quarter."
+   },
+   {
+    "date": null,
+    "what": "5-year PPA for the revived 600 MW Butibori plant.",
+    "customer": "Maharashtra DISCOM",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "We have tied up its capacity in a 5-year PPA with Maharashtra DISCOM, which is being supplied at full capacity now."
+   },
+   {
+    "date": null,
+    "what": "Karnataka PPA of 570.5 MW (figure from the analyst's question) at ₹5.78 per unit, of which ₹4.5 is the fixed component.",
+    "customer": "Karnataka DISCOM",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "Yes. This is INR 5.78 per unit for Karnataka."
+   },
+   {
+    "date": "2026-02-24",
+    "what": "Letter of Award to subsidiary Moxie Power Generation (49% owned) for 558 MW net for five years from the Tuticorin plant.",
+    "customer": "Tamil Nadu Power Distribution Corporation Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F014",
+    "quote": "offering a tariff of Rs 5.910 per unit, with supply starting 1 April 2026."
+   },
+   {
+    "date": null,
+    "what": "Medium-term PPA with Uttarakhand of about 370 MW (figure from the analyst's question), split roughly half fixed and half variable.",
+    "customer": "Uttarakhand",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "Uttarakhand medium-term PPA tariff is INR 5.85/ kWh."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "October 2026",
+   "doc": "T1",
+   "quote": "We have now secured long-term PPAs for 62% of our upcoming 24 gigawatt thermal pipeline."
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-06",
+    "kind": "joint_venture",
+    "with": "Druk Green Power Corporation (Bhutan's state-owned utility)",
+    "what": "Shareholders' agreement for a 770 MW Chamkharchhu hydropower project through a jointly incorporated company held 49% by Adani Power and 51% by Druk Green.",
+    "opens": "International hydropower, a fuel type and country the company was not in.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We signed a shareholders' agreement with Druk Green Power, our project partner, for a 770-megawatt hydropower project. The project will be developed through a 49:51 joint venture."
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Druk Green Power Corporation",
+    "what": "Special purpose vehicle in Bhutan for the 570 MW Wangchhu hydro project, the first project under the 5,000 MW memorandum of understanding.",
+    "opens": "First hydropower project and first project in Bhutan.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "We have recently incorporated an SPV in Bhutan setting up a 570-megawatt hydro power plant."
+   },
+   {
+    "date": "2026-05-21",
+    "kind": "acquisition",
+    "with": "Jaiprakash Associates Limited (under the insolvency resolution plan of Adani Enterprises)",
+    "what": "Purchase of 24% of Jaiprakash Power Ventures, the 180 MW Churk thermal plant and 11.49% of Prayagraj Power Generation Company.",
+    "opens": "An associate stake in a listed generator whose Bina and Nigrie sites have land for future thermal or nuclear expansion, plus a small plant to revive.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "This strategic move adds 180-MW Churk power plant to our portfolio, alongside a 24% stake in Jaiprakash Power Ventures and an 11.49% stake in Prayagraj Power Generation Company."
+   },
+   {
+    "date": "2026-09-07",
+    "kind": "acquisition",
+    "with": "GVK Energy Limited (through its insolvency resolution process)",
+    "what": "Declared successful resolution applicant and received a Letter of Intent; GVK Energy owns the operating 330 MW Alaknanda hydro plant in Uttarakhand. Tribunal approval is pending.",
+    "opens": "Hydro generation in India.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We were declared the successful resolution applicant for GVK Energy Limited under the CIRP process. This marks our entry into hydro generation through the operational 330-megawatt Alaknanda plant in Uttarakhand."
+   },
+   {
+    "date": "2026-09-08",
+    "kind": "partnership",
+    "with": "Powerpulse Trading Solutions Limited (wholly owned subsidiary of Adani Energy Solutions)",
+    "what": "Agreement to transfer the rights and obligations under the 2,500 MW renewable round-the-clock Letter of Award from Maharashtra to Powerpulse.",
+    "opens": "Nothing new for the company; it gives up the contract to concentrate on baseload generation, though the CEO says some thermal capacity is to be supplied to the intermediary on a capacity-charge basis.",
+    "value_cr": null,
+    "doc": "F045",
+    "quote": "has been decided to assign the LOA to M/s Powerpulse Trading Solutions Limited"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Power demand jumped in the first half of FY27 on heatwaves and a weak monsoon that cut hydro output, lifting thermal plant utilisation; management says its normal expectation is a 65% plant load factor against 74% in H1.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "India's power demand rose 11.5% year-on-year to 502 billion units in Quarter 2 with lower hydropower output because of weak monsoons."
+   },
+   {
+    "condition": "Short-term and merchant power prices rose sharply, but only about 5% of the company's capacity is now open to them.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "merchant tariffs surged by 33% per unit, capturing strong demand"
+   },
+   {
+    "condition": "The landed cost of imported coal rose about 50% year on year. Most contracts pass this through, but the index-linked Gujarat tariff reflects it only after more than six months, which trimmed margin in the quarter.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "This rise was driven by increased volumes, coupled with an approximate 50% increase in the landed cost of imported coal."
+   },
+   {
+    "condition": "Government planning and state resource-adequacy studies call for large new coal-based capacity, and states are tendering long-term thermal PPAs with coal linkages attached; bids in Uttar Pradesh, West Bengal and Rajasthan are at an advanced stage.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "In conclusion, India needs more than 100 gigawatts of new thermal capacity by 2032."
+   },
+   {
+    "condition": "Growing renewable capacity is expected to push merchant power prices down over time, which is why the company is locking capacity into PPAs.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "But one thing is sure that renewables are going to get added every year in a big quantum, and that is going to suppress the merchant prices."
+   }
+  ],
+  "summary": "What is new at Adani Power is mostly scale in the same business: a 23.7 GW coal-based expansion costing about ₹2 lakh crore, with the first 660 MW unit at Korba just synchronised, 62% of the pipeline under long-term PPAs at higher capacity charges, and previously merchant or idle plants (Butibori, Tuticorin) moved into five-year contracts. The contract conversion is already visible, with continuing EBITDA up 20% in H1 FY27 on almost unchanged capacity. The new units add little today but, on management's schedule, could be a quarter or more of capacity in about three years, and management targets EBITDA of ₹50,000 crore by FY2031 against a continuing ₹24,029 crore for the twelve months to September 2026. The truly new businesses are too early to size: Bhutan hydro (1,340 MW agreed, minority joint ventures, no PPA), nuclear (10 GW by 2035, awaiting rules), the pending 330 MW GVK hydro acquisition, the Jaiprakash stakes (share of profit only) and coal mining. The latest quarter flatters the trend: the ₹19,439 crore of sales appears to include ₹2,422 crore of one-time prior-period revenue from Gujarat, and the 70% to 78% plant load factors came from a heatwave and weak monsoon against a normal expectation of 65%. Still unproven are commissioning on time after an earlier slippage, PPAs for the untied 38% of the pipeline, debt roughly doubling to about ₹1 lakh crore, and a Haryana coal-compensation claim where about ₹1,970 crore of revenue was reversed although the cash was received.",
+  "nothing_new_because": null
+ }
+}

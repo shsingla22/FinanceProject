@@ -1,0 +1,866 @@
+{
+ "symbol": "HYUNDAI",
+ "stamp": "ca8f342b99534ce250a8f860a425b789",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:33:50",
+ "usage": {
+  "input": 28800,
+  "output": 9805,
+  "seconds": 87
+ },
+ "cost_usd": 0.6226,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 73920.0,
+   "sales_prev_ttm_cr": 68462.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 20696.0,
+   "sales_growth_latest_quarter": 0.18527003035335898,
+   "opm_pct": 10.0,
+   "industry": "Passenger Cars & Utility Vehicles",
+   "broad_industry": "Automobiles",
+   "market_value_rank": 52
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106842057",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106729442",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106624780",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106524507",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106832129",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106717185",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106450958",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Press Release — a press release dated December 01, 2025, titled \"Press Release\".",
+    "doc_id": "106458161",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Press Release — a press release dated December 30, 2025, titled \"Press Release- Launch of Hyundai Prime Taxi Range\".",
+    "doc_id": "106482551",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'Price Increase Announcement'.",
+    "doc_id": "106483887",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106484183",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Press Release — a press release dated January 01, 2026, titled \"Tarun Garg Takes Charge as the First Indian MD & CEO of Hyundai Motor India Limited\".",
+    "doc_id": "106484892",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106484998",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Press Release — a press release dated January 01, 2026, titled \"Press Release\".",
+    "doc_id": "106485203",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — 'ESG rating by NSE Sustainability Ratings and Analytics Limited'.",
+    "doc_id": "106493054",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — Receipt of request for reclassification form Promoter Group category to Public category",
+    "doc_id": "106500953",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Press Release — a press release dated February 01, 2026, titled \"Press Release\".",
+    "doc_id": "106514993",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Hyundai Motor India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106515888",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"Press Release\".",
+    "doc_id": "106515898",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — 'Disclosure under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106515916",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — Hyundai Motor India Limited has inform the Exchange about submission of application for reclassification from Promoter & Promoter Group Category to Public Category",
+    "doc_id": "106523771",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106536245",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Press Release — a press release dated March 01, 2026, titled \"Press Release\".",
+    "doc_id": "106547598",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Press Release — a press release dated March 09, 2026, titled \"Press Release\".",
+    "doc_id": "106552666",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — a press release dated April 01, 2026, titled \"Press Release\".",
+    "doc_id": "106576880",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "General Updates — Disclosure under SEBI LODR",
+    "doc_id": "106582969",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — Intimation of receipt of approval for re-classification of Hyundai Motor Investment, INC from Promoter & Promoter Group to Public Category of Hyundai Motor India Limited ( the Company )",
+    "doc_id": "106592625",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Press Release — a press release dated April 20, 2026, titled \"Hyundai Motor and TVS Motor Formalize Partnership to Drive Electric Three-Wheeler Commercialization in India\".",
+    "doc_id": "106594546",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — Intimation under Regulation 30A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )",
+    "doc_id": "106595464",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR )",
+    "doc_id": "106596604",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Press Release — a press release dated May 01, 2026, titled \"Hyundai Motor India Limited Achieves Highest-ever Domestic Sales for any April clocking 51,902 units in April 2026 with 17% YoY Growth\".",
+    "doc_id": "106606739",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Hyundai Motor India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106614563",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Press Release — a press release dated May 08, 2026, titled \"Hyundai Motor India Limited Q4 & FY26 Financial Results\".",
+    "doc_id": "106614585",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — Audio Link of Investor Call",
+    "doc_id": "106615087",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Advance intimation regarding price increase '.",
+    "doc_id": "106643223",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Press Release — a press release dated Jun 01, 2026, titled \"Hyundai Motor India Limited Achieves Monthly Domestic Sales of 47,837 units in May 2026 registering 9.1% YoY growth\".",
+    "doc_id": "106650472",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Updates — Disclosure under SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"Listing Regulations\") - Fire Incident at Supplier i.e. Mobis India Limited",
+    "doc_id": "106650620",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Updates — 'Disclosure under SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Update on Fire incident at Mobis'.",
+    "doc_id": "106659434",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Press Release — a press release dated July 01, 2026, titled \"Hyundai Motor India Limited Achieves Total Monthly Sales of 51,335 Units in June 2026.\".",
+    "doc_id": "106682896",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — Hyundai Motor India Limited has informed the Exchange in continuation of previous disclosures made to Stock Exchanges on June 01, 2026 and June 10, 2026",
+    "doc_id": "106682906",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Hyundai Motor India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106717149",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"Press Release on Un-audited Standalone and Consolidated Financial Results for the quarter ended June 30, 2026 - Intimation under Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 \".",
+    "doc_id": "106717163",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106717322",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — 'Communication to Shareholders - Intimation on Tax Deduction of Dividend'.",
+    "doc_id": "106719738",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Press Release — a press release dated August 01, 2026, titled \"Press Release for sales number for the month of July 2026\".",
+    "doc_id": "106720494",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for FY 2025-26'.",
+    "doc_id": "106722612",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — 'Regulation 36(1)(b) letter to shareholders providing the weblink to access the Annual Report of the Company'.",
+    "doc_id": "106723358",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Advance Intimation regarding Price Increase'.",
+    "doc_id": "106749718",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106759636",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106762263",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Press Release — a press release dated September 01, 2026, titled \"Hyundai Motor India Limited Achieves Domestic Monthly Sales of 54,396 Units in August 2026 (23.6% Growth YoY) Highest-ever for any August month\".",
+    "doc_id": "106763713",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Change in Management — change in Senior Management Personnel",
+    "doc_id": "106767945",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106768045",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Press Release — a press release dated September 14, 2026, titled \"Hyundai Motor India Announces the Name of Its Much-Awaited Intelligent SUV\".",
+    "doc_id": "106779907",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Press Release — a press release dated October 01, 2026, titled \"Hyundai Motor India Limited Achieves Highest-ever Total Monthly Sales of 77,916 Units in September 2026, registering 10.8% YoY growth\".",
+    "doc_id": "106804248",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Press Release — a press release dated October 13, 2026, titled \"Hyundai Motor Group to Accelerate India Growth with USD 15.5 Billion Automotive Ecosystem Investment\".",
+    "doc_id": "106816388",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Press Release — a press release dated October 14, 2026, titled \"Hon ble Chief Minister of Maharashtra Shri. Devendra Fadnavis Inaugurates Hyundai Motor India s Pune Plant\".",
+    "doc_id": "106817409",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"Hyundai Motor India launches Hyundai BAYON at INR 9 99 900:A New Era of Intelligent Mobility, Engineered for the Future\".",
+    "doc_id": "106828282",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Hyundai Motor India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106832022",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Hyundai Motor India Limited Q2 FY27 Financial ResultsRevenue surpassed 20,000 crore milestone, EBITDA margin at 9.5%\".",
+    "doc_id": "106832109",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Press Release — a press release dated November 01, 2026, titled \"Hyundai Motor India Limited Achieves Highest-Ever Total Monthly Sales of 82,299 Units in October 2026, Registering 17.7% YoY Growth \".",
+    "doc_id": "106838745",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Updates — 'Intimation Regarding The Change In the address of the Corporate Office of the RTA",
+    "doc_id": "106867078",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Updates — Advance intimation regarding Price Increase in December 01, 2026.",
+    "doc_id": "106869538",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Press Release — a press release dated December 01, 2026, titled \"Hyundai Motor India Limited Achieves Total Monthly Sales of 70,550 units in November 2026, Registering 5.6% YoY Growth\".",
+    "doc_id": "106874986",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) ESG Rating(s)'.",
+    "doc_id": "106875745",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Press Release — a press release dated December 03, 2026, titled \"Hyundai Motor India Drives Happiness to 10 Million Indian Families, Built on 30 Years of Trust, Pride and Progress\".",
+    "doc_id": "106877590",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Press Release — a press release dated December 09, 2026, titled \"Hyundai Motor Group Breaks Ground on New R&D Center in India to Advance Global Development Capabilities\".",
+    "doc_id": "106882605",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Updates — 'Price increase intimation w.e.f. January 2027'.",
+    "doc_id": "106885981",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Hyundai Motor India makes and sells passenger cars and utility vehicles in India and exports them. In the September 2026 quarter (Q2 FY27) it sold 219,072 vehicles, 165,772 in India and 53,300 abroad, and the Q2 FY27 presentation shows domestic at 72.9% of revenue and exports at 27.1%. SUVs were about 67% of domestic volume (111,756 units), hatchbacks about 19% and sedans about 13%. Quarterly revenue was ₹20,696 crore, up 18.5% on a year earlier, but EBITDA fell 18.7% and the EBITDA margin was 9.5% against 13.9%.",
+  "new": [
+   {
+    "name": "Pune (Talegaon) plant",
+    "kind": "capacity",
+    "what": "A manufacturing plant at Talegaon, Pune, in addition to the two Chennai plants. It began production in FY26 and was formally inaugurated on 14 October 2026. Its first product is the New Venue, which the company calls a strong growth driver since launch. The documents do not give the plant's capacity or output.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Commenced in FY26; formally inaugurated 14 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No capacity, capex or revenue figure for the plant appears in the documents provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity, volume or revenue for the Pune plant, so it cannot be sized against the ₹73,920 crore of trailing sales. The only volume evidence is company-wide: Q2 FY27 total sales of 219,072 units were up 14.7% year on year, and October 2026 was a record month at 82,299 units.",
+    "earnings_effect": "Not stated. The EBITDA margin fell to 9.5% in Q2 FY27 from 13.9% a year earlier while the plant was ramping up, but the documents provided do not say what caused the fall.",
+    "evidence": [
+     {
+      "doc": "F051",
+      "quote": "inaugurated its “Pune Plant” one of its manufacturing facilities located at Plot No. A-16, MIDC, Talegaon"
+     },
+     {
+      "doc": "F027",
+      "quote": "Product & Manufacturing Excellence, New Venue, the first product from Pune"
+     },
+     {
+      "doc": "F032",
+      "quote": "the operations at the Pune plant and Chennai Plant 2 of the Company"
+     }
+    ],
+    "watch": "Revenue is growing but profit is falling, and nothing in the documents shows whether the new plant's costs are being covered by the extra volume."
+   },
+   {
+    "name": "Hyundai BAYON mid-size SUV",
+    "kind": "product",
+    "what": "A new SUV nameplate, described as an 'Intelligent SUV', launched on 26 October 2026 at a starting price of ₹9,99,900. The name was announced on 14 September 2026. It adds a model in the SUV category, which is already about two-thirds of domestic volume.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Name announced 14 September 2026; launched 26 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Only the starting price (₹9,99,900) is stated; no bookings, volumes or targets are given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no bookings, volume target or capacity for BAYON. The only figures after launch are company-wide monthly sales: 82,299 units in October 2026 (up 17.7%) and 70,550 in November 2026 (up 5.6%).",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F052",
+      "quote": "Sub: Hyundai Motor India Limited (“HMIL/Company”) Unveils Hyundai BAYON — Mid Size"
+     },
+     {
+      "doc": "F048",
+      "quote": "Hyundai Motor India Announces the Name of Its Much-Awaited Intelligent SUV"
+     }
+    ],
+    "watch": "No bookings or sales figures for the model are disclosed, and it may take sales from the company's existing SUVs rather than add to them."
+   },
+   {
+    "name": "Prime Taxi range (commercial mobility)",
+    "kind": "customer_class",
+    "what": "The company launched a 'Hyundai Prime Taxi' range on 30 December 2025, which it describes as its entry into the commercial mobility segment. It links this, with rising CNG adoption, to a record 18% CNG share of sales in Q4 FY26 and to all-time-high Aura volumes.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "30 December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 18% figure is the CNG share of sales in Q4 FY26 across all buyers, not the taxi range's share.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volume or revenue for taxi sales is stated. The only related figure is the 18% CNG contribution in Q4 FY26, which covers private buyers as well.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F003",
+      "quote": "Press Release- Launch of Hyundai Prime Taxi Range"
+     },
+     {
+      "doc": "F027",
+      "quote": "adoption and entry into commercial mobility segment"
+     },
+     {
+      "doc": "F027",
+      "quote": "Highest-ever quarterly CNG contribution of 18% in Q4 FY26, driven by rising"
+     }
+    ],
+    "watch": "The size and profitability of taxi sales are not disclosed."
+   },
+   {
+    "name": "Electric three-wheeler partnership with TVS Motor (by parent Hyundai Motor Company)",
+    "kind": "partnership",
+    "what": "The parent and promoter, Hyundai Motor Company, formalised a partnership with TVS Motor on 20 April 2026 to commercialise electric three-wheelers in India, after first exploring it in January 2025. The Indian listed company disclosed it as an agreement of its promoter. The visible text does not say what role, if any, the listed company has.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Exploration disclosed 18 January 2025; formalised 20 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No value is stated, and the annexure describing the listed company's role is cut off in the documents provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no volumes, investment or revenue, and do not say whether any revenue would accrue to Hyundai Motor India rather than to the parent or TVS.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F022",
+      "quote": "Hyundai Motor and TVS Motor Formalize Partnership to Drive Electric Three-Wheeler Commercialization in India"
+     },
+     {
+      "doc": "F023",
+      "quote": "formalizing the partnership to drive the commercialization of electric"
+     }
+    ],
+    "watch": "This is the parent's agreement, and the documents do not show that the listed Indian company will earn anything from it."
+   },
+   {
+    "name": "Hyundai Motor Group US$15.5 billion India investment and new R&D centre",
+    "kind": "capacity",
+    "what": "On 13 October 2026 the parent group announced a US$15.5 billion 'automotive ecosystem' investment to accelerate growth in India. On 9 December 2026 it broke ground on a new R&D centre in India. Both are group press releases passed on by the listed company; only the headlines are in the documents.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "13 October 2026 (investment); 9 December 2026 (R&D centre ground-breaking)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 131750,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "US$15.5 billion converted at ₹85 per US$ (no rate in the document) gives about ₹1,31,750 crore. This is a Hyundai Motor Group figure, not the listed company's capex; the period, split and the listed company's share are not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the headline amount of US$15.5 billion is given, with no timeline, capacity, products or share attributable to Hyundai Motor India, so it cannot be sized against the ₹73,920 crore of trailing sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F050",
+      "quote": "Hyundai Motor Group to Accelerate India Growth with USD 15.5 Billion Automotive Ecosystem Investment"
+     },
+     {
+      "doc": "F061",
+      "quote": "Hyundai Motor Group Breaks Ground on New R&D Center in India to Advance Global Development Capabilities"
+     }
+    ],
+    "watch": "It is a group-level headline with no detail on how much is spent by, or benefits, the listed company."
+   },
+   {
+    "name": "AI across sales, manufacturing, service and in-car features",
+    "kind": "technology",
+    "what": "The June 2026 quarter presentation devoted a section to AI: an AI sales agent, the 'HyGenie' chatbot and a dealer AI platform, AI quality inspection and predictive maintenance in plants, AI service estimates, and in-vehicle conversational AI. It is presented as an operating and product-feature tool, not a separate source of revenue.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First presented in the Q1 FY27 investor presentation, 30 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, cost saving or investment figure is attached to the AI programme in the documents.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Leveraging AI from a productivity tool to an"
+     },
+     {
+      "doc": "P2",
+      "quote": "● Hyundai AI Sales Agent"
+     }
+    ],
+    "watch": "No measurable benefit to sales or costs is disclosed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-20",
+    "kind": "partnership",
+    "with": "TVS Motor Company Limited (agreement entered into by the parent, Hyundai Motor Company)",
+    "what": "The parent formalised a partnership to commercialise electric three-wheelers in India.",
+    "opens": "Last-mile electric three-wheelers, a category the car maker is not in; the listed company's own role is not stated in the visible text.",
+    "value_cr": null,
+    "doc": "F023",
+    "quote": "formalizing the partnership to drive the commercialization of electric"
+   },
+   {
+    "date": "2025-11-20",
+    "kind": "acquisition",
+    "with": "FPEL TN Wind Farm Private Limited",
+    "what": "The company invested a second tranche of about ₹21.47 crore, taking its stake to 26.49% and its total investment to about ₹38.05 crore.",
+    "opens": "A minority stake in a wind farm company; the documents do not state the purpose.",
+    "value_cr": 38.05,
+    "doc": "F001",
+    "quote": "Post infusion of the second tranche, the Company holds 26.49% stake in FPEL TN Wind Farm Private"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Rising input and commodity costs have led to repeated price increases: about 0.6% from January 2026, up to ₹12,800 from June 2026, up to 1% from September 2026, up to ₹8,000 from December 2026 and up to ₹30,000 from January 2027. The company says it is passing on only part of the cost, and its EBITDA margin fell to 9.5% in Q2 FY27 from 13.9% a year earlier.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "F062",
+    "quote": "The decision has been necessitated primarily owing to the continued increase in input costs and higher"
+   },
+   {
+    "condition": "The GST 2.0 tax change lifted domestic car demand: the company reported its highest-ever quarterly domestic sales in Q4 FY26, and domestic volume grew 18.8% year on year in Q2 FY27.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "F027",
+    "quote": "Achieved highest-ever quarterly domestic sales in Q4 FY26 led by GST 2.0"
+   },
+   {
+    "condition": "Buyers are shifting to CNG cars, and rural buyers are a growing share: CNG reached a record 18% of sales and rural penetration a record 25% in Q4 FY26.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F027",
+    "quote": "Record 25% quarterly Rural Penetration in Q4 FY26, reflecting deeper market"
+   },
+   {
+    "condition": "Geopolitical and macroeconomic uncertainty is cited as a reason for cost pressure; export volumes fell 19.6% year on year in Q1 FY27 before growing 3.7% in Q2 FY27.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F042",
+    "quote": "operational expenses and continuing geopolitical and macroeconomic uncertainties, among other"
+   },
+   {
+    "condition": "A fire at supplier Mobis India on 31 May 2026 temporarily disrupted production, mainly at Chennai Plant 1; the company expected normal operations by 22 June 2026 and to recover most lost output in the next quarter.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F031",
+    "quote": "This incident will result in temporary disruption to Company's production."
+   }
+  ],
+  "summary": "The four call-transcript filings here are only cover letters linking to the company's website, so this reading rests on the two presentations and the year's exchange filings and has no management commentary. What is new is mostly more of the existing car business: the Pune plant that started in FY26 and was inaugurated in October 2026, the BAYON mid-size SUV launched on 26 October 2026 from ₹9,99,900, and the Prime Taxi range that takes the company into commercial mobility. The parent group has also formalised an electric three-wheeler partnership with TVS, announced a US$15.5 billion India investment and broken ground on an R&D centre, but the documents do not say how much of this belongs to the listed company. None of these has a stated revenue, capacity, booking or target, so their share of the ₹73,920 crore of trailing sales cannot be sized. Volumes are clearly up: Q2 FY27 sales were 219,072 units (up 14.7%), revenue was ₹20,696 crore (up 18.5%), and October 2026 was a record month at 82,299 units. Earnings have gone the other way: Q2 FY27 EBITDA fell 18.7%, profit after tax fell 23.9% and the EBITDA margin dropped to 9.5% from 13.9%, while the company made five price increases in a year citing input costs. Still unproven are whether the new plant and model can restore margins and whether price increases can keep up with costs.",
+  "nothing_new_because": null
+ }
+}

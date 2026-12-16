@@ -1,0 +1,607 @@
+{
+ "symbol": "TORNTPHARM",
+ "stamp": "d7c934667428319d804a2abdb4795cac",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:32:04",
+ "usage": {
+  "input": 26356,
+  "output": 5678,
+  "seconds": 51
+ },
+ "cost_usd": 0.437968,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 17400.0,
+   "sales_prev_ttm_cr": 12248.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4979.0,
+   "sales_growth_latest_quarter": 0.5078740157480315,
+   "opm_pct": 33.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 48
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106833657",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106723468",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643737",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106541351",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106442575",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-05-22",
+    "title": "Investor presentation",
+    "doc_id": "106636310",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-02-13",
+    "title": "Investor presentation",
+    "doc_id": "106534170",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — General Updates Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106456750",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106462103",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106465068",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'Redemption of Non-Convertible Debentures'.",
+    "doc_id": "106467090",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Updates — 'Redemption of Commercial Papers '.",
+    "doc_id": "106469527",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Updates — 'Redemption of Commercial papers'.",
+    "doc_id": "106475317",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 05, 2026.",
+    "doc_id": "106487280",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106487281",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106503429",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106506485",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106506641",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106508477",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Appointment — Appointment of Ms Geena Malho as Other of the company w.e.f. February 01, 2026.",
+    "doc_id": "106513761",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Appointment — Appointment of Ms Geena Malhotra as Other of the company w.e.f. February 01, 2026. Approved appointment of Geena Malhotra as Chief Technology Officer of the Company categorized as Senior Management Personnel with effect from 01-Feb-26",
+    "doc_id": "106513773",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — General Updates - Intimation of acquisition of equity shares of J.B. Chemicals & Pharmaceuticals Limited",
+    "doc_id": "106518495",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Torrent Pharmaceuticals Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106534161",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"A Press Release on Financial Results which is being submitted to the media is also enclosedherewith\".",
+    "doc_id": "106534188",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — 'Dividend Payment Date'.",
+    "doc_id": "106534207",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Press Release — a press release dated March 21, 2026, titled \" Torrent Pharma launches oral and injectable formulations of Semaglutide\".",
+    "doc_id": "106563044",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106566136",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106568585",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106574925",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106587001",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Torrent Pharmaceuticals Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106636278",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Press Release — a press release dated May 22, 2026, titled \"A Press Release on Financial Results which is being submitted to the media is also enclosedherewith\".",
+    "doc_id": "106636317",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 22, 2026.",
+    "doc_id": "106636319",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Updates — 'BRSR 2025-26'.",
+    "doc_id": "106651565",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — General Updates - Disclosure under Regulation 30 of the SEBI (Listing Obligations and DisclosureRequirements) Regulations, 2015 ( Listing Regulations )",
+    "doc_id": "106654030",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106687956",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106689437",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106690066",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Press Release — a press release dated July 09, 2026, titled \"Semalix Injection Disposable Pens Update\".",
+    "doc_id": "106692357",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106702202",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106702205",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — General Updates - Allotment of 4,19,22,416 fully paid-up Equity shares of the Company to the eligible shareholders of J. B. Chemicals & Pharmaceuticals Limited as on the Record Date i.e. 17th July, 2026, in terms Scheme of Amalgamation of J. B. Chemicals & Pharmaceuticals Limited with Torrent Pharmaceuticals Limited and their respective shareholders",
+    "doc_id": "106703247",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106712459",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Appointment — Appointment of Shanti Ekambaram as Independent Director of the company w.e.f. July 30, 2026.",
+    "doc_id": "106712948",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Unaudited Financial Results for quarter ended 30-Jun-26",
+    "doc_id": "106717353",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"A Press Release on Financial Results which is being submitted to the media is also enclosedherewith as an Annexure B.\".",
+    "doc_id": "106717359",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106717389",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106721134",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106736561",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Acquisition — Acquisition - Disclosure pursuant to Regulation 30 read with Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations )",
+    "doc_id": "106796786",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Change in Management — change in Management - Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015 Change in Senior Management Personnel (SMP)",
+    "doc_id": "106820420",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106820544",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Torrent Pharmaceuticals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106826553",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Press Release — a press release dated October 23, 2026, titled \"A Press Release on Financial Results which is being submitted to the media is also enclosedherewith as an Annexure B.\".",
+    "doc_id": "106826561",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106845362",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106847912",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Torrent Pharmaceuticals sells medicines in India and abroad. In FY 2025-26 its revenue was ₹13,980 crore: India ₹7,645 crore (about 55%), the United States ₹1,363 crore (about 10%), Brazil ₹1,362 crore (about 10%), Germany ₹1,249 crore (about 9%) and other markets ₹2,361 crore (about 17%). Sales of the last four quarters to September 2026 were ₹17,400 crore against ₹12,248 crore in the four quarters before. The documents do not break sales down by therapy or product.",
+  "new": [
+   {
+    "name": "Acquisition and merger of J.B. Chemicals & Pharmaceuticals",
+    "kind": "acquisition",
+    "what": "Torrent bought 46.39% of JB Chemicals from Tau Investment Holdings on 21 January 2026 and took control, then bought further shares from JB employees to reach 48.75%. The NCLT sanctioned the merger and JB Chemicals was amalgamated into Torrent on 8 July 2026, with 4,19,22,416 new Torrent shares issued to JB's other shareholders. It is the only event in the documents that coincides with the jump in reported growth, from 18% in the December 2025 quarter to 42% in the March 2026 quarter and 50.8% in the September 2026 quarter. The documents do not describe JB's products or state its revenue.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Share purchase agreement dated 29 June 2025; control acquired 21 January 2026; merger effective 8 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue, profit or total purchase price for JB Chemicals. The only price stated is the open offer price of ₹1,639.18 per share, under which just 1,317 shares were acquired. The newness label is a judgement, because the documents do not say what JB sells.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "This band is my inference, not a company figure. Total revenue growth was 18% in Q3 FY26 (before control) and 42% in Q4 FY26 (₹4,197 crore against ₹2,959 crore), then 50.8% in the September 2026 quarter (₹4,979 crore); if the roughly 30 points of extra growth are JB, that is about a fifth of current sales.",
+    "earnings_effect": "Not stated. The latest quarter's operating margin was 33%, but the documents do not say how JB's margin compares; the merger also added 4,19,22,416 shares to the share count.",
+    "evidence": [
+     {
+      "doc": "F009",
+      "quote": "Accordingly, the Company has acquired control of JB Chemicals and has been classified as a ‘promoter’ w.e.f. 21st January, 2026."
+     },
+     {
+      "doc": "F031",
+      "quote": "Accordingly, the Scheme has become effective today i.e., 8th July, 2026 (“Effective Date”) and consequently JB Chemicals stands amalgamated into and with Torrent Pharma and dissolved without being wound up."
+     },
+     {
+      "doc": "F035",
+      "quote": "Allotment of 4,19,22,416 fully paid-up Equity shares of the Company to the eligible shareholders of J. B. Chemicals & Pharmaceuticals Limited as on the Record Date i.e. 17th July, 2026"
+     }
+    ],
+    "watch": "The documents never state how much of the growth step-up is JB rather than the existing business, so the size and profitability of the acquired business are unproven here."
+   },
+   {
+    "name": "Semaglutide (oral and injectable) launch, including Semalix disposable pens",
+    "kind": "product",
+    "what": "Torrent issued a press release on 21 March 2026 announcing the launch of oral and injectable formulations of semaglutide. A further press release on 9 July 2026 gave an update on Semalix Injection Disposable Pens. Only the titles are in the documents, so the markets, prices and sales are not stated.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Press release dated 21 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figures are given; the body of both press releases is not in the documents.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, target, capacity or market size for semaglutide, so it cannot be sized against the ₹17,400 crore of trailing sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F019",
+      "quote": "Torrent Pharma launches oral and injectable formulations of Semaglutide"
+     },
+     {
+      "doc": "F032",
+      "quote": "Semalix Injection Disposable Pens – Update"
+     }
+    ],
+    "watch": "The July 2026 pen 'update' is not explained, so it could be good or bad news, and no sales figure shows whether the product is selling."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-21",
+    "kind": "acquisition",
+    "with": "J.B. Chemicals & Pharmaceuticals Limited (seller: Tau Investment Holdings Pte. Ltd.)",
+    "what": "Torrent completed the purchase of 7,44,81,519 shares, 46.39% of JB Chemicals, and acquired control.",
+    "opens": "Control of another listed drug company; the documents do not describe its products or markets.",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "on 21st January 2026, the Company has completed the acquisition of 7,44,81,519 equity shares of JB Chemicals, representing 46.39% of the equity share capital of JB Chemicals on a fully diluted basis, from Tau Investment Holdings Pte. Ltd."
+   },
+   {
+    "date": "2026-01-23",
+    "kind": "acquisition",
+    "with": "Certain employees of J.B. Chemicals & Pharmaceuticals Limited",
+    "what": "Torrent bought a further 37,82,566 shares (2.36%) from JB employees, taking its holding to 48.75%; a final 92,490 shares followed on 3 February 2026.",
+    "opens": "A larger stake in JB Chemicals ahead of the merger.",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "Following the aforesaid acquisition, the Company holds an aggregate of 7,82,65,402 equity shares of JB Chemicals, representing 48.75% of the equity share capital of JB Chemicals on a fully diluted basis."
+   },
+   {
+    "date": "2026-07-08",
+    "kind": "acquisition",
+    "with": "J.B. Chemicals & Pharmaceuticals Limited",
+    "what": "The NCLT-sanctioned scheme became effective and JB Chemicals was merged into Torrent, with 4,19,22,416 Torrent shares later issued to JB shareholders.",
+    "opens": "Full ownership of the JB Chemicals business inside Torrent.",
+    "value_cr": null,
+    "doc": "F031",
+    "quote": "Accordingly, the Scheme has become effective today i.e., 8th July, 2026 (“Effective Date”) and consequently JB Chemicals stands amalgamated into and with Torrent Pharma and dissolved without being wound up."
+   },
+   {
+    "date": "2026-09-28",
+    "kind": "partnership",
+    "with": "Torrent Urja 27 Private Limited",
+    "what": "Torrent raised its planned investment for a 26% stake in a captive solar-plus-wind power project in Gujarat from about ₹7.92 crore to about ₹11.88 crore because the project capacity increased.",
+    "opens": "A larger share of renewable power for its own operations; it is not a sales line.",
+    "value_cr": 11.88,
+    "doc": "F043",
+    "quote": "the Amendment Agreement to SSSA dated 28th September, 2026 has been executed to enhance the investment of the Company in Torrent Urja from INR 7,91,93,400 to INR 11,87,90,100 as a result of increase in the project capacity."
+   }
+  ],
+  "industry": [],
+  "summary": "Two things are new at Torrent Pharma in these documents: the acquisition and merger of JB Chemicals, and the launch of semaglutide in oral and injectable forms. JB is by far the larger: control came on 21 January 2026 and the merger took effect on 8 July 2026, and reported growth rose from 18% in the December 2025 quarter to 42% and then 50.8% in the following quarters. The company does not state JB's revenue anywhere in these documents, so my reading that it is roughly a fifth of sales is an inference from that step-up. Semaglutide was launched in March 2026, but no sales, target or market size is given, so its potential cannot be sized. The effect on earnings is not stated for either; the merger added 4,19,22,416 shares, and the board has also sought enabling approval to raise up to ₹5,000 crore through a share or convertible issue. The five earnings-call filings are cover letters linking to transcripts on the company's website, so no management commentary, guidance or industry view was available. Also unexplained are the 68% growth in 'Others' markets in the March 2026 quarter and the content of the July 2026 Semalix pen update.",
+  "nothing_new_because": null
+ }
+}

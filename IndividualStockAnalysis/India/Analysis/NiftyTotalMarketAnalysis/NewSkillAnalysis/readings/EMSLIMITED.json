@@ -1,0 +1,881 @@
+{
+ "symbol": "EMSLIMITED",
+ "stamp": "01f1a81369b94a4dc7e39546de69c80b",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:47:08",
+ "usage": {
+  "input": 86312,
+  "output": 12339,
+  "seconds": 108
+ },
+ "cost_usd": 1.184056,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 671.0,
+   "sales_prev_ttm_cr": 927.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 194.0,
+   "sales_growth_latest_quarter": 0.12138728323699421,
+   "opm_pct": 19.0,
+   "industry": "Waste Management",
+   "broad_industry": "Other Utilities",
+   "market_value_rank": 1186
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106863502",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106749528",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106653406",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537703",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451044",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Board meeting held on November 14, 2025.",
+    "doc_id": "106444903",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Ems Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106444938",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — a press release dated November 14, 2025, titled \"Company Foresees Continued Growth on Infrastructure Development especially water supply and sewerage, to enhance urban living and connectivity to provides ample growth opportunities in coming quarters\".",
+    "doc_id": "106444983",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Financial Results for the 2nd Quarter and Half Year ended September 30th, 2025'.",
+    "doc_id": "106445014",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Appointment — Appointment of Mr Harish Kumar Kansal as Chief Executive Officer of the company w.e.f. November 14, 2025.",
+    "doc_id": "106445236",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'Disclosure regarding Creation of Pledge against Shares held by Promoters and Promoter Group under Regulation 31(1) of the SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011'.",
+    "doc_id": "106483868",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Agreements — Agreements",
+    "doc_id": "106484052",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Resignation — Resignation of Mr Nand Kishore Sharma as Company Secretary & Compliance Officer of the company with effect from the close of Business Hours Today i.e. January 17, 2026.",
+    "doc_id": "106499995",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held on February 13, 2026.",
+    "doc_id": "106534334",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Ems Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106534349",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — 'Financial Results for the Quarter and Nine Months ended December 31, 2025'.",
+    "doc_id": "106534369",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed for Nominal Payment of Stamp Duty along with Penalty on payment of Stamp Duty on Allotment of Shares",
+    "doc_id": "106541189",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 27, 2026.",
+    "doc_id": "106546800",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Updates — 'Intimation regarding creation of pledge Against Shares held by Promoters and Promoter Group under Regulation 31(1) of the SEBI (SAST) Regulations, 2011'.",
+    "doc_id": "106554024",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Updates — 'In compliance with Regulation 31(1) of SEBI (SAST) Regulations, 2011 and Relevant SEBI circular, Mr. Ramveer Singh, Promoter of the company has disclosed the details regarding creation of pledge against shares and reasons thereof'.",
+    "doc_id": "106554995",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Updates — 'Intimation regarding release of Pledged Shares by Mr. Ramveer Singh, Promoter of the company in compliance with regulation 31(1) and 31(2) of SEBI (SAST) Regulations, 2011'.",
+    "doc_id": "106555156",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Updates — 'In compliance with Regulation 31(1) and 31(2) of SEBI (SAST) Regulations, 2011 and relevant SEBI Circular, Mr. Ramveer Singh, promoter of the company has disclosed the details regarding Release of Pledged Shares'.",
+    "doc_id": "106559586",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Updates — 'In compliance with Regulation 31(1) and 31(2) of SEBI (SAST) regulations, 2011 and relevant SEBI circular, Mr. Ramveer Singh, promoter of the company has disclosed the details regarding release of pledged Shares'.",
+    "doc_id": "106568346",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Updates — 'In compliance with Regulation 31(1) and 31(2) of SEBI (SAST) Regulations, 2011 and relevant SEBI circular, Mr. Ramveer Singh, Promoter of the company has disclosed the details regarding release of Pledged Shares'.",
+    "doc_id": "106574625",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 15, 2026.",
+    "doc_id": "106589958",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Updates — 'Changes in KMP Authorized for the purpose of determining Materiality of Events/ Information under Regulation 30(5) of SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106589986",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — Receipt of Lowest Bidder (L-1) Status Awarded by UP Jal Nigam (Urban), Varanasi",
+    "doc_id": "106593068",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts by UP Jal Nigam, Varanasi",
+    "doc_id": "106608380",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts from UP Jal Nigam (urban) Varanasi for Rs. 6484.93 Lakhs",
+    "doc_id": "106610970",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Ems Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106647543",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "General Updates — Receipt of Lowest Bidder (L-1) Status Awarded by UP Jal Nigam Urban Varanasi.",
+    "doc_id": "106656948",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Updates — 'Clarification on Latter Dated June 17, 2026 regarding Spurt in Volume '.",
+    "doc_id": "106665955",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — Receipt of Lowest Bidder L-1 Status awarded by Delhi Jal Board",
+    "doc_id": "106689146",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "General Updates — Receipt of L1 Status from UP Jal Nigam (Urban), Varanasi",
+    "doc_id": "106696046",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts, Receipt of Letter of Acceptance from UP Jal Nigam (Urban), Varanasi",
+    "doc_id": "106698509",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 25, 2026.",
+    "doc_id": "106711107",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts from Delhi Jal Board",
+    "doc_id": "106718568",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Acquisition of 140 Shares (representing 14% Stake) in its subsidiary, Mirzapur Ghazipur STPS Private Limited",
+    "doc_id": "106719883",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Ems Limited has submitted to the Exchange, Standalone and Consolidated (Unaudited) financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106739299",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Press Release of EMS Limited on Standalone and Consolidated Unaudited Financial Results for the Quarter ended June 30, 2026\".",
+    "doc_id": "106739349",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — Receipt of Lowest Bidder L1 Status from Municipal Corporation Jodhpur for Sewerage Work",
+    "doc_id": "106746691",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — Receipt of Highest Bidder (H-1) Status received from National Highways Authority of India for 2 Work orders",
+    "doc_id": "106748846",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — Receipt of Lowest Bidder (L-1) Status received from Public Health Engineering Department, Government of Rajasthan for construction work of 190 Crores",
+    "doc_id": "106750092",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts, Receipt of Letter of Acceptance (LOA) from UP Jal Nigam (Urban), Varanasi",
+    "doc_id": "106750758",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — Receipt of Lowest Bidder (L-1) Status received from Public Health engineering department, Government of Rajasthan for work of approximately 222 Crores",
+    "doc_id": "106750781",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — Release of Pledged Shares of Mr. Ramveer Singh, Promoter of the company in compliance with Regulation 31(1) & 31(2) of SEBI (SAST) Regulations, 2011",
+    "doc_id": "106753007",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 25, 2026.",
+    "doc_id": "106755821",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Change in Management — Reappointment of Cost Auditors of the company for the FY 2026-27",
+    "doc_id": "106755842",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'Fixation of Date, Time and Venue of 16th Annual General Meeting of the company .",
+    "doc_id": "106755936",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts from National Highways Authority of India",
+    "doc_id": "106761240",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Receipt of Highest Bidder (H1) Status received from National Highways Authority of India",
+    "doc_id": "106762228",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Updates — 'Providing a weblink of Annual Report FY 2025-26 to members '.",
+    "doc_id": "106764467",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Receipt of Lowest Bidder (l-1) status awarded by Government of Rajasthan for sewerage work",
+    "doc_id": "106764978",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Press Release — a press release dated September 03, 2026, titled \"EMS Limited emerges Lowest Bidder (L-1) for Rs. 218.65 Crores, Rajasthan Sewerage Project\".",
+    "doc_id": "106767415",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts from National Highways Authority of India",
+    "doc_id": "106776160",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts from Municipal Corporation Jodhpur",
+    "doc_id": "106811003",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Ems Limited has submitted to the Exchange, the financial results for the Quarter and Half Year ended September 30, 2026.",
+    "doc_id": "106856869",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — 'Results- Standalone and Consolidated Unaudited Financial Results for the Quarter and Half Year ended September 30, 2026'.",
+    "doc_id": "106856887",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"Financial Results for the Quarter and Half Year ended September 30, 2026\".",
+    "doc_id": "106856911",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106867242",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106872008",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — 'Release and pledging of Shares by Mr. Ramveer Singh, Promoter of the company in compliance with Regulation 31(1) & 31(2) of SEBI (SAST) Regulations, 2011'.",
+    "doc_id": "106881598",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Cessation — Cessation of Mr Avinash Kumar Verma as Regional Head of the company w.e.f. December 07, 2026.",
+    "doc_id": "106881611",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Change in Management — change in Management relating to cessation of Mr. Avinash Kumar Verma as Regional Head of the company",
+    "doc_id": "106881614",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Resignation — Resignation of Mr. Avinash Kumar Verma as Regional Head of the company w.e.f. December 07, 2026.",
+    "doc_id": "106881621",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106881627",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "EMS Limited is an engineering and construction contractor that builds sewerage networks, sewage treatment plants and water supply systems for government and municipal bodies, and then operates and maintains them. Management says about 75% of the business is water and wastewater, funded by central schemes such as AMRUT and Namami Gange. Of the Rs. 3,152 crore unexecuted order book at 30 September 2026, water and wastewater is 85%, building construction 10%, electricity 2% and others, including toll plazas, 1.49%. A subsidiary, EMS Industries, runs a flex sheet and paper factory that adds revenue at a profit of only a few percent.",
+  "new": [
+   {
+    "name": "NHAI toll plaza fee collection contracts",
+    "kind": "business_line",
+    "what": "From August 2026 EMS began winning contracts from the National Highways Authority of India to run fee plazas as a user fee agency, in Haryana, Gujarat, Assam and Maharashtra. This is a service business outside its water and sewerage construction work. The CEO listed toll plaza orders as a separate line in the order book on the November 2026 call.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "August 2026, when the first highest-bidder status from NHAI was disclosed",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 46.98,
+     "order_value_cr": 88.22,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Order value is the sum of the four letters of award disclosed (Rs. 1,991.27 lakh, Rs. 2,838.88 lakh, Rs. 1,395.99 lakh and Rs. 2,595.55 lakh, all excluding TCS). The Rs. 46.98 crore order book is as at 30 September 2026 and predates the two November awards. The excerpts do not state contract length or how the company earns on these contracts.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Four awards total about Rs. 88 crore, against trailing sales of Rs. 671 crore and management's revenue ambition of about Rs. 1,200 crore. If the awards run for roughly a year each and are renewed or replaced, that is about 7% to 13% of sales; the contract period is not stated, so this is uncertain.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "toll plaza, we have got some order that is Rs. 46.98 crores"
+     },
+     {
+      "doc": "F045",
+      "quote": "The Estimated order value (excluding TCS) is approximately Rs. 1,991.27 lakhs (Rupees One Thousand Nine Hundred and Ninety-one Lakhs Only)."
+     },
+     {
+      "doc": "F056",
+      "quote": "The estimated order value of the Work awarded (excluding TCS) is approximately Rs. 2,595.55 Lakhs (Rupees Two Thousand Five Hundred and Ninety- Five Lakhs Only)."
+     }
+    ],
+    "watch": "Management has not explained the margins, contract length or working capital of toll collection, and the awards were won as highest bidder, so profitability is unproven."
+   },
+   {
+    "name": "EMS Concrete (ready mix concrete partnership)",
+    "kind": "partnership",
+    "what": "On 31 December 2025 the company signed a partnership with Mr. Gajendra Parihar to manufacture and sell ready mix concrete and allied construction materials under the name EMS Concrete, with EMS holding 75%. This is a materials manufacturing business the company was not in. No call since has discussed it.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "31 December 2025, when the partnership agreement was signed",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity, investment or target for EMS Concrete, so there is nothing to size it by.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F007",
+      "quote": "The Company will be a lead partner in both the Partnerships with 74% in “EMS NIPL JV” and 75% in “EMS Concrete”."
+     }
+    ],
+    "watch": "Nothing in the documents shows a plant built or concrete sold, and management has not mentioned it on any call."
+   },
+   {
+    "name": "Rajasthan becomes a major part of the order book",
+    "kind": "geography",
+    "what": "Between August and October 2026 EMS became lowest bidder or received awards for four Rajasthan projects: two water treatment plant jobs for the Public Health Engineering Department (Kota and Udaipur), a sewerage job for the Directorate of Local Bodies, and a sewerage job in Jodhpur. Rajasthan is now 27% of the order book, while revenue is still almost entirely from Uttarakhand (67%) and Uttar Pradesh (25%). The company already worked in Rajasthan, so this is a shift in where the work is, not a new business.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "August to October 2026 for the large awards; the company already had work in Rajasthan",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 851,
+     "order_value_cr": 761.57,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Order book figure is 27% of Rs. 3,152 crore, calculated from the shares management gave. Order value is the sum of the four disclosed Rajasthan values (Rs. 19,086.27 lakh, Rs. 22,245.82 lakh, Rs. 21,864.75 lakh and Rs. 12,980.13 lakh), all including GST. Three of the four were lowest-bidder status only at the time of filing; the order book is stated excluding GST.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About Rs. 851 crore of order book (27% of Rs. 3,152 crore) executed at management's rule of 40% a year gives roughly Rs. 340 crore a year, against trailing sales of Rs. 671 crore and a revenue ambition of about Rs. 1,200 crore. The band is set below that because much of this is newly won and not yet started.",
+    "earnings_effect": "Not stated for Rajasthan specifically. Management says new projects first add engineering and survey costs before any billing, and that rising competition keeps margins below past levels.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Order book distribution from Uttar Pradesh, we are 35%. And Uttarakhand 12%, Bihar 3%, Rajasthan 27%, Mumbai 3%, Kolkata 12%."
+     },
+     {
+      "doc": "T1",
+      "quote": "And for revenue from Uttar Pradesh 25%, Uttarakhand 67%, and Mumbai, Maharashtra 6%, and rest in point percents."
+     },
+     {
+      "doc": "T1",
+      "quote": "And in this quarter, we have got tremendous increase in our order book that is around Rs. 900 crores from different Jal boards like Delhi Jal board, PHED Rajasthan and UP Jal Nigam (Urban), Uttar Pradesh."
+     }
+    ],
+    "watch": "About Rs. 900 crore of the order book has not started and takes five to six months to begin, and several Rajasthan wins were still at lowest-bidder stage when disclosed."
+   },
+   {
+    "name": "Kolkata Namami Gange sewerage project (West Bengal)",
+    "kind": "order",
+    "what": "EMS holds its largest single order, a sewerage and treatment plant project in Kolkata under Namami Gange, described as about Rs. 700 crore in November 2025 and Rs. 780 crore in May 2026. Work was held up by West Bengal election restrictions, and only about Rs. 20 crore was done in the March 2026 quarter against Rs. 70-80 crore planned. Kolkata is 12% of the order book and still a negligible share of revenue.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Won shortly before November 2025; design work started mid-October 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 780,
+     "capex_cr": null,
+     "target": "Minimum Rs. 70-80 crores revenue in the quarter; management said that rate would be achieved only from Quarter 3 of FY27",
+     "market": null
+    },
+    "numbers_note": "The value was given as about Rs. 700 crore in T5 and Rs. 780 crore in T3, of which management said 500-something crore is construction and the rest operation and maintenance.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Rs. 70-80 crore a quarter is Rs. 280-320 crore a year, against trailing sales of Rs. 671 crore and a revenue ambition of about Rs. 1,200 crore. This applies while construction runs over about six quarters; three years out only the operation and maintenance portion would remain.",
+    "earnings_effect": "Not stated for this project. Management says costs were incurred on mobilisation and design before any billing, which depressed margins in FY26.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So, from there only we were expecting minimum Rs. 70-80 crores revenue in the quarter with the reason that that has a Rs. 780 crores project."
+     },
+     {
+      "doc": "T2",
+      "quote": "But Q3 and Q4 numbers with regard to the Kolkata project would be much better than what you are anticipating."
+     },
+     {
+      "doc": "T5",
+      "quote": "Recently, we have got one biggest order of around INR 700 crores in Kolkata."
+     }
+    ],
+    "watch": "The project has already missed its planned run rate once because permissions to dig roads were withheld, and it is mostly sewer laying, the type of work most exposed to stoppages."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Sewerage network and sewage treatment plant project in Kolkata under Namami Gange, later described as Rs. 780 crore",
+    "customer": "Kolkata Municipal Corporation",
+    "value_cr": 700,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "Recently, we have got one biggest order of around INR 700 crores in Kolkata."
+   },
+   {
+    "date": "2026-08-20",
+    "what": "Lowest bidder for a water treatment plant and ancillary works in Udaipur district, Rajasthan (value includes GST)",
+    "customer": "Public Health Engineering Department, Government of Rajasthan",
+    "value_cr": 222.46,
+    "new_segment": false,
+    "doc": "F040",
+    "quote": "The estimated order value (including GST) is approximately Rs. 22,245.82 Lakhs"
+   },
+   {
+    "date": "2026-09-01",
+    "what": "Lowest bidder for sewerage work in Rajasthan (value includes GST)",
+    "customer": "Directorate of Local Bodies, Government of Rajasthan",
+    "value_cr": 218.65,
+    "new_segment": false,
+    "doc": "F048",
+    "quote": "The Estimated order value (including GST) is approximately Rs. 21,864.75 Lakhs"
+   },
+   {
+    "date": "2026-08-19",
+    "what": "Lowest bidder for a water treatment plant and ancillary works in Kota, Rajasthan (value includes GST)",
+    "customer": "Public Health Engineering Department, Government of Rajasthan",
+    "value_cr": 190.86,
+    "new_segment": false,
+    "doc": "F038",
+    "quote": "estimated order value (including GST) is approximately Rs. 19,086.27 Lakhs"
+   },
+   {
+    "date": "2026-07-31",
+    "what": "Letter of intent for sewerage work in Delhi (value includes GST)",
+    "customer": "Delhi Jal Board",
+    "value_cr": 158.29,
+    "new_segment": false,
+    "doc": "F032",
+    "quote": "The Estimated order value (inclusive GST) is approximately Rs. 15,828.57 (Rupees Fifteen Thousand Eight Hundred and Twenty-Eight Lakhs only)."
+   },
+   {
+    "date": "2026-05-04",
+    "what": "Letter of award for sewer network and house connections in five wards of Varanasi",
+    "customer": "UP Jal Nigam (Urban), Varanasi",
+    "value_cr": 143.8,
+    "new_segment": false,
+    "doc": "F023",
+    "quote": "Estimated order value (excluding GST) is approximately Rs. 14379.53 lakhs (Rupees Fourteen Thousand Three Hundred and Seventy-Nine Lakhs Only)."
+   },
+   {
+    "date": "2026-10-08",
+    "what": "Letter of award for sewerage work in Jodhpur under AMRUT 2.0 (value includes GST, excludes operation and maintenance)",
+    "customer": "Municipal Corporation Jodhpur",
+    "value_cr": 129.8,
+    "new_segment": false,
+    "doc": "F051",
+    "quote": "The estimated order value (including GST but excluding O&M) is Rs. 12,980.13 lakhs (Rupees Twelve Thousand Nine Hundred and Eighty Lakhs Only)."
+   },
+   {
+    "date": "2026-08-20",
+    "what": "Letter of acceptance for sewerage work in Varanasi",
+    "customer": "UP Jal Nigam (Urban), Varanasi",
+    "value_cr": 105.82,
+    "new_segment": false,
+    "doc": "F039",
+    "quote": "The Estimated order value (excluding GST) is approximately Rs. 10,581.65 lakhs"
+   },
+   {
+    "date": "2026-07-15",
+    "what": "Letter of acceptance for sewer network and house connections in four wards of Varanasi",
+    "customer": "UP Jal Nigam (Urban), Varanasi",
+    "value_cr": 102.85,
+    "new_segment": false,
+    "doc": "F030",
+    "quote": "The Estimated order value (excluding GST) is approximately Rs. 10,284.76 lakhs"
+   },
+   {
+    "date": "2026-09-09",
+    "what": "Letter of award to operate Varshamedi Fee Plaza on NH-341 in Gujarat, the largest of the toll plaza awards",
+    "customer": "National Highways Authority of India",
+    "value_cr": 28.39,
+    "new_segment": true,
+    "doc": "F050",
+    "quote": "The estimated order value of the Work awarded (excluding TCS) is approximately Rs. 2,838.88 lakhs (Rupees Two Thousand Eight Hundred and Thirty-Eight Lakhs Only)."
+   }
+  ],
+  "order_book": {
+   "value_cr": 3152,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "Total order book, you are asking as on date, as on 30th September 2026, it is Rs. 3,152 crores."
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-31",
+    "kind": "partnership",
+    "with": "Mr. Gajendra Parihar",
+    "what": "Partnership named EMS Concrete to manufacture, supply and deal in ready mix concrete and allied construction materials, with EMS as lead partner at 75%",
+    "opens": "A construction materials manufacturing business the company was not in",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "The Company will be a lead partner in both the Partnerships with 74% in “EMS NIPL JV” and 75% in “EMS Concrete”."
+   },
+   {
+    "date": "2025-12-31",
+    "kind": "joint_venture",
+    "with": "Neercare India Private Limited",
+    "what": "Partnership named EMS NIPL JV to design and build sewage treatment plants, sewage pumping stations and sewerage networks, with EMS as lead partner at 74%",
+    "opens": "A joint vehicle for the same sewerage work the company already does; nothing new in kind",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "The Company will be a lead partner in both the Partnerships with 74% in “EMS NIPL JV” and 75% in “EMS Concrete”."
+   },
+   {
+    "date": "2026-07-31",
+    "kind": "acquisition",
+    "with": "Mirzapur Ghazipur STPs Private Limited (existing subsidiary)",
+    "what": "Share purchase agreement to buy a further 140 shares, a 14% stake, in the subsidiary that holds a hybrid annuity sewage treatment project",
+    "opens": "Raises ownership of an existing project company to 74%; no new activity",
+    "value_cr": null,
+    "doc": "F033",
+    "quote": "Consequently, the Company will hold 74% of the total paid up share capital of Mirzapur Ghazipur STPs Private Limited, after completion of transfer of Shares."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A large pipeline of government spending on urban water supply and sewerage under Namami Gange and AMRUT",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The water supply and sewage sector is a tremendous sector in India and about Rs. 15 lakh crores as estimated by Namami Ganga and Amrit, they have to be executed in less in next 10 years to 15 years."
+   },
+   {
+    "condition": "A new government payment portal (SPARSH) that requires central and state shares to be paid pro rata delayed contractor payments; by November 2026 management said Uttar Pradesh had normalised, while Uttarakhand payments were still running two to three months late",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "So, that is called SPARSH and that is taking its gestation period and payments are still not normal because Central government has to put the share and the state government has to put the prorata share, whatever is the share of the state government."
+   },
+   {
+    "condition": "More competitors in water and sewerage contracting, which management says keeps margins below the 28-29% EBITDA it once earned",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But the competitiveness is increasing, awareness is increasing and so many companies in this sector has come up."
+   },
+   {
+    "condition": "Heavy monsoon rain and administrative stop-work orders halted road digging for sewer lines, mainly in Uttarakhand, and depressed revenue for several quarters",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "But in that season, previous year monsoon season, we have to stop almost for 2 months, 3 months continuously, except those works which were running inside the campus, like SPPs, WTPs."
+   },
+   {
+    "condition": "Bitumen supply problems held up road restoration, so completed work could not be billed",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "Some issue of bitumen supply was also seen after this West Asia disturbance in Uttarakhand also where we have done the restoration of work of roads up to the subgrade level and that is of course not a milestone."
+   }
+  ],
+  "summary": "Little at EMS is new in kind: it remains a government water and sewerage contractor recovering from a poor FY26, when rain, election restrictions and payment delays cut consolidated revenue to Rs. 732 crore. The one activity genuinely new to the company is toll plaza fee collection for NHAI, with four awards since August 2026 totalling about Rs. 88 crore; that could reach a mid-to-high single-digit share of sales, but margins and contract terms are not disclosed. A ready mix concrete partnership signed in December 2025 has no figures and no sign of activity. The bigger change is in the core business. The order book rose from Rs. 1,837 crore in March 2026 to Rs. 3,152 crore in September 2026, with Rajasthan now 27% of it and the Kolkata project 12%, while revenue still comes 67% from Uttarakhand and 25% from Uttar Pradesh. Management guides to 30-35% sequential revenue growth in each of the next two quarters, EBITDA around 25%, and about Rs. 1,200 crore of annual revenue from a Rs. 3,000 crore order book. Still unproven are execution and collection: about Rs. 900 crore of the order book has not started, investors on the calls challenged management over several quarters of missed guidance, receivables were about Rs. 450 crore at September 2026, and the promoter still has shares pledged.",
+  "nothing_new_because": null
+ }
+}

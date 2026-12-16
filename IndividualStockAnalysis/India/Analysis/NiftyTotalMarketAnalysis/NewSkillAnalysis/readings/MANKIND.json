@@ -1,0 +1,1026 @@
+{
+ "symbol": "MANKIND",
+ "stamp": "05153bb0cb7d33a97ae75e0655cc0af9",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:52:02",
+ "usage": {
+  "input": 129803,
+  "output": 17667,
+  "seconds": 152
+ },
+ "cost_usd": 1.745104,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 15379.0,
+   "sales_prev_ttm_cr": 13545.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4338.0,
+   "sales_growth_latest_quarter": 0.17338382472274816,
+   "opm_pct": 27.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 113
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106836400",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106723639",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641557",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526051",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106437647",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106830482",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106717223",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106446428",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106446889",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106456866",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106465025",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and DisclosureRequirements) Regulations, 2015 (Listing Regulations)",
+    "doc_id": "106465300",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Mankind Pharma Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106517706",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — a press release dated February 03, 2026, titled \"Financial Results Q3FY26\".",
+    "doc_id": "106517719",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Board meeting held on February 03, 2026.",
+    "doc_id": "106517739",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106526169",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106537090",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106545756",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Press Release — a press release dated March 18, 2026, titled \"Mankind Pharma acquires Rivotril brand for India, reinforcing focus on chronic CNS therapies\".",
+    "doc_id": "106560054",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 13, 2026.",
+    "doc_id": "106588207",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106588213",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Mankind Pharma Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106630114",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106630121",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Appointment — Appointment of Mr Satish Kumar Sharma as Executive Director of the company w.e.f. September 23, 2026.",
+    "doc_id": "106630129",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Appointment — Appointment of Ms M. K. Kulshrestha & Associates, Cost Accountants as Other of the company w.e.f. May 19, 2026.",
+    "doc_id": "106630137",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Cessation — Cessation of Mr Pramod Gokhale as Other of the company w.e.f. May 31, 2026.",
+    "doc_id": "106630146",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106630216",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"Press Release Q4FY26 & FY26\".",
+    "doc_id": "106630279",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106652668",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Appointment — Appointment of Mr Nilesh Kulkarni as SMP of the company w.e.f. Jun 08, 2026.",
+    "doc_id": "106657926",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Cessation — Cessation of Mr Prateek Dubey as SMP of the company w.e.f. Jun 08, 2026.",
+    "doc_id": "106657927",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106680845",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 11, 2026.",
+    "doc_id": "106694688",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Diversification/Disinvestment — Diversification/Disinvestment",
+    "doc_id": "106694692",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106694697",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — Final update on Stake Sale of Broadway Hospitality Services Private Limited",
+    "doc_id": "106712335",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Mankind Pharma Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106717153",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"Press Release on Financial Results for Q1FY27\".",
+    "doc_id": "106717238",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — Please find attached certificate under Regulation 54 of the SEBI (LODR) Regulations, 2015",
+    "doc_id": "106717256",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 10, 2026.",
+    "doc_id": "106734592",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Appointment — Appointment of Mr Anish Vanraj Bafna as Non- Executive Independent Director of the company w.e.f. August 10, 2026.",
+    "doc_id": "106734600",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106743110",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — Completion of Realignment of Security Cover in respect of Non-ConvertibleDebentures and Consequent Release of Pledged Shares of Bharat Serums andVaccines Limited",
+    "doc_id": "106747707",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Press Release — a press release dated August 20, 2026, titled \"Mankind Pharma Enters into Exclusive In-Licensing Agreement for Insulin Degludec and Insulin Degludec + Aspart Combination for India\".",
+    "doc_id": "106750834",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106753372",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Outcome of Board Meeting — Please find attached outcome of Board Meeting held today, according consent of the Board of Directors of the Company for the integration of Bharat Serums and Vaccines Limtied, a wholly owned material subsidiary, into the Company by way of voluntary liquidation.",
+    "doc_id": "106757501",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Other Restructuring — Please find attached outcome of Board Meeting held today, according consent of the Board of Directors of the Company for the integration of Bharat Serums and Vaccines Limtied, a wholly owned material subsidiary, into the Company by way of voluntary liquidation.",
+    "doc_id": "106757509",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-30",
+    "title": "Cessation — Cessation of Mr Bharat Anand as Non- Executive Independent Director of the company w.e.f. August 30, 2026.",
+    "doc_id": "106761806",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106763151",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — Update on Voluntary Liquidation of Bharat Serums and Vaccines Limited, a WOS.",
+    "doc_id": "106772961",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106781041",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — Resignation of Statutory Auditors of a material wholly owned subsidiary company",
+    "doc_id": "106797576",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 15, 2026.",
+    "doc_id": "106819197",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106819202",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — a press release dated October 15, 2026, titled \"Press Release titled Mankind Pharma to Acquire Majority Stake in Armed Cell Therapeutics, Marking Strategic Entry into Next-Generation CAR-T Therapies \".",
+    "doc_id": "106819211",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106819272",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Mankind Pharma Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106828397",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106828418",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Scheme of Arrangement — Please find attached outcome of Board Meeting where Board has noted the merger of MCPPL & UAPL",
+    "doc_id": "106828423",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"Press Release on Financial Results for Q2 & H1 FY27\".",
+    "doc_id": "106828436",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106846839",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106858633",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106881121",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106884945",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "General Updates — General Updates- Intimation of release of security",
+    "doc_id": "106886712",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Mankind Pharma is India's fourth-largest drug company by value, selling branded prescription medicines to doctors across India (about 60% acute, about 40% chronic), plus consumer healthcare brands such as Manforce, Prega News and Gas-O-Fast, and exports. In Q2 FY27 revenue was ₹4,338 crore: domestic ₹3,657 crore (about 84%, of which consumer healthcare ₹229 crore) and international ₹680 crore (about 16%). FY26 revenue was ₹14,278 crore, including Bharat Serums and Vaccines (BSV), a women's health, fertility and critical-care specialty business acquired in October 2024.",
+  "new": [
+   {
+    "name": "BSV (Bharat Serums and Vaccines) super-specialty business",
+    "kind": "acquisition",
+    "what": "BSV, acquired on 23 October 2024, gave Mankind hard-to-make biological products in fertility, women's health and critical care (Anti-D, Foligraf, Humog, snake-venom antiserum) that it did not have. After a soft first year (early-teens growth in FY26), BSV has grown above 20% for two consecutive quarters, with key brands up 37-51% in Q2 FY27. The board has approved folding BSV into the parent by voluntary liquidation (August 2026).",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Acquired 23 October 2024",
+    "numbers": {
+     "revenue_cr": 464,
+     "revenue_period": "Q3 FY26 (quarter ended December 2025)",
+     "share_of_sales_pct": 13,
+     "growth_pct": 20,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "High-teens growth guided for BSV in FY27 (Q1 FY27 call); management \"hopes\" the 20%+ momentum continues",
+     "market": null
+    },
+    "numbers_note": "₹464 crore is the only absolute BSV revenue figure given (T4, Q3 FY26, including the transferred prescription business). The 13% share is my division of that by Q3 FY26 revenue of ₹3,567 crore. Growth is the '20%+' stated for Q1 and Q2 FY27.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "BSV was about ₹464 crore in a quarter of ₹3,567 crore total sales (about 13%). It is now growing 20%+ against company growth of 17%, so its share should rise modestly but stay in the 10-25% band.",
+    "earnings_effect": "Management says BSV's margin is now close to the overall company margin (it was guided at 26-28%). The acquisition added finance and amortisation costs that cut FY26 profit, and acquisition debt is to be repaid by FY28.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "BSVs portfolio continued its 20%+ growth momentum for the second consecutive quarter, led by strong performance in both domestic and international markets."
+     },
+     {
+      "doc": "T2",
+      "quote": "This quarter, the growth is around 21%. And we have given guidance of high double-digit growth, which is high teens."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, BSV grew by 34% while Mankind, U.S. and other international markets grew by 29% and 37% respectively."
+     }
+    ],
+    "watch": "BSV missed its first-year 18-20% growth guidance, and part of the recent international growth came from currency, so two strong quarters do not yet prove a durable 20% rate."
+   },
+   {
+    "name": "International branded-specialty business in emerging markets",
+    "kind": "geography",
+    "what": "International revenue grew 33% to ₹680 crore in Q2 FY27, driven by BSV's branded specialty products in ASEAN, Middle East and Africa, CIS and Latin America, and by new US launches. Emerging markets are now about equal to the US in the export mix and management expects them to overtake it. Udaipur and Ambernath plants received EU GMP certification and a fertility product was recently approved in Russia.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Emerging-market specialty presence came with BSV in October 2024; exports were ₹813 crore in FY24 and ₹2,061 crore in FY26",
+    "numbers": {
+     "revenue_cr": 680,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 15.7,
+     "growth_pct": 33,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "20% growth on a constant-currency dollar basis for exports; actual growth is above 30% with the difference from currency",
+     "market": null
+    },
+    "numbers_note": "Figures are for the whole international business (Mankind exports plus BSV international), so they overlap with the BSV item. The 15.7% share is ₹680 crore divided by Q2 FY27 revenue of ₹4,338 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "International is already ₹680 crore of ₹4,338 crore quarterly sales (about 16%) and is guided to grow about 20% in constant currency against mid-teens company growth, so it stays in the 10-25% band and edges higher.",
+    "earnings_effect": "Not stated separately for international; management says it will not compromise on EBITDA in the US and that currency added to reported growth.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Moving to our international business, revenue for the quarter increased by 33% year-on-year to Rs. 680 crores driven by strong growth in both Mankind International and BSV's branded specialty."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we expect going forward the other emerging markets to take over the U.S. market in terms of the contribution."
+     }
+    ],
+    "watch": "About a third of the reported growth came from currency, and Q4 FY26 exports grew only 4% because of geopolitical disruption and a leadership change in the Philippines."
+   },
+   {
+    "name": "Armed Cell Therapeutics (ACTx): entry into next-generation CAR-T cancer cell therapy",
+    "kind": "acquisition",
+    "what": "In October 2026 the board approved buying 70% of Armed Cell Therapeutics, a Belgian biotech developing next-generation CAR-T therapies, through a new Netherlands subsidiary. The commitment is 48 million euros paid in tranches, with founders keeping 30%. ACTx has five programmes; the two lead ones (non-Hodgkin lymphoma and small cell lung cancer) are preparing for first-in-human studies, so there is no revenue.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval 15 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Funding of 48 million euros is \"good up to Fiscal Year 2028\"; clinical results expected \"over the next two years\"",
+     "market": "Global oncology spending of $252B in 2024, rising to $441B by 2029 (company presentation)"
+    },
+    "numbers_note": "The commitment is stated only in euros (48 million; board limit 50 million) and the documents give no rupee conversion rate, so no ₹ crore figure is entered.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The programmes are pre-clinical and the documents give no revenue, timeline to market or sales target; first clinical results are expected only over the next two years, so nothing sizes it against ₹15,379 crore of sales.",
+    "earnings_effect": "It is a cost for now: ACTx spending goes through R&D, which management expects at about 3% of revenue this year (the top of guidance), while EBITDA margin guidance of 25.5-26.5% is kept.",
+    "evidence": [
+     {
+      "doc": "F047",
+      "quote": "ACTx has a pipeline of next-generation CAR-T assets, with its lead programs targeting non-Hodgkin lymphoma and small cell lung cancer."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, the current commitment, whatever has been done is to the extent of 48 Million Euros and basis an early discussion, so, this is good up to Fiscal Year 2028."
+     },
+     {
+      "doc": "T1",
+      "quote": "For this fiscal, we expect the R&D spend to be at the upper end of the guidance, which will be close to 3% of the revenue with accounting for the impact of ACTx in the R&D."
+     }
+    ],
+    "watch": "No programme has yet been tested in humans, and after FY28 Mankind must either fund further trials itself or find a partner, depending on results."
+   },
+   {
+    "name": "Vadodara biologics plant",
+    "kind": "capacity",
+    "what": "Mankind is building a biotech manufacturing facility in Vadodara to make complex biological products, tied to the BSV pipeline of recombinant fertility and niche biologic drugs. The board approved up to ₹500 crore of investment in its manufacturing subsidiary Mankind Medicare for it, and capex guidance was raised to 6-7% of revenue for FY27 from about 5%.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Investment approved May 2026; presentation shows it under FY27-28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 500,
+     "target": "Capex of 6% to 7% of revenue for FY27; H1 FY27 actual was 4.9%",
+     "market": null
+    },
+    "numbers_note": "₹500 crore is an approved investment limit ('up to'), to be spent in phases, not spending to date.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity, product timing or revenue expected from the plant.",
+    "earnings_effect": "Not stated; it raises capex for now while H1 FY27 spending ran below the guided level.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So Medicare is basically the manufacturing arm of Mankind. So this investment is towards setting up of best-in-class Vadodara biotech facility."
+     },
+     {
+      "doc": "P1",
+      "quote": "Vadodara biologics plant under way"
+     }
+    ],
+    "watch": "No commissioning date or product list is given, and capex is running behind guidance."
+   },
+   {
+    "name": "In-licensed and newly launched chronic and specialty brands (inhalers, insulin, Crenzlo, Vonalong, Rivotril, insulin degludec)",
+    "kind": "product",
+    "what": "Mankind is adding specialist chronic products it did not have, mostly licensed or bought from multinationals: Symbicort and Combihale inhalers, Nobeglar insulin, Crenzlo (inclisiran), Vonalong (vonoprazan, ranked number 1 in its molecule), the Rivotril brand bought from Roche in March 2026, and an exclusive in-licence for insulin degludec signed in August 2026. These support the aim of lifting chronic share from about 39% to about 50% of domestic sales over four to five years. Upcoming launches named include resmetirom, ensifentrine and two eye products.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "In-licensing from 2024; Rivotril March 2026; insulin degludec licence August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 2,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Chronic share to rise 100 to 200 basis points a year, with a 4 to 5 year ambition of 50%",
+     "market": null
+    },
+    "numbers_note": "The share entered is the 'less than 2%' stated for the in-licensed portfolio in February 2026. New introductions were 2.8% of Mankind's secondary sales in Q1 FY27 against 4.1% for the market. Rivotril sales are stated as ₹20-30 crore. Inhalers grew 44% and Nobeglar 40% per the October 2026 presentation.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The in-licensed portfolio was under 2% of sales and new introductions 2.8% of secondary sales; individual brands are small (Rivotril ₹20-30 crore) but growing 40%+, which supports a low-single-digit share in three years.",
+    "earnings_effect": "A higher chronic share is cited as a driver of gross margin (72.2% in Q2 FY27, up 90 basis points); launches add promotional cost, as seen in Q4 FY25.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Additionally, we are seeing encouraging traction across our newer brands including Vonalong, Empagreat, Dynaduo, Nurokind HS PFS and Pantakind Raft."
+     },
+     {
+      "doc": "F037",
+      "quote": "Mankind Pharma Enters into Exclusive In-Licensing Agreement for Insulin Degludec and Insulin Degludec + Aspart Combination for India"
+     },
+     {
+      "doc": "T2",
+      "quote": "If you look at Q1, the new introduction, NI contribution is 2.8% as compared to IPM 4.1%."
+     }
+    ],
+    "watch": "Mankind's new-launch contribution trails the market's, and management is deliberately selective, so the new brands may stay small against the base."
+   },
+   {
+    "name": "Semaglutide (GLP-1) launch",
+    "kind": "product",
+    "what": "Mankind launched a semaglutide pen sourced from a partner around April 2026, later than rivals, and now sells it through two divisions (cardio-diabetes and gynaecology) alongside vitamins and protein supplements. Management chose not to join the price war and expects a gradual take-off. There is no export plan for it.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "About April 2026 (\"launched around a month ago\" on the 20 May 2026 call)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no sales, share or target for the product; management only says uptake will be gradual in a market with more than 20 companies and 35-40 brands.",
+    "earnings_effect": "Management says a price war would make it unprofitable because the product is bought from a partner, so it is prioritising profitability over share.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are entering this market very strategically. We launched one in cardio diabeto, one in gynaec, and going forward, you'll see the response."
+     },
+     {
+      "doc": "T2",
+      "quote": "But we expect that it will be a gradual take off for us since it's a very hypercompetitive and there's a lot of price war happening at the moment."
+     }
+    ],
+    "watch": "Mankind trails competitors in share here, and its growth claims against the market exclude tirzepatide."
+   },
+   {
+    "name": "Hospital business",
+    "kind": "customer_class",
+    "what": "Mankind, historically a small-town general-practitioner company, is building sales to corporate hospitals through specialist engagement and targeted launches. Hospital revenue grew 23% in Q2 FY27, and the October 2026 presentation lists the hospital business as a growth pillar with a share-of-sales figure of about 1.7% moving to about 5%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Called out as a focus from FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 1.7,
+     "growth_pct": 23,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Share of sales ~1.7% → ~5% (presentation slide; no date given)",
+     "market": null
+    },
+    "numbers_note": "The '~1.7% → ~5%' line sits beside the Hospital Business pillar on a slide whose text layout is jumbled; I read it as the hospital target, but the attribution is not certain.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "From about 1.7% of sales growing 23% a year against mid-teens company growth, the share reaches roughly 2% in three years; the stated aim is about 5% with no date.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During the quarter we saw a strong 23% year-on-year growth in hospital revenues."
+     },
+     {
+      "doc": "T2",
+      "quote": "we are scaling our hospital business where our market share is still significantly below our peers, giving us a long runway for growth."
+     },
+     {
+      "doc": "P1",
+      "quote": "Share of sales ~1.7% → ~5%"
+     }
+    ],
+    "watch": "At 23% growth the business would take many years to reach 5% of sales, and no timeline is given."
+   },
+   {
+    "name": "Own novel-drug pipeline (GPR-119, JAK inhibitor) and AI-led discovery",
+    "kind": "technology",
+    "what": "Mankind is moving from generics towards its own new molecules: a GPR-119 compound in Phase II and a JAK inhibitor (MKP11093) in Phase I, which received Government of India funding under the PRIP programme. It also partnered with Denovo Science on an AI-led drug discovery programme. R&D spending rose from 2.2% of sales in FY25 to 2.8% in FY26.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "R&D step-up from FY26; PRIP funding and Denovo partnership in 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "R&D at 2.8% to 3% of revenue for FY27, expected close to 3%",
+     "market": null
+    },
+    "numbers_note": "No revenue exists; R&D expense was ₹108 crore in Q2 FY27 (2.5% of sales).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The molecules are in Phase I and II and the documents give no launch timing or sales estimate.",
+    "earnings_effect": "Higher R&D was named as the main reason the FY26 adjusted EBITDA margin fell 50 basis points to 25.4%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Happy to share our in-house pipeline asset MKP11093, a best-in-class JAK Inhibitor has received funding under PRIP program by the Government of India, a first for Mankind."
+     },
+     {
+      "doc": "T2",
+      "quote": "We've also partnered with Denovo Science to launch an AI-led drug discovery program, marking an important step in strengthening our innovation-driven and technology-enabled R&D capabilities."
+     },
+     {
+      "doc": "P1",
+      "quote": "GPR-119 in Phase II"
+     }
+    ],
+    "watch": "Early-stage molecules usually fail, and the documents give no data or timelines."
+   },
+   {
+    "name": "Consumer healthcare sales through modern trade, e-commerce and quick commerce",
+    "kind": "customer_class",
+    "what": "The new-age channels rose to 18% of consumer healthcare sales in Q2 FY27 from 12% a year earlier, growing 55%. This is the one bright spot in a consumer business that grew only 2.6% in H1 FY27 and whose leadership management plans to rebuild. Management also intends to move more prescription brands to over-the-counter sale.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Channel share was 9% in FY25, 13% in FY26 and 18% in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 55,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Consumer healthcare growth \"in single-digit\" for FY27, with recovery expected in FY28",
+     "market": null
+    },
+    "numbers_note": "The documents state the channel's share of consumer sales, not its revenue. The 18% and 55% are from the prepared remarks; later in the same call the MD cited about 15% and 100% growth for e-commerce.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "18% of consumer healthcare revenue of ₹229 crore in Q2 FY27 is about ₹41 crore a quarter, under 1% of company sales of ₹4,338 crore; even doubling keeps it below 2%.",
+    "earnings_effect": "Revenue is recognised at a lower net price in these channels than in general trade; consumer healthcare EBITDA margin was 18.6% in Q1 FY27, below the company's 26.3%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our modern trade and e-commerce share increased to 18% from 12% a year ago supported by 55% growth in that channel."
+     },
+     {
+      "doc": "T1",
+      "quote": "Right now, this year we expect that growth will be in single-digit."
+     }
+    ],
+    "watch": "Overall consumer growth has slowed from 15% in FY25 to 2.6% in H1 FY27, so the channel gain is partly replacing general-trade sales."
+   },
+   {
+    "name": "New field divisions (Vistaar; cardio, gastro, dental planned)",
+    "kind": "business_line",
+    "what": "Mankind launched Vistaar, a multi-therapy mass-market division to push less-focused brands, and is preparing new divisions in cardio, gastro and dental. Field force is being increased about 7% this year. This is a reorganisation of the existing selling model, not a new business.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Vistaar launched in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About 7% increase in field force this year",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given for the new divisions.",
+    "earnings_effect": "Hiring adds employee cost, but sales per representative rose to about ₹7.4 lakh a month from about ₹7 lakh last year.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "While we are expanding our recently launched multi-therapy mass-market division - Vistaar, we are also progressing towards the launch of new divisions in cardio, gastro and dental therapies."
+     }
+    ],
+    "watch": "The last field-force overhaul disrupted acute sales for over a year, so new divisions carry execution risk."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-15",
+    "kind": "acquisition",
+    "with": "Armed Cell Therapeutics B.V. (ACTx), Belgium",
+    "what": "Acquisition of a 70% stake through Mankind Pharma (Netherlands) B.V., with a commitment of 48 million euros in tranches.",
+    "opens": "Entry into next-generation CAR-T cancer cell therapy, a field Mankind was not in.",
+    "value_cr": null,
+    "doc": "F047",
+    "quote": "the acquisition of a majority stake (i.e., 70%) in Armed Cell Therapeutics B.V. (“ACTx”) through Mankind Netherlands."
+   },
+   {
+    "date": "2026-08-20",
+    "kind": "licence",
+    "with": "Not named in the filing text provided",
+    "what": "Exclusive in-licensing agreement for insulin degludec and the insulin degludec plus aspart combination for India.",
+    "opens": "Extends the insulin range beyond Nobeglar (insulin glargine) into newer insulins.",
+    "value_cr": null,
+    "doc": "F037",
+    "quote": "Mankind Pharma Enters into Exclusive In-Licensing Agreement for Insulin Degludec and Insulin Degludec + Aspart Combination for India"
+   },
+   {
+    "date": "2026-03-18",
+    "kind": "acquisition",
+    "with": "Roche",
+    "what": "Acquisition of the Rivotril (clonazepam) brand for India; brand sales stated at about ₹20-30 crore.",
+    "opens": "Access to neurology and psychiatry specialists for a planned CNS portfolio.",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "Mankind Pharma acquires Rivotril brand for India, reinforcing focus on chronic CNS therapies"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Denovo Science",
+    "what": "AI-led drug discovery programme, announced on the Q1 FY27 call (30 July 2026).",
+    "opens": "Technology-enabled discovery capability for the in-house novel-drug pipeline.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We've also partnered with Denovo Science to launch an AI-led drug discovery program, marking an important step in strengthening our innovation-driven and technology-enabled R&D capabilities."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Unnamed supply partner",
+    "what": "Semaglutide (GLP-1) is sourced from a partner, not made in-house.",
+    "opens": "Participation in the GLP-1 diabetes and obesity market in India.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "And since we are taking it from a partner, it doesn't make sense to do a price war."
+   },
+   {
+    "date": "2026-06-02",
+    "kind": "acquisition",
+    "with": "Kaushcorp Media LLP (seller of the stake in Upakarma Ayurveda Private Limited)",
+    "what": "Purchase of the remaining 10% of Upakarma Ayurveda, making it wholly owned.",
+    "opens": "Nothing new; it completes ownership of an existing subsidiary.",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "has acquired the remaining 10% stake of Upakarma from Kaushcorp Media LLP through a Share Purchase Agreement (“SPA”) dated June 2, 2026."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The Indian drug market is shifting towards chronic and specialised therapies, where Mankind is gaining share (chronic share excluding BSV up 80 basis points to 37.4% in Q2 FY27).",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "In recent years, IPM has witnessed a significant shift towards chronic and specialized therapies, driven largely by the rising prevalence of chronic diseases and changing lifestyle."
+   },
+   {
+    "condition": "Generic GLP-1 (semaglutide) launches by more than 20 companies have set off a price war; Mankind entered late and trails in share.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "I just like to add because of huge competition price drop was very significant."
+   },
+   {
+    "condition": "Raw material and commodity prices and the dollar rose after the West Asia crisis; gross margin nonetheless held at 72.2% in Q2 FY27 against guidance of above 71%.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "However, the next quarter or so, we may see a compression in the gross margins level because the prices of the commodities and the dollar, et cetera, has increased."
+   },
+   {
+    "condition": "A Supreme Court-mandated committee on drug marketing practices (UCPMP), with a hearing on 29 January 2027, may make the marketing code statutory; management says it is prepared.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "But now with this whole Supreme Court ruling, the government wants it to have more statutory powers."
+   },
+   {
+    "condition": "The tax holiday on the Sikkim plant has expired, lifting the effective tax rate to 24% in H1 FY27 from 17.1% a year earlier.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The increase in effective tax rate is due to adoption of new tax regime this year following the expiry of the tax exemption period."
+   }
+  ],
+  "summary": "The largest new thing at Mankind is BSV, the fertility, women's-health and critical-care biologics business bought in October 2024: it is roughly 13% of sales and, after a weak first year, has grown above 20% for two quarters. With it came a branded-specialty export business in emerging markets; total international revenue is about 16% of sales and grew 33% in Q2 FY27, partly helped by currency. The genuinely new-to-company bet is the October 2026 purchase of 70% of Armed Cell Therapeutics, a pre-clinical CAR-T cancer therapy developer, for a 48 million euro commitment; it has no revenue, and for now only adds R&D cost (about 3% of sales). Smaller new pieces are in-licensed chronic brands (under 2% of sales), a late semaglutide launch, a hospital channel at about 1.7% of sales growing 23%, and a Vadodara biologics plant with up to ₹500 crore approved, none of which moves total sales much within three years. Much of the current acceleration (17% revenue growth, 27% margin) comes from recovery in the existing domestic prescription business after a field-force overhaul, not from anything new. Earnings are being helped by operating leverage and falling interest as acquisition debt is repaid by FY28, offset by a higher tax rate. Still unproven are whether BSV's 20% growth lasts, whether CAR-T and the in-house molecules ever reach the market, and whether the weak consumer business recovers.",
+  "nothing_new_because": null
+ }
+}

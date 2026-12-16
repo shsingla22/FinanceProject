@@ -1,0 +1,577 @@
+{
+ "symbol": "TARSONS",
+ "stamp": "af6937b185b07ffd2035fa4a534bf984",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:34:24",
+ "usage": {
+  "input": 121275,
+  "output": 12441,
+  "seconds": 111
+ },
+ "cost_usd": 1.46784,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 462.71000000000004,
+   "sales_prev_ttm_cr": 402.06,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 123.65,
+   "sales_growth_latest_quarter": 0.20834554871494193,
+   "opm_pct": 25.15,
+   "industry": "Medical Equipment & Supplies",
+   "broad_industry": "Healthcare Equipment & Supplies",
+   "market_value_rank": 1228
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106866432",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106747002",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106650643",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106530311",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450141",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106858000",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106735903",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Tarsons Products Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439016",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Board meeting held on November 12, 2025.",
+    "doc_id": "106439050",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106456012",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Board meeting held on February 06, 2026.",
+    "doc_id": "106523214",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Tarsons Products Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106523222",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106523227",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106523232",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Resignation — Resignation of Mr. Girish Paman Vanvari as Independent Director of the company w.e.f. February 06, 2026.",
+    "doc_id": "106523242",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106523266",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106583772",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106585349",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106589516",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Tarsons Products Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106636108",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — 'Approval of the Audited (Standalone and Consolidated) Financial Results for the quarter and financial year ended March 31, 2026'.",
+    "doc_id": "106636230",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106654058",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Resignation — Resignation of Mr Subhra Shankar Bose as Other of the company w.e.f. Jun 15, 2026.",
+    "doc_id": "106663731",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106663742",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Tarsons Products Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106735097",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — General Updates that the Board of the Directors has approved the Unaudited Standalone & Consolidated Financial Results of the Company for the quarter ended June 30, 2026",
+    "doc_id": "106735166",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — General Updates regarding the Finalization of the date of 43rd Annual General Meeting of the Company.",
+    "doc_id": "106735227",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106766104",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106798767",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Tarsons Products Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106856539",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106856552",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106875928",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106879015",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Tarsons makes and sells plastic labware under its own brand in India, and both branded and white-label (ODM) abroad; it also owns Nerbe, a German labware distributor. Consumables such as pipette tips, centrifuge tubes, cryo vials and petri dishes were 58.9% of FY26 revenue, reusables such as bottles, carboys and beakers 38.1%, and benchtop instruments and others 3.0%. In H1 FY27 consolidated revenue was ₹233.9 crore: standalone domestic ₹121.2 crore, standalone exports ₹64.9 crore and Nerbe ₹47.5 crore. Management says about 60% of domestic demand is private pharma, biopharma and CRO/CDMO customers, about 20% diagnostics and healthcare, and 15-20% government institutes.",
+  "new": [
+   {
+    "name": "Cell culture consumables (flasks, plates, dishes) made at Panchla",
+    "kind": "business_line",
+    "what": "Tarsons is entering cell culture consumables, a category it never made and which in India has been supplied by multinationals and imports. More than half of the planned 100-plus SKUs have been launched and tested internally, and the rest are due over the next few months. No customer has given formal approval yet, and there was no cell culture revenue in Q1 FY27. Commissioning has slipped repeatedly: from Q4 FY26 (said in November 2025), to H1 FY27, to Q2 FY27, and now to H2 FY27.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Certain lines were commercially launched around Q4 FY26; full commissioning of the cell culture lines is now expected in H2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About ₹65-70 crore in FY28 from the entire new-product portfolio, which 'could include cell culture as well'; ramp-up from 15-20% of capacity in year one to 30-35% in year two, reaching installed capacity in 3-4 years.",
+     "market": "Management says India is about 2.5-3% of the world market for these products, and that Tarsons would still be a fringe player internationally even if it sold its full capacity."
+    },
+    "numbers_note": "No figure is given for cell culture alone; the ₹65-70 crore target covers all new products together, including bioprocess bottles. Capex is not split out; the Panchla facility as a whole was about ₹300 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The whole new-product portfolio is targeted at ₹65-70 crore in FY28, against trailing sales of ₹463 crore (about 14-15%), and cell culture is only part of that. Management guides to a slow first year and a 3-4 year climb to installed capacity, so mid-to-high single digits of total sales in about three years is my judgement, not a company figure.",
+    "earnings_effect": "Gross margin is expected to be at par with the existing business (roughly 68-70%). The plant's fixed costs, depreciation and interest are already in the P&L with no matching revenue, so it is depressing profit now and should add operating leverage as it sells.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We've actually commissioned quite a few products of cell culture already, but the market still prefers a company to be able to provide the complete solution which is all the 100-plus SKUs together, what we will plan to launch."
+     },
+     {
+      "doc": "T1",
+      "quote": "No, none of the customers have, we've not got any formal update from any customer."
+     },
+     {
+      "doc": "T2",
+      "quote": "Yes, so we could expect from my entire portfolio of new products, approximately INR 65 crores to INR 70 crores in the next year is what we expect from our entire new portfolio."
+     }
+    ],
+    "watch": "Customers are very sticky to incumbent multinational brands, no customer validation is confirmed, and the commissioning date has already slipped several times."
+   },
+   {
+    "name": "Bioprocess containers (PETG media bottles and roller bottles)",
+    "kind": "product",
+    "what": "Launched in FY26 from the new Panchla plant, these bottles are used in biopharma production and are a product line Tarsons did not have before. They are fully commercialised and selling in India and abroad, and contributed to Q1 FY27 revenue. Most of the capacity is still unused, because entering customers' standard operating procedures as a secondary supplier takes time.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Launched during FY26 (calendar 2025), after the first phase of Panchla was commissioned.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Revenue 'in excess of INR 150 crores' at full capacity; about ₹65-70 crore in FY28 from the entire new-product portfolio including cell culture.",
+     "market": null
+    },
+    "numbers_note": "Current revenue from these bottles is not disclosed; in November 2025 management called it 'not significant'.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Full-capacity revenue is stated at over ₹150 crore, but most capacity is unused and the whole new-product portfolio is targeted at only ₹65-70 crore in FY28, against trailing sales of ₹463 crore. A share of that target points to mid-single digits of sales in about three years.",
+    "earnings_effect": "Material margin is expected to be similar to the existing business. Fixed costs of Panchla are already being borne; management said the whole Panchla facility turns cash and EBITDA positive at about ₹70-75 crore of revenue.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "No, not from the cell culture consumables, but it has got contribution from the bioprocess containers and so on, which are the media bottles and roller bottles."
+     },
+     {
+      "doc": "T4",
+      "quote": "I believe that at full capacity, most of these bioprocess containers, what we've set up in our new facility, could generate revenues of in excess of INR 150 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "But to be able to get into customer SOPs and to be able to be an alternate, there is a process of being an alternate or a secondary supplier to the primary supplier who has been there for years or decades, and then move up the ladder and increase your volumes."
+     }
+    ],
+    "watch": "Scale-up depends on slow customer qualification for production use, and management itself says it expects 'to do much better' than it has so far."
+   },
+   {
+    "name": "New Panchla and Amta plants (roughly doubling revenue capacity)",
+    "kind": "capacity",
+    "what": "Tarsons is finishing its largest-ever capex programme: a new Panchla plant (new products plus more pipette-tip and other existing capacity) and an Amta site (radiation sterilisation, warehouses, extra capacity for existing products). Amta is fully operational and select existing lines run at Panchla; only the cell culture lines remain. Management puts standalone revenue potential at close to ₹800 crore, split about ₹400 crore from old facilities and ₹400 crore from new. In August 2026 it had said ₹750-800 crore.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Programme began about four years ago (2021-22); phased commissioning from Q1 FY26; Amta revenue began in Q4 FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 16.4,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 600,
+     "target": "Panchla and Amta to contribute at least 20% to 25% of standalone revenues in FY28; about ₹400 crore of incremental revenue at full use, taking standalone potential to close to ₹800 crore; benefits increasingly visible from FY28.",
+     "market": null
+    },
+    "numbers_note": "Capex is stated as a range of ₹550-650 crore (about ₹300 crore Panchla, ₹150 crore Amta, ₹100 crore existing plants); 600 is the mid-point and the figure management used in February 2026. The 16.4% is FY26 manufacturing revenue contribution (Panchla 15.4% plus Amta 1.0%), mostly existing products moved to the new site. Capital work in progress was still ₹167.7 crore at September 2026.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management targets 20-25% of standalone revenue from the two sites in FY28. Standalone was ₹186.4 crore of ₹233.9 crore consolidated in H1 FY27 (about 80%), so that is roughly 16-20% of total sales. Full potential of about ₹400 crore is expected only over 3-5 years.",
+    "earnings_effect": "Currently a drag. Operating costs, accelerated depreciation (standalone guided at ₹105-110 crore for FY27, the peak) and interest on about ₹370-380 crore of debt are in the P&L ahead of revenue. Consolidated PAT was a loss of ₹1.8 crore in H1 FY27 and EBITDA margin was 24.4%. Management expects operating leverage and margin recovery as utilisation rises.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But older facilities INR400 crores, and newer facilities INR400 crores, with a revenue potential of close to INR800 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "We would ideally expect Panchla and Amta to at least contribute to 20% to 25% of our standalone revenues in FY’28."
+     },
+     {
+      "doc": "T1",
+      "quote": "These facilities were supposed to be up and ready a year ago and there has been delays."
+     }
+    ],
+    "watch": "The plants are running late and largely unfilled; profit stays thin until volumes absorb depreciation and interest."
+   },
+   {
+    "name": "In-house radiation sterilisation plant at Amta",
+    "kind": "capacity",
+    "what": "Tarsons now sterilises its own products instead of relying on the single outside sterilisation plant in eastern India. It was built mainly to remove that dependency, since most new products are sold sterile. It is a cost and supply-security capability, not a revenue line.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Running for about one year as of November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Cost saving of about 20% to 25% on sterilization costs versus last year.",
+     "market": null
+    },
+    "numbers_note": "Outsourced radiation charges were earlier stated at about 1.5% of the top line; capex for the radiation plant alone is not given (Amta in total was about ₹150 crore).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The plant is for captive use and no third-party sterilisation revenue is planned or stated. Its effect is a 20-25% saving on a cost that was about 1.5% of sales.",
+    "earnings_effect": "A small cost saving (20-25% of sterilisation cost), offset for now by the fixed costs of the plant; management says the benefit grows as volumes rise against fixed costs.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I we can't disclose that because again, we don't disclose that to the market, but it's from outsourcing to in-house, so it would at least be a cost saving of about 20% to 25% on our sterilization costs last year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes. Sterilization facility has been running well for the last one year."
+     },
+     {
+      "doc": "T5",
+      "quote": "Basically, my radiation percentage charges is about to be 1.5% something on my top line."
+     }
+    ],
+    "watch": "The saving is small against the fixed cost of the plant until sterile-product volumes rise."
+   },
+   {
+    "name": "Export rebound and white-label (ODM) push",
+    "kind": "geography",
+    "what": "Exports from India grew 29% in Q1 and 37% in Q2 FY27, after falling 13.4% in Q4 FY26 and growing only about 3% in FY26. Management credits higher wallet share with key overseas customers, restocking and trade-fair-led enquiries, and calls white labelling a key driver. This is not a new business: new enquiries are for new and existing products but all from existing geographies. Part of the growth is shipment timing.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Recovery began in Q1 FY27 (April-June 2026); Tarsons has exported for 17-18 years.",
+    "numbers": {
+     "revenue_cr": 64.9,
+     "revenue_period": "H1 FY27 (standalone exports)",
+     "share_of_sales_pct": 27.7,
+     "growth_pct": 33,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'A very strong and healthy growth, but may not be as high as 35% to 37%'; long-term plan to export to about 120 countries in the next 5-10 years.",
+     "market": "Developing-market plasticware demand expected to grow at 10% CAGR (presentation); management says Tarsons' share of the global market is very low."
+    },
+    "numbers_note": "Share of sales is my arithmetic: ₹64.9 crore of ₹233.9 crore consolidated H1 FY27 revenue. FY26 export revenue was ₹102.9 crore (Rs. 1,029 mn), 66% ODM and 34% branded. Individual contracts generally do not exceed US$1-1.5 million.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Standalone exports are already about 28% of consolidated H1 FY27 sales and growing faster than domestic (33% versus 18%). Management says its biggest growth will come from international business and that new capacity cannot be filled by India alone.",
+    "earnings_effect": "Export gross margins were described in November 2025 as lower than domestic; in November 2026 management said material margin should be 'very similar'. Almost no price increases have been taken abroad; the weaker rupee is partly offsetting higher input costs.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our standalone export business has witnessed a strong recovery growing 37% this quarter and 33% in H1."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, we expect a very strong and healthy growth, but may not be as high as 35% to 37%."
+     },
+     {
+      "doc": "T2",
+      "quote": "We are seeing encouraging opportunities in the white labeling segment and expect this to be a key growth driver in the export business going forward."
+     }
+    ],
+    "watch": "Quarterly exports swing with container availability and buyer-nominated shipping, and management does not expect the current growth rate to last."
+   },
+   {
+    "name": "Supplying Nerbe (Germany) from Tarsons' Indian plants",
+    "kind": "geography",
+    "what": "Tarsons has begun replacing products Nerbe buys from others with goods made in its own Indian plants, which it had held back while capacity was short. It is also hiring sales staff to take Nerbe beyond Germany, where about 70% of Nerbe's sales arise. Nerbe's revenue was ₹47.5 crore in H1 FY27, up 13%.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Supplies had started by November 2026; a significant ramp-up is expected next year.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'By the end of this year, we'll see a ramp up, and by next year, we'll see a significant ramp up.'",
+     "market": null
+    },
+    "numbers_note": "No figure is given for India-to-Nerbe supplies. Sales to Nerbe are within the group, so the consolidated gain is mainly in margin and in whatever extra Nerbe sells.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no value for the supplies or for Nerbe's expansion outside Germany. Nerbe's total revenue is about 20% of consolidated sales (₹47.5 crore of ₹233.9 crore in H1 FY27), and management says its top line depends on Germany improving or Nerbe scaling beyond Germany.",
+    "earnings_effect": "Nerbe's EBITDA margin is lower for now because of new hiring and travel costs; management says it will not hold EBIT or EBITDA margins this year but will hold or grow gross margin. In-house supply is expected to help revenue and margins later.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It's already started, but we will see significant ramp up over the next quarters."
+     },
+     {
+      "doc": "T1",
+      "quote": "No, EBIT and EBITDA, both we will not be able to because there's not much of a difference in Nerbe in the EBIT and the EBITDA levels."
+     }
+    ],
+    "watch": "The German market is weak and the parent is still funding the acquisition loan through repeated equity infusions into the Singapore holding company."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Crude-linked polymer raw material prices have jumped since the West Asia conflict began in March 2026 and are still 25-35% above earlier levels; standalone gross margin fell to about 67% from about 72%, and price increases have covered only a small part.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Since the onset of the West Asia conflict in March 2026, crude-linked raw material prices have surged between 30% and 50%, putting considerable pressure on our gross margins."
+   },
+   {
+    "condition": "Demand for lab consumables is recovering after three to four weak post-COVID years, led by private pharma, biopharma and CRO/CDMO customers; the company has had two straight quarters of over 20% revenue growth.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Yes, I think the post-COVID demand slump I believe is behind us and I think we're poised for strong growth over the next two to three years."
+   },
+   {
+    "condition": "Shipping containers to Europe and the US are scarce, so export shipments bunch up and paid-for goods wait in the warehouse; quarterly export revenue is lumpy as a result.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The West Asia crisis is such that container availability and transportation has become a big issue in the last 5 to 6 months."
+   },
+   {
+    "condition": "The Union Budget of February 2026 set aside money to build India's biologics and biosimilars ecosystem, which supports demand for the biopharma consumables Tarsons is adding.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "The budget also highlights a strong focus on biopharma with INR 100 billion allocation over 5 years to develop India's end-to-end biologics and biosimilars ecosystem."
+   },
+   {
+    "condition": "Government and research-institute buying (15-20% of the domestic market) has not recovered; earlier calls blame the shift of procurement to lowest-bid tenders on the government e-marketplace.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The demand from the government and the semi-government side, which is a research institute still, I think, is yet to recover and pick up."
+   }
+  ],
+  "summary": "What is genuinely new at Tarsons is a move from basic plastic labware into biopharma consumables: bioprocess bottles (selling since FY26) and cell culture flasks, plates and dishes (over half the range launched, no customer approval confirmed, full commissioning now pushed to H2 FY27). These sit on a capex programme of about ₹550-650 crore at Panchla and Amta that roughly doubles standalone revenue potential to close to ₹800 crore and brings sterilisation in-house. Today the new products contribute very little: management says the 20%-plus growth of the last two quarters came almost entirely from the existing portfolio, helped by an industry demand recovery and a 33% export rebound that is partly shipment timing. Management targets about ₹65-70 crore from all new products in FY28 and 20-25% of standalone revenue from the two new sites, against trailing sales of ₹463 crore, with full use taking three to five years. On earnings, the new plants are currently a burden: depreciation, interest and running costs arrived before revenue, and a 30-50% raw material price surge cut gross margin by about five points, leaving a consolidated loss of ₹1.8 crore in H1 FY27 despite cash profit growing 13%. Management expects operating leverage to lift margins from FY28. Still unproven are customer acceptance of cell culture against entrenched multinational brands, the pace of filling the new capacity after repeated delays, whether export growth lasts, and when raw material costs ease. No order wins, order book or new partnerships are disclosed; the company says it does not announce contracts.",
+  "nothing_new_because": null
+ }
+}

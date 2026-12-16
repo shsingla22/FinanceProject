@@ -1,0 +1,747 @@
+{
+ "symbol": "MACPOWER",
+ "stamp": "9ca5ff8df535f48b75b0301995c31e78",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:53:17",
+ "usage": {
+  "input": 133405,
+  "output": 19507,
+  "seconds": 177
+ },
+ "cost_usd": 1.8475199999999998,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 401.0,
+   "sales_prev_ttm_cr": 287.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 120.0,
+   "sales_growth_latest_quarter": 0.39534883720930236,
+   "opm_pct": 17.0,
+   "industry": "Industrial Products",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 1166
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106836367",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106724659",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652539",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106535339",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448635",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106829736",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106715611",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Capacity addition — Capacity addition. we wish to inform that the Company has successfully completed a capacity addition of 500 machines per annum, thereby increasing our total manufacturing capacity to 2,500 machines per annum, effective from today.",
+    "doc_id": "106434174",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Macpower CNC Machines Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106441392",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Macpower CNC Machines Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106527780",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Macpower CNC Machines Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106643165",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on 27th May, 2026",
+    "doc_id": "106643176",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106704886",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — a press release dated 0 ,",
+    "doc_id": "106704887",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Macpower CNC Machines Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715113",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 29, 2026.",
+    "doc_id": "106715114",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — Request for inclusion in Promoter Group due to Promoter Group inter se Transfer of shares",
+    "doc_id": "106746994",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 22, 2026.",
+    "doc_id": "106753446",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Resignation — Resignation of Mr CS Kishor M. Kikani as Company Secretary & Compliance Officer of the company w.e.f. August 22, 2026.",
+    "doc_id": "106753447",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106753460",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 24, 2026.",
+    "doc_id": "106754269",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Appointment — Appointment of Mr SUJEET TULSIBHAI KATELIYA as Company Secretary & Compliance Officer of the company w.e.f. August 24, 2026.",
+    "doc_id": "106754457",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Updates — participation of Chairman & MD in an interaction of promoters series held by a content and digital strategy agency'.",
+    "doc_id": "106784896",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Updates — 'Prior Intimation of Board meeting scheduled to be held on October 26, 2026 to consider and approve financial results for Q2 and half year ended on September 30, 2026",
+    "doc_id": "106823309",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Macpower CNC Machines Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106828271",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — the financial results for the quarter and half year ended September 30, 2026",
+    "doc_id": "106828316",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Macpower CNC Machines makes computer-controlled (CNC) machine tools — turning centres, vertical and horizontal machining centres, double-column machines, turn-mill centres and the like, in 388+ variants — at one plant in Metoda, Rajkot, with capacity of 2,500 machines a year. Its average realisation is about ₹20.4 lakh per machine, and its customers are mainly small tier-3 and tier-4 job shops in automobile parts, general engineering, die and mould, and similar trades, who pay in advance. The premium NEXA range is about 40% of the order book, defence is a single-digit share of revenue, and service and spares bring in roughly ₹5-6 crore a year. Management puts its share at about 2% of Indian machine-tool consumption and 4% of Indian production.",
+  "new": [
+   {
+    "name": "New 13-acre plant near Metoda (assembly, debottlenecking, backward integration)",
+    "kind": "capacity",
+    "what": "On 21 July 2026 the company took a 30-year registered lease on about 13 acres (9 usable, 4 green zone) near its existing plant. It plans to invest about ₹50 crore in a centrally air-conditioned assembly floor of 1.5-2 lakh sq ft and more in-house component capacity (spindles, sheet metal, grinding, machining). Construction has started, contractors are appointed and about 20% of the long-lead machinery is ordered. This matters because the existing plant is nearly full; management says this land alone supports 25-30% growth for three to four years.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Lease registered 21 July 2026; construction under way by October 2026; operation targeted for the end of Q2 FY28.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 50,
+     "target": "\"I'm sure that each and every quarter we are able to deliver you 25% to 30% growth on Y-o-Y coming three years.\" The capacity figure for the new plant is to be announced on the Q3 FY27 call.",
+     "market": "Management cites Indian machine-tool consumption of ₹38,000-40,000 crore against Indian production of ₹16,000 crore."
+    },
+    "numbers_note": "Capex was first put at ₹30-35 crore (May 2026) and the lease at 25 years; both were raised, to ₹50 crore and 30 years, in July 2026. The company has not yet stated how many machines the new plant adds; in May 2026 it spoke of a provision for 1,000-1,500 machines in a first phase.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management says the existing plant gives revenue visibility of about ₹500 crore at ₹20 lakh a machine, against ₹401 crore of sales in the last four quarters. Guided growth of 25-30% a year for three years therefore has to come largely from this plant, and the 1,000-1,500 machines mentioned in May 2026 would be ₹200-300 crore at ₹20 lakh each.",
+    "earnings_effect": "Management expects margins to rise once the capacity is added, through fixed-cost leverage and less outsourced job work, though salary and operating costs rise alongside. It speaks of more than 20% EBITDA margin after the build-out, against 16.6% now. The project is eligible for a 25% capital subsidy and a 7% interest subsidy under the Gujarat policy, and is to be funded by internal accruals and some debt.",
+    "evidence": [
+     {
+      "doc": "F006",
+      "quote": "Proposed Investment: Approximately ₹50 Crore in building infrastructure, plant & machinery, utilities, and associated facilities on the leased land."
+     },
+     {
+      "doc": "T1",
+      "quote": "This land will be sufficient to support the growth of 25% to 30% in upcoming 3-4 years."
+     },
+     {
+      "doc": "T1",
+      "quote": "But definitely, once this new capacity will added, our margin will definitely will increase."
+     }
+    ],
+    "watch": "The capacity of the plant is still not stated, most machinery orders were yet to be placed in October 2026, and until it starts the company must squeeze growth out of a plant already running at about 95% of capacity."
+   },
+   {
+    "name": "NEXA premium machine range",
+    "kind": "product",
+    "what": "NEXA is the company's higher-end range (large double-column machines, turn-mill centres, vertical turning lathes and similar), priced from about ₹30 lakh up to ₹1.5-2 crore, against ₹15-16 lakh for the ordinary range. Management said its contribution was almost negligible a year before February 2026. It now makes up about 40% of the order book, and 39-40% of Q1 FY27 execution was NEXA.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "The presentation dates the NEXA launch to 2018-2021; it became about 39% of the order book in the nine months to December 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 40,
+     "growth_pct": null,
+     "order_book_cr": 190,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"But our aim is to reach the 50% in 2028-29.\"",
+     "market": null
+    },
+    "numbers_note": "The 40% share is management's statement that 39-40% of Q1 FY27 execution was NEXA. The ₹190 crore order book is my arithmetic (40% of the ₹476 crore order book); the company states only the percentage. Average NEXA price was stated as ₹29 lakh for FY26, with ₹29-32 lakh expected for FY27.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "NEXA is already about 40% of the order book and of Q1 FY27 execution, and management aims for 50% by 2028-29.",
+    "earnings_effect": "Management describes NEXA as a premium product with a somewhat higher margin than the other ranges. It also says a costlier machine occupies assembly space for longer, so it targets total revenue, not a higher average price.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "So, I think I am happy to announce that the contribution of Nexa product is also at 39% in our order book, because we are focusing on those Nexa product area."
+     },
+     {
+      "doc": "T2",
+      "quote": "39% to 40% is executed in quarter one by NEXA product."
+     },
+     {
+      "doc": "T1",
+      "quote": "But our aim is to reach the 50% in 2028-29."
+     }
+    ],
+    "watch": "The NEXA share has been flat at about 40% for three quarters, and average realisation has barely moved (about ₹20 lakh to ₹20.4 lakh), so the mix shift is not yet lifting price per machine or margin visibly."
+   },
+   {
+    "name": "Capacity raised to 2,500 machines a year at the existing site",
+    "kind": "capacity",
+    "what": "On 10 November 2025 the company completed a 500-machine addition, taking capacity from 2,000 to 2,500 machines a year through a new 40,000 sq ft assembly unit. It has since rented further sheds, including about 40,000 sq ft next door, to stretch output until the new plant is ready. This is what lies behind the 40-47% sales growth of the first half of FY27.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Effective 10 November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"So, this year, we are easily able to deliver 2,300 to 2,400 machines in this financial year.\" FY27 revenue growth guidance was raised to about 35%.",
+     "market": null
+    },
+    "numbers_note": "The company does not disclose machines sold. Management agreed that roughly 591 machines in Q2 FY27 was about right and that the plant is at about 95% utilisation.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The extra 500 machines at about ₹20 lakh each is roughly ₹100 crore, about a quarter of the ₹401 crore of sales in the last four quarters. Management puts revenue visibility of the whole existing plant at about ₹500 crore.",
+    "earnings_effect": "Operating leverage on fixed costs has helped: H1 FY27 EBITDA margin was 16.4% against 15.0% a year earlier. Component shortfalls are met by outside job work, which costs margin.",
+    "evidence": [
+     {
+      "doc": "F001",
+      "quote": "we wish to inform you that the Company has successfully completed a capacity addition of 500 machines per annum, thereby increasing our total manufacturing capacity to 2,500 machines per annum, effective from today."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, this year, we are easily able to deliver 2,300 to 2,400 machines in this financial year."
+     }
+    ],
+    "watch": "The plant is close to full, in-house spindle capacity covers only about 1,400-1,500 machines, and the company is refunding 10-20 machine orders a month because it cannot deliver."
+   },
+   {
+    "name": "60-acre greenfield site under Gujarat's defence policy (10,000-machine plan)",
+    "kind": "capacity",
+    "what": "The company has paid token money for 60 acres of government land (earlier described as 30-35 acres) and says departmental clearances are complete, but it will not sign until Gujarat issues a new defence and aerospace policy that sets a concessional land rate. The plan is a backward-integrated plant, with a foundry and separate defence, export and partner lines, that with the 13-acre site gives visibility of 10,000 machines a year. Management now says it will not start work there until the 13-acre project is finished.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "First spoken of in March 2024 per an investor on the May 2026 call; token money paid by November 2025; still awaiting the policy in October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": "\"And this both lands will give us the 10,000 machines visibility.\"",
+     "market": null
+    },
+    "numbers_note": "The ₹100 crore is the Phase-1 capex shown in the October 2026 presentation (2,000 machines); in November 2025 management had said ₹125 crore including land. No capex has been committed beyond token money.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says the 13-acre site covers at least three years of growth and that it will not start the 60-acre development even if the land arrives soon, so the documents give no basis for sales from this site within about three years.",
+    "earnings_effect": "Management ties its more-than-20% margin (earlier up to 25%) to reaching large scale with full backward integration on this land; pre-operating costs would come first.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The hurdle is there is no policy."
+     },
+     {
+      "doc": "T1",
+      "quote": "And this both lands will give us the 10,000 machines visibility."
+     },
+     {
+      "doc": "T1",
+      "quote": "First of all, we'll complete our 13 acre land project and then we'll start another capacity, another foundry, another component manufacturing and gradually we'll increase our capacity."
+     }
+    ],
+    "watch": "The handover has slipped repeatedly (December 2025, then March 2026, then 'anytime') and depends entirely on a government policy that has not been issued."
+   },
+   {
+    "name": "Technology-transfer tie-up with foreign machine-tool makers",
+    "kind": "partnership",
+    "what": "After the EMO Hannover exhibition in 2025 the company shortlisted five foreign makers, signed non-disclosure agreements with three, and hosted two delegations. The aim is to make import-substitute machines in India under technology transfer with royalty and buy-back, not as an equity joint venture. In October 2026 management said talks with German companies continue, with the same shortlisted partners, and that an announcement waits for the new facility.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Talks began at EMO Hannover in September 2025; nothing signed beyond NDAs as of October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management says about half of Indian machine-tool consumption is imported, mostly machines India does not make, with an average import price above ₹1 crore."
+    },
+    "numbers_note": "Management said it offered partners at most a 5% stake and declined larger investment.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No partner, product or volume has been named, and management says only pilot sampling could happen on the 13-acre site, so the documents give nothing to size it by.",
+    "earnings_effect": "Not stated, beyond that a royalty percentage would be paid to the partner.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Out of these five, we already signed the NDA with the three companies and the two companies from this -- out of five, two company’s delegation is already visited Macpower."
+     },
+     {
+      "doc": "T4",
+      "quote": "It's not like a joint venture. It is a word I am using but it is like a technology transfer and buyback systems."
+     },
+     {
+      "doc": "T1",
+      "quote": "Mahek ji, recently we had a discussion in Germany with a few companies and they are also participating in January exhibition in India."
+     }
+    ],
+    "watch": "More than a year after the first meetings there is no signed agreement, and the timing has moved from 'once we receive the new land' to 'once our capacity will be executed'."
+   },
+   {
+    "name": "Large corporate customers (Hero, Kirloskar, Graphite India and others)",
+    "kind": "customer_class",
+    "what": "The company historically sold to small tier-3 and tier-4 workshops against full advance and avoided large companies because they want bulk supply and credit. In recent months it has begun taking orders from corporates such as Hero, Kirloskar and Graphite India, accepting that the last 10-20% is paid after commissioning. It says it is doubling its sales, service and tech-centre teams by the end of FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First mentioned on the November 2025 call; described as 'the last few months' in October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no order or revenue figure for corporate customers; management says most orders still come from tier-3 and tier-4 buyers.",
+    "earnings_effect": "Not stated for margin; these customers hold back 10-20% until commissioning, so receivables rise.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And recently in the last few months, we are entertaining the customer like Hero, Kirloskar, Graphite India."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, we are now focusing more on corporate."
+     }
+    ],
+    "watch": "Management elsewhere says it will not chase segments that demand credit until it has a 10% market share, so how far this goes is uncertain."
+   },
+   {
+    "name": "Defence and aerospace machines",
+    "kind": "business_line",
+    "what": "The company has long supplied government defence and aviation factories (200+ machines to 35 defence factories, 100+ to 6 aviation factories, per its presentation) but the business is still a single-digit share of revenue. It has a defence order book of about ₹20 crore, orders from HAL, rifle factories and ordnance factories to be executed in FY27, and ₹194 crore of government tender bids under evaluation. It plans a separate defence assembly shop in the new plant and says it will bid aggressively only once capacity exists.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "An existing line; described as an 'increasing foray' in 2021-2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 20,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management says tenders worth more than ₹1,000 crore are released on average, of which it bids for only 25-30%."
+    },
+    "numbers_note": "The ₹20 crore defence order book was stated in July 2026. Tender bids under evaluation fell from ₹304 crore (June 2026) to ₹194 crore (September 2026). Management puts its tender win rate at about 10-12%.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The ₹20 crore defence order book is about 4% of the ₹476 crore total, and a 10-12% win rate on ₹194 crore of bids would be about ₹20 crore, against ₹401 crore of sales.",
+    "earnings_effect": "Management says margins are highest in defence, but payment terms are about 90 days and each customised machine ties up assembly space for five to six months.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And we have an order book of almost INR20 crores for defence."
+     },
+     {
+      "doc": "T1",
+      "quote": "Tender bids government business is INR 194 crores."
+     },
+     {
+      "doc": "T4",
+      "quote": "And third is the defence business where our focus is slightly more right now and the margin level is highest ever in defence area."
+     }
+    ],
+    "watch": "Tender timing is unpredictable (management says some tenders two years old are still unopened) and the company is deliberately bidding at high prices on a minority of tenders."
+   },
+   {
+    "name": "Simultaneous 5-axis machines for aerospace and medical",
+    "kind": "product",
+    "what": "The R&D team has built true 5-axis machines and will show a new one at IMTEX in January 2027. The company has one order worth ₹2 crore, and sells about one '4 plus 1' machine a month. Management says plainly that it will not push this line now, because the Indian market is 150-200 machines a year and the Siemens control licence carries heavy end-use and export restrictions.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First prototypes in 2018-2021 per the presentation; a second design was built by November 2025; one ₹2 crore order was reported in October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 2,
+     "capex_cr": null,
+     "target": "Management said in July 2026 it would sell one or two such machines a year.",
+     "market": "Management puts Indian consumption of such machines at no more than 150-200 a year, mostly imported."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "One ₹2 crore order against ₹401 crore of sales, and a stated intention to sell only one or two machines a year until the 10,000-machine capacity exists.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Recently, we have one order of INR 2 crores, one machine value of INR 2 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, 5-axis machine, I think, we will not focus."
+     },
+     {
+      "doc": "T1",
+      "quote": "Market consumption of this kind of machine is not more than 150 machines."
+     }
+    ],
+    "watch": "Management itself treats this as a showcase; it cites a peer sanctioned for two years over end-use rules and says a diversion to defence use could choke its supply of imported parts."
+   },
+   {
+    "name": "Exports (Europe and the Gulf)",
+    "kind": "geography",
+    "what": "The company exhibited at EMO Hannover in September 2025, its first international show in many years, appointed a few foreign dealers and shipped a few machines to Europe and the Gulf. It will exhibit at EMO Milano in 2027. Management calls this an experiment and says it will not push exports until large capacity is built.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "First orders followed EMO Hannover in September 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management puts the global machine-tool market at $82 billion with India at about 5%; the presentation cites $123.7 billion for 2026."
+    },
+    "numbers_note": "Management gave no export revenue figure. The EMO Hannover exhibition cost ₹1.5-2 crore, booked in Q2 FY26.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Only 'a few' machines have been exported and management says it will not focus on exports while domestic orders exceed capacity.",
+    "earnings_effect": "Management says export margins are 5-7% better because of pricing and government incentives, but a CE-marked machine takes the time of two ordinary ones to build.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "As you know that we participate in the EMO Exhibition in Germany and from this exhibition, we received few orders from the few dealers we appointed."
+     },
+     {
+      "doc": "T4",
+      "quote": "Margin is better in terms of 5% to 7% because of some of the incentive from the government also and the pricing also."
+     },
+     {
+      "doc": "T3",
+      "quote": "So I will not focus that much on export now, because I have low hanging fruits."
+     }
+    ],
+    "watch": "Exports are explicitly deferred until the larger plant and a foreign partner are in place, so they may stay negligible for years."
+   },
+   {
+    "name": "Own-brand CNC controller (Macatrol)",
+    "kind": "technology",
+    "what": "Almost all machines use FANUC, Siemens or Mitsubishi controls. On about 1% of machines the company fits a controller from another maker under its own label, to build a reference base for possibly making controls itself after five years. The presentations describe Macatrol as an in-house controller that deepens its intellectual property.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not dated; described as already started on the May 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The presentation calls Macatrol an in-house controller, while on the May 2026 call management described it as white-labelling of another brand on about 1% of machines.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It is used on about 1% of machines and management speaks of manufacturing controls only after five years.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "For 1% some of the reputed brand, right now we are doing the white labelling to create our own brand."
+     }
+    ],
+    "watch": "The controller is bought in and relabelled today; any real in-house control business is at least five years away by management's own account."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Total new orders received in Q1 FY27 across the ordinary product range, against ₹95 crore executed in the quarter. This is aggregate inflow, not a single contract.",
+    "customer": null,
+    "value_cr": 145,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "See, in front of a new order of INR145 crores, we gave an execution of INR95 crores."
+   },
+   {
+    "date": null,
+    "what": "A customised machine order from Hindustan Aeronautics, with about six months to build.",
+    "customer": "HAL",
+    "value_cr": 3,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Recently we have a INR3 crore machines order from HAL but it will take six months."
+   },
+   {
+    "date": null,
+    "what": "A single order for one simultaneous 5-axis machine, a machine class the company has only begun to sell.",
+    "customer": null,
+    "value_cr": 2,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "Recently, we have one order of INR 2 crores, one machine value of INR 2 crores."
+   },
+   {
+    "date": null,
+    "what": "Defence orders in hand, to be executed in FY27. No value was given on this call; the defence order book was put at about ₹20 crore in July 2026.",
+    "customer": "HAL, rifle factories and ordnance factories",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Manish ji, exactly right now, we have good orders of HAL. We have good orders of the rifle factories and some of the ordnance factory."
+   },
+   {
+    "date": null,
+    "what": "First orders from large corporate buyers, with 10-20% payable after commissioning. No value stated.",
+    "customer": "Hero, Kirloskar, Graphite India",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "And recently in the last few months, we are entertaining the customer like Hero, Kirloskar, Graphite India."
+   },
+   {
+    "date": null,
+    "what": "First export orders through newly appointed foreign dealers after the EMO Hannover exhibition. No value stated.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "As you know that we participate in the EMO Exhibition in Germany and from this exhibition, we received few orders from the few dealers we appointed."
+   }
+  ],
+  "order_book": {
+   "value_cr": 476,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "Pending order book as of Q2 stands at INR 476 crores, reflected 36% y-o-y growth."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Unnamed foreign machine-tool makers (German companies among them); NDAs signed with three",
+    "what": "Talks on technology transfer with royalty and buy-back, to make the partners' machines in India; not yet signed.",
+    "opens": "Import-substitute, higher-priced machines that India does not make, and later exports through the partner.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Mahek ji, recently we had a discussion in Germany with a few companies and they are also participating in January exhibition in India."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "An unnamed controller maker",
+    "what": "White-labelling of the supplier's CNC controller under Macpower's own brand on about 1% of machines, with possible technology collaboration later.",
+    "opens": "A reference base for an own-brand controller, which management might manufacture after five years.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "And this company is ready to build some kind of the collaboration for technology also, but it is a long result."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "An unnamed NBFC",
+    "what": "A customer-financing scheme under which the lender paid the company quickly while the buyer's bank loan was processed. In October 2026 management said the scheme is no longer valid and it no longer dispatches on such letters.",
+    "opens": "Faster collection from small customers; it raised finance cost in FY26 and has since been stopped.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "So I think we launched one scheme for our customers and we had one tie-up with one NBFC."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Indian demand for machine tools exceeds domestic supply. Management cites consumption of ₹38,000-40,000 crore against production of ₹16,000 crore, expects consumption above ₹50,000 crore by 2030, and says its own problem is delivery, not orders.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "So, demand wise, Vinit ji, I am seeing that India will not catch up the demand in coming 5 to 7 years."
+   },
+   {
+    "condition": "The company raised prices by 4-6% from 1 June 2026 and says customers are not resisting; the benefit is expected to show from Q3 FY27, as Q2 was executed on old orders and old inventory.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, in today's date, the order received in the last two months, there is not a single order that is of the old price."
+   },
+   {
+    "condition": "Higher metal prices and a weaker currency have pushed up the price of imported machines, shifting some demand to domestic makers.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, I think the import percentage has shrunk a little and the domestic player has got the opportunity."
+   },
+   {
+    "condition": "The Viksit Gujarat Industrial Policy 2026 gives a capital subsidy of up to 25% and a 7% interest subsidy on the company's new plant, which led it to raise the project from ₹30-35 crore to ₹50 crore.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F006",
+    "quote": "Capital Subsidy: Up to 25% on Plant & Machinery and Building."
+   },
+   {
+    "condition": "Gujarat's defence and aerospace policy has lapsed and its replacement has not been issued, which is holding up the 60-acre land allotment at a concessional rate.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The hurdle is there is no policy."
+   }
+  ],
+  "summary": "Little here is a new business; what is new is capacity and mix in the same CNC machine business. Capacity went to 2,500 machines in November 2025, a 13-acre leased site with ₹50 crore of investment is under construction for the end of Q2 FY28, and the premium NEXA range has gone from almost negligible to about 40% of a ₹476 crore order book. Management raised FY27 growth guidance in steps from 28-30% to about 35% and promises 25-30% a year for three years, which against ₹401 crore of trailing sales depends mostly on the new plant, since the existing one is about 95% full and gives visibility of about ₹500 crore. On earnings, it speaks of EBITDA margin above 20% (16.6% now) once scale and in-house component making are in place, helped by a 4-6% price rise and state subsidies, but that is after the new capacity, not this year. The genuinely new-to-company items — a foreign technology tie-up, exports, simultaneous 5-axis machines and the 60-acre defence-policy site — are tiny or unsigned, and management says it is deliberately deferring them. Still unproven are the size of the new plant (to be disclosed on the Q3 call), whether it starts on time, and whether NEXA lifts realisation, which has stayed near ₹20 lakh. The company is also turning away 10-20 machine orders a month for want of capacity.",
+  "nothing_new_because": null
+ }
+}

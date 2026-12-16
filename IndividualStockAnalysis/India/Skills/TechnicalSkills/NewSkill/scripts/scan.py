@@ -230,7 +230,7 @@ def record(co: R.Co, rating: dict) -> dict:
         "read": co.reading is not None, "read_at": co.reading_meta.get("read_at"), "given": co.reading_meta.get("given"),
         "summary": r.get("summary"), "business_today": r.get("business_today"), "nothing_new_because": r.get("nothing_new_because"),
         "new_things": [slim(it) for it in bz["items"]],
-        "orders": [{k: o.get(k) for k in ("date", "what", "customer", "value_cr", "new_segment", "doc", "quote", "found", "figure_found", "of_sales", "of_book", "large")} for o in od["orders"]],
+        "orders": [{k: o.get(k) for k in ("date", "what", "customer", "value_cr", "unmatched_cr", "new_segment", "doc", "quote", "found", "figure_found", "of_sales", "of_book", "large")} for o in od["orders"]],
         "orders_total_cr": od["total_cr"], "orders_total_of_sales": od["total_of_sales"],
         "order_book_cr": od["book_cr"], "order_book_of_sales": od["book_of_sales"], "order_book": od["book"],
         "partnerships": [{k: q.get(k) for k in ("date", "kind", "with", "what", "opens", "value_cr", "doc", "quote", "found")} for q in r.get("partnerships") or []],
@@ -377,9 +377,13 @@ def orders_lines(co: R.Co, r: dict) -> list[str]:
     if od["orders"]:
         L += ["", "The year's larger orders, as the documents give them:", ""]
         L += table(["When", "What", "Customer", "Value", "Of a year's sales", "Of the order book", "A new segment?"],
-                   [[long_date(o.get("date")) if o.get("date") else "—", clip(o.get("what"), 200), o.get("customer") or "—", crore(o["value_cr"]),
+                   [[long_date(o.get("date")) if o.get("date") else "—", clip(o.get("what"), 200), o.get("customer") or "—",
+                     crore(o["value_cr"]) if o["value_cr"] is not None else (crore(o["unmatched_cr"]) + "*" if o.get("unmatched_cr") is not None else "—"),
                      (pct(o["of_sales"], False) + (" — large" if o["large"] else "")) if o["of_sales"] is not None else "—",
                      pct(o["of_book"], False) if o["of_book"] is not None else "—", "yes" if o.get("new_segment") else ""] for o in od["orders"]], "llllrrl")
+        if any(o.get("unmatched_cr") is not None for o in od["orders"]):
+            L += ["", "\\* The reading's figure, which could not be matched to a figure written out in the document (a number in a table or a chart): "
+                  "shown, and left out of the shares and the sum."]
         if od["total_of_sales"]:
             L += ["", f"Those with a stated value add up to {crore(od['total_cr'])}: {pct(od['total_of_sales'], False, 0)} of the sales of the last four quarters."]
         L += ["", "From the documents:", ""] + [quote_line(co, o) for o in od["orders"][:6]]

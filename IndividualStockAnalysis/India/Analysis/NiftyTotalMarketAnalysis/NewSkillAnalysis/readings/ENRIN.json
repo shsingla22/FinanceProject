@@ -1,0 +1,717 @@
+{
+ "symbol": "ENRIN",
+ "stamp": "f71dafca164e00488159397f1ade65da",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:44:28",
+ "usage": {
+  "input": 88777,
+  "output": 15434,
+  "seconds": 138
+ },
+ "cost_usd": 1.327576,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 10244.0,
+   "sales_prev_ttm_cr": 7828.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3453.0,
+   "sales_growth_latest_quarter": 0.3049886621315192,
+   "opm_pct": 24.0,
+   "industry": "Heavy Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 87
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-12-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106876731",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106633804",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2025-12-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106469318",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-27",
+    "title": "Investor presentation",
+    "doc_id": "106872292",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-22",
+    "title": "Investor presentation",
+    "doc_id": "106787132",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Outcome of Board Meeting — Siemens Energy India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106453345",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Updates — 'Non-applicability of disclosure of Related Party Transactions under Regulation 23(9) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106453356",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Updates — 'Dividend'.",
+    "doc_id": "106453361",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Updates — 'Appointment of Secretarial Auditors'.",
+    "doc_id": "106453363",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Updates — 'Communication in respect of TDS on Dividend for FY 2024-25'.",
+    "doc_id": "106469495",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106501157",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Board meeting held on February 13, 2026.",
+    "doc_id": "106533626",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106533636",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Siemens Energy India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106533648",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106533688",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 27, 2026, inter alia, for change in Senior Management Personnel of the Company.",
+    "doc_id": "106571026",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Siemens Energy India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106622978",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Change in Management — change in Senior Management Personnel",
+    "doc_id": "106623022",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome",
+    "doc_id": "106658655",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Siemens Energy India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106729846",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "News Verification — The Exchange has sought clarification from Siemens Energy India Limited with respect to recent news item captioned Siemens Energy India advances cleaner high-voltage grid infrastructure with its Blue portfolio. The response from the Company is awaited.",
+    "doc_id": "106774789",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "News Verification — The Exchange has sought clarification from Siemens Energy India Limited with respect to recent news item captioned Siemens Energy India advances cleaner high-voltage grid infrastructure with its Blue portfolio. The response from the Company is attached.",
+    "doc_id": "106775883",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106806623",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106812375",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Resignation — change in theSenior Management of the Company.",
+    "doc_id": "106836557",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Outcome of Board Meeting — Siemens Energy India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106870893",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106870920",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Updates — \"Communication in respect of TDS on dividend for FY 2025-26\"",
+    "doc_id": "106886670",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Siemens Energy India is a pure-play energy-technology company that makes and services power transmission equipment (transformers, switchgear, substations, STATCOM grid stabilisation, HVDC VSC) and power generation equipment (industrial steam turbines, plus service and upgrades of its installed turbine fleet). Its customers are utilities, industries (metals, cement, oil and gas, sugar, paper), data centres and infrastructure. In FY26 (October 2025 to September 2026) revenue was ₹102.4 billion (about ₹10,240 crore), of which Power Transmission was 58.7% and Power Generation 41.3%. By type, Solutions were 41.7%, Products 35.9% and Services 22.4%; domestic sales were 70% and exports 30%.",
+  "new": [
+   {
+    "name": "Exports of transformers and switchgear through the Siemens Energy global network",
+    "kind": "geography",
+    "what": "Exports rose from 23% to 30% of revenue in FY26, about ₹32 billion, mostly transmission products. They include transformers for US data centres and renewable projects, large transformer and reactor projects for renewable generators in Europe and the UK, and switchgear to Africa (Nigeria) and the Middle East. Management says exports earn better prices than domestic sales and were one driver of the 370 basis point margin gain. The company does not control this business: it sells outside South Asia only when the parent, Siemens Energy, asks it to.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Export share was 23% of revenue in FY25 and rose to 30% in FY26; US data-centre and renewable transformer orders were first described on the May 2026 call.",
+    "numbers": {
+     "revenue_cr": 3200,
+     "revenue_period": "FY26 (October 2025 to September 2026)",
+     "share_of_sales_pct": 30,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No target; management said it does not disclose forward growth in exports but \"would like to have a growing participation in the exports market\".",
+     "market": null
+    },
+    "numbers_note": "Management gave the export figure as 'more or less around Rs. 32 billion', converted at 1 crore = 10 million. No export growth rate or export order book is stated.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Exports are already 30% of FY26 revenue (about ₹3,200 crore of ₹10,244 crore), up from 23% a year earlier. Transformer and switchgear capacity is being doubled from 2027, and management wants a growing export share.",
+    "earnings_effect": "Higher margin than domestic business. Management cites better price realisation on exports and calls the export mix a 'kicker' to profitability; reported operating margin rose from 18.0% to 21.7% (underlying 16.7% to 20.2%).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In the middle, if you look at the geographic mix, you will see that the contribution from exports has increased significantly from 23% to 30% in our revenue, which translates to more or less around Rs. 32 billion in value terms."
+     },
+     {
+      "doc": "T1",
+      "quote": "All the exports that we do, this is driven by Siemens Energy, our global company, global shareholder, to decide where we sell what."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, that's actually giving us a kicker in terms of the profitability."
+     }
+    ],
+    "watch": "Export volume is allocated by the parent rather than won by the company, so it can fall if Siemens Energy routes orders to other factories, or if US data-centre and renewable demand or regulation turns."
+   },
+   {
+    "name": "Doubling of the Kalwa transformer and Chhatrapati Sambhajinagar switchgear factories",
+    "kind": "capacity",
+    "what": "Two brownfield expansions costing ₹7.4 billion in total are doubling power-transformer capacity at Kalwa (from 15,000 to 30,000 MVA) and switchgear capacity at Chhatrapati Sambhajinagar. Management says they are about to be concluded and will start operating in 2027. They let the company convert its ₹203.6 billion backlog faster and take more domestic and export orders.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Announced before the December 2025 analyst meet; operations expected to start in 2027, around mid-year per the May 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 740,
+     "target": "Capacity 2x at both factories; Kalwa from 15,000 to 30,000 MVA.",
+     "market": null
+    },
+    "numbers_note": "₹7.4 billion is the combined investment for both expansions, converted at 1 crore = 10 million. The documents give no revenue expected from the added capacity.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (2x at both sites) but no revenue per unit of capacity and no split of sales by factory. The only reference points are that Products were 35.9% of FY26 revenue and the Power Transmission backlog is ₹146.1 billion.",
+    "earnings_effect": "Not stated for these plants specifically. Management attributes recent margin gains to operating leverage from higher volumes and to export mix, both of which more capacity would feed.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "These expansions are about to be concluded and start operations next year, and in both of them, we are doubling the capacity of these factories."
+     },
+     {
+      "doc": "T2",
+      "quote": "One of it is in Kalwa, nearby Mumbai, where we are now, and here we are doubling the capacity from 15,000 to 30,000 MVA."
+     }
+    ],
+    "watch": "The plants are not yet running, and an analyst on the latest call raised that transformer pricing has plateaued and that industry supply may catch up with demand by about 2030."
+   },
+   {
+    "name": "Ujjain greenfield power-transformer factory",
+    "kind": "capacity",
+    "what": "The board approved about ₹2,060 crore in February 2026 for a new power-transformer factory of roughly 30,000 MVA, which management says will again double transformer capacity. The site is now fixed at Ujjain, Madhya Pradesh, and the land has been bought. Construction is to start in 2027 and the factory should be ready around 2031.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval on 13 February 2026; land purchase reported on the November 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2060,
+     "target": "Approx. 30,000 MVA of capacity, to be added tentatively from FY 2030 to FY 2032.",
+     "market": "CEA plan of 828 GVA of added transformation capacity by 2035-36, with estimated transmission investment of about INR 8 trillion (company presentation)."
+    },
+    "numbers_note": "The filing states the investment directly in crore. No revenue figure is given for the factory.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The filing puts the capacity addition at FY 2030 to FY 2032 and management says the factory should be ready around 2031, so it adds essentially nothing to sales three years out. Its contribution comes later.",
+    "earnings_effect": "Investment phase: about ₹2,060 crore of capital spending with no revenue until around 2031. The effect on margins is not stated.",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "Approved an investment of around Rs. 2,060 crore towards new power transformer factory."
+     },
+     {
+      "doc": "T1",
+      "quote": "The factory that you are referring to is the Ujjain factory that should be ready around 2031."
+     },
+     {
+      "doc": "T1",
+      "quote": "we just signed and bought the land in Madhya Pradesh, so that we start this construction sometime next year as well."
+     }
+    ],
+    "watch": "Construction has not started, and the capacity arrives around 2031, when an analyst suggested the transformer supply-demand gap may have closed or turned to overcapacity."
+   },
+   {
+    "name": "800 kV HVDC VSC technology",
+    "kind": "technology",
+    "what": "The company bids only for VSC-type HVDC projects, not the LCC type, so it has been shut out of India's 800 kV long-distance HVDC lines. Management says the government or regulator has now decided to bring in 800 kV VSC, that the first such project is planned for 2027, and that it has developed the technology mainly for India. No order has been won yet.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Regulatory decision and first planned project disclosed on the November 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"So then we will be a major player in the HVDC as well.\"",
+     "market": "In December 2025 management expected one to two HVDC projects a year in India, mostly LCC, with perhaps one VSC project every second year."
+    },
+    "numbers_note": "No project value, order or revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no project size or revenue. The only sizing is management's earlier view of one to two Indian HVDC projects a year, with the first 800 kV VSC project merely planned for next year.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And here I would like to call out the decision of the government, or the regulator, to bring the HVDC 800 kV VSC that will allow SEIL to participate in the HVDC projects."
+     },
+     {
+      "doc": "T1",
+      "quote": "We were not in, but now we saw the first project being planned for next year with the VSC 800."
+     },
+     {
+      "doc": "T1",
+      "quote": "And this is a technology that we have developed fundamentally for India and we are ready to meet when this project comes out."
+     }
+    ],
+    "watch": "The first project is only planned, the technology is unproven at 800 kV in India, the converter semiconductors (IGBTs) are imported, and the company still has to win the tender."
+   },
+   {
+    "name": "Synchronous condensers (SynCons) for grid stabilisation",
+    "kind": "product",
+    "what": "Synchronous condensers are a grid-stabilisation product needed alongside STATCOMs as renewables grow. India's first SynCon award came in the past year, and the company says it is participating in tenders. It has to import the generators and is looking at options to localise; the documents do not say it has won an order.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Management expected India's first SynCon project during calendar 2026; participation was confirmed on the November 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no order, revenue or market value for synchronous condensers.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are participating in the SynCons. The challenge here is that we have to import our generators."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, first projects will most likely use an imported machines and forward we’ll have to see how the market will shape and what is the volume that may justify the localization."
+     }
+    ],
+    "watch": "No order is disclosed, and reliance on imported generators may leave it less competitive than rivals with local machines."
+   },
+   {
+    "name": "1,100 kV ultra-high-voltage AC equipment",
+    "kind": "technology",
+    "what": "India is reviving ultra-high-voltage AC transmission (an analyst cited 1,150 kV lines announced in October 2026). Management says it has the technology, that its equipment was tested in India about 15 years ago, and that it is planning factory capacity for it. No orders are disclosed.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Discussed on the November 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No project value, order or revenue is given for 1,100 kV equipment.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And this technology we do have, and we do have the capability to serve the market."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we are planning these capacities in our factories, so that we keep a share of wallet on these 1100 kV as well."
+     }
+    ],
+    "watch": "This is a pipeline with no orders, and the same technology was tested in India 15 years ago and did not go forward then."
+   },
+   {
+    "name": "Data centres as a customer class",
+    "kind": "customer_class",
+    "what": "The company supplies transformers for US data centres (directly and via renewable generators feeding them) and has delivered a 220 kV GIS substation for a data centre in Maharashtra. In India its role is limited to grid connection, substations and stabilisation, not captive generation. Management says the exposure today is not material.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "US data-centre transformer orders were described on the May 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "India data centres are about 1.5 GW today with a provisional forecast of around 10 GW by 2030 (management, November 2026)."
+    },
+    "numbers_note": "No revenue or order value for data centres is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management gives no figure and says exposure today is 'not relevant' to the overall numbers. The only sizing is India's data-centre capacity of about 1.5 GW, forecast at about 10 GW by 2030.",
+    "earnings_effect": "Not stated separately; data-centre transformer exports form part of the higher-margin export mix.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And our exposure today is actually not relevant in the overall scheme of things and the overall numbers that we have."
+     },
+     {
+      "doc": "T2",
+      "quote": "But I also can talk about the transformer orders for U.S. where the U.S. market is booming with the expansion of data centers."
+     }
+    ],
+    "watch": "The exposure is small by management's own account, and an analyst flagged new US regulation after the midterm elections as a risk to data-centre demand."
+   },
+   {
+    "name": "SF6-free 'Blue' high-voltage switchgear",
+    "kind": "product",
+    "what": "The 'Blue' portfolio is high-voltage switchgear insulated with clean air instead of the greenhouse gas SF6. The company completed what it calls India's first SF6-free Blue circuit-breaker retrofit, at Goa, in FY26. Management described this in December 2025 as a longer-term shift for the transmission industry.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First Indian retrofit reported in FY26; news item on the Blue portfolio in September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents report one retrofit and give no revenue, order or market figure.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "SF₆-free Blue circuit breaker retrofit at Goa"
+     },
+     {
+      "doc": "F016",
+      "quote": "Siemens Energy India advances cleaner high-voltage grid infrastructure with its Blue portfolio"
+     },
+     {
+      "doc": "T3",
+      "quote": "As you might know Circuit Breakers are normally isolated by SF6."
+     }
+    ],
+    "watch": "Only one project is reported, and management itself called the move away from SF6 a longer shot."
+   },
+   {
+    "name": "Local-for-global engineering and R&D services for the parent",
+    "kind": "business_line",
+    "what": "The company sells engineering, R&D, project-execution and back-office work, largely as man-hours, to Siemens Energy's global operations; examples include HVDC control engineering for a UK project and nuclear modernisation work for the US. About 1,500 people worked on engineering in December 2025, up from roughly 600 to 750 in FY23. Management says the parent is investing in and depending on this, but that it remains a small part of services.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Engineering headcount has grown since FY23; management called the global part 'still small' in December 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Revenue from local-for-global work is not disclosed; total Services were 22.4% of FY26 revenue, mostly domestic.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given; management says most of the 22.4% services share is domestic installed-base work and the global part is small and depends on demand from the parent.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Just to give you a number. We have in India 1500 people working on engineering."
+     },
+     {
+      "doc": "T1",
+      "quote": "And also, the parent is investing and also dependent on us on that."
+     }
+    ],
+    "watch": "Growth depends entirely on how much work the parent chooses to send to India, and management would not give hiring numbers."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Two large 765 kV air-insulated substation projects booked in Q4 FY26, marking a return to this type of large construction-heavy project.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "But, whenever we see a good opportunity, we go for that, and we were fortunate to win and book two large projects on the 765 kV."
+   },
+   {
+    "date": null,
+    "what": "Three of the six STATCOM grid-stabilisation projects awarded in India in FY26, including two in Maharashtra, the first state-implemented STATCOMs.",
+    "customer": "Not named; two are for Maharashtra state implementation",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "meaning that out of six projects that were out, we won three of them, including two in Maharashtra, the first time that a state-implemented STATCOM, and Siemens Energy was able to win that."
+   },
+   {
+    "date": null,
+    "what": "Two large industrial steam turbines of 180 MW each for a metals company, to be made at Vadodara.",
+    "customer": "A large metals company (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We have won two large steam turbines of 180 megawatts in the metals sector."
+   },
+   {
+    "date": null,
+    "what": "Order for 13 large 500 MVA, 765 kV transformers for grid expansion.",
+    "customer": "The largest utility in the country (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "especially from the largest utility, where we got an order for 13 large transformers of 500 MVA, 765 kV."
+   },
+   {
+    "date": null,
+    "what": "Export orders for transformers and reactors for US data centres and for large renewable generators in Europe and the UK.",
+    "customer": "Not named; routed through Siemens Energy",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In terms of export, we were winning projects not only for US data centers, but also for renewable generators in Europe and UK; very large projects over there."
+   },
+   {
+    "date": null,
+    "what": "Services and upgrade order for the installed turbine fleet of India's largest thermal utility.",
+    "customer": "India's largest thermal utility (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Services & upgrade order from India's largest thermal utility"
+   },
+   {
+    "date": null,
+    "what": "Projects to replace gas-driven compressors with electric motors for oil and gas operations.",
+    "customer": "Oil and gas customers (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "And in the oil and gas industry, we won projects to electrify compressors."
+   },
+   {
+    "date": null,
+    "what": "Switchgear export projects for grid expansion in Africa, including Nigeria.",
+    "customer": "Not named",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "So we won projects like in Nigeria, where we are exporting our products from India to expansions of the grid in Africa as well."
+   },
+   {
+    "date": null,
+    "what": "Waste heat recovery power solution for a cement company in north-east India (first half of FY26).",
+    "customer": "A cement company (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "one waste heat recovery solution for a cement company in the northeast of India."
+   }
+  ],
+  "order_book": {
+   "value_cr": 20360,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "We closed the year with a backlog, as Guilherme mentioned, with Rs. 200 plus billion of order backlog, which is up Rs. 42 billion, i.e., 26% year-on-year from the Rs. 162 billion where we closed the previous year."
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "India's electrification build-out: peak demand is planned to rise from about 270 GW to 459 GW by 2035-36, with an estimated investment of more than ₹50 trillion across generation, transmission and storage.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "So, moving forward, what we see is that the electrification in India drives an unprecedented cycle of investment."
+   },
+   {
+    "condition": "The Indian STATCOM tender market shrank sharply in FY26 (about 56% by volume, per management), although the company kept a 50% share.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And in FY26, there was a considerable reduction in the number and size of the STATCOMs."
+   },
+   {
+    "condition": "The government or regulator is bringing 800 kV VSC technology into Indian HVDC, opening a segment that was previously LCC-only and closed to the company.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And we believe that as we are successful with the VSC 800, LCC 800 should be definitely phased out also in India."
+   },
+   {
+    "condition": "Transformer and grid-equipment supply is tight worldwide, but manufacturers are adding capacity and the gap is expected to narrow; management had earlier said prices were holding.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And of course, as OEMs are putting more capacity, this gap will be closing. But, demand is also growing on the other side of the equation."
+   },
+   {
+    "condition": "Global geopolitical and policy volatility (Middle East disruption, oil prices, US midterms and data-centre regulation).",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "the global scenario remains super volatile and unpredictable"
+   }
+  ],
+  "summary": "Little here is a wholly new business; the largest change is how fast exports have grown. Exports reached 30% of FY26 revenue (about ₹3,200 crore) from 23% a year earlier, on transformers for US data centres and European and UK renewables and switchgear for Africa, and management says they carry better prices and helped lift operating margin from 18.0% to 21.7%. Part of that margin gain was foreign-exchange, commodity and one-time items; the underlying margin was 20.2%, and exports are allocated by the parent, not won by the company. The second change is capacity: the Kalwa transformer and Sambhajinagar switchgear factories double from 2027 (₹740 crore), and a ₹2,060 crore Ujjain transformer plant follows around 2031, against a backlog of ₹20,360 crore, about two years of revenue. Several technology openings are unproven and unsized: 800 kV HVDC VSC (first project only planned for 2027), synchronous condensers (generators imported, no order disclosed), 1,100 kV AC and SF6-free switchgear. Data-centre exposure is, in management's words, not relevant to the numbers today, and nuclear steam turbines remain an intention with no step taken. Against these, the STATCOM market fell sharply in FY26 and analysts questioned whether transformer pricing has plateaued.",
+  "nothing_new_because": null
+ }
+}

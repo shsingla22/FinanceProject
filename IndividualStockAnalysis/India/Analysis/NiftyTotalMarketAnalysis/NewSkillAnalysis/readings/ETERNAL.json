@@ -1,0 +1,720 @@
+{
+ "symbol": "ETERNAL",
+ "stamp": "dea2788c5fa91b5a46fc4e991dd5f9ae",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:25:38",
+ "usage": {
+  "input": 78309,
+  "output": 11537,
+  "seconds": 105
+ },
+ "cost_usd": 1.087952,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 77956.0,
+   "sales_prev_ttm_cr": 31995.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 24138.0,
+   "sales_growth_latest_quarter": 0.776158940397351,
+   "opm_pct": 3.1,
+   "industry": "E-Retail/ E-Commerce",
+   "broad_industry": "Retailing",
+   "market_value_rank": 24
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106830405",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106715219",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106611018",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106508455",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "Updates — Company s statement on the Implementation of the Code on Social Security, 2020.",
+    "doc_id": "106452486",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — the order received from Deputy Commissioner (ST), State Special Circle-I, Andhra Pradesh",
+    "doc_id": "106461256",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — the liquidation of Zomato Media Private Limited, wholly owned subsidiary of the Company located in Sri Lanka and Zomato Internet Hizmetleri Ticaret Anonim Sirketi, step down subsidiary of the Company located in Turkey",
+    "doc_id": "106464479",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — Eternal Limited has filed with Exchange ESG rating assigned by NSE Sustainability Ratings & Analytics Limited",
+    "doc_id": "106465258",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — incorporation of Eternal General Service Foundation, a wholly owned subsidiary of the Company",
+    "doc_id": "106471654",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "General Updates — Eternal Limited has filed with Exchange order received from Additional Commissioner of State Tax (Appeals), West Bengal.",
+    "doc_id": "106489421",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — 2 orders received from Additional Commissioner of State Tax (Appeals), West Bengal.",
+    "doc_id": "106492051",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "News Verification — The Exchange has sought clarification from ETERNAL LIMITED with respect to recent news item captioned Swiggy, Eternal shares off day's high as reports say Blinkit removes 10-minute delivery deadline. The response from the Company is awaited.",
+    "doc_id": "106496002",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "News Verification — The Exchange has sought clarification from ETERNAL LIMITED with respect to recent news item captioned Swiggy, Eternal shares off day's high as reports say Blinkit removes 10-minute delivery deadline. The response from the Company is attached.",
+    "doc_id": "106496559",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "News Verification — The Exchange has sought clarification from ETERNAL LIMITED with respect to recent news item captioned Zomato leases 270,000 sq ft office in Gurugrams Intellion Park. The response from the Company is awaited.",
+    "doc_id": "106503343",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — Outcome of board meeting dated January 21, 2026",
+    "doc_id": "106503515",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Updates — Letter from Deepinder Goyal to the shareholders.",
+    "doc_id": "106503516",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Updates — 'shareholders letter'.",
+    "doc_id": "106503527",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106503534",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Change in Management — change in management.",
+    "doc_id": "106503541",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "News Verification — The Exchange has sought clarification from ETERNAL LIMITED with respect to recent news item captioned Zomato leases 270,000 sq ft office in Gurugrams Intellion Park. The response from the Company is attached.",
+    "doc_id": "106505206",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — the order received from Deputy Commissioner, State Tax, Lucknow, Uttar Pradesh.",
+    "doc_id": "106522101",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — the dissolution of Zomato Netherlands B.V., a step-down subsidiary of the Company.",
+    "doc_id": "106523336",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Cessation — Further to intimation dated January 21, 2026, please find attached resignation letter.",
+    "doc_id": "106524523",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "News Verification — The Exchange has sought clarification from ETERNAL LIMITED with respect to recent news item captioned Zomato launches AI-powered hotline to simplify delivery partner onboarding. The response from the Company is awaited.",
+    "doc_id": "106528024",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Change in Management — Outcome of board meeting dated February 10, 2026.",
+    "doc_id": "106528094",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "News Verification — The Exchange has sought clarification from ETERNAL LIMITED with respect to recent news item captioned Zomato launches AI-powered hotline to simplify delivery partner onboarding. The response from the Company is attached.",
+    "doc_id": "106530614",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — Eternal Limited has filed with the exchange extract of newspaper publications.",
+    "doc_id": "106531531",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — Eternal Limited has informed exchange regarding orders received from Additional Commissioner, CGST Gurugram Commissionerate, Gurugram, Haryana and Assistant Commissioner, Ranchi, Jharkhand",
+    "doc_id": "106560723",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting dated April 28, 2026.",
+    "doc_id": "106602534",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — Eternal limited has filed with exchange shareholders letter dated April 28, 2026",
+    "doc_id": "106602543",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Sale or disposal — asset transfer agreement entered between the Company and Wasteland Entertainment Private Limited, wholly owned subsidiary.",
+    "doc_id": "106602561",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "General Updates — order received from Deputy Commissioner (ST), State Special Circle-I, Andhra Pradesh",
+    "doc_id": "106659898",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Outcome of board meeting dated July 22, 2026.",
+    "doc_id": "106706454",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — Eternal Limited has filed with exchange copy of shareholders letter dated July 22, 2026.",
+    "doc_id": "106706459",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Sale or disposal — business transfer agreement between Company and Carthero Technologies Private Limited, wholly owned subsidiary of the Company.",
+    "doc_id": "106706473",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Updates — Eternal Limited has filed with the exchange Code of practices and procedures for fair disclosure of unpublished price sensitive information.",
+    "doc_id": "106706573",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — Eternal Limited has informed the stock exchange regarding dispatch of physical communication to shareholders who have not registered their email address.",
+    "doc_id": "106718116",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Eternal Limited has filed with Exchange ESG rating assigned by CRISIL ESG Credit Rating & Analytics Limited",
+    "doc_id": "106767745",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — Eternal Limited has filed with exchange ESG rating assigned by Niche Ninety Nine Capability and Certifications (OPC) Private Limited",
+    "doc_id": "106784374",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Outcome of Board Meeting — Outcome of board meeting dated October 21, 2026.",
+    "doc_id": "106823374",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "General Updates — Eternal Limited has filed with exchange copy of shareholders letter dated October 21, 2026.",
+    "doc_id": "106823380",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Sale or disposal — Eternal Limited has informed exchange regarding proposed restructuring, acquisition and divestment.",
+    "doc_id": "106823393",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Eternal Limited has filed with exchange ESG Rating assigned by NSE Sustainability Ratings and Analytics Limited.",
+    "doc_id": "106875589",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Updates — general update",
+    "doc_id": "106877066",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — acquisition of shares of Vivish Technologies Private Limited and sale of shares of Adonmo Private Limited.",
+    "doc_id": "106878668",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — Eternal Limited has filed with exchange ESG rating assigned by CFC Finlease Private Limited.",
+    "doc_id": "106884053",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Eternal (formerly Zomato) runs consumer internet businesses in India: Zomato food delivery, Blinkit quick commerce (groceries and general merchandise delivered from dark stores), District (dining-out, movies, events and other going-out bookings) and Hyperpure (supplies to restaurants). Smaller initiatives such as Bistro, Nugget and dark.ai sit outside the main segments; dark.ai's costs are booked in an 'Others' segment. Reported sales were ₹77,956 crore in the four quarters to September 2026 against ₹31,995 crore in the four before, a jump the company attributes mainly to Blinkit now owning the inventory it sells. The documents do not state each segment's share of sales.",
+  "new": [
+   {
+    "name": "Blinkit shift to owning inventory (1P model)",
+    "kind": "business_line",
+    "what": "From Q1FY26 Blinkit moved from a marketplace to owning the goods it sells. Reported revenue now includes the full value of goods sold, not just a commission. Management says about 90-95% of the business is now 1P and that this is the steady state. This is the main reason reported sales more than doubled, so much of the jump is an accounting change, not underlying growth.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Q1FY26 onwards; steady state of about 90-95% 1P reached by October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Margin benefit of not more than 1% (of NOV), half already accrued by January 2026 and the rest within six to nine months; net working capital of 14 days now, about 12 days at steady state",
+     "market": null
+    },
+    "numbers_note": "The documents do not give quick commerce revenue separately. Company sales of ₹77,956 crore against ₹31,995 crore are from the figures supplied with the task.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Company sales rose from ₹31,995 crore to ₹77,956 crore, and the shareholder letters say the sharp increase is mainly due to the 1P shift in quick commerce. Goods sold by Blinkit are therefore already a large part of reported sales.",
+    "earnings_effect": "Management said the move adds up to about 1% to quick commerce margin and no more. It inflates reported revenue, so the reported operating margin (3% in the latest quarter) is on a much larger sales base. No further working capital build is expected.",
+    "evidence": [
+     {
+      "doc": "F013",
+      "quote": "Sharp increase in YoY consolidated Adjusted Revenue growth mainly on account of shift to inventory ownership in quick commerce from Q1FY26 onwards, where Revenue now also includes the full monetary value of goods sold as per Ind AS (and not just the marketplace commission)."
+     },
+     {
+      "doc": "T1",
+      "quote": "Jignanshu, we are at that steady state now where about 90-95% is 1P, and we don't expect any more incremental working capital change on that account, if that was your question."
+     },
+     {
+      "doc": "T4",
+      "quote": "Sachin, the full benefit should accrue in the next six to nine months, and the benefit will not be more than 1%."
+     }
+    ],
+    "watch": "The sales jump is mostly a change in what counts as revenue; once the comparison base also includes 1P sales, reported growth will fall back to the underlying rate."
+   },
+   {
+    "name": "Blinkit accelerated expansion into smaller cities",
+    "kind": "geography",
+    "what": "Blinkit is re-accelerating dark store additions from the October-December 2026 quarter, with the bulk of new stores in tier 2 and tier 3 cities. Management says paybacks there are very good and these markets are less competitive. It has also raised capex per store to about ₹2.5 crore (from ₹1 crore) for larger stores, warehousing and automation. Quick commerce is the company's growth engine and the base for its profit guidance.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Store acceleration starts in the October-December 2026 quarter; three-year growth guidance was given in April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 79,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "60%+ CAGR in quick commerce NOV over three years; 3,000 stores by March; long-term Adjusted EBITDA margin of close to 6% of NOV and EBIT margin of 4%; NOV per store of about INR 11 lakh per day at steady state against INR 9 lakh today; capex of about INR 2.5 crore per store",
+     "market": "Management declined to size it: 37 million monthly transacting users today, with no view on whether that becomes 100, 200 or 350 million"
+    },
+    "numbers_note": "The 79% is year-on-year NOV growth as cited by an analyst on the October 2026 call, which management did not correct; NOV is order value, not reported revenue. Capex per store is a blended figure including warehousing. No total capex figure is given by management.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Quick commerce already drives most of the rise in company sales to ₹77,956 crore under the 1P model. Management guides NOV to compound at 60%+ for three years, far faster than food delivery at about 20%.",
+    "earnings_effect": "Quick commerce reached Adjusted EBITDA breakeven in Q3FY26 and is guided to about 6% of NOV long term, but EBIT was still negative as of July 2026. Management does not expect faster store additions to cut margins in the short term. In April 2026 it accepted an analyst's estimate of roughly 3-3.5% quick commerce margin within the group's $1 billion Adjusted EBITDA guidance for FY29.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Directionally, we've also mentioned in the letter that the bulk of the expansion of these new stores will be in smaller cities."
+     },
+     {
+      "doc": "T1",
+      "quote": "What we have seen so far is that the economics are pretty robust. Paybacks are extremely good in these markets."
+     },
+     {
+      "doc": "T2",
+      "quote": "All these investments are clearly lining up in a way where we now have higher visibility on margins and we think at this point we're likely to end at the higher end of the range that we had guided earlier and hence, the communication."
+     }
+    ],
+    "watch": "Competition is described as high everywhere with five to seven players, and the earlier 100% growth guidance was withdrawn for exactly that reason, so the 60% CAGR and the margin path depend on rivals not deepening discounts."
+   },
+   {
+    "name": "dark.ai",
+    "kind": "product",
+    "what": "A consumer AI product described on the call as a privacy-focused assistant for power users, built by fine-tuning open-source models and putting an application on top. It has been in development for about a year, runs as an internal pilot, and is a few months from launch. Management calls it a zero-to-one bet that it will kill if it does not work.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "In the works for about a year as of October 2026; first disclosed in the Q2FY27 shareholder letter",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Not monetised; costs sit in the 'Others' segment and are described as not very meaningful.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, pricing or target; management says it has no view on whether this becomes big.",
+    "earnings_effect": "Costs are small today. Management's base case is a high gross margin business that largely funds itself, but a strong response could require investment in compute and GPUs to host the models.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It's the latter. We are using open-source models and fine-tuning them and building an application on top of them."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are still a few months away from launch, so we'll see how the go-to-market is."
+     },
+     {
+      "doc": "T1",
+      "quote": "As a base case, we think this could be a high gross margin business, which could fund itself largely and get to profitability pretty soon."
+     }
+    ],
+    "watch": "It is not launched, not priced and has no customers, and management itself says no one has a right to win in this market."
+   },
+   {
+    "name": "Nugget (enterprise AI product)",
+    "kind": "product",
+    "what": "An enterprise AI product business that management says is seeing good traction but is still partly in stealth mode. Losses in it are largely manpower costs. Management expects the next 12 months to show whether it becomes meaningful.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Worked on for several years; discussed on the July 2026 call as still partly in stealth mode",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, customer count or target is disclosed.",
+    "earnings_effect": "Currently a cost, largely manpower, with no revenue disclosed.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "It's an enterprise AI product business and we are seeing good traction in that but it's an evolving market, as you know, the entire AI space."
+     },
+     {
+      "doc": "T2",
+      "quote": "We want to take a couple of more quarters and build our thesis more strongly around this, and then we'll share more about this business going forward."
+     }
+    ],
+    "watch": "Traction is asserted without any figures, so there is nothing yet to size it by."
+   },
+   {
+    "name": "Ether (ether.dev) enterprise AI platform",
+    "kind": "product",
+    "what": "An internally built platform that lets non-engineers build apps, workflows and agents connected to enterprise software, announced in a voluntary note from Deepinder Goyal in December 2026. It is used widely inside Eternal and is presented as being for outside companies too. The company itself says the disclosure is not material information.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Disclosed 2 December 2026; built and used internally over a few months before that",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The only figure is an internal saving of $200k a year (about ₹1.7 crore at an assumed ₹85 per US$) from one app.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No external customers, pricing or revenue are stated; the only evidence is internal use.",
+    "earnings_effect": "Not stated, beyond one internal cost saving of $200k a year.",
+    "evidence": [
+     {
+      "doc": "F040",
+      "quote": "Across Eternal, over a few months, 5,000+ apps, workflows and agents have been built on it, by people with zero engineering backgrounds."
+     }
+    ],
+    "watch": "Nothing in the documents shows any outside customer or revenue, and the excerpt available here is cut off."
+   },
+   {
+    "name": "Bistro (quick food from own kitchens)",
+    "kind": "business_line",
+    "what": "Bistro serves quick, snack-type food from the company's own kitchens and sits in a separate entity outside the food delivery numbers. The company is adding about 10 kitchens a quarter and says older kitchens show improving throughput. Management calls it a small experiment that may be expanded faster once profitability is clearer.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First stores opened some months before January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About 10 kitchens added per quarter; no revenue or profit target",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or kitchen count is disclosed; management describes it as still very small.",
+    "earnings_effect": "Investment phase; order values are much lower than in food delivery and profitability is not yet established.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Broadly, we are adding about 10-odd kitchens in a quarter, that's the pace of expansion there."
+     },
+     {
+      "doc": "T3",
+      "quote": "Bistro is still a small experiment for us."
+     },
+     {
+      "doc": "T4",
+      "quote": "There's a cuisine gap in the market which Bistro fills, and that is also why we don't see this business cannibalizing the Zomato business, wherever we have these stores."
+     }
+    ],
+    "watch": "The economics at low order values are unproven and management is expanding cautiously."
+   },
+   {
+    "name": "District going-out app and District Pass",
+    "kind": "business_line",
+    "what": "District combines dining-out, movies, events, retail stores and activities in one app across five categories; dining-out and movies are the largest. A District Pass membership was launched in Q3FY26 to drive multi-category use, which raised losses that quarter. The board has since approved moving the District technology stack and the Going-out India business into wholly owned subsidiaries.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Start date not stated; District Pass launched in Q3FY26 (October-December 2025)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 20,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "$3 billion NOV in FY30 (about ₹25,500 crore), implying a 30%+ CAGR; losses to fall towards breakeven within four to six quarters of January 2026",
+     "market": null
+    },
+    "numbers_note": "The 20% growth is for Q3FY26 as cited by an analyst. US$ converted at an assumed ₹85. NOV is order value, not revenue; the documents do not give District revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only sizing is a $3 billion (about ₹25,500 crore) NOV target for FY30, but the share of that order value that becomes revenue is not stated. Management also says the customer base and city count will be much smaller than food delivery or quick commerce.",
+    "earnings_effect": "Loss-making; losses rose in Q3FY26 on the District Pass rollout and are guided to decline towards breakeven.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Irrespective of that, as we have mentioned in question 13, we now expect the losses to come down sequentially from here towards breakeven in the next four to six quarters."
+     },
+     {
+      "doc": "T4",
+      "quote": "A large part of our growth in this business, going forward, is going to be from market share growth."
+     },
+     {
+      "doc": "T2",
+      "quote": "Yes, Garima, that's broadly correct. Today, dining-out and movies are the bigger categories."
+     }
+    ],
+    "watch": "Growth of about 20% is well below the 30%+ needed for the FY30 target, which relies on taking share in events and movies from larger competitors."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-12-03",
+    "kind": "acquisition",
+    "with": "Vivish Technologies Private Limited (Mygate)",
+    "what": "Eternal sold its preference and equity shares in Adonmo Private Limited to Mygate and acquired 1,84,091 Series C1 preference shares and 164 equity shares in Mygate.",
+    "opens": "Not stated in the documents; it is a shareholding in Mygate received alongside the sale of the Adonmo stake.",
+    "value_cr": null,
+    "doc": "F041",
+    "quote": "would like to inform the exchange(s) that the Company has completed the Transaction on December 3, 2026."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Quick commerce competition remains high, with five to seven players, but management says it has become predictable enough to re-accelerate store expansion.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But now, as we mentioned last time also, competition is more predictable now, and that provides an opportunity for us to become more aggressive on infrastructure expansion."
+   },
+   {
+    "condition": "Competitive intensity in food delivery has risen, with new players entering; the company is reinvesting in growth and expects margins to stay flat for one to two years.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Generally, the competitive intensity last quarter in food delivery was higher compared to the previous few quarters, and partly also driven by Zomato."
+   },
+   {
+    "condition": "AI agents that shop on a customer's behalf (agentic commerce) are emerging abroad; the company has opened its platforms to agent traffic but says adoption in India is negligible.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "In any case, in India, agentic commerce adoption is close to zero."
+   },
+   {
+    "condition": "New labour codes, including social security for gig workers, are being implemented, with rules yet to be notified; the company expects to absorb the cost or pass it on.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "As we have mentioned in question 11, the new labor codes do not impact our long-term margin guidance."
+   },
+   {
+    "condition": "Several states raised minimum wages, lifting Blinkit's cost of doing business in the April-June 2026 quarter.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "There was some increase in the cost of doing business in the quarter because there were a lot of states which implemented increase in minimum wage."
+   }
+  ],
+  "summary": "The biggest new thing in Eternal's numbers is Blinkit's move to owning its inventory, which the company says is the main reason reported sales rose from ₹31,995 crore to ₹77,956 crore; that is largely a change in what counts as revenue, with a margin benefit capped at about 1%. Underneath it, quick commerce is scaling fast: management guides to 60%+ annual growth in order value for three years, is speeding up store openings mainly in smaller cities from the December 2026 quarter, and targets a long-term Adjusted EBITDA margin of about 6% of order value. For the group it maintains guidance of $1 billion (about ₹8,500 crore at ₹85) of Adjusted EBITDA in FY29. The genuinely new-to-company bets are in AI: dark.ai (a consumer assistant a few months from launch), Nugget and Ether (both enterprise AI). None has disclosed revenue and none can be sized from the documents; management calls dark.ai a zero-to-one bet it will kill if it fails. Bistro (own-kitchen quick food) is a small experiment, and District (going-out) is loss-making with a $3 billion order-value target for FY30. What is unproven is whether quick commerce can hold growth and margins against five to seven competitors, and whether any AI product earns money at all.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,258 @@
+{
+ "symbol": "TECHNOCRAF",
+ "stamp": "193b04f51f5a92375a2107ea849ac9b7",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:45:31",
+ "usage": {
+  "input": 14063,
+  "output": 6047,
+  "seconds": 55
+ },
+ "cost_usd": 0.35438400000000003,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 393.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 100.0,
+   "sales_growth_latest_quarter": 0.6666666666666667,
+   "opm_pct": 18.0,
+   "industry": "Water Supply & Management",
+   "broad_industry": "Other Utilities",
+   "market_value_rank": 1189
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106869202",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Updates — authorisation of KMP for determining materiality of events or information",
+    "doc_id": "106744896",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Updates — intimation under Regulation 8(2) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015, as amended ('SEBI PIT Regulations'), for submission of the Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information framed under Regulation 8(1) of SEBI PIT Regulations.'.",
+    "doc_id": "106745028",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Outcome of Board Meeting — Technocraft Ventures Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106766205",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Press Release — a press release dated September 02, 2026, titled \"Press Release with respect to Consolidated and Standalone Unaudited Financial Results of the Company for the quarter ended June 30, 2026 \".",
+    "doc_id": "106766327",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Updates — letter sent to shareholders in terms of Regulation 36(1)(b) of Listing Regulations providing the weblink and QR code for accessing the Annual Report for the Financial Year 2025-26 including the Notice of the 28th Annual General Meeting. ''.",
+    "doc_id": "106775548",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Updates — ''regarding Change of Corporate Identification Number (CIN) and Company Status of Technocraft Ventures Limited ( the Company ) on MCA website",
+    "doc_id": "106791093",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Appointment — re-appointment of M/s. Rishi Kapoor & Company, Chartered Accountants (Firm Registration No: 006615C), as Statutory Auditors of the Company",
+    "doc_id": "106802474",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106840098",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Technocraft Ventures Limited has submitted to the Exchange, the Standalone and Consolidated Unaudited Financial Results for the quarter and half year ended September 30, 2026",
+    "doc_id": "106860975",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Press Release — a press release dated November 14, 2026, titled \"Press Release with respect to Consolidated and Standalone Unaudited Financial Results for the quarter and half year ended September 30, 2026 \".",
+    "doc_id": "106860979",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Technocraft Ventures is an infrastructure contractor, founded in 1998, that builds turnkey (EPC) projects for government bodies: mainly sewer networks and sewage treatment plants, plus water supply, roads, power transmission, trenchless work and operation and maintenance of public utilities. It works in six states (Delhi, Uttar Pradesh, Rajasthan, Bihar, Madhya Pradesh and Odisha) on projects funded under schemes such as AMRUT, Namami Gange and Swachh Bharat Mission. The documents give no segment split of sales, but management says the ₹1,393 crore order book is \"basically all wastewater projects\". First-half FY27 revenue was ₹192.98 crore, and the company listed through an IPO in August 2026.",
+  "new": [
+   {
+    "name": "About ₹1,100 crore of work orders won in the first half of FY27",
+    "kind": "order",
+    "what": "Management says about ₹1,100 crore of new work orders were awarded in the first and second quarters of FY27, taking the order book to about ₹1,393 crore at 30 September 2026. These are sewerage and wastewater projects of the kind the company already builds, but the inflow is nearly three times its last four quarters' sales of ₹393 crore. Design and engineering are done and ground execution is starting, so revenue from them is expected from the third and fourth quarters.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "Awarded in Q1 and Q2 of FY27 (April to September 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 1393,
+     "order_value_cr": 1100,
+     "capex_cr": null,
+     "target": "\"in the upcoming quarters, we are definitely expecting much more growth\"; no numeric revenue guidance was given.",
+     "market": null
+    },
+    "numbers_note": "The ₹1,100 crore is management's rounded figure on the call and includes the Delhi Jal Board award of ₹196.47 crore; revenue recognised so far from these orders is not stated. Company-wide revenue grew 27.82% in H1 FY27 and Q2 revenue was ₹100.27 crore against ₹60.32 crore a year earlier.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "₹1,100 crore of new orders on a stated project timeline of about two years implies several hundred crore of revenue a year, against trailing sales of ₹393 crore. These orders are about 79% of the ₹1,393 crore order book, so they will make up most of sales while they run; what follows them three years out depends on new wins.",
+    "earnings_effect": "Not stated as a margin figure. Management said Q2 margins were flat because overheads and staff costs were fixed while ground execution was slow during the monsoon and the design phase, which implies margins should benefit as execution picks up. IPO proceeds are being used for the working capital these projects need.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Around Rs. 1,100 crores of work orders have been coming in since Q1 and Q2, which the results we are going to see in the upcoming quarters as well."
+     },
+     {
+      "doc": "T1",
+      "quote": "With this addition, our total order book stands at approximately Rs. 1,393 crores as on 30th September, which provides a strong revenue visibility for the coming years."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, the general timeline of these government projects is around 2 years."
+     }
+    ],
+    "watch": "The company has never executed at this scale (trailing sales ₹393 crore), and ground work has only just begun, so delivery, government payment timing and working capital are all untested."
+   },
+   {
+    "name": "Bihar projects of about ₹750 crore with interest-free mobilisation advance",
+    "kind": "geography",
+    "what": "Management refers to ₹750 crore of work in Bihar, a state the call describes as one of its areas of growing presence. It expects about ₹95 crore of interest-free mobilisation advance from the client there, with bank guarantees still being processed. This is more than half of the stated order book and the advance would ease working capital.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Not stated; the call describes Bihar as part of a \"growing presence\" and the advance as still to be received",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 750,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents do not name the client, the number of contracts or the award dates, or say whether the ₹750 crore is part of the ₹1,100 crore of new orders. Management says the advance is 10% under the contract but also quotes about ₹95 crore, which is more than 10% of ₹750 crore; the documents do not reconcile this.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "₹750 crore is about 54% of the ₹1,393 crore order book and, on the stated timeline of about two years, is large against trailing sales of ₹393 crore. Whether Bihar stays that large three years out depends on further wins there.",
+    "earnings_effect": "Margin not stated. The interest-free mobilisation advance of about ₹95 crore would reduce the need for borrowed working capital.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In Bihar also it was Rs. 750 crores there we are going to get interest free mobilization."
+     },
+     {
+      "doc": "T1",
+      "quote": "Under the contract term 10% is the mobilization advance so bank guarantees is under process we are applying and we are going to get Rs. 95 crores interest-free mobilization fund."
+     }
+    ],
+    "watch": "The advance had not yet been received at the time of the call, and more than half the order book sits in one state where the documents give no execution record."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Bihar work of about ₹750 crore, carrying an interest-free mobilisation advance of about ₹95 crore; the award date and scope are not stated.",
+    "customer": null,
+    "value_cr": 750,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In Bihar also it was Rs. 750 crores there we are going to get interest free mobilization."
+   },
+   {
+    "date": null,
+    "what": "Letter of award, received in the quarter ended September 2026, for laying sewer lines and house service connections in the Bajitpur Thakran and Auchandi areas of Bawana, Delhi. Management expects 60% to 70% of the work to be completed across the rest of FY27 and FY28.",
+    "customer": "Delhi Jal Board",
+    "value_cr": 196.47,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "During the quarter ended September 2026, we received a letter of award from the Delhi Jal Board for a project worth approximately Rs. 196 crores 47 lakhs."
+   }
+  ],
+  "order_book": {
+   "value_cr": 1393,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "With this addition, our total order book stands at approximately Rs. 1,393 crores as on 30th September, which provides a strong revenue visibility for the coming years."
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Central and state government schemes (AMRUT 2.0, Namami Gange, Swachh Bharat Mission, Urban Challenge Fund, development authorities, Asian Development Bank-funded work) keep tendering water and sewerage projects.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "And new projects are coming in under Swachh Bharat Mission and Urban Challenge Fund."
+   },
+   {
+    "condition": "The company has ₹870 crore of bids awaiting results, of which about ₹500 crore is for wastewater treatment projects.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Currently, we also have bids under pipeline for an amount of Rs. 870 crores for which the result is yet awaited."
+   },
+   {
+    "condition": "During the monsoon, city authorities do not allow excavation for sewer lines, which cuts revenue in the September quarter while overheads stay fixed.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, it is excavation of the ground and the local authorities in cities, they do not allow you to excavate the ground for the laying of sewer lines."
+   },
+   {
+    "condition": "Government receivables take about 120 days to 4.5 months to collect, and were delayed somewhat during the West Asia crisis.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "And sometimes with the West Asia crisis, it was delayed a little bit, but usually it's around 4.5 months."
+   }
+  ],
+  "summary": "Nothing here is a new line of business: Technocraft still builds government sewerage and wastewater projects, as it has for years. What is new is scale. About ₹1,100 crore of work orders came in during the first half of FY27, lifting the order book to about ₹1,393 crore, roughly 3.5 times the last four quarters' sales of ₹393 crore. About ₹750 crore of work is in Bihar, and a ₹196.47 crore award came from Delhi Jal Board. With a stated project timeline of about two years, this backlog could take annual revenue well above today's level, and management expects the pickup from the third and fourth quarters of FY27, though it gave no numeric guidance. On earnings, management gives no margin target but says flat Q2 margins reflected fixed overheads against slow monsoon-season execution. The August 2026 IPO proceeds and an expected ₹95 crore interest-free advance from Bihar are meant to fund working capital. Still unproven are execution at a multiple of past scale, receipt of the Bihar advance, timely government payments and conversion of the ₹870 crore bid pipeline; a litigation filing dated 2 November 2026 is listed without any detail.",
+  "nothing_new_because": null
+ }
+}

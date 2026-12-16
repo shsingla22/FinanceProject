@@ -1,0 +1,484 @@
+{
+ "symbol": "OAL",
+ "stamp": "6d3706ee8f4ee522ef1fec315413d07b",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:38:03",
+ "usage": {
+  "input": 84933,
+  "output": 8821,
+  "seconds": 77
+ },
+ "cost_usd": 1.0323039999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1111.94,
+   "sales_prev_ttm_cr": 972.5799999999999,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 318.2,
+   "sales_growth_latest_quarter": 0.1727416798732171,
+   "opm_pct": 7.94,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 1216
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852317",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106723861",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106640812",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106536994",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106444661",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106846369",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-31",
+    "title": "Investor presentation",
+    "doc_id": "106718705",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Board meeting held on November 10, 2025.",
+    "doc_id": "106435255",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Oriental Aromatics Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435480",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Resignation — Resignation of Ms. Savita Dalvi as Other of the company w.e.f. November 18, 2025.",
+    "doc_id": "106448904",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Oriental Aromatics Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532293",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106574131",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Oriental Aromatics Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106632043",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Appointment — Appointment of Mr Mr. John Gloster as Non- Executive Independent Director of the company w.e.f. May 20, 2026.",
+    "doc_id": "106632144",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Resignation — Resignation of Mr Deepak R. Ramachandra as Non- Executive Independent Director of the company w.e.f. May 21, 2026.",
+    "doc_id": "106632145",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — Re-appointment of Internal Auditors & Cost Auditor of the Company.",
+    "doc_id": "106632147",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106632167",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — Communication to Shareholders - Intimation on Tax Deduction on Dividend ''.",
+    "doc_id": "106693299",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106711150",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Oriental Aromatics Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106717404",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Appointment — Appointment of Mr. Nitin Bhuduvalekar as Vice President- Sales Fragrance of the company w.e.f. August 01, 2026.",
+    "doc_id": "106717427",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — ' Announcement under Regulation 30 (LODR)-Investor Presentation'.",
+    "doc_id": "106757642",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Receipt of Show cause cum Demand Notice.",
+    "doc_id": "106759097",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — ESG Rating assigned by Crisil ESG Ratings & Analytics Limited pursuant to Regulation 30 of SEBI (LODR) Regulation, 2015",
+    "doc_id": "106767706",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Arrangements for strategic, technical, manufacturing, or marketing tie up",
+    "doc_id": "106836505",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Oriental Aromatics Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844932",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Appointment — Appointment of Amruda Vivek Nair as Non- Executive Independent Director of the company w.e.f. November 04, 2026.",
+    "doc_id": "106845005",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Resignation — Resignation of Mrs Sapna Uttam Tulsiani as Non- Executive Independent Director of the company w.e.f. November 24, 2026.",
+    "doc_id": "106868929",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106868935",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — ESG Rating voluntary assigned by Registered rating provider.",
+    "doc_id": "106881313",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Oriental Aromatics makes fragrances and flavours (Ambernath), specialty aroma ingredients (Vadodara and the new Mahad subsidiary plant) and camphor and terpene chemicals (Bareilly), the last including the Saraswati and 3 Pine consumer camphor brands. Customers are FMCG companies and global fragrance houses. Management says the three divisions each contribute roughly one-third of sales, and exports were 33% of FY26 sales (35% in Q1 FY27). FY26 consolidated revenue was ₹1,030.8 crore with a 6.6% EBITDA margin; H1 FY27 revenue was about ₹578 crore with a 7.8% margin.",
+  "new": [
+   {
+    "name": "Arrangement with Unilever Industries Private Limited",
+    "kind": "partnership",
+    "what": "On 30 October 2026 the company disclosed a non-exclusive, domestic strategic, technical and manufacturing arrangement with Unilever Industries Private Limited. Management declined on the November call to give its nature, size, investment, timelines or whether it uses the Mahad site, calling it work in progress. It is the only item in the documents that could open something beyond the existing business, but nothing is disclosed to size it.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Disclosed to the exchanges on 30 October 2026 and announced on the 5 November 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No value, volume, investment or timeline is stated in any document.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity, order value or target for the arrangement. Management only repeated its general guidance of 10% to 12% sales growth and said any benefit would show up in the numbers.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Oriental Aromatics Limited is glad to announce that we have entered into a technical, strategic, and manufacturing arrangement with Unilever Industries Private Limited."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, like I said, Saket, I would not be able to give you any information about the timelines, etcetera."
+     },
+     {
+      "doc": "P1",
+      "quote": "The Company entered into a technical, strategic and manufacturing arrangement with Unilever Industries Private Limited, marking a new collaboration in its manufacturing and business operations."
+     }
+    ],
+    "watch": "The agreement is non-exclusive and wholly unquantified, so it may be small or slow to turn into sales."
+   },
+   {
+    "name": "Mahad greenfield specialty aroma ingredients plant (subsidiary, Phase 1)",
+    "kind": "capacity",
+    "what": "Mahad is a new 18-acre greenfield site where Phase 1, a 250-tonne-a-year specialty aroma ingredient plant (referred to on the calls as the Evermoss plant), began real production in June 2025. Customer approvals are in, commercial shipments have started, and RFQ allocations from global customers became operational from July 2026. Utilisation is about 50% to 55%, and management expects at least 80% in two to three quarters. The site is built for more molecules and later phases.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Management said real production at the plant started only from June 2025; commercial shipments were reported as commenced by May 2026.",
+    "numbers": {
+     "revenue_cr": 4,
+     "revenue_period": "Q2 FY27 (analyst's figure on the call, not disputed by management)",
+     "share_of_sales_pct": null,
+     "growth_pct": 74,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 90,
+     "target": "About ₹60 crore to ₹65 crore of revenue at optimum utilisation; reach at least 80% utilisation in the next two to three quarters; EBITDA positive at 75% to 80% utilisation.",
+     "market": null
+    },
+    "numbers_note": "Revenue of about ₹4 crore in Q2 FY27 and ₹3 crore in Q1 FY27 are analysts' figures put to management, which did not correct them. Growth of 74% is Q2 FY27 sales volume over Q1 FY27, not revenue. Capex of about ₹90 crore includes ₹20 crore to ₹27 crore of shared utilities; the CEO put the plant-specific spend at ₹70 crore to ₹75 crore. The CFO said capacity can be doubled for a further ₹12 crore to ₹15 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management's ₹60 crore to ₹65 crore at optimum utilisation is about 5.4% to 5.8% of trailing sales of ₹1,112 crore. The doubling that the CFO said needs only ₹12 crore to ₹15 crore would take it to roughly 11%, but that expansion is not committed.",
+    "earnings_effect": "Currently loss-making and a drag of about 1% to 1.5% on consolidated EBITDA margin; H1 FY27 standalone margin was 8.6% against 7.8% consolidated. Management expects it to turn EBITDA positive at 75% to 80% utilisation.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, I can tell you that we currently are at around 50%, 55% of installed capacity at Mahad."
+     },
+     {
+      "doc": "T3",
+      "quote": "Around INR 60 crores to INR 65 crores because the prices has already increased."
+     },
+     {
+      "doc": "T2",
+      "quote": "Our objective remains to progressively move the facility towards 75% to 80% utilization, where we believe Mahad will become EBITDA positive and begin contributing meaningfully to consolidated profitability."
+     }
+    ],
+    "watch": "Sales are still only a few crore a quarter despite 50% to 55% utilisation (some output went into inventory), and the break-even timeline has slipped repeatedly since 2025."
+   },
+   {
+    "name": "Hydrogenation plant at Vadodara (Baroda)",
+    "kind": "capacity",
+    "what": "A brownfield hydrogenation plant at the Vadodara aroma ingredients site, integrated with the existing plants. Its intermediates are used in the company's own final products, and it drove ingredient volume growth in Q2 FY26. It was running at 65% to 70% in November 2025, and in July 2026 it was still named as the one Vadodara/Bareilly plant below the 85% to 90% utilisation of the others.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Not dated in the documents; an investor in November 2025 described it as commissioned some time back.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue, capex or capacity figure is given for this plant.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only utilisation (65% to 70% in November 2025), not revenue or capacity. Management put peak revenue from all existing plants excluding Mahad at ₹1,200 crore to ₹1,250 crore, without splitting out this plant.",
+    "earnings_effect": "The CFO indicated it is EBITDA positive because its intermediate output goes into final products; no margin figure is stated.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "The hydrogenation plant is currently running at around 65% to 70%."
+     },
+     {
+      "doc": "T5",
+      "quote": "In our aroma ingredients divisions, volumes at Vadodara and Mahad grew strongly, driven primarily by increase in output from our hydrogenation plant and the ramping up of our Mahad facility."
+     }
+    ],
+    "watch": "Its products sell into an aroma ingredients market that management itself calls a buyer's market with heavy Asian capacity."
+   },
+   {
+    "name": "Aroma ingredient trading business in India",
+    "kind": "business_line",
+    "what": "The company trades aroma ingredients to Indian customers alongside its own manufactured range, reporting the sales inside the ingredients division. Management says it is growing, the product list has been widened, and it gives buying leverage for the fragrance division. No revenue is disclosed.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "An analyst on the November 2025 call said it was launched about four quarters earlier, around Q2 FY25; management did not dispute this.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "An analyst cited stock-in-trade of about ₹60 crore over four quarters; management neither confirmed it nor gave trading revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management does not split out trading revenue. The only figure is the analyst's unconfirmed ₹60 crore of stock-in-trade over four quarters, which is not a stated sales number.",
+    "earnings_effect": "Not stated; management cites only the benefit of quantity leverage in buying for the fragrance division.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "We have increased the number of product offerings that we are giving to the customers in India."
+     },
+     {
+      "doc": "T5",
+      "quote": "And we are very happy with the performance of the trading division."
+     }
+    ],
+    "watch": "Trading is typically low margin and ties up inventory, and the company's working capital and debt have already risen."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-30",
+    "kind": "partnership",
+    "with": "Unilever Industries Private Limited",
+    "what": "A non-exclusive, domestic strategic, technical and manufacturing arrangement; no further terms are disclosed in the documents provided.",
+    "opens": "Not stated; management said more information would be shared as the relationship progresses.",
+    "value_cr": null,
+    "doc": "F018",
+    "quote": "Non-Exclusive Agreement for strategic, technical and manufacturing arrangement."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Alpha-pinene, the key camphor and terpene raw material, has risen sharply and stayed high. This has pushed camphor selling prices up and cut offtake in the price-sensitive pooja segment; Q2 FY27 camphor volumes fell 8% year on year.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "And the Alpha-Pinene prices over the past five months have gone up by almost 70% or 80%."
+   },
+   {
+    "condition": "Indian synthetic camphor capacity far exceeds demand, which prevents full pass-through of raw material costs.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The Camphor and Terpene Chemicals division continue to operate in a challenging domestic market characterized by structural overcapacity and competitive pricing."
+   },
+   {
+    "condition": "Capacity additions in Asia, mainly China, keep aroma ingredient prices under pressure in what management calls a buyer's market.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "While demand for fragrance ingredients remains healthy, the industry continues to experience pricing pressure arising from capacity additions, particularly in Asia."
+   },
+   {
+    "condition": "Indian FMCG volume growth has improved in home care, personal care and beauty, supporting fragrance demand; fragrance sales volumes rose 20% quarter on quarter in Q2 FY27.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The Indian FMCG industry has demonstrated encouraging growth during Q2, with several leading consumer product companies reporting improved volume growth across home care, personal care, and beauty categories."
+   },
+   {
+    "condition": "US tariffs on Indian goods have eased, restoring India's duty advantage over China; the US is about 16% to 20% of sales, and management said tariff uncertainty had cost 6% to 9% of sales in the first nine months of FY26.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "The tariffs overhang on the India-US trade has eased compared to the earlier part of FY’25-26 and that should support a gradual recovery in order flow from North America."
+   }
+  ],
+  "summary": "Little here is truly new: Oriental Aromatics is mostly in consolidation, trying to fill plants built over the last five years. The clearest new item is the Mahad greenfield plant, which sells only about ₹4 crore a quarter at 50% to 55% utilisation and can reach ₹60 crore to ₹65 crore a year at optimum, about 5% to 6% of trailing sales of ₹1,112 crore. It still drags consolidated EBITDA margin by about 1% to 1.5%, and management expects it to turn positive at 75% to 80% utilisation within two to three quarters. The October 2026 arrangement with Unilever Industries is potentially the most interesting development, but it is non-exclusive and management disclosed no size, scope or timeline. The Vadodara hydrogenation plant and the ingredient trading business are extensions of the existing business with no revenue disclosed. Management guides to 10% to 12% sales growth and a first target of 10% EBITDA margin, against 7.9% in Q2 FY27, while alpha-pinene inflation, camphor overcapacity and Asian ingredient capacity work against it. Still unproven are the Mahad break-even, which has slipped before, the content of the Unilever arrangement, and expansion plans that have only been promised for coming quarters; net debt to equity has meanwhile risen to 0.64 on higher inventory and receivables.",
+  "nothing_new_because": null
+ }
+}

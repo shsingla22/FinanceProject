@@ -1,0 +1,1278 @@
+{
+ "symbol": "LTM",
+ "stamp": "48a438ac49e9111b4d6c971e17b83ef4",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:44:39",
+ "usage": {
+  "input": 174097,
+  "output": 20813,
+  "seconds": 186
+ },
+ "cost_usd": 2.225296,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 45489.0,
+   "sales_prev_ttm_cr": 39668.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 11808.0,
+   "sales_growth_latest_quarter": 0.13604002309024432,
+   "opm_pct": 18.0,
+   "industry": "Computers - Software & Consulting",
+   "broad_industry": "IT - Software",
+   "market_value_rank": 83
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106824500",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106700269",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106646218",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-04-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106603934",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-01-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106506068",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-16",
+    "title": "Investor presentation",
+    "doc_id": "106820369",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-11",
+    "title": "Investor presentation",
+    "doc_id": "106694940",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106447414",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Press Release — a press release dated November 19, 2025, titled \"LTIMindtree Strengthens Relationship with Microsoft to Accelerate Microsoft Azure Adoption and Drive AI-Powered Transformation\".",
+    "doc_id": "106449461",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "General Updates — closure of step down wholly owned Subsidary",
+    "doc_id": "106458111",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Press Release — a press release dated December 04, 2025, titled \"LTIMindtree Wins Two 2025 AWS Partner Awards at AWS re:Invent\".",
+    "doc_id": "106461102",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106464252",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106498725",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Outcome of Board Meeting — Board meeting held on January 19, 2026.",
+    "doc_id": "106500922",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Outcome of Board Meeting — LTIMindtree Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106500942",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"LTIMindtree Recognized as a Leader in Everest Group Payments IT Services PEAK Matrix® Assessment 2025\".",
+    "doc_id": "106522083",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Name Change — LTIMindtree Limited has informed the Exchange that the Board has approved change of name from LTIMindtree Limited to LTM Limited, subject to approval of shareholders and regulators.",
+    "doc_id": "106529892",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"LTIMindtree Introduces New Brand Identity and Positioning: LTM The Business Creativity Partner\".",
+    "doc_id": "106529901",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Updates — 'CEO's message to shareholders'.",
+    "doc_id": "106529911",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Press Release — a press release dated February 16, 2026, titled \"LTM Partners with NFDC and Waves Bazaar to Host AI Cinema Showcase at India AI Impact Summit 2026\".",
+    "doc_id": "106536682",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Press Release — a press release dated February 19, 2026, titled \" LTM Partners with Indian Institute of Creative Technologies (IICT) To Build India s Next-Generation Creative Technology Talent Pipeline \".",
+    "doc_id": "106540096",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106542356",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Symbol Change of company — LTIM: Members of the Exchange are hereby informed that trading symbol of LTIMindtree Limited shall be changed to LTM w.e.f. February 27, 2026.",
+    "doc_id": "106542677",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Press Release — a press release dated February 26, 2026, titled \"LTM to Modernize India s Tax Analytics Platform Leveraging NVIDIA AI Technology \".",
+    "doc_id": "106545329",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — Intimation of change in Trading symbol and Scrip ID from LTIM to LTM",
+    "doc_id": "106546164",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Press Release — a press release dated March 04, 2026, titled \"NelsonHall Recognizes LTM as a Leader in GenAI & Process Automation for Banking.\".",
+    "doc_id": "106549598",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"LTM Recognized as Innovator in Avasant s GenAI Services 2025 RadarView\".",
+    "doc_id": "106554977",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Press Release — a press release dated March 16, 2026, titled \"LTM Partners with IIT Kharagpur to Upskill Its Workforce in AI\".",
+    "doc_id": "106558099",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Name Change — LTM Limited has informed the Exchange that the name has been changed from LTIMindtree Limited to 'LTM Limited'.",
+    "doc_id": "106559518",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Press Release — a press release dated March 18, 2026, titled \"LTM Named NVIDIA Partner Network Rising Star Consulting Partner of the Year at NVIDIA GTC 2026\".",
+    "doc_id": "106559918",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Press Release — a press release dated March 23, 2026, titled \"LTM Expands BlueVerseTM Tech with AppIQ, AgentIQ and FusionIQ to Accelerate AI-Led Engineering\".",
+    "doc_id": "106563794",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Press Release — a press release dated March 26, 2026, titled \"LTM Positioned as a Leader in ISG s Provider LensTM Evaluation for Oracle Cloud and Technology Ecosystem 2025\".",
+    "doc_id": "106569305",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Press Release — a press release dated April 06, 2026, titled \"LTM to Offer MIT Open Learning's Universal AI to its Workforce in Cooperation with upGrad Enterprise\".",
+    "doc_id": "106580065",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — 'Submission of the Regulation 74(5)'.",
+    "doc_id": "106580565",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "General Updates — Closure of Wholly-Owned Subsidiary",
+    "doc_id": "106585043",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Name Change — LTIMindtree Limited has informed the Exchange that the name has been changed from LTIMindtree Limited to LTM limited w.ef. April 17, 2026",
+    "doc_id": "106586883",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "General Updates — details of earnings call scheduled on April 23, 2026.",
+    "doc_id": "106591326",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Press Release — a press release dated April 22, 2026, titled \"LTM Wins Two Google Cloud Partner of the Year Awards for 2026 \".",
+    "doc_id": "106596334",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — allotment of equity shares under ESOP schemes.",
+    "doc_id": "106598052",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Outcome of Board Meeting — LTM Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106598223",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Outcome of Board Meeting — appointment of Mr. Vipul Chandra, currently CFO as Whole-Time Director wef April 23 2026 until April 22 2030 and re-appointment of Mr. James Abraham as Independent Director for a second term wef July 18, 2026 until July 17 2031 subject to approval of shareholders.",
+    "doc_id": "106598254",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — ' Details Of Authorized Officials Under Regulation 30(5) Of SEBI LODR.'.",
+    "doc_id": "106599486",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Press Release — a press release dated April 28, 2026, titled \"LTM Launches BlueVerse Studio as a Hub for Enterprise Agentic AI Adoption\".",
+    "doc_id": "106602128",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated April 30, 2026, titled \"LTM Recognized as a Market Leader in HFS Next gen IT Infrastructure Services, 2026 Report\".",
+    "doc_id": "106605114",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "General Updates — date of the 30th AGM and record date for Final Dividend, if approved by the shareholders.",
+    "doc_id": "106608521",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated May 05, 2026, titled \"LTM and Uniphore Partner to Scale Domain-Specific AI Across Core Business Processes\".",
+    "doc_id": "106609133",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — BRSR for FY-26",
+    "doc_id": "106614368",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Press Release — a press release dated 0 , , titled \"LTM Introduces SAP Centric AI Powered Platform to Orchestrate Intelligent, Autonomous Enterprise Operations\".",
+    "doc_id": "106617336",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"LTM Unveils BlueVerse M.A.X; AI Marketing Assist Solution Built on Salesforce\".",
+    "doc_id": "106619907",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — a press release dated May 15, 2026, titled \"LTM Wins Golden Peacock Award for Excellence in AI\".",
+    "doc_id": "106624061",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — a press release dated May 20, 2026, titled \"LTM Named a Leader in ISG Provider Lens® SAP Ecosystem 2026 Report, Highlighting SAP Business AI Capabilities\".",
+    "doc_id": "106631467",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — LTM Limited has informed the Exchange that the Company, through its wholly owned subsidiary, LTIMindtree UK Limited has executed a Put Option Deed with Randstad N.V (Netherlands), Randstad Digital Holdings Pty Ltd (Australia) and Randstad France SASU (France).",
+    "doc_id": "106635193",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Press Release — a press release dated May 22, 2026, titled \"LTM has issued an offer to acquire Randstad s Technology and Consulting Services business in Europe and Australia to scale domain-driven solutions and AI services.\".",
+    "doc_id": "106635195",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"LTM to Drive AI-Powered Modernization of IT Infrastructure and Application Support for UKbasedSSP Group\".",
+    "doc_id": "106638815",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Press Release — a press release dated Jun 03, 2026, titled \"LTM Launches Managed Secure Service Edge (SSE) Solution with Cisco\".",
+    "doc_id": "106653797",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Press Release — a press release dated Jun 10, 2026, titled \"LTM Introduces BlueVerse Currency to Enable Outcome-Based Pricing in the Agentic AI Era\".",
+    "doc_id": "106659566",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Press Release — a press release dated Jun 12, 2026, titled \"LTM Launches AI 1000 to Develop the Next Generation of Forward Deployed Engineers \".",
+    "doc_id": "106661771",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Press Release — a press release dated Jun 15, 2026, titled \"LTM Launches BlueVerse for iRun to Outcreate Managed Services in the Agentic AI Era\".",
+    "doc_id": "106663172",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — ESG rating by CRISIL.",
+    "doc_id": "106664642",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Press Release — a press release dated Jun 17, 2026, titled \"LTM Launches BlueVerseTM on Databricks to Accelerate AI Monetization\".",
+    "doc_id": "106665411",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Press Release — a press release dated Jun 19, 2026, titled \"LTM Named a Leader in Avasant s Oracle Cloud ERP Services 2026 RadarView \".",
+    "doc_id": "106667801",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Press Release — a press release dated Jun 24, 2026, titled \"LTM Joins Athena, a Chainguard-led Industry Coalition to Help Secure Open Source Software in the AI Era\".",
+    "doc_id": "106672132",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "General Updates — Disclosure under Regulation 31A of the SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 - Request for Reclassification received from Nabha Power Limited",
+    "doc_id": "106678407",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — details of earnings call scheduled on July 11, 2026. at 20:00 hours IST.",
+    "doc_id": "106687304",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Press Release — a press release dated July 06, 2026, titled \"LTM Launches BlueVerseTM RightLogic to Address Cyber Risk in AI Era\".",
+    "doc_id": "106687313",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Press Release — a press release dated July 09, 2026, titled \"LTM Recognized as a Global Leader in ISG Provider Lens® Snowflake Ecosystem Partners 2026\".",
+    "doc_id": "106691840",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Outcome of Board Meeting — LTM Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106694938",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Updates — LTM Limited has informed the Exchange that pursuant to Regulation 31A(8)(b) of SEBI (LODR), Board has approved re-classification of Nabha Power Limited from the Promoter Group category to the Public category.",
+    "doc_id": "106694944",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Updates — release of a 'Shareholder satisfaction survey' via email communication today.",
+    "doc_id": "106694946",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Press Release — a press release dated July 13, 2026, titled \"LTM Partners with Anthropic to Accelerate Claude Adoption and Expand Enterprise Delivery\".",
+    "doc_id": "106695230",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Press Release — a press release dated July 15, 2026, titled \"LTM to account for the largest implementations as L&T drives an AI powered Workplace Transformation with Microsoft 365 Copilot\".",
+    "doc_id": "106698119",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Updates — 'Submission of application to stock exchanges under Regulation 31A of SEBI LODR'.",
+    "doc_id": "106699168",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'ESG Rating issued by SES ESG Research Private Limited..",
+    "doc_id": "106700264",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Press Release — a press release dated July 17, 2026, titled \"LTM Partners with Glean to Accelerate Enterprise AI Adoption\".",
+    "doc_id": "106701119",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Press Release — a press release dated July 27, 2026, titled \"LTM and Cognition Partner to Reduce Cyber Risk in Financial Services with Devin\".",
+    "doc_id": "106711363",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"LTM Collaborates with Chainguard to Strengthen Software Supply Chain Security through BlueVerse RightLogic\".",
+    "doc_id": "106728248",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — ESG Rating issued by NSE Sustainability Ratings & Analytics Limited",
+    "doc_id": "106736329",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Updates — 'Submission of Sustainability report for FY 2025-26'.",
+    "doc_id": "106743706",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "General Updates — update on acquisition informed earlier vide letter dated May 22, 2026",
+    "doc_id": "106753267",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Press Release — a press release dated August 27, 2026, titled \"LTM Inaugurates its New Global Delivery & AI Competency Center in Kolkata Reinforces L&T Group s Long-Term Commitment to West Bengal\".",
+    "doc_id": "106758581",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — Receipt of No-objection letters from the Stock Exchanges for Reclassification of Nabha Power Limited from the Promoter Group to Public Category",
+    "doc_id": "106770223",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Press Release — a press release dated September 09, 2026, titled \"LTM Collaborates with IBM and Red Hat on Lightwell to Advance AI-Driven Open-Source Software Remediation\".",
+    "doc_id": "106775990",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Press Release — a press release dated September 17, 2026, titled \"LTM Honoured with Avasant Digital Masters Award 2026 \".",
+    "doc_id": "106782832",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Press Release — a press release dated September 21, 2026, titled \"LTM Collaborates with Shekhar Kapur to Reimagine AI-Powered Storytelling\".",
+    "doc_id": "106785993",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Press Release — a press release dated September 23, 2026, titled \"LTM Launches BlueVerseTM SovereignSphereTM Models to Help Enterprises Own Their AI Advantage\".",
+    "doc_id": "106789077",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Press Release — a press release dated September 24, 2026, titled \"LTM Introduces BlueVerseTM OneToken with Harnessing Capabilities to Optimize Token Spend.\".",
+    "doc_id": "106790566",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Press Release — a press release dated September 30, 2026, titled \"Carrier and PHINIA Recognized with ISG Paragon Awards North America 2026 for Transformation Delivered with LTM\".",
+    "doc_id": "106801743",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Press Release — a press release dated October 05, 2026, titled \"LTM Launches BlueVerse AgenTraceIQ\".",
+    "doc_id": "106806711",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Press Release — a press release dated October 07, 2026, titled \"LTM Expands Collaboration with Google Cloud to Help Accelerate Gemini Enterprise Adoption at Scale\".",
+    "doc_id": "106809359",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — details of earnings call scheduled to be held on October 16, 2026 at 18:00 hours IST.",
+    "doc_id": "106814842",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — a press release dated October 15, 2026, titled \"LTM Secures Multi-million Dollar Managed Services Transformation Deal\".",
+    "doc_id": "106818247",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — allotment of equity shares under ESOP schemes.",
+    "doc_id": "106820023",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — LTM Limited has submitted to the Exchange, the unaudited financial results and interim dividend for the period ended Sep 30, 2026.",
+    "doc_id": "106820297",
+    "opened": false
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Appointment — Appointment of Mr. Anupam Kumar as Non- Executive Non-Independent Director of the Company w.e.f. October 16, 2026.",
+    "doc_id": "106820394",
+    "opened": false
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Press Release — a press release dated October 21, 2026, titled \"LTM Launches BlueVerse ValueMesh to Help Enterprises Scale AI Across Oracle Transformations\".",
+    "doc_id": "106823044",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Press Release — a press release dated October 23, 2026, titled \"LTM Launches BlueVerse Industrial AI Lab in Chennai Helping Enterprises Scale AI Across Physical Operations and Intelligent Products\".",
+    "doc_id": "106825922",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"LTM Secures Strategic Engagement with a Global Banking and Financial Services Firm.\".",
+    "doc_id": "106829644",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"LTM Launches GCC Origin: A New Independently Operated Business Unit for Next-Generation Global Capability Centers\".",
+    "doc_id": "106831487",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "General Updates — Completion of second term of Mr. Sanjeev Aga as Independent Director",
+    "doc_id": "106853164",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"LTM Brings AI-Powered Quantum Error Mitigation to IBM Quantum Functions Catalog\".",
+    "doc_id": "106856158",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Press Release — a press release dated December 04, 2026, titled \"LTM Inaugurates Gemini Customer Experience Center in Bengaluru\".",
+    "doc_id": "106878375",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Press Release — a press release dated December 10, 2026, titled \"LTM Named a Leader Across All Three Quadrants in ISG Provider Lens® NVIDIA Ecosystem 2026 U.S. Report\".",
+    "doc_id": "106883443",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Press Release — a press release dated December 15, 2026, titled \"Raymond James Selects LTM to Accelerate Technology Transformation\".",
+    "doc_id": "106887095",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "LTM (formerly LTIMindtree, a Larsen & Toubro company) sells IT services to large enterprises: running and securing technology estates, modernising applications and data, and AI-led business-process work. Sales for the four quarters to September 2026 were ₹45,489 crore. In Q2 FY27 the mix was Financial Services 34.7%, Consumer 26.4%, Production 19.9% and Technology & Services 19.0%; by geography North America 74.3%, Europe 14.9% and Rest of the World 10.8%. It has about 88,835 employees, and the top five clients gave 22.9% of revenue.",
+  "new": [
+   {
+    "name": "AI-led revenue (Business AI, Industrial AI, Creative/Marketing AI on the BlueVerse ecosystem)",
+    "kind": "business_line",
+    "what": "LTM has reorganised into three lines of business (iRun, iTransform and a newly incubated Business AI unit) and now reports revenue from AI work separately. This AI revenue was about USD 150 million a quarter in Q1 FY27 and reached 13.4% of total revenue in Q2 FY27, growing 40% year on year against about 5% for the company. Management calls it the primary driver of growth, has signed separate, higher-priced AI rate cards with customers, and pays its salespeople more to sell AI-native deals.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "BlueVerse was launched in FY2026; the Business AI line of business and separate AI revenue reporting began in Q1 FY27 (April–June 2026).",
+    "numbers": {
+     "revenue_cr": 1423,
+     "revenue_period": "Q1 FY27 quarterly run rate (approximately USD 150 million)",
+     "share_of_sales_pct": 13.4,
+     "growth_pct": 40,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No numeric target for AI revenue; management says AI will become the \"primary driver of growth\" and the company aims to double total revenue in five years.",
+     "market": "Management cites data points that run into \"a trillion dollar new addressable market spend\" for AI-led reimagining of business processes; no firmer figure is given."
+    },
+    "numbers_note": "USD 150 million converted at about ₹94.8 per US$, the rate implied by Q1 FY27 revenue (USD 1,224 million = ₹11,608 crore). The 13.4% share and 40% growth are for Q2 FY27 and exclude Enterprise AI; including Enterprise AI, AI revenue grew 47%.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "It is already 13.4% of revenue and growing 40% a year while the company grows about 5%; three years at those rates gives 13.4 × 1.4³ ÷ 1.05³, roughly 32% of sales. If AI growth slows to about 25% a year the share would be nearer 22%, so the band depends on growth staying high.",
+    "earnings_effect": "Management says gross margin on AI work is better than on traditional services and AI rate cards are priced above traditional ones. It is ploughing money back into BlueVerse assets, so the benefit will reach company margins only over time. EBIT margin was 15.6% in Q2 FY27 and the full-year aim is to hold it near last year's 15.4%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "AI revenue for the quarter has reached 13.4% of our overall revenue, a growth of 40% year-over-year."
+     },
+     {
+      "doc": "T2",
+      "quote": "our AI revenue across Creative, Industrial and Business AI together contributed approximately USD 150 million on a quarterly run rate basis."
+     },
+     {
+      "doc": "T1",
+      "quote": "the margin profile, the gross margin level is definitely better than traditional services."
+     }
+    ],
+    "watch": "AI deals run six to twelve months, so quarterly order inflow fell to USD 1.26 billion from about USD 1.7 billion, and total growth has not yet accelerated (5.1% constant-currency in Q2) because traditional work is being repriced downward."
+   },
+   {
+    "name": "Acquisition of Randstad's Technology and Consulting Services business in Europe and Australia",
+    "kind": "acquisition",
+    "what": "LTM has agreed to buy Randstad's technology and consulting units in the Netherlands, France and Australia, with step-down units in Belgium, Luxembourg, Portugal, Romania and Germany. The business has annualised revenue of €469 million and the enterprise value is up to €160 million. It brings continental European and Australian clients in aerospace and defence, automotive, utilities/telecom and regional banking where LTM says it has almost no presence, plus cybersecurity talent and near-shore centres in Romania and Portugal. The purchase agreement was signed in August 2026; the business will be kept as a separate subsidiary.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Offer announced 22 May 2026; share purchase agreement executed 22 August 2026; regulatory approvals and closure expected in Q3 FY27 (October–December 2026).",
+    "numbers": {
+     "revenue_cr": 4250,
+     "revenue_period": "annualised revenue of the business being acquired (€469 million, which management put at about USD 500 million plus); not yet consolidated",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Post closure, Europe to exceed a billion dollars of revenue, APAC to double and Australia to exceed USD 100 million; no material margin impact this year.",
+     "market": null
+    },
+    "numbers_note": "The call gives no rupee rate; revenue is converted from management's 'about $500 million plus' at ₹85 per US$ (about ₹4,780 crore at the ₹95.6 rate implied by Q2 FY27 results). The €160 million enterprise value is not converted; management said it is no more than 10% to 15% of balance-sheet cash (₹15,300 crore at September 2026). An analyst said the business's revenue has been declining at about 10%, and management expects a further short-term haircut from trimming small accounts.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About ₹4,250 crore of acquired revenue against ₹45,489 crore of LTM sales is roughly 9% of LTM alone, or about 8.5% of the combined company (about 9.5% at current exchange rates). The acquired revenue has been shrinking and more small accounts will be cut, so it stays under 10% unless cross-selling works.",
+    "earnings_effect": "Management says there will be no material impact on EBIT margin this year and it should not dilute EPS. The acquired business's onsite gross margin is described as better than LTM's own onsite margin, and the hit is mainly amortisation. Two side deals (IT services for Randstad and Randstad managing LTM's subcontractor sourcing) are meant to offset it; synergies may take a quarter or two.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The technology and consulting services business across these two big markets comes to annualized revenue of €469 million and we have a proposed enterprise value of €160 million on a cash free, debt free basis."
+     },
+     {
+      "doc": "T1",
+      "quote": "the approval process is on track, and we expect to receive all the approvals in Q3 as previously communicated."
+     },
+     {
+      "doc": "T3",
+      "quote": "there is going to be no material impact to the margin, for this year, even after closure"
+     }
+    ],
+    "watch": "The deal had not closed as of the latest documents, the acquired revenue is falling, much of it is time-and-material onsite work, and growth depends on unproven cross-selling of LTM's offshore services."
+   },
+   {
+    "name": "BlueVerse products: Voicing and other small language models, OneToken, RightLogic, SovereignSphere and outcome-based pricing (BlueVerse Currency)",
+    "kind": "product",
+    "what": "LTM is building its own AI products on its BlueVerse ecosystem instead of selling only people-hours. These include a voice-automation model (BlueVerse Voicing, with 17 implementations in twelve months), domain-specific small language models built each quarter, a token-routing layer (OneToken), a cybersecurity remediation framework (RightLogic), domain-trained SovereignSphere models, and an outcome-based pricing construct (BlueVerse Currency). It has also taken equity stakes in Voicing.AI and Uniphore. Revenue from these is already counted inside the AI revenue above and is not disclosed separately.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "BlueVerse launched in FY2026; Currency, RightLogic and the iRun and Databricks editions in April–July 2026; SovereignSphere and OneToken in September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management has committed to build small language models every quarter; no revenue target is given.",
+     "market": null
+    },
+    "numbers_note": "The results note a one-time fair-value gain on the Voicing.AI investment in Q1 FY27 of about ₹198 crore (the figure is partly illegible in the filing); the amounts invested in Voicing.AI and Uniphore are not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give implementation counts (17 for Voicing) and launches but no revenue, order value or target for these products on their own.",
+    "earnings_effect": "Currently an investment phase: management says some of the better AI gross margin is being ploughed back into building these assets. The Voicing.AI revaluation lifted Q1 FY27 profit once, which is why PAT margin fell from 12.7% to 11.7% in Q2.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We completed 17 unique implementations in the past 12 months, including two key wins this quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "We recently launched BlueVerse™ OneToken, a workload routing and a governance layer that automatically channels enterprise AI requests to the right model at the right cost."
+     },
+     {
+      "doc": "T1",
+      "quote": "We created three new domain-specific small language models (SLMs) and were granted six AI patents."
+     }
+    ],
+    "watch": "No revenue is disclosed for any of these products, and Ravi Menon of Axis Capital noted the model is still largely linear, with any shift to product-style revenue being gradual."
+   },
+   {
+    "name": "GCC Origin – a separate business unit to build and run global capability centres for clients",
+    "kind": "business_line",
+    "what": "LTM has set up a new, independently operated business unit to help foreign companies set up and scale captive centres in India. It combines an operating model, a governing entity, physical infrastructure, talent and BlueVerse-based processes, and draws on L&T group facilities and real estate. The first anchor is a five-year agreement to scale Randstad's captive centre in Hyderabad.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described on the 16 October 2026 call; press release on the launch dated 28 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The only sized piece is the Randstad captive-centre agreement, with an initial scope of USD 55 to 60 million of total contract value over five years.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, pipeline or target is given for the unit; the one known contract (USD 55–60 million over five years, roughly ₹100 crore a year at ₹85 per US$) is well under 1% of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are refining our strategy to help our clients to build and scale GCCs."
+     },
+     {
+      "doc": "F091",
+      "quote": "LTM Launches GCC Origin: A New Independently Operated Business Unit for Next-Generation Global Capability Centers"
+     }
+    ],
+    "watch": "Management has promised details later and has disclosed no clients beyond Randstad; captive centres can also take work away from outsourcers, a concern analysts raised about LTM's top bank client."
+   },
+   {
+    "name": "Central Board of Direct Taxes 'Insight 2.0' contract (India tax analytics platform)",
+    "kind": "order",
+    "what": "In January 2026 LTM won a large Indian government contract to rebuild the national direct-tax analytics platform with AI, using NVIDIA technology. It is one of the six USD 100 million-plus deals won in FY2026. Revenue was delayed in Q1 FY27 because hardware and memory-chip shipments slipped; it contributed in Q2 and is ramping gradually as hardware arrives.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "Awarded 16 January 2026; first revenue in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "A gradual ramp-up linked to hardware delivery.",
+     "market": null
+    },
+    "numbers_note": "The contract value is not stated in these documents.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no contract value or annual revenue for the deal; India is only 3.9% of revenue by currency.",
+    "earnings_effect": "Management has not called out any margin impact from the hardware price and delivery issues; an analyst (Sandeep Shah) flagged that second-half growth could lean on pass-through revenue and this deal.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We were selected by the Central Board of Direct Taxes to modernize India's national direct tax analytics platform, enabling improved compliance monitoring, risk detection, and real-time insights."
+     },
+     {
+      "doc": "T1",
+      "quote": "With regard to the CBDT, it did contribute the revenue for the Q2."
+     }
+    ],
+    "watch": "The ramp depends on hardware availability and memory prices that the company does not control."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Five-year engagement for application management, infrastructure operations and end-user services on an AI-led delivery model (won in October–December 2025).",
+    "customer": "A leading U.S. insurance and financial services company (not named)",
+    "value_cr": 1383,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "This is a USD 155 million total contract value for a five-year term."
+   },
+   {
+    "date": "2026-02-23",
+    "what": "Multi-year product development and support engagement using the iNXT platform; USD 100 million converted at ₹85 per US$.",
+    "customer": "A leading European MedTech company (not named)",
+    "value_cr": 850,
+    "new_segment": false,
+    "doc": "F015",
+    "quote": "LTM Wins a $100million Deal with European MedTech"
+   },
+   {
+    "date": "2026-05-22",
+    "what": "Five-year IT services agreement to scale Randstad's captive centre in India with AI; initial scope USD 55–60 million of total contract value (₹468–510 crore at ₹85 per US$).",
+    "customer": "Randstad Group",
+    "value_cr": 468,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "the initial scope value is somewhere around 55 to 60 million."
+   },
+   {
+    "date": "2026-01-16",
+    "what": "Insight 2.0 project to modernise India's direct-tax analytics platform with AI; value not stated.",
+    "customer": "Central Board of Direct Taxes, Government of India",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "We were selected by the Central Board of Direct Taxes to modernize India's national direct tax analytics platform, enabling improved compliance monitoring, risk detection, and real-time insights."
+   },
+   {
+    "date": null,
+    "what": "Large vendor-consolidation deal across iRun, iTransform and Business AI, priced on the new AI-productivity basis; ramp-up expected from Q3 FY27.",
+    "customer": "A US-based multinational organization (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We were selected as a strategic vendor by a US based multinational organization as part of its effort to consolidate its IT services landscape."
+   },
+   {
+    "date": null,
+    "what": "Strategic technology partner for consolidating technology services across wealth and personal banking (Q2 FY27).",
+    "customer": "A leading global banking and financial services institution (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We were selected by a leading global banking and financial services institution as their strategic technology partner for consolidating and delivering technology services across wealth and personal banking."
+   },
+   {
+    "date": null,
+    "what": "End-to-end technology and consulting services across all lines of business (Q3 FY26); a different account from the top bank client.",
+    "customer": "A global financial institution (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "positioning us as one of their five major service partners"
+   },
+   {
+    "date": "2026-12-15",
+    "what": "Technology transformation engagement; value not stated.",
+    "customer": "Raymond James",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F096",
+    "quote": "Raymond James Selects LTM to Accelerate Technology Transformation"
+   },
+   {
+    "date": "2026-10-15",
+    "what": "Managed services transformation deal; value and customer not stated in the filing summary.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F084",
+    "quote": "LTM Secures Multi-million Dollar Managed Services Transformation Deal"
+   }
+  ],
+  "order_book": {
+   "value_cr": 12430,
+   "as_of": "Quarter ended 30 September 2026. This is order inflow for the quarter (USD 1.3 billion as spoken, USD 1.26 billion in the presentation; converted at about ₹95.6 per US$), not a cumulative backlog, which the company does not state. Trailing-twelve-month inflow was USD 6.32 billion; the previous quarter's was about USD 1.7 billion.",
+   "doc": "T1",
+   "quote": "Our order inflow stood at USD 1.3 billion."
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-22",
+    "kind": "acquisition",
+    "with": "Randstad N.V., Randstad Digital Holdings Pty Ltd and Randstad France SASU",
+    "what": "Purchase of Randstad's technology and consulting units in Europe and Australia at an enterprise value of up to EUR 160 million; closing awaits regulatory approvals.",
+    "opens": "Continental Europe and Australia; clients in aerospace and defence, automotive, utilities/telecom and regional banks; cybersecurity and security-cleared talent; near-shore centres in Romania and Portugal.",
+    "value_cr": null,
+    "doc": "F072",
+    "quote": "has executed the Agreement for the Sale and Purchase of all shares in Randstad Digital B.V., Randstad Digital France SAS and FINXL Professional Services Pty Ltd."
+   },
+   {
+    "date": "2026-05-22",
+    "kind": "partnership",
+    "with": "Randstad Group",
+    "what": "Five-year IT services agreement for Randstad's captive centre in India, and Randstad to manage LTM's subcontractor sourcing as a managed service provider.",
+    "opens": "An anchor client for the captive-centre business and savings on LTM's subcontractor spend.",
+    "value_cr": 468,
+    "doc": "T3",
+    "quote": "we have signed a five year agreement to enable Randstad GCC with an AI centric approach."
+   },
+   {
+    "date": "2026-07-13",
+    "kind": "partnership",
+    "with": "Anthropic",
+    "what": "Claude and Claude Code embedded in LTM's delivery; a Claude Center of Excellence and more forward deployed engineers.",
+    "opens": "Direct tie-up with an AI lab for delivery and client deployment work.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Through our partnership with Anthropic, we have now fully embedded Claude and Claude Code into our BlueVerse™ AI delivery fabric."
+   },
+   {
+    "date": "2026-05-05",
+    "kind": "partnership",
+    "with": "Uniphore",
+    "what": "Partnership to build domain-specific small language models, followed by LTM taking part in Uniphore's strategic investment round (amount undisclosed).",
+    "opens": "A platform on which LTM builds its own small language models for business processes.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "we participated in a strategic investment round in Uniphore, the Business AI company."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Voicing.AI, Inc.",
+    "what": "Equity investment through a US subsidiary; convertible instruments were converted to equity in Q1 FY27 and the stake rose through additional warrants.",
+    "opens": "The BlueVerse Voicing product for automating contact-centre and member-service processes.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "there was a revaluation gain that we experienced in our investment in Voicing.AI"
+   },
+   {
+    "date": "2026-07-27",
+    "kind": "technology_tie_up",
+    "with": "Cognition",
+    "what": "Brings the Devin software-engineering agent into LTM's RightLogic cybersecurity remediation offering.",
+    "opens": "Agent-led vulnerability remediation, initially for financial services.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We partnered with Cognition to bring its software engineering agent, Devin into BlueVerse™ RightLogic."
+   },
+   {
+    "date": "2026-07-17",
+    "kind": "partnership",
+    "with": "Glean",
+    "what": "Connects Glean's enterprise knowledge layer to BlueVerse.",
+    "opens": "A path for clients from enterprise search to autonomous agents.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We partnered with Glean to connect enterprise knowledge layer with BlueVerse™."
+   },
+   {
+    "date": "2026-09-09",
+    "kind": "technology_tie_up",
+    "with": "IBM and Red Hat",
+    "what": "Collaboration on project Lightwell for AI-driven open-source software remediation.",
+    "opens": "Security remediation work at scale.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We collaborated with IBM and Red Hat for the project Lightwell, to help enterprises discover vulnerabilities and validate fixes at scale."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "OVHcloud",
+    "what": "Partnership in France for sovereign AI cloud.",
+    "opens": "Sovereign AI deployments in Europe.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We signed a partnership with OVHcloud in France to accelerate the deployment of sovereign AI Cloud in Europe."
+   },
+   {
+    "date": "2026-10-07",
+    "kind": "partnership",
+    "with": "Google Cloud",
+    "what": "Expanded collaboration around Gemini Enterprise; LTM was also elevated to Google Cloud Global Systems Integrator status.",
+    "opens": "Gemini Enterprise adoption work for clients.",
+    "value_cr": null,
+    "doc": "F082",
+    "quote": "LTM Expands Collaboration with Google Cloud to Help Accelerate Gemini Enterprise Adoption at Scale"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Client budgets are moving from AI experimentation to AI deployment, creating demand for domain-led AI implementation and for forward deployed engineers.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "We are excited to see that client spend is shifting towards AI deployment cycle"
+   },
+   {
+    "condition": "AI-driven productivity is deflating traditional IT services revenue. LTM says its large clients (60–70% of the portfolio) have already been through this, but another 20–30% will go through renewal and AI-infusion cycles.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "I can only say that in the industry, the traditional services will continue to be challenged."
+   },
+   {
+    "condition": "Unit prices in traditional large outsourcing deals are falling as vendors compete hard on price.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "traditional deals are, especially traditional large deals, are being fought at a price point, which to some extent becomes a bit unmanageable"
+   },
+   {
+    "condition": "The war in the Middle East cut revenue from LTM's Saudi business (routed through its joint venture and booked under Technology & Services); management put the lost growth at about 0.6–0.7 percentage points in Q2 FY27.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the Rest of the World declined by 1.4% due to the revenue impact in our Middle East business"
+   },
+   {
+    "condition": "Delays and higher prices for hardware and memory chips have slowed the ramp-up of the Indian tax-department contract; the situation was improving by October 2026.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "It is just dependent on hardware availability, but it has definitely progressed"
+   }
+  ],
+  "summary": "The genuinely new element at LTM is a deliberate pivot from traditional IT outsourcing to AI-led work. Separately reported AI revenue was already 13.4% of sales in Q2 FY27 and growing 40% a year against about 5% for the company, so it could exceed a quarter of sales in three years if that pace holds. The second new element is the pending purchase of Randstad's European and Australian technology business, with annualised revenue of €469 million (roughly 9% of LTM's sales) for an enterprise value of up to €160 million. It opens continental Europe, Australia and the aerospace, automotive and utilities verticals, but its revenue has been shrinking and it had not closed as of the latest documents. Smaller new pieces are LTM's own AI products (Voicing, small language models, OneToken, RightLogic, outcome-based pricing), a new captive-centre unit (GCC Origin) and a large Indian tax-department contract; none has disclosed revenue. On earnings, management says AI work carries better gross margin and higher rate cards, but it is reinvesting the gain and aims only to hold full-year EBIT margin near last year's 15.4% (15.6% in Q2). What is unproven is whether this adds to growth rather than replacing repriced traditional work. Quarterly order inflow fell to USD 1.26 billion from about USD 1.7 billion as deals shortened. Management also softened its outlook between July and October 2026, from FY27 growth \"better than FY2026\" to trying to come \"as close as we can\" to FY26 growth, while still promising a stronger second half.",
+  "nothing_new_because": null
+ }
+}

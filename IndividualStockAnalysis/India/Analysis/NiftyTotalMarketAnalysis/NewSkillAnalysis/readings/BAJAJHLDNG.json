@@ -1,0 +1,374 @@
+{
+ "symbol": "BAJAJHLDNG",
+ "stamp": "5af7dc221fc4adaa97f75aa9096127d7",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:41:41",
+ "usage": {
+  "input": 89660,
+  "output": 8423,
+  "seconds": 74
+ },
+ "cost_usd": 1.0542,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 925.0,
+   "sales_prev_ttm_cr": 993.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 182.0,
+   "sales_growth_latest_quarter": -0.5415617128463477,
+   "opm_pct": 79.0,
+   "industry": "Holding Company",
+   "broad_industry": "Finance",
+   "market_value_rank": 80
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Board meeting held on 11 November 2025",
+    "doc_id": "106437536",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Bajaj Holdings & Investment Limited has submitted to the Exchange, Unaudited/Audited Standalone Financial Results for the quarter and half year ended 30 September 2025 and Unaudited Consolidated Financial Results for the quarter and half year ended 30 September 2025 along with Limited Review Report",
+    "doc_id": "106437576",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "General Updates — 'Submission of Half Yearly Report for FY2025-26'.",
+    "doc_id": "106447999",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — Update on the Acquisition of equity stake owned by Allianz SE in insurance subsidiaries of Bajaj Finserv Limited i.e., Bajaj General Insurance Limited and Bajaj Life Insurance Limited, respectively.",
+    "doc_id": "106491837",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Resignation — Resignation of Shri Purav Jhaveri as Chief Investment Officer of the Company w.e.f. January 31, 2026.",
+    "doc_id": "106514897",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Board meeting held on 04 February 2026.",
+    "doc_id": "106519565",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Bajaj Holdings & Investment Limited has submitted to the Exchange, the unaudited financial results for the quarter and nine months ended 31 December 2025.",
+    "doc_id": "106519580",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106555643",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "General Updates — Acquisition of equity shares of Bajaj Finserv Limited, an associate of the Company, from Bajaj Auto Holdings Limited, wholly owned subsidiary of the Company, through a block deal mechanism",
+    "doc_id": "106601786",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — approval of financial results along with the Audit Report for the financial year ended 31 March 2026",
+    "doc_id": "106612718",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Change in Management — reappointment of Dr. Arindam Bhattacharya as a Non-Executive, Independent Director of the Company for second term of five consecutive years.",
+    "doc_id": "106612739",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — , the Annual General Meeting of the Company, which is scheduled to be held on Friday, 31 July 2026. Further details will be provided in due course.'.",
+    "doc_id": "106612746",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Updates — ''Communication sent to shareholders regarding Tax Deduction at Source (TDS) on final dividend and updation of bank account details''.",
+    "doc_id": "106660299",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Bajaj Holdings & Investment Limited has submitted to the Exchange, the unaudited financial results for the period ended 30 June 2026.",
+    "doc_id": "106719169",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Updates — ''Communication sent to shareholders regarding Tax Deduction at Source (TDS) on interim dividend and updation of bank account details''.",
+    "doc_id": "106784089",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Bajaj Holdings & Investment Limited has submitted to the Exchange, the financial results for the quarter and half year ended 30 September 2026",
+    "doc_id": "106842128",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Updates — submission of Half-Yearly Report for FY2027.",
+    "doc_id": "106851597",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bajaj Holdings & Investment is a holding and investment company with no operations of its own; it earns revenue mainly from dividends on its stakes in Bajaj Group companies, plus interest and gains on a now much smaller pool of financial investments. At 31 March 2026 it and its subsidiaries held 36.66% of Bajaj Auto, 40.78% of Bajaj Finserv, 51% of Maharashtra Scooters and 18.10% each of Bajaj General Insurance and Bajaj Life Insurance, plus smaller group holdings. Its investment portfolio had a market value of ₹215,779 crore against a cost of ₹21,660 crore, of which strategic group holdings were ₹213,419 crore. The documents give no segment split of sales.",
+  "new": [
+   {
+    "name": "Direct stakes in Bajaj General Insurance and Bajaj Life Insurance (bought from Allianz SE)",
+    "kind": "acquisition",
+    "what": "On 8 January 2026 the company bought 17.56% of each of the two unlisted Bajaj insurance companies from Allianz SE for ₹16,333 crore. A buyback of Allianz's remaining 3% on 12 March 2026 lifted its stake to 18.10% in each. Until then it held these insurers only indirectly through Bajaj Finserv; the two stakes are now the largest items in its portfolio by cost. It part-funded the purchase by selling 1.04 crore Bajaj Finserv shares and financial investments.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "8 January 2026 (intention first intimated on 17 March 2025)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 16333,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹16,333 crore is the purchase cost of the stakes, entered under capex_cr (Bajaj General ₹9,308.23 crore, Bajaj Life ₹7,025.07 crore). The annual report shows their market value at 31 March 2026 as ₹12,056.16 crore and ₹9,801.35 crore. No dividend or income from the insurers is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The company's sales are dividends, interest and investment gains, and the documents state no dividend received or expected from either insurer. There is nothing to set against the ₹925 crore of trailing sales.",
+    "earnings_effect": "Not stated. The consolidation table lists only Bajaj Auto and Bajaj Finserv as associates and Bajaj Auto Holdings and Maharashtra Scooters as subsidiaries, so the insurers are not among the consolidated entities. The one-off profit on the Bajaj Finserv share sale that part-funded the deal was ₹1,982.99 crore standalone and ₹1,521.88 crore consolidated in FY2026.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Accordingly, BHIL, as a promoter group entity, acquired 17.56% equity stake in each of Bajaj General Insurance Ltd. and Bajaj Life Insurance Ltd. for an amount aggregating to H 16,333 crore."
+     },
+     {
+      "doc": "F008",
+      "quote": "Consequently, the equity stake of the Company in each of the above insurance companies has increased from 17.56% to 18.10%."
+     },
+     {
+      "doc": "R1",
+      "quote": "BHIL together with BFS and JSPL, now collectively hold 100% of the equity share capital of each of the aforesaid insurance subsidiaries."
+     }
+    ],
+    "watch": "₹16,333 crore of interest-earning and listed investments was swapped for unlisted insurance shares whose dividend flow to the company is not stated anywhere in the documents."
+   },
+   {
+    "name": "Conversion to an Unregistered Core Investment Company and sale of the financial-investment book",
+    "kind": "business_line",
+    "what": "On 12 November 2025 the company applied to the RBI to surrender its NBFC registration and be reclassified as an Unregistered Core Investment Company. To qualify it must hold at least 90% of net assets in group companies, so it sold about ₹14,000 crore of financial investments over 15 months. Financial investments fell from ₹14,842 crore at market value to ₹2,025 crore at 31 March 2026. The application is still under RBI review.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Application filed 12 November 2025; portfolio realigned over the 15 months to the FY2026 report",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "In FY2026 standalone income included ₹434.61 crore of interest on debt securities and ₹470.85 crore of profit on sale of debt securities, both earned on the book that has largely been sold. The documents give no forecast of income after the realignment.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This reshapes the income mix rather than adding a revenue line. The documents do not state what interest and trading income will remain on the ₹2,025 crore of financial investments left.",
+    "earnings_effect": "Not stated. The interest and debt-sale gains of FY2026 came from a book now cut to ₹2,025 crore, and the reported sales of the latest quarter are down 54.2% on a year earlier, though the documents here do not themselves explain that fall.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "As per RBI’s CIC guidelines, the Company is required to invest at least 90% of its net assets in group companies, of which at least 60% of its net assets should be in the form of equity investments."
+     },
+     {
+      "doc": "R1",
+      "quote": "This involved sale of financial investments of BHIL of about H 14,000 crore over last 15 months."
+     },
+     {
+      "doc": "R1",
+      "quote": "After realignment and investment in two insurance companies, the financial investments are H 2,025 crore as at 31 March 2026."
+     }
+    ],
+    "watch": "RBI approval has not been given, and the company's income now depends almost entirely on dividends from group companies."
+   },
+   {
+    "name": "Bajaj Auto (36.66% associate) takes control of KTM AG",
+    "kind": "acquisition",
+    "what": "During FY2026 Bajaj Auto, an associate of the company, supported the financial restructuring of KTM AG and then acquired a controlling 74.9% stake. This brings the KTM, Husqvarna and GASGAS motorcycle brands into the associate. It reaches the company only through its equity share of Bajaj Auto's profit and through Bajaj Auto's dividends.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "During FY2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Bajaj Auto's consolidated accounts show a share of profit from KTM of ₹560.74 crore in FY2026 against a loss of ₹915.48 crore in FY2025. The company's share of Bajaj Auto's profit was ₹3,590.82 crore against ₹2,446.47 crore. KTM's own sales are not stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Bajaj Auto is consolidated as an associate and intercompany dividends are eliminated, so KTM adds nothing to the company's consolidated sales of ₹925 crore. Its effect is on the share of associates' profit.",
+    "earnings_effect": "It shows up in the share of profits of associates. The KTM line inside Bajaj Auto swung from a ₹915.48 crore loss to a ₹560.74 crore profit, and the documents do not say how much of that is recurring.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Recently, BAL acquired controlling stake of 74.9% in KTM AG as a part of KTM’s approved financial restructuring plan."
+     },
+     {
+      "doc": "R1",
+      "quote": "Through this acquisition, Bajaj Auto gains brands having global brand equity such as KTM, Husqvarna and GASGAS motorcycles."
+     }
+    ],
+    "watch": "KTM has just come through a financial restructuring, and the documents give no figures on its sales, profitability or the cost of the stake."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-08",
+    "kind": "acquisition",
+    "with": "Allianz SE (seller); Bajaj General Insurance Ltd. and Bajaj Life Insurance Ltd. (targets)",
+    "what": "Purchase of 1,93,56,005 shares of Bajaj General at ₹4,808.24 each and 2,64,64,600 shares of Bajaj Life at ₹2,654.12 each, a 17.56% stake in each, later 18.10% after Allianz's buyback exit.",
+    "opens": "Direct ownership of the group's two insurers, previously held only through Bajaj Finserv.",
+    "value_cr": 16333,
+    "doc": "F004",
+    "quote": "representing 17.56% equity stake in each of Bajaj General and Bajaj Life, together with all rights, title, benefits and interest therein;"
+   },
+   {
+    "date": "2026-04-27",
+    "kind": "acquisition",
+    "with": "Bajaj Auto Holdings Ltd. (wholly owned subsidiary)",
+    "what": "The company bought 20,90,050 Bajaj Finserv shares from its own wholly owned subsidiary through a block deal.",
+    "opens": "Nothing new; it moves an existing group holding from the subsidiary to the parent.",
+    "value_cr": 370.53,
+    "doc": "F009",
+    "quote": "wholly owned subsidiary of the Company, through a block deal, for an aggregate consideration of ₹370.53 Crore."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "KTM AG (acquired by associate Bajaj Auto Ltd.)",
+    "what": "Bajaj Auto supported KTM's financial restructuring and then took a controlling stake.",
+    "opens": "Global motorcycle brands KTM, Husqvarna and GASGAS inside the associate; the company benefits through its 36.66% holding.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Subsequently, Bajaj Auto acquired controlling stake in KTM AG."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Core Investment Company rules require at least 90% of net assets in group companies, which forced the sale of the financial-investment book.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "This involved sale of financial investments of BHIL of about H 14,000 crore over last 15 months."
+   },
+   {
+    "condition": "An RBI inspection in July 2025 found the company had classified itself in the wrong regulatory layer.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Bajaj Holdings & Investment Limited wrongly classified itself as NBFC Base Layer rather than NBFC Middle Layer."
+   },
+   {
+    "condition": "Indian equity markets were volatile and ended FY2026 lower, which weighs on the market value of the listed group holdings.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The Nifty index closed the fiscal year lower by 5.1%."
+   },
+   {
+    "condition": "The RBI cut policy rates through 2025, which lowers what can be earned on the remaining debt investments.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "the RBI reduced the repo rate cumulatively from 6.50% to 5.25% by December 2025, while maintaining a neutral stance."
+   },
+   {
+    "condition": "Bond yields have risen since November 2025.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Since then, interest rates have increased by around 30 basis points to 6.95%."
+   }
+  ],
+  "summary": "Nothing here is a new operating business: the company is a holding company, and what changed in the last year is what it holds. The main change is the ₹16,333 crore purchase of 18.10% of each of Bajaj General Insurance and Bajaj Life Insurance from Allianz SE, paid for by selling 1.04 crore Bajaj Finserv shares and about ₹14,000 crore of financial investments. Alongside this it has applied to become an Unregistered Core Investment Company, leaving only ₹2,025 crore of financial investments at 31 March 2026. No dividend from the insurers is stated, so their contribution to the ₹925 crore of trailing sales cannot be sized. The book that was sold earned ₹434.61 crore of interest and ₹470.85 crore of debt-sale gains in FY2026, and latest-quarter sales are down 54.2% on a year earlier. FY2026 profit was lifted by a one-off gain on the Bajaj Finserv share sale (₹1,521.88 crore consolidated), while consolidated earnings otherwise come mostly from the share of Bajaj Auto's and Bajaj Finserv's profits (₹7,605.77 crore), where Bajaj Auto's takeover of KTM AG is the new element. Still unproven are RBI approval of the reclassification, the income the insurance stakes will pay, and whether KTM's swing to profit inside Bajaj Auto lasts. No call transcript or presentation was provided, and the annual report's financial statements were cut off, so this rests on the opening part of the FY2026 annual report and the exchange filings.",
+  "nothing_new_because": null
+ }
+}

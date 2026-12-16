@@ -1,0 +1,1412 @@
+{
+ "symbol": "TATAPOWER",
+ "stamp": "b2319ff081d1e95635a0a4240a7641a9",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:45:38",
+ "usage": {
+  "input": 162379,
+  "output": 23216,
+  "seconds": 203
+ },
+ "cost_usd": 2.227672,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 67535.0,
+   "sales_prev_ttm_cr": 66067.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 19636.0,
+   "sales_growth_latest_quarter": 0.2631714377613381,
+   "opm_pct": 19.0,
+   "industry": "Integrated Power Utilities",
+   "broad_industry": "Power",
+   "market_value_rank": 88
+  },
+  "left_out": [
+   "the end of P1 (it runs to 72,378 characters)",
+   "the end of P2 (it runs to 64,690 characters)",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106863655",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106720099",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106625248",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526482",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106446901",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-11",
+    "title": "Investor presentation",
+    "doc_id": "106855404",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-27",
+    "title": "Investor presentation",
+    "doc_id": "106712005",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Tata Power Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437461",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106437490",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Tata Power Delivers Strong Q2 FY26 Results\".",
+    "doc_id": "106437533",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Press Release — a press release dated November 17, 2025, titled \"Tata Power Renewable Energy Limited Commissions 300 MW DCR Solar Project for NHPC in Bikaner, Rajasthan, Demonstrating Excellence in Execution\".",
+    "doc_id": "106447759",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Press Release — a press release dated November 21, 2025, titled \"Tata Power and Druk Green Power Corporation Limited (DGPC) sign Commercial Agreements for the implementation of 1,125 MW Dorjilung Hydroelectric Power Project in Bhutan\".",
+    "doc_id": "106451964",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Acquisition — Update on Acquisition",
+    "doc_id": "106452003",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — further development on the Litigation(s).",
+    "doc_id": "106458119",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Closure of operations — update on closure of operations",
+    "doc_id": "106461243",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Press Release — a press release dated December 9, 2025 as titled \"Tata Power Commissions 400 kV Koteshwar Rishikesh Transmission Line, Strengthening North India s Grid with 1,000 MW of Clean Hydropower.\"",
+    "doc_id": "106464156",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106466139",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Issue of Securities — Issue of Non-Convertible Debentures (NCDs) on private placement basis.",
+    "doc_id": "106467235",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — Update on Acquisition",
+    "doc_id": "106471687",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Press Release — a press release dated December 19, 2025, titled as Tata Power, London School of Economics and Political Science (LSE) and International Growth Centre (IGC) launches Energy Insights and innovation lab to accelerate India s clean energy transition.\"",
+    "doc_id": "106472368",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Press Release — a press release dated December 30, 2025, titled \"Tata Power Renewable Energy Limited Demonstrates EPC Execution Excellence with Delivery of Largest 1 GW DCR-Compliant Solar Project for SJVN; Project to supply clean power across Rajasthan, Jammu & Kashmir and Uttarakhand .",
+    "doc_id": "106482316",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Press Release — a press release dated January 05, 2026, titled \"Tata Power Renewable Energy Limited achieves 1 GWp Rooftop Solar Installation Capacity in 9 Months (FY26); Reinforces its position as India s No. 1 rooftop solar player\".",
+    "doc_id": "106487594",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Press Release — a press release dated January 7, 2026, titled \"TP Solar Limited produced 2.9 GW of Solar Modules and 2.8 GW of Solar Cells in 9 months (FY26)\".",
+    "doc_id": "106489856",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Press Release — a press release dated January 09, 2026, titled \"Tata Power Commissions 400 / 220 kV TP Jalpura Khurja Transmission line and Substation at Greater Noida, Strengthening Uttar Pradesh and Northern Grid with 1,000 MVA Transformation Capacity\".",
+    "doc_id": "106492483",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Acquisition — We wish to inform that The Tata Power Company Limited has signed the Share Purchase Agreement ( SPA ) and acquired 100% equity stake in Jejuri Hinjewadi Power Transmission Limited (JHPTL), a project special purpose vehicle( SPV ).",
+    "doc_id": "106493392",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a press release dated January 23, 2026, titled World Bank Group Approves Long Term Financing for 1,125 MW Dorjilung Hydropower Project in Bhutan Co-Owned by Tata Power and DGPC .",
+    "doc_id": "106506210",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Press Release — a press release dated January 27, 2026, titled \"Tata Power Renewable Energy Limited Crosses 10 GW EPC Execution Milestone, Reinforcing its Leadership in India s Clean Energy Transition\".",
+    "doc_id": "106508029",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Tata Power Commissions 765 kV Mainpuri Bara and Mainpuri Unnao Transmission Lines Spanning 574 CKM, Enabling Large-Scale Power Evacuation in Uttar Pradesh\".",
+    "doc_id": "106513229",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"Tata Power Renewable Energy Limited Commissions 198 MW Group Captive Project in Karur, Tamil Nadu\".",
+    "doc_id": "106516559",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Tata Power Company Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106519810",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"Tata Power Delivers Strong Q3 FY26 Performance\".",
+    "doc_id": "106519908",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — Appointment of BSR & Co. LLP as the Statutory Auditors for a term of 5 years",
+    "doc_id": "106519974",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Press Release — a press release dated February 25, 2026, titled \"Tata Power and University of Warwick Forge Strategic Alliance in New Energy Systems Innovation\".",
+    "doc_id": "106544450",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Press Release — a press release dated March 06, 2026, titled \"Tata Power Collaborates with Salesforce to Accelerate India s Clean Energy Transition\".",
+    "doc_id": "106551521",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Acquisition — update on Acquisition",
+    "doc_id": "106552953",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "News Verification — The Exchange has sought clarification from Tata Power Company Limited with respect to recent news item captioned Tata Power shares jump 5% after Gujarat govt approves supply agreement for Mundra plant. The response from the Company is awaited.",
+    "doc_id": "106562131",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106562316",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Closure of operations — update on Closure of operations",
+    "doc_id": "106564766",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Press Release — a press release dated March 25, 2026, titled \"Tata Power Completes All Extra High Voltage (EHV) Transmission Lines under South East UP Power Transmission Company Limited (SEUPPTCL) Project with Commissioning of 400 kV Tanda Gonda and Gonda Basti Double Circuit\".",
+    "doc_id": "106566597",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "News Verification — The Exchange has sought clarification from Tata Power Company Limited with respect to recent news item captioned Tata Power shares jump 5% after Gujarat govt approves supply agreement for Mundra plant. The response from the Company is attached.",
+    "doc_id": "106567085",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Closure of operations — update on Closure of operations",
+    "doc_id": "106577387",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — 'Intimation in terms of SEBI Circular No. SEBI/HO/MIRSD/DOS3/CIR/P/2018/139 dated November 6, 2018'.",
+    "doc_id": "106580493",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Press Release — a press release dated April 09, 2026, titled \"Tata Power Collaborates with Databricks to Build Future-Ready Data and AI Platform to Accelerate Energy Transition\".",
+    "doc_id": "106584496",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — incorporation of a wholly-owned subsidiary in the name of TP Urja Limited .",
+    "doc_id": "106598329",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated April 30, 2026, titled \"Tata Power and Keppel, through a consortium partnership, collaborate with Tata Realty & Infrastructure to deploy Large-Scale Cooling-as-a-Service Solution at Intellion Park, Chennai\".",
+    "doc_id": "106605410",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Adoption of new line(s) of business — Tata Power Renewable Energy Limited (TPREL), a subsidiary of the Company, at its meeting held today, has approved adoption of a new line of business - Photovoltaic (PV) Ingot and Wafer manufacturing.",
+    "doc_id": "106606134",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated May 05, 2026, titled \"The Royal Government of Bhutan and the World Bank Sign Financing Agreements for the Dorjilung Hydroelectric Power Project\".",
+    "doc_id": "106609675",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Press Release — a press release dated May 08, 2026, titled \"Tata Power and Bhutan s Druk Green Power Corporation identify the 404 MW Nyera Amari I & II Integrated Hydropower Project for collaboration\".",
+    "doc_id": "106614091",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Tata Power Company Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106618715",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release — a press release dated May 12, 2026, titled \"Tata Power Reports Strong Q4 FY26 & Annual FY26 PAT Growth\".",
+    "doc_id": "106618819",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Appointment — Appointment of Ms Nishi Vasudeva as Additional, Non- Executive Independent Director of the company w.e.f. May 13, 2026.",
+    "doc_id": "106619064",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-17",
+    "title": "General Updates — Intimation to the holders of physical securities for furnishing of KYC details",
+    "doc_id": "106626857",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Press Release — a press release dated May 18, 2026, titled \"Tata Power and Druk Green Power Corporation Sign MoU to Build Skill Development Ecosystem for the Development of 5,000 MW Clean Energy Capacity\".",
+    "doc_id": "106626990",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — Communication to Shareholders - Intimation of Tax Deduction on Dividend",
+    "doc_id": "106640808",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Appointment — Appointment of Mr Deepak Kapoor as Non- Executive Independent Director of the company w.e.f. Jun 1, 2026.",
+    "doc_id": "106652095",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "General Updates — Business Responsibility and Sustainability Report for the FY26",
+    "doc_id": "106660268",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "General Updates — Integrated Annual Report for the Financial Year 2025-26",
+    "doc_id": "106660269",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — letters sent to Members.",
+    "doc_id": "106660777",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106667643",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106671037",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Press Release — a press release dated July 03, 2026, titled \"Tata Power Renewable Energy Limited Commissions 100.8 MW Jewali Wind Project in Maharashtra\".",
+    "doc_id": "106685699",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Commencement of commercial production/operations — Commencement of commercial operations.",
+    "doc_id": "106685704",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-07-05",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106686985",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts.",
+    "doc_id": "106702659",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — Tata Power Company Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106711983",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106712043",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Press Release — a press release dated July 27, 2026, titled \"Press Release issued by the Company on the Audited StandaloneFinancial Results and Unaudited Consolidated Financial Results of the Company for the quarter ended June 30, 2026.\".",
+    "doc_id": "106712103",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106717471",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"Tata Power Renewables Marks a Major milestone with Groundbreaking of 800 MW RE Project in Andhra Pradesh\".",
+    "doc_id": "106717540",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106721151",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Press Release — a press release dated August 24, 2026, titled \"Tata Power Renewables Marks a Major Milestone with Commissioning of 190.5 MW FDRE Project in Rajasthan\".",
+    "doc_id": "106753975",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106757846",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Press Release — a press release dated August 27, 2026, titled \"Press release titled \"Tata Power Renewables Powers Tata Steel's Decarbonization Journey with 72.5 MW Captive Solar Project in Rajasthan\".",
+    "doc_id": "106758797",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Press Release — a press release dated August 31, 2026, titled \"Tata Power Renewables Utility Portfolio Scales to 12.3 GW; Surpasses 7 GW Operational Capacity with Commissioning of 100 MW Project at Kayathar, Tamil Nadu\".",
+    "doc_id": "106762040",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Press Release — a press release dated September 03, 2026, titled \"Press release titled Tata Power Strengthens NCR s Power Infrastructure with Commissioning of 400kV Jalpura-Khurja Transmission Corridor, comprising 162 CKM Transmission lines and 1,000 MVA Substation .\".",
+    "doc_id": "106767458",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106795500",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Press Release — a press release dated October 7, 2026, titled \"Tata Power partners with Norway s Ocean Sun to bring innovative membrane-based floating solar technology to India\".",
+    "doc_id": "106810041",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Press Release — a press release dated October 8, 2026, titled \"TP Solar, Manufacturing Arm of Tata Power Renewables, Records 1 GW Module and 0.9 GW Cell Production in Q2 FY27Achieves 2 GW Module and 1.8 GW Cell Output in the H1 FY27 \".",
+    "doc_id": "106810778",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Press Release — a press release dated October 12, 2026, titled \"Tata Power Renewables Records over 130% YoY Growth in Utility-Scale Execution in Q2 FY27, delivering 419 MW Capacity along with 131.2 MWhr of Battery Storage Projects\".",
+    "doc_id": "106813969",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Press Release — a press release dated October 13, 2026, titled \"Tata Power and Imperial College London Collaborate to Advance Next-Generation Energy Systems and Accelerate India UK Net-Zero Ambitions\".",
+    "doc_id": "106815759",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Cessation — Cessation of Ms Anjali Bansal (DIN: 00207746) as Non- Executive Independent Director of the company w.e.f. October 13, 2026.",
+    "doc_id": "106816060",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Cessation — Cessation of Ms Vibha Padalkar (DIN: 01682810) as Non- Executive Independent Director of the company w.e.f. October 13, 2026.",
+    "doc_id": "106816061",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Cessation — Cessation of Mr Sanjay Vijay Bhandarkar (DIN: 01260274) as Non- Executive Independent Director of the company w.e.f. October 13, 2026.",
+    "doc_id": "106816062",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Press Release — a press release dated October 14, 2026, titled \"Tata Power Advances 2.8 GW+ Data Centre Opportunity Pipeline Across 18 Leading Blue Chip Data Centre Players, Supporting India's AI and Digital Growth\".",
+    "doc_id": "106816754",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Tata Power Signs MoU with BPCL to Develop 110 kV Power Infrastructure for its Landmark PRFCCU Project at Mumbai Refinery.\".",
+    "doc_id": "106829852",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Tata Power Renewables Commissions 300 MW Project for SECI in Karnataka\".",
+    "doc_id": "106846325",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106852712",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Outcome of Board Meeting — Tata Power Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106855371",
+    "opened": false
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Press Release — a press release dated November 11, 2026, titled \"Press Release issued by the Company on the Audited Standalone Financial Results and Unaudited Consolidated Financial Results of the Company for the quarter and half year ended September 30, 2026.\".",
+    "doc_id": "106855421",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106855429",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Appointment — Appointment of Mr Sanjay Kumar Banga as additional Executive Director of the company w.e.f. November 11, 2026.",
+    "doc_id": "106855625",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Updates — 'Reg 30 Change in Management'.",
+    "doc_id": "106855670",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Press Release — a press release dated November 16, 2026, titled \"Tata Power Renewables Commissions 100.8 MW Wind Project in Ausa, Maharashtra\".",
+    "doc_id": "106861789",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106877668",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Press Release — a press release dated December 03, 2026, titled \"Press Release\".",
+    "doc_id": "106877677",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Tata Power is an integrated Indian power utility. It generates power (thermal, hydro, solar and wind; 17.4 GW installed), runs transmission lines, and distributes power to 13.3 million customers in Mumbai, Delhi, Odisha and Ajmer. It also makes solar cells and modules, installs rooftop solar, and has stakes in Indonesian coal mines. In H1 FY27 consolidated revenue was ₹38,784 crore: transmission and distribution ₹23,383 crore, thermal generation, coal and hydro ₹11,076 crore, and renewables ₹7,517 crore, all before inter-cluster eliminations.",
+  "new": [
+   {
+    "name": "Rooftop solar installation business",
+    "kind": "business_line",
+    "what": "Tata Power sells and installs rooftop solar systems for homes and for commercial and industrial customers through 736 channel partners, using its own cells and modules. The business is older but has only recently become large: revenue went from about ₹2,300 crore two years ago to about ₹4,800 crore in FY26, and H1 FY27 revenue was ₹2,706 crore. Growth slowed in Q2 FY27 (revenue ₹1,356 crore against ₹1,133 crore a year earlier, up 20%) after a 64% rise in Q1.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "An existing business; management said it grew 100% in FY26 and went from 1,000 units a month two years ago to 30,000 units a month.",
+    "numbers": {
+     "revenue_cr": 2706,
+     "revenue_period": "H1 FY27 (April to September 2026)",
+     "share_of_sales_pct": 7.0,
+     "growth_pct": 38,
+     "order_book_cr": 501,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "30 lakh households served by 2030 and about ₹30,000 crore cumulative revenue by 2030; management said it may cross cumulative ₹30,000 crore in 2029 itself and planned 60% to 70% growth this year.",
+     "market": "Management said about 40 lakh consumers have rooftop solar against 250 million electricity consumers in India."
+    },
+    "numbers_note": "The share of sales is my arithmetic: ₹2,706 crore of rooftop revenue over ₹38,784 crore of consolidated H1 FY27 revenue. The order book is the third-party rooftop order book at the end of H1 FY27.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "H1 FY27 rooftop revenue of ₹2,706 crore is about 7% of consolidated revenue of ₹38,784 crore. The target of ₹30,000 crore cumulative revenue by 2029 or 2030 implies roughly ₹7,000 crore or more a year, which stays in the upper part of this band against the company's FY30 revenue aim of ₹1,00,000 crore.",
+    "earnings_effect": "Rooftop EBITDA was ₹389 crore in H1 FY27 against ₹282 crore, a 14.4% margin, and the presentation says residential rooftop carries higher margins. The business is described as cash and carry.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Last to last year, we were INR 2,300 crores. Last year, we did INR 4,800 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "so I think we will cross cumulative INR 30,000 crores maybe in 2029 itself, not in 2030."
+     },
+     {
+      "doc": "P1",
+      "quote": "426 MWp Solar Rooftop installed in Q2 FY27"
+     }
+    ],
+    "watch": "Growth slowed to 20% in Q2 FY27, and the government subsidy runs only to March, with management expecting a different successor scheme."
+   },
+   {
+    "name": "Solar cell and module manufacturing (TP Solar, 4.3 GW)",
+    "kind": "capacity",
+    "what": "The cell and module plant at Tirunelveli started about two years ago and now runs at full capacity, producing about 1,000 MW of modules and 906 MW of cells in Q2 FY27. It supplies the company's own rooftop and utility projects and also sells outside: about 40% of modules and 55% of cells went to external customers in Q2 FY27. Its profit has roughly doubled year on year.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Management said in July 2026 that manufacturing started two years back.",
+    "numbers": {
+     "revenue_cr": 4642,
+     "revenue_period": "H1 FY27 (April to September 2026)",
+     "share_of_sales_pct": 12.0,
+     "growth_pct": 37,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Revenue is the plant's gross revenue. A large part is sold within the group and removed on consolidation (renewables eliminations were ₹3,392 crore in H1 FY27), so the 12% share (₹4,642 crore over ₹38,784 crore) overstates its share of reported sales.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Gross plant revenue of ₹4,642 crore in H1 FY27 is 12% of consolidated revenue, but only about 40% of modules and 55% of cells were sold externally in Q2 FY27. Management said module output has peaked at this capacity, so growth depends on price and mix, not volume.",
+    "earnings_effect": "Plant PAT was ₹646 crore in H1 FY27 against ₹333 crore, with an EBITDA margin of about 25%. The Q2 FY27 margin was 23.5% against 26.1% a year earlier. Profit on modules sold to the company's own projects is eliminated on consolidation.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "On manufacturing, we started 2 years back, our cell and module plants are now operating at full capacity."
+     },
+     {
+      "doc": "P1",
+      "quote": "Revenue from the plant increased 23% YoY in the Q2 FY27 to Rs 2,180 cr"
+     },
+     {
+      "doc": "T1",
+      "quote": "As far as the existing solar cell and module plant, we have not taken steps to shift to the TOPCon line."
+     }
+    ],
+    "watch": "The plant is at full capacity on mono PERC technology with no decision yet to shift to TOPCon, and an analyst pointed to large new industry capacity arriving."
+   },
+   {
+    "name": "10 GW solar ingot and wafer plant",
+    "kind": "business_line",
+    "what": "A subsidiary's board approved ingot and wafer manufacturing as a new line of business on 30 April 2026, to feed the cell plant and to sell to other cell makers. A land MoU has been executed in Odisha and all approvals are in hand. Management expected to start work in November 2026 and to be fully operational by March 2028, but the equipment order had not been placed as of the November 2026 call.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Evaluated from November 2025; approved as a new line of business on 30 April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "10 GW of wafer and ingot capacity in two phases; fully operational by March 2028.",
+     "market": "Management said India has only about 2 GW of such capacity and will need about 50 to 60 GW in the next two to three years."
+    },
+    "numbers_note": "The documents supplied do not show the investment amount for this plant.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (10 GW) and a start date (March 2028) but no revenue, price or investment figure to size it by. Much of the output would go to the company's own cell plant and be eliminated on consolidation.",
+    "earnings_effect": "Not stated; it is in the investment phase, and management expects state subsidy and central incentives.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On the ingot and wafer plant, we have now received all the approvals that are required to start the work. We expect to start the work in this month, and we expect that by March 2028, the plant will be fully operational."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have not placed the order as yet. We are definitely examining the implication, and there is also a rethink that is happening in the Chinese government."
+     },
+     {
+      "doc": "F039",
+      "quote": "of business - Photovoltaic (PV) Ingot and Wafer manufacturing."
+     }
+    ],
+    "watch": "Equipment had not been ordered and China's proposed technology export controls could delay the plant."
+   },
+   {
+    "name": "Pumped storage hydro (Bhivpuri 1,000 MW and Shirwata 1,800 MW)",
+    "kind": "business_line",
+    "what": "The company is building pumped storage plants on its existing Maharashtra hydro reservoirs to sell long-duration storage and round-the-clock renewable power. Bhivpuri (1,000 MW) is under construction, and the board approved Shirwata (1,800 MW, ₹11,871 crore) on 11 November 2026. Two of Bhivpuri's three units now have 40-year storage awards: 324 MW from SECI and 330 MW from SJVN.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Bhivpuri is under construction; first award (SECI) in July 2026; Shirwata approved on 11 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 11871,
+     "target": "Bhivpuri operational in the first half of calendar 2029; Shirwata commissioned in calendar 2031; more proposals may follow on other reservoirs.",
+     "market": null
+    },
+    "numbers_note": "The capex figure is for Shirwata only, stated on a gross basis before any incentives and funded 75% by debt; the Bhivpuri cost is not stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "No revenue arrives before 2029. The SECI award of 324 MW at ₹1.08 crore per MW per year works out to about ₹350 crore a year, tiny against sales of ₹67,535 crore.",
+    "earnings_effect": "Not stated beyond management calling the SECI tariff very attractive. It is in the investment phase and adds debt.",
+    "evidence": [
+     {
+      "doc": "F083",
+      "quote": "investment in the 1,800 MW Pumped Storage Project at Shirwata, Maharashtra."
+     },
+     {
+      "doc": "T1",
+      "quote": "The Bhivpuri project, we expect that it will become operational in first half of calendar year 2029, and Shirwata will get commissioned in Calendar year 2031."
+     },
+     {
+      "doc": "P1",
+      "quote": "Annual fixed charge of ₹1.08 cr/MW/Yr, highest among the recent bids"
+     }
+    ],
+    "watch": "These are multi-year construction projects with no cash flow until 2029 to 2031, and Shirwata's output is not yet contracted."
+   },
+   {
+    "name": "Hydropower projects in Bhutan with Druk Green Power",
+    "kind": "partnership",
+    "what": "Tata Power is taking 40% stakes in Bhutanese hydro projects alongside state-owned Druk Green Power. Khorlochhu (600 MW) is under construction and has a 30-year power sale tied up with UPPCL. Dorjilung (1,125 MW) has World Bank financing signed, and the 404 MW Nyera Amari project has been identified under an MoU.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Khorlochhu construction started on 1 January 2025; Dorjilung investment approved on 11 November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2402,
+     "target": "Khorlochhu commissioning in calendar 2029; Dorjilung in FY 2032.",
+     "market": "An MoU covers 5.5 GW of clean energy projects in Bhutan."
+    },
+    "numbers_note": "The capex figure is Tata Power's own equity: about ₹830 crore for Khorlochhu plus about ₹1,572 crore for Dorjilung. Project costs are about ₹6,800 crore and ₹13,000 crore, with debt held in the project companies.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management said the 40% stakes will not be consolidated and will show as investments, so they add nothing to reported sales; profit will come through share of associates after 2029.",
+    "earnings_effect": "Management said the Khorlochhu tariff meets or beats planned returns. Earnings will come as share of profit, not revenue, and none before 2029.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Both these projects put together, our total equity from Tata Power side will be about Rs.2,400 crores. Given that we have a 40% equity here, the financials of those two companies will not get consolidated with Tata Power."
+     },
+     {
+      "doc": "F028",
+      "quote": "in the first tranche out of total investment approx.₹1,572 crore and subscribed to 50,00,000 equity"
+     },
+     {
+      "doc": "T2",
+      "quote": "We have also tied up the PPA for 600 megawatt of Bhutan project, the Khorlochhu project with UPPCL."
+     }
+    ],
+    "watch": "These are large Himalayan hydro builds with long timelines, and Dorjilung's main civil works package was still to be awarded."
+   },
+   {
+    "name": "Bid-won (TBCB) transmission projects",
+    "kind": "capacity",
+    "what": "Outside its regulated Mumbai network, the company is building transmission lines won in competitive bids. It commissioned the Jalpura-Khurja corridor in September 2026 and has 2,170 circuit km under construction, including two newly won projects, Jejuri-Hinjewadi and Ryapte. Most revenue booked so far is construction revenue, not operating income.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Projects won over recent years; first of the current batch commissioned in 2026.",
+    "numbers": {
+     "revenue_cr": 1154,
+     "revenue_period": "H1 FY27 (April to September 2026)",
+     "share_of_sales_pct": 3.0,
+     "growth_pct": 34,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "More than 10,000 circuit km of transmission lines by FY 2030.",
+     "market": "₹9.2 trillion of transmission capex anticipated in India between FY25 and FY32."
+    },
+    "numbers_note": "The share and growth are my arithmetic from the stated figures (₹1,154 crore against ₹861 crore, over consolidated revenue of ₹38,784 crore). Revenue is largely construction revenue.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "H1 FY27 revenue of ₹1,154 crore is about 3% of consolidated revenue. It will change in character as construction revenue gives way to operating income when lines commission in FY 2028 and FY 2029.",
+    "earnings_effect": "PAT was ₹50 crore in H1 FY27 against ₹18 crore. Reported margins are low for now because the revenue is construction booking.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "As of now, we don't have the pure-play EBITDA and PAT from TBCB is more about construction revenue booking."
+     },
+     {
+      "doc": "P1",
+      "quote": "Total 7,894 circuit Kms of portfolio including 2,170 circuit Kms of Under Construction Projects"
+     }
+    ],
+    "watch": "Right-of-way delays pushed back projects and capex in FY26."
+   },
+   {
+    "name": "Mundra plant restart under the supplementary power agreement",
+    "kind": "capacity",
+    "what": "The 4,150 MW imported-coal plant at Mundra was shut for about nine months of FY26 and is running again. It is scheduled under government Section 11 directions (extended to 31 December 2026) and billed under a supplementary agreement signed with Gujarat. This restart is the main reason Q2 FY27 revenue rose 26%. The other four states had not yet signed as of the November 2026 call.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Agreement concluded with Gujarat and plant restarted around March to April 2026.",
+    "numbers": {
+     "revenue_cr": 5964,
+     "revenue_period": "H1 FY27, Mundra, coal and shipping cluster",
+     "share_of_sales_pct": 15.4,
+     "growth_pct": 102,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expects to conclude with a majority of states and get regulator approval by 31 December 2026, and to run the plant up to 2038.",
+     "market": null
+    },
+    "numbers_note": "Revenue is for the combined Mundra, coal and shipping cluster (₹5,964 crore against ₹2,958 crore); Mundra alone is not disclosed. Share and growth are my arithmetic from these figures.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The cluster booked ₹5,964 crore in H1 FY27, about 15% of consolidated revenue of ₹38,784 crore, and the plant is expected to run continuously if the agreement is adopted by all states.",
+    "earnings_effect": "The agreement passes through coal cost and covers fixed cost on a normative basis with no return on equity, so the plant adds revenue but little profit. The cluster's PAT was ₹323 crore in H1 FY27 against a loss of ₹215 crore, helped by coal mine profits.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The billing to all the five DISCOMs is being done under the SPPA."
+     },
+     {
+      "doc": "T2",
+      "quote": "So it's more towards cost reimbursement and cost reflective without any margin to be made from the plant."
+     },
+     {
+      "doc": "F069",
+      "quote": "has been further extended and shall now remain in force until December 31, 2026."
+     }
+    ],
+    "watch": "Four of five states and the central regulator had not yet approved the agreement, and the Section 11 directions lapse on 31 December 2026."
+   },
+   {
+    "name": "Own utility-scale renewable capacity (hybrid, FDRE and battery storage)",
+    "kind": "capacity",
+    "what": "The company stopped taking third-party solar construction work and turned its execution capacity to its own projects. Installed renewable capacity reached 7.2 GW after adding 419 MW in Q2 FY27, with a further 5.1 GW under construction, mostly hybrid and firm-supply projects. It also commissioned its first battery storage projects.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Shift to in-house projects from FY27.",
+    "numbers": {
+     "revenue_cr": 2566,
+     "revenue_period": "H1 FY27, renewable generation",
+     "share_of_sales_pct": 6.6,
+     "growth_pct": 21,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "2.5 GW of capacity addition in FY27 and a similar amount in FY28; more than 20 GW of clean capacity by FY 2030.",
+     "market": null
+    },
+    "numbers_note": "The share is my arithmetic: ₹2,566 crore over consolidated revenue of ₹38,784 crore. Company-wide capex guidance is about ₹25,000 crore for FY27, roughly half for renewables.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Renewable generation revenue of ₹2,566 crore in H1 FY27 is about 6.6% of consolidated revenue, and capacity is planned to rise from 7.2 GW by a further 5.1 GW under construction.",
+    "earnings_effect": "Renewable generation EBITDA was ₹2,231 crore in H1 FY27 (up 21%) and PAT ₹471 crore (up 61%), which management annualised at about ₹4,500 crore of EBITDA. Curtailment reduced output.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, we expect that this year target is 2.5 GW of capacity addition, and we will be able to meet that."
+     },
+     {
+      "doc": "T1",
+      "quote": "In quarter two, there's about 11% of curtailment."
+     }
+    ],
+    "watch": "Only 765 MW was added in H1 FY27 against a 2.5 GW full-year target, with management admitting missed targets in both quarters, and curtailment rose to 11%."
+   },
+   {
+    "name": "MySine rooftop solar plus battery product",
+    "kind": "product",
+    "what": "In Q1 FY27 the company launched a combined rooftop solar and battery product for homes and businesses across India, with batteries sourced from a Tata group company. The presentation calls it high margin and says revenue per customer rises against plain rooftop solar.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q1 FY27 (April to June 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or target for the battery product separately from rooftop solar.",
+    "earnings_effect": "Described as high margin; no figures given.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Launched high margin MySine solar plus battery solution"
+     },
+     {
+      "doc": "T2",
+      "quote": "now that we have added to rooftop battery storage, especially for residential and industrial purpose, you will see the impact of that also coming in the combined solution."
+     }
+    ],
+    "watch": "No sales figures have been disclosed, and battery cells are imported from China through the group supplier."
+   },
+   {
+    "name": "Small nuclear plants (2 x 220 MW)",
+    "kind": "business_line",
+    "what": "The company is doing preliminary work on small nuclear plants with the state nuclear operator. It has identified land with three state governments, sought water allocation and is carrying out geotechnical studies and detailed project reports. A firm plan awaits government rules.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Discussed from February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management said it will come up with a firm plan once the rules are notified.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No investment, timeline or revenue figure is given, and nothing would be operating within three years.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "These are small modular 2 x 220 megawatt plants."
+     },
+     {
+      "doc": "T2",
+      "quote": "But I think once these rules are notified by the government, we'll be in a position to come up with a firm plan."
+     }
+    ],
+    "watch": "There is no approved project, and it depends on government rules not yet notified."
+   },
+   {
+    "name": "Power supply to data centres",
+    "kind": "customer_class",
+    "what": "The company announced a pipeline of more than 2.8 GW of power opportunities across 18 data centre operators. Management says it is in touch with data centres as buyers of round-the-clock renewable power bundled with pumped storage. No signed contract is disclosed.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Press release of 14 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "A stated opportunity pipeline of more than 2.8 GW across 18 data centre players."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only an opportunity pipeline in GW is given, with no contracts, tariffs or revenue.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F077",
+      "quote": "Tata Power Advances 2.8 GW+ Data Centre Opportunity Pipeline Across 18 Leading Blue Chip Data Centre Players, Supporting India's AI and Digital Growth"
+     }
+    ],
+    "watch": "It is a pipeline, not signed business."
+   },
+   {
+    "name": "Cooling-as-a-service with Keppel",
+    "kind": "partnership",
+    "what": "Tata Power and Keppel, in a consortium, are to deploy a large cooling-as-a-service system at a Tata Realty office park in Chennai. This is a service the documents do not show the company offering before. No value or timing is given.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Press release of 30 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no figures for this project.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F038",
+      "quote": "Tata Power and Keppel, through a consortium partnership, collaborate with Tata Realty & Infrastructure to deploy Large-Scale Cooling-as-a-Service Solution at Intellion Park, Chennai"
+     }
+    ],
+    "watch": "It is a single project with a group company and has no disclosed economics."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-12-03",
+    "what": "Letter of Award for 40 years of pumped storage service from 330 MW / 2,640 MWh of the Bhivpuri plant, at a fixed annual charge.",
+    "customer": "SJVN Limited",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F087",
+    "quote": "services from a 330 MW / 2,640 MWh Pumped Storage Plant (PSP)."
+   },
+   {
+    "date": "2026-07-18",
+    "what": "Letter of Award for 40 years of pumped storage service from 324 MW / 2,592 MWh of the Bhivpuri plant; the presentation gives the charge as ₹1.08 crore per MW per year.",
+    "customer": "Solar Energy Corporation of India (SECI)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F057",
+    "quote": "has received a Letter of Award (LOA) from Solar Energy Corporation of India Limited (SECI) for providing"
+   },
+   {
+    "date": "2026-06-19",
+    "what": "Letter of Intent for the Ryapte transmission project (about 250 km route, 491 circuit km) on a build-own-operate-transfer basis for 35 years.",
+    "customer": "REC Power Development and Consultancy Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F052",
+    "quote": "acquisition of Ryapte Power Transmission Limited, a project special purpose vehicle (SPV)."
+   },
+   {
+    "date": "2025-12-11",
+    "what": "Letter of Intent for the Jejuri-Hinjewadi 400 kV transmission project (about 115 km) on a build-own-operate-transfer basis for 35 years.",
+    "customer": "REC Power Development and Consultancy Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F010",
+    "quote": "acquisition of Jejuri Hinjewadi Power Transmission Limited, a project special purpose vehicle (SPV)."
+   },
+   {
+    "date": null,
+    "what": "30-year power purchase agreement for the 600 MW Khorlochhu hydro project in Bhutan, at a levelized tariff of ₹6.75 per unit including trading margin.",
+    "customer": "UPPCL (Uttar Pradesh), through Tata Power Trading",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We have also tied up the PPA for 600 megawatt of Bhutan project, the Khorlochhu project with UPPCL."
+   }
+  ],
+  "order_book": {
+   "value_cr": 501,
+   "as_of": "30 September 2026 (third-party rooftop solar order book only; the company states no company-wide order book)",
+   "doc": "P1",
+   "quote": "Order Book at Q2 FY27 stands at ₹ 501 crore"
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-09",
+    "kind": "joint_venture",
+    "with": "Druk Green Power Corporation (Bhutan)",
+    "what": "40% stake in Dorjilung Hydro Power Limited, the company building the 1,125 MW Dorjilung project; the first tranche of ₹50 crore has been invested.",
+    "opens": "A second and larger Bhutan hydro project, financed with World Bank loans.",
+    "value_cr": 1572,
+    "doc": "F028",
+    "quote": "in the first tranche out of total investment approx.₹1,572 crore and subscribed to 50,00,000 equity"
+   },
+   {
+    "date": "2025-12-18",
+    "kind": "joint_venture",
+    "with": "Druk Green Power Corporation (Khorlochhu Hydro Power Limited)",
+    "what": "Third tranche of ₹64 crore invested towards a 40% stake in the 600 MW Khorlochhu project.",
+    "opens": "Hydro generation in Bhutan sold into India.",
+    "value_cr": 830,
+    "doc": "F012",
+    "quote": "would like to update that the Company has now invested ₹64 crore as the third tranche out of total"
+   },
+   {
+    "date": "2026-05-08",
+    "kind": "mou",
+    "with": "Druk Green Power Corporation",
+    "what": "The 404 MW Nyera Amari I and II hydro project identified for joint development.",
+    "opens": "A third Bhutan hydro project under the 5.5 GW MoU.",
+    "value_cr": null,
+    "doc": "F041",
+    "quote": "identify the 404 MW Nyera Amari I & II Integrated Hydropower Project for collaboration"
+   },
+   {
+    "date": "2026-07-30",
+    "kind": "acquisition",
+    "with": "REC Power Development and Consultancy (Ryapte Power Transmission Limited)",
+    "what": "Acquired 100% of the project company for the Ryapte transmission project after winning the bid.",
+    "opens": "A new 491 circuit km transmission project due in FY 2029.",
+    "value_cr": null,
+    "doc": "F061",
+    "quote": "acquired 100% equity stake in Ryapte Power Transmission Limited (RPTL), a project special purpose"
+   },
+   {
+    "date": "2026-01-09",
+    "kind": "acquisition",
+    "with": "REC Power Development and Consultancy (Jejuri Hinjewadi Power Transmission Limited)",
+    "what": "Acquired 100% of the project company for the Jejuri-Hinjewadi transmission project after winning the bid.",
+    "opens": "A new 226 circuit km transmission project due in FY 2028.",
+    "value_cr": null,
+    "doc": "F018",
+    "quote": "acquired 100% equity stake in Jejuri Hinjewadi Power Transmission Limited(JHPTL), a project special"
+   },
+   {
+    "date": "2026-04-30",
+    "kind": "partnership",
+    "with": "Keppel and Tata Realty & Infrastructure",
+    "what": "Consortium to deploy a large cooling-as-a-service system at an office park in Chennai.",
+    "opens": "A cooling service the documents do not show the company offering before.",
+    "value_cr": null,
+    "doc": "F038",
+    "quote": "Tata Power and Keppel, through a consortium partnership, collaborate with Tata Realty & Infrastructure to deploy Large-Scale Cooling-as-a-Service Solution at Intellion Park, Chennai"
+   },
+   {
+    "date": "2026-10-07",
+    "kind": "technology_tie_up",
+    "with": "Ocean Sun (Norway)",
+    "what": "Partnership to bring membrane-based floating solar technology to India.",
+    "opens": "Floating solar on water bodies.",
+    "value_cr": null,
+    "doc": "F070",
+    "quote": "innovative membrane-based floating solar technology to India"
+   },
+   {
+    "date": "2026-10-27",
+    "kind": "mou",
+    "with": "Bharat Petroleum (BPCL)",
+    "what": "MoU to develop 110 kV power infrastructure for a BPCL project at its Mumbai refinery.",
+    "opens": "A large industrial customer connection in Mumbai.",
+    "value_cr": null,
+    "doc": "F078",
+    "quote": "Tata Power Signs MoU with BPCL to Develop 110 kV Power Infrastructure for its Landmark PRFCCU Project at Mumbai Refinery"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Tata AutoComp (group company)",
+    "what": "Tata AutoComp assembles battery sets for the company's battery storage needs using cells imported from China.",
+    "opens": "Battery supply for rooftop and grid storage, with Indian-made cells expected later from another group company, Agratas.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We work very closely with Tata AutoComp, who sources the cell from China and makes the battery set, including the battery management part of it."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Power demand grew about 10% to 11% in the September 2026 quarter and about 12% in October because of a weak monsoon and heat, with weak hydro reservoirs expected to keep thermal plants running hard.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "And this has led to nearly 10% to 11% growth in the last quarter."
+   },
+   {
+    "condition": "Renewable output is being curtailed for lack of transmission lines; the company's curtailment rose from 8.8% in Q1 to about 11% in Q2 FY27, and delayed evacuation lines have held back commissioning.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I think if you look at industry, there has been a curtailment throughout, and we're also facing the issue."
+   },
+   {
+    "condition": "Higher international coal prices have lifted profit from the Indonesian coal joint ventures to roughly ₹400 crore a quarter, which management expects to continue for the next two quarters.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But yes, at least for next two quarters, you can expect this momentum to continue."
+   },
+   {
+    "condition": "Rules now require Indian-made solar cells (from 1 June 2026) and will require Indian-made wafers from 1 June 2028, which favours companies with their own cell plant and is the reason for the ingot and wafer project.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Also going forward, effective 1st June 2026, you have to use only Indian-made cell."
+   },
+   {
+    "condition": "Opening of power distribution to private companies through privatisation or parallel licences is stalled awaiting government rules; the company has applied in a few places with no decision yet.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "I think there has to be much better clarity from the government side in terms of allowing private participation in distribution or parallel licensing."
+   }
+  ],
+  "summary": "Little here is new to the company in kind; what has changed is that two younger businesses have become large and several long-dated projects have been started. Rooftop solar installation (₹2,706 crore revenue in H1 FY27, about 7% of sales) and the two-year-old cell and module plant (₹4,642 crore gross revenue, much of it sold within the group, and ₹646 crore PAT) now drive renewables profit. Rooftop growth slowed to 20% in Q2 FY27 and the module plant is at full capacity. The 26% jump in Q2 FY27 sales came mostly from the Mundra coal plant restarting under an agreement that earns no return on equity, which is why reported EBITDA rose only 5%. The steps that are new (a 10 GW ingot and wafer plant due by March 2028, 2,800 MW of pumped storage due in 2029 and 2031, Bhutan hydro stakes, and early nuclear and data centre work) will add little or nothing to sales within three years, and the Bhutan stakes will not be consolidated at all. Still unproven are approval of the Mundra agreement by four states before Section 11 lapses on 31 December 2026, wafer equipment supply from China, renewable curtailment of about 11%, and the Kleros arbitration in Singapore. An analyst put the Kleros claim at around US$650 million (about ₹5,525 crore at ₹85 per US$, my conversion); the company has made no provision and its appeal is listed for 19 January.",
+  "nothing_new_because": null
+ }
+}

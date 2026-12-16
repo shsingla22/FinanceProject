@@ -1,0 +1,442 @@
+{
+ "symbol": "PNGSREVA",
+ "stamp": "2e3017327b621be81f085f575452cd40",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:28:53",
+ "usage": {
+  "input": 96268,
+  "output": 9653,
+  "seconds": 88
+ },
+ "cost_usd": 1.1562640000000002,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 521.0,
+   "sales_prev_ttm_cr": 222.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 121.0,
+   "sales_growth_latest_quarter": 0.17475728155339798,
+   "opm_pct": 24.0,
+   "industry": "Gems, Jewellery And Watches",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 1249
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106845176",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106724073",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106622264",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-03-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106559426",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-26",
+    "title": "Investor presentation",
+    "doc_id": "106828371",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106715226",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Updates — 'Intimtion under Regulation 30(5) of SEBI (LODR), 2015'.",
+    "doc_id": "106552341",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106552826",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Outcome of Board Meeting — PNGS Reva Diamond Jewellery Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106556790",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-03-15",
+    "title": "General Updates — PNGS Reva Diamond Jewellery Limited - The Company has opened its new brand store at Punyai Business Square, Paud Road, Pune - 411038, today i.e. on March 15, 2026.",
+    "doc_id": "106557825",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Updates — Gudhi Padwa sales update for the Financial Year 2025-2026.",
+    "doc_id": "106563470",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — 'Quarterly Business Update - Q4 FY 2025-2026'.",
+    "doc_id": "106580331",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Updates — We are pleased to inform you of our robust sales performance on the auspicious occasion of Akshaya Tritiya (19th April 2026), marking a strong start to Financial Year 2026-27.",
+    "doc_id": "106594128",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Outcome of Board Meeting — PNGS Reva Diamond Jewellery Limited has submitted to the Exchange, the audited standalone financial results for the quarter and year ended March 31, 2026 and Appointment of Secretarial Auditor.",
+    "doc_id": "106616723",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Updates — 'The CIN of Company has been changed pursuant to listing of equity shares of the company on BSE and NSE on March 04, 2026.'.",
+    "doc_id": "106622738",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106628269",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106688846",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Updates — 'Quarterly update - Q1- 2026-2027'.",
+    "doc_id": "106689936",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — PNGS Reva Diamond Jewellery Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715130",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106781600",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — the Opening of an exclusive brand store at Canada corner, Nashik.",
+    "doc_id": "106789100",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "General Updates — the quarterly business update for the quarter ended September 30, 2026 (Q2 FY 2026-2027).",
+    "doc_id": "106806725",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — opening of an Exclusive Brand Store at Jaipur, Rajasthan",
+    "doc_id": "106813833",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106823217",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — PNGS Reva Diamond Jewellery Limited has submitted to the Exchange, the unaudited financial results for the period ended September 30, 2026.",
+    "doc_id": "106828194",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Updates — Attached Statement of Assets and Liabilities and Cash Flow statement as on September 30, 2026 which were missed to attached in the Board Meeting outcome filed earlier.",
+    "doc_id": "106828314",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106836503",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106838799",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "General Updates — Navratri and Diwali sales update for FY27.",
+    "doc_id": "106870325",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "PNGS Reva sells branded, certified natural-diamond jewellery set in gold (plus a little platinum, under 5% of sales) to retail customers, at an average bill of about ₹1.05-1.07 lakh. It was carved out of the jeweller P. N. Gadgil & Sons in February 2025 and listed on 4 March 2026 after an IPO that raised ₹380 crore. More than 95% of sales come from 34 shop-in-shop (SIS) counters inside the parent's showrooms, on which it pays the parent roughly 4% commission; the rest comes from 7 company-owned exclusive brand outlets (EBOs) as of 1 November 2026. About 95% of sales were from Maharashtra at the time of the first call, and rings, mangalsutras and earrings are the largest product groups.",
+  "new": [
+   {
+    "name": "Company-owned exclusive brand outlets (EBO / COCO stores)",
+    "kind": "business_line",
+    "what": "Until September 2025 Reva sold only through counters inside its parent's gold showrooms, so it could grow only as fast as the parent opened stores. It is now building its own standalone diamond-only stores on leased premises, funded by the IPO, and has opened 7 so far (Wakad, Paud Road, Amanora Mall, Nashik, Jaipur, Bavdhan, Chinchwad). The stated plan is 15 IPO-funded stores in 24 months, with at least three more expected in the second half of FY27. This is a new retail format for the company, not more of the existing counters, and it is the only route to growth that does not depend on the parent.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First EBO at Wakad, Pune in September 2025; the second on 15 March 2026 after the IPO; five more between July and 1 November 2026.",
+    "numbers": {
+     "revenue_cr": 6.5,
+     "revenue_period": "Wakad store alone, its first year, September 2025 to September 2026",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 287,
+     "target": "15 EBOs in 24 months; each expected to reach ₹9-10 crore a year at 0.75 stock turn after 15-18 months, rising to about 1.25 stock turn in 3 to 4 years; EBOs to reach 20% to 25% of sales in two to three years; at least 50 EBOs in 7-8 years.",
+     "market": "Indian gems and jewellery industry of about ₹10,000 billion, projected at about ₹15,000 billion by calendar 2029 (CARE report cited by management); the presentation charts the Indian diamond market at ₹686 billion by CY29."
+    },
+    "numbers_note": "The ₹6.5 crore is one store's sales, not all EBOs; management says only that EBOs are under 5% of sales today. The ₹287 crore is the IPO money earmarked for 15 stores, about 70-80% of it inventory; a further ₹35 crore is set aside for store-level marketing (about ₹2 crore per store, charged to the profit and loss account).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Fifteen stores at the stated ₹9-10 crore each is ₹135-150 crore, against ₹521 crore of sales in the last four quarters, and the SIS base is itself guided to grow 35-40%. Management's own figure is that EBOs reach 20% to 25% of sales in two to three years.",
+    "earnings_effect": "Investment phase. Each store adds cost before it adds profit, and management expects meaningful profit contribution only from Q4 FY28. EBITDA margin may move about 200 basis points either way because store marketing is expensed. Per store, management indicated about ₹1.5 crore EBITDA at 0.75 stock turn, rising to ₹3.5-4 crore at 1.25-1.5 stock turn in three to four years. The earlier calls gave shorter break-even periods for Maharashtra stores (8-12 months, then one year); the latest call says 15-18 months to reach 0.75 stock turn.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are expected to complete 15 EBOs in 24 months period. So right now, we have completed out of that 5 and one more is coming up in a week or two weeks' time."
+     },
+     {
+      "doc": "T1",
+      "quote": "It has completed almost INR6.5 crores sale, and we are expecting INR9 crores sale to achieve in 12 months period after 15 to 18 months initial period."
+     },
+     {
+      "doc": "T2",
+      "quote": "we will reach their contribution to 20% to 25% in like two to three years down the line."
+     }
+    ],
+    "watch": "Only the Wakad store has a full year of trading, at ₹6.5 crore against the ₹9 crore target, and no EBO has yet shown it can pull customers without the parent's showroom footfall."
+   },
+   {
+    "name": "Entry into North India, starting with Jaipur",
+    "kind": "geography",
+    "what": "On 11 October 2026 Reva opened its first standalone store outside Maharashtra, in Pacific Mall, Jaipur, making Rajasthan its fourth state. Its presence in Gujarat and Karnataka is one parent-showroom counter each, about 5% of sales. About 40% of the 15 planned EBOs are meant to be outside Maharashtra, mainly in malls in Tier 1 cities of North India, and a Hindi-film brand ambassador has been signed to support this.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "11 October 2026 (Jaipur store opening).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "60% of the 15 stores in Maharashtra and 40% outside, preferably in North India, Tier 1 cities and in malls.",
+     "market": null
+    },
+    "numbers_note": "No sales figure is given for Jaipur. Management put the cost of setting up one EBO at about ₹20-25 crore including inventory.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Forty per cent of 15 stores is 6 stores; at the stated ₹9-10 crore each that is ₹54-60 crore, about 10-11% of the ₹521 crore of sales today and less against a sales base management expects to keep growing.",
+    "earnings_effect": "Slower to pay back than home-state stores: the first calls gave 18-24 months to break even outside Maharashtra against 12 months or less inside it, and the Q1 FY27 call said 15-18 months. Marketing of about ₹2 crore per store is expensed.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "another was launched at Nashik at College Road and one at Jaipur, which was the first outside Maharashtra for Reva."
+     },
+     {
+      "doc": "T3",
+      "quote": "60% will be in Maharashtra and 40% will be outside Maharashtra, more preferably in North part of the India, Tier 1 city and in the mall."
+     },
+     {
+      "doc": "T4",
+      "quote": "Our 95% sale get contributed from presently from the Maharashtra location and around 5% sale gets contributed from Gujarat and Karnataka"
+     }
+    ],
+    "watch": "The brand's trust rests on the P. N. Gadgil name, which is a Maharashtra regional name, and there is no trading evidence yet that it carries to North India."
+   },
+   {
+    "name": "E-commerce platform revadiamonds.com",
+    "kind": "product",
+    "what": "Reva launched its own online store on 16 September 2026. Management describes it as a catalogue that brings customers into the showrooms, not as a meaningful sales channel.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "16 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "No figure is given; the band rests on management's statement that online sales will not be sizable in a trade of certified diamonds and gold.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "the Company has successfully launched its new E-Commerce Platform today i.e. September 16, 2026."
+     },
+     {
+      "doc": "T1",
+      "quote": "So even though that online sale is not going to be a sizable one, but it will be helping us to cater the customer and giving them knowledge about our brand and product range, which we are going to cater."
+     }
+    ],
+    "watch": "Its value is indirect (footfall and brand awareness) and the documents give no way to measure it."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Sharvari Wagh (actor)",
+    "what": "Signed as brand ambassador, announced with the Q2 FY27 results.",
+    "opens": "A nationally known face for the push into North India, where the brand is not known.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We are proud to onboard Sharvari Wagh as our brand ambassador, brand face, marking an important milestone in Reva's growth journey."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Customers are moving from plain gold jewellery to gold jewellery studded with natural diamonds, which management credits for the growth of the existing counters.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Because there is a great shift happening from plain gold jewellery to the stranded jewellery."
+   },
+   {
+    "condition": "Buyers are moving from unorganised family jewellers to organised, branded and certified sellers.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "At the same time, we are witnessing a clear shift from unorganized to organized, branded, and certified player, from family jeweller to branded jeweller."
+   },
+   {
+    "condition": "Gold prices have corrected by about 25%, so the roughly 20 percentage points of sales growth that came from higher gold prices will not recur in the second half.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, in H2, there are very remote chances that there will be any inventory gain or such. So, in H2, there will be no any additional sale just because of the higher gold prices."
+   },
+   {
+    "condition": "Drought across most of Maharashtra and inflation linked to the West Asia conflict, which led management to guide to about 40-45% growth and a first-half/second-half split nearer 45-55 or 50-50 than the usual 35-65.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But as explained that drought condition in Maharashtra, high inflation due to West Asian countries struggle and fight, there is some pressure on the sales."
+   },
+   {
+    "condition": "Lab-grown diamonds compete mainly in large single stones (solitaires), which are only 4-5% of Reva's book; the rest is small-stone design jewellery.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So, we don't have a direct threat of that lab-grown diamond for our business, except that 4%, 5%."
+   }
+  ],
+  "summary": "What is new at Reva is the route to market, not the product: after selling only through counters inside its parent's showrooms, it is using ₹287 crore of IPO money to build 15 company-owned diamond-only stores in 24 months, and 7 are open. The first of these outside Maharashtra opened in Jaipur in October 2026, and an online store opened in September 2026 that management itself says will not be a sizable sales channel. Today these stores are under 5% of sales; more than 95% still comes from the 34 parent-showroom counters, where management expects 35-40% same-store growth. At the stated ₹9-10 crore per mature store, 15 stores would be ₹135-150 crore against ₹521 crore of sales in the last four quarters, and management's own aim is 20-25% of sales in two to three years. For earnings this is an investment phase: about ₹2 crore of marketing per store is expensed, EBITDA margin may move about 200 basis points, and meaningful profit from the new stores is expected only from Q4 FY28. Still unproven are whether standalone stores reach target sales without the parent's footfall (the oldest did ₹6.5 crore in its first year), whether the brand works in North India, and how growth holds now that gold prices have corrected and Maharashtra faces drought.",
+  "nothing_new_because": null
+ }
+}

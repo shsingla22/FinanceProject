@@ -1,0 +1,1650 @@
+{
+ "symbol": "LICI",
+ "stamp": "d3306429f9b81b3cb62e9321ee907f97",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:21:29",
+ "usage": {
+  "input": 193032,
+  "output": 13684,
+  "seconds": 120
+ },
+ "cost_usd": 2.091616,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1017886.0,
+   "sales_prev_ttm_cr": 913080.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 265322.0,
+   "sales_growth_latest_quarter": 0.0985326509994866,
+   "opm_pct": 4.1,
+   "industry": "Life Insurance",
+   "broad_industry": "Insurance",
+   "market_value_rank": 9
+  },
+  "left_out": [
+   "the letters of 1 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106859023",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106739689",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106644793",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106532053",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106442029",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106848252",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-02-05",
+    "title": "Investor presentation",
+    "doc_id": "106522078",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — participation in investors conference",
+    "doc_id": "106437314",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — 'In continuation to our earlier filing vide Ref. no: LIC/SE/2025-26/98 dated November 06, 2025, this is to inform that the representatives of Life Insurance Corporation of India have participated virtually in the Investors Meet and no unpublished price sensitive information was shared'.",
+    "doc_id": "106439539",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "General Updates — the Transcript of Earnings Conference Call of the Corporation with Analysts held on November 06 2025",
+    "doc_id": "106442029",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'This is to inform that the Life Insurance Corporation of India will be participating in the Investor Meet on November 19, 2025.'.",
+    "doc_id": "106445727",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Updates — 'This is to inform that the representatives of Life Insurance Corporation of India have participated virtually in the Investor Meet on November 17, 2025 and no unpublished price sensitive information was shared during the meet'.",
+    "doc_id": "106447667",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Updates — 'This is to inform that the Life Insurance Corporation of India will participate in the Investor Meet on November 24, 2025.'.",
+    "doc_id": "106449820",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "General Updates — update on Analysts Meet",
+    "doc_id": "106450020",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Updates — 'This is to inform that the representatives of Life Insurance Corporation of India have participated in the Investors Meet and no unpublished price sensitive information was shared'.",
+    "doc_id": "106453155",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Appointment — Appointment of Mr Ramakrishnan Chander as Managing Director of the Corporation w.e.f. December 01, 2025.",
+    "doc_id": "106458524",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Updates — 'This is to inform that the Life Insurance Corporation of India is launching the new products which will be available for sale w.e.f. December 03, 2025'.",
+    "doc_id": "106459134",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Appointment — Appointment of Shri Arindam Das Gupta as Executive Director (Investment - Front Office) and Senior Management Personnel w.e.f. December 04, 2025.",
+    "doc_id": "106461257",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Change in Management — re-designation of Shri Arindam Das Gupta as Executive Director (Investment - Front Office) & Chief Investment Officer, Key Managerial Personnel w.ef., December 05, 2025.",
+    "doc_id": "106461800",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Appointment — Thi is to inform about the Appointment of Ms. Shalini Pandit, Joint Secretary, Department of Financial Services, Ministry of Finance, as Government Nominee Director on the Board of Life Insurance Corporation of India w.e.f. December 03, 2025 in place of Dr. Parshant Kumar Goyal, Joint Secretary, Department of Financial Services, Ministry of Finance.",
+    "doc_id": "106462165",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Updates — 'It is to inform that the Life Insurance Corporation of India has received demand order for Goods & Service Tax, Interest and penalty for Haryana State.'",
+    "doc_id": "106464189",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Updates — 'It is to inform that the Life Insurance Corporation of India has received demand order for Goods & Service Tax, Interest and penalty for Maharashtra State.'.",
+    "doc_id": "106465232",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Updates — 'receipt of demand order for Goods & Service Tax, Interest and penalty for Karnataka State.'",
+    "doc_id": "106480487",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'This is to inform that the Life Insurance Corporation of India has received orders from GST authorities for collection of GST, Interest and penalty for Telangana, Maharashtra and Delhi states'.",
+    "doc_id": "106484049",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Retirement — Superannuation of Shri Sat Pal Bhanoo, Managing Director w.e.f. December 31, 2025, after the close of office hours.",
+    "doc_id": "106484062",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Cessation — This is to inform that some officials holding the position of Senior Management Personnel will be superannuating w.e.f. December 31, 2025, after the close of office hours.",
+    "doc_id": "106484127",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Change in Management — re-designation of Smt. Neelam Kujur as Principal, Zonal Training Centre, Jamshedpur on January 05, 2026.",
+    "doc_id": "106487730",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — 'This is to inform that the Life Insurance Corporation of India has launched a new product which will be available for sale from January 12, 2025.'",
+    "doc_id": "106488230",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — 'This is to inform that the Life Insurance Corporation of India has subscribed 512,000 number of debentures of Face Value of Rs. 100,000/- each amounting to Rs. 5120 crores of Bajaj Finance Limited'.",
+    "doc_id": "106508340",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Change in Management — re-appointment of Independent Directors.",
+    "doc_id": "106510319",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Change in Management — cessation of three Independent Directors.",
+    "doc_id": "106510326",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Change in Management — superannuation of Senior Managment Personnel.",
+    "doc_id": "106513120",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'This is to inform that the Life Insurance Corporation of India will be participating in the investor conference in February 2026'.",
+    "doc_id": "106519302",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Life Insurance Corporation of India has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521658",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Press Release on Performance update\".",
+    "doc_id": "106521732",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — Corporate Presentation for the Investors Analyst Meet to be held in Februrary 2026.",
+    "doc_id": "106523966",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Change in Management — change in Management about redesignation of Jose George as Principal Zonal Training Centre Chennai",
+    "doc_id": "106526289",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Updates — Investors Meet",
+    "doc_id": "106526375",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — Investors Meet.",
+    "doc_id": "106528001",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — the Transcript of Earnings Conference Call with Investors held on 5th Februrary 2026",
+    "doc_id": "106532053",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — launch of new products",
+    "doc_id": "106534029",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "General Updates — the participation in investor conferences",
+    "doc_id": "106537853",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Updates — It is to inform that the representatives of Life Insurance Corporation of India have attended the Investor Meet organised by Kotak Institutional Equities'.",
+    "doc_id": "106542760",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Updates — 'It is to inform that the representatives of Life Insurance Corporation of India have participated in the Investor Meet on February 24, 2026'.",
+    "doc_id": "106543398",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Updates — 'It is to inform that the Life Insurance Corproation of India has started its operation at IFSC Branch, Gift City, Gandhinagar, Gujarat'.",
+    "doc_id": "106546641",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Updates — 'Update on extension of term of Shri Sunil Agrawal as CFO'.",
+    "doc_id": "106548202",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Updates — 'receipt of demand order for Goods & Service Tax, Interest and penalty from GST authorities in Himachal Pradesh state'.",
+    "doc_id": "106552811",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Updates — 'It is to inform that the Life Insurance Corporation of India has received a demand order from Income Tax authorities.'.",
+    "doc_id": "106568482",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — 'It is to inform that the Life Insurance Corporation of India has received the demand notice from Income Tax authorities.'.",
+    "doc_id": "106572507",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — the officials holding the position of Senior Management Personnel will be superannuating with effect from March 31, 2026",
+    "doc_id": "106574118",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Change in Management — Smt Sangeeta Ram has been re-designated as Principal Zonal Training Centre Agra",
+    "doc_id": "106578311",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — 'It is to inform that the officials of Life Insurance Corporation of India have been elevated to hold the positions of Senior Management Personnel.'.",
+    "doc_id": "106580986",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Change in Management — the elevation in SMP",
+    "doc_id": "106584054",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Appointment — Appointment of Mr Diwakar Mohan Mittal as Senior Management Personnel.",
+    "doc_id": "106586761",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Appointment — Appointment of Mr Pankaj Kumar Saxena as Senior Management Personnel.",
+    "doc_id": "106586763",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Change in Management — appointment of Senior Management Personnel.",
+    "doc_id": "106588710",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Bonus — Life Insurance Corporation of India has informed the Exchange that the Board of Directors at its meeting held on April 13, 2026, have considered and approved bonus at the ratio of 1 : 1, i.e 1 Equity Share for every 1 Equity Share held.",
+    "doc_id": "106588747",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Press Release — a press release dated April 13, 2026, titled \"Issuance of Bonus Equity Shares by LIC\".",
+    "doc_id": "106588781",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Change in Management — appointment of Ms. Jayasree Gopinathan to hold the position of Senior Management Personnel.",
+    "doc_id": "106590304",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Change in Management — the official has been elevated to hold Senior Management Personnel position of the Corporation.",
+    "doc_id": "106591929",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Change in Management — It is to inform that Mr. Debakanta Padhi has been elevated to hold the position of Senior Management Personnel.",
+    "doc_id": "106592767",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Change in Management — It is to inform that some officials have been elevated to hold the position of Senior Management Personnel.",
+    "doc_id": "106594296",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Cessation — It is to inform that Smt. Neelam Kujur, Principal, Zonal Training Centre, Jamshedpur, ceases to hold the position of Senior Management Personnel.",
+    "doc_id": "106594310",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Change in Management — It is to inform that Mr. Varadarajan Muthuvenkataraman has been elevated to hold the position of Senior Management Personnel.",
+    "doc_id": "106599464",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106603279",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Change in Management — the officlas holding the position of Senior Management Personnel superannuating with effect from April 30, 2026",
+    "doc_id": "106605843",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Change in Management — Life Insurance Corporation of India has informed the Exchange that Mr. Jose George has ceased to hold the position of Senior Management Personnel.",
+    "doc_id": "106608215",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Change in Management — the official having been designated as Senior Management Personnel.",
+    "doc_id": "106611310",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Change in Management — the cessation of the position of Senior Management Personnel of an official",
+    "doc_id": "106611345",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Change in Management — change in management and change in director.",
+    "doc_id": "106621619",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Updates — 'It is to inform that M/s Care ESG Ratings Limited has assigned ESG rating to the Life Insurance Corporation of India'.",
+    "doc_id": "106623232",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — the representatives of the Corporation will host earnings call with investors.",
+    "doc_id": "106625256",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Updates — 'Investors Meet' to be held on May 22, 2026.",
+    "doc_id": "106626115",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Life Insurance Corporation of India has informed to the Exchange, the financial results for the quarter and year ended March 31, 2026, Declaration of unmodified opinion, recommendation of Final Dividend, record date for Dividend and issue of Bonus shares.",
+    "doc_id": "106634039",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'Press Release on performance update'.",
+    "doc_id": "106634191",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — the Analyst Investors Presentation",
+    "doc_id": "106634382",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — the new product launch.",
+    "doc_id": "106635509",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — the Financial Results for the Quarter and Year ended March 31, 2026 are published in the Newspapers.",
+    "doc_id": "106635555",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — Life Insurance Corporation of India has informed the Exchange that Corporate Presentation is enclosed and also available on the website of the Corporation.",
+    "doc_id": "106635999",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — the Investors/Analysts meet held on May 22, 2026.",
+    "doc_id": "106636273",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — the Corporation will be participating investors meet to be held on May 29, 2026.",
+    "doc_id": "106636401",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — the Investor Meet to be held on June 02, 2026.",
+    "doc_id": "106643335",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — transcript of Earning Conference Call",
+    "doc_id": "106644793",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Investor Meet to be held on June 05, 2026.",
+    "doc_id": "106646763",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Change in Management — cessation of Senior Management Personnel.",
+    "doc_id": "106647078",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Change in Management — the cessation of Key Managerial Personnel.",
+    "doc_id": "106647084",
+    "opened": false
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — the update on Investor Meet.",
+    "doc_id": "106647140",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — the allotment of Bonus Equity Shares.",
+    "doc_id": "106650576",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — Investment Meet on June 02, 2026.",
+    "doc_id": "106652601",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "General Updates — investor meet held on June 05, 2026.",
+    "doc_id": "106655931",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Change in Management — change in Management.",
+    "doc_id": "106658993",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "General Updates — communication on TDS on Final Dividend for FY 2025-26.",
+    "doc_id": "106663762",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — the Notice to members of the Corporation was published on June 16, 2026.",
+    "doc_id": "106664426",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — Investor Meet",
+    "doc_id": "106664762",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Change in Management — the appointment of Shri Dinesh Pant, Managing Director, KMP as a Whole Time Member (Actuary), IRDAI.",
+    "doc_id": "106664790",
+    "opened": false
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — update on Investors Meet on June 23, 2026.",
+    "doc_id": "106670839",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Change in Management — the appointment of Chief Compliance Officer.",
+    "doc_id": "106672493",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106673311",
+    "opened": false
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106674485",
+    "opened": false
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-06-28",
+    "title": "General Updates — participation of Corporation in virtual/physical meeting with various investors/analysts from different geographic from July 01, 2026 to July 15, 2026.",
+    "doc_id": "106678748",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Change in Management — the superannuation of the Senior Management Personnel.",
+    "doc_id": "106681249",
+    "opened": false
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — BRSR for FY 2025-26.",
+    "doc_id": "106686309",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "General Updates — advertisement published in newspapers for notice of 5th AGM alongwith details of e-voting facility.",
+    "doc_id": "106686608",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — the Corporate Presentation is converted into USD currency for the benefit of Investors/Analysts from different geographies.",
+    "doc_id": "106687289",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — 'Certificates under Regulation 74(5)' received from Registrar and Transfer Agents.",
+    "doc_id": "106688989",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-07-19",
+    "title": "Change in Management — cessation of Prof Anil Kumar Independent Director of the Corporation upon completion of his tenure.",
+    "doc_id": "106702892",
+    "opened": false
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Change in Management — appointment of CFO and CRO, Key Managerial of the Corporation.",
+    "doc_id": "106713455",
+    "opened": false
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Change in Management — the cessation of two Independent Directors of the Corporation upon completion of their term.",
+    "doc_id": "106714147",
+    "opened": false
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — demand order for GST, Interest and penalty for Jharkhand State.",
+    "doc_id": "106717498",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — intimation of Earnings Call with analysts/investors on August 06, 2026.",
+    "doc_id": "106719935",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — communication order for GST, Interest and Penalty for Uttar Pradesh State.",
+    "doc_id": "106719975",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Offer for sale — an announcement with respect to offer for sale through Stock Exchange Mechanism for sale upto 31,62,49,885 Equity shares of face value of INR 10/- each of Life Insurance Corporation of India. Date and time of the opening of the offer for Non-Retail Investors: August 04, 2026 at 9:15 a.m.; Date and time of the closing of the offer for Non-Retail Investors: August 04, 2026 at 3:30 p.m.; Date and tim",
+    "doc_id": "106722870",
+    "opened": false
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Offer for sale — its intention to exercise over-subscription option for 50,59,99,816 equity shares.",
+    "doc_id": "106724478",
+    "opened": false
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Offer for sale — the revised OFS Oversubscription notice.",
+    "doc_id": "106725159",
+    "opened": false
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Life Insurance Corporation Of India has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106729030",
+    "opened": false
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — Presentation for Analyst Call of the Corporation.",
+    "doc_id": "106729385",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — the Investor Meet of the Corporation to be held on August 13, 2026",
+    "doc_id": "106729636",
+    "opened": true
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — the launch of new product.",
+    "doc_id": "106731781",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — the disclosured received by Corporation under Regulation 7(2)(a) of PIT Regulations.",
+    "doc_id": "106731848",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — the presentation enclosed for Analysts/institutional Invetors Meet/Conference to be scheduled on August 13, 2026.",
+    "doc_id": "106739170",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — the Transcript of Earnings Conference Call of the Corporation with Analyst/Investors held on August 06, 2026 is attached.",
+    "doc_id": "106739689",
+    "opened": true
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — the Corporation's participation in investor conference to be held on August 17, 2026",
+    "doc_id": "106740393",
+    "opened": true
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — their representatives having attended the Investors Meet on August 13, 2026",
+    "doc_id": "106741796",
+    "opened": true
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — the Investors' Meet on August 17, 2026 have been attended by the representatives of the Corporation.",
+    "doc_id": "106747054",
+    "opened": true
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — re-designation of Senior Management Personnel.",
+    "doc_id": "106748645",
+    "opened": true
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Post OFS Shareholding Pattern'.",
+    "doc_id": "106749535",
+    "opened": true
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — subscribed for Non-Convertible Debentures for Bajaj Finance Limited.",
+    "doc_id": "106759015",
+    "opened": true
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Change in Management — the cessation of Senior Management Personnel.",
+    "doc_id": "106762193",
+    "opened": false
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — the launch of new products.",
+    "doc_id": "106762281",
+    "opened": true
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — the Corporation's participation in three Investor Meets/Conferences.",
+    "doc_id": "106774610",
+    "opened": true
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — the Analyst/Institutional Investor Meet/Conference attended by the representatives of the Corporation on September 18, 2026.",
+    "doc_id": "106784570",
+    "opened": true
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — the Investors' Meet attended by the representatives of the Corporation on September 21, 2026.",
+    "doc_id": "106786383",
+    "opened": true
+   },
+   {
+    "id": "F126",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — the Investors'Meet attended by the representatives of the Corporation on September 22, 2026.",
+    "doc_id": "106787991",
+    "opened": true
+   },
+   {
+    "id": "F127",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Change in Management — the voluntary retirement of Shri Dinesh Pant approved by the Govt. of India.",
+    "doc_id": "106793278",
+    "opened": false
+   },
+   {
+    "id": "F128",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — the notification of Govt of India for the approval of voluntary retirement of Shri Dinesh Pant.",
+    "doc_id": "106795030",
+    "opened": true
+   },
+   {
+    "id": "F129",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — Shri Shatmanyu Shrivastava, Chief Financial Officer, KMP of the Corporation will be superannuating w.e.f September 30, 2026.",
+    "doc_id": "106802347",
+    "opened": true
+   },
+   {
+    "id": "F130",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — the superannuation of 4 SMPs of the Corporation w.e.f. September 30, 2026.",
+    "doc_id": "106802363",
+    "opened": true
+   },
+   {
+    "id": "F131",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Appointment — Appointment of Mr Shailesh Kumar Singh as Non- Executive Independent Director of the company w.e.f. October 07, 2026.",
+    "doc_id": "106809866",
+    "opened": false
+   },
+   {
+    "id": "F132",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Appointment — Appointment of Mr David Paul Rasquinha as Non- Executive Independent Director of the company w.e.f. October 07, 2026.",
+    "doc_id": "106809867",
+    "opened": false
+   },
+   {
+    "id": "F133",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Appointment — Appointment of Mr Shyam Srinivasan as Non- Executive Independent Director of the company w.e.f. October 07, 2026.",
+    "doc_id": "106809868",
+    "opened": false
+   },
+   {
+    "id": "F134",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Appointment — Appointment of Mr Ganesh Kumar Sundara Iyer as Non- Executive Independent Director of the company w.e.f. October 07, 2026.",
+    "doc_id": "106809869",
+    "opened": false
+   },
+   {
+    "id": "F135",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Appointment — Appointment of Mr Gaurav Kumar as Non- Executive Independent Director of the company w.e.f. October 07, 2026.",
+    "doc_id": "106809870",
+    "opened": false
+   },
+   {
+    "id": "F136",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Change in Management — Smt Sonija M. S., Chief (Taxation Cell) has been re-designated as Chief (I/C), SMP of the Corporation.",
+    "doc_id": "106811656",
+    "opened": false
+   },
+   {
+    "id": "F137",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — launching of three new products w.e.f. October 19, 2026.",
+    "doc_id": "106814493",
+    "opened": true
+   },
+   {
+    "id": "F138",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — Earning Call with Ananlysts/Investors of representatives of the Corporation on November 05, 2026.",
+    "doc_id": "106832922",
+    "opened": true
+   },
+   {
+    "id": "F139",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — cessation of 4 Senior Managerial Personnels of the Corporation w.e.f. October 31, 2026.",
+    "doc_id": "106836360",
+    "opened": true
+   },
+   {
+    "id": "F140",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Life Insurance Corporation Of India has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847855",
+    "opened": false
+   },
+   {
+    "id": "F141",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106847972",
+    "opened": false
+   },
+   {
+    "id": "F142",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106848537",
+    "opened": true
+   },
+   {
+    "id": "F143",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — the publication of unaudited Financial Results of the Corporation for the quarter and half-year ended September 30, 2026 in the newspaper.",
+    "doc_id": "106850525",
+    "opened": true
+   },
+   {
+    "id": "F144",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — the participation of Corporation in two Investor Meets.",
+    "doc_id": "106857218",
+    "opened": true
+   },
+   {
+    "id": "F145",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — the Transcript of Earnings Conference Call of the Corporation with Analyst/Investors held on November 05, 2026 is enclosed.",
+    "doc_id": "106859023",
+    "opened": true
+   },
+   {
+    "id": "F146",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "General Updates — the Presentatioin for Analysts/Institutional Investors Meets/Conferences scheduled to be held on November 17, 2026 and December 08, 2026 is enclosed.",
+    "doc_id": "106862380",
+    "opened": true
+   },
+   {
+    "id": "F147",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "General Updates — the update on Analyst/Investor Meet on November 17, 2026.",
+    "doc_id": "106863657",
+    "opened": true
+   },
+   {
+    "id": "F148",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Change in Management — appointment of Key Managerial Personnels",
+    "doc_id": "106870471",
+    "opened": false
+   },
+   {
+    "id": "F149",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — the cessation of SMP of the Corporation w.e.f. November 30, 2026.",
+    "doc_id": "106874224",
+    "opened": true
+   },
+   {
+    "id": "F150",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — the re-scheduel of Analyst/Institutional Investor Meet to be held on December 08, 2026.",
+    "doc_id": "106879029",
+    "opened": true
+   },
+   {
+    "id": "F151",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — investor analyst meet held on 09.12.2026",
+    "doc_id": "106882821",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "LIC is India's largest life insurer, selling individual savings, annuity, unit-linked and protection policies, and group schemes, almost entirely through its own agents. In the six months to September 2026 total premium was ₹2,74,269 crore: ₹1,60,675 crore individual (of which ₹1,27,950 crore was renewals) and ₹1,13,594 crore group. On an annualised premium equivalent (APE) basis individual business is 56.11% and group 43.89%, and within individual APE participating policies are 65.98% and non-participating 34.02%. Agents brought in 91.81% of individual new business premium.",
+  "new": [
+   {
+    "name": "Non-participating savings products (product-mix shift)",
+    "kind": "product",
+    "what": "LIC, historically an almost wholly participating-policy insurer, has been launching guaranteed non-participating savings plans since its listing; five such individual products were launched in H1 FY27 alone. Non-par savings APE grew 35% in H1 FY27 to ₹3,034 crore, though total individual non-par APE fell 5.98% to ₹5,861 crore because unit-linked sales dropped. It matters because these plans carry much higher new-business margins than participating policies.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Directional shift began after the May 2022 listing; non-par share of individual APE rose from 27.69% in FY25 to 35.11% in FY26",
+    "numbers": {
+     "revenue_cr": 3034,
+     "revenue_period": "H1 FY27 (individual non-par savings APE, not premium)",
+     "share_of_sales_pct": null,
+     "growth_pct": 35.02,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No formal guidance; when an analyst said LIC was targeting a mid-20s VNB margin, the CEO replied 'Yes, we are working towards that' (August 2026).",
+     "market": null
+    },
+    "numbers_note": "The figure is APE (annualised regular premium plus 10% of single premium), not reported sales. In P1, 'Other Non Par' is 11.84% of individual new business premium of ₹32,725 crore, about ₹3,875 crore in H1 FY27.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹3,875 crore of non-par savings new premium in a half year (11.84% of ₹32,725 crore) is roughly ₹7,750 crore annualised, under 1% of the ₹10,17,886 crore sales figure. Even with 35% growth it stays small against total sales; its weight is in value of new business, not premium.",
+    "earnings_effect": "Higher margin than the existing book. Business mix added 3.3 percentage points to the VNB margin, which rose from 17.6% to 22.3% in H1 FY27, and net VNB grew 33.95% to ₹6,846 crore. In Q1 FY27 individual non-par gave 49.3% of VNB and par 19.4%. Management says some of the most profitable non-par products consume capital in their early years.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our non-PAR share of individual APE is 34.02%, and PAR is 65.98% for the six months ended September 30th, 2026."
+     },
+     {
+      "doc": "T1",
+      "quote": "These are the business interventions with regard to the business mix, which has contributed to 3.3% with regard to the VNB margin addition."
+     },
+     {
+      "doc": "T3",
+      "quote": "Therefore, our non-par share of individual APE is 35.11% and par is 64.89% for year ended 31st March 2026."
+     }
+    ],
+    "watch": "The non-par share has stopped rising (36.31% a year ago, 34.02% now), and part of the margin gain came from interest-rate movements that management says are outside its control."
+   },
+   {
+    "name": "Pure protection / term insurance push (Jeevan Raksha, Bima Kavach)",
+    "kind": "product",
+    "what": "LIC says protection was the one category where it was not strong and it is now building a term business. It launched Bima Kavach in December 2025 and Jeevan Raksha in September 2026. Individual protection APE grew 58.59% in H1 FY27, but only to ₹157 crore, and management says the term product has already sold more than 100,000 policies.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Bima Kavach on sale from 3 December 2025; Jeevan Raksha from 7 September 2026",
+    "numbers": {
+     "revenue_cr": 157,
+     "revenue_period": "H1 FY27 (individual protection APE)",
+     "share_of_sales_pct": null,
+     "growth_pct": 58.59,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "P1 cites India's protection gap at 83% as of 2019, the highest in Asia-Pacific."
+    },
+    "numbers_note": "APE, not premium. Protection is 0.39% of individual new business premium in H1 FY27 (P1).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹157 crore of APE in a half year, against individual APE of ₹17,224 crore and a sales figure of ₹10,17,886 crore. Even several years of 50%+ growth leaves it far below 2% of sales.",
+    "earnings_effect": "Management says term business carries higher margins and contributes positively to the VNB margin; no margin figure for protection alone is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Individual business protection APE increased by 58.59% to 157 crore rupees."
+     },
+     {
+      "doc": "T1",
+      "quote": "Jeevan Raksha is our unique initiative as we expand into building our term insurance business."
+     },
+     {
+      "doc": "T1",
+      "quote": "In fact, already we have collected more than 100,000 policies on that, and that also will be coming out as an additional source of growth as far as the new business is concerned."
+     }
+    ],
+    "watch": "The base is tiny and it depends on an agency force used to selling savings plans; this is the 'mammoth company, small new product' case."
+   },
+   {
+    "name": "Health pure-risk plans (Health Shield, New Cancer Cover) and deferred annuity relaunch",
+    "kind": "product",
+    "what": "On 19 October 2026 LIC launched two individual health pure-risk plans and the New Jeevan Dhara-II deferred annuity. Health insurance was 0.00% of individual new business in H1 FY27, so any sales are incremental. Management describes this as recapturing a health and cancer-cover market it had in earlier years, and says deferred annuity had not been available for a long time.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "On sale from 19 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No sales figures yet; the launch came after the H1 FY27 period.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no sales, target or market size for these plans; the only data point is that health was 0.00% of individual new business premium in H1 FY27.",
+    "earnings_effect": "Not stated for these products specifically; management expects them to add to APE growth in the second half.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On 19th October 2026, LIC launched three new non-par individual products, namely LIC's New Jeevan Dhara-II Deferred Annuity Plan, LIC's Health Shield, a health pure risk plan, and LIC's New Cancer Cover, a health pure risk plan."
+     },
+     {
+      "doc": "T1",
+      "quote": "In fact, the health products were not available in the previous year, so naturally any traction that is there on those products and the volume which we will be gathering from the market will be adding to our growth."
+     }
+    ],
+    "watch": "Nothing has been reported on uptake, and agents must be trained to sell health and annuity plans."
+   },
+   {
+    "name": "Bancassurance and alternate channels",
+    "kind": "customer_class",
+    "what": "LIC is building non-agent distribution through banks, corporate agents, brokers and digital. This new business premium crossed ₹5,000 crore for the first time in FY26 (₹5,076 crore, up 45.19%) and was ₹2,458 crore in H1 FY27, up 21.44%. Yes Bank, RBL Bank and AU Small Finance Bank have been added, and dependence on IDBI Bank has moderated to about 20% of this business.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Share of individual new business premium rose from 5.59% in FY25 to 7.51% in FY26",
+    "numbers": {
+     "revenue_cr": 2458,
+     "revenue_period": "H1 FY27 (new business premium)",
+     "share_of_sales_pct": null,
+     "growth_pct": 21.44,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "It is 7.53% of individual new business premium in H1 FY27, not of total sales. Within it, banks collected ₹1,336 crore (+5.56%) and alternate channels ₹1,122 crore (+48.01%).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹5,076 crore in FY26 is about 0.5% of the ₹10,17,886 crore sales figure. Growth has slowed from 45% in FY26 to 21% in H1 FY27, so it stays well under 2% within three years.",
+    "earnings_effect": "Management says this channel is more cost-efficient for LIC and is about 90% non-par, which is the higher-margin mix; no separate margin is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Bancassurance and alternate channels collected new business premium income of 2,458 crore rupees for the six months ended 30th September 2026, as compared to 2,024 crore rupees for the same period last year, registering a growth of 21.44% on a year-on-year basis."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our bancassurance and alternate channels now account for 7.53% of individual new business premium for the six months ended 30th September 2026, which is up from 7.12% for the last year, same first half of the year."
+     }
+    ],
+    "watch": "Bank-led premium grew only 5.56% in H1 FY27 after falling 8.62% in Q1, policy counts through the channel are declining, and IDBI Bank is headed for a stake sale."
+   },
+   {
+    "name": "Bima Sakhi Yojana (women career-agent scheme)",
+    "kind": "customer_class",
+    "what": "A stipend-based scheme, launched in December 2024, to recruit women agents with the aim of one in every gram panchayat. By September 2026 there were 3.04 lakh Bima Sakhis in 66% of gram panchayats. They brought in ₹1,548.80 crore of new business premium in H1 FY27, against ₹1,096 crore in H1 FY26.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Launched 9 December 2024",
+    "numbers": {
+     "revenue_cr": 1548.8,
+     "revenue_period": "H1 FY27 (new business premium)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Our objective is to appoint at least one Bima Sakhi in every gram panchayat",
+     "market": null
+    },
+    "numbers_note": "No growth rate is stated; ₹1,548.80 crore against ₹1,096 crore a year earlier works out to roughly 41%. FY26 premium was ₹2,848 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹2,848 crore in FY26 is about 0.3% of the ₹10,17,886 crore sales figure, and about 4% of FY26 individual new business premium of ₹67,676 crore.",
+    "earnings_effect": "Not stated. It is a stipendiary scheme, and management said some recruits who joined expecting a stipend without having to perform have quit.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As on September 30th, 2026, a total of 3.04 lakh women have been designated as Bima Sakhis, successfully selling 10.64 lakh insurance policies and generating a new business premium income of 1,548.80 crore rupees in six-month period ended 30th September 2026."
+     },
+     {
+      "doc": "T3",
+      "quote": "As of 31st March 2026, a total of 3,45,000 women have been designated as Bima Sakhi's, successfully selling 21.94 lakh insurance policies and generating a new business premium income of 2,848 crore rupees in the year ended 31st March 2026."
+     }
+    ],
+    "watch": "The Bima Sakhi count fell from 3.45 lakh in March 2026 to 3.04 lakh in September 2026, and the total agent count is down year on year."
+   },
+   {
+    "name": "Unit-linked plans (ULIP), rebuilt in FY26 and now shrinking",
+    "kind": "product",
+    "what": "LIC had not sold ULIPs for a long time and rebuilt the line in FY25-26, when ULIP APE more than doubled. In H1 FY27 ULIP APE fell 40.07% to ₹1,880 crore. Management blames weak equity markets and its own decision to stop small-ticket monthly policies, whose share fell from about 24% to 14%.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Became fast-growing in FY26 (ULIP APE up 102.59% in the nine months to December 2025)",
+    "numbers": {
+     "revenue_cr": 1880,
+     "revenue_period": "H1 FY27 (ULIP APE)",
+     "share_of_sales_pct": null,
+     "growth_pct": -40.07,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "APE, not premium. Unit-linked was 25.01% of individual new business premium in H1 FY27 (P1), about ₹8,185 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹8,185 crore of ULIP new premium in a half year is roughly ₹16,400 crore annualised, about 1.6% of the ₹10,17,886 crore sales figure, and it is currently falling.",
+    "earnings_effect": "Management says ULIPs do not deliver great margins and are not the significant driver of VNB margin; they mainly add volume.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In fact, the first half year itself was showing a growth of almost 68%, because ULIP was a product which we were not selling for a long time."
+     },
+     {
+      "doc": "T1",
+      "quote": "If you want to exactly know the percentage of monthly eNACH, say one year before was to the tune of almost say 24%, now it has come down to 14%."
+     }
+    ],
+    "watch": "The line depends on equity-market sentiment, and the promised second-half recovery is unproven."
+   },
+   {
+    "name": "MyLIC and Super Sales Saathi apps (DIVE digital project)",
+    "kind": "technology",
+    "what": "In April 2026 LIC launched a new customer app (MyLIC) and an app for agents (Super Sales Saathi) under its DIVE digital transformation project. MyLIC has recorded over 98 lakh unique logins, and 5.38 lakh agents use the agent app. Management expects digital adoption and process re-engineering to lower the expense ratio.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue or cost figures are attached to the apps. Digital marketing is 0.66% of individual new business premium in H1 FY27 (P1).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a servicing and sales-support tool; the documents give no sales or savings figure for it.",
+    "earnings_effect": "Management expects expense savings over the next few quarters; the overall expense ratio fell 87 basis points to 10.41% in H1 FY27, but no part of that is attributed to the apps.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The launch of MyLIC and Super Sales Saathi mobile applications in April 2026 marked a significant milestone in LIC's digital transformation journey."
+     },
+     {
+      "doc": "T1",
+      "quote": "The app has witnessed significant adoption with 5,38,250 agents and 16,175 development officers using it as of now, reflecting its growing acceptance and utility across LIC's distribution network."
+     }
+    ],
+    "watch": "Adoption is reported but no cost saving or sales gain has been quantified."
+   },
+   {
+    "name": "GIFT City IFSC branch",
+    "kind": "geography",
+    "what": "LIC began operating a branch in the GIFT City international financial services centre in Gujarat on 27 February 2026. The documents list it alongside the foreign branches but say nothing about its products or business volumes.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "27 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No premium, target or market figure is given for the branch.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F038",
+      "quote": "has started its operation at IFSC Branch, GIFT City, Gandhinagar, Gujarat from today i.e., February 27, 2026."
+     }
+    ],
+    "watch": "There is no disclosure of what the branch sells or whether it has written any business."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Yes Bank and RBL Bank",
+    "what": "Bancassurance tie-ups added to LIC's bank distribution partners.",
+    "opens": "More private-bank branches selling LIC policies and less dependence on IDBI Bank.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We have added good number of partnerships in the last few years, and in the last quarter also I reported that we have added Yes Bank and RBL Bank."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "AU Small Finance Bank",
+    "what": "Bancassurance tie-up, reported on the November 2025 call.",
+    "opens": "An additional bank distribution partner alongside IDBI, Axis and IDFC First.",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "So one of the things of value creation has been in fact in form of forging a tie-up with AU Small Finance Bank."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "IRDAI's September 2026 consultation paper on distribution reform, which proposes caps on commissions and expenses. LIC says it is comfortably within the proposed caps, but its agents' associations have objected on commissions.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "we remain very optimistic about the positive impact of the proposed distribution sector regulation consultation paper that has been announced by the IRDAI in September 2026."
+   },
+   {
+    "condition": "GST exemption on individual life insurance from 22 September 2025. It makes policies cheaper for customers, but the loss of input tax credit raised LIC's expense ratio and cut the VNB margin.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "We believe this move is customer-friendly and will provide a major boost to the further penetration due to better affordability and therefore, expand the size of the life insurance industry in India."
+   },
+   {
+    "condition": "Movement in the risk-free rate curve. It lifted the VNB margin year on year, but a fall of about 40 basis points between June and September 2026 took 1.2 percentage points off it.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The reason why it has come down is basically the impact of assumptions, which is because of the RFR coming down to the extent of about 40 basis points, which has impacted across the industry as well."
+   },
+   {
+    "condition": "Weak and volatile equity markets are cutting demand for unit-linked plans and holding back individual APE growth, which was only 0.31% in H1 FY27.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Actually, see this, sir, the strain on APE growth is because of the market conditions affecting our ULIPs performance."
+   },
+   {
+    "condition": "The coming risk-based capital regime (and IFRS reporting). LIC's large equity exposure makes its capital need uncertain, so it is holding back on dividend payout despite a 2.35 solvency ratio.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "there are some expected regulatory changes particularly in respect of the risk-based capital being planned to be introduced."
+   }
+  ],
+  "summary": "Nothing at LIC is new in the sense of a business that can move its total sales; what is new is a shift in what it sells and how. The main change is the move from participating policies to guaranteed non-participating savings plans, with a small but fast-growing term-insurance push (protection APE ₹157 crore, up 58.59%) and health plans launched in October 2026. The channel changes are bancassurance and alternate channels (₹2,458 crore of new premium in H1 FY27, up 21.44%), the Bima Sakhi women-agent scheme (₹1,548.80 crore) and two apps launched in April 2026. Each is under 2% of the roughly ₹10 lakh crore sales figure and will stay there on the numbers given. The effect shows in value rather than sales: net VNB rose 33.95% to ₹6,846 crore and the VNB margin went from 17.6% to 22.3% in H1 FY27, with 3.3 points from business mix and 2.8 points from assumption changes, mainly interest rates. Still unproven are whether the non-par share, which has plateaued near 34-36% of individual APE, can rise further, whether ULIP sales (down 40%) recover, and how the IRDAI distribution paper and risk-based capital rules land. Persistency also remains weak in several cohorts. LIC said in February 2026 that it is evaluating a stake in a health insurance company, but no step has been taken.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,718 @@
+{
+ "symbol": "MENONBE",
+ "stamp": "e0a4112b2090fd7fbd76c67e41d21155",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:30:21",
+ "usage": {
+  "input": 111874,
+  "output": 19204,
+  "seconds": 177
+ },
+ "cost_usd": 1.663152,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 354.0,
+   "sales_prev_ttm_cr": 252.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 98.0,
+   "sales_growth_latest_quarter": 0.5555555555555556,
+   "opm_pct": 20.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 1246
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106841838",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106706655",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106638369",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106502094",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106835844",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-16",
+    "title": "Investor presentation",
+    "doc_id": "106700894",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Outcome of Board Meeting — Board meeting held on January 15, 2026.",
+    "doc_id": "106498049",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Outcome of Board Meeting — Menon Bearings Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106498197",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 03, 2026.",
+    "doc_id": "106548828",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106548831",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Cessation — Cessation of Mr. R.D. Dixit as Managing Director of the company w.e.f. March 03, 2026.",
+    "doc_id": "106548838",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Appointment — Appointment of Mr. Arun Aradhye as Managing Director of the company w.e.f. March 04, 2026 subject to approval of members.",
+    "doc_id": "106548840",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Appointment — Appointment of Chandrakant Ghatge as Chief Financial Officer of the company w.e.f. March 04, 2026.",
+    "doc_id": "106548844",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Change in Management — change in Management Resignation of Mr. R.D. Dixit as MD, Appointment of Mr. Arun Aradhye as MD, Appointment of Mr. Chandrakant Ghatge as CFO.",
+    "doc_id": "106548849",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Resignation — Resignation of R.D. Dixit as Managing Director of the company w.e.f. March 03, 2026.",
+    "doc_id": "106548851",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Updates — 'please find enclosed the communication for creating awareness among shareholders to update their details and claim any unpaid or unclaimed dividends before they get transferred to the Investor Education and Protection Fund under Second 100 days Campaign viz. Saksham Niveshak '.",
+    "doc_id": "106607419",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Audited Results",
+    "doc_id": "106622307",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Appointment — Appointment of Dr. Rajendra Girjappa Sonkawade as Non- Executive Director of the company w.e.f. May 14, 2026.",
+    "doc_id": "106623366",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Appointment — Appointment of M/s. Anikhindi & Co., Cost Accountants, Kolhapur as Cost Auditor of the company w.e.f. May 14, 2026.",
+    "doc_id": "106623390",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Updates — 'Clarification on Spurt in Volume'.",
+    "doc_id": "106660797",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Outcome of Board Meeting — Menon Bearings Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106699928",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Menon Bearings Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106833960",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "General Updates — noting in the Board meeting for delay in filing of Shareholding pattern under Reg 31(1)",
+    "doc_id": "106838095",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Menon Bearings makes engine bearings, bushes and thrust washers (the Bimetal division), aluminium die-cast and machined parts (Menon Alkop) and asbestos-free brake linings and shoes (Menon Brakes) at five plants in Kolhapur. In H1 FY27 Bimetal was 72.5% of consolidated sales, Alkop 24.2% and Brakes 3.3%; by channel, OEMs were about 50%, exports about 34% and the replacement market about 8% (P1). Customers are tractor, commercial-vehicle, transmission, generator and compressor makers such as John Deere, Cummins, Eaton, Allison Transmission and Honeywell; management says about 80% of exports go to the USA and that auto is 60-65% of revenue. H1 FY27 revenue from operations was ₹194.93 crore (up 47.4%) with an EBITDA margin of 22.87%.",
+  "new": [
+   {
+    "name": "Menon Brakes: brake linings and shoes, now moving into two- and three-wheelers and OEMs",
+    "kind": "business_line",
+    "what": "A friction-material business about two years old, selling asbestos-free brake linings and shoes mainly to the commercial-vehicle aftermarket and to Africa via Dubai. It has added two-wheeler and three-wheeler products, has samples with OEMs and has lifted capacity from 30 to 46 lakh pieces (P1). It is the smallest division but management now reports the highest margins of the three.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Described in January 2026 as 'a baby company, two years old'",
+    "numbers": {
+     "revenue_cr": 6.32,
+     "revenue_period": "H1 FY27 (FY26: 9.1)",
+     "share_of_sales_pct": 3.32,
+     "growth_pct": 85,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2.5,
+     "target": "Brake business pipeline of almost INR 10 crores for the next two years (T3); an auto major expected to add ₹1 crore to ₹1.5 crore a month (T4); asset turn targeted at about 2",
+     "market": "Domestic brake segment about Rs 2,000 crores a year (P1)"
+    },
+    "numbers_note": "Growth is computed from P1's H1 FY27 ₹6.32 crore against H1 FY26 ₹3.41 crore; division figures are gross of inter-segment sales. The capex is the ₹2.50 crore planned over the next two years. P2 showed FY26 capacity as 50 lakh pieces while P1 shows 30 lakh for FY26 and 46 lakh now.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "A run-rate of about ₹13 crore, plus a possible OEM account of ₹12-18 crore a year, Africa brake linings of ₹6-7 crore and railways of up to ₹25-30 crore, gives roughly ₹55-65 crore. That is under 10% of the ₹500 crore-plus sales management targets, and much of it is not yet won.",
+    "earnings_effect": "Management now puts brake margins at 30% to 35% depending on mix (T1), up from 12-14% earlier and 25% in Q1 FY27, against 23% in bearings and 18-19% in Alkop. It warned that low-margin exports to Dubai and Africa, where Chinese competition is steep, pull the margin down when they resume.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Okay, so far as Brakes is concerned, the margins are 30% to 35%."
+     },
+     {
+      "doc": "T1",
+      "quote": "And apart, there are so many other businesses, and brake business will take a substantial lead into the market so far as replacement market is concerned."
+     },
+     {
+      "doc": "P1",
+      "quote": "Production capacity has increased from 30 lakh pcs in FY26 to 46 lakh pcs until H1FY27 (annualized), representing ~53% uplift"
+     }
+    ],
+    "watch": "The high margin came in a period when low-margin Africa exports were halted and depends on product mix; OEM business has not yet been confirmed."
+   },
+   {
+    "name": "Railway brake products (Indian Railways)",
+    "kind": "customer_class",
+    "what": "The company wants to supply brake friction products to Indian Railways (freight and passenger bogies, Vande Bharat, metros). It says its vendor code is registered with RDSO and that dies have been made, but approval needs an in-house dynamometer test rig, which has been delayed repeatedly. The October 2026 presentation still shows installation as underway and the latest call gave no update on it.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Dynamometer first expected by August 2025, then August-September 2026; still being installed in October 2026",
+    "numbers": {
+     "revenue_cr": 0,
+     "revenue_period": "to date (management said in May 2026 it was doing zero railway business)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "INR5 crores to INR6 crores in the first year, going up to INR25 crores to INR30 crores within the next two years (T2)",
+     "market": null
+    },
+    "numbers_note": "After the dynamometer arrives, railway audit, testing and validation were said to take about another year.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management's ₹25-30 crore target within two years of approval would be about 5% of the ₹500 crore-plus sales it targets; the first year is put at only ₹5-6 crore.",
+    "earnings_effect": "Not stated for railways specifically; management says higher brake volumes will absorb overheads as the plant runs at only 60-70% utilisation.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "we will have a business of around INR5 crores to INR6 crores to start with and eventually it will go up to INR25 crores to INR30 crores within next two years."
+     },
+     {
+      "doc": "P1",
+      "quote": "Dynamometer installation underway for railway approvals and OEM orders."
+     },
+     {
+      "doc": "P1",
+      "quote": "Registration of brake segment products with Railways is under progress"
+     }
+    ],
+    "watch": "The dynamometer has slipped by more than a year, no railway order exists, and management itself says it does not know how much business the railways will offer at first."
+   },
+   {
+    "name": "Alkop: new high-value aluminium parts for John Deere, Honeywell, Eaton, TACO Prestolite and others",
+    "kind": "product",
+    "what": "Alkop, the aluminium die-casting arm that dates from 2008, has developed about 54 new parts over two years for John Deere plants in India, the USA, Europe and South America, Honeywell home automation, Eaton, TACO Prestolite and Mayekawa. Supply on these has begun and the division is now growing as fast as the bearings business after two slow years. A new 65,000 sq ft machine shop is about half used and robotic machining cells are being added.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Parts developed over the last two years; ramp visible from Q4 FY26",
+    "numbers": {
+     "revenue_cr": 45.92,
+     "revenue_period": "H1 FY27 (FY26: 72.2)",
+     "share_of_sales_pct": 24.15,
+     "growth_pct": 32,
+     "order_book_cr": null,
+     "order_value_cr": 29.69,
+     "capex_cr": 7,
+     "target": "For this year, we are targeting Alkop for INR100 crores, next year around INR125 crores (T2)",
+     "market": "Domestic aluminium casting products about Rs 6,000 crores a year (P1)"
+    },
+    "numbers_note": "Growth is computed from P1's H1 FY27 ₹45.92 crore against H1 FY26 ₹34.83 crore, gross of inter-segment sales. The ₹29.69 crore is the stated business value of 51 newly developed parts (T3), not a firm order. Capex is the ₹7 crore planned over two years (P1), after ₹19.59 crore deployed in FY26. P1 also says 38 parts for a major customer should generate Rs 50-60 crore annually within two years.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The new parts are sized at about ₹30 crore (T3) to ₹50-60 crore a year (P1), roughly 8-17% of the last four quarters' ₹354 crore sales. The whole division, at a ₹125 crore target against ₹500 crore, would stay at about a quarter of sales.",
+    "earnings_effect": "Alkop's margin is put at 18% to 19% in the latest call, below bearings at 23%, so faster Alkop growth dilutes the mix slightly. Management says falling aluminium prices and lower vendor prices will add to Alkop's profit.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For Menon Alkop, we have developed around 54 parts in the last two years, and they all SOB has begun."
+     },
+     {
+      "doc": "T2",
+      "quote": "For this year, we are targeting Alkop for INR100 crores, next year around INR125 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "Then Eaton, Taco Prestolite and Mayekawa representing the business value of more than INR29.69 crores so far as aluminium business is concerned."
+     }
+    ],
+    "watch": "Customer programmes were postponed before (European projects slipped by about a year), growth leans heavily on John Deere, and the margin is lower than in bearings."
+   },
+   {
+    "name": "Electric-vehicle components through Alkop (Tesla via Concentric, Porsche via Eaton, Tata via TACO Prestolite)",
+    "kind": "customer_class",
+    "what": "Alkop supplies aluminium parts into electric vehicles as a tier-2 supplier: electric pump covers to Concentric, parts to Eaton's Poland plant, and motor covers to TACO Prestolite for Tata EVs. The Tata relationship began about two years ago with two parts and has grown to more parts and new RFQs, including larger castings. The bearings business is not exposed to passenger-car EVs.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Moved towards EV in the last three years; TACO Prestolite started about two years ago",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "EV to be 8% to 10% of Alkop by FY27; management said in October 2026 it is in line and could be more",
+     "market": null
+    },
+    "numbers_note": "EV was 4-5% of Alkop in July 2026 (T2), although management had said about 10% in May 2026 (T3). The share is of Alkop, not of the company.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "8-10% of Alkop's targeted ₹100-125 crore is about ₹8-12 crore, roughly 2-3% of company sales. Management says the percentage will stay roughly constant because other business is growing as fast.",
+    "earnings_effect": "Not stated separately; management describes these as critical, high value-addition parts.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "EV segment, we are a tier 2 supplier that goes to Concentric."
+     },
+     {
+      "doc": "T2",
+      "quote": "Currently, we are at around 4% to 5% EV."
+     }
+    ],
+    "watch": "It is small and indirect (tier-2), and RFQs do not always convert because of technical or price mismatches."
+   },
+   {
+    "name": "PTFE bushes for newer engines and EVs",
+    "kind": "product",
+    "what": "After three to four years of R&D the company says it has perfected PTFE-coated bushes. One sample part was approved by a European customer and six more parts were to be sampled, with volumes discussed of one lakh pieces a month rising to six lakh. The latest call did not update on it.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Sampling reported January 2026; first sample approval reported May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Business volumes of almost ₹1.25 crores a month from one major customer (T4)",
+     "market": null
+    },
+    "numbers_note": "No order was confirmed in the documents.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹1.25 crore a month is about ₹15 crore a year, roughly 3-4% of current sales of ₹354 crore, if the order is won in full.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "So apart from that we are in the process of engaging one of the major customers for PTFE bushes, which are required for EVs."
+     },
+     {
+      "doc": "T4",
+      "quote": "And the business volumes are to the tune of almost ₹1.25 crores a month."
+     }
+    ],
+    "watch": "Only one of seven parts was reported approved and no order or revenue has been disclosed."
+   },
+   {
+    "name": "North America export ramp: Allison Transmission and new Canadian/US accounts",
+    "kind": "geography",
+    "what": "Exports, about 80% of them to the USA, are the main growth engine: management says exports grew more than 75% year on year in Q2 FY27. Additional business with Allison Transmission alone added over ₹2.5 crore a month. A June 2026 trip to the USA and Canada brought RFQs and NDAs for Alkop from Magna, Linamar and Allison, and a US-based employee has been hired to follow up.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Allison additional business began in FY26; Canada/USA visit in June 2026",
+    "numbers": {
+     "revenue_cr": 100.2,
+     "revenue_period": "FY26, all exports (P1)",
+     "share_of_sales_pct": 33.62,
+     "growth_pct": 75,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Exports projected to reach 37% of revenue by FY27 (P1); management now says the share will stay at 34-35% because domestic sales are growing as fast",
+     "market": null
+    },
+    "numbers_note": "Revenue and share are for all exports, not only the new business; share is H1 FY27; growth is management's 'more than 75%' for Q2 FY27 against the same quarter a year earlier. In July 2026 management put total potential additional business for the current and next year at INR65-75 crores.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Allison's additional ₹2.5 crore a month is about ₹30 crore a year, and management cited ₹65-75 crore of potential additional business after the North America visit. Together that is roughly 15-25% of current sales, though the second figure is potential, not orders.",
+    "earnings_effect": "Management says export margins are better than OEM or aftermarket margins. But US receivables turn in about 180 days, three months of stock is held in US warehouses, and freight and sales-promotion costs have risen sharply.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "There is a growth in OEM's business by almost 50%, and similarly there is a growth in export more than 75%."
+     },
+     {
+      "doc": "T4",
+      "quote": "that is Allison Transmission, and that alone business has added value of more than ₹2.5 crores a month."
+     }
+    ],
+    "watch": "Heavy reliance on the USA exposes the company to tariffs and shipping delays, and trade receivables have already risen from ₹60.63 crore (FY25) to ₹99.92 crore (H1 FY27)."
+   },
+   {
+    "name": "Europe as a new export market",
+    "kind": "geography",
+    "what": "Management and the marketing head toured European customers in autumn 2026 and report RFQs worth more than ₹35-40 crore, as European buyers look for Indian suppliers. The company had only a small presence there and sees Europe as a more stable market than the USA. Nothing has been sold yet from this push.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Europe visit in September-October 2026",
+    "numbers": {
+     "revenue_cr": 0,
+     "revenue_period": "to date from the new Europe push",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Potential of more than INR 35 crores to convert into sales in FY28 and FY29",
+     "market": null
+    },
+    "numbers_note": "The ₹35-40 crore is the value of RFQs received, not orders; management excludes it from its growth estimates.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹35-40 crore is about 10% of the last four quarters' ₹354 crore sales, and about 6-8% of the ₹500 crore-plus management targets by the time it converts.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Along with that, our recently Europe tour is yielding a significant increase in the business and potential of more than INR 35 crores that will be converted into the actual sale in the year '27-'28 and '28-'29."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yeah, I would say Europe business, we have not started yet."
+     }
+    ],
+    "watch": "These are RFQs only; conversion takes 9 to 12 months per part and management admits earlier attempts to enter Europe did not succeed."
+   },
+   {
+    "name": "Direct merchant exports to Africa",
+    "kind": "geography",
+    "what": "Africa was served only through a Dubai distributor (about ₹7-8 crore a year), a route that stalled for three months because of the war and port congestion. The company has found merchant exporters who buy bearings, bushes, washers and brake linings directly against 100% advance payment, and small orders have started.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First direct orders reported May-July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 6,
+     "capex_cr": null,
+     "target": "About INR9 crores from bearings, bushes and washers and INR6 crores to INR7 crores from brake linings a year (T2)",
+     "market": null
+    },
+    "numbers_note": "The ₹6 crore is the order for the year from a merchant exporter reported in May 2026 (T3).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹9 crore plus ₹6-7 crore is about ₹15-16 crore a year, roughly 4% of current sales of ₹354 crore.",
+    "earnings_effect": "Lower margin for brakes: management says it keeps minimum margins on brake linings to Dubai and Africa because of steep Chinese competition.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "You see the possible revenue from Africa so far as bearing, bushes and washers are concerned is around INR9 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "We have got orders of almost INR6 crores for the entire year."
+     }
+    ],
+    "watch": "The company had a bad payment experience in Africa before, and this business dilutes brake margins."
+   },
+   {
+    "name": "US aftermarket bearing parts for a prominent US company",
+    "kind": "customer_class",
+    "what": "A US company sent about 800 aftermarket part numbers for the company to make. Management is picking only the higher-volume, better-priced parts and can develop four to five a month; some samples were approved. The latest call did not update on it, and the October 2026 presentation still lists it at the sample stage.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Discussed from late 2025; samples approved by January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Another business of ₹1 crores per month from April or May 2026 onwards (T4)",
+     "market": null
+    },
+    "numbers_note": "No confirmation in later documents that this revenue started.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹1 crore a month is ₹12 crore a year, about 3% of current sales of ₹354 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "And we are likely to get another business of ₹1 crores per month from April or May onwards."
+     }
+    ],
+    "watch": "The customer wants the company to take low-volume, unattractive parts as well, and no start of supply has been confirmed."
+   },
+   {
+    "name": "Robotic machining cells and automated AI visual inspection",
+    "kind": "technology",
+    "what": "The company is installing four robotic cells and vision-inspection systems between November 2026 and April 2027, and converting 16 semi-automatic bearing lines to single-piece flow. The aim is to grow about 30% a year without adding people in proportion. Management says productivity is up 25% and headcount up only about 5%.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Roll-out November 2026 to April 2027 (P1)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 9.5,
+     "target": "Return on investment in about 2.5 to 3.5 years; about 50 fewer employees per shift pattern in bearings alone",
+     "market": null
+    },
+    "numbers_note": "Capex is management's rough plan of about ₹5 crore in Alkop and ₹4-4.5 crore in bearings over the next 12-15 months, funded from internal accruals.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost and quality programme, not a revenue line; the documents give no sales figure for it.",
+    "earnings_effect": "Meant to lower employee cost (13-14% of revenue) and rejections and to help hold EBITDA margin at 20-22%, with 23% targeted next year.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So we are getting a lot of robotic cells where volumes are higher."
+     },
+     {
+      "doc": "T1",
+      "quote": "And compared to last year, headcount has increased hardly 5%."
+     }
+    ],
+    "watch": "Most cells are still at design or installation stage, so the savings are projected, not yet delivered."
+   },
+   {
+    "name": "Bimetal capacity expansion",
+    "kind": "capacity",
+    "what": "Bimetal capacity has risen from 486 lakh units (FY25) to 580 lakh (FY26) and 600 lakh annualised in H1 FY27, with ₹25 crore more planned over two years. Utilisation was 80-90%, and management says land and buildings are in place so only machines need adding. This is more of the same product, but it is what allows the bearings pipeline to be served.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "FY26 onwards",
+    "numbers": {
+     "revenue_cr": 137.88,
+     "revenue_period": "H1 FY27, Bimetal division (H1 FY26: 91.34)",
+     "share_of_sales_pct": 72.52,
+     "growth_pct": 51,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 25,
+     "target": "New Bimetal business of more than INR 50 crores over two years (T3); peak Bimetal revenue above INR400 crores without land expansion (T2)",
+     "market": "Domestic engine bearings about Rs 1,000 crores a year (P1)"
+    },
+    "numbers_note": "Growth is computed from P1's H1 figures, gross of inter-segment sales. In July 2026 management spoke of ₹9-10 crore this year to raise capacity 25-30%.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Bimetal is already 72.5% of sales; the added capacity supports a stated ₹50 crore-plus of new bearing business, about 14% of current sales.",
+    "earnings_effect": "Bearings carry a 23% margin and higher utilisation absorbs fixed overheads; management says new capex earns an asset turn of about 2.5.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "we are investing about INR9 crores to INR10 crores of rupees for this year, this financial year for increasing the capacity and which is expected to increase the capacity by almost 25% to 30%"
+     }
+    ],
+    "watch": "About a third of engine-bearing sales go to tractors, a cyclical market facing drought-like conditions in Maharashtra."
+   },
+   {
+    "name": "Non-auto applications: home automation, airport lighting, generators, compressors, air-conditioning",
+    "kind": "customer_class",
+    "what": "The company is selling into uses outside vehicles: Honeywell home-automation and airport parts from Alkop, and bushes for generators, compressors and air-conditioning. Management stresses that automotive remains the core and that the non-auto share will stay roughly where it is as everything grows together.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Gradual over recent years",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management says auto is almost 60% to 65% of revenue and the rest is engineering and other applications; in Alkop auto is only about 18-20%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given for the new non-auto applications; management says the auto to non-auto percentage will remain more or less constant.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So it is not only the automobile, but home automation, then airport applications, and all these things are also in pipeline, not only auto."
+     }
+    ],
+    "watch": "Management itself says the mix will not change, so this reduces cyclicality at the margin rather than creating a new growth leg."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Additional bearings/washers business from Allison Transmission (USA), described as adding more than ₹2.5 crore a month; no total contract value is stated.",
+    "customer": "Allison Transmission",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "that is Allison Transmission, and that alone business has added value of more than ₹2.5 crores a month."
+   },
+   {
+    "date": null,
+    "what": "51 newly developed aluminium parts for John Deere (domestic and export), Eaton, TACO Prestolite and Mayekawa, with a stated business value over two years; these are approved or in-development parts awaiting purchase orders in tranches, not one firm order.",
+    "customer": "John Deere, Eaton, TACO Prestolite, Mayekawa",
+    "value_cr": 29.69,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Then Eaton, Taco Prestolite and Mayekawa representing the business value of more than INR29.69 crores so far as aluminium business is concerned."
+   },
+   {
+    "date": null,
+    "what": "Orders for the year from a merchant exporter shipping directly to African countries against advance payment.",
+    "customer": "Merchant exporter (not named)",
+    "value_cr": 6,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "We have got orders of almost INR6 crores for the entire year."
+   },
+   {
+    "date": null,
+    "what": "Open order for two-wheeler brake products, larger than the company can currently supply each month; a new line is being added. No value stated.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "we've got a big open order, which we currently are not even doing every month."
+   }
+  ],
+  "order_book": {
+   "value_cr": 32,
+   "as_of": "2026-05-19",
+   "doc": "T3",
+   "quote": "You see, our current order position is more than INR32 crores."
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Sharp rise in copper, tin and steel prices; the company passes them on by formula but with roughly a one-quarter lag, and gross margin fell more than 7 points year on year in Q2 FY27.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Just to put in numbers, tin has increased by 72%, copper by 50%, steel by 12%."
+   },
+   {
+    "condition": "China Plus One and Europe Plus One sourcing: European and North American buyers are moving supply to India, bringing new RFQs.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Now all the European companies are looking at India as a preferred and reliable source considering this present situation of improvement by all manufacturers in India."
+   },
+   {
+    "condition": "War-related shipping disruption (Strait of Hormuz) lengthens transit times, sometimes forces air freight, and halted exports via Dubai for about three months.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But like you said, because Strait of Hormuz and war, it's taking longer."
+   },
+   {
+    "condition": "US trade-policy volatility and tariffs on a market that takes about 80% of exports; management says customers bear most of the tariff and the impact so far has been small.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "US has been a little bit volatile because of Mr. Trump's comments and what he's saying, tariffs, exit policies."
+   },
+   {
+    "condition": "Drought-like conditions that could hurt tractor demand, the largest end-market for engine bearings; management says tractor schedules are nonetheless at an all-time high.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "But at the same time, you can see there is a drought-like situation in Maharashtra."
+   }
+  ],
+  "summary": "Menon Bearings is still mainly an engine-bearing maker (about 72% of sales), and most of its current growth is more of what it already does, sold to more customers and plants abroad. Three things are genuinely new. The Brakes business, about two years old, is only 3% of sales (₹6.32 crore in H1 FY27) but management now reports 30-35% margins, and it could reach 5-10% of sales if OEM and railway approvals come. The Alkop aluminium arm has 54 newly developed parts in supply, grew about 32% in H1 FY27 to ₹45.92 crore, and is targeted at ₹100 crore this year and ₹125 crore next; it includes a small EV stream. Export accounts are widening: Allison adds over ₹2.5 crore a month, Canadian and US RFQs are in hand, Europe RFQs are worth ₹35-40 crore, and direct Africa sales have started. In the latest call management raised its sights from earlier calls: more than 30% growth in FY27 and FY28, ₹500 crore of sales 'next year or maybe year after', additional business of ₹30 crore in FY27, ₹131 crore in FY28 and ₹157 crore in FY29, and EBITDA margin of 20-22% with 23% targeted. Unproven are the railway business (the dynamometer is more than a year late and there is no order), Europe (RFQs only), PTFE bushes and the US aftermarket programme (no confirmed revenue), and whether margins hold given raw-material inflation, lower-margin Alkop growth and US receivables that have pushed trade debtors to about ₹100 crore.",
+  "nothing_new_because": null
+ }
+}

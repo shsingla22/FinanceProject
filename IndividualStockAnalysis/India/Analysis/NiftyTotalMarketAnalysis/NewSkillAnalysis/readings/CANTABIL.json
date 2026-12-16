@@ -1,0 +1,515 @@
+{
+ "symbol": "CANTABIL",
+ "stamp": "c7b712d1207ffe765b93e3b236fe8023",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:46:56",
+ "usage": {
+  "input": 90662,
+  "output": 9125,
+  "seconds": 85
+ },
+ "cost_usd": 1.090296,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 888.42,
+   "sales_prev_ttm_cr": 777.02,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 191.7,
+   "sales_growth_latest_quarter": 0.08932833276508689,
+   "opm_pct": 23.16,
+   "industry": "Garments & Apparels",
+   "broad_industry": "Textiles & Apparels",
+   "market_value_rank": 1184
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106866290",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734249",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106638061",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106531733",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106858832",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-05",
+    "title": "Investor presentation",
+    "doc_id": "106726490",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of November 2025",
+    "doc_id": "106457632",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of December 2025",
+    "doc_id": "106484305",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of January 2026",
+    "doc_id": "106514641",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Cantabil Retail India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106523353",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"Media Release\".",
+    "doc_id": "106523363",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of February 2026",
+    "doc_id": "106547362",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of April 2026",
+    "doc_id": "106606326",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Cantabil Retail India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106627427",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Press Release — a press release dated May 18, 2026, titled \"Media Release\".",
+    "doc_id": "106627432",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106628148",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of May 2026",
+    "doc_id": "106651473",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of June 2026",
+    "doc_id": "106681934",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of July 2026",
+    "doc_id": "106719665",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Cantabil Retail India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106726471",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026, titled \"Press Release\".",
+    "doc_id": "106726480",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Appointment — Appointment of VIJAY BANSAL as Chairman & Managing Director of the company w.e.f. April 01, 2027.",
+    "doc_id": "106726533",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Appointment — Appointment of DEEPAK BANSAL as Executive Director of the company w.e.f. April 01, 2027.",
+    "doc_id": "106726534",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of August 2026",
+    "doc_id": "106762746",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of September 2026",
+    "doc_id": "106803105",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of October 2026",
+    "doc_id": "106838486",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Cantabil Retail India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106858788",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"Press Release\".",
+    "doc_id": "106858838",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106874197",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of November 2026",
+    "doc_id": "106874207",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-12-05",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106879590",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Cantabil designs, makes and retails mid-priced apparel and accessories for men, women and children under the single Cantabil brand, at an average selling price of about ₹1,100. It sold through 690 exclusive brand stores in 315 cities at September 2026 (709 by November 2026), about 80% company-run and 20% franchised, plus online marketplaces at about 5.5% of sales. Kids wear is about 3% to 4% of sales and footwear about 2%; the documents give no percentage split for men's and women's wear. Sales were ₹852.6 crore in FY26 and ₹370.5 crore in the first half of FY27.",
+  "new": [
+   {
+    "name": "Shift to larger family-format stores",
+    "kind": "business_line",
+    "what": "Cantabil is moving its openings from small men's stores to larger family stores that carry men's, women's and kids' wear together. The average new store was about 1,700 sq ft over the last two years and 1,810 sq ft in Q1 FY27, and 70% of the 23 stores opened in Q2 FY27 were family stores. Management says these stores earn a higher EBITDA margin, but franchisees cannot fund them, so growth is now more capital-heavy.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Average opening size has been about 1,700 sq ft for the last two years (stated May 2026); family stores were 20% of all stores by February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Add 15% to 20% retail area a year; at least 55,000 sq ft in Q3 FY27 alone; 725 stores and ₹1,000 crore revenue (plus/minus 4% to 5%) in FY27.",
+     "market": null
+    },
+    "numbers_note": "Sales by store format are not disclosed. Capex is stated only as about ₹1,800 per sq ft. Retail area was 9.89 lakh sq ft at September 2026 against 8.64 lakh sq ft a year earlier.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Family stores were already 20% of the store count in February 2026, are larger than average, and were 45% of FY26 openings and 70% of Q2 FY27 openings, with area growing 15% to 20% a year. The documents give no sales figure by format, so this band is a judgement from store and area mix.",
+    "earnings_effect": "Management says family stores earn 1.5 to 2 percentage points more EBITDA margin than men's-only stores because rent per sq ft is lower. So far, though, area growth of about 14% has come with Q2 FY27 same-store sales of -2.03% and sales per sq ft falling to ₹608 from ₹637.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, we opened, like, 23 stores in Q2, right? So, 70% stores are the family stores and rest are only men's and ladies and kids."
+     },
+     {
+      "doc": "T2",
+      "quote": "In Q1, our average size of opening store is 1810."
+     },
+     {
+      "doc": "T3",
+      "quote": "My bigger family store EBITDA from men's store, if you say, that is plus 1.5%."
+     }
+    ],
+    "watch": "An analyst on the latest call challenged the capital going into company-owned family stores because sales growth has slowed and return on capital is falling; new stores take 2 to 2.5 years to mature."
+   },
+   {
+    "name": "Online channel with a new dedicated automated warehouse",
+    "kind": "capacity",
+    "what": "Cantabil sells on Amazon, Flipkart, Myntra, Nykaa and Ajio from its own stock. In FY26 it moved into a new 11-storey owned building where four floors are an automated warehouse serving only online orders. Management wants online to rise from about 6% of sales to 8% to 10%, but the share slipped to about 5% in Q1 FY27 and 5.5% in Q2 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "The online channel is long-standing; the new online warehouse was in use and capitalised by May 2026.",
+    "numbers": {
+     "revenue_cr": 37,
+     "revenue_period": "9M FY26",
+     "share_of_sales_pct": 5.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Targeting 8%-10% sales through online channel in next 2 years; 8% planned for FY27.",
+     "market": null
+    },
+    "numbers_note": "Online sales were ₹37 crore in 9M FY26 and about ₹11 crore in Q4 FY26. The 5.5% share is for Q2 FY27; FY26 was about 6%. The whole building (office plus warehouse) cost about ₹50 to 55 crore excluding land; the warehouse portion is not split out. A change in Myntra's billing method depressed reported online value growth in FY26.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management's stated target is 8% to 10% of sales from online within two years, against about 6% in FY26 and 5.5% in Q2 FY27.",
+    "earnings_effect": "Online margins are lower than store margins and management said they have not improved; online returns run at about 32% to 33%. Moving out of the leased office saves about ₹1.5 to 2 crore of rent a year.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Out of my total sales this quarter, approximately 5.5% is my online sales quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "So last year we did online sales was 6%. This year we plan to do 8% from the online sales."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, this building is 11-story building, where we are having four floors for corporate office and four floors have been used for online warehousing."
+     }
+    ],
+    "watch": "The online share has fallen, not risen, in FY27 so far, and a higher online share dilutes margins."
+   },
+   {
+    "name": "Kids wear",
+    "kind": "product",
+    "what": "Cantabil sells clothing for children aged 3 to 14 inside its family stores and its ladies-and-kids stores; it has no kids-only stores. The category is growing as more family stores open, and management plans to add it to the online channel.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not dated in the documents; an analyst in November 2026 called it a new category launched some time back.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 3.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Around 4% to 4.5% of total sales in FY27.",
+     "market": null
+    },
+    "numbers_note": "Share is the midpoint of the stated 'around 3% to 4%' in Q2 FY27; it was stated as 2% to 3% in May 2026. No rupee figure is given.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "It is about 3% to 4% of sales now and management sees 4% to 4.5% in FY27; nothing in the documents points to a share much above 5%.",
+    "earnings_effect": "Not stated for kids wear itself.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Kids category is growing, but the total contribution in the sale is not very high."
+     },
+     {
+      "doc": "T3",
+      "quote": "But next year, we see it around coming to the 4%, around 4%, 4.5% of total sales."
+     }
+    ],
+    "watch": "Family stores give more space to ladies' wear than to kids' wear, so the category may stay small."
+   },
+   {
+    "name": "Footwear",
+    "kind": "product",
+    "what": "Shoes are sold as part of the accessories range and are being pushed mainly through the online channel, where management sees most traction. Sales grew 40% in FY26 from a small base.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not dated; management described FY25 as the start, at about 1.5% of sales.",
+    "numbers": {
+     "revenue_cr": 14,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 2,
+     "growth_pct": 40,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Increase to 3% to 4% of sales by the end of FY27.",
+     "market": null
+    },
+    "numbers_note": "Management described FY26 footwear as almost 2% of sales; ₹14 crore on ₹852.6 crore works out to about 1.6%.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹14 crore in FY26 on ₹852.6 crore of sales, with a stated target of 3% to 4% of sales by the end of FY27.",
+    "earnings_effect": "Not stated; growth is planned through online, where margins are lower than in stores.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Footwear sales last year was INR10 crores. And this year, we did INR14 crores. So there is 40% growth in the footwear sales."
+     },
+     {
+      "doc": "T3",
+      "quote": "We are planning it majorly for the online sales because we are getting online traction more in the footwear."
+     }
+    ],
+    "watch": "Footwear was not discussed on the two FY27 calls, so progress towards the 3% to 4% target is not confirmed."
+   },
+   {
+    "name": "Trial of fashion-led garments for younger buyers",
+    "kind": "product",
+    "what": "In February 2026 management said it was testing some more fashionable garments for younger customers alongside its basic range, with any scale-up only after Q2 FY27. In May 2026 it said it is not exploring fast fashion and wants to stay in basic clothing, and the FY27 calls gave no update. This remains a test at most.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Testing phase stated in February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no sales figure, target or share for these garments.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "But yes, we are introducing some fashionable garments also for the younger generation. So these are into the testing phase."
+     },
+     {
+      "doc": "T3",
+      "quote": "No, fast fashion category, we are not exploring because we always said that we are into the basic kind of fashion."
+     }
+    ],
+    "watch": "Management's later statements suggest the trial may not be expanded at all."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "The festive and wedding calendar moved from Q2 into Q3 of FY27 (an extra Hindu month in July, Durga Puja in October, Diwali around 10 November), pulling Q2 same-store sales to -2.03%.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, our sales are down in Q2 more than in Q1 because there is shift in the festive calendar."
+   },
+   {
+    "condition": "The GST cut on apparel from 22 September 2025 lifted demand in Q3 FY26; management passed the benefit on to customers. By Q2 FY27 same-store sales were negative again, so the boost has faded.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "The recent GST rationalization has provided a meaningful boost to consumer sentiment."
+   },
+   {
+    "condition": "Raw material prices, including cotton, rose about 10%; the company says it is passing this on in prices and expects no gross margin contraction.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "Raw material prices have increased like in the range of 10%. And we are passing it to the customers, we are not absorbing it."
+   },
+   {
+    "condition": "Minimum wages were raised about 30% to 35% in Haryana, where the factory is located, and also in Uttar Pradesh, lifting employee cost from Q1 FY27 onward.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Yes, because the around 30%-35% hike was there in Haryana and our factory is also there, right?"
+   },
+   {
+    "condition": "Management reports positive like-to-like festive sales and encouraging demand going into the Q3 FY27 wedding season, though it said it was too early to give a full-year view.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "As we move into the wedding season, we are witnessing encouraging demand trends across our key markets."
+   }
+  ],
+  "summary": "Little at Cantabil is truly new: it remains a single-brand apparel retailer growing by adding stores. The biggest change is a shift to larger company-owned family stores, which were 70% of Q2 FY27 openings and are said to earn 1.5 to 2 points more EBITDA margin, but need more capital as franchisees step back. The smaller additions are kids wear (about 3% to 4% of sales), footwear (₹14 crore in FY26, about 2%, target 3% to 4%) and online, which has a new dedicated warehouse and an 8% to 10% target but slipped to 5.5% of sales. Together these could reach roughly 15% to 20% of sales on management's targets, and online carries lower margins than stores. What is unproven is whether the added space pays: retail area is up about 14% year on year, but first-half FY27 same-store growth was only 0.88% and Q2 sales per sq ft fell. The ₹1,000 crore FY27 target (plus or minus 4% to 5%) needs a very strong second half after ₹370.5 crore in the first, and management's further aim is to double sales in about five years. Q2 FY27 profit was also flattered by about ₹3 crore from shortening the lease accounting term to six years; before lease accounting, Q2 profit after tax fell 35%.",
+  "nothing_new_because": null
+ }
+}

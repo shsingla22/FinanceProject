@@ -1,0 +1,978 @@
+{
+ "symbol": "BSE",
+ "stamp": "282cb685d7d07c720382fd1ab37593e8",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:42:14",
+ "usage": {
+  "input": 123336,
+  "output": 17417,
+  "seconds": 153
+ },
+ "cost_usd": 1.683368,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5807.0,
+   "sales_prev_ttm_cr": 3641.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1433.0,
+   "sales_growth_latest_quarter": 0.34176029962546806,
+   "opm_pct": 68.0,
+   "industry": "Exchange and Data Platform",
+   "broad_industry": "Capital Markets",
+   "market_value_rank": 77
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854939",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734029",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106620764",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106534358",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447475",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845179",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106724842",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — BSE Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2025.",
+    "doc_id": "106437651",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — 'Infusion of additional funds in India International Exchange (IFSC) Limited '.",
+    "doc_id": "106439983",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Appointment — Appointment of Mr Rudresh Kunde as Chief Product, Policy & Strategy of the Company w.e.f. November 20, 2025.",
+    "doc_id": "106447892",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Updates — 'Sale of stake in Ebix Insuretech Private Limited by BSE Technologies Private Limited, a Wholly Owned Subsidiary of BSE Limited'.",
+    "doc_id": "106464236",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106464344",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106469618",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed.",
+    "doc_id": "106470501",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 17, 2025.",
+    "doc_id": "106470582",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Change in Management — re-designation of Key Management Personnel and Senior Management",
+    "doc_id": "106470586",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "News Verification — The Exchange has sought clarification from BSE Limited with respect to recent news item captioned BSE shares rise 3.5% as report says stock exchange plans to launch more monthly index option products. The response from the Company is awaited.",
+    "doc_id": "106474137",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "News Verification — The Exchange has sought clarification from BSE Limited with respect to recent news item captioned BSE shares rise 3.5% as report says stock exchange plans to launch more monthly index option products. The response from the Company is attached.",
+    "doc_id": "106474735",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106482251",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Updates — newspaper advertisement published inviting applications for the key positions of Executive Directors, pursuant to SEBI Circular dated December 12, 2025.",
+    "doc_id": "106486079",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — newspaper advertisement, inviting applications for the key positions of Executive Directors, pursuant to SEBI Circular dated December 12, 2025.",
+    "doc_id": "106487604",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — newspaper advertisement, inviting applications for the key positions of Executive Directors, pursuant to SEBI Circular dated December 12, 2025.",
+    "doc_id": "106489881",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Appointment — Appointment of Mr Santanu Paul as Non- Executive Independent Director of the company w.e.f. January 14, 2026.",
+    "doc_id": "106495021",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — BSE Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526789",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Change in Management — change in Chief Risk Officer",
+    "doc_id": "106526849",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — 'BSE receives SEBI Approval to launch Derivative Contracts on BSE Focused Midcap Index '.",
+    "doc_id": "106534516",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Updates — ' SEBI Approval to launch Derivative Contracts on BSE SENSEX Next 30 Index '.",
+    "doc_id": "106549551",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'update in contact details of Key Managerial Personnel (KMPs) pursuant to Regulation 30(5) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 for determining the materiality of an event/information and making disclosures to Stock Exchange.",
+    "doc_id": "106577379",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Cessation — Cessation of Shri Vivek Garg and Shri Prahlad Salian as Key Management Personnel and Senior Management of the Company w.e.f. April 01, 2026.",
+    "doc_id": "106578238",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Acquisition — Acquisition of Equity Shares in Social Stock Exchange Capacity Building Foundation",
+    "doc_id": "106583854",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Updates — 'SEBI Approval to launch Derivative Contracts on BSE Focused IT Index '.",
+    "doc_id": "106585322",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Amalgamation/Merger — Merger of BSE Investments Limited and BSE Administration & Supervision Limited with BSE Technologies Private Limited",
+    "doc_id": "106598625",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — General update.",
+    "doc_id": "106605035",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — BSE Limited has submitted to the Exchange, the financial results for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106613084",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — BSE Limited has informed the Exchange that the 21st Annual General meeting of the company will be held on Wednesday, August 19, 2026 through Video Conferencing / Other Audio-Visual Means''.",
+    "doc_id": "106613175",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — SEBI approval for appointment of Executive Directors for Vertical 1 and Vertical 2",
+    "doc_id": "106638888",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 02, 2026.",
+    "doc_id": "106652641",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Appointment — Appointment of Mr Gopalan S. Raghavan as Executive Director - Regulatory, Compliance, Risk Management and Investor Grievance (Vertical-2) of the Company w.e.f. Jun 18, 2026.",
+    "doc_id": "106652648",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Change in Management — resignation of Ms. Kamala Kantharaj from the position of Chief Regulatory Officer and has been redesignated as Chief - Special Duty",
+    "doc_id": "106652662",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Appointment — Appointment of Ms Geetha Gangadharan as Chief Regulatory Officer of the Company w.e.f. June 05, 2026.",
+    "doc_id": "106652663",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — 'revised contact details of Key Managerial Personnel (KMPs) pursuant to Regulation 30(5) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 for determining the materiality of an event/information and making disclosures to Stock Exchange'.",
+    "doc_id": "106655674",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Updates — 'change of name of its wholly owned subsidiary'.",
+    "doc_id": "106659032",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 16, 2026.",
+    "doc_id": "106664777",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Appointment — Appointment of Mr. Saurabh Shukla as Executive Director - Vertical 1 (Critical Operations) of the Company w.e.f. September 04, 2026.",
+    "doc_id": "106664792",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Updates — 'BSE Media Release - Change in licensing requirements for market data products'.",
+    "doc_id": "106679792",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — 'letter sent to Members providing web link of Annual Report 2025-26",
+    "doc_id": "106708252",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — acquisition of 3.33% equity stake in India International Bullion Holding IFSC Limited.",
+    "doc_id": "106719293",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — BSE Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106724785",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Appointment — appointment of Statutory Auditors of the Company",
+    "doc_id": "106724946",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Acquisition — further acquisition of stake in India International Bullion Holding IFSC Limited",
+    "doc_id": "106724960",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — BSE Limited has informed the Exchange that the nomenclature of designation of Smt. Radha Kirthivasan (Key Management Personnel & Senior Management) has been changed to Head- Issuer Relations & Corporate Sales.",
+    "doc_id": "106729204",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Appointment — Appointment of Shri Abhishek Jha as Joint Chief Information Security Officer of the Company w.e.f. September 01, 2026.",
+    "doc_id": "106748112",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'BSE's exploration of the launch of derivatives in India linked to MSCI indexes.'.",
+    "doc_id": "106750136",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106764763",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Updates — 'further acquisition of equity stake in India International Bullion Holding IFSC Limited.'.",
+    "doc_id": "106777964",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Updates — 'SEBI approval on re-appointment of Shri Jagannath Mukkavilli, Non-Independent Director'.",
+    "doc_id": "106779127",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106819835",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "General Updates — the appointment of Executive Director for Vertical 3 (Business)",
+    "doc_id": "106823240",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — BSE Limited has submitted to the Exchange, the financial results for the quarter and six months ended September 30, 2026.",
+    "doc_id": "106845063",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Appointment — Appointment of Mr Ashutosh Singh as Executive Director Business (Vertical 3) of the Company w.e.f. November 30, 2026.",
+    "doc_id": "106845094",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Updates — 'BSE Media Release - BSE s BANKEX becomes First Indian Sectoral Index Futures Contract Approved by US CFTC for offer and sale in the US'.",
+    "doc_id": "106862742",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Change in Management — resignation and re-designation of Shri Vivek Jain (Key Management Personnel & Senior Management)",
+    "doc_id": "106875316",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'Change in the Corporate Office address of the Registrar and Share Transfer Agent (RTA) of the Company '.",
+    "doc_id": "106875486",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106875496",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Updates — 'SEBI Approval for Launch of Derivative Contracts on MSCI BSE India Index'.",
+    "doc_id": "106876881",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "BSE runs a stock exchange in India: it earns fees on trading in equity cash and equity derivatives (mainly Sensex index options), clearing through its subsidiary BSE Clearing, the StAR MF mutual fund order platform, listing and book-building for companies, and co-location, data and index services. In H1 FY27 consolidated revenue from operations was ₹2,999 crore, of which transaction charges were ₹2,456 crore (about 82%), services to corporates about ₹267 crore (about 9%), other operating income (data, co-location, index services) ₹200 crore (about 7%) and treasury income on clearing funds about ₹77 crore. Its customers are brokers, foreign portfolio investors, proprietary and high-frequency trading firms, listed companies and mutual fund distributors.",
+  "new": [
+   {
+    "name": "Sensex index options (equity derivatives relaunched May 2023)",
+    "kind": "business_line",
+    "what": "BSE had no working equity derivatives market until it relaunched Sensex 30 derivatives in May 2023. In about three and a half years this has become the largest part of the company's revenue and the reason revenue and profit have multiplied. Premium turnover fell in Q2 FY27 for the first time quarter on quarter, then hit a record in October 2026. BSE still charges less than its competitor and trades little in monthly contracts, futures and stock options.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "May 2023 (relaunch of Sensex derivatives); weekly expiry moved to Thursday from 4 September 2025",
+    "numbers": {
+     "revenue_cr": 952,
+     "revenue_period": "Q2 FY27 (equity derivatives total revenue, from the presentation chart)",
+     "share_of_sales_pct": 66,
+     "growth_pct": 52,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management gives no volume or market-share target; it targets about 700 members and 800 FPIs trading, FPI participation of about 9% of its volumes, and says charges will be raised 'at the appropriate time' after market feedback.",
+     "market": null
+    },
+    "numbers_note": "Revenue is read from the P1 chart 'Total Revenue (₹ million)' for equity derivatives (₹9,519 million for Q2 FY27, ₹11,550 million for Q1 FY27, ₹6,242 million for Q2 FY26); the chart labels are out of order in the text, so the quarter mapping was cross-checked against P2 and is my reading. Share is against Q2 FY27 revenue from operations of ₹1,433 crore. Average daily premium turnover was ₹22,531 crore in Q2 FY27, ₹29,615 crore in Q1 FY27 and ₹35,481 crore in October 2026.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "It is already about two-thirds of quarterly operating revenue (about ₹952 crore of ₹1,433 crore in Q2 FY27), and total transaction charges were ₹2,456 crore of ₹2,999 crore in H1 FY27. Monthly contracts are only 2-3% of market volume and pricing is below the competitor's.",
+    "earnings_effect": "This is what lifted operating EBITDA margin from 51% in FY25 to 64% in FY26 and 67-68% in H1 FY27. Management says a 65-70% margin looks sustainable because revenue grows faster than the volume-linked regulatory and clearing costs, which are about half of operating expenses. Revenue is earned on premium while regulatory fees are on notional and clearing costs on contract count, so lower volatility squeezes margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In our Index options segment, Q2 FY27 ADTV by premium volumes stood at Rs. 22,531 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "However, we have seen a decisive recovery in September 2026 and a record-breaking October 2026, which registered our highest ever monthly index options premium ADTV of Rs. 35,481."
+     },
+     {
+      "doc": "T1",
+      "quote": "Transaction charges comprising revenues from the equity cash, equity derivatives, mutual fund and clearing house segments registered a substantial increase of 60%, rising to Rs. 2,456 crores from Rs. 1,531 crores reflecting robust growth in core trading and settlement related activities."
+     }
+    ],
+    "watch": "Revenue depends on option premium turnover, which fell 24% quarter on quarter in Q2 FY27 on low volatility, the STT increase, the RBI bank-guarantee rules and the new closing auction; any further regulatory change to index options would hit most of the company's revenue."
+   },
+   {
+    "name": "Co-location racks and throttle (order-flow) charges",
+    "kind": "capacity",
+    "what": "BSE built a data centre for trading firms' servers from almost nothing to 500 racks, all allocated, and from July 2025 began charging for order messages per second (throttle charges). It is building another 170 to 190 racks in the existing building as a buffer, and MMRDA has allotted it a plot in BKC, with no build plan yet. It charges only about 20% of market rates for order flow.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Built in phases since the derivatives relaunch; revised throttle charge framework from July 2025",
+    "numbers": {
+     "revenue_cr": 103,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 3.4,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "500 racks reached; a further 170 to 190 racks under construction; charges to be reconsidered 'at an appropriate time'.",
+     "market": null
+    },
+    "numbers_note": "Share is ₹103 crore against H1 FY27 revenue from operations of ₹2,999 crore. FY26 co-location revenue was ₹171 crore against ₹74 crore in FY25 (about 131% growth by my arithmetic). No capex figure is given for racks alone.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹103 crore in H1 FY27 is about 3.4% of operating revenue. Rack count is planned to rise by roughly 35-38% (170-190 on 500) and order-flow pricing is at 20% of market rates, but management has committed to no price increase.",
+    "earnings_effect": "Not stated as a margin figure; management calls it a stable long-term revenue stream that began as a necessity and 'has become a profit center'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "BSE's colocation and other connectivity charges, including throttle charges continued to perform well with revenues of Rs. 103 crores in H1 FY27."
+     },
+     {
+      "doc": "T3",
+      "quote": "For FY26, co-location revenues increased to Rs. 171 crores compared to Rs. 74 crores in FY25, reflecting strong growth, healthy utilization levels and the continued benefit of the revised Throttle Charges Framework introduced in July 2025."
+     },
+     {
+      "doc": "T2",
+      "quote": "As far as the order flow is concerned, currently, whatever we are charging is 20% of what the market rates are."
+     }
+    ],
+    "watch": "Management says demand for more racks is hard to predict in the current uncertainty, and any price increase is left to an unspecified later time."
+   },
+   {
+    "name": "New monthly index derivatives: BSE Focused IT (launched), Focused Midcap and Sensex Next 30 (approved)",
+    "kind": "product",
+    "what": "BSE launched futures and options on its Focused IT index on 11 May 2026, the first Indian derivatives on the IT sector, and holds SEBI approvals for two more monthly contracts, on the Focused Midcap and Sensex Next 30 indices. Management says it will take up the others once Focused IT succeeds. The aim is to build monthly and longer-dated volumes, where BSE is weak.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Focused IT derivatives launched 11 May 2026; SEBI approvals in February, March and April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no turnover or revenue for these contracts.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No turnover, revenue or target is stated; management only says participation is 'developing across successive expiry'.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "During the quarter, we successfully launched derivatives on the BSE Focused IT Index, which has already completed three expiry cycles, with trading activity and market participation continuing to gain momentum every passing expiry cycle."
+     },
+     {
+      "doc": "T1",
+      "quote": "The BSE focused IT index derivatives introduced earlier this year are gradually establishing themselves on our platform with participation developing across successive expiry."
+     }
+    ],
+    "watch": "By November the wording had softened from 'gain momentum' to 'gradually establishing', and no volumes have been disclosed."
+   },
+   {
+    "name": "MSCI-linked derivatives (MSCI BSE India Index)",
+    "kind": "partnership",
+    "what": "In August 2026 BSE agreed with MSCI to explore futures and options in India linked to MSCI indexes. On 2 December 2026 it disclosed SEBI approval for derivatives on the MSCI BSE India Index, a 165-stock large and mid-cap index. This gives BSE a broad index aimed at foreign and institutional investors, which management said in August it was looking for.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Agreement announced 19 August 2026; SEBI approval disclosed 2 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "The index has 165 constituents and represents approximately 85% of the Indian equity universe."
+    },
+    "numbers_note": "No launch date, licence terms or revenue expectation is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Nothing has traded yet; the filing says launch details and contract specifications will come in separate exchange circulars.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "To further strengthen our global product offering BSE has entered a strategic collaboration with MSCI, bringing together BSE's market infrastructural capabilities and MSCI's globally recognized index expertise."
+     },
+     {
+      "doc": "F058",
+      "quote": "The Exchange proposes to offer cash settled monthly index futures and monthly index options on the MSCI BSE India Index, with contracts expiring on the last Thursday of the respective expiry month."
+     },
+     {
+      "doc": "F058",
+      "quote": "With 165 constituents, the index represents approximately 85% of the Indian equity universe."
+     }
+    ],
+    "watch": "These are monthly contracts, the area where BSE has only 2-3% of market volume, and no launch date is given."
+   },
+   {
+    "name": "Clearing for outside members through BSE Clearing (formerly ICCL)",
+    "kind": "business_line",
+    "what": "BSE's clearing subsidiary raised its capacity from 3,000 to 27,000 trades per second per member per client, which led large brokers to choose it as their clearing corporation. It clears for both BSE and NSE trades and was renamed BSE Clearing Limited in June 2026. Management says its revenue more than doubled in three years.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Capacity upgrade during FY26; renamed June 2026",
+    "numbers": {
+     "revenue_cr": 32,
+     "revenue_period": "Q2 FY26 (clearing charges income of ICCL as stated on the November 2025 call)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹32 crore figure is a year old and no later figure is given. A provision of about ₹40 crore was taken in Q4 FY26 against an old ₹80 crore outstanding from NSE.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹32 crore a quarter is about ₹128 crore a year, roughly 2% of the ₹5,807 crore trailing sales, and member migration was still under way when that figure was given; no later figure is stated.",
+    "earnings_effect": "Not stated; a provision of about ₹40 crore on a receivable inflated other expenses in Q4 FY26.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "The clearing charges income of ICCL is around Rs. 32 crores this quarter and on an ongoing basis, we have to wait and watch because all these implementations and all these new members are happening one behind the other."
+     },
+     {
+      "doc": "T3",
+      "quote": "While these businesses remain relatively smaller in size, they have grown at a significantly faster pace over the past three years, with ICCL's revenues having more than doubled, while BSE Index Services revenues have increased nearly fourfold."
+     }
+    ],
+    "watch": "No current revenue figure is disclosed, and part of the money owed by NSE has already had to be provided for."
+   },
+   {
+    "name": "BSE Index Services (wholly owned since June 2024) and new indices",
+    "kind": "acquisition",
+    "what": "BSE bought out its partner's 50% in its index company with effect from 1 June 2024 and has since launched dozens of new indices and added clients. Management says its revenue has grown nearly fourfold in three years, from a small base. The indices also feed BSE's own new derivatives.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Wholly owned subsidiary with effect from 1 June 2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Total AUM of INR 12.53 lakh crore tracked by passive products and active benchmarking; passive products with AUM of INR 2.8 lakh crore."
+    },
+    "numbers_note": "No revenue figure for the index business is given; it sits inside other operating income of ₹200 crore for H1 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only a growth multiple ('nearly fourfold' in three years) is stated, with no base revenue, and management calls the business 'relatively smaller in size'.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "While these businesses remain relatively smaller in size, they have grown at a significantly faster pace over the past three years, with ICCL's revenues having more than doubled, while BSE Index Services revenues have increased nearly fourfold."
+     },
+     {
+      "doc": "P1",
+      "quote": "Total AUM: INR 12.53 Lakh Crores tracked by passive products and active benchmarking"
+     }
+    ],
+    "watch": "The revenue base is undisclosed and small against group sales."
+   },
+   {
+    "name": "Direct worldwide distribution of market data from 1 January 2027",
+    "kind": "business_line",
+    "what": "BSE will end a 13-year arrangement under which Deutsche Börse marketed its market data, and will license and distribute its data to international clients itself from 1 January 2027. In June 2026 it also announced changed licensing requirements for market data products from the same date. Management presents this as a way to unlock more value from data.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced June-August 2026; effective 1 January 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "The presentation says data fees contribute only 4-5% in India compared with 10-25% in developed markets."
+    },
+    "numbers_note": "No data revenue figure or expected uplift is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only sizing is the presentation's comparison of 4-5% of revenue in India with 10-25% in developed markets; BSE gives no figure for its own data revenue or the expected gain.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Starting Jan 1, 2027, BSE will conclude its 13-year marketing partnership with Deutsche Börse and directly manage the distribution and licensing of our market data worldwide, standardizing our outreach and establishing a direct line of engagement with our international client base."
+     },
+     {
+      "doc": "P1",
+      "quote": "Contributes only 4-5% in India compared to 10-25% in developed markets"
+     }
+    ],
+    "watch": "It has not started yet and BSE must now sell to international data clients itself."
+   },
+   {
+    "name": "StAR NPS pension platform",
+    "kind": "product",
+    "what": "BSE Technologies launched StAR NPS on 22 April 2026, a platform for the National Pension System that connects record-keeping agencies and pension fund managers. It extends the StAR MF mutual fund platform, which earned ₹146 crore in H1 FY27, into retirement products. Management calls it early days.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "22 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No transactions, subscribers or revenue are stated for StAR NPS.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given; the parent platform StAR MF is itself about 5% of operating revenue (₹146 crore of ₹2,999 crore in H1 FY27).",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Expanding our platform's reach, BSE Technologies launched StAR NPS on April 22, 2026."
+     },
+     {
+      "doc": "T2",
+      "quote": "Early days, we feel that is going to be another product which will revolutionize the market and make people think very seriously about pension, which is a retirement planning which everybody has to do."
+     }
+    ],
+    "watch": "There is no evidence yet of usage or of how BSE will earn fees on it."
+   },
+   {
+    "name": "Sensex contracts at GIFT City (India INX) and US access for BANKEX futures",
+    "kind": "geography",
+    "what": "Sensex futures and options have traded at BSE's GIFT City subsidiary India INX since February 2025. Monthly traded value there jumped from about US$387 million in May 2026 to US$8,546 million in August 2026 and US$4,505 million in September 2026. In November 2026 BSE said its BANKEX futures became the first Indian sectoral index futures approved by the US CFTC for offer and sale in the US.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "3 February 2025 (Sensex contracts at India INX); CFTC approval announced 16 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 41.28,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹41.28 crore is BSE's November 2025 rights subscription into India INX, not capex in the strict sense. India INX's turnover (revenue) was ₹3.54 crore in FY25. The US$ figures are traded value, not revenue, and are left unconverted.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "India INX's stated turnover was ₹3.54 crore for FY25 against group sales of ₹5,807 crore; no revenue is given for the recent jump in traded value.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "w.e.f. 3rd February 2025, Monday – Sensex Futures & Options will be available for trading at India INX"
+     },
+     {
+      "doc": "F054",
+      "quote": "BANKEX becomes First Indian Sectoral Index Futures Contract Approved by US CFTC for offer and sale in the US"
+     }
+    ],
+    "watch": "The surge in GIFT City traded value is two months old and unexplained in the documents, and its revenue is not disclosed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-19",
+    "kind": "partnership",
+    "with": "MSCI",
+    "what": "Agreement to explore futures and options in India linked to MSCI indexes; SEBI approval for derivatives on the MSCI BSE India Index was disclosed on 2 December 2026.",
+    "opens": "A broad, globally recognised index family for BSE's derivatives platform, aimed at foreign and domestic institutions.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Through this partnership, we aim to develop and expand MSCI linked derivatives products on BSE, providing market participants with greater opportunities to access and manage exposure to global and Indian markets."
+   },
+   {
+    "date": "2026-01-11",
+    "kind": "mou",
+    "with": "Department of Posts, Government of India",
+    "what": "Selected postal employees are trained and certified as mutual fund distributors using the StAR MF platform; the Department was onboarded as a member in January 2026 and Dak Sevaks had done over 1,500 transactions by May 2026.",
+    "opens": "Mutual fund distribution through the post office network in rural and semi-urban areas.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "BSE signed a Memorandum of Understanding (MoU) with the Department of Posts (DoP) to enable the distribution of mutual fund products via India Post's vast network of post offices."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "MMTC-PAMP",
+    "what": "MoU signed in Q2 FY27 to develop electronic gold receipts (EGR).",
+    "opens": "A push into dematerialised gold trading, which management lists among its product pipeline.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "During the quarter, BSE also signed MOUs partnering with Government of Andhra Pradesh to advance SME ecosystems, investor protection, municipal finance, collaborating with MMTC-PAMP to develop electronic gold receipts (EGR) and engaging with both Chamber of Marathwada Industries and Agriculture (CMIA) and Meesho to enhance SME awareness and capital market participation."
+   },
+   {
+    "date": "2026-09-10",
+    "kind": "acquisition",
+    "with": "India International Bullion Holding IFSC Limited (IIBH)",
+    "what": "BSE bought a 3.33% direct stake for ₹10.10 crore in July 2026 and subscribed ₹9.28 crore to a rights issue in September 2026, taking its direct holding to 5.54%; a purchase of its subsidiaries' shares is in process to take the direct holding to 20%.",
+    "opens": "A direct associate stake in the holding company of the GIFT City bullion exchange.",
+    "value_cr": 19.38,
+    "doc": "F048",
+    "quote": "Accordingly, the Company's shareholding in IIBH has increased from existing 3.33% to 5.54%."
+   },
+   {
+    "date": "2026-04-08",
+    "kind": "joint_venture",
+    "with": "NABARD, SIDBI and National Stock Exchange of India",
+    "what": "BSE took 16,000 shares (₹1.6 lakh of ₹4 lakh capital) in a jointly promoted not-for-profit company, Social Stock Exchange Capacity Building Foundation, incorporated on 7 April 2026.",
+    "opens": "Capacity building for the social stock exchange segment; not a commercial revenue line.",
+    "value_cr": 0.016,
+    "doc": "F023",
+    "quote": "In view of the above, we wish to inform you that the Company has received SEBI approval for incorporation and acquisition of the proposed equity stake in the Section 8 Company under Regulation 38(2) of Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) Regulations, 2018."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Domestic institutions, mutual funds and retail savings now absorb foreign selling and keep bringing new investors into the market; investor accounts on BSE reached 26.8 crore.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Indian capital markets are now increasingly anchored by domestic long-term financial savings."
+   },
+   {
+    "condition": "A record IPO market in H1 FY27, with a pipeline of over 150 companies seeking about ₹1.5 lakh crore; this lifts listing and book-building fees and cash volumes.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In primary markets, we have seen very strong momentum during the first half of FY27 with a record 71 main board IPOs, raising over Rs. 84,000 crores, making it the strongest on record for Indian capital markets."
+   },
+   {
+    "condition": "Higher securities transaction tax on futures and options from 1 April 2026 and the RBI circular on bank guarantees from 1 July 2026; management cannot yet isolate the effect on BSE, and old bank guarantees have still to expire.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Having said that, the if you look at the overall market level, clearly these two, that is the STT combined with the RBI circular, appears to have impacted the market significantly in respect of futures and to some extent in terms of options."
+   },
+   {
+    "condition": "Low volatility and shifts in participation cut index option premium turnover in Q2 FY27, the first quarter-on-quarter fall since the relaunch; it recovered in September and October 2026.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "While this represents our first sequential quarterly contraction decreasing from Rs. 29,615 crores in Q1 due to compressed market volatility and certain temporary structural shifts in participation."
+   },
+   {
+    "condition": "SEBI's closing auction session (from August 2026) caused difficulty on derivatives expiry days; from December 2026 expiring contracts will again settle at the last half-hour volume-weighted average price.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The rule change, which SEBI has kindly considered after taking market participants' views into account is a very positive move."
+   }
+  ],
+  "summary": "The genuinely new thing at BSE is its equity derivatives business: Sensex index options, relaunched in May 2023, now bring in roughly two-thirds of quarterly operating revenue (about ₹952 crore of ₹1,433 crore in Q2 FY27, by my reading of the presentation chart). This is what took trailing sales from ₹3,641 crore to ₹5,807 crore and operating margin from 51% in FY25 to 67-68%. Around it BSE has built co-location and order-flow charges (₹103 crore in H1 FY27, about 3% of revenue, priced at a fifth of market rates) and outside clearing, and bought full ownership of its index company. Newer and still unsized are the Focused IT derivatives (May 2026), the MSCI BSE India Index derivatives approved in December 2026, the StAR NPS pension platform (April 2026), direct selling of market data from January 2027 and Sensex contracts at GIFT City. Management says a 65-70% EBITDA margin looks sustainable and that it still charges less than its competitor for options, futures and order flow, but it gives no date for raising prices. The latest call differs from earlier ones in two ways: premium turnover fell quarter on quarter for the first time in Q2 FY27 before a record October, and the aim of a double-digit cash market share by early 2027 has not yet been reached. Unproven are whether monthly contracts (2-3% of market volume), stock options and the new index products gain liquidity, and how the STT increase, the RBI bank-guarantee rules and settlement-rule changes play out, given that most revenue rests on one product.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,349 @@
+{
+ "symbol": "GREENPANEL",
+ "stamp": "185221e6d63a57a5539accbf60ec683d",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:48:10",
+ "usage": {
+  "input": 90631,
+  "output": 6575,
+  "seconds": 61
+ },
+ "cost_usd": 0.988048,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1576.72,
+   "sales_prev_ttm_cr": 1458.1100000000001,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 411.71,
+   "sales_growth_latest_quarter": 0.0397504861479403,
+   "opm_pct": 6.74,
+   "industry": "Plywood Boards/ Laminates",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 1179
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106848330",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106746061",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106635452",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106521453",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106440449",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106839622",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-08",
+    "title": "Investor presentation",
+    "doc_id": "106733028",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Greenpanel Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106434741",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Product launch — Product launch",
+    "doc_id": "106468527",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Updates — 'Clarifica&#1048991;on w.r.t Regula&#1048991;on 30 of SEBI LODR 2015 dated - March 04, 2025'.",
+    "doc_id": "106478911",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Updates — 'Superannuation of President - Finance, Mr. Vishwanathan Venkatramani'.",
+    "doc_id": "106486765",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Greenpanel Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106513012",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106548671",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Greenpanel Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106625519",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI (Listing Obligations and DisclosureRequirements) Regulations, 2015'.",
+    "doc_id": "106697351",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Updates — 'BRSR report for the year ended March 2026'.",
+    "doc_id": "106698680",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'Intimation of receipt of request for reclassification from the Promoter / PromoterGroup Category to Public Category in Greenpanel Industries Limited in accordance with Regulation 31A of SEBI (Listing Obligations andDisclosure Requirement) Regulations, 2015'.",
+    "doc_id": "106699787",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Outcome of Board Meeting — Greenpanel Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106733014",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'Promoter reclassification request'.",
+    "doc_id": "106737271",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Resignation — Resignation of Prakash Rameshbhai Tripathi as Other of the company w.e.f. November 05, 2026.",
+    "doc_id": "106818668",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106818710",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Greenpanel Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106839584",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Intmation regarding cessation of Mr. Prakash Rameshbhai Tripathi, CSO & Senior Management Personnel of the Company'.",
+    "doc_id": "106848297",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Greenpanel makes wood panels in India, mainly MDF (medium-density fibreboard) and a small plywood business. In the September 2026 quarter MDF revenue was ₹367 crore and plywood ₹40 crore, out of total revenue of ₹407 crore. MDF is sold through retail dealers, to furniture-maker OEMs (about 15% of domestic volume in the first half of FY27, against 25-30% last year) and for export (about 85% of exports go to the Middle East). It has 891,000 cubic metres a year of MDF capacity at Rudrapur (Uttarakhand) and Tirupati (Andhra Pradesh), running at about 55% utilisation, and management puts its domestic market share at 23-25%.",
+  "new": [
+   {
+    "name": "Third MDF line at Andhra Pradesh (thin-MDF capable)",
+    "kind": "capacity",
+    "what": "Greenpanel added a third MDF line at its Andhra Pradesh plant at the end of FY25, a fully European line that can make thin MDF as well as thick boards. Total MDF capacity is now 891,000 cubic metres a year and the three lines are run as one interchangeable pool. It matters because the company is using only about 55% of this capacity, so it can grow volume for the next 18-24 months without further capital spending. The spare capacity is also why it has cut prices to match competitors.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Added at the end of FY25; operating at about 40% in the September 2025 quarter and about 60% in the December 2025 quarter",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Mid-teen MDF volume growth for the full year FY27; MDF margin of at least double digits is the 'aim and hope', and early-teens margins if 15% volume growth is achieved",
+     "market": "Industry volume about 3.5 million cubic metres a year, expected to grow 15-17% a year; industry utilisation about 70%; 800,000-900,000 cubic metres of new industry capacity over the next two years"
+    },
+    "numbers_note": "The company does not report revenue or capital cost for the third line separately, because all three lines are fungible. The only cost figure stated is about ₹10 crore a quarter of extra interest and depreciation from capitalising the new plant.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or capacity figure for the third line alone. They only say total MDF capacity of 891,000 cubic metres ran at 55% in the September 2026 quarter, producing ₹367 crore of MDF revenue, and that management sees net asset turns of 1.3x to 1.5x at full capacity.",
+    "earnings_effect": "So far it has weighed on earnings: extra interest and depreciation of about ₹10 crore a quarter, and low utilisation. MDF operating margin was 7.8% in the September 2026 quarter against 10.7% a year earlier, and management has said high-teens margins are possible only with proper utilisation and product mix. Profit before tax was a loss of ₹1.5 crore in that quarter.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "With the Line 3 at Andhra already in operation, there is sufficient organic headroom available to Greenpanel to capitalize on this opportunity."
+     },
+     {
+      "doc": "T5",
+      "quote": "The thin line is capable of producing thin MDF, but also capable of producing thick MDF."
+     },
+     {
+      "doc": "T4",
+      "quote": "The new plant is already operating at a 60% capacity. So no problem."
+     }
+    ],
+    "watch": "Total MDF volume fell 3.4% year on year in the September 2026 quarter despite the spare capacity, and management expects industry oversupply and pricing pressure for at least two more years."
+   },
+   {
+    "name": "New high-value MDF/HDF products (DuroBOIL / Boil Black BWP HDF, HDWR doors, fire-retardant MDF)",
+    "kind": "product",
+    "what": "In FY26 the company launched several higher-priced boards: HDWR doors, thin MDF and fire-retardant MDF in the first half, and in December 2025 a boiling-waterproof high-density board (DuroBOIL BWP HDF). They are extensions of the existing MDF range aimed at raising the share of value-added products. Management said on the latest call that the present priority is any volume that earns a contribution, not value-added mix alone.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First half of FY26 for HDWR doors, thin MDF and fire-retardant MDF; 15 December 2025 for DuroBOIL BWP HDF",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No sales figure is given for any of the new products. The only related figure is for all value-added MDF (pre-laminated, exterior, HDWR, flooring and similar): 43-44% of MDF volume and about 55% of MDF value in the first half of FY27, unchanged from FY26.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or target for the new products themselves. The value-added share of MDF was 43% by volume and 55% by value in FY26 and the same in the first half of FY27, so the launches have not yet moved the mix.",
+    "earnings_effect": "Management says value-added boards carry higher prices and that a competitor's higher value-added share is one reason its margin is higher; no margin figure for the new products is stated.",
+    "evidence": [
+     {
+      "doc": "F002",
+      "quote": "we wish to inform that Company has launched a new product - DuroBOIL™ BWP HDF."
+     },
+     {
+      "doc": "T5",
+      "quote": "New product offerings launched during H1 include HCW Outdoors, ThinMDF, and Fire Retardant MDF, and were supported with product-specific campaigns across the country."
+     },
+     {
+      "doc": "T1",
+      "quote": "For the first half, I remember this was 43%, 44% by volume. By value, this must have been close to 55%."
+     }
+    ],
+    "watch": "The value-added share has not risen since the launches, and management says unorganised makers pass off coloured standard board as moisture-resistant or high-density product."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "2026-10-01 (export orders only: about 13,000 cubic metres pending; no rupee value stated)",
+   "doc": "T1",
+   "quote": "If I give you a number to what my opening order book at the beginning of October was, I had about 13,000 cubic meters of export orders that were pending."
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "MDF oversupply in India: capacity additions have run far ahead of demand, with another 800,000-900,000 cubic metres a year due over the next two years, including new plants in South India where Greenpanel is strongest. This is forcing price cuts.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "So yes, there will be oversupply for the next 2 years at least which will result in pricing pressures or oversupply."
+   },
+   {
+    "condition": "Chemical costs rose sharply after the Middle East war began. The industry raised MDF prices by about 15% in April 2026, but competitors rolled the increases back within months; Greenpanel's selling prices fell 6-7% in the September quarter while costlier inventory was still being used up.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The chemical costs increased significantly, forcing us and the industry to implement price hikes of around 15% in a phased manner in April to safeguard our margins."
+   },
+   {
+    "condition": "Middle East disruption has cut container and vessel availability and pushed up sea freight. Exports were zero in the June 2026 quarter and down 32% year on year in the September quarter.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Abnormal conditions in the Middle East continue to persist, impacting the availability of containers and vessels, leading to higher delivery costs for our end consumers."
+   },
+   {
+    "condition": "The same freight increases have made imported MDF uncompetitive in India, removing a source of competition, mainly for OEM customers.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Imports too are no longer cheaper versus domestic supplies, recent container freight increases has added to the complexity."
+   },
+   {
+    "condition": "The Furniture Quality Control Order 2025 has been in force for more than six months and its relief periods for imports and small firms have lapsed. Management expects restrictions on substandard furniture imports to lift domestic furniture making and so wood-panel demand.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The recent implementation of Furniture Quality Control Order 2025 is expected to further support growth of wood panel demand in the country."
+   }
+  ],
+  "summary": "Little at Greenpanel is genuinely new; the business is still MDF plus a small plywood line. The main change is the third MDF line at Andhra Pradesh, added at the end of FY25, which took capacity to 891,000 cubic metres a year. With utilisation at only about 55%, it gives room to grow without fresh capital spending, but the documents give no separate revenue for it. A set of higher-value boards launched in FY26 (boiling-waterproof HDF, HDWR doors, fire-retardant MDF) has no stated sales, and the value-added share of MDF has stayed at about 55% by value. The company has also moved from premium pricing to matching competitors to win volume. Retail MDF volume grew 19% in the first half of FY27 and hit a record in the September quarter, but OEM and export volumes fell, so total MDF volume was down 3.4% in that quarter. Earnings remain weak: operating EBITDA margin was 7.5% and the company made a small loss before tax in the September 2026 quarter, with management pointing to double-digit to early-teens margins only if volume growth reaches about 15%. Unproven are whether volume can fill the capacity while the industry stays oversupplied for at least two more years, whether OEM and export volumes return, and whether chemical costs settle.",
+  "nothing_new_because": null
+ }
+}

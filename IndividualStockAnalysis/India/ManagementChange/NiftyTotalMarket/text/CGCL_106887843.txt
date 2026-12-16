@@ -1,0 +1,7173 @@
+December 15, 2026
+The Secretary
+BSEE Limited
+Pheeroze Jeejeebhoy
+Towers, Dalal Street,
+Fort, Mumbai 400
+001
+Scrip
+p Code:: 531595
+5
+
+The Secretary
+Nationall Stockk
+Exchangee off Indiaa
+Limited
+d
+Exchange Plaza, 5th
+Floor, Plot No.- ‘C’
+Block, G Block
+Bandra-Kurla
+Complex, Bandra
+(East),
+Mumbai – 400 051
+Scrip
+p Code:: CGCL
+
+The Secretary
+Indiaa Internationall
+Exchangee (IFSC))
+Limited
+d
+1st Floor, Unit No.
+101, The Signature,
+Building no. 13B,
+Road 1C, Zone 1,
+GIFT SEZ, GIFT City,
+Gandhinagar, Gujarat
+– 382355
+
+The Secretary
+NSEE IFSC
+C Limited
+d
+Unit-1201, 12th
+Floor,
+Brigade
+International
+Financial Centre,
+Block- 14, Road 1C,
+Zone 1, GIFT SEZ,
+GIFT City,
+Gandhinagar,
+Gujarat – 382355
+
+Sub: Assett Liabilityy Managementt (ALM)) – Reporting
+Dear Sir/Madam,
+Pursuant to SEBI (Issue and Listing of Non-Convertible Securities) Regulations, 2021 and in
+terms of Chapter XVII of the Master Circular SEBI/HO/DDHS/PoD1/P/CIR/2024/54 dated May
+22, 2024 as amended from time to time, please find enclosed the ALM statement of the
+Company as on November 30, 2026, submitted to the Reserve Bank of India.
+You are requested to kindly take the above information on record.
+Thanking you,
+Yours faithfully,
+for Caprii Globall Capitall Limited
+d
+signed
+Yashesh Digitally
+by Yashesh
+Pankaj Pankaj Bhatt
+Date: 2026.12.15
+14:18:23 +05'30'
+Bhatt
+
+Yashesh
+h Bhattt
+Companyy Secretaryy
+Membership
+p No.. 20491
+
+
+Filing Information
+
+Filing Information
+
+Filing Information
+Information
+Return Name
+
+Return Code
+Name of reporting institution
+
+Bank / FI code
+Institution Type
+Reporting frequency
+Reporting start date
+Reporting end date
+Reporting currency
+Reporting scale
+Taxonomy version
+Tool name
+Tool version
+Report status
+Date of Audit
+General remarks
+
+DNBS04B-Structural
+Liquidity & Interest Rate
+Sensitivity - Monthly
+R228
+Capri Global Capital
+Limited (Formerly Money
+Matters Financial
+Services Ltd.)
+MUM08037
+NBFC
+Monthly
+01-11-2026
+30-11-2026
+INR
+Lakhs
+1.1.0
+RBI iFile
+1.0.0
+Un-Audited
+
+#LAYOUTECER#
+
+#CustPlc#
+
+#TABLE#
+
+#LAYOUTECSR#
+
+Scoping Question
+X010
+Whether NBFC Profile has been
+updated on website
+Category Of NBFC
+
+Yes
+Non-Deposit taking
+Systemically Important
+(NDSI) NBFC
+
+Classification of NBFC
+(i) NBFC - Investment and
+Credit Company (NBFCICC) (Loan Company (LC)
+/Asset Finance Company
+(AFC) / Investment
+Company (IC))
+#LAYOUTECER#
+
+
+DNBS4BStructuralLiquidity - Statement of Structural Liquidity
+
+DNBS4BStructuralLiquidity - Statement of Structural Liquidity
+
+All Monetary Items present in this return shall be reported in ₹ Lakhs Only
+Table 2: Statement of Structural Liquidity
+Particulars
+
+A. OUTFLOWS
+1.Capital (i+ii+iii+iv)
+(i) Equity Capital
+(ii) Perpetual / Non Redeemable Preference Shares
+(iii)) Non-Perpetual / Redeemable Preference Shares
+(iv) Others
+2.Reserves & Surplus (i+ii+iii+iv+v+vi+vii+viii+ix+x+xi+xii+xii+xiii)
+(i) Share Premium Account
+(ii) General Reserves
+(iii) Statutory/Special Reserve (Section 45-IC reserve to be shown
+separately below item no.(vii))
+(iv) Reserves under Sec 45-IC of RBI Act 1934
+(v) Capital Redemption Reserve
+(vi) Debenture Redemption Reserve
+(vii) Other Capital Reserves
+(viii) Other Revenue Reserves
+(ix) Investment Fluctuation Reserves/ Investment Reserves
+(x) Revaluation Reserves (a+b)
+(a) Revl. Reserves - Property
+(b) Revl. Reserves - Financial Assets
+(xi) Share Application Money Pending Allotment
+(xii) Others (Please mention)
+(xiii) Balance of profit and loss account
+3.Gifts, Grants, Donations & Benefactions
+4.Bonds & Notes (i+ii+iii)
+(i) Plain Vanilla Bonds (As per residual maturity of the instruments)
+(ii) Bonds with embedded call / put options including zero coupon /
+deep discount bonds ( As per residual period for the earliest exercise
+date for the embedded option)
+(iii) Fixed Rate Notes
+5.Deposits (i+ii)
+(i) Term Deposits from Public
+(ii) Others
+6.Borrowings (i+ii+iii+iv+v+vi+vii+viii+ix+x+xi+xii+xiii+xiv)
+(i) Bank Borrowings (a+b+c+d+e+f)
+a) Bank Borrowings in the nature of Term Money Borrowings
+(As per residual maturity)
+b) Bank Borrowings in the nature of WCDL
+c) Bank Borrowings in the nature of Cash Credit (CC)
+d) Bank Borrowings in the nature of Letter of Credit (LCs)
+e) Bank Borrowings in the nature of ECBs
+f) Other bank borrowings
+(ii) Inter Corporate Deposits (Other than Related Parties)
+(These being institutional / wholesale deposits, shall be slotted as per
+their residual maturity)
+(iii) Loans from Related Parties (including ICDs)
+(iv) Corporate Debts
+(v) Borrowings from Central Government / State Government
+(vi) Borrowings from RBI
+(vii) Borrowings from Public Sector Undertakings (PSUs)
+(viii) Borrowings from Others (Please specify)
+(ix) Commercial Papers (CPs)
+Of which; (a) To Mutual Funds
+(b) To Banks
+(c) To NBFCs
+(d) To Insurance Companies
+(e) To Pension Funds
+(f) To Others (Please specify)
+
+Y010
+Y020
+Y030
+Y040
+Y050
+Y060
+Y070
+Y080
+Y090
+Y100
+Y110
+Y120
+Y130
+Y140
+Y150
+Y160
+Y170
+Y180
+Y190
+Y200
+Y210
+Y220
+Y230
+Y240
+
+0 day to 7 days
+
+8 days to 14 days
+
+X010
+
+X020
+
+15 days to 30/31 Over one month Over two months Over 3 months
+days (One
+and upto 2
+and upto 3
+and upto 6
+month)
+months
+months
+months
+X030
+X040
+X050
+X060
+
+Over 6 months
+and upto 1 year
+X070
+
+Over 1 year and Over 3 years and
+upto 3 years
+upto 5 years
+X080
+
+X090
+
+Over 5 years
+
+Total
+
+Remarks
+
+X100
+
+X110
+
+X120
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+9,621.54
+9,621.54
+0.00
+0.00
+0.00
+7,43,025.87
+3,79,663.82
+7,025.92
+
+9,621.54 NA
+9,621.54 NA
+0.00 NA
+0.00 NA
+0.00 NA
+7,43,025.87 NA
+3,79,663.82 NA
+7,025.92 NA
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+486.59
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+1,89,156.08
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+87,122.64
+0.00
+
+74,809.32
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+4,225.81
+2,77,301.00
+0.00
+0.00
+0.00
+
+74,809.32 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+4,225.81 Employee stock
+2,77,301.00 NA
+0.00 NA
+2,76,765.31 NA
+0.00 NA
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+486.59
+0.00
+0.00
+0.00
+16,330.02
+10,346.89
+
+0.00
+0.00
+0.00
+0.00
+0.00
+2,770.92
+1,245.74
+
+0.00
+0.00
+0.00
+0.00
+0.00
+97,874.58
+87,930.95
+
+0.00
+0.00
+0.00
+0.00
+0.00
+89,411.63
+53,974.98
+
+0.00
+0.00
+0.00
+0.00
+0.00
+45,001.70
+31,943.37
+
+0.00
+0.00
+0.00
+0.00
+0.00
+1,97,416.59
+1,50,842.92
+
+0.00
+0.00
+0.00
+0.00
+0.00
+2,83,883.32
+2,38,493.25
+
+0.00
+1,89,156.08
+0.00
+0.00
+0.00
+10,18,858.31
+7,76,786.20
+
+0.00
+87,122.64
+0.00
+0.00
+0.00
+3,44,452.67
+2,85,724.49
+
+0.00
+0.00
+0.00
+0.00
+0.00
+1,00,398.70
+60,323.51
+
+0.00 NA
+2,76,765.31 NA
+0.00 NA
+0.00 NA
+0.00 NA
+21,96,398.44 NA
+16,97,612.30 NA
+
+0.00
+0.00
+0.00
+0.00
+0.00
+6,707.04
+1,707.04
+
+0.00
+0.00
+0.00
+0.00
+0.00
+10,666.67
+3,666.67
+
+0.00
+0.00
+0.00
+0.00
+0.00
+26,786.80
+24,385.75
+
+9,386.30
+0.00
+0.00
+0.00
+415.77
+544.82
+
+1,245.74
+0.00
+0.00
+0.00
+0.00
+0.00
+
+66,730.95
+19,200.00
+0.00
+0.00
+0.00
+2,000.00
+
+15,474.98
+37,500.00
+0.00
+0.00
+0.00
+1,000.00
+
+25,443.37
+6,500.00
+0.00
+0.00
+0.00
+0.00
+
+1,45,342.92
+2,500.00
+0.00
+0.00
+0.00
+3,000.00
+
+2,32,493.25
+0.00
+0.00
+0.00
+0.00
+6,000.00
+
+7,39,086.18
+0.00
+0.00
+0.00
+15,128.16
+22,571.86
+
+2,76,616.15
+0.00
+0.00
+0.00
+7,392.13
+1,716.21
+
+60,323.51
+0.00
+0.00
+0.00
+0.00
+0.00
+
+15,72,143.35 NA
+65,700.00 NA
+0.00 NA
+0.00 NA
+22,936.06 NA
+36,832.89 FCNR Loans
+
+1,707.04
+0.00
+0.00
+0.00
+0.00
+0.00
+
+3,666.67
+0.00
+0.00
+0.00
+0.00
+0.00
+
+24,385.75
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+1,832.17
+500.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+525.18
+1,000.00
+0.00
+1,000.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+9,943.63
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+4,137.57
+31,299.08
+9,865.54
+16,120.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+5,458.33
+7,600.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+22,467.60
+14,177.18
+0.00
+14,177.18
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+43,390.07
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+1,20,568.20
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+41,642.69
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+4,552.05
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+5,000.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+7,000.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+2,400.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+500.00
+3,574.03
+3,574.03
+2,574.96
+334.69
+0.00
+0.00
+270.49
+0.00
+393.89
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+5,313.54
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+7,600.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+9,928.89
+9,928.89
+9,928.89
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+2,000.00
+2,000.00
+0.00
+0.00
+0.00
+0.00
+2,000.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+1,21,503.91
+1,21,503.91
+46,507.91
+20,000.00
+0.00
+0.00
+15,000.00
+0.00
+39,996.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+17,085.49
+17,085.49
+17,085.49
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+20,075.74
+20,075.74
+13,936.62
+0.00
+0.00
+0.00
+0.00
+0.00
+6,139.12
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+2,54,517.49 Borrowing from
+54,576.26 NA
+9,865.54 NA
+31,297.18 NA
+0.00 NA
+0.00 NA
+0.00 NA
+Corporate
+Commercial
+13,413.54 Papers
+1,74,168.06 NA
+1,74,168.06 NA
+90,033.87 NA
+20,334.69 NA
+0.00 NA
+0.00 NA
+17,270.49 NA
+0.00 NA
+46,529.01 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+
+5,000.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+7,000.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+2,400.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+Y250
+Y260
+Y270
+Y280
+Y290
+Y300
+Y310
+Y320
+Y330
+Y340
+Y350
+Y360
+Y370
+Y380
+Y390
+Y400
+Y410
+Y420
+Y430
+Y440
+Y450
+Y460
+Y470
+Y480
+Y490
+Y500
+Y510
+
+(x) Non - Convertible Debentures (NCDs) (A+B)
+A. Secured (a+b+c+d+e+f+g)
+Of which; (a) Subscribed by Retail Investors
+(b) Subscribed by Banks
+(c) Subscribed by NBFCs
+(d) Subscribed by Mutual Funds
+(e) Subscribed by Insurance Companies
+(f) Subscribed by Pension Funds
+(g) Others (Please specify)
+B. Un-Secured (a+b+c+d+e+f+g)
+Of which; (a) Subscribed by Retail Investors
+(b) Subscribed by Banks
+(c) Subscribed by NBFCs
+(d) Subscribed by Mutual Funds
+(e) Subscribed by Insurance Companies
+(f) Subscribed by Pension Funds
+(g) Others (Please specify)
+(xi) Convertible Debentures (A+B)
+(Debentures with embedded call / put options
+As per residual period for the earliest exercise date for the embedded
+option)
+A. Secured (a+b+c+d+e+f+g)
+Of which; (a) Subscribed by Retail Investors
+(b) Subscribed by Banks
+(c) Subscribed by NBFCs
+(d) Subscribed by Mutual Funds
+
+Actual outflow/inflow during last 1 month, starting
+15 days to 30/31
+8 days to 14 days
+days
+X130
+X140
+X150
+
+0 day to 7 days
+
+Y520
+Y530
+Y540
+Y550
+Y560
+Y570
+Y580
+Y590
+Y600
+Y610
+Y620
+Y630
+Y640
+Y650
+Y660
+Y670
+Y680
+Y690
+Y700
+Y710
+Y720
+Y730
+Y740
+
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+
+
+(e) Subscribed by Insurance Companies
+(f) Subscribed by Pension Funds
+(g) Others (Please specify)
+B. Un-Secured (a+b+c+d+e+f+g)
+Of which; (a) Subscribed by Retail Investors
+(b) Subscribed by Banks
+(c) Subscribed by NBFCs
+(d) Subscribed by Mutual Funds
+(e) Subscribed by Insurance Companies
+(f) Subscribed by Pension Funds
+(g) Others (Please specify)
+(xii) Subordinate Debt
+(xiii) Perpetual Debt Instrument
+(xiv) Security Finance Transactions(a+b+c+d)
+a) Repo
+(As per residual maturity)
+b) Reverse Repo
+(As per residual maturity)
+c) CBLO
+(As per residual maturity)
+d) Others (Please Specify)
+7.Current Liabilities & Provisions (a+b+c+d+e+f+g+h)
+a) Sundry creditors
+b) Expenses payable (Other than Interest)
+(c) Advance income received from borrowers pending adjustment
+(d) Interest payable on deposits and borrowings
+(e) Provisions for Standard Assets
+(f) Provisions for Non Performing Assets (NPAs)
+(g) Provisions for Investment Portfolio (NPI)
+(h) Other Provisions (Please Specify)
+8.Statutory Dues
+9.Unclaimed Deposits (i+ii)
+(i) Pending for less than 7 years
+(ii) Pending for greater than 7 years
+10.Any Other Unclaimed Amount
+11.Debt Service Realisation Account
+12.Other Outflows
+13.Outflows On Account of Off Balance Sheet (OBS) Exposure
+(i+ii+iii+iv+v+vi+vii)
+(i)Loan commitments pending disbursal
+(ii)Lines of credit committed to other institution
+(iii)Total Letter of Credits
+(iv)Total Guarantees
+(v) Bills discounted/rediscounted
+(vi)Total Derivative Exposures (a+b+c+d+e+f+g+h)
+(a) Forward Forex Contracts
+(b) Futures Contracts
+(c) Options Contracts
+(d) Forward Rate Agreements
+(e) Swaps - Currency
+(f) Swaps - Interest Rate
+(g) Credit Default Swaps
+(h) Other Derivatives
+(vii)Others
+A. TOTAL OUTFLOWS (A)
+(Sum of 1 to 13)
+A1. Cumulative Outflows
+B. INFLOWS
+1. Cash (In 1 to 30/31 day time-bucket)
+2. Remittance in Transit
+3. Balances With Banks
+a) Current Account
+(The stipulated minimum balance be shown in 6 months to 1 year
+bucket. The balance in excess of the minim balance be shown in 1 to
+30 day time bucket)
+b) Deposit Accounts /Short-Term Deposits
+(As per residual maturity)
+4.Investments (i+ii+iii+iv+v)
+(i)Statutory Investments (only for NBFCs-D)
+(ii) Listed Investments
+(a) Current
+(b) Non-current
+(iii) Unlisted Investments
+(a) Current
+(b) Non-current
+(iv) Venture Capital Units
+(v) Others (Please Specify)
+5.Advances (Performing)
+(i) Bills of Exchange and Promissory Notes discounted &
+rediscounted
+(ii) Term Loans
+(The cash inflows on account of the interest and principal of the
+loan may be slotted in respective time buckets as per the timing
+of the cash flows as stipulated in the original / revised repayment
+(a) Through Regular Payment Schedule
+(b) Through Bullet Payment
+(iii) Interest to be serviced through regular schedule
+(iv) Interest to be serviced to be in Bullet Payment
+6.Gross Non-Performing Loans (GNPA)
+(i) Substandard
+(a) All over dues and instalments of principal falling due
+during the next three years
+(In the 3 to 5 year time-bucket)
+(b) Entire principal amount due beyond the next three years
+(In the over 5 years time-bucket)
+(ii) Doubtful and loss
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+76.93
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+15,447.40
+0.00
+0.00
+
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+15,524.33 NA
+0.00 NA
+0.00 NA
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00 NA
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00 NA
+
+0.00
+0.00
+16,595.26
+4,622.64
+0.00
+0.00
+1,641.89
+0.00
+0.00
+0.00
+10,330.73
+1,006.23
+0.00
+0.00
+0.00
+0.00
+0.00
+3,692.75
+
+0.00
+0.00
+1,063.70
+0.00
+0.00
+0.00
+1,063.70
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+26,931.02
+12,325.84
+0.00
+0.00
+13,837.69
+0.00
+0.00
+0.00
+767.49
+980.35
+0.00
+0.00
+0.00
+0.00
+0.00
+24,207.88
+
+0.00
+0.00
+15,178.51
+0.00
+0.00
+0.00
+15,178.51
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+14,349.49
+0.00
+0.00
+0.00
+14,349.49
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+203.68
+
+0.00
+0.00
+43,761.18
+0.00
+0.00
+0.00
+43,761.18
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+88.27
+7,702.40
+
+0.00
+0.00
+1,05,512.96
+0.00
+0.00
+0.00
+1,03,205.62
+0.00
+0.00
+0.00
+2,307.34
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+4,901.06
+
+0.00
+0.00
+2,24,083.20
+0.00
+0.00
+0.00
+2,22,307.11
+0.00
+0.00
+0.00
+1,776.09
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+14,800.11
+
+0.00
+0.00
+45,813.19
+0.00
+0.00
+0.00
+45,813.19
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+12,949.98
+
+0.00
+0.00
+48,461.53
+0.00
+0.00
+0.00
+20,930.59
+27,057.22
+0.00
+0.00
+473.72
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+33,085.88
+
+0.00 NA
+0.00 NA
+5,41,750.04 NA
+16,948.48 NA
+0.00 NA
+0.00 NA
+4,82,088.97 NA
+27,057.22 NA
+0.00 NA
+0.00 NA
+15,655.37 NA
+1,986.58 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+88.27 NA
+1,01,543.74 NA
+
+1,252.54
+1,252.54
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+833.07
+833.07
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+16,195.18
+1,521.50
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+14,673.68
+
+1,126.86
+1,126.86
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+417.25
+417.25
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+436.24
+436.24
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+479.32
+479.32
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+357.77
+357.77
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+80,707.92
+7.92
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+80,700.00
+
+0.96
+0.96
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+Y1260
+
+39,363.39
+39,363.39
+
+4,667.69
+44,031.08
+
+1,66,189.01
+2,10,220.09
+
+1,05,717.00
+3,15,937.09
+
+59,972.12
+3,75,909.21
+
+2,49,404.68
+6,25,313.89
+
+3,94,776.66
+10,20,090.55
+
+14,47,255.47
+24,67,346.02
+
+5,71,046.40
+30,38,392.42
+
+Y1270
+Y1280
+Y1290
+
+2,913.59
+0.00
+93,409.05
+
+0.00
+0.00
+1.26
+
+0.00
+0.00
+0.00
+
+0.00
+0.00
+1,200.00
+
+0.00
+0.00
+200.62
+
+0.00
+0.00
+17.11
+
+0.00
+0.00
+71.94
+
+0.00
+0.00
+3.49
+
+0.00
+0.00
+0.00
+
+73,394.29
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+1.73
+
+0.00
+
+20,014.76
+33,351.85
+0.00
+33,351.85
+33,351.85
+0.00
+0.00
+0.00
+0.00
+0.00
+
+1.26
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+1,91,160.89
+0.00
+1,91,160.89
+1,91,160.89
+0.00
+0.00
+0.00
+0.00
+0.00
+
+1,200.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+200.62
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+17.11
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+70.21
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+3.49
+4,745.19
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+10,626.19
+
+0.00
+6,987.97
+
+0.00
+38,907.48
+
+0.00
+62,872.79
+
+0.00
+83,754.95
+
+0.00
+4,58,969.30
+
+0.00
+11,11,287.36
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+9,278.03
+0.00
+9,278.03
+468.03
+880.13
+0.00
+0.00
+
+5,891.63
+795.75
+5,095.88
+170.63
+925.71
+0.00
+0.00
+
+25,259.25
+16,332.37
+8,926.88
+11,250.60
+2,397.63
+0.00
+0.00
+
+36,267.79
+19,484.53
+16,783.26
+18,863.43
+7,741.57
+0.00
+0.00
+
+46,008.39
+16,113.51
+29,894.88
+17,902.17
+19,844.39
+0.00
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+0.00
+
+0.00
+0.00
+
+0.00
+0.00
+
+0.00
+0.00
+
+Y750
+Y760
+Y770
+Y780
+Y790
+Y800
+Y810
+Y820
+Y830
+Y840
+Y850
+Y860
+Y870
+Y880
+Y890
+Y900
+Y910
+Y920
+Y930
+Y940
+Y950
+Y960
+Y970
+Y980
+Y990
+Y1000
+Y1010
+Y1020
+Y1030
+Y1040
+Y1050
+Y1060
+Y1070
+Y1080
+Y1090
+Y1100
+Y1110
+Y1120
+Y1130
+Y1140
+Y1150
+Y1160
+Y1170
+Y1180
+Y1190
+Y1200
+Y1210
+Y1220
+Y1230
+Y1240
+Y1250
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+1.05
+
+-
+
+-
+
+1.05
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+0.00
+2,196.41
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+2,196.41
+1,276.96
+0.00
+0.00
+0.00
+0.00
+0.00
+77,746.62
+
+0.00
+0.00
+753.25
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+753.25
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+48,309.47
+
+0.00
+0.00
+5,281.59
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+5,281.59
+872.27
+0.00
+0.00
+0.00
+0.00
+0.00
+1,44,539.18
+
+1,01,807.11 NA
+6,433.43 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+95,373.68 NA
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+9,34,594.48
+39,72,986.90
+
+39,72,986.90 NA
+39,72,986.90 NA
+
+87,927.03
+87,927.03
+
+59,729.39
+1,47,656.42
+
+1,77,479.84
+3,25,136.26
+
+0.00
+0.00
+0.79
+
+2,913.59 NA
+0.00 NA
+94,904.26 NA
+
+0.00
+0.00
+2,24,661.39
+
+0.00
+0.00
+0.00
+
+0.00
+0.00
+11,260.18
+
+0.00
+
+0.00
+
+73,396.02 NA
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.79
+84,975.00
+0.00
+0.00
+0.00
+0.00
+84,975.00
+0.00
+84,975.00
+0.00
+
+4,745.19
+12,64,676.44
+
+0.00
+3,87,344.09
+
+0.00
+5,53,961.77
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+3,10,560.83
+66,851.88
+2,43,708.95
+53,550.80
+94,857.67
+0.00
+0.00
+
+8,68,733.99
+1,23,660.73
+7,45,073.26
+99,963.72
+1,42,589.65
+0.00
+0.00
+
+9,18,696.22
+5,31,807.25
+3,86,888.97
+2,82,432.47
+63,547.75
+0.00
+0.00
+
+2,41,015.38
+2,41,015.38
+0.00
+1,46,328.71
+0.00
+62,057.58
+62,057.58
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+0.00
+
+0.00
+0.00
+
+0.00
+0.00
+
+0.00
+0.00
+
+Y1300
+
+Y1310
+Y1320
+Y1330
+Y1340
+Y1350
+Y1360
+Y1370
+Y1380
+Y1390
+Y1400
+Y1410
+Y1420
+Y1430
+
+57,681.21
+
+0.00
+
+11,260.18
+
+1,66,980.18
+1,75,878.43
+0.00
+24,110.23
+24,110.23
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+1,39,210.01
+0.00
+15,216.33
+15,216.33
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+1,35,700.01
+0.00
+53,794.46
+53,794.46
+0.00
+0.00
+0.00
+0.00
+0.00
+
+1,51,768.20
+62,574.48
+
+1,23,993.68
+27,953.53
+
+81,905.55
+1,48,881.73
+
+0.00 NA
+
+0.00
+
+0.00
+
+0.00
+
+3,30,232.87
+3,30,232.87
+0.00
+2,23,728.90
+0.00
+11,068.74
+9,016.53
+
+27,91,944.38 NA
+13,46,294.27 NA
+14,45,650.11 NA
+8,54,659.46 NA
+3,32,784.50 NA
+73,126.32 NA
+71,074.11 NA
+
+54,116.49
+54,116.49
+0.00
+8,457.99
+0.00
+0.00
+0.00
+
+19,495.54
+19,495.54
+0.00
+8,457.99
+0.00
+0.00
+0.00
+
+1,31,965.75
+1,31,965.75
+0.00
+16,915.98
+0.00
+0.00
+0.00
+
+62,057.58
+
+0.00
+
+62,057.58 NA
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+0.00
+
+9,016.53
+2,052.21
+
+9,016.53 NA
+2,052.21 NA
+
+0.00
+0.00
+
+0.00
+0.00
+
+0.00
+0.00
+
+21,508.24 NA
+3,14,232.93 NA
+0.00 NA
+2,24,512.74 NA
+2,24,512.74 NA
+0.00 NA
+84,975.00 NA
+0.00 NA
+84,975.00 NA
+0.00 NA
+INVESTMENT IN
+4,745.19 SR
+39,79,388.34 NA
+
+Y1440
+Y1450
+Y1460
+Y1470
+Y1480
+Y1490
+Y1500
+Y1510
+Y1520
+Y1530
+
+
+(a) All instalments of principal falling due during the next five
+years as also all over dues
+(In the over 5 years time-bucket)
+(b) Entire principal amount due beyond the next five years
+(In the over 5 years time-bucket)
+7. Inflows From Assets On Lease
+8. Fixed Assets (Excluding Assets On Lease)
+9. Other Assets :
+(a) Intangible assets & other non-cash flow items
+(In the 'Over 5 year time bucket)
+(b) Other items (e.g. accrued income,
+other receivables, staff loans, etc.)
+(In respective maturity buckets as per the timing of the cash
+flows)
+(c) Others
+10.Security Finance Transactions (a+b+c+d)
+a) Repo
+(As per residual maturity)
+b) Reverse Repo
+(As per residual maturity)
+c) CBLO
+(As per residual maturity)
+d) Others (Please Specify)
+11.Inflows On Account of Off Balance Sheet (OBS) Exposure (i+ii+iii+iv+v)
+(i)Loan committed by other institution pending disbursal
+(ii)Lines of credit committed by other institution
+(iii) Bills discounted/rediscounted
+(iv)Total Derivative Exposures (a+b+c+d+e+f+g+h)
+(a) Forward Forex Contracts
+(b) Futures Contracts
+(c) Options Contracts
+(d) Forward Rate Agreements
+(e) Swaps - Currency
+(f) Swaps - Interest Rate
+(g) Credit Default Swaps
+(h) Other Derivatives
+(v)Others
+B. TOTAL INFLOWS (B)
+(Sum of 1 to 11)
+C. Mismatch (B - A)
+D. Cumulative Mismatch
+E. Mismatch as % of Total Outflows
+F. Cumulative Mismatch as % of Cumulative Total Outflows
+
+Y1540
+Y1550
+Y1560
+Y1570
+Y1580
+Y1590
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+403.42
+
+403.42 NA
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+0.00
+0.00
+130.84
+
+0.00
+0.00
+0.00
+69.09
+
+0.00
+0.00
+0.00
+14,154.47
+
+0.00
+0.00
+0.00
+825.21
+
+0.00
+0.00
+0.00
+96.90
+
+0.00
+0.00
+0.00
+7.23
+
+0.00
+0.00
+0.00
+208.73
+
+0.00
+0.00
+0.00
+7,787.76
+
+0.00
+0.00
+0.00
+3,097.88
+
+1,648.79
+0.00
+39,441.13
+46,150.10
+
+1,648.79 NA
+0.00 NA
+39,441.13 NA
+72,528.21 NA
+
+0.00
+0.00
+0.00
+30.59
+
+0.00
+0.00
+0.00
+176.24
+
+0.00
+0.00
+0.00
+287.85
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+24,527.20
+
+24,527.20 NA
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+130.84
+0.00
+
+67.96
+1.13
+0.00
+
+3,893.36
+10,261.11
+0.00
+
+790.98
+34.23
+0.00
+
+2.84
+94.06
+0.00
+
+0.00
+7.23
+0.00
+
+13.54
+195.19
+0.00
+
+36.99
+7,750.77
+0.00
+
+2.44
+3,095.44
+0.00
+
+0.00
+21,622.90
+0.00
+
+4,808.11 NA
+43,192.90 NA
+0.00 NA
+
+0.00
+30.59
+0.00
+
+0.00
+176.24
+0.00
+
+0.00
+287.85
+6,500.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00 NA
+
+0.00
+
+0.00
+
+6,500.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00 NA
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+0.00
+8.92
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+8.92
+
+0.00
+0.00
+0.08
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.08
+
+0.00
+0.00
+92,100.49
+0.00
+92,100.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.49
+
+0.00
+0.00
+7.62
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+7.62
+
+0.00
+0.00
+6.01
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+6.01
+
+0.00
+0.00
+2.47
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+2.47
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+2.01
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+2.01
+
+0.00
+0.00
+0.08
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.08
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00 NA
+0.00 NA
+92,127.68 NA
+0.00 NA
+92,100.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+0.00 NA
+27.68 NA
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+1,40,440.44
+1,01,077.05
+1,01,077.05
+256.78%
+256.78%
+
+7,058.40
+2,390.71
+1,03,467.76
+51.22%
+234.99%
+
+3,36,323.33
+1,70,134.32
+2,73,602.08
+102.37%
+130.15%
+
+64,905.62
+-40,811.38
+2,32,790.70
+-38.60%
+73.68%
+
+84,058.48
+24,086.36
+2,56,877.06
+40.16%
+68.33%
+
+4,58,996.11
+2,09,591.43
+4,66,468.49
+84.04%
+74.60%
+
+11,11,568.03
+7,16,791.37
+11,83,259.86
+181.57%
+116.00%
+
+12,77,214.89
+-1,70,040.58
+10,13,219.28
+-11.75%
+41.07%
+
+4,52,499.63
+-1,18,546.77
+8,94,672.51
+-20.76%
+29.45%
+
+7,35,597.53
+-1,98,996.95
+6,95,675.56
+-21.29%
+17.51%
+
+46,68,662.46 NA
+6,95,675.56 NA
+6,95,675.56 NA
+17.51% NA
+17.51% NA
+
+4,63,144.89
+3,75,217.86
+3,75,217.86
+426.74%
+426.74%
+
+1,67,339.78
+1,07,610.39
+4,82,828.25
+180.16%
+326.99%
+
+3,02,629.77
+1,25,149.93
+6,07,978.18
+70.52%
+186.99%
+
+Y1600
+Y1610
+Y1620
+Y1630
+Y1640
+Y1650
+Y1660
+Y1670
+Y1680
+Y1690
+Y1700
+Y1710
+Y1720
+Y1730
+Y1740
+Y1750
+Y1760
+Y1770
+Y1780
+Y1790
+Y1800
+Y1810
+Y1820
+Y1830
+Y1840
+Y1850
+
+#LAYOUTECER#
+
+
+DNBS4BIRS - Statement of Interest Rate Sensitivity (IRS)
+
+DNBS4BIRS - Statement of Interest Rate Sensitivity (IRS)
+
+All Monetary Items present in this return shall be reported in ₹ Lakhs Only
+Table 3: Statement of Interest Rate Sensitivity (IRS)
+Particulars
+
+A. Liabilities (OUTFLOW)
+1.Capital (i+ii+iii+iv)
+(i) Equity
+(ii) Perpetual preference shares
+(iii) Non-perpetual preference shares
+(iv) Others (Please furnish, if any)
+2.Reserves & surplus (i+ii+iii+iv+v+vi+vii+viii+ix+x+xi+xii+xii+xiii)
+(i) Share Premium Account
+(ii) General Reserves
+(iii) Statutory/Special Reserve (Section 45-IC reserve to be shown separately
+below item no.(vii))
+(iv) Reserves under Sec 45-IC of RBI Act 1934
+(v) Capital Redemption Reserve
+(vi) Debenture Redemption Reserve
+(vii) Other Capital Reserves
+(viii) Other Revenue Reserves
+(ix) Investment Fluctuation Reserves/ Investment Reserves
+(x) Revaluation Reserves
+viii.1 Revl. Reserves - Property
+viii.2 Revl. Reserves - Financial Assets
+(xi) Share Application Money Pending Allotment
+(xii) Others (Please mention)
+(xiii) Balance of profit and loss account
+3.Gifts, grants, donations & benefactions
+4.Bonds & Notes (a+b+c)
+a) Fixed rate plain vanilla including zero coupons
+b) Instruments with embedded options
+c) Floating rate instruments
+5.Deposits
+(i) Term Deposits/ Fixed Deposits from public
+(a) Fixed rate
+(b)Floating rate
+6.Borrowings (i+ii+iii+iv+v+vi+vii+viii+ix+x+xi+xii)
+(i) Bank borrowings
+a) Bank Borrowings in the nature of Term money borrowings
+I. Fixed rate
+II. Floating rate
+b) Bank Borrowings in the nature of WCDL
+I. Fixed rate
+II. Floating rate
+c) Bank Borrowings in the nature of Cash Credits (CC)
+I. Fixed rate
+II. Floating rate
+d) Bank Borrowings in the nature of Letter of Credits(LCs)
+I. Fixed rate
+II. Floating rate
+e) Bank Borrowings in the nature of ECBs
+I. Fixed rate
+II. Floating rate
+(ii) Inter Corporate Debts (other than related parties)
+I. Fixed rate
+II. Floating rate
+(iii) Loan from Related Parties (including ICDs)
+I. Fixed rate
+II. Floating rate
+(iv) Corporate Debts
+I. Fixed rate
+II. Floating rate
+(v) Commercial Papers
+Of which; (a) Subscribed by Mutual Funds
+(b) Subscribed by Banks
+(c) Subscribed by NBFCs
+(d) Subscribed by Insurance Companies
+(e) Subscribed by Pension Funds
+(f) Subscribed by Retail Investors
+(g) Others (Please specify)
+(vi) Non - Convertible Debentures (NCDs) (A+B)
+A. Fixed rate
+Of which; (a) Subscribed by Mutual Funds
+(b) Subscribed by Banks
+(c) Subscribed by NBFCs
+(d) Subscribed by Insurance Companies
+(e) Subscribed by Pension Funds
+(f) Subscribed by Retail Investors
+(g) Others (Please specify)
+B. Floating rate
+Of which; (a) Subscribed by Mutual Funds
+(b) Subscribed by Banks
+(c) Subscribed by NBFCs
+(d) Subscribed by Insurance Companies
+(e) Subscribed by Pension Funds
+(f) Subscribed by Retail Investors
+(g) Others (Please specify)
+(vii) Convertible Debentures (A+B)
+A. Fixed rate
+Of which; (a) Subscribed by Mutual Funds
+(b) Subscribed by Banks
+(c) Subscribed by NBFCs
+
+Y010
+Y020
+Y030
+Y040
+Y050
+Y060
+Y070
+Y080
+Y090
+Y100
+Y110
+Y120
+Y130
+Y140
+Y150
+Y160
+Y170
+Y180
+Y190
+Y200
+Y210
+Y220
+Y230
+Y240
+Y250
+Y260
+Y270
+Y280
+Y290
+Y300
+Y310
+Y320
+Y330
+Y340
+Y350
+Y360
+Y370
+Y380
+Y390
+Y400
+Y410
+Y420
+Y430
+Y440
+Y450
+Y460
+Y470
+Y480
+Y490
+Y500
+Y510
+Y520
+Y530
+Y540
+Y550
+Y560
+Y570
+Y580
+Y590
+Y600
+Y610
+Y620
+Y630
+Y640
+Y650
+Y660
+Y670
+Y680
+Y690
+Y700
+Y710
+Y720
+Y730
+Y740
+Y750
+Y760
+Y770
+Y780
+Y790
+Y800
+Y810
+Y820
+Y830
+Y840
+Y850
+Y860
+
+0 day to 7 days
+
+8 days to 14 days
+
+X010
+
+X020
+
+15 days to 30/31 days
+(One month)
+X030
+
+Over one month and
+upto 2 months
+X040
+
+Over two months and
+upto 3 months
+X050
+
+Over 3 months and upto Over 6 months and upto Over 1 year and upto 3
+6 months
+1 year
+years
+X060
+X070
+X080
+
+Over 3 years and upto 5
+years
+X090
+
+Over 5 years
+
+Non-sensitive
+
+Total
+
+X100
+
+X110
+
+X120
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+9,621.54
+9,621.54
+0.00
+0.00
+0.00
+7,43,025.87
+3,79,663.82
+7,025.92
+
+9,621.54
+9,621.54
+0.00
+0.00
+0.00
+7,43,025.87
+3,79,663.82
+7,025.92
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+486.59
+486.59
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+16,330.02
+10,346.89
+9,931.12
+0.00
+9,931.12
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+415.77
+0.00
+415.77
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+500.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+500.00
+3,574.03
+3,574.03
+0.00
+334.69
+0.00
+270.49
+0.00
+2,574.96
+393.89
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+2,770.92
+1,245.74
+1,245.74
+0.00
+1,245.74
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+1,000.00
+0.00
+1,000.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+97,874.58
+87,930.95
+68,730.95
+0.00
+68,730.95
+19,200.00
+0.00
+19,200.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+89,411.63
+53,974.98
+16,474.98
+0.00
+16,474.98
+37,500.00
+0.00
+37,500.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+31,299.08
+9,865.54
+16,120.00
+0.00
+0.00
+0.00
+0.00
+5,313.54
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+45,001.70
+31,943.37
+25,443.37
+0.00
+25,443.37
+6,500.00
+0.00
+6,500.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+7,600.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+7,600.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+1,97,416.59
+1,50,842.92
+1,48,342.92
+0.00
+1,48,342.92
+2,500.00
+0.00
+2,500.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+14,177.18
+0.00
+14,177.18
+0.00
+0.00
+0.00
+0.00
+0.00
+9,928.89
+9,928.89
+0.00
+0.00
+0.00
+0.00
+0.00
+9,928.89
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+2,83,883.32
+2,38,493.25
+2,38,493.25
+0.00
+2,38,493.25
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+2,000.00
+2,000.00
+0.00
+0.00
+0.00
+2,000.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+1,89,156.08
+1,89,156.08
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+10,18,858.31
+7,76,786.20
+7,61,658.04
+0.00
+7,61,658.04
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+15,128.16
+0.00
+15,128.16
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+1,21,503.91
+1,21,503.91
+0.00
+20,000.00
+0.00
+15,000.00
+0.00
+46,507.91
+39,996.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+87,122.64
+87,122.64
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+3,44,452.67
+2,85,724.49
+2,78,332.36
+0.00
+2,78,332.36
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+7,392.13
+0.00
+7,392.13
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+17,085.49
+17,085.49
+0.00
+0.00
+0.00
+0.00
+0.00
+17,085.49
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+1,00,398.70
+60,323.51
+60,323.51
+0.00
+60,323.51
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+20,075.74
+20,075.74
+0.00
+0.00
+0.00
+0.00
+0.00
+13,936.62
+6,139.12
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+74,809.32
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+4,225.81
+2,77,301.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+74,809.32
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+4,225.81
+2,77,301.00
+0.00
+2,76,765.31
+2,76,765.31
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+21,96,398.44
+16,97,612.30
+16,08,976.24
+0.00
+16,08,976.24
+65,700.00
+0.00
+65,700.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+22,936.06
+0.00
+22,936.06
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+54,576.26
+9,865.54
+31,297.18
+0.00
+0.00
+0.00
+0.00
+13,413.54
+1,74,168.06
+1,74,168.06
+0.00
+20,334.69
+0.00
+17,270.49
+0.00
+90,033.87
+46,529.01
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+
+(d) Subscribed by Insurance Companies
+(e) Subscribed by Pension Funds
+(f) Subscribed by Retail Investors
+(g) Others (Please specify)
+B. Floating rate
+Of which; (a) Subscribed by Mutual Funds
+(b) Subscribed by Banks
+(c) Subscribed by NBFCs
+(d) Subscribed by Insurance Companies
+(e) Subscribed by Pension Funds
+(f) Subscribed by Retail Investors
+(g) Others (Please specify)
+(viii) Subordinate Debt
+(ix) Perpetual Debt Instrument
+(x) Borrowings From Central Government / State Government
+(xi) Borrowings From Public Sector Undertakings (PSUs)
+(xii) Other Borrowings
+7.Current Liabilities & Provisions (i+ii+iii+iv+v+vi+vii+viii)
+(i) Sundry creditors
+(ii) Expenses payable
+(iii) Advance income received from borrowers pending adjustment
+(iv) Interest payable on deposits and borrowings
+(v) Provisions for Standard Assets
+(vi) Provisions for NPAs
+(vii) Provisions for Investment Portfolio (NPI)
+(viii) Other Provisions (Please Specify)
+8.Repos / Bills Rediscounted
+9.Statutory Dues
+10.Unclaimed Deposits (i+ii)
+(i) Pending for less than 7 years
+(ii) Pending for greater than 7 years
+11.Any other Unclaimed Amount
+12.Debt Service Realisation Account
+13.Others
+14. Total Outflows account of OBS items (OO)(Details to be given in Table 4 below)
+A. TOTAL OUTFLOWS (1 to 14)
+A1. Cumulative Outflows
+B. INFLOWS
+1. Cash
+2. Remittance in transit
+3.Balances with Banks (i+ii+iii)
+(i) Current account
+(ii) In deposit accounts, and other placements
+(iii) Money at Call & Short Notice
+4.Investments (net of provisions) (i+ii+iii+iv+v+vi+vii)
+(Under various categories as detailed below)
+(i) Fixed Income Securities
+a)Government Securities
+b) Zero Coupon Bonds
+c) Bonds
+d) Debentures
+e) Cumulative Redeemable Preference Shares
+f) Non-Cumulative Redeemable Preference Shares
+g) Others (Please Specify)
+(ii) Floating rate securities
+a)Government Securities
+b) Zero Coupon Bonds
+c) Bonds
+d) Debentures
+e) Cumulative Redeemable Preference Shares
+f) Non-Cumulative Redeemable Preference Shares
+g) Others (Please Specify)
+(iii) Equity Shares
+(iv) Convertible Preference Shares
+(v) In shares of Subsidiaries / Joint Ventures
+(vi) In shares of Venture Capital Funds
+(vii) Others
+5.Advances (Performing)
+(i) Bills of exchange and promissory notes discounted & rediscounted
+(ii) Term loans
+(a) Fixed Rate
+(b) Floating Rate
+(iii) Corporate loans/short term loans
+(a) Fixed Rate
+(b) Floating Rate
+6.Non-Performing Loans (i+ii+iii)
+(i) Sub-standard Category
+(ii) Doubtful Category
+(iii) Loss Category
+7.Assets on Lease
+8.Fixed assets (excluding assets on lease)
+9.Other Assets (i+ii)
+(i) Intangible assets & other non-cash flow items
+(ii) Other items (e.g. accrued income, other receivables, staff loans, etc.)
+10.Statutory Dues
+11.Unclaimed Deposits (i+ii)
+(i) Pending for less than 7 years
+(ii) Pending for greater than 7 years
+12.Any other Unclaimed Amount
+13.Debt Service Realisation Account
+14.Total Inflow account of OBS items (OI)(Details to be given in Table 4 below)
+B. TOTAL INFLOWS (B) (Sum of 1 to 14)
+C. Mismatch (B - A)
+D. Cumulative mismatch
+E. Mismatch as % of Total Outflows
+F. Cumulative Mismatch as % of Cumulative Total Outflows
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+76.93
+0.00
+0.00
+0.00
+1,832.17
+1,641.89
+0.00
+0.00
+0.00
+1,641.89
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+525.18
+1,063.70
+0.00
+0.00
+0.00
+1,063.70
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+9,943.63
+13,837.69
+0.00
+0.00
+0.00
+13,837.69
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+4,137.57
+15,178.51
+0.00
+0.00
+0.00
+15,178.51
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+5,458.33
+14,349.49
+0.00
+0.00
+0.00
+14,349.49
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+22,467.60
+43,761.18
+0.00
+0.00
+0.00
+43,761.18
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+88.27
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+43,390.07
+1,03,205.62
+0.00
+0.00
+0.00
+1,03,205.62
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+1,20,568.20
+2,22,307.11
+0.00
+0.00
+0.00
+2,22,307.11
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+41,642.69
+45,813.19
+0.00
+0.00
+0.00
+45,813.19
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+15,447.40
+0.00
+0.00
+0.00
+4,552.05
+20,930.59
+0.00
+0.00
+0.00
+20,930.59
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+59,661.07
+16,948.48
+0.00
+0.00
+0.00
+27,057.22
+0.00
+0.00
+15,655.37
+0.00
+1,986.58
+0.00
+0.00
+0.00
+0.00
+0.00
+1,01,543.74
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+15,524.33
+0.00
+0.00
+0.00
+2,54,517.49
+5,41,750.04
+16,948.48
+0.00
+0.00
+4,82,088.97
+27,057.22
+0.00
+0.00
+15,655.37
+0.00
+1,986.58
+0.00
+0.00
+0.00
+0.00
+88.27
+1,01,543.74
+
+Y1220
+Y1230
+
+1,252.54
+19,711.04
+19,711.04
+
+833.07
+4,667.69
+24,378.73
+
+16,195.18
+1,27,907.45
+1,52,286.18
+
+1,126.86
+1,05,717.00
+2,58,003.18
+
+417.25
+59,768.44
+3,17,771.62
+
+436.24
+2,41,702.28
+5,59,473.90
+
+479.32
+3,87,568.26
+9,47,042.16
+
+357.77
+14,30,679.27
+23,77,721.43
+
+80,707.92
+5,58,096.42
+29,35,817.85
+
+0.96
+1,21,330.25
+30,57,148.10
+
+0.00
+9,15,838.80
+39,72,986.90
+
+1,01,807.11
+39,72,986.90
+39,72,986.90
+
+Y1240
+Y1250
+Y1260
+Y1270
+Y1280
+Y1290
+
+0.00
+0.00
+20,014.76
+0.00
+20,014.76
+0.00
+
+0.00
+0.00
+1.26
+0.00
+1.26
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+1,200.00
+0.00
+1,200.00
+0.00
+
+0.00
+0.00
+200.62
+0.00
+200.62
+0.00
+
+0.00
+0.00
+17.11
+0.00
+17.11
+0.00
+
+0.00
+0.00
+70.21
+0.00
+70.21
+0.00
+
+0.00
+0.00
+3.49
+0.00
+3.49
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.79
+0.00
+0.79
+0.00
+
+2,913.59
+0.00
+73,396.02
+73,396.02
+0.00
+0.00
+
+2,913.59
+0.00
+94,904.26
+73,396.02
+21,508.24
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+9,278.03
+0.00
+9,278.03
+0.00
+9,278.03
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+5,891.63
+0.00
+5,891.63
+795.75
+5,095.88
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+1,91,160.89
+1,91,160.89
+36,763.53
+0.00
+1,54,397.36
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+25,259.25
+0.00
+25,259.25
+16,332.37
+8,926.88
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+36,267.79
+0.00
+36,267.79
+19,484.53
+16,783.26
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+46,008.39
+0.00
+46,008.39
+16,113.51
+29,894.88
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+3,10,560.83
+0.00
+3,10,560.83
+66,851.88
+2,43,708.95
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+8,68,733.99
+0.00
+8,68,733.99
+1,23,660.73
+7,45,073.26
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+4,745.19
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+4,745.19
+9,18,696.22
+0.00
+9,18,696.22
+5,31,807.25
+3,86,888.97
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+3,30,232.87
+0.00
+3,30,232.87
+3,30,232.87
+0.00
+0.00
+0.00
+0.00
+2,052.21
+0.00
+2,052.21
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+1,18,326.84
+32,674.96
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+32,674.96
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+85,651.88
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+2,41,015.38
+0.00
+2,41,015.38
+2,41,015.38
+0.00
+0.00
+0.00
+0.00
+71,074.11
+71,074.11
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+39,441.13
+72,528.22
+24,527.20
+48,001.02
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+3,14,232.92
+2,23,835.85
+36,763.53
+0.00
+1,54,397.36
+0.00
+0.00
+0.00
+32,674.96
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+85,651.88
+0.00
+0.00
+0.00
+4,745.19
+27,91,944.38
+0.00
+27,91,944.38
+13,46,294.27
+14,45,650.11
+0.00
+0.00
+0.00
+73,126.32
+71,074.11
+2,052.21
+0.00
+0.00
+39,441.13
+72,528.22
+24,527.20
+48,001.02
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+1,357.08
+30,649.87
+10,938.83
+10,938.83
+55.50%
+55.50%
+
+1,096.42
+6,989.31
+2,321.62
+13,260.45
+49.74%
+54.39%
+
+1,05,748.72
+3,22,168.86
+1,94,261.41
+2,07,521.86
+151.88%
+136.27%
+
+26,612.62
+64,080.41
+-41,636.59
+1,65,885.27
+-39.38%
+64.30%
+
+37,752.57
+83,961.58
+24,193.14
+1,90,078.41
+40.48%
+59.82%
+
+1,48,410.94
+4,58,988.88
+2,17,286.60
+4,07,365.01
+89.90%
+72.81%
+
+2,42,553.37
+11,11,357.57
+7,23,789.31
+11,31,154.32
+186.75%
+119.44%
+
+3,45,982.23
+12,69,427.13
+-1,61,252.14
+9,69,902.18
+-11.27%
+40.79%
+
+1,46,328.79
+4,58,418.28
+-99,678.14
+8,70,224.04
+-17.86%
+29.64%
+
+2,23,728.90
+5,56,014.77
+4,34,684.52
+13,04,908.56
+358.27%
+42.68%
+
+0.00
+3,06,605.80
+-6,09,233.00
+6,95,675.56
+-66.52%
+17.51%
+
+12,79,571.64
+46,68,662.46
+6,95,675.56
+6,95,675.56
+17.51%
+17.51%
+
+Y870
+Y880
+Y890
+Y900
+Y910
+Y920
+Y930
+Y940
+Y950
+Y960
+Y970
+Y980
+Y990
+Y1000
+Y1010
+Y1020
+Y1030
+Y1040
+Y1050
+Y1060
+Y1070
+Y1080
+Y1090
+Y1100
+Y1110
+Y1120
+Y1130
+Y1140
+Y1150
+Y1160
+Y1170
+Y1180
+Y1190
+Y1200
+Y1210
+
+Y1300
+Y1310
+Y1320
+Y1330
+Y1340
+Y1350
+Y1360
+Y1370
+Y1380
+Y1390
+Y1400
+Y1410
+Y1420
+Y1430
+Y1440
+Y1450
+Y1460
+Y1470
+Y1480
+Y1490
+Y1500
+Y1510
+Y1520
+Y1530
+Y1540
+Y1550
+Y1560
+Y1570
+Y1580
+Y1590
+Y1600
+Y1610
+Y1620
+Y1630
+Y1640
+Y1650
+Y1660
+Y1670
+Y1680
+Y1690
+Y1700
+Y1710
+Y1720
+Y1730
+Y1740
+Y1750
+Y1760
+Y1770
+Y1780
+Y1790
+Y1800
+
+#LAYOUTECER#
+
+
+Table 4: Statement on Interest Rate Sensitivity (IRS) : Off-Balance Sheet Items (OBS)
+Particulars
+
+A. Expected Outflows on account of OBS items
+1.Lines of credit committed to other institutions
+2.Letter of Credits (LCs)
+3.Guarantees (Financial & Others)
+4.Sale and repurchase agreement and asset sales with recourse, where the credit
+risk remains with the applicable NBFC.
+5.Lending of NBFC securities or posting of securities as collateral by the NBFC-IFC,
+including instances where these arise out of repo style transactions
+6.Commitment to provide liquidity facility for securitization of standard asset
+transactions
+7.Second loss credit enhancement for securitization of standard asset transactions
+provided as third party
+8.Outflows from Derivative Exposures (i+ ii + iii + iv + v + vi)
+(i) Futures Contracts ((a)+(b)+(c))
+(a) Currency Futures
+(b) Interest Rate Futures
+(c) Other Futures (Commodities, Securities etc.)
+(ii) Options Contracts ((a)+(b)+(c))
+(a) Currency Options Purchased / Sold
+(b) Interest Rate Options
+(c) Other Options (Commodities, Securities etc.)
+(iii) Swaps - Currency ((a)+(b))
+(a) Cross Currency Interest Rate Swaps (Not Involving Rupee)
+(b) FCY - INR Interest Rate Swaps
+(iv) Swaps - Interest Rate ((a)+(b))
+(a) Single Currency Interest Rate Swaps
+(b) Basis Swaps
+(v) Credit Default Swaps(CDS) Purchased
+(vi) Swaps - Others (Commodities, securities etc.)
+9.Other contingent outflows
+Total Outflow on account of OBS items (OO) : Sum of (1+2+3+4+5+6+7+8+9)
+B. Expected Inflows on account of OBS Items
+1.Credit commitments from other institutions pending disbursal
+2.Inflows on account of Reverse Repos (Buy /Sell)
+3.Inflows on account of Bills rediscounted
+4.Inflows from Derivative Exposures (i+ ii + iii + iv + v + vi)
+(i) Futures Contracts ((a)+(b)+(c))
+(a) Currency Futures
+(b) Interest Rate Futures
+(c) Other Futures (Commodities, Securities etc.)
+(ii) Options Contracts ((a)+(b)+(c))
+(a) Currency Options Purchased / Sold
+(b) Interest Rate Options
+(c) Other Options (Commodities, Securities etc.)
+(iii) Swaps - Currency ((a)+(b))
+(a) Cross Currency Interest Rate Swaps (Not Involving Rupee)
+(b) FCY - INR Interest Rate Swaps
+(iv) Swaps - Interest Rate ((a)+(b))
+(a) Single Currency Interest Rate Swaps
+(b) Basis Swaps
+(v) Swaps - Others (Commodities, securities etc.)
+(vi) Credit Default Swaps (CDS) Purchased
+5.Other contingent inflows
+Total Inflow on account of OBS items (OI) : Sum of (1+2+3+4+5)
+C. MISMATCH(OI-OO)
+
+0 day to 7 days
+
+8 days to 14 days
+
+X130
+
+X140
+
+15 days to 30/31 days
+(One month)
+X150
+
+Over one month and
+upto 2 months
+X160
+
+Over two months and
+upto 3 months
+X170
+
+Over 3 months and upto Over 6 months and upto Over 1 year and upto 3
+6 months
+1 year
+years
+X180
+X190
+X200
+
+Over 3 years and upto 5
+years
+X210
+
+Over 5 years
+
+Non-sensitive
+
+Total
+
+X220
+
+X230
+
+X240
+
+1,252.54
+0.00
+0.00
+
+833.07
+0.00
+0.00
+
+16,195.18
+0.00
+0.00
+
+1,126.86
+0.00
+0.00
+
+417.25
+0.00
+0.00
+
+436.24
+0.00
+0.00
+
+479.32
+0.00
+0.00
+
+357.77
+0.00
+0.00
+
+7.92
+0.00
+0.00
+
+0.96
+0.00
+0.00
+
+0.00
+0.00
+0.00
+
+21,107.11
+0.00
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+0.00
+
+Y1880
+Y1890
+Y1900
+Y1910
+Y1920
+Y1930
+Y1940
+Y1950
+Y1960
+Y1970
+Y1980
+Y1990
+Y2000
+Y2010
+Y2020
+Y2030
+Y2040
+Y2050
+Y2060
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+1,252.54
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+833.07
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+16,195.18
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+1,126.86
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+417.25
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+436.24
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+479.32
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+357.77
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+80,700.00
+80,707.92
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.96
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+80,700.00
+1,01,807.11
+
+Y2070
+Y2080
+Y2090
+Y2100
+Y2110
+Y2120
+Y2130
+Y2140
+Y2150
+Y2160
+Y2170
+Y2180
+Y2190
+Y2200
+Y2210
+Y2220
+Y2230
+Y2240
+Y2250
+Y2260
+Y2270
+Y2280
+Y2290
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+1,357.08
+1,357.08
+104.54
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+1,096.42
+1,096.42
+263.35
+
+92,100.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+13,648.72
+1,05,748.72
+89,553.54
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+26,612.62
+26,612.62
+25,485.76
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+37,752.57
+37,752.57
+37,335.32
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+1,48,410.94
+1,48,410.94
+1,47,974.70
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+2,42,553.37
+2,42,553.37
+2,42,074.05
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+3,45,982.23
+3,45,982.23
+3,45,624.46
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+1,46,328.79
+1,46,328.79
+65,620.87
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+2,23,728.90
+2,23,728.90
+2,23,727.94
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+92,100.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+11,87,471.64
+12,79,571.64
+11,77,764.53
+
+Y1810
+Y1820
+Y1830
+Y1840
+Y1850
+Y1860
+Y1870
+
+#LAYOUTECER#
+
+
+AuthorisedSignatory - Authorised Signatory
+AuthorisedSignatory - Authorised Signatory
+
+Table 1: Authorised Signatory
+Value
+X010
+
+Particulars
+Name of the Person Filing the Return
+Designation
+Office No. (with STD Code)
+Mobile No.
+Email Id
+
+Y010
+Y020
+Y030
+Y040
+Y050
+
+Abhishek Mohan Yadav
+Chief Compliance Officer
+02243548204
+9136525293
+Abhishek.Yadav4@caprig
+lobal.in
+15-12-2026
+MUMBAI
+
+Date
+Y060
+Place
+Y070
+1. All values must be reported in Rs lakh.
+2. Enter all dates in dd-mm-yyyy format.
+3. Please ensure that the financial information furnished in the various sheets
+of this return are correct and reflecting the true picture of the business
+operations of the NBFC, if found otherwise, the concerned NBFC would be
+liable for penal action under the provisions of RBI Act.
+
+#LAYOUTECER#
+
+

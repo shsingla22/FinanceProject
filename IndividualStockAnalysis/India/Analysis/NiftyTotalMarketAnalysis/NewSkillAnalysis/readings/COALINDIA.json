@@ -1,0 +1,1727 @@
+{
+ "symbol": "COALINDIA",
+ "stamp": "20caa2b242562e7289e9d76a835a33eb",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:29:06",
+ "usage": {
+  "input": 146097,
+  "output": 14693,
+  "seconds": 129
+ },
+ "cost_usd": 1.756496,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 171848.0,
+   "sales_prev_ttm_cr": 154156.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 44179.0,
+   "sales_growth_latest_quarter": 0.20862856673870822,
+   "opm_pct": 19.0,
+   "industry": "Coal",
+   "broad_industry": "Consumable Fuels",
+   "market_value_rank": 33
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)",
+   "the letters of 16 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2025-03-31",
+    "title": "Annual report for the year to 2025-03-31 (its opening part)",
+    "doc_id": "AR2025",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — General updates - Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015.",
+    "doc_id": "106456942",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — General Updates- Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015.",
+    "doc_id": "106457123",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "General Updates — General Updates - Provisional Production and Off-take Performance of CIL and Subsidiary Companies for the month of November 25 and for the period Apr 25-Nov 25",
+    "doc_id": "106458189",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — General Updates-Disclosure under Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ).",
+    "doc_id": "106464248",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106468697",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Press Release — a press release dated December 16, 2025, titled \"Mr. B Sairam new Coal India Chief\".",
+    "doc_id": "106469114",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "General Updates — General Updates-Additional charge arrangement for the post of Chairman cum Managing Director, Northern Coalfields Limited (NCL) to CMD, CIL.",
+    "doc_id": "106469448",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)-Intimation under Regulation 30(11) of SEBI (Listing Obligations &Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106475164",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — General Updates-In-principle approval of Listing of Mahanadi Coalfields Limited (MCL) a Wholly owned subsidiary of Coal India Limited.",
+    "doc_id": "106475313",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — General Updates-In-principle approval of Listing of South Eastern Coalfields Limited (SECL), a Wholly owned subsidiary of Coal India Limited.",
+    "doc_id": "106475316",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Appointment — Appointment of Mr B.Sairam as Chief Executive Officer of the company w.e.f. December 26, 2025.",
+    "doc_id": "106478216",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Updates — ''.",
+    "doc_id": "106478753",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Appointment — Appointment of Mr R K Singh as Other of the company w.e.f. December 29, 2025.",
+    "doc_id": "106480636",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Updates — 'Provisional Production And Off-Take Performance Of CIL And Subsidiary Companies For The Month Of Dec'25 And For The Period Apr'25-Dec'25'.",
+    "doc_id": "106485092",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Press Release — a press release dated January 02, 2026, titled \"CIL permits direct participation of foreign coal buyers in e-auction\".",
+    "doc_id": "106485909",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106486396",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106486745",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106495091",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — Filing of Prospectus of Bharat Coking Coal Limited (BCCL) , A Wholly Owned Subsidiary of Coal India Limited, With the Registrar of Companies, Jharkhand at Ranchi on January 14, 2026.",
+    "doc_id": "106497052",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — Listing of Bharat Coking Coal Limited, a subsidiary of Coal India Limited",
+    "doc_id": "106500543",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "General Updates — Grant Of Mineral Concession By Ministry Of Mines, Government Of India",
+    "doc_id": "106501860",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \"CIL s major focus is on automated coal sampling\".",
+    "doc_id": "106504535",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "General Updates — Shri Alok Lalit Kumar on attaining the age of superannuation, relinquished the charge as Executive Director (Co-ordination) of Coal India Limited with effect from 01.02.2026",
+    "doc_id": "106514984",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "General Updates — Provisional Production and Off-take Performance of CIL and Subsidiary Companies for the month of Jan 26 and for the period Apr 25-Jan 26",
+    "doc_id": "106515019",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015 Upgradation of Pay Scale of Executives (up to mid-level)",
+    "doc_id": "106516644",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — Incorporation of an Intermediate Holding Company (IHC) at Chile.",
+    "doc_id": "106519890",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — Approval to invest in Bharat Coal Gasification and Chemicals Limited (BCGCL), a subsidiary of Coal India Limited, by way of subscription to Equity shares",
+    "doc_id": "106519894",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — Incorporation of Joint Venture Company between Coal India Limited (CIL) and U.P. Rajya Vidyut Utpadan Nigam Limited (UPRVUNL) for development of renewable energy projects in Uttar Pradesh",
+    "doc_id": "106519923",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — In-principle approval for equity infusion in JV of Coal India Limited with DVC",
+    "doc_id": "106519928",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Un-Audited Financial Results of Coal India Limited (Standalone & Consolidated) for the 3rd Quarter and Nine Months ended 31st December 2025 and declaration of 3rd Interim Dividend for FY 2025-26",
+    "doc_id": "106532468",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — Presentation made by Company on the Un-Audited Financial Results of Coal India Limited (Standalone & Consolidated) for the 3rd Quarter and Nine Months ended 31st December 2025",
+    "doc_id": "106532501",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — Shareholder s Communication on Tax on 3rd Interim Dividend for FY 2025-26",
+    "doc_id": "106532546",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Press Release — Press Release on CIL s Capex on Solar at Rs.961 Crores till Jan FY 26 logs 2.33X growth",
+    "doc_id": "106536625",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Press Release — a press release dated February 27, 2026, titled \"CIL geared up to meet spurt in summer coal demand\".",
+    "doc_id": "106546497",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "General Updates — Provisional Production and Off-take Performance of CIL and Subsidiary Companies for the month of Feb 26 and for the period Apr 25-Feb 26",
+    "doc_id": "106547626",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Cessation — Cessation of Mr Ghanshyam Singh Rathore as Independent Director of the company w.e.f. March 01, 2026.",
+    "doc_id": "106547627",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Updates — ''Imposition of fine by BSE for the quarter ended December 2025",
+    "doc_id": "106548243",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "General Updates — General Updates of SWMA E-auction Data of CIL and Subsidiary Companies for the month of Feb 26 and for the period Apr 25-Feb 26 (Cumulative).",
+    "doc_id": "106548787",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Updates — 'Filing of Red Herring Prospectus(RHP) of Central Mine Planning and Design Institute Limited (CMPDIL), a wholly owned Subsidiary of CIL, with SEBI'.",
+    "doc_id": "106556838",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Updates — 'Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Closure of step-down subsidiary'.",
+    "doc_id": "106564434",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Updates — 'Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Giving of guarantee to CIL Rajasthan Akshay Urja Limited (CRAUL), a subsidiary of CIL'.",
+    "doc_id": "106564437",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Updates — 'Incorporation of an Intermediate Holding Company (IHC) at Singapore '.",
+    "doc_id": "106564442",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Updates — 'In-principle approval for divestment up to 25% equity shares of Coal India Limited (CIL) in Mahanadi Coalfields Limited (MCL), a wholly owned subsidiary of Coal India Limited'.",
+    "doc_id": "106564447",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Updates — 'In-principle approval for disinvestment of South Eastern Coalfields Limited (SECL) through Offer for Sale (OFS) of up to 25% equity by CIL and fresh issue of up to 10% equity shares by SECL'.",
+    "doc_id": "106564449",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Updates — ''.Initial Public Offering ( IPO ) Of Equity Shares of Face Value Rs. 2 Each ( Equity Shares ) Of Central Mine Planning & Design Institute Limited, A Subsidiary of Coal India Limited ( Company )-Filing of Prospectus",
+    "doc_id": "106567769",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Press Release — a press release dated March 27, 2026, titled \"CIL s Rs.3300 Cr push for 8 new Coking Coal Washeries\".",
+    "doc_id": "106571050",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — General Updates-Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015-Incorporation of Joint Venture Company i.e, DVC CIL Power Private Limited between Coal India Limited (CIL) and Damodar Valley Corporation (DVC).",
+    "doc_id": "106571987",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106572752",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts- Receipt of Letter of Award (LOA) from Telangana Power Generation Corporation Limited",
+    "doc_id": "106573294",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — General Updates-Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) Initial public offering ( IPO ) of equity shares of face value &#8377; 2 each ( Equity Shares ) of Central Mine Planning & Design Institute Limited, a subsidiary of Coal India Limited ( Company )",
+    "doc_id": "106574503",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — General Updates- Provisional Production and Off-take Performance of CIL and Subsidiary Companies for the month of Mar 26 and for the period Apr 25-Mar 26.",
+    "doc_id": "106577046",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — General Updates - Single Window Mode Agnostic (SWMA) E-auction Data of CIL and Subsidiary Companies for the month of Mar 26 and for the FY-2025-26.",
+    "doc_id": "106577334",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Press Release — a press release dated April 10, 2026, titled \"CIL Press release on CIL insulates Indian coal users from increasing input costs.\".",
+    "doc_id": "106586307",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Press Release — a press release dated April 16, 2026, titled \"Notice of Board meeting for 4th Quarter and Financial year ended 31st March 2026 and consideration of Final Dividend FY 25-26, if any. \".",
+    "doc_id": "106591403",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Updates — 'Public Notice No.- STK-6/010648/2026-Striking off or removal of the name of CIL Solar PV Ltd (A wholly owned subsidiary of Coal India Ltd.) under section 248(2) of the CompaniesAct, 2013'.",
+    "doc_id": "106594666",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — Coal India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106601694",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "General Updates — Investor Presentation made by Company on the Audited Financial Results of Coal India Limited (Standalone & Consolidated) for the 4th Quarter and Financial year ended 31st Mar 26.",
+    "doc_id": "106601705",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Cessation — Cessation of Mr Satyabrata Panda as Independent Director of the company w.e.f. April 30, 2026.",
+    "doc_id": "106605116",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106606546",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "General Updates — Shri P. Madhusudan Rao (EIS No. 90115460) on attaining the age of superannuation, relinquished the charge of Executive Director (Excvn.) of Coal India Limited w.e.f 01.05.2026",
+    "doc_id": "106606743",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Monthly Business Updates — Provisional Production and Off-take Performance of CIL and Subsidiary Companies for the month of Apr 26",
+    "doc_id": "106606751",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "General Updates — Single Window Mode Agnostic (SWMA) E-auction Data of CIL and SubsidiaryCompanies for the month of Apr 26",
+    "doc_id": "106606823",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — General Updates on Commissioning of 100 MW, Solar Power Plant in Gujarat",
+    "doc_id": "106609429",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Updates — 'Striking Off and Dissolution of CIL Solar PV Limited (A wholly owned subsidiary of Coal India Ltd.) under section 248(2) of the Companies Act, 2013.'.",
+    "doc_id": "106618104",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — 'Alternative Mechanism(AM) approval for Listing of Mahanadi Coalfields Limited (MCL) through fresh issue of equity shares and disinvestment of Coal India Limited (CIL) equity in MCL, through public offering to the extent of 25% of CIL s stake in MCL in the domestic market as per SEBI Rules and Regulation'.",
+    "doc_id": "106624995",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"CIL allays supply worries as coal use goes up\".",
+    "doc_id": "106641141",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Offer for sale — an announcement with respect to offer for sale through Stock Exchange Mechanism for sale upto 6,16,27,283 Equity shares of face value of INR 10/- each of Coal India Limited. Date and time of the opening of the offer for Non-Retail Investors: May 27, 2026 at 9:15 a.m.; Date and time of the closing of the offer for Non-Retail Investors: May 27, 2026 at 3:30 p.m.; Date and time of the opening of the ",
+    "doc_id": "106642123",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015- Imposition of fine by BSE for quarter ended 31.03.26",
+    "doc_id": "106643727",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Offer for sale — its intention to exercise over-subscription option for 6,16,27,283 equity shares.",
+    "doc_id": "106643762",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Cessation — Cessation of Mr Goutam Banerjee as Executive Director (HR) of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106650704",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — Provisional Production and Off-take Performance of CIL and Subsidiary Companies for the month of May 26 and Progressive May 26.",
+    "doc_id": "106650726",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — Single Window Mode Agnostic (SWMA) E-auction Data of CIL and Subsidiary Companies for the month of May 26 and for the FY 2026-27 (Apr-May 2026).",
+    "doc_id": "106651172",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — Sub: Disclosure of pursuant to 7 (2) (b) of the SEBI (Prohibition of Insider Trading)Regulation , 2015",
+    "doc_id": "106651293",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — Coal India Limited has informed about Intimation under Regulation 29(2) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011, as amended (\"SEBI Takeover Regulations\").",
+    "doc_id": "106651319",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — disclosure under Regulation 30 of SEBI (LoDR), Regulations 2015.",
+    "doc_id": "106653347",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Press Release — a press release dated Jun 05, 2026, titled \"CIL takes steps to offer more coal to NRS\".",
+    "doc_id": "106655854",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Press Release — a press release dated Jun 11, 2026, titled \"Special Window for Re-lodgement of Transfer Requests of Physical Equity Shares of Coal India Limited -3rd Intimation\".",
+    "doc_id": "106660964",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Appointment — Appointment of Ms Bandyopadhyaya Bhaumik & Co as Other of the company w.e.f. April 01, 2026.",
+    "doc_id": "106664512",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Press Release — a press release dated Jun 30, 2026, titled \"CIL Sharpens R&D Focus; Targets &#8377;1,900 Cr investment by FY2030\".",
+    "doc_id": "106681093",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — Provisional Production and Off-Take Performance of CIL And Subsidiary Companies for the month of June 26 And ProgressiveJune 26.",
+    "doc_id": "106682879",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — Single Window Mode Agnostic (SWMA) E-auction Data of CIL and Subsidiary Companies (Provisional) for the month of Jun 26.",
+    "doc_id": "106683390",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Awarding of order(s)/contract(s) — Bagging/Receiving of orders/contracts-Setting up of 600 MW of Plant at Jalaun Solar Park UP",
+    "doc_id": "106683525",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Press Release — a press release dated July 02, 2026, titled \"Coal India's Supplies to Power Sector Grow 5.9% in June FY 27\".",
+    "doc_id": "106684643",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Agreements — Signing of JV agreement between Coal India Limited (CIL) and U.P. Rajya Vidyut Utpadan Nigam Limited (UPRVUNL).",
+    "doc_id": "106686346",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — Certificate under Regulation 74(5) of the SEBI (Depository and Participants) Regulations, 2018 for the 1st quarter ended 30th Jun 26.",
+    "doc_id": "106698363",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — Commissioning of 200 MW Solar Power Capacity out of the 300 MW Solar Power Project at Khavda, Gujarat",
+    "doc_id": "106700289",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Appointment — Appointment of Smt. Sona Kumari (DIN-11835630) as non-official Independent Director on the Board of Coal India Limited (CIL)",
+    "doc_id": "106702513",
+    "opened": false
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — Newspaper publication on Notice of Board Meeting",
+    "doc_id": "106703121",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — Details Regarding Holding Of 52Nd Annual General Meeting(AGM) Through Video Conferencing, Record Date And Tax On Final Dividend For F.Y. 2025-26 Of Coal India Limited",
+    "doc_id": "106706369",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Press Release — a press release dated July 25, 2026, titled \"Details regarding holding of 52nd Annual General Meeting (AGM) through Video Conferencing, Record Date and Tax on Final Dividend for F.Y. 2025-26 \".",
+    "doc_id": "106711589",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — Unaudited Financial Results of Coal India Limited (Standalone & Consolidated) for the 1st Quarter ended 30th Jun 2026 and declaration of Interim Dividend for FY 2026-27",
+    "doc_id": "106712095",
+    "opened": false
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — Investor Presentation made by Company on the Unaudited Financial Results of Coal India Limited (Standalone & Consolidated) for the 1st Quarter ended 30th Jun 26.",
+    "doc_id": "106712216",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — Investment in Rights Issue of CIL Rajasthan Akshay Urja Limited (CRAUL) a subsidiary of CIL",
+    "doc_id": "106712394",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — Tax on 1st Interim Dividend for FY 2026-27",
+    "doc_id": "106712414",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Cessation — Cessation of Dr. Vinay Ranjan, Director (Human Resource) (DIN- 03636743) from the Board of CIL w.e.f. 28.07.2026",
+    "doc_id": "106713315",
+    "opened": false
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Appointment — Appointment of Mr Mukesh Choudhary as Executive Director of the company w.e.f. July 28, 2026.",
+    "doc_id": "106713341",
+    "opened": false
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — Newspaper publication on Unaudited Financial Results of Coal India Limited (Standalone & Consolidated) for the 1st Quarter ended 30th June 2026",
+    "doc_id": "106713400",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — a press release dated July 28, 2026, titled \" Coal India s Capex Rises 16.64% in Q1 FY 27, Surpasses Quarterly Target \".",
+    "doc_id": "106713423",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — Newspaper publication on Tax on 1st Interim Dividend for FY 2026-27",
+    "doc_id": "106716958",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Change in Management — Shri C. Jayadev (EIS No. 90082603) on attaining the age of superannuation,relinquished the charge as Executive Director (Environment) of Coal IndiaLimited w.e.f 01.08.2026",
+    "doc_id": "106720471",
+    "opened": false
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — Provisional Production and Off-take Performance of CIL and Subsidiary Companies for the month of July 26 and for the period April 26-July 26",
+    "doc_id": "106720620",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — Single Window Mode Agnostic (SWMA) E-auction Data of CIL and SubsidiaryCompanies (Provisional) for the month of Jul 26.",
+    "doc_id": "106720687",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Press Release — a press release dated August 01, 2026, titled \"Coal India Logs Over 8% Growth in Production in July FY'27; Supplies Surge 18.38%\".",
+    "doc_id": "106720704",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts - Iron Ore Block",
+    "doc_id": "106728953",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — Letter to Shareholder for weblink of Integrated Annual Report for FY 2025-26",
+    "doc_id": "106731295",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — Integrated Annual Report of CIL for FY 2025-26",
+    "doc_id": "106731397",
+    "opened": false
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106732522",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — Newspaper publication on Notice of 52nd Annual General Meeting (AGM) of Coal India Limited",
+    "doc_id": "106738476",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — Non-Binding Memorandum of Understanding (MoU) between Coal India Limited and ArcelorMittal Nippon Steel India Private Limited.",
+    "doc_id": "106738884",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Newspaper publication on Special Window for Re-lodgement of Transfer Requests of Physical Equity Shares of Coal India Limited- 4th Intimation",
+    "doc_id": "106743558",
+    "opened": true
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — Incorporation of Singapore based wholly owned subsidiary of Coal India Limited viz, CIL Global Pte. Ltd.",
+    "doc_id": "106754532",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — Incorporation Of Singapore Based Wholly Owned Subsidiary Of Coal India Limited Viz, CIL Global Pte. Ltd.",
+    "doc_id": "106754570",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106757149",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106763605",
+    "opened": false
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Provisional Production and Off-take Performance of CIL and Subsidiary Companies for the month of August 26 and Progressive August 26.",
+    "doc_id": "106763746",
+    "opened": true
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Newspaper publication of Chairman s Speech at 52nd AGM of Coal India Limited held on 31st August 2026.",
+    "doc_id": "106764228",
+    "opened": true
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Single Window Mode Agnostic (SWMA) E-auction Data of CIL and Subsidiary Companies for the month of Aug 26 & cumulative for the month of Apr 26-Aug 26.",
+    "doc_id": "106764287",
+    "opened": true
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Press Release — a press release dated September 01, 2026, titled \"Press Release on Coal India Supplies Rise 5.5 % in August FY'27. \".",
+    "doc_id": "106764565",
+    "opened": true
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI LODR, 2015 Filing of DRHP of Mahanadi Coalfields Limited (MCL), a wholly owned Subsidiary of CIL.",
+    "doc_id": "106765555",
+    "opened": true
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Press Release — a press release dated September 09, 2026, titled \"NCL picks up Production and Dispatch pace as Monsoon recedes\".",
+    "doc_id": "106776549",
+    "opened": true
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — Appointment of Smt. Sona Kumari (DIN-11835630) as Non- Official Independent Director, on the Board of Northern Coalfields Limited (NCL), a wholly owned subsidiary of Coal India Limited.",
+    "doc_id": "106783397",
+    "opened": true
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Change in Management — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015- Change in Senior Management",
+    "doc_id": "106799444",
+    "opened": false
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — Non-Binding Memorandum of Understanding (MoU) between Coal India Limited and Hindustan Urvarak & Rasayan Limited (HURL) - Reg",
+    "doc_id": "106799969",
+    "opened": true
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Provisional Production and Off-take Performance of CIL and Subsidiary Companies for the month of September 26 and Progressive September 26.",
+    "doc_id": "106804446",
+    "opened": true
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Single Window Mode Agnostic (SWMA) E-auction Data of CIL and Subsidiary Companies for the month of Sep 26 & cumulative for the month of Apr 26-Sep 26.",
+    "doc_id": "106804539",
+    "opened": true
+   },
+   {
+    "id": "F126",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Press Release — a press release dated October 01, 2026, titled \"Coal India Ramps Up Coal Supplies by 12.5% in September Amid Rising Power Demand\".",
+    "doc_id": "106804829",
+    "opened": true
+   },
+   {
+    "id": "F127",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Press Release on Coal India Logs 27% Growth in Capex During H1 FY 27; Achieves 109% of Planned Outlay. \".",
+    "doc_id": "106829888",
+    "opened": true
+   },
+   {
+    "id": "F128",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Unaudited Financial Results of Coal India Limited (Standalone & Consolidated) for the 2nd Quarter and half year ended 30th Sep 26 and declaration of 2nd Interim Dividend for FY 2026-27",
+    "doc_id": "106834917",
+    "opened": false
+   },
+   {
+    "id": "F129",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — Investor Presentation made by Company on the Unaudited Financial Results of Coal India Limited (Standalone & Consolidated) for the 2nd Quarter and half year ended 30th Sep 26",
+    "doc_id": "106835008",
+    "opened": true
+   },
+   {
+    "id": "F130",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — shareholder Communication on Tax on 2nd Interim Dividend for TY 2026-27.",
+    "doc_id": "106835076",
+    "opened": true
+   },
+   {
+    "id": "F131",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Revised Investor Presentation made by Company on the Unaudited Financial Results of Coal India Limited (Standalone & Consolidated) for the 2nd Quarter and half year ended 30th Sep 26",
+    "doc_id": "106836353",
+    "opened": true
+   },
+   {
+    "id": "F132",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "General Updates — Provisional Production and Off-take Performance of CIL and SubsidiaryCompanies for the month of October 26 and Progressive October 26",
+    "doc_id": "106838763",
+    "opened": true
+   },
+   {
+    "id": "F133",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "General Updates — Single Window Mode Agnostic (SWMA) E-auction Data of CIL and Subsidiary Companies for the month of Oct 26 & cumulative for the month of Apr 26-Oct 26.",
+    "doc_id": "106838772",
+    "opened": true
+   },
+   {
+    "id": "F134",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Press Release — a press release dated November 01, 2026, titled \"Press Release titled Coal India Records All-Time High Coal Supplies in October FY 27.\".",
+    "doc_id": "106838798",
+    "opened": true
+   },
+   {
+    "id": "F135",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI LODR, 2015 - Filing of DRHP of South Eastern Coalfields Limited (SECL), a wholly owned Subsidiary of CIL, with SEBI",
+    "doc_id": "106839219",
+    "opened": true
+   },
+   {
+    "id": "F136",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "General Updates — Filing of RHP of Mahanadi Coalfields Limited (MCL), a wholly owned Subsidiary of CIL, with SEBI",
+    "doc_id": "106860227",
+    "opened": true
+   },
+   {
+    "id": "F137",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts - Sintered Rare Earth Permanent Magnet",
+    "doc_id": "106866269",
+    "opened": true
+   },
+   {
+    "id": "F138",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Change in Management — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015-Change in Senior Management",
+    "doc_id": "106868123",
+    "opened": false
+   },
+   {
+    "id": "F139",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Appointment — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015-Change in Senior Management",
+    "doc_id": "106868814",
+    "opened": false
+   },
+   {
+    "id": "F140",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "General Updates — Disclosure under Regulation 30 of Securities and Exchange Board of India(Listing Obligations and Disclosure Requirements) Regulations, 2015 ( ListingRegulations ) Initial public o&#64256;ering ( IPO ) of equity shares of face value &#8377; 2 each( Equity Shares ) of Mahanadi Coalfield Limited, a subsidiary of Coal India Limited( Company )- Filing of Prospectus with RoC by MCL",
+    "doc_id": "106869451",
+    "opened": true
+   },
+   {
+    "id": "F141",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — Initial Public Offering (IPO) of equity shares of face value Rs. 2 each of Mahanadi Coalfields Limited, a subsidiary of Coal India Limited.",
+    "doc_id": "106872500",
+    "opened": true
+   },
+   {
+    "id": "F142",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015 - Imposition of fine by BSE and NSE",
+    "doc_id": "106873341",
+    "opened": true
+   },
+   {
+    "id": "F143",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Provisional Production and Off-take Performance of CIL and Subsidiary Companies for the month of November 26 and Progressive November 26.",
+    "doc_id": "106875243",
+    "opened": true
+   },
+   {
+    "id": "F144",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Single Window Mode Agnostic (SWMA) E-auction Data of CIL and Subsidiary Companies for the month of Nov 26 & cumulative for the month of Apr 26-Nov 26 (Provisional).",
+    "doc_id": "106875244",
+    "opened": true
+   },
+   {
+    "id": "F145",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Press Release — Press Release on Coal India s Supplies to Power Sector Grow 12% in November FY 27",
+    "doc_id": "106875546",
+    "opened": true
+   },
+   {
+    "id": "F146",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Press Release — a press release dated December 04, 2026, titled \"Newspaper publication on Special Window for Re-lodgement of Transfer Requests of Physical Equity Shares of Coal India Limited- 6th Intimation \".",
+    "doc_id": "106878784",
+    "opened": true
+   },
+   {
+    "id": "F147",
+    "kind": "filing",
+    "date": "2026-12-05",
+    "title": "Closure of operations — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015- Closure of Coal India Africana Limitada (CIAL) a wholly owned foreign subsidiary of CIL at Mozambique.",
+    "doc_id": "106879490",
+    "opened": false
+   },
+   {
+    "id": "F148",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts from Rajasthan Solar Park Development Company Limited",
+    "doc_id": "106882991",
+    "opened": true
+   },
+   {
+    "id": "F149",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — Non-Binding Memorandum of Understanding (MoU) between Coal India Limited and Kinterra Capital Corp., Canada, and its associated entities.",
+    "doc_id": "106883517",
+    "opened": true
+   },
+   {
+    "id": "F150",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Press Release — a press release dated December 14, 2026, titled \"Efforts to Restore Ventilation in Progress at Chinakuri No. 3 Mine; Rescue Operations Continue\".",
+    "doc_id": "106886172",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Coal India is the state-owned coal miner that produced about 74% of India's coal in FY 2024-25 from 310 mines run through its subsidiaries. Most of its coal goes to power stations under long-term fuel supply agreements, with the rest sold to non-power industry and through e-auctions. It produced 781.06 million tonnes in FY 2024-25 and, provisionally, 768.1 million tonnes in FY 2025-26. Sales for the four quarters to September 2026 were ₹171,848 crore, almost all from coal; the documents give no segment split.",
+  "new": [
+   {
+    "name": "Solar power with battery storage",
+    "kind": "business_line",
+    "what": "Coal India is building solar plants for its own use and for sale to the grid. It had 209.08 MW commissioned at March 2025. In 2026 it commissioned a 100 MW plant in Gujarat and 200 MW of a 300 MW project at Khavda. It also won awards for 600 MW at Jalaun, Uttar Pradesh, and 975 MW with 2,540 MWh of batteries in Rajasthan, and signed a renewable-energy joint venture with the Uttar Pradesh state generator.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "209.08 MW was already commissioned by March 2025; the first large grid-scale plants were commissioned in 2026 (100 MW Gujarat with effect from 31.03.2026; 200 MW at Khavda in commercial operation from 08.08.2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 961,
+     "target": "The total renewable target to be achieved by FY 29-30 is 9.5 GW including a 3 GW net zero target by FY 27-28.",
+     "market": null
+    },
+    "numbers_note": "Capex of ₹961 crore is solar capex up to January of FY 2025-26, from the headline of filing F033. No solar revenue is stated anywhere. The only tariff stated is ₹2.55 per kWh for the 300 MW Khavda project.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Even the full 3 GW targeted for FY 2027-28, running every hour of the year at the stated ₹2.55 per kWh, would bill about ₹6,700 crore, or 3.9% of ₹171,848 crore sales. Solar cannot run every hour and only about 0.5 GW is commissioned so far, so the realistic share three years out is well under 2%.",
+    "earnings_effect": "The documents give no margin for solar. The annual report says the captive plants offset grid electricity and reduce operating costs; the larger projects are still in the investment phase.",
+    "evidence": [
+     {
+      "doc": "F107",
+      "quote": "scheduled to commence the Commercial Operation of 200 MW Solar Power Capacity out of its 300 MW Solar Power Project at Khavda, Gujarat, with effect from 08.08.2026 (00:00 Hrs)."
+     },
+     {
+      "doc": "F148",
+      "quote": "Letter of Award for setting up of 975 MW Solar PV Power Project with 2540 MWh Battery Energy Storage System (BESS)"
+     },
+     {
+      "doc": "R1",
+      "quote": "The total renewable target to be achieved by FY 29-30 is 9.5 GW including a 3 GW net zero target by FY 27-28."
+     }
+    ],
+    "watch": "About 0.5 GW is commissioned against a 3 GW target for FY 2027-28, and the documents state neither revenue nor returns for any project."
+   },
+   {
+    "name": "Standalone battery storage plant, Telangana",
+    "kind": "order",
+    "what": "Coal India won a letter of award from Telangana's state generator to set up a 750 MWh battery energy storage plant at Choutuppal. This is a business the company was not in. The storage agreement had yet to be signed at the time of the filing.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Letter of award disclosed on 28 March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The readable part of the filing gives capacity only (750 MWh, i.e. 187.5 MW for 4 hours); no value, tariff or capex is visible.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity but no tariff, revenue or contract value to size it against ₹171,848 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F049",
+      "quote": "Coal India Limited has received a Letter of Award (LOA) from Telangana Power Generation Corporation Limited for Setting up of 750 MWh (187.5 MW for 4 hours) BESS Plant at Choutuppal."
+     }
+    ],
+    "watch": "It is a single award with the agreement still to be signed, and the company has no stated record of operating storage."
+   },
+   {
+    "name": "Coal gasification and coal-to-chemicals",
+    "kind": "business_line",
+    "what": "Coal India plans to convert coal into chemicals and synthetic gas. The most advanced project is a 0.66 million tonne a year ammonium nitrate plant, held in a 51:49 subsidiary with BHEL, for which the board approved ₹3,189.54 crore of equity in February 2026. In 2026 it also signed non-binding MoUs with ArcelorMittal Nippon Steel India (syn-gas for a pellet plant) and with HURL (gasification-based urea at Sindri).",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "The FY 2024-25 annual report shows the tender for the ammonium nitrate project already issued; the equity approval came on 4 February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 11782,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹11,782 crore is the project cost of the Lakhanpur ammonium nitrate project in the annual report; Coal India's approved equity is ₹3,189.54 crore. The annual report also lists two synthetic natural gas projects at ₹13,053 crore and ₹12,215 crore at earlier stages. No revenue figure is given for any of them.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give plant capacity (0.66 million tonnes a year) and project cost but no product price or revenue. The plant is still at pre-implementation stage, so little or no revenue is likely within three years.",
+    "earnings_effect": "Not stated; it is in the investment phase, with ₹3,189.54 crore of equity approved and no revenue yet.",
+    "evidence": [
+     {
+      "doc": "F027",
+      "quote": "The project is under pre-implementation stage. Capacity: 0.66 MMTPA of Ammonium Nitrate."
+     },
+     {
+      "doc": "F109",
+      "quote": "for exploring the possibility of utilizing syn-gas produced from a coal gasification facility, proposed to be established by CIL adjacent to/at the AMNS Paradip Pellet Plant coupled with CCUS."
+     }
+    ],
+    "watch": "Nothing is built, the two 2026 MoUs are non-binding feasibility studies, and the documents say nothing about project returns."
+   },
+   {
+    "name": "Critical minerals overseas (lithium, copper, nickel)",
+    "kind": "business_line",
+    "what": "Coal India is setting up holding companies abroad to buy into critical-mineral assets. The board approved a holding company in Chile for lithium and copper in February 2026, and a Singapore subsidiary, CIL Global Pte. Ltd., was incorporated in August 2026. In December 2026 it signed a non-binding MoU with Kinterra Capital of Canada to explore an equity stake in a nickel mine with long-term offtake. A mineral concession grant from the Ministry of Mines was also disclosed in January 2026, without visible details.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approvals from February 2026; Singapore subsidiary incorporated 24 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No asset has been acquired and the documents give no investment size, production volume or revenue.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F111",
+      "quote": "has incorporated Singapore based wholly owned subsidiary viz. CIL Global Pte. Ltd. on 24.08.2026 to explore and develop overseas opportunities in the field of critical minerals asset acquisition"
+     },
+     {
+      "doc": "F026",
+      "quote": "To explore and develop opportunities in Chile in the field of critical minerals, especially lithium and copper"
+     },
+     {
+      "doc": "F149",
+      "quote": "for exploring potential equity investment in a nickel mining project in Canada, along with a long-term offtake arrangement for nickel concentrate."
+     }
+    ],
+    "watch": "So far there are only shell companies and a non-binding MoU; no mine, stake or offtake has been secured."
+   },
+   {
+    "name": "Rare earth permanent magnet manufacturing",
+    "kind": "business_line",
+    "what": "A consortium led by Coal India, with NFTDC, received a letter of intent from the Ministry of Heavy Industries under the government scheme to promote sintered rare earth magnet manufacturing. The filing describes the consortium as the L2 bidder and the capacity as 1,200 tonnes a year, to be set up through a special-purpose company. This is manufacturing, far from coal mining.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Letter of intent dated 19 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The filing gives 1,200 tonnes a year and a 7-year period (2 years pre-construction and 5 years of operation); no rupee value is visible.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only a tonnage (1,200 tonnes a year) is stated, with no price, revenue or capex, and production would start after a two-year pre-construction period.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F137",
+      "quote": "CIL, as Lead Member of the consortium with NFTDC, has been declared L2 bidder."
+     },
+     {
+      "doc": "F137",
+      "quote": "Setting up of a manufacturing facility for Sintered Rare Earth Permanent Magnet (NdFeB) through an SPV under the Scheme."
+     }
+    ],
+    "watch": "Coal India has no stated experience in magnet manufacturing, and no plant will operate for at least two years."
+   },
+   {
+    "name": "Iron ore mining (Gadadharpur block, Odisha)",
+    "kind": "business_line",
+    "what": "Coal India was named preferred bidder for the Gadadharpur iron ore block in Kendujhar district, Odisha, in a state auction. It would be the company's first iron ore mine. The winning bid commits it to pay the state an auction premium of 114.05% of the value of mineral dispatched.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Disclosed on 6 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No reserve size, output or value is visible in the filing.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no reserve, production plan or revenue for the block.",
+    "earnings_effect": "No margin is stated; the stated premium of 114.05% of the value of mineral dispatched is payable to the Government of Odisha.",
+    "evidence": [
+     {
+      "doc": "F104",
+      "quote": "Preferred Bidder for Gadadharpur Iron Ore Block, Kendujhar district of Odisha."
+     },
+     {
+      "doc": "F104",
+      "quote": "Mining Lease, on auction premium of 114.05 % of value of mineral dispatched to be paid to the Govt. of Odisha"
+     }
+    ],
+    "watch": "The premium bid is very high and the documents do not show how the block earns a return after paying it."
+   },
+   {
+    "name": "Power generation joint venture with Damodar Valley Corporation",
+    "kind": "partnership",
+    "what": "Coal India and Damodar Valley Corporation incorporated a joint venture, DVC CIL Power Private Limited, on 27 March 2026, after the board gave in-principle approval for equity infusion in February. The annual report lists thermal power among the new revenue streams the company is entering. The readable parts of the filings do not give the plant size or cost.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Joint venture incorporated 27 March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, cost or revenue is stated for the venture, and a company incorporated in March 2026 is unlikely to generate power within three years.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F047",
+      "quote": "incorporation of a Joint Venture Company, viz DVC CIL Power Private Limited, which has been allotted Corporate Identification Number (CIN) U35102WB2026PTC287644."
+     }
+    ],
+    "watch": "Only the company has been formed; project size, funding and timeline are not disclosed in what is readable."
+   },
+   {
+    "name": "Foreign buyers allowed directly into coal e-auctions",
+    "kind": "customer_class",
+    "what": "In January 2026 Coal India announced that foreign coal buyers may take part directly in its e-auctions. This opens a customer class it did not previously sell to directly. The documents give no volumes or revenue from these buyers.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Press release dated 2 January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No export volume, price or target is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F015",
+      "quote": "CIL permits direct participation of foreign coal buyers in e-auction"
+     }
+    ],
+    "watch": "The documents show no evidence yet that any foreign buyer has bought coal."
+   },
+   {
+    "name": "Eight new coking coal washeries",
+    "kind": "capacity",
+    "what": "Coal India announced a ₹3,300 crore programme for eight new coking coal washeries in March 2026. Washeries clean coal so it can be sold to steelmakers, who otherwise import. This extends the existing business: washed coking coal output was only 2.42 million tonnes in FY 2024-25.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Press release dated 27 March 2026; the FY 2024-25 annual report already notes eight washeries under construction.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3300,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹3,300 crore figure is from the press release headline; the washeries' capacity is not visible in the filing.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give the investment but not the added washed-coal tonnage or its price.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F046",
+      "quote": "CIL s Rs.3300 Cr push for 8 new Coking Coal Washeries"
+     },
+     {
+      "doc": "R1",
+      "quote": "We have eight washeries under construction to help lower ash content and improve fuel quality."
+     }
+    ],
+    "watch": "Capacity and commissioning dates are not disclosed, so the effect on sales cannot be sized."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-12-09",
+    "what": "Letter of award for a 975 MW solar project with 2,540 MWh of battery storage in Rajasthan",
+    "customer": "Rajasthan Solar Park Development Company Limited",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F148",
+    "quote": "Letter of Award for setting up of 975 MW Solar PV Power Project with 2540 MWh Battery Energy Storage System (BESS)"
+   },
+   {
+    "date": "2026-07-01",
+    "what": "Letter of award for a 600 MW solar plant at Jalaun Solar Park, Uttar Pradesh",
+    "customer": "Bundelkhand Saur Urja Limited",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F082",
+    "quote": "Letter of Award for Setting up of 600 MW"
+   },
+   {
+    "date": "2026-03-28",
+    "what": "Letter of award for a 750 MWh battery energy storage plant at Choutuppal",
+    "customer": "Telangana Power Generation Corporation Limited",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F049",
+    "quote": "Coal India Limited has received a Letter of Award (LOA) from Telangana Power Generation Corporation Limited for Setting up of 750 MWh (187.5 MW for 4 hours) BESS Plant at Choutuppal."
+   },
+   {
+    "date": "2026-11-19",
+    "what": "Letter of intent for a 1,200 tonnes a year sintered rare earth permanent magnet plant under a government scheme",
+    "customer": "Ministry of Heavy Industries, Government of India",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F137",
+    "quote": "Letter of Intent (LoI) dated 19.11.2026 issued by MHI under the Scheme to Promote Manufacturing of Sintered Rare Earth Permanent Magnet."
+   },
+   {
+    "date": "2026-08-06",
+    "what": "Preferred bidder for the Gadadharpur iron ore block mining lease",
+    "customer": "Government of Odisha",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F104",
+    "quote": "Preferred Bidder for Gadadharpur Iron Ore Block, Kendujhar district of Odisha."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-04",
+    "kind": "joint_venture",
+    "with": "BHEL (49% partner in Bharat Coal Gasification and Chemicals Limited)",
+    "what": "Board approved Coal India's equity contribution to the coal-to-ammonium-nitrate subsidiary.",
+    "opens": "Coal-to-chemicals: a 0.66 million tonne a year ammonium nitrate plant.",
+    "value_cr": 3189.54,
+    "doc": "F027",
+    "quote": "accorded approval for investment of Rs. 3189.54 Crores towards its equity contribution"
+   },
+   {
+    "date": "2026-07-03",
+    "kind": "joint_venture",
+    "with": "U.P. Rajya Vidyut Utpadan Nigam Limited (UPRVUNL)",
+    "what": "Joint venture agreement, 51% Coal India and 49% UPRVUNL, with initial paid-up capital of ₹10 lakh.",
+    "opens": "Renewable energy projects in Uttar Pradesh.",
+    "value_cr": null,
+    "doc": "F084",
+    "quote": "a JV agreement has been signed between Coal India Limited (CIL) and U.P. Rajya Vidyut Utpadan Nigam Limited (UPRVUNL) on 03.07.26 for setting up of renewable energy projects in Uttar Pradesh."
+   },
+   {
+    "date": "2026-03-27",
+    "kind": "joint_venture",
+    "with": "Damodar Valley Corporation (DVC)",
+    "what": "Incorporation of DVC CIL Power Private Limited.",
+    "opens": "Power generation alongside a state power utility.",
+    "value_cr": null,
+    "doc": "F047",
+    "quote": "incorporation of a Joint Venture Company, viz DVC CIL Power Private Limited, which has been allotted Corporate Identification Number (CIN) U35102WB2026PTC287644."
+   },
+   {
+    "date": "2026-07-27",
+    "kind": "joint_venture",
+    "with": "Rajasthan Rajya Vidyut Utpadan Nigam Limited (partner in CIL Rajasthan Akshay Urja Limited)",
+    "what": "Board approved investing in the rights issue of the Rajasthan renewable-energy joint venture, in which Coal India holds 74%; a guarantee to it was approved in March 2026.",
+    "opens": "Renewable energy projects in Rajasthan.",
+    "value_cr": null,
+    "doc": "F093",
+    "quote": "accorded approval for investment in Rights Issue of CIL Rajasthan Akshay Urja Limited (CRAUL) by Coal India Limited"
+   },
+   {
+    "date": "2026-08-12",
+    "kind": "mou",
+    "with": "ArcelorMittal Nippon Steel India Private Limited",
+    "what": "Non-binding MoU to study supplying syn-gas from a proposed Coal India gasification facility to the Paradip pellet plant.",
+    "opens": "A steel-industry customer for coal gasification output.",
+    "value_cr": null,
+    "doc": "F109",
+    "quote": "have executed a Non-Binding Memorandum of Understanding (MoU) on 12.08.2026 for exploring the possibility of utilizing syn-gas produced from a coal gasification facility"
+   },
+   {
+    "date": "2026-09-29",
+    "kind": "mou",
+    "with": "Hindustan Urvarak & Rasayan Limited (HURL)",
+    "what": "Non-binding MoU to study coal-gasification-based urea production.",
+    "opens": "Fertiliser as an outlet for coal gasification.",
+    "value_cr": null,
+    "doc": "F123",
+    "quote": "have executed a Non-Binding Memorandum of Understanding (MoU) on 29.09.2026 for exploring the development of a Coal Gasification based Urea Production at Sindri, Jharkhand."
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "mou",
+    "with": "Kinterra Capital Corp., Canada, and its associated entities",
+    "what": "Non-binding MoU on a possible equity stake in a Canadian nickel mine with long-term offtake, plus possible nickel processing in India.",
+    "opens": "Nickel mining and processing.",
+    "value_cr": null,
+    "doc": "F149",
+    "quote": "for exploring potential equity investment in a nickel mining project in Canada, along with a long-term offtake arrangement for nickel concentrate."
+   },
+   {
+    "date": "2026-11-19",
+    "kind": "partnership",
+    "with": "NFTDC (consortium member)",
+    "what": "Consortium led by Coal India bidding under the government scheme for rare earth magnet manufacturing.",
+    "opens": "Rare earth permanent magnet manufacturing.",
+    "value_cr": null,
+    "doc": "F137",
+    "quote": "CIL, as Lead Member of the consortium with NFTDC, has been declared L2 bidder."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Coal demand from power stations rose through FY 2026-27, with record monthly supplies from June onward.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "F103",
+    "quote": "The coal supplied in July FY'27 marks the highest-ever coal offtake for the month of July in any financial year."
+   },
+   {
+    "condition": "India's faster move to non-fossil power raises doubts about long-term coal demand.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "This shift raises concerns over long-term coal demand visibility, as renewables, storage, and smart grids reshape the power sector."
+   },
+   {
+    "condition": "E-auction premiums over notified prices fell in FY 2024-25 as domestic coal became more available.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "E-auction premiums eased to 48% in FY 2025, down from 72% the previous year, due to improved domestic supply conditions."
+   },
+   {
+    "condition": "Commercial coal mining auctions have brought private miners into the market.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Ten rounds of commercial mining auctions have invited private participation."
+   },
+   {
+    "condition": "Input costs are rising and Coal India says it is shielding coal users from them.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F053",
+    "quote": "CIL insulates Indian coal users from increasing input costs"
+   }
+  ],
+  "summary": "Coal India remains almost entirely a coal miner, and none of its new ventures is yet a visible part of its ₹171,848 crore of sales. No call transcripts or presentation texts were supplied, so this reading rests on the FY 2024-25 annual report and the exchange filings, many readable only as headlines. The most advanced new line is solar power: about 0.5 GW is commissioned, awards for a further 1,575 MW plus battery storage were won in 2026, and the target is 3 GW by FY 2027-28 and 9.5 GW by FY 2029-30. Even 3 GW would be under 2% of sales on the only tariff the documents state. The other new lines are a coal-to-ammonium-nitrate plant (₹3,189.54 crore of equity approved), overseas critical minerals, rare earth magnets, an iron ore block and a power joint venture. All are pre-revenue, and the documents give no revenue or margin for any of them, so their earnings effect is unproven and in the near term they absorb capital. The 20.9% sales rise in the latest quarter comes from the coal business, where supplies hit record monthly levels in FY 2026-27, not from anything new. Separately, Coal India raised cash by selling 15% of CMPDIL (107,100,000 shares at ₹172) and 10% of Mahanadi Coalfields (661,836,300 shares at ₹136, about ₹9,000 crore by multiplication) through IPOs, with a South Eastern Coalfields IPO filed.",
+  "nothing_new_because": null
+ }
+}

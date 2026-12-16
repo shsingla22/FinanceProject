@@ -1,0 +1,1384 @@
+{
+ "symbol": "ONGC",
+ "stamp": "44a7f49b2d0c2ad539686ea5ddf076f1",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:28:15",
+ "usage": {
+  "input": 41091,
+  "output": 15834,
+  "seconds": 135
+ },
+ "cost_usd": 0.962088,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 744474.0,
+   "sales_prev_ttm_cr": 655982.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 198263.0,
+   "sales_growth_latest_quarter": 0.2555124941423812,
+   "opm_pct": 19.0,
+   "industry": "Oil Exploration & Production",
+   "broad_industry": "Oil",
+   "market_value_rank": 29
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106857575",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106740076",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106655264",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106541229",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449131",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Oil & Natural Gas Corporation Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106436004",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Investment in wholly owned subsidiary ONGC Green Limited (OGL) and Investment in two Joint Venture Companies in partnership with M/s Mitsui O.S.K. Lines Ltd.",
+    "doc_id": "106436006",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Appointment — Appointment of Mr Shashi Bhushan Singh as Company Secretary & Compliance Officer of the company w.e.f. November 10, 2025.",
+    "doc_id": "106436007",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a press release dated November 10, 2025, titled \"ONGC declares results for Q2 FY 26; posts consolidated net profit of Rs. 12,615 crore - up by 28.2%; declares interim dividend of Rs. 6 on face value of Rs. 5 per share, standalone crude oil production continues to grow\".",
+    "doc_id": "106436021",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"End of Force Majeure in Area 1 Mozambique LNG Project\".",
+    "doc_id": "106439894",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "General Updates — Change in Senior Management",
+    "doc_id": "106459121",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "General Updates — Re-employment of Shri Arun Kumar Singh as Chairman of the Company",
+    "doc_id": "106460312",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 05, 2025.",
+    "doc_id": "106462184",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106462186",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Outcome of Board Meeting — Re-employment of Shri Arun Kumar Singh as Chairman & CEO of the Company.",
+    "doc_id": "106462243",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-13",
+    "title": "General Updates — Disclosure of ESG Rating Report and Scores on Climate Change",
+    "doc_id": "106467749",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Press Release — a press release dated December 18, 2025, titled \"ONGC Issues Public Notice Against Fraudulent Use of Its Name\".",
+    "doc_id": "106471382",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "General Updates — Change in Senior Management",
+    "doc_id": "106485102",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Press Release — a press release dated January 05, 2026, titled \"ONGC Swiftly Mobilises Emergency Response After Gas Leak Incident was reported by operator Deep Industries at Mori Field\".",
+    "doc_id": "106487629",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Press Release — a press release dated January 05, 2026, titled \"ONGC Enters Ethane Shipping through Joint Venture with MOL, Japan\".",
+    "doc_id": "106487817",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Press Release — a press release dated January 06, 2026, titled \"Update on Well Mori-5 Mori Field Operated by Deep Industries Limited\".",
+    "doc_id": "106489126",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Press Release — a press release dated January 07, 2026, titled \"Significant Progress in Blowout Operations at Well Mori#5\".",
+    "doc_id": "106490565",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Action(s) initiated or orders passed — Disclosure of event or information under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106491564",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Press Release — a press release dated January 09, 2026, titled \"ONGC Advances Towards Subduing and Capping Well Mori#5\".",
+    "doc_id": "106493234",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Press Release — a press release dated January 10, 2026, titled \"ONGC Successfully Establishes Well Control at Mori-5 in Record Time of Five Days\".",
+    "doc_id": "106493760",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — Change in Senior Management",
+    "doc_id": "106501280",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "General Updates — Change in Senior Management",
+    "doc_id": "106502653",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "General Updates — Investment in two Joint Venture Companies in partnership with M/s Mitsui O.S.K. Lines Ltd, Japan",
+    "doc_id": "106504965",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "General Updates — Change in Senior Management",
+    "doc_id": "106505291",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — Change in Senior Management",
+    "doc_id": "106506692",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Press Release — a press release dated January 27, 2026, titled \"ONGC Joint Venture Companies sign shipbuilding contracts for two Indian-flag Very Large Ethane Carriers with Samsung Heavy Industries\".",
+    "doc_id": "106508473",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"ONGC and Reliance Sign Landmark Agreement to Share Deepwater Resources on India's East Coast\".",
+    "doc_id": "106509295",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "News Verification — The Exchange has sought clarification from Oil & Natural Gas Corporation Limited with respect to recent news item captioned ONGC, Reliance Sign Resource-Sharing Pact to Strengthen India's Offshore Energy Push.. The response from the Company is awaited.",
+    "doc_id": "106509289",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Rumour Verification - Regulation 30(11) — Clarification on news item appearing in https://www.psuconnect.in dated 27.01.2026 captioned \"ONGC, RelianceSign Resource-Sharing Pact to Strengthen India s Offshore Energy Push\"",
+    "doc_id": "106509521",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "News Verification — The Exchange has sought clarification from Oil & Natural Gas Corporation Limited with respect to recent news item captioned ONGC eyes partnership with ExxonMobil to jointly bid for oil & gas blocks.. The response from the Company is awaited.",
+    "doc_id": "106511379",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "News Verification — The Exchange has sought clarification from Oil & Natural Gas Corporation Limited with respect to recent news item captioned ONGC, Reliance Sign Resource-Sharing Pact to Strengthen India's Offshore Energy Push.. The response from the Company is attached.",
+    "doc_id": "106511515",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "News Verification — The Exchange has sought clarification from Oil & Natural Gas Corporation Limited with respect to recent news item captioned ONGC eyes partnership with ExxonMobil to jointly bid for oil & gas blocks.. The response from the Company is attached.",
+    "doc_id": "106512078",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "General Updates — Change in Senior Management",
+    "doc_id": "106515096",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "General Updates — Disclosure of ESG Rating Report",
+    "doc_id": "106525120",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Oil & Natural Gas Corporation Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532763",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — a press release dated February 12, 2026, titled \"All-round Q3 surge: ONGC boosts both consolidated and standalone earnings; 2nd interim dividend of &#8377; 6.25 i.e. 125% announced; and ONGC declares highest ever cumulative interim dividend of &#8377; 15,411 crore.\".",
+    "doc_id": "106532800",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Retirement — Superannuation of Director (Strategy & Corporate Affairs)",
+    "doc_id": "106547628",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "General Updates — Change in Senior Management",
+    "doc_id": "106547629",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106548860",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "General Updates — Clarification with respect to Volume Movement Letter",
+    "doc_id": "106549469",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "General Updates — Allotment of equity shares by Joint Venture companies",
+    "doc_id": "106551731",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Appointment — Appointment of Shri Vinod Seshan as Government Nominee Director of the company w.e.f. March 09, 2026.",
+    "doc_id": "106553585",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Cessation — Cessation of Mr Bhagchand Agarwal as Non- Executive Independent Director of the company w.e.f. March 28, 2026.",
+    "doc_id": "106572912",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Cessation — Cessation of Ms Reena Jaitly as Non- Executive Independent Director of the company w.e.f. March 28, 2026.",
+    "doc_id": "106572913",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Cessation — Cessation of Manish Pareek as Non- Executive Independent Director of the company w.e.f. March 28, 2026.",
+    "doc_id": "106572914",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-03-29",
+    "title": "Updates — 'Monetisation of DUDP Project'.",
+    "doc_id": "106573452",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106577637",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "Press Release — a press release dated April 04, 2026, titled \"ONGC stabilises Fire Incident at SHP Platform, Mumbai High\".",
+    "doc_id": "106579499",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106600521",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 25, 2026.",
+    "doc_id": "106600558",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Appointment — Appointment of Mr Yogish Nayak S. as Chief Financial Officer of the company w.e.f. May 01, 2026.",
+    "doc_id": "106600559",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — General Updates - Change in Senior Management",
+    "doc_id": "106606005",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106606184",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Cessation — Cessation of Mr Vivek Chandrakant Tongaonkar as Executive Director of the company w.e.f. May 01, 2026.",
+    "doc_id": "106606915",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Cessation — Cessation of Mr Vivek Chandrakant Tongaonkar as Chief Financial Officer of the company w.e.f. May 01, 2026.",
+    "doc_id": "106606919",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "General Updates — General Updates - Change in Senior Management",
+    "doc_id": "106606927",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"ONGC onboards Technical Services Provider for enhancing production from entire Western Offshore fields\".",
+    "doc_id": "106639065",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Oil & Natural Gas Corporation Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106642303",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 26, 2026.",
+    "doc_id": "106642305",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"ONGC declares results for Q4 FY 26; surge in consolidated net profit by 53% and standalone net profit by 3%, Highest ever total dividend of Rs. 16,669 Crore\".",
+    "doc_id": "106642347",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Appointment — Appointment of Mr Satyan Kumar as Director (Strategy & Corporate Affairs) of the company w.e.f. May 27, 2026.",
+    "doc_id": "106644356",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — Change in Senior Management w.e.f. 01.06.2026",
+    "doc_id": "106650699",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Appointment — Appointment of Mr Anupam Agarwal as Director (Finance) of the company w.e.f. Jun 03, 2026.",
+    "doc_id": "106653939",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — Corrigendum in respect of Announcement Appointment of Director (Finance)",
+    "doc_id": "106654152",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — Disclosure under Regulation 30(9) of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106662082",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106669648",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Press Release — a press release dated Jun 25, 2026, titled \"ONGC and bp sign Technical Services Contract to enhance production from fields in the Western Offshore Basin\".",
+    "doc_id": "106674299",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 25, 2026.",
+    "doc_id": "106676023",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Appointment — Appointment of Mr Anupam Agarwal as Chief Financial Officer of the company w.e.f. Jun 25, 2026.",
+    "doc_id": "106676024",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Retirement — Superannuation of Director (Production)",
+    "doc_id": "106682858",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — Change in Senior Management",
+    "doc_id": "106682865",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Outcome of Board Meeting — in-principle approval of Board for the development of 1.75 MMT capacity Strategic Petroleum Reserves as a project of national importance.",
+    "doc_id": "106692689",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Press Release — a press release dated July 17, 2026, titled \"Hon ble Lieutenant Governor of Ladakh Marks ONGC s Landmark Completion of Two Deep Geothermal Wells at Puga\".",
+    "doc_id": "106701922",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Press Release — a press release dated July 25, 2026, titled \"ONGC Spuds First Deepwater Well in Mahanadi Basin under Samudra Manthan Mission\".",
+    "doc_id": "106710887",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 28, 2026.",
+    "doc_id": "106713656",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Allotment of equity shares by Joint Venture companies",
+    "doc_id": "106719279",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — Change in Senior Management",
+    "doc_id": "106720783",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Oil & Natural Gas Corporation Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106725097",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"ONGC declares results for Q1 FY 27: Net Profit surges to Rs. 17,034 crore, marking a robust increase of 112%.\".",
+    "doc_id": "106725120",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Appointment of Ms Archna Thakur as Independent Director of the company w.e.f. August 13, 2026.",
+    "doc_id": "106743149",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "News Verification — The Exchange has sought clarification from Oil & Natural Gas Corporation Limited with respect to recent news item captioned ONGC gets US licence to resume full Venezuela operations, eyes operatorship. The response from the Company is awaited.",
+    "doc_id": "106747066",
+    "opened": false
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "News Verification — The Exchange has sought clarification from Oil & Natural Gas Corporation Limited with respect to recent news item captioned ONGC gets US licence to resume full Venezuela operations, eyes operatorship. The response from the Company is attached.",
+    "doc_id": "106748247",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Press Release — a press release dated August 18, 2026, titled \"ONGC Connects Khoraghat Gas to North East Gas Grid, Boosting Regional Energy Access\".",
+    "doc_id": "106748466",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — Addendum to Notice of 33rd Annual General Meeting",
+    "doc_id": "106751512",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — Disclosure of event or information under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106757919",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — 'Presentation for Post AGM Media Interaction'.",
+    "doc_id": "106762555",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Change in Senior Management",
+    "doc_id": "106763905",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — Intimation regarding ESG Rating",
+    "doc_id": "106777997",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 17, 2026.",
+    "doc_id": "106783028",
+    "opened": false
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106784865",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Appointment — Appointment of Mr Bhaskar Chowdary Nettem as Executive Director of the company w.e.f. September 21, 2026.",
+    "doc_id": "106786182",
+    "opened": false
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Press Release — a press release dated September 21, 2026, titled \"ONGC Strikes Gas in Mahanadi Deepwater under Samudra Manthan\".",
+    "doc_id": "106786218",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Change in Senior Management",
+    "doc_id": "106804543",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "General Updates — Incorporation of ONGC Petrochemicals Marketing Limited (OPML)",
+    "doc_id": "106811021",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — Letter from Ministry of Petroleum and Natural Gas conveying that ACC has approved the appointment of Shri Sunil Kumar to the post of Chairman w.e.f. the date of assumption of charge of the post on or after 07.12.2026.",
+    "doc_id": "106826173",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "General Updates — Change in Senior Management",
+    "doc_id": "106838809",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Oil & Natural Gas Corporation Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847849",
+    "opened": false
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"ONGC declares results for Q2 FY 27: Net Profit for Q2 soars to Rs. 15,489 crore and records highest ever H1 profit of Rs. 32,522 crore, declares highest ever interim dividend of 160%\".",
+    "doc_id": "106848074",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 28, 2026.",
+    "doc_id": "106873546",
+    "opened": false
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Action(s) initiated or orders passed — Disclosure of event or information under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106873554",
+    "opened": false
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Action(s) initiated or orders passed — Disclosure of event or information under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106873591",
+    "opened": false
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Change in Senior Management",
+    "doc_id": "106875232",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "General Updates — Intimation regarding ESG Ratings FY2026",
+    "doc_id": "106877023",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Cessation — Cessation of Mr Arun Kumar Singh as Chairman & CEO of the company w.e.f. December 07, 2026.",
+    "doc_id": "106879950",
+    "opened": false
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Appointment — Appointment of Mr Sunil Kumar as Chairman of the company w.e.f. December 07, 2026.",
+    "doc_id": "106879957",
+    "opened": false
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — Incorporation of Subsidiary OVIO PCB B.V.",
+    "doc_id": "106883821",
+    "opened": true
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106883961",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "ONGC is India's national oil company. It explores for and produces crude oil and natural gas, and a June 2026 release says it accounts for approximately 64 per cent of India's domestic crude oil and natural gas production (a May 2026 release said about 75%). Its consolidated results also include the subsidiaries HPCL and MRPL, ONGC Videsh (OVL, overseas) and OPaL (petrochemicals). FY26 consolidated gross revenue was ₹6,62,247 crore against standalone gross revenue of about ₹1,32,509 crore; the documents give no segment shares. The five call-transcript filings (T1–T5) are only cover letters pointing to a website, so everything here comes from the exchange filings and press releases.",
+  "new": [
+   {
+    "name": "New well gas sold at a premium price",
+    "kind": "product",
+    "what": "Gas from new wells in ONGC's nomination fields is sold at a higher price than ordinary nomination gas. In Q1 FY27 the results table shows US$13.31 per mmbtu for new well gas against US$7.00 for nomination gas. Its share has risen from 17% of production and 21% of revenue of the nomination gas portfolio in FY26 to a stated 38% of total revenue from nomination fields in Q1 FY27. The gas business itself is not new, but this higher-priced portion is growing quickly.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Not stated; first highlighted in the Q3 FY26 release of February 2026.",
+    "numbers": {
+     "revenue_cr": 5000,
+     "revenue_period": "FY26 up to the Q3 results (stated as 'crosses ₹5,000 crore during current FY26')",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹5,000 crore is a floor ('crosses'), not an exact figure. The 21% and 38% shares are of nomination gas or nomination field revenue as worded in each release, not of total company sales.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Revenue of just over ₹5,000 crore in roughly nine months of FY26 is under 1% of the ₹744,474 crore of trailing consolidated sales. Even a doubling would stay below 2% of consolidated sales, though it is much larger against standalone revenue of about ₹1,32,509 crore.",
+    "earnings_effect": "The documents state a higher realised price for new well gas (US$13.31 against US$7.00 per mmbtu in Q1 FY27) but do not state its margin or profit contribution.",
+    "evidence": [
+     {
+      "doc": "F036",
+      "quote": "Revenue from New Well Gas crosses ₹ 5,000 crore during current FY’26."
+     },
+     {
+      "doc": "F060",
+      "quote": "In FY’26, new well gas constitutes 17% of production and 21% of revenue from ONGC nomination gas portfolio"
+     },
+     {
+      "doc": "F079",
+      "quote": "Share of New well gas reaches 38% of total revenue from nomination fields"
+     }
+    ],
+    "watch": "The premium rests on a price that moved from US$8.24 to US$13.31 per mmbtu in a year, so it could fall back as quickly, and the documents do not explain how it is set."
+   },
+   {
+    "name": "Daman Upside Development Project (DUDP) gas",
+    "kind": "capacity",
+    "what": "DUDP is an offshore gas project in the western offshore, about 180 km north-west of Mumbai. Gas began flowing from the first platform to the Hazira plant on 29 March 2026, less than two years after award. Production from the remaining wells is to be ramped up in phases.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "First gas on 29.03.2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 8500,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capex is stated as about USD 1 billion; converted at ₹85 per US$, as the document gives no rate.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give the capex of about USD 1 billion but no production volume, peak rate or revenue for the project, so it cannot be sized against sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F046",
+      "quote": "with Capex of about USD 1 billion has achieved a significant milestone on 29.03.2026 by monetisation through flowing gas from Platform B-12-24P"
+     },
+     {
+      "doc": "F046",
+      "quote": "This milestone marks the commencement of gas monetisation from the DUDP Project. Production from all wells will be ramped up in a phased manner."
+     }
+    ],
+    "watch": "No volumes or ramp-up timetable are given, so the size and timing of the contribution are unproven."
+   },
+   {
+    "name": "Western Offshore investment programme",
+    "kind": "capacity",
+    "what": "ONGC is running what it calls its largest recent programme of development projects in the Western Offshore, its main producing basin. The stated figure rose from ₹33,075 crore of projects in progress in May 2026 to more than ₹40,000 crore in August 2026. Two further development projects worth ₹11,800 crore were awarded in Q2 FY27. This is more investment in the existing business, aimed at lifting future production.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Described as under progress in the FY26 results release of May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 40000,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹40,000 crore is stated as 'more than'. The documents do not say whether the ₹11,800 crore awarded in Q2 FY27 is included in it.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only capital investment figures are given (₹33,075 crore, then more than ₹40,000 crore, plus ₹11,800 crore of new awards). No production or revenue target is attached to them.",
+    "earnings_effect": "Investment phase; the documents do not state the production, margin or profit expected from it.",
+    "evidence": [
+     {
+      "doc": "F079",
+      "quote": "Robust capital investment program of more than ₹40,000 crore underway in Western offshore to unlock production growth"
+     },
+     {
+      "doc": "F098",
+      "quote": "Two major development projects worth ₹ 11,800 crore awarded in Western Offshore to unlock future production"
+     },
+     {
+      "doc": "F060",
+      "quote": "Projects worth ₹ 33,075 crore under progress in Western Offshore, highest in recent times"
+     }
+    ],
+    "watch": "Standalone crude output was up only 0.35% in the first nine months of FY26, so the spending has yet to show up as production growth."
+   },
+   {
+    "name": "bp as technical services provider for the whole Western Offshore (TSP-2)",
+    "kind": "partnership",
+    "what": "After engaging bp as technical services provider for the Mumbai High field in January 2025, ONGC signed a second contract on 25 June 2026 covering its fields across the Western Offshore Basin. ONGC keeps ownership and operational control, while bp brings technology and operating practices to raise recovery from mature fields. ONGC says early data from the first contract show the earlier decline moderating.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "TSP-1 in early January 2025; TSP-2 signed 25 June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no production uplift, fee or revenue figure for either contract. They state only that Mumbai High is about 38% of total western offshore production.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F067",
+      "quote": "Under the agreement, bp has been appointed as the TSP for ONGC’s fields in the Western Offshore Basin."
+     },
+     {
+      "doc": "F057",
+      "quote": "Preliminary production data during the initial months of TSP implementation indicate moderation of the earlier decline trajectory"
+     },
+     {
+      "doc": "F067",
+      "quote": "ONGC will retain complete ownership and operational control of the assets."
+     }
+    ],
+    "watch": "The evidence so far is 'preliminary' and about slowing a decline, not a stated production increase, and the cost of bp's services is not disclosed."
+   },
+   {
+    "name": "Mahanadi deepwater gas strike (Samudra Manthan)",
+    "kind": "geography",
+    "what": "ONGC spudded its first deepwater exploratory well in the Mahanadi Offshore Basin on 25 July 2026 and struck gas on 18 September 2026. The well is about 43 km off Konark, and ONGC says this proximity to the coast offers potential for early monetisation. It is the first well of a wider government-backed deep and ultra-deepwater exploration campaign.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Well spudded 25 July 2026; gas struck 18 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "India's eastern and western offshore basins are estimated to hold over 5,600 MMTOE of hydrocarbon potential (F074)."
+    },
+    "numbers_note": "No reserve, flow rate or cost figure is given for the discovery.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no reserve estimate, production rate or development plan for the discovery. Monetisation is stated to depend on further appraisal and commercial evaluation.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F092",
+      "quote": "Its relative proximity to the coast offers potential for early monetisation, subject to further appraisal, and commercial evaluation."
+     },
+     {
+      "doc": "F092",
+      "quote": "The well is flowing gas with encouraging flow and reservoir pressure for last three days."
+     }
+    ],
+    "watch": "This is a single exploratory well with no stated reserves, and its commerciality has not been established."
+   },
+   {
+    "name": "Ethane shipping joint ventures with Mitsui O.S.K. Lines",
+    "kind": "business_line",
+    "what": "ONGC has entered ethane shipping through two 50:50 joint ventures with MOL of Japan, Bharat Ethane One and Bharat Ethane Two, registered in GIFT City. Each will own one Very Large Ethane Carrier, and shipbuilding contracts were signed with Samsung Heavy Industries on 27 January 2026. The ships will carry ethane from the United States to feed ONGC's petrochemical subsidiary OPaL.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval 10.11.2025; JV agreements 5 January 2026; shipbuilding contracts 27 January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 287.76,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The capex figure is ONGC's equity put in so far: 1,43,87,861 shares of ₹100 in each JV is ₹143.88 crore each, or ₹287.76 crore for both. The cost of the ships is not stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Two ships serving the group's own petrochemical plant, with ONGC equity of about ₹288 crore so far, are negligible against ₹744,474 crore of sales. The JVs are 50% owned and no freight revenue is stated.",
+    "earnings_effect": "Not stated; the stated purpose is to secure feedstock logistics for OPaL, not to earn a stated profit.",
+    "evidence": [
+     {
+      "doc": "F015",
+      "quote": "Each joint venture company shall own and operate one Very Large Ethane Carrier (VLEC)."
+     },
+     {
+      "doc": "F015",
+      "quote": "The VLECs shall operate under the Indian flag and shall be deployed for the transportation of ethane from the United States of America to meet the feedstock requirements of ONGC Petro additions Limited (OPaL), a subsidiary of ONGC."
+     },
+     {
+      "doc": "F076",
+      "quote": "Consequently, the Company's cumulative holding in Bharat Ethane One IFSC Private Limited and Bharat Ethane Two IFSC Private Limited shall be 1,43,87,861 equity shares of ₹100 each in each joint venture company."
+     }
+    ],
+    "watch": "The ships are still to be built, with no delivery date stated, and the benefit depends on OPaL's ethane economics, which the documents do not describe."
+   },
+   {
+    "name": "Mozambique LNG (Area 1) construction restart",
+    "kind": "capacity",
+    "what": "ONGC Videsh holds a 16% interest in the Area 1 Mozambique LNG project, a 13.12 MMTPA project operated by TotalEnergies. Construction began in 2019 and was suspended under force majeure in May 2021. In November 2025 the consortium notified the Government of Mozambique that the force majeure was ending, which allows construction to restart.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Force majeure declared 11 May 2021; its end announced 12 November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Project capacity is 13.12 MMTPA and ONGC's stated interest is 16%; no cost, start date or revenue is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give the project's capacity (13.12 MMTPA) and ONGC's 16% interest, but no completion date, LNG price or revenue, so it cannot be sized within three years.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F005",
+      "quote": "Security situation in Cabo Delgado Province (CDP), north of Mozambique, Area 1 Mozambique LNG Project has significantly improved, and Area 1 Mozambique LNG consortium has accordingly notified the Govt of Mozambique to end the Force Majeure which was declared on 11 May 2021."
+     }
+    ],
+    "watch": "The project was stopped for over four years by security problems and has no stated completion date."
+   },
+   {
+    "name": "ONGC Petrochemicals Marketing Limited (OPML)",
+    "kind": "business_line",
+    "what": "ONGC, MRPL and OPaL have formed a 50:25:25 joint venture company to market and trade petrochemicals and chemicals for the group in an integrated way. It was incorporated on 7 October 2026 with authorised and subscribed share capital of ₹50 crore. It has only just been incorporated and no turnover is stated for it.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Formation disclosed 25.04.2026; incorporated 07 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 50,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹50 crore is the company's total authorised and subscribed share capital; ONGC's direct share is 50%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only the ₹50 crore share capital. They do not say what volumes it will handle, or whether its sales add to or merely re-route existing group petrochemical sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F094",
+      "quote": "It is informed that the JVC has been incorporated in the name of “ONGC Petrochemicals Marketing Limited” (OPML) on 07 October 2026 as a public limited company, which shall undertake the business of integrated marketing and trading of petrochemicals, chemicals and kindred products."
+     }
+    ],
+    "watch": "It may only reorganise how existing group products are sold, with no stated new revenue."
+   },
+   {
+    "name": "Geothermal power at Puga, Ladakh",
+    "kind": "technology",
+    "what": "ONGC Energy Centre has completed two deep geothermal wells at Puga for what is described as India's first demonstration-scale geothermal power project. This is a clean-energy activity outside the oil and gas business. No capacity, cost or revenue is stated.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Completion of wells GT#02 and GT#03 marked on 17 July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The project is described as demonstration-scale with no capacity or revenue stated, so it is immaterial against ₹744,474 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F073",
+      "quote": "marking the successful completion of geothermal wells GT#02 and GT#03 by ONGC Energy Centre"
+     }
+    ],
+    "watch": "It is a demonstration project with no stated power capacity or commercial plan."
+   },
+   {
+    "name": "Strategic Petroleum Reserves of 1.75 MMT",
+    "kind": "business_line",
+    "what": "In July 2026 the Board gave in-principle approval to develop 1.75 MMT of Strategic Petroleum Reserve capacity, described as a project of national importance. Nothing further is disclosed on cost, location, funding or how ONGC would be paid.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board in-principle approval disclosed 09 July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the 1.75 MMT capacity is stated; there is no cost, revenue model or timeline to size it by.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F072",
+      "quote": "in-principle approval of Board for the development of 1.75 MMT capacity Strategic Petroleum Reserves as a project of national importance."
+     }
+    ],
+    "watch": "This is an in-principle approval only, and a 'project of national importance' may not be run for commercial return."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-25",
+    "kind": "technology_tie_up",
+    "with": "bp (BP Exploration Alpha Ltd.)",
+    "what": "A second Technical Services Contract appoints bp as technical services provider for ONGC's fields across the Western Offshore Basin, extending the earlier Mumbai High contract.",
+    "opens": "Access to bp's technology and operating practices to raise recovery from mature offshore fields, with ONGC keeping ownership and control.",
+    "value_cr": null,
+    "doc": "F067",
+    "quote": "The agreement marks a significant expansion of the ONGC-bp collaboration from Mumbai High to the fields in the Western Offshore Basin."
+   },
+   {
+    "date": "2026-01-27",
+    "kind": "partnership",
+    "with": "Reliance Industries Limited",
+    "what": "An agreement to share resources for deepwater offshore operations on India's East Coast, particularly the Krishna Godavari basin and Andaman offshore.",
+    "opens": "Shared use of processing facilities, drilling rigs, marine vessels, power, pipelines and well services, aimed at lower cost and faster execution of deepwater projects.",
+    "value_cr": null,
+    "doc": "F027",
+    "quote": "ONGC and Reliance will pursue sharing of key resources required for offshore operations"
+   },
+   {
+    "date": "2026-01-05",
+    "kind": "joint_venture",
+    "with": "Mitsui O.S.K. Lines Ltd. (MOL), Japan",
+    "what": "Two 50:50 joint ventures, Bharat Ethane One IFSC Private Limited and Bharat Ethane Two IFSC Private Limited, each to own and operate one Very Large Ethane Carrier. The value shown is ONGC's equity to date, worked out from the stated 1,43,87,861 shares of ₹100 in each JV.",
+    "opens": "Entry into ethane shipping, carrying US ethane as feedstock for OPaL.",
+    "value_cr": 287.76,
+    "doc": "F015",
+    "quote": "Upon completion of the equity subscription, ONGC shall hold a 50% equity stake in each of the joint venture entities, with the remaining 50% held by M/s Mitsui O.S.K. Lines Ltd., Japan."
+   },
+   {
+    "date": "2026-01-27",
+    "kind": "partnership",
+    "with": "Samsung Heavy Industries, South Korea (through the MOL joint ventures)",
+    "what": "Shipbuilding contracts for two Indian-flag Very Large Ethane Carriers, signed by the ONGC–MOL joint venture companies.",
+    "opens": "Dedicated Indian-flag ethane shipping capacity for the group's petrochemical feedstock.",
+    "value_cr": null,
+    "doc": "F026",
+    "quote": "By creating dedicated, Indian-flag ethane shipping capacity, ONGC is reinforcing national resilience against external disruptions"
+   },
+   {
+    "date": "2026-10-07",
+    "kind": "joint_venture",
+    "with": "Mangalore Refinery and Petrochemicals Limited (MRPL) and ONGC Petro additions Limited (OPaL), both group companies",
+    "what": "ONGC Petrochemicals Marketing Limited was incorporated with shareholding of 50:25:25 and share capital of ₹50 crore.",
+    "opens": "Integrated marketing and trading of the group's petrochemicals and chemicals.",
+    "value_cr": 50,
+    "doc": "F094",
+    "quote": "OPML has an authorised and subscribed share capital of ₹50 crore divided into 5 crore equity shares of ₹10 each."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "joint_venture",
+    "with": "INDOIL Netherlands B.V. (a joint venture of Indian Oil Corporation Ltd. and OIL India Ltd.)",
+    "what": "ONGC's step-down subsidiary Petro Carabobo Ganga B.V. incorporated OVIO PCB B.V. in the Netherlands, holding 61.1%, with 38.9% held by INDOIL Netherlands B.V.",
+    "opens": "The filing says only that the entity will be engaged in value chains of the energy business; its purpose is not otherwise explained in the text provided.",
+    "value_cr": null,
+    "doc": "F106",
+    "quote": "This is to inform that Petro Carabobo Ganga B.V., step – down wholly owned subsidiary of the Company, has incorporated a subsidiary in the name of “OVIO PCB B.V.” in Netherlands."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Oil and gas prices have risen sharply on geopolitical tensions. The Q1 FY27 results table shows crude realisation for nominated fields of US$103.34 per barrel against US$67.87 a year earlier, and standalone net profit up 112%.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "F040",
+    "quote": "It may be prudent to note that in the last 5 – 6 months there has been an upheaval in the Oil and Gas prices due to the geo-political tensions."
+   },
+   {
+    "condition": "The higher prices are showing in profit: the company reported its highest ever quarterly profit before tax in Q1 FY27. Crude realisation eased in Q2 FY27 to US$97.02 per barrel, still 41.9% above a year earlier.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "F079",
+    "quote": "Highest ever quarterly Profit Before Tax (PBT) of ₹ 22,848 crore"
+   },
+   {
+    "condition": "The Oilfields (Regulation and Development) Amendment Act, 2025 lets exploration and production operators share infrastructure and facilities. ONGC has already used it for its agreement with Reliance.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F027",
+    "quote": "This agreement is aligned with a forward-looking initiative facilitated by the Oilfields (Regulation and Development) Amendment Act, 2025 (ORDA Act 2025), introduced by the Ministry of Petroleum and Natural Gas (MoPNG), which creates a clear enabling framework for E&P operators to share infrastructure and facilities, both onland and offshore, for more efficient development of oilfields and production of hydrocarbons."
+   },
+   {
+    "condition": "The Government has opened large, previously restricted offshore areas for exploration under the Samudra Manthan campaign.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F074",
+    "quote": "In line with this vision, the Government has opened nearly one million square kilometres of previously restricted offshore areas, creating new exploration opportunities through forthcoming OALP rounds."
+   },
+   {
+    "condition": "Mature fields need outside technology to hold production, which is why ONGC has brought in bp across the Western Offshore.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F057",
+    "quote": "While ONGC continues to unlock new hydrocarbon resources through greenfield projects, enhancing recovery from mature fields remains equally important to raising domestic production."
+   }
+  ],
+  "summary": "The biggest change at ONGC over the past year is a price change, not a new business. The company itself cites an upheaval in oil and gas prices from geopolitical tensions; crude realisation rose from about US$68 to about US$103 per barrel in Q1 FY27, standalone net profit rose 112% that quarter, and Q2 FY27 consolidated net profit rose 46.9% to ₹18,535 crore. Within the existing business, the fastest-growing piece is premium-priced new well gas, which crossed ₹5,000 crore of revenue in FY26 and reached a stated 38% of revenue from nomination fields in Q1 FY27; that is still under 2% of the ₹744,474 crore of consolidated sales. The capacity additions are also more of the same: first gas from the roughly USD 1 billion Daman Upside project in March 2026, a Western Offshore programme of more than ₹40,000 crore, bp's technical services contract extended to the whole basin, a first deepwater gas strike in the Mahanadi basin, and the restart of the 16%-owned Mozambique LNG project. The documents give no volumes or revenue for any of these, so their contribution cannot be sized. The genuinely new activities are small or early: ethane shipping with MOL (about ₹288 crore of equity so far), a group petrochemicals marketing company, a demonstration geothermal project and an in-principle strategic petroleum reserve approval. Still unproven are whether the spending turns into production growth (standalone crude output was up only 0.35% in the first nine months of FY26) and how long the high prices last. The call transcripts filed were only cover letters, so no management guidance was available to read.",
+  "nothing_new_because": null
+ }
+}

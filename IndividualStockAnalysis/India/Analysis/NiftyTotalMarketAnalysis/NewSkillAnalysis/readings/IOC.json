@@ -1,0 +1,830 @@
+{
+ "symbol": "IOC",
+ "stamp": "e32839f2d9a5f70fdb4fb441ca8e3bec",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:32:22",
+ "usage": {
+  "input": 25134,
+  "output": 12426,
+  "seconds": 106
+ },
+ "cost_usd": 0.698112,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 933820.0,
+   "sales_prev_ttm_cr": 760253.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 253967.0,
+   "sales_growth_latest_quarter": 0.42176478491613856,
+   "opm_pct": 13.0,
+   "industry": "Refineries & Marketing",
+   "broad_industry": "Petroleum Products",
+   "market_value_rank": 46
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106844623",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106731303",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106638605",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-05-19",
+    "title": "Investor presentation",
+    "doc_id": "106628903",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "General Updates — Change in Senior Management.",
+    "doc_id": "106457979",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'E-mail Communication to members of Indian Oil Corporation Ltd. - Deduction of TDS on Interim Dividend for the year 2025-26'.",
+    "doc_id": "106467127",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Updates — 'Change in Senior Management.'.",
+    "doc_id": "106484988",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Updates — 'Change in Senior Management Personnel'.",
+    "doc_id": "106486788",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Updates — 'Change in Senior Management Personnel'.",
+    "doc_id": "106488565",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Updates — 'Change in Senior Management Personnel'.",
+    "doc_id": "106493973",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-11",
+    "title": "Updates — 'Change in Senior Management Personnels (Brief Profile) '.",
+    "doc_id": "106494060",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Press Release — a press release dated January 12, 2026, titled \"IndianOil and Maruti Suzuki Sign MoU to Expand Vehicle Service Network at Fuel Stations.\".",
+    "doc_id": "106494376",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Press Release — a press release dated January 14, 2026, titled \"Oil Discoveries in Onshore Block 1, Abu Dhabi\".",
+    "doc_id": "106496826",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Indian Oil Corporation Ltd Signs Letter of Intent with Akasa Air to Advance Sustainable Aviation Fuel Supply\".",
+    "doc_id": "106511226",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Updates — 'Change in Senior Management Personnel.'.",
+    "doc_id": "106514995",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Indian Oil Corporation Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521245",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — 'Investors handout for unaudited financial results for the quarter and nine monthsended 31°t December 2025'.",
+    "doc_id": "106521970",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Updates — 'Change in Senior management Personnel'.",
+    "doc_id": "106547589",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Updates — 'E-mail communication to members of Indian Oil Corporation Limited - Deduction of TDS on 2nd Interim Dividend for the year 2025-26.'.",
+    "doc_id": "106551412",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106572759",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'Change in Senior Management Personnel'.",
+    "doc_id": "106576749",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106576754",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106577361",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106593894",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Updates — 'Intimation under Reg 30 of SEBI (LODR), Regulations 2015'.",
+    "doc_id": "106601245",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Indian Oil Corporation Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106628425",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Updates — 'Formation of Joint Venture Company for setting up 100 KTPA HEFA-based Sustainable Aviation Fuel Project at Paradip'.",
+    "doc_id": "106628430",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Updates — 'Change in Senior Management Personnel'.",
+    "doc_id": "106650648",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106656161",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Updates — 'E-mail communication to members of Indian Oil Corporation Limited - Deduction of TDS on Final Dividend for the year 2025-26'.",
+    "doc_id": "106698347",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — a press release dated July 28, 2026, titled \"IndianOil Paradip Refinery - Transforming Odisha by Powering Progress and Fostering Inclusive Growth\".",
+    "doc_id": "106713607",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Indian Oil Corporation Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106719552",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — 'Investors handout for unaudited financial results for the quarter ended 30th June 2026.'.",
+    "doc_id": "106720221",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Updates — 'Change in Senior Management Personnel'.",
+    "doc_id": "106720514",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Updates — '67th Annual General Meeting of the Company for the year 2025-26.'.",
+    "doc_id": "106720533",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106746148",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — 'impostion of fine by BSE Ltd. & National Stock Exchange of India Ltd.'.",
+    "doc_id": "106757191",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Updates — 'Change in Senior Management Personnel'.",
+    "doc_id": "106763688",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Resignation — Resignation of Ms Alka Mundra as Independent Director of the company w.e.f. September 18, 2026.",
+    "doc_id": "106784552",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106784674",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106786007",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Updates — 'Investment Approval for Kochi-Kanyakumari-Thoothukudi Natural Gas Pipeline'.",
+    "doc_id": "106786010",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "News Verification — The Exchange has sought clarification from Indian Oil Corporation Limited with respect to recent news item captioned Indian Oil plans to launch packaged drinking water under own brand across 43,000 fuel outlets. The response from the Company is awaited.",
+    "doc_id": "106803089",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106804261",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "News Verification — The Exchange has sought clarification from Indian Oil Corporation Limited with respect to recent news item captioned Indian Oil plans to launch packaged drinking water under own brand across 43,000 fuel outlets. The response from the Company is attached.",
+    "doc_id": "106804698",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Updates — 'Change in Corporate Identification Number (CIN) of the Company.'.",
+    "doc_id": "106828428",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Indian Oil Corporation Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836496",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — 'Investors handout for unaudited financial results for the quarter and half year ended 30th September 2026.'.",
+    "doc_id": "106837201",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — 'Revised Investors handout for unaudited financial results for the quarter and halfyear ended 30th September 2026'.",
+    "doc_id": "106837555",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Updates — 'Change in Senior Management Personnel'.",
+    "doc_id": "106838756",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Updates — 'Change of Corporate Office address of the Registrar & Transfer Agent (RTA)'.",
+    "doc_id": "106868741",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Updates — 'imposition of fine by BSE Ltd. & National Stock Exchange of India Ltd.'.",
+    "doc_id": "106873374",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106877424",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-12-05",
+    "title": "Updates — 'Approval for Green Ammonia, Refining and Petrochemical Projects '.",
+    "doc_id": "106879602",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Press Release — a press release dated December 14, 2026, titled \"IndianOil and Akasa Air join hands to accelerate Sustainable Aviation Fuel adoption in India\".",
+    "doc_id": "106886048",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Indian Oil refines crude oil, moves it and its products through pipelines, and sells petroleum products, natural gas and petrochemicals, mostly in India. In FY 2025-26 (standalone) it refined 75.5 MMT of crude, moved 105.6 MMT through its pipelines and sold 105.117 MMT of product. By volume, petroleum products were 94.078 MMT (about 89%, including 5.111 MMT of exports), gas 7.276 MMT (about 7%) and petrochemicals about 3.4 MMT (about 3%). Diesel (HSD, 38.286 MMT), petrol (MS, 16.487 MMT) and LPG (15.841 MMT) are the largest products; the documents give no split of sales by value.",
+  "new": [
+   {
+    "name": "Refinery expansions at Panipat, Gujarat and Barauni",
+    "kind": "capacity",
+    "what": "Three refinery expansions are close to completion: Panipat from 15 to 25 MMTPA, Gujarat from 13.7 to 18 MMTPA and Barauni from 6 to 9 MMTPA, adding 17.3 MMTPA in all. At 31 March 2026 physical progress was 92.8%, 87.8% and 90.5% respectively, and a new Mundra-Panipat crude pipeline (₹9,028 crore, 90.8% complete) was being built alongside. This matters because the refineries already ran at 107.4% of capacity in FY 2025-26.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Under construction; progress reported as on 31.03.2026, with Panipat's expected commissioning listed as Dec'26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 75280,
+     "target": "Panipat Refinery Expansion (15 MMTPA to 25 MMTPA); Gujarat Refinery Expansion (13.7 MMTPA to 18 MMTPA); Barauni Refinery Expansion (6 MMTPA to 9 MMTPA)",
+     "market": null
+    },
+    "numbers_note": "Capex is the sum of the gross approved costs of the three expansions (₹38,231 crore + ₹18,936 crore + ₹18,113 crore); the ₹9,028 crore crude pipeline is extra. The commissioning-date column in the presentation is garbled in the text, so only Panipat's date is relied on. No revenue figure is given.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The added 17.3 MMTPA is about 23% of FY 2025-26 crude throughput of 75.5 MMT and about 16% of total sales volume of 105.117 MMT. This is a volume-based ceiling: the company already sells more petroleum product (94.078 MMT) than it refines, so some new output may replace product it buys in rather than add to sales.",
+    "earnings_effect": "Not stated. The documents give no margin or profit guidance for the expansions.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Panipat Refinery Expansion (15 MMTPA to 25 MMTPA)"
+     },
+     {
+      "doc": "P1",
+      "quote": "Gujarat Refinery Expansion (13.7 MMTPA to 18 MMTPA)"
+     },
+     {
+      "doc": "P1",
+      "quote": "Barauni Refinery Expansion (6 MMTPA to 9 MMTPA)"
+     }
+    ],
+    "watch": "None of the filings supplied confirms that any of the three expansions has actually been commissioned, and the documents do not say how much of the extra output will be additional sales."
+   },
+   {
+    "name": "PX-PTA complex at Paradip Refinery",
+    "kind": "capacity",
+    "what": "The company is building a Paraxylene-Purified Terephthalic Acid complex at Paradip at an approved cost of ₹13,805 crore, 93.5% physically complete at 31 March 2026. It extends the petrochemical chain at a site that already has polypropylene and MEG plants. Petrochemicals were only about 3.4 MMT of the 105.117 MMT sold in FY 2025-26.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Ongoing project; 93.5% physical progress as on 31.03.2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 13805,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give the project cost but not the plant's capacity or expected revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, volume or revenue figure is given for the complex, so it cannot be sized against sales of ₹933,820 crore. All petrochemicals today are about 3% of sales volume.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F027",
+      "quote": "In addition, IndianOil is investing ₹13,805 crore in the ongoing Paraxylene-Purified"
+     },
+     {
+      "doc": "F027",
+      "quote": "Terephthalic Acid (PX-PTA) project at Paradip to strengthen the petrochemical value chain."
+     },
+     {
+      "doc": "P1",
+      "quote": "PX-PTA Complex at Paradip Refinery"
+     }
+    ],
+    "watch": "Commissioning is not confirmed in the filings supplied, and nothing is said about capacity, pricing or margins."
+   },
+   {
+    "name": "Poly Butadiene Rubber plant at Panipat",
+    "kind": "capacity",
+    "what": "A Poly Butadiene Rubber plant is being built at Panipat at an approved cost of ₹2,949 crore, 84.3% complete at 31 March 2026. It adds a petrochemical product next to the Panipat refinery.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Under construction; 84.3% physical progress as on 31.03.2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2949,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No capacity or revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only the ₹2,949 crore project cost, which is small against sales of ₹933,820 crore, and no capacity or revenue to size it by.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Poly Butadiene Rubber Plant at Panipat, Haryana"
+     }
+    ],
+    "watch": "Capacity, start-up and demand for the product are all unstated."
+   },
+   {
+    "name": "Sustainable Aviation Fuel (SAF): Paradip joint venture and Akasa Air supply",
+    "kind": "business_line",
+    "what": "In May 2026 the board approved a 50:50 joint venture with M11 Energy Transition Pvt. Ltd. to build a 100 KTPA HEFA-based SAF plant at Paradip, at an estimated ₹1,063.60 crore (±30%), subject to government approvals. The company also signed a Letter of Intent with Akasa Air in January 2026 and an MoU on 11 December 2026 to explore commercial SAF supply at select airports. It is a new low-carbon fuel sold through the existing aviation business.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Akasa Air Letter of Intent in January 2026; joint venture approved by the board on 18 May 2026; Akasa Air MoU signed 11 December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1063.6,
+     "target": "setting up of 100 KTPA HEFA-based Sustainable Aviation Fuel Project at Paradip",
+     "market": null
+    },
+    "numbers_note": "The ₹1,063.60 crore is the estimated cost of the whole project (±30%) in a 50:50 joint venture; the company's own share of spend is not stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "100 KTPA is 0.1 MMT, against jet fuel (ATF) sales of 4.912 MMT and total sales volume of 105.117 MMT in FY 2025-26, or about 0.1% of volume. The plant is also half-owned.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F023",
+      "quote": "and IndianOil, at an estimated project cost of Rs. 1,063.60 crore (± 30%), subject to approval"
+     },
+     {
+      "doc": "F051",
+      "quote": "IndianOil and Akasa Air to explore commercial arrangements for the supply of SAF to"
+     }
+    ],
+    "watch": "The joint venture still needs approval from NITI Aayog, DIPAM and others, and the Akasa Air agreements only explore supply; no volumes or prices are committed."
+   },
+   {
+    "name": "Green Ammonia plant at Nagapattinam",
+    "kind": "business_line",
+    "what": "On 5 December 2026 the board gave Stage-I approval for a Green Ammonia plant of 5,00,000 MT a year and associated facilities at Nagapattinam, Tamil Nadu, at an estimated ₹10,071 crore. It is described as part of the company's green energy initiatives. Nothing is stated about customers, timing or returns.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Stage-I board approval on 5 December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 10071,
+     "target": "Green Ammonia plant of 5,00,000 MT per annum capacity",
+     "market": null
+    },
+    "numbers_note": "The ₹ symbol is lost in the filing text; the figure reads as an estimated cost of 10,071 crore. Stage-I approval is an early approval, not a final investment approval.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "5,00,000 MT a year is 0.5 MMT, about 0.5% of FY 2025-26 sales volume of 105.117 MMT. No price or revenue is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F050",
+      "quote": "approval for setting up a Green Ammonia plant of 5,00,000 MT per annum capacity and associated"
+     },
+     {
+      "doc": "F050",
+      "quote": "facilities at Nagapattinam, Tamil Nadu, at an estimated cost of 10,071 crore."
+     }
+    ],
+    "watch": "This is only a first-stage approval, with no stated timeline, buyer or economics."
+   },
+   {
+    "name": "LAB project at Paradip, Aromatics Recovery Unit at Gujarat and Sulphuric Acid Plant revamp at Haldia",
+    "kind": "capacity",
+    "what": "At the same 5 December 2026 meeting the board gave Stage-I approval for a Linear Alkyl Benzene project of 2,60,000 MT a year at Paradip and an Aromatics Recovery Unit at Gujarat Refinery to extract 2,50,000 MT of toluene and 28,000 MT of benzene a year. It also gave investment approval for a second 375 MT-a-day train at the Haldia sulphuric acid plant. The three together are estimated at ₹6,578 crore and are aimed at refining-petrochemical integration and import substitution.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approvals on 5 December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 6578,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹6,578 crore is the aggregate estimated cost of the three projects; the ₹ symbol is lost in the filing text.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "LAB (0.26 MMT) plus toluene and benzene (0.278 MMT) is about 0.54 MMT a year, roughly 0.5% of FY 2025-26 sales volume of 105.117 MMT. No revenue is given.",
+    "earnings_effect": "Not stated in figures; the filing says only that the projects aim at enhancing value realisation through refining-petrochemical integration.",
+    "evidence": [
+     {
+      "doc": "F050",
+      "quote": "annum capacity at Paradip Refinery, Odisha, and an Aromatics Recovery Unit comprising extraction facilities for"
+     },
+     {
+      "doc": "F050",
+      "quote": "Refinery, West Bengal. The aggregate estimated cost of these three projects is 6,578 crore."
+     }
+    ],
+    "watch": "Two of the three projects have only first-stage approval and no completion dates are given."
+   },
+   {
+    "name": "Kochi-Kanyakumari-Thoothukudi natural gas pipeline",
+    "kind": "capacity",
+    "what": "On 21 September 2026 the board approved investment of ₹2,448.70 crore to lay, build and operate a 424.65 km natural gas pipeline from Kochi to Thoothukudi with a system capacity of 6.84 MMSCMD. It extends the gas business, which sold a record 7.276 MMT in FY 2025-26.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Investment approval on 21 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2448.7,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "At least 1.71 MMSCMD of the 6.84 MMSCMD capacity is common carrier capacity. No tariff or revenue is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (6.84 MMSCMD) and cost (₹2,448.70 crore) but no tariff, volume commitment or revenue, so it cannot be sized against sales of ₹933,820 crore.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F038",
+      "quote": "accorded investment approval for Laying, Building, Operating Kochi-Kanyakumari-Thoothukudi"
+     },
+     {
+      "doc": "F038",
+      "quote": "Natural Gas Pipeline (KTPL) at an estimated project cost of Rs. 2,448.70 crore."
+     }
+    ],
+    "watch": "Construction timing and the gas volumes that will flow through it are not stated."
+   },
+   {
+    "name": "Overseas exploration discoveries in Abu Dhabi and Libya",
+    "kind": "geography",
+    "what": "The company reported oil discoveries in Onshore Block 1, Abu Dhabi in January 2026 and a hydrocarbon discovery in an overseas exploration block in Libya in April 2026. The filings supplied give only the headlines, with no reserves, stake or development plan. Exploration and production capex was only ₹210 crore of the ₹32,405 crore total in FY 2025-26.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Abu Dhabi discoveries announced 14 January 2026; Libya discovery intimated 27 April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figures are given for either discovery.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no reserves, production or ownership share for either discovery.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F009",
+      "quote": "Oil Discoveries in Onshore Block 1, Abu Dhabi"
+     },
+     {
+      "doc": "F021",
+      "quote": "in overseas exploration block in Libya"
+     }
+    ],
+    "watch": "A discovery is not production; size, commercial viability and the company's share are all unstated."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-18",
+    "kind": "joint_venture",
+    "with": "M11 Energy Transition Pvt. Ltd.",
+    "what": "Board approval for a 50:50 joint venture company to set up a 100 KTPA HEFA-based Sustainable Aviation Fuel project at Paradip, subject to approval of NITI Aayog, DIPAM and others.",
+    "opens": "Production of sustainable aviation fuel.",
+    "value_cr": 1063.6,
+    "doc": "F023",
+    "quote": "formation of a 50:50 Joint Venture Company in India between M11 Energy Transition Pvt. Ltd.,"
+   },
+   {
+    "date": "2026-12-11",
+    "kind": "mou",
+    "with": "Akasa Air",
+    "what": "MoU to explore commercial arrangements for supplying SAF to Akasa Air at select airports and to jointly evaluate opportunities across the SAF value chain, building on a Letter of Intent signed in January 2026.",
+    "opens": "A first named airline customer for sustainable aviation fuel.",
+    "value_cr": null,
+    "doc": "F051",
+    "quote": "of Sustainable Aviation Fuel (SAF) in India. Building on the Letter of Intent (LoI) signed"
+   },
+   {
+    "date": "2026-01-29",
+    "kind": "mou",
+    "with": "Akasa Air",
+    "what": "Letter of Intent signed at Wings India 2026 to explore the future supply of sustainable aviation fuel.",
+    "opens": "A framework for SAF supply to an airline.",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "India 2026, to explore the future supply of Sustainable Aviation Fuel (SAF)."
+   },
+   {
+    "date": "2026-01-12",
+    "kind": "mou",
+    "with": "Maruti Suzuki India Limited",
+    "what": "MoU under which Maruti Suzuki service facilities for periodic maintenance and minor repairs will be set up at select IndianOil fuel stations.",
+    "opens": "Car servicing as a non-fuel service at the company's fuel stations.",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "Suzuki service facilities will be established at select IndianOil fuel stations across the country."
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "MCPI Private Limited",
+    "what": "A planned investment of around ₹4,382 crore in the Bhadrak Textile Park Project in Odisha through a joint venture, as described in a July 2026 press release.",
+    "opens": "A textile park downstream of the company's petrochemicals in Odisha.",
+    "value_cr": 4382,
+    "doc": "F027",
+    "quote": "Further, around ₹4,382 crore is planned to be invested in the Bhadrak Textile Park Project"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Sustainable aviation fuel is expected to become important as airlines move towards net-zero emissions, and the company is positioning itself to supply it.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "F010",
+    "quote": "is expected to play a key role in the aviation sector’s transition towards net-zero emissions."
+   },
+   {
+    "condition": "The stock exchanges fined the company for two successive quarters because its board lacks the required number of independent directors, including a woman independent director; the company says the government, not it, appoints directors.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F048",
+    "quote": "Directors, including a Woman Independent Director, on the Board of the Company during the quarter ended"
+   }
+  ],
+  "summary": "Little here is new in kind: most of what is new at Indian Oil is more refining and petrochemical capacity. The largest item is 17.3 MMTPA of extra refining capacity at Panipat, Gujarat and Barauni (about ₹75,280 crore of approved cost, 88-93% complete at March 2026). That is about 23% of last year's crude throughput and at most about 16% of sales volume, though some of it may replace product the company now buys in. The Paradip PX-PTA complex (₹13,805 crore) and the Panipat rubber plant (₹2,949 crore) extend petrochemicals, which are only about 3% of sales volume, and their capacities are not stated. The genuinely new lines — sustainable aviation fuel (a 100 KTPA joint-venture plant, Akasa Air MoU) and green ammonia (5,00,000 MT a year, ₹10,071 crore, first-stage approval) — are each well under 2% of sales volume and still at the approval stage. The documents give no revenue, margin or profit guidance for any of these, so the earnings effect cannot be stated. The three earnings-call filings (T1-T3) are only cover letters linking to transcripts on the company's website, so no management commentary was available. That also means the rise in trailing sales from ₹760,253 crore to ₹933,820 crore and the 13% operating margin in the latest quarter go unexplained, and commissioning of the projects due between June and December 2026 is unconfirmed.",
+  "nothing_new_because": null
+ }
+}

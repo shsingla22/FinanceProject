@@ -1,0 +1,654 @@
+{
+ "symbol": "SBILIFE",
+ "stamp": "88ca7dd4b7b3a29dd3508408afc3d529",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:34:00",
+ "usage": {
+  "input": 84797,
+  "output": 11707,
+  "seconds": 105
+ },
+ "cost_usd": 1.1466560000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 121161.0,
+   "sales_prev_ttm_cr": 104044.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 24620.0,
+   "sales_growth_latest_quarter": 0.06510923642656286,
+   "opm_pct": 2.3,
+   "industry": "Life Insurance",
+   "broad_industry": "Insurance",
+   "market_value_rank": 51
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106843070",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106717834",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106603250",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106518329",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106442962",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106455229",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Updates — 'Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106465372",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — Intimation under Regulation 30 read with Para A of Part A of Schedule III of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106474275",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106479268",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106480081",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106481775",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — SBI Life Insurance Company Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509514",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Performance for the nine-month ended December 31, 2025\".",
+    "doc_id": "106509553",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106518644",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106541447",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 25, 2026.",
+    "doc_id": "106544682",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106549764",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106554867",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106557257",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106580638",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Outcome of Board Meeting — SBI Life Insurance Company Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106596884",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Press Release — a press release dated April 22, 2026, titled \"Performance for the year ended March 31, 2026\".",
+    "doc_id": "106596910",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Press Release (Revised) — a revised press release dated April 22, 2026, titled \"Corrigendum - Press Release & Investor Presentation\".",
+    "doc_id": "106597391",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106600067",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106628417",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Appointment — Appointment of Mr Ramesh Venkateshamurthy as Deputy Chief Executive Officer of the company w.e.f. May 29, 2026.",
+    "doc_id": "106647914",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Retirement — superannuation of Mr. Durgadas G, President - Operations & IT.",
+    "doc_id": "106649618",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — SBI Life Insurance Company Limited has informed the Exchange that with reference to our letter dated May 29, 2026, bearing reference number SBIL/CS/NSE-BSE/2627/35 and pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, due to exigency, participation in the group investor meetings as detailed in the attached intimation has been cancelled.",
+    "doc_id": "106655128",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "General Updates — Intimation of 26th Annual General Meeting",
+    "doc_id": "106695965",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — SBI Life Insurance Company Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106709648",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"Performance for the quarter ended June 30, 2026\".",
+    "doc_id": "106709673",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106750145",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — appointment of Joint Statutory Auditors for the Financial Year 2026-27",
+    "doc_id": "106777060",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 22, 2026.",
+    "doc_id": "106788332",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106794525",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — SBI Life Insurance Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106830872",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Press Release\".",
+    "doc_id": "106830883",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106881724",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106887961",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106887965",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "SBI Life is a life insurer selling savings, protection, annuity and pension policies to individuals and groups in India, mainly through State Bank of India branches. In the half year to September 2026 gross written premium was INR484 billion (about ₹48,400 crore), of which renewal premium was 58%. Unit-linked plans (ULIPs) were 62% of the individual product mix. By channel, SBI and regional rural bank bancassurance brought 53% of total annualised premium equivalent (APE), other channels 19%, and agency individual APE was INR32 billion.",
+  "new": [
+   {
+    "name": "Guaranteed non-par savings products",
+    "kind": "product",
+    "what": "These are guaranteed-return savings plans. The company launched a new one (Smart Platina Advantage, with guarantees of up to 30 years) to replace its older non-par product, and has raised the customer return as bond yields rose, in June 2026 and again in the September 2026 quarter. Sales are growing 27% and are the main reason new business is shifting away from ULIPs and the new-business margin is rising.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The product line existed before; the new product was launched around January 2026 and customer returns were raised in June 2026 and in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": 2470,
+     "revenue_period": "H1 FY27 (April to September 2026), APE",
+     "share_of_sales_pct": null,
+     "growth_pct": 27,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "ULIP share to fall to around 63% of the mix in FY27 from 66%, by improving non-par, par and protection products.",
+     "market": null
+    },
+    "numbers_note": "The figure is annualised premium equivalent (new business), not accounting revenue; INR24.7 billion converted at 1 billion = 100 crore. For FY26 non-par savings APE was INR42.7 billion (₹4,270 crore), 19% of individual APE.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "FY26 non-par APE of ₹4,270 crore is about 4% of the ₹121,161 crore sales figure, and it is growing 27%. Management says most of it is regular premium, so renewals should add on top of new sales; the band is a judgement, not a company figure.",
+    "earnings_effect": "Positive for margin. Management attributes the rise in VoNB margin (27.9% for the half year, 29.3% for the quarter) mainly to a better product mix towards non-par and annuity. It does not disclose margin by product, and it hedges 80% of the premium.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For the period ended September 2026, guaranteed non-par savings have garnered business of INR24.7 billion with a growth of 27%."
+     },
+     {
+      "doc": "T1",
+      "quote": "And in this quarter, Q2, we did revise the return to the customer and pass on some benefit to that as well."
+     },
+     {
+      "doc": "T3",
+      "quote": "For the year ended March 2026, guaranteed non-par savings have garnered business of INR42.7 billion with a contribution of 19% on individual APE basis."
+     }
+    ],
+    "watch": "Demand depends on bond yields staying attractive, and each rise in the customer's guaranteed return gives away part of the margin."
+   },
+   {
+    "name": "New participating (par) products: Smart Money Back Plus and child plan",
+    "kind": "product",
+    "what": "In FY26 the company launched new participating plans (a child plan, and limited-pay and regular-pay money-back plans) after having only a couple of par products. Par APE more than doubled in FY26, but growth slowed to 9% in the first half of FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched during FY26; Smart Money Back Plus was launched in the December 2025 quarter.",
+    "numbers": {
+     "revenue_cr": 1730,
+     "revenue_period": "FY26, individual APE",
+     "share_of_sales_pct": null,
+     "growth_pct": 133,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Par is expected to be roughly 15% of our business.",
+     "market": null
+    },
+    "numbers_note": "APE, not accounting revenue. H1 FY27 par APE was INR5.1 billion (₹510 crore), up 9%. Management said par was about 7% of individual APE at the end of FY26.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "FY26 par APE of ₹1,730 crore is about 1.4% of the ₹121,161 crore sales figure. Management wants par at roughly 15% to 20% of new business against about 7% now, which with renewals could take it into the 2% to 5% range.",
+    "earnings_effect": "Not stated by product; management says par and non-par growth together improve the margin because the ULIP share falls.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Individual APE for participating products stands at INR17.3 billion with an exceptional growth of 133% Y-o-Y."
+     },
+     {
+      "doc": "T4",
+      "quote": "Our recently launched product Smart Money Back Plus has garnered a premium of INR 5.6 billion."
+     },
+     {
+      "doc": "T1",
+      "quote": "Individual APE for participating products stand at INR5.1 billion with a growth of 9%."
+     }
+    ],
+    "watch": "The FY26 jump came off a low base and from a launch burst; growth has already slowed to 9%, far short of the pace needed to reach 15% of business."
+   },
+   {
+    "name": "Rider attachment on ULIP and savings policies",
+    "kind": "product",
+    "what": "The company began attaching protection riders to traditional products about a year and a half ago and to ULIPs about a year ago. It now also offers riders to existing customers at renewal. Nearly half of eligible individual policies now carry a rider, which lifts sum assured sharply.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched about 1 to 1.5 years before July 2026; attachment at renewal began in the December 2025 quarter.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Attachment expected to improve from, or be maintained at, the current level of about 50%.",
+     "market": null
+    },
+    "numbers_note": "The company gives no rider premium figure. Rider attachment was nearly 49% of eligible individual policies in H1 FY27 and rider sum assured was 40% of individual sum assured. Including riders, individual protection APE grew 30%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No rider premium is disclosed; management said rider premium does not stand out against the savings premium it is attached to.",
+    "earnings_effect": "Management said the effect on margin is not material. Higher sum assured has raised stamp duty and so other expenses.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Rider attachment continued to gain momentum, reaching nearly 49% of eligible individual policies."
+     },
+     {
+      "doc": "T2",
+      "quote": "So last year, we just started attaching riders in ULIP."
+     },
+     {
+      "doc": "T4",
+      "quote": "And the impact on margin is not material."
+     }
+    ],
+    "watch": "Riders add much sum assured and cost (stamp duty) but, by management's own words, little premium or margin."
+   },
+   {
+    "name": "Regular-pay deferred annuity product",
+    "kind": "product",
+    "what": "The company has single-premium and immediate annuities but no regular-premium deferred annuity, which management says is the one gap in its annuity range. It is building the product and expects it to be margin accretive and to bring in smaller-ticket, earning-age customers. The launch has slipped repeatedly, from June 2026 to the September quarter and now to the December 2026 quarter.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Under development since at least January 2026; not launched as of the October 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Launch hoped for in the third quarter of FY27; margin similar to or higher than the company margin.",
+     "market": null
+    },
+    "numbers_note": "No figure is given for this product. Total annuity and pension new business was INR46.2 billion (₹4,620 crore) in H1 FY27, all from existing products.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The product is not yet on sale and management gave no volume expectation.",
+    "earnings_effect": "Management expects a margin similar to or higher than the company's overall margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So we will be launching soon this deferred annuity and the margin will be similar to or maybe higher than the company margin that we are looking for."
+     },
+     {
+      "doc": "T1",
+      "quote": "The new product is yet to be launched."
+     }
+    ],
+    "watch": "The launch date has been missed twice already and nothing has been sold."
+   },
+   {
+    "name": "Pure term protection, including sales through SBI's YONO app",
+    "kind": "product",
+    "what": "Within individual protection the company is moving from return-of-premium term plans to pure term cover, with several competitively priced launches and a protection product sold on the YONO channel. Pure protection is growing fast, but its lower ticket size makes total protection premium growth look modest.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The shift began in FY26.",
+    "numbers": {
+     "revenue_cr": 430,
+     "revenue_period": "H1 FY27, individual protection APE (pure term and return-of-premium together)",
+     "share_of_sales_pct": null,
+     "growth_pct": 16,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Continue to focus more on pure protection than on return-of-premium plans.",
+     "market": null
+    },
+    "numbers_note": "The ₹430 crore and 16% are for all individual protection. Pure protection alone grew 26% in H1 FY27 and 122% in FY26; no separate rupee figure is given. FY26 individual protection APE was INR10.3 billion (₹1,030 crore).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "FY26 individual protection APE of ₹1,030 crore is under 1% of the ₹121,161 crore sales figure, and pure term carries small premiums.",
+    "earnings_effect": "Not stated by product; management lists protection among the products that improve mix and profitability.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The pure protection category registered a growth of 26% on an individual APE basis, reflecting rising awareness and demand for comprehensive financial protection, while the individual sum assured in the protection segment grew by 29%."
+     },
+     {
+      "doc": "T4",
+      "quote": "We have sold more than 1.5 lakh policies in last nine months in this financial year."
+     }
+    ],
+    "watch": "Analysts noted repeatedly that the company's individual protection premium growth is softer than peers'."
+   },
+   {
+    "name": "Non-SBI distribution: other banks, direct and online channels",
+    "kind": "customer_class",
+    "what": "Channels other than SBI bancassurance and agency (other banks, corporate agents, brokers, direct and online sales) are growing much faster than the core. J&K Bank was added as a new bank partner in FY27 and has begun selling. These channels rose from 11% of total APE in FY26 to 19% in H1 FY27, helped partly by a large group term deal in the June 2026 quarter.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Built up over the last two to three years; J&K Bank tie-up signed in the June 2026 quarter.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 67,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "A further shift of about 3% to 4% of the distribution mix from bancassurance to agency and emerging channels, as in the last two years.",
+     "market": null
+    },
+    "numbers_note": "The company states only the share: 19% of total APE of INR117.5 billion in H1 FY27, which works out to about ₹2,230 crore (derived, not stated). Growth was 160% in Q1 FY27, when group term business was unusually large.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "19% of H1 FY27 total APE of ₹11,750 crore is about ₹2,230 crore for the half year, or about 3% to 4% of the ₹121,161 crore sales figure if annualised.",
+    "earnings_effect": "Management says commissions are uniform across channels, so margins are uniform, and that added channels spread fixed costs. The non-SBI bank mix is about 80% non-ULIP.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The other channels, direct, corporate agents and other banks, brokers, online and web aggregators grew by 67% and contributed 19% of total APE."
+     },
+     {
+      "doc": "T1",
+      "quote": "In addition to that, we keep adding the partners and in the last quarter also, we have added a new banca partner by way of J&K Bank, which has started selling our products."
+     }
+    ],
+    "watch": "The base is small and the jump was inflated by lumpy group business; SBI still brings more than half of APE and grew only about 10%."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Unusually large group term insurance (GTI) business written in the June 2026 quarter, on one-year renewable contracts. It lifted group protection APE to INR12.3 billion (₹1,230 crore) for the quarter. The company declined to comment on individual contracts, so no single contract value is stated.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "Group protection APE stood at INR12.3 billion, registering a growth of 313% over the corresponding period of the previous year."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "J&K Bank",
+    "what": "A new corporate agency (bancassurance) tie-up signed in the June 2026 quarter; by the October 2026 call the bank had started selling SBI Life products.",
+    "opens": "An additional bank distribution partner outside the SBI group.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "And during the quarter, we have entered into a new corporate agency tie-up with J&K Bank, and the business will be starting sometime in this quarter."
+   },
+   {
+    "date": "2025-12-10",
+    "kind": "acquisition",
+    "with": "Sahara India Life Insurance Company Limited (by order of the insurance regulator, IRDAI)",
+    "what": "The Securities Appellate Tribunal dismissed Sahara India Life's appeal against the June 2023 IRDAI order transferring its policyholder business to SBI Life.",
+    "opens": "Takes over Sahara India Life's policyholder assets and liabilities; the filing gives no size.",
+    "value_cr": null,
+    "doc": "F003",
+    "quote": "The SAT has upheld the IRDAI Order directing the immediate transfer of all policyholder-related assets and liabilities of SILIC to the Company."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "GST exemption on individual life policies from 22 September 2025 made policies cheaper and lifted demand, especially for protection.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "The exemption of GST on individual policies contributed to improved affordability and added demand during the quarter."
+   },
+   {
+    "condition": "The same exemption means the insurer now bears GST on commissions and expenses, which cut H1 FY27 profit and raised the opex ratio to 6.9% from 6.2%; the year-on-year drag eases once the anniversary passes.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The GST impact for the period is INR5.3 billion. Excluding this impact, the profit after tax stands at INR16.9 billion, a growth of 39%."
+   },
+   {
+    "condition": "IRDAI consultation papers on the economics of insurance distribution (commissions, bancassurance, credit life); final rules are awaited. Management says SBI Life will be among the least affected because its costs and commissions are already low.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "SBI Life's existing structure is broadly aligned with the proposed framework. Therefore, we expect limited impact."
+   },
+   {
+    "condition": "Higher bond yields and equity market volatility are moving customers towards guaranteed savings products and away from ULIPs; the yield curve added 70 basis points to the half-year margin.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "If you would have noticed that in the month of June also as per the yield curve movement, we improved IRR for the customers, and that is also resulting in good traction for this kind of product in the market."
+   },
+   {
+    "condition": "Move to Ind AS / IFRS insurance accounting, with the company under regulatory forbearance and its transition approach not yet decided; reported profit measures will change.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "And once we go towards the end of this financial year, by the end of March, we will finalize and then move towards the June 30, 2027 for the adoption."
+   }
+  ],
+  "summary": "Nothing at SBI Life is a new business; what is new is a change in what it sells and through whom. Guaranteed non-par savings (₹2,470 crore APE in H1 FY27, up 27%), new participating plans, riders on nearly half of eligible policies and pure term cover have cut the ULIP share of individual new business from 70% in FY25 to 62%. Channels outside SBI and agency have risen to 19% of APE. Against sales of about ₹121,161 crore each of these is small today: non-par new business is about 4% of sales and the others less, though regular-premium renewals should build on that. The earnings effect is already visible in the new-business margin, which rose to 27.9% for the half year and 29.3% for the September quarter despite the GST cost, with value of new business up 19% to INR32.7 billion. Management nevertheless kept margin guidance at 26% to 28%. Unproven are the 14% to 15% full-year individual premium growth guidance against 12% in the first half, the twice-delayed deferred annuity launch, whether non-par demand holds if yields fall, and the final shape of the regulator's distribution rules.",
+  "nothing_new_because": null
+ }
+}

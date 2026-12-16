@@ -1,0 +1,1152 @@
+{
+ "symbol": "ULTRACEMCO",
+ "stamp": "abe7de272dca5c133eb0183c031a113f",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:25:59",
+ "usage": {
+  "input": 99413,
+  "output": 15233,
+  "seconds": 136
+ },
+ "cost_usd": 1.404624,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 95572.0,
+   "sales_prev_ttm_cr": 81724.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 23295.0,
+   "sales_growth_latest_quarter": 0.18809608813178968,
+   "opm_pct": 16.0,
+   "industry": "Cement & Cement Products",
+   "broad_industry": "Cement & Cement Products",
+   "market_value_rank": 23
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106830077",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106708557",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106606898",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106512691",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-19",
+    "title": "Investor presentation",
+    "doc_id": "106821851",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-20",
+    "title": "Investor presentation",
+    "doc_id": "106703346",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — 'Corporate Dossier of UltraTech Cement Limited'.",
+    "doc_id": "106441735",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Appointment — Appointment of Mr. Ashok Kumar P as Other of the company w.e.f. November 20, 2025.",
+    "doc_id": "106449580",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Appointment — Appointment of Mr. Dhiraj Kapoor as Company Secretary & Compliance Officer of the company w.e.f. December 01, 2025.",
+    "doc_id": "106455831",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Retirement — superannuation of Company Secretary and Compliance Officer.",
+    "doc_id": "106455834",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106459139",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Updates — 'Authorised Key Managerial Personnel to determine materiality of an event or information and its disclosure'.",
+    "doc_id": "106460306",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106470658",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Action(s) taken or orders passed — order received from Joint Commissioner, Central Goods and Services Tax, Noida, Uttar Pradesh",
+    "doc_id": "106472407",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Action(s) taken or orders passed — order received from Commissioner, Central Goods and Services Tax, Bolpur, West Bengal",
+    "doc_id": "106472408",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106473063",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Updates — 'Commissioning Of Cement Capacity at Dhule and Nathdwara'.",
+    "doc_id": "106476894",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-28",
+    "title": "Action(s) taken or orders passed — order received from Assistant Commissioner, State Goods and Services Tax, Trichy, Tamil Nadu",
+    "doc_id": "106480064",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-28",
+    "title": "Action(s) taken or orders passed — order received from Assistant Commissioner, State Goods and Services Tax, Trichy, Tamil Nadu",
+    "doc_id": "106480065",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) taken or orders passed — orders passed from Superintendent, Central Goods and Services Tax, Bhiwani, Haryana",
+    "doc_id": "106484351",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Sale or disposal — Sale of subsidiary.",
+    "doc_id": "106499245",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Outcome of Board Meeting — UltraTech Cement Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106507145",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106508514",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Action(s) taken or orders passed — order received from the Assistant Commissioner, State Goods and Services Tax, Trichy, Tamil Nadu",
+    "doc_id": "106513020",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Action(s) taken or orders passed — order received from the Assistant Commissioner, State Goods and Services Tax, Trichy, Tamil Nadu",
+    "doc_id": "106513021",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Action(s) taken or orders passed — order received from the Assistant Commissioner, State Goods and Services Tax, Trichy, Tamil Nadu",
+    "doc_id": "106517713",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Action(s) taken or orders passed — order received from the Assistant Commissioner, State Goods and Services Tax, Trichy, Tamil Nadu",
+    "doc_id": "106517714",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — 'Corporate Dossier of UltraTech Cement Limited'.",
+    "doc_id": "106521092",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — 'Commissioning of cement capacity'.",
+    "doc_id": "106521991",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Acquisition — Acquisition of 26% equity share capital of AMPIN C&I Power Forty Four Private Limited",
+    "doc_id": "106548418",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Appointment — Appointment of Mr. Jayant Dua as Other of the company w.e.f. April 01, 2026.",
+    "doc_id": "106551372",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Appointment — Appointment of Mr. Jayant Dua as Managing Director of the company w.e.f. January 01, 2027.",
+    "doc_id": "106551373",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106551733",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Action(s) taken or orders passed — order passed by Assistant Commissioner, State Goods and Services Tax, Maharashtra",
+    "doc_id": "106556632",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106558436",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106560339",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Action(s) taken or orders passed — order passed by Deputy Commissioner, State Goods and Services Tax, Maharashtra",
+    "doc_id": "106568489",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Updates — 'Company Update: Settlement Proceedings '.",
+    "doc_id": "106569394",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106569873",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Action(s) taken or orders passed — Order passed by Additional Commissioner, Central Goods and Services Tax, Dehradun, Uttarakhand",
+    "doc_id": "106576361",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106580920",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Updates — 'Celebrating a milestone'.",
+    "doc_id": "106592891",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Updates — 'Commissioning of cement capacity'.",
+    "doc_id": "106592973",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Updates — ' Initial Disclosure to be made by an entity identified as Large Corporate '.",
+    "doc_id": "106598264",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — UltraTech Cement Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106601038",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Appointment — Appointment of Mr Mr. Rohit Agarwal as Head - Internal Audit of the Company w.e.f. May 25, 2026.",
+    "doc_id": "106601041",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Press Release — Press Release",
+    "doc_id": "106601050",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Order received from Deputy Commissioner of Income-tax Central Circle, Mumbai 1(4)",
+    "doc_id": "106611723",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106620560",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106644594",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Updates — 'Shareholders Communication - Deduction of Tax at Source on Dividend forFY2025-26'.",
+    "doc_id": "106653477",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106657883",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Updates — 'Corporate Dossier of UltraTech Cement Limited'.",
+    "doc_id": "106658612",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Updates — 'Corporate Dossier of UltraTech Cement Limited'.",
+    "doc_id": "106658893",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106660167",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Updates — 'Letter to shareholder Intimation for furnishing of KYC details for physical security holders'.",
+    "doc_id": "106670855",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Retirement — Superannuation of Senior Management Personnel",
+    "doc_id": "106681982",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106699163",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — UltraTech Cement Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106703342",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Press Release — a press release dated July 20, 2026, titled \"Quarter ended 30th June, 2026\".",
+    "doc_id": "106703351",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Appointment — re-appointment of Mr. Vivek Agrawal as Whole-time Director and Chief Marketing Officer of the company w.e.f. January 01, 2027.",
+    "doc_id": "106703362",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Updates — 'Annual General Meeting and Record Date Intimation'.",
+    "doc_id": "106703936",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Updates — 'Prior intimation regarding issue of Non-Convertible Debentures of UltraTech Cement Limited'.",
+    "doc_id": "106703961",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Updates — 'Intimation pursuant to Regulation 36(1)(b) of the SEBI (LODR) Regulations, 2015.'.",
+    "doc_id": "106710912",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106736889",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106739320",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Updates — 'Corporate Dossier of UltraTech Cement Limited'.",
+    "doc_id": "106745125",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — 'Chairman s Speech at the 26th Annual General Meeting of the Company'.",
+    "doc_id": "106747169",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Acquisition — Incorporation of UHG Holdings IFSC Private Limited.",
+    "doc_id": "106752744",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106763493",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — 'UltraTech to scale up supply chain electrification with 600+ heavy-duty electric truck fleet '.",
+    "doc_id": "106765564",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'Aditya Birla Group launches wires and cables business; Ultravolt marks the Group s fourth new business foray in three years'.",
+    "doc_id": "106768529",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Appointment — Appointment of Mr. Ashish Chandra as Chief Manufacturing Officer (Designate) of the Company w.e.f. September 16, 2026.",
+    "doc_id": "106778674",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Cessation — Relinquishment of position as Chief Manufacturing Officer of the Company by Mr. E R Raj Narayanan on March 31, 2027.",
+    "doc_id": "106778675",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106779234",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106780716",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106784660",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106786482",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106787891",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Updates — 'Company Update: Commissioning of cement capacity'.",
+    "doc_id": "106790149",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106791932",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106800787",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106803371",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106805082",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Updates — 'UltraTech becomes first cement company in India to surpass 2 gigawatts of green energy capacity for captive use'.",
+    "doc_id": "106806666",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Outcome of Board Meeting — UltraTech Cement Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106821830",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Press Release — Press Release",
+    "doc_id": "106821833",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Resignation — relinquishment of position as Non-Executive Vice Chairman of the Company by Mr. K. K. Maheshwari (DIN: 00017572) w.e.f. 1st January, 2027.",
+    "doc_id": "106821834",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 19, 2026.",
+    "doc_id": "106821835",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 19, 2026.",
+    "doc_id": "106821837",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106821839",
+    "opened": false
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Press Release — a press release dated October 19, 2026, titled \"Press Release\".",
+    "doc_id": "106821846",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106822003",
+    "opened": false
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106822014",
+    "opened": false
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106822154",
+    "opened": false
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Updates — 'Corporate Dossier of UltraTech Cement Limited'.",
+    "doc_id": "106829034",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Change in Corporate Office address of Registrar and Share Transfer Agent ( RTA ) for correspondence'.",
+    "doc_id": "106843790",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106877869",
+    "opened": false
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Action(s) taken or orders passed — order passed by Deputy Commissioner of Commercial Taxes, (Audit)-2, DGSTO, Kalaburagi, Karnataka",
+    "doc_id": "106882737",
+    "opened": false
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106886553",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "UltraTech Cement makes and sells grey cement across India (204.7 mtpa domestic capacity, 210.1 mtpa including 5.4 mtpa overseas), with about 65% of volume sold through the trade (retail, individual home-builder) channel and about 35% to institutional buyers. In Q2 FY27, consolidated net sales were ₹23,024 crore: domestic grey cement ₹18,603 crore (about 81%), ready-mix concrete ₹2,338 crore (about 10%), overseas ₹1,302 crore (about 6%), white cement ₹693 crore (about 3%) and construction chemicals ₹421 crore (about 2%). It also runs 6,289 UltraTech Building Solutions outlets and, since September 2026, a wires and cables division under the Ultravolt brand.",
+  "new": [
+   {
+    "name": "Ultravolt wires and cables",
+    "kind": "business_line",
+    "what": "UltraTech has entered wires and cables, a business it was not in, as a division inside the company (not a subsidiary). The plant at Jhagadia, Bharuch (Gujarat) began commercial production on 1 September 2026 and the brand launched on 3 September 2026, earlier than the October-December 2026 quarter promised before. House wire, panel wire and multicore cable are selling; power and control cable lines are due in the second half of FY27, and PVC conduit is being developed. Management says the planned capacity already makes it number two in its space by installed copper capacity, and that it sells through the existing cement dealer network (over 1,500 UBS partners signed up, 80,000+ retail points, 15,000+ pin codes).",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Announced in the January-March 2025 quarter; commercial production from 1 September 2026; brand launched 3 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1800,
+     "target": "Revenue of INR10,000 crores targeted at February 2025 copper prices at full ramp-up; management says that at current copper prices this would be around INR16,000 crores to INR18,000 crores; 'matured performance for fiscal '28'",
+     "market": null
+    },
+    "numbers_note": "Capex of ₹1,800 crore is the Board-approved plan; about ₹1,100 crore was spent or committed by October 2026 (₹888 crore in July 2026). No revenue has been disclosed; management called the first 25 days 'not material at all'. Planned capacity is 78,000 tonnes of copper and 24,000 tonnes of aluminium a year.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The ₹10,000 crore target is about 10.5% of trailing sales of ₹95,572 crore; the ₹16,000-18,000 crore figure at current copper prices is about 17-19%. Both are at full ramp-up, which management places around fiscal 2028, and the cement business will also have grown by then.",
+    "earnings_effect": "Margins are not stated. Launch expenses are described as routine and not material, working capital will be higher for about six months before settling near 30 days, and management says it is not running the business from a ROCE-averaging point of view (an analyst put the wires and cables segment's ROCE at 22-23% against the company's 13%).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On 3rd September this year, we launched our Wires and Cables business under the brand Ultravolt."
+     },
+     {
+      "doc": "T1",
+      "quote": "We had targeted a revenue of INR10,000 crores."
+     },
+     {
+      "doc": "P1",
+      "quote": "Capex committed/spent till date: ~ Rs. 1,100 Cr"
+     }
+    ],
+    "watch": "No revenue or margin has been reported yet, production is not ramping fast enough to avoid stock-outs, and the ₹16,000-18,000 crore figure depends on copper prices, not on volumes sold."
+   },
+   {
+    "name": "Cement capacity build-out to about 243 mtpa by FY28 (including Petnikota greenfield in the South)",
+    "kind": "capacity",
+    "what": "UltraTech crossed 200 mtpa of Indian capacity in April 2026 by commissioning 8.7 mtpa at Shahjahanpur, Visakhapatnam and Patratu. It added a further 4.6 mtpa in September 2026 (a 3.6 mtpa greenfield integrated plant at Petnikota, Andhra Pradesh, plus 1 mtpa of debottlenecking), taking domestic capacity to 204.7 mtpa. The presentation shows total grey capacity going from 196.8 mtpa in FY26 to 213.1 mtpa in FY27 and 242.9 mtpa in FY28, with the North getting the largest FY28 addition. Management says it is sold out in places and could have sold more with more capacity.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Ongoing programme; 200 mtpa crossed on 17 April 2026; latest commissioning 23 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 13.8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 17000,
+     "target": "Grey cement capacity of 213.1 mtpa in FY27 and 242.9 mtpa in FY28; double-digit volume growth targeted for FY27; EBITDA of INR1,400 per ton in the January-March 2028 quarter",
+     "market": "Industry sales of 463 million tons in the year to March 2026; company sales 145 million tons"
+    },
+    "numbers_note": "Capex of about ₹17,000 crore is what management stated in July 2026 for projects under execution over the next 2 to 2.5 years. The 13.8% is domestic grey cement volume growth in Q2 FY27, not growth from the new plants alone.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Capacity rises from 196.8 mtpa in FY26 to 242.9 mtpa in FY28, about 23% more, and from 210.1 mtpa today about 16% more. Utilisation was 71% in Q2 FY27 and management targets double-digit volume growth, so the added capacity could carry roughly a tenth to a fifth more sales.",
+    "earnings_effect": "Management says scale gives operating leverage: other fixed costs per ton were 6% lower than last year because absolute fixed costs grew 4% against 13.8% volume growth. It is holding to EBITDA of ₹1,400 per ton by the January-March 2028 quarter, against ₹974 per ton operating EBITDA in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "F074",
+      "quote": "Consequent to the above, the Company’s total domestic grey cement manufacturing capacity now stands augmented to 204.7 mtpa."
+     },
+     {
+      "doc": "T1",
+      "quote": "We could have sold more cement if additional capacity was available."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are on track to reach 240 million tons of capacity as planned without any surprises."
+     }
+    ],
+    "watch": "Central and East plants ran at only about 60% utilisation in Q2 FY27, and the ₹1,400 per ton goal depends on price increases covering fuel costs that management cannot predict."
+   },
+   {
+    "name": "Next expansion phase: 30 mtpa for ₹13,779 crore, to 272.9 mtpa",
+    "kind": "capacity",
+    "what": "On 14 December 2026, the Board approved a further 30 mtpa of cement capacity: 12.6 mtpa at four greenfield locations and 17.4 mtpa of brownfield expansion at nine existing locations. It will be commissioned in phases between FY29 and FY31 and takes grey cement capacity to 272.9 mtpa. This is the growth plan 'beyond 240' that management had been hinting at through the year, and on the October call it said the North would be a focus of it.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Board approval on 14 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 13779,
+     "target": "30 mtpa of new capacity commissioned in phases between FY29 and FY31; grey cement capacity to reach 272.9 mtpa",
+     "market": null
+    },
+    "numbers_note": "The filing states existing capacity of 210.1 mtpa and utilisation of 75.7% in H1 FY27; funding is internal accruals and debt.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "30 mtpa is about 14% of today's 210.1 mtpa and about 12% of the 242.9 mtpa planned for FY28. It is commissioned in phases between FY29 and FY31, so only part of it will be selling three years from now.",
+    "earnings_effect": "Not stated for this phase; management has said capex of ₹8,000-10,000 crore a year will be met from operating cash flow while keeping net debt to EBITDA below 1x (it was 1.26x at September 2026, with a promise to be below 1x by March 2027).",
+    "evidence": [
+     {
+      "doc": "F094",
+      "quote": "UltraTech Cement to invest Rs. 13,779 crores for 30 mtpa of new capacity; grey cement capacity to reach 272.9 mtpa between FY29 and FY31"
+     },
+     {
+      "doc": "F094",
+      "quote": "30 mtpa – by way of 4 greenfield locations with an aggregate capacity of 12.6 mtpa and brownfield expansion of 17.4 mtpa across 9 existing locations."
+     }
+    ],
+    "watch": "Nothing has been built yet and the capacity arrives two to four years out, so it depends on demand growth staying strong through FY31."
+   },
+   {
+    "name": "India Cements and Kesoram: brand conversion complete, cost turnaround under way",
+    "kind": "acquisition",
+    "what": "The acquired India Cements and Kesoram cement assets, about 13% of consolidated capacity, were fully moved to the UltraTech brand by the end of March 2026, a quarter ahead of plan. Management says customers who bought the old B or C category brands now pay UltraTech's premium, and India Cements' EBITDA per ton has risen each quarter. About ₹2,000 crore of cost-improvement and expansion capex is being put into India Cements (waste heat recovery, preheater and cooler upgrades, green power from about 3% to about 86% of its power needs by end FY28), with kilns to be shut for the upgrades.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Acquired before the period covered; 100% brand conversion completed at the end of March 2026",
+    "numbers": {
+     "revenue_cr": 993,
+     "revenue_period": "India Cements, Q1 FY27, net of freight",
+     "share_of_sales_pct": null,
+     "growth_pct": 21,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2000,
+     "target": "EBITDA of INR1,000 per ton for India Cements, with the full benefit of the capex flowing through the P&L from Q4 fiscal '28",
+     "market": null
+    },
+    "numbers_note": "Revenue and growth are for India Cements only, on a like-for-like ex-factory basis (₹993 crore against ₹821 crore). The capex is ₹1,592 crore for efficiency plus ₹400 crore for capacity at India Cements; Kesoram gets a further ₹400-500 crore. India Cements' EBITDA per ton was ₹603 in Q1 FY27 and about ₹500 in its own books in Q2 FY27; about ₹200 per ton more sits in UltraTech's books under a tolling arrangement.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "India Cements' revenue of ₹993 crore a quarter is roughly 4% of UltraTech's sales run-rate, and the two acquired businesses together are about 13% of consolidated capacity. These sales are already in the numbers, so the gain is mainly in profit per ton.",
+    "earnings_effect": "Positive for margins: management expects India Cements to move from about ₹500-600 EBITDA per ton towards ₹1,000 by the January-March 2028 quarter, while Kesoram was already at about ₹1,000 per ton in Q4 FY26.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "we have converted the Kesoram and India Cements brands to 100% UltraTech"
+     },
+     {
+      "doc": "T3",
+      "quote": "These two assets today represent about 13% of our consolidated capacity."
+     },
+     {
+      "doc": "T2",
+      "quote": "EBITDA of INR1,000 per ton for India Cements remains very much in sight"
+     }
+    ],
+    "watch": "The gain depends on kiln shutdowns and upgrades finishing on time, and inherited legal cases still block a merger of India Cements into UltraTech."
+   },
+   {
+    "name": "Green power above 2 GW for captive use",
+    "kind": "technology",
+    "what": "UltraTech's captive green power capacity reached 2,024 MW in October 2026 (1,580 MW renewable and 444 MW waste heat recovery), meeting about 47-48% of its power needs, against a target of 85% by FY30. It is taking minority stakes in renewable power companies to qualify as a captive consumer, and is adding 600+ electric trucks by December 2026. This is a cost and emissions lever, not a source of sales.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Ongoing; 2 GW crossed on 5 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "85% of power requirements from green energy by the end of fiscal 2030; 2.5 to 3 gigawatts 'very shortly'",
+     "market": null
+    },
+    "numbers_note": "Per the Q2 FY27 presentation, power cost fell from ₹382 to ₹337 per tonne year on year; renewable power cost ₹4.78 per kWh and waste heat recovery ₹0.72 per kWh against ₹6.01 for captive thermal power.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It adds no sales; the documents present it only as a reduction in power cost, which was 9% of grey cement costs in Q2 FY27.",
+    "earnings_effect": "Lowers cost: power cost per tonne fell 12% year on year in Q2 FY27 as the share of renewable and waste heat power rose, cushioning part of the fuel cost increase.",
+    "evidence": [
+     {
+      "doc": "F079",
+      "quote": "making it the first cement company in India to commission over 2 GW of green energy capacity for captive use."
+     },
+     {
+      "doc": "T1",
+      "quote": "47% of our power needs were met from non-fossil fuel sources."
+     }
+    ],
+    "watch": "Power is only 9% of costs, so the saving is small next to the swing in fuel cost, which rose 14% per tonne in the same quarter."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-21",
+    "kind": "joint_venture",
+    "with": "Hindalco Industries (50%) and Grasim Industries (9%); UltraTech holds 41%",
+    "what": "UHG Holdings IFSC Private Limited was incorporated in GIFT City as an associate; UltraTech has given a corporate guarantee for its borrowings.",
+    "opens": "A shared group vehicle that will buy aircraft and ships for use in the business; it opens no new market.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "So, end use for UHG, essentially that company will be buying aircraft and ships, which will be deployed in our business use."
+   },
+   {
+    "date": "2026-09-02",
+    "kind": "partnership",
+    "with": "Tata Motors, Ashok Leyland, IPLTech, Energy in Motion, Sany and third-party logistics providers",
+    "what": "Service contracts to deploy 600+ heavy-duty electric trucks by December 2026 to move about five million tonnes of clinker and other materials a year.",
+    "opens": "Electrified logistics and lower diesel use; no new sales.",
+    "value_cr": null,
+    "doc": "F065",
+    "quote": "UltraTech has signed service contracts with leading EV prime mover manufacturers including Tata Motors, Ashok Leyland, IPLTech, Energy in Motion and Sany along with their subsidiaries and other third-party logistic providers to deploy EV trucks."
+   },
+   {
+    "date": "2026-03-02",
+    "kind": "acquisition",
+    "with": "AMPIN C&I Power Forty Four Private Limited",
+    "what": "Energy supply agreement and a 26% equity stake in a renewable power company.",
+    "opens": "Captive green power supply at lower cost.",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "Shareholders Agreement to acquire 26% equity shares of AMPIN C&I Power Forty Four Private Limited"
+   },
+   {
+    "date": "2026-03-06",
+    "kind": "acquisition",
+    "with": "Sunsure Solarpark Thirty Eight Private Limited",
+    "what": "Energy supply agreement and a 26.20% equity stake in a renewable power company.",
+    "opens": "Captive green power supply at lower cost.",
+    "value_cr": null,
+    "doc": "F027",
+    "quote": "Share Subscription and Shareholders Agreement to acquire 26.20% equity shares of Sunsure Solarpark Thirty Eight Private Limited"
+   },
+   {
+    "date": "2026-03-18",
+    "kind": "acquisition",
+    "with": "Sunsure Solarpark Seven Private Limited",
+    "what": "Energy supply agreement and a 26.18% equity stake in a renewable power company.",
+    "opens": "Captive green power supply at lower cost.",
+    "value_cr": null,
+    "doc": "F030",
+    "quote": "Shareholders Agreement to acquire 26.18% equity shares of Sunsure Solarpark Seven Private Limited"
+   },
+   {
+    "date": "2026-06-10",
+    "kind": "acquisition",
+    "with": "FPEL Services Private Limited",
+    "what": "Energy supply agreement and a 13.99% equity stake; subsidiary India Cements separately takes 12.48%.",
+    "opens": "Captive green power supply, including for India Cements.",
+    "value_cr": null,
+    "doc": "F049",
+    "quote": "Share Subscription and Shareholders Agreement to acquire 13.99% equity shares of FPEL SERVICES PRIVATE LIMITED"
+   },
+   {
+    "date": "2026-08-12",
+    "kind": "acquisition",
+    "with": "Solaris Horizon Energy Private Limited (a subsidiary of Waaree Forever Energies)",
+    "what": "Energy supply agreement and a 26% equity stake in a renewable power company.",
+    "opens": "Captive green power supply at lower cost.",
+    "value_cr": null,
+    "doc": "F060",
+    "quote": "Share Subscription and Shareholders Agreement to acquire 26% equity shares of Solaris Horizon Energy Private Limited"
+   },
+   {
+    "date": "2026-03-26",
+    "kind": "acquisition",
+    "with": "Jaiprakash Associates Limited",
+    "what": "Arbitration settlement closing a dispute left over from the earlier purchase of Jaiprakash cement plants; the escrowed preference share claims are discharged.",
+    "opens": "Full ownership of the Dalla Super unit and its mines in Uttar Pradesh.",
+    "value_cr": null,
+    "doc": "F032",
+    "quote": "all rights and interests in the Dalla Super unit and mines have fully vested in the Company"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Cement prices are rising after holding through the monsoon: the September exit was at least about 3% above the Q1 average, spot realisations in October were about 5% above the Q2 average, and management expects more increases in the next couple of months.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "So now the prices are leading the way."
+   },
+   {
+    "condition": "The West Asia conflict has pushed up fuel, packing bag and industrial diesel costs: pet coke is around $180 a ton and the fuel rate rose to ₹2.09 per thousand kcal, heading to about ₹2.2. In July, management had hoped second-half costs would be lower; in October, it said costs are elevated and it cannot say whether they have peaked.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Fuel costs have risen from INR45 a bag to INR51.5 per bag."
+   },
+   {
+    "condition": "Cement demand is growing faster than expected: industry growth was near 10% in the monsoon quarter against 6.5% the quarter before, driven by infrastructure, urban housing, data centres and private capex. Management expects strong volume growth until March 2029.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Cement demand is resilient, and we shall keep growing very strong."
+   },
+   {
+    "condition": "Domestic coal is harder to get because Coal India is supplying power plants first, just as the company has cut pet coke to about 25% of its fuel mix.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Domestic coal is squeezed because Coal India is first catering to the domestic TPP."
+   },
+   {
+    "condition": "The monsoon was very weak, which kept construction sites working this quarter but may soften rural housing demand later in drought-hit areas.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Weak monsoon can hurt farm incomes and, with a lag, rural housing."
+   }
+  ],
+  "summary": "The one thing that is truly new at UltraTech is Ultravolt, a wires and cables business launched on 3 September 2026 with ₹1,800 crore of approved capex. It has no disclosed revenue yet, and management calls its contribution so far not material. Management's target of ₹10,000 crore of revenue at full ramp-up, which it says is ₹16,000-18,000 crore at today's copper prices, would be roughly 10-19% of the current ₹95,572 crore of sales, with maturity expected around fiscal 2028; margins are not stated. Everything else is more of the same business at larger scale: capacity going from 210.1 mtpa to about 243 mtpa by FY28, a further 30 mtpa for ₹13,779 crore approved on 14 December 2026 for FY29-FY31, and the India Cements and Kesoram assets now fully under the UltraTech brand with a target of ₹1,000 EBITDA per ton at India Cements by early 2028. Among the smaller lines, construction chemicals grew 48% and ready-mix concrete 29% in Q2 FY27, but neither is new. The industry backdrop has changed on both sides: demand is running near 10% and prices are about 5% above the Q2 average, while the West Asia conflict has lifted fuel cost per tonne by 14% year on year. Still unproven are Ultravolt's sales and profitability, whether price increases will fully cover fuel costs on the way to the ₹1,400 per ton EBITDA goal, and whether net debt to EBITDA falls back below 1x from 1.26x.",
+  "nothing_new_because": null
+ }
+}

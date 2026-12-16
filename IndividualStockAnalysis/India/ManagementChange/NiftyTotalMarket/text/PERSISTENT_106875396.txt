@@ -1,0 +1,155 @@
+NSE & BSE / 2026-27 / 177
+December 1, 2026
+The Manager,
+Corporate Services,
+National Stock Exchange of India Limited
+Exchange Plaza, Bandra Kurla Complex,Bandra (E),
+Mumbai 400 051
+
+The Manager,
+Corporate Services,
+BSE Limited
+P J Towers, Dalal Street,
+Mumbai 400 001
+
+Ref: Symbol: PERSISTENT
+
+Ref: Scrip Code: 533179
+
+Dear Sir/Madam,
+Sub: Press Release titled ‘Persistent Launches Forward Deployed Engineering Program
+Integrated with Microsoft Foundry to Accelerate Enterprise Agentic AI Adoption’
+We wish to inform you that Persistent Systems Limited (the ‘Company’) has made a press release
+dated December 1, 2026, titled ‘Persistent Launches Forward Deployed Engineering Program Integrated
+with Microsoft Foundry to Accelerate Enterprise Agentic AI Adoption’.
+A copy of the Press Release is enclosed for your reference.
+This is for your information and records.
+Thanking you,
+Yours Sincerely,
+For Persistent Systems Limited
+Digitally signed by
+
+Amit
+Amit Murari Atre
+2026.12.01
+Murari Atre Date:
+13:29:07 +05'30'
+
+Amit Atre
+Company Secretary
+ICSI Membership No.: ACS 20507
+Encl.: As above
+
+Persistent Systems Limited, Bhageerath, 402 Senapati Bapat Road, Pune 411 016, Maharashtra, India
+CIN - L72300PN1990PLC056696
+Tel: +91 (20) 6703 5555 | Fax - +91 (20) 6703 6003 | E-mail - info@persistent.com | Website - www.persistent.com
+
+
+Persistent Launches Forward Deployed
+Engineering Program Integrated with Microsoft
+Foundry to Accelerate Enterprise Agentic AI
+Adoption
+Accelerates enterprise AI adoption through Microsoft Copilot, Agentic AI
+platforms and an embedded engineering program to help clients scale AI from
+experimentation to production
+December 1, 2026
+San Jose, CA and Pune, India
+
+News Summary
+Persistent Systems (BSE: 533179 and NSE: PERSISTENT), a global Digital Engineering and
+Enterprise Modernization leader, today announced a collaboration for a Forward Deployed
+Engineering (FDE) program designed to accelerate the design, deployment and
+operationalization of enterprise-grade AI solutions built on Microsoft Azure. The program
+embeds highly skilled Persistent engineering teams within client organizations to help
+enterprises integrate AI into business operations at scale.
+Enterprises are moving beyond experimentation to integrate Agentic AI into the systems,
+workflows and decisions that drive business performance. Persistent is helping organizations
+implement AI securely and responsibly across the enterprise, building on Microsoft Foundry and
+Microsoft Copilot platforms.
+Persistent brings core and engineering depth, business context and coordinated execution
+across teams and workflows to its work with Microsoft AI technologies. Based on its experience
+with implementing various AI scenarios in enterprises, Persistent has designed a specialized AIfirst engineering and delivery framework that will serve as the foundation for developing
+differentiated AI solutions for enterprise customers, integrating agentic workflows, governance
+and operating models.
+The FDE program strengthens Persistent's position in enterprise AI while helping clients
+accelerate intelligent automation and AI-enabled workflows. It embeds senior Persistent
+engineers to work closely with clients leveraging Microsoft Azure, Microsoft Foundry, Microsoft
+© 2026 Persistent Systems Ltd. All rights reserved.
+
+1
+
+
+Copilot Studio and GitHub capabilities, creating a direct connection between platform innovation
+and enterprise implementation. It helps organizations rapidly validate emerging capabilities and
+accelerate the deployment of emerging Microsoft AI capabilities into enterprise environments.
+Through this FDE program, Persistent will be:
+\
+
+\
+\
+
+\
+\
+
+Building and deploying enterprise-grade multi-agent systems and Agentic Copilot
+experiences on Microsoft Foundry alongside Microsoft Copilot Studio and Microsoft Agent
+Framework, enabling intelligent agents to initiate, coordinate and execute workflows across
+HR, finance, supply chain, customer service and software development.
+Scaling high-value use cases across banking and financial services, healthcare,
+manufacturing and hi-tech.
+Developing reference architectures that define how autonomous agents interact with
+enterprise data, security controls, compliance frameworks and human oversight
+mechanisms.
+Establishing evaluation frameworks that help organizations assess Agentic AI performance,
+reliability, safety and business impact across production environments.
+Accelerating enterprise adoption through engineering-led implementation approaches
+supported by Persistent's AI platform, AI accelerators and Microsoft Azure infrastructure.
+
+As Agentic AI becomes part of day-to-day operations, enterprises will need new governance
+and operating frameworks to manage it effectively. Persistent is helping clients prepare for this
+shift while enabling AI to deliver measurable business value across the enterprise.
+Sandeep Kalra, Chief Executive Officer & Executive Director, Persistent
+“For decades, technology has helped organizations automate processes, connect systems, and
+improve how work gets done. The next chapter is about redesigning work itself. As intelligent
+agents become part of everyday operations, enterprises will need new ways to orchestrate
+people, systems, and decisions with trust and precision. Our Forward Deployed Engineering
+program brings together Persistent’s engineering expertise, Microsoft Azure and Microsoft
+Copilot technologies and deep client collaboration to operationalize AI at scale and transform
+innovation into measurable business value.”
+Puneet Chandok, President, Microsoft India & South Asia
+“As organizations move from AI experimentation to enterprise-wide transformation, the focus is
+shifting from individual use cases to how intelligent agents can be embedded across business
+processes, workflows, and decision-making. Built using Microsoft Foundry and Microsoft
+Copilot, Persistent's Forward Deployed Engineering program can help customers accelerate the
+deployment of agentic AI while maintaining the security, governance, and trust required for
+production-scale adoption. We are helping organizations translate AI ambition into measurable
+business outcomes and reimagine how work gets done.”
+
+© 2026 Persistent Systems Ltd. All rights reserved.
+
+2
+
+
+About Persistent
+Persistent Systems (BSE: 533179 and NSE: PERSISTENT) is a global services and solutions company delivering AI-led, platformdriven Digital Engineering and Enterprise Modernization to businesses across industries. With over 29,500 employees located in 21
+countries, the Company is committed to innovation and client success. Persistent offers a comprehensive suite of services, including
+software engineering, product development, data and analytics, CX transformation, cloud computing, and agentic business automation.
+The Company is part of the MSCI India Index and is included in key indices of the National Stock Exchange of India, including the Nifty
+Midcap 50, Nifty IT, and Nifty MidCap Liquid 15, as well as several on the BSE such as the S&P BSE 100 and S&P BSE SENSEX Next
+50. Persistent has been named one of America’s Greatest Workplaces in Tech 2026 by Newsweek and Plant A Insights Group. The
+Company is also a constituent of the Dow Jones Best-in-Class World Index. Persistent has achieved carbon neutrality, reinforcing its
+commitment to sustainability and responsible business practices. As a participant of the United Nations Global Compact, the Company
+is committed to aligning strategies and operations with universal principles on human rights, labor, environment, and anti-corruption, as
+well as take actions that advance societal goals. With a 22% YoY growth in brand value, Persistent has been recognized as the Fastest
+Growing IT Services brand globally in the 2026 Brand Finance IT Services 25 report, among the world’s Top 25 IT Services brands and
+ranks as the 12th strongest brand.
+www.persistent.com
+Forward-looking and Cautionary Statements
+For risks and uncertainties relating to forward-looking statements, please visit persistent.com/FLCS
+For Media Queries: media@persistent.com
+
+© 2026 Persistent Systems Ltd. All rights reserved.
+
+3
+
+

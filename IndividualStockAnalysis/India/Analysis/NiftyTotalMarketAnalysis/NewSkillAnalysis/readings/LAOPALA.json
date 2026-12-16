@@ -1,0 +1,615 @@
+{
+ "symbol": "LAOPALA",
+ "stamp": "f70727e963677f1e78901cc835df2be9",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:35:16",
+ "usage": {
+  "input": 100848,
+  "output": 6320,
+  "seconds": 57
+ },
+ "cost_usd": 1.059584,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 324.0,
+   "sales_prev_ttm_cr": 324.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 101.0,
+   "sales_growth_latest_quarter": 0.10989010989010994,
+   "opm_pct": 36.0,
+   "industry": "Glass - Consumer",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 1225
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — 'ESG Rating' assigned by SES ESG Research Pvt. Ltd.",
+    "doc_id": "106494775",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Outcome of Board Meeting — La Opala RG Limited has submitted to the Exchange the Outcome of Board meeting held on February 14, 2026 for approval of the financial results for the period ended December 31, 2025.",
+    "doc_id": "106535825",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "General Updates — Investor Presentation for the third quarter and nine months ended December 31, 2025.",
+    "doc_id": "106535846",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Updates — ''Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106541263",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106541267",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106541276",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106541279",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106543582",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106543586",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106545662",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106545668",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106547351",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106547355",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106550479",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106550483",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106560444",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106560449",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106562422",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106562430",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106574482",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106574488",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Outcome of Board Meeting — La Opala RG Limited has submitted to the Exchange the Outcome of Board Meeting pertaining to financial results for the period ended March 31, 2026.",
+    "doc_id": "106649516",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Appointment — Appointment of Ms. Suparna Chakrabortti as Non- Executive Independent Director of the Company for a second term of 5 consecutive years commencing from January 27, 2027, subject to the approval of the shareholders at the ensuing 39th AGM of the Company.",
+    "doc_id": "106649586",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Updates — ''Investor Presentation on the Audited Financial Results for the quarter and financial year ended March 31, 2026'.",
+    "doc_id": "106649629",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106653605",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106653611",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106656111",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106656114",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106658787",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106658791",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Appointment — Appointment of Mr. Saradindu Dutta as an Additional Director designated as Non-Executive Independent Director of the Company for a term of five consecutive years commencing from July 8, 2026, subject to the approval of the shareholders at the ensuing 39th AGM of the Company.",
+    "doc_id": "106690406",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Change in Management — Change in Designation of Mr. Abhyuday Jhunjhunwala, being a Relative of Directors of the Company, from ''General Manager- Business Development'' to ''Vice President - Business Development'' designated a ''Senior Management Personnel'' and thereby holding an office or place of profit in the Company",
+    "doc_id": "106690408",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'Intimation of deduction of Tax at Source (TDS) on Dividend to be declared for the FY 2025-26- Communication to Shareholders'.",
+    "doc_id": "106700424",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — Intimation of the 39th Annual General Meeting of the Company scheduled to be held on Thursday, August 27, 2026 at 2:00 P.M. (IST) through VC/OAVM",
+    "doc_id": "106717156",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — Date of Payment of Dividend for the financial year 2025-26.",
+    "doc_id": "106717191",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — letters sent to those shareholders whose email addresses are not registered with the Company/ RTA/ DPs containing the web-link including the exact path from where the Annual Report of the Company for the FY 2025-26 can be accessed in accordance with the requirements of Regulation 36(1)(b) of the SEBI LODR Regulations, 2015. A copy of the said letter is enclosed herewith.",
+    "doc_id": "106724390",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — La Opala RG Limited has submitted to the Exchange the Outcome of Board Meeting held on August 12, 2026 pertaining to financial results for the quarter ended June 30, 2026.",
+    "doc_id": "106739796",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — Investors' Presentation for the first quarter ended June 30, 2026.",
+    "doc_id": "106739966",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — La Opala RG Limited has informed the Exchange that Crisil ESG Ratings & Analytics Ltd. vide its email dated August 31, 2026 has voluntarily assigned a ESG Rating of Crisil ESG 58 to the Company.",
+    "doc_id": "106764098",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106783294",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106783301",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106784421",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106784452",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — La Opala RG Limited has submitted to the Exchange, the outcome of Board Meeting held on November 13, 2026 regarding financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106859523",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Retirement — Retirement of Mr. Alok Pandey from the position of Chief Financial Officer of the Company with effect from the close of business hours of December 31, 2026 and he shall consequently cease to be a Key Managerial Personnel effective December 31, 2026.",
+    "doc_id": "106859579",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — Investors' Presentation for the second quarter and half year ended September 30, 2026.",
+    "doc_id": "106859623",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106865074",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106865076",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106867550",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106867553",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106868988",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106869002",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "La Opala RG makes and sells opal glass tableware (dinner sets, plates, bowls, tea and coffee sets) under the La Opala and Diva brands, 24% lead crystal barware and vases under Solitaire, and a borosilicate glass storage and bakeware range called Cook Serve Store. It sells to Indian households and the hotel and restaurant trade through more than 265 distributors and over 23,000 retailers, and it exports to more than 40 countries; export earnings were ₹35.74 crore in 2025-26 against revenue from operations of ₹309.06 crore. The documents give no split of sales by brand or product. Opalware capacity is 31,000 tonnes a year at Sitarganj, Uttarakhand; the Madhupur, Jharkhand plant now makes only crystalware (1,000 tonnes) after its opalware operations were suspended in 2025-26.",
+  "new": [
+   {
+    "name": "Cook Serve Store borosilicate storage and bakeware",
+    "kind": "product",
+    "what": "This is a range of borosilicate glass storage and bakeware containers, a different material and use from the company's opal tableware and crystal. The annual report lists it as one of four brands and names 'category expansion' as a growth route. It gives no launch date, sales, capacity or target for the range, and does not say where it is made.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated in the documents; it is listed as an existing brand in the 2025-26 annual report.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no figure of any kind for this range.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The annual report describes the range but states no revenue, capacity, target or market size for it, so there is nothing to size it against sales of ₹324 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "This range includes 100% borosilicate glass storage and bakeware containers that are airtight, space-efficient, oven-safe, and ideal for cooking, serving, baking, and storage, meeting the evolving needs of modern kitchens."
+     },
+     {
+      "doc": "R1",
+      "quote": "Made from toughened borosilicate glass, this range offers practical solutions for cooking, baking, serving, storing, and organising modern kitchens."
+     }
+    ],
+    "watch": "Nothing in the documents shows that this range sells in meaningful volume or that the company is investing behind it."
+   },
+   {
+    "name": "Online, marketplace and quick-commerce selling",
+    "kind": "customer_class",
+    "what": "The company says it now sells through online marketplaces and quick commerce alongside modern trade and traditional retail. Management calls online a growth avenue that is gaining momentum and reaches younger buyers. No online sales figure or share is given.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated; described as continuing to gain momentum during 2025-26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Online sales were 24.7% of global tableware retail revenue in 2025; Indian quick commerce of USD 7-8 billion last year is expected to reach USD 65-70 billion by 2030 (both as cited in the annual report)."
+    },
+    "numbers_note": "The market figures are for global tableware retail and Indian quick commerce as a whole, not for the company or for Indian opalware.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The company states no online revenue, share or target; the only figures are industry-wide ones, which cannot be converted into a share of its ₹324 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The online channel continued to gain momentum and provided an opportunity to engage with a younger generation of consumers."
+     },
+     {
+      "doc": "R1",
+      "quote": "Our omnichannel strategy will remain an important focus as we continue strengthening our online and offline engagement."
+     }
+    ],
+    "watch": "Online sales may simply replace sales through existing retailers, and the documents give no numbers to show otherwise."
+   },
+   {
+    "name": "Rebuilt distribution network",
+    "kind": "geography",
+    "what": "Over the past two years the company reorganised its distributor network, adding presence in underpenetrated markets, and says the exercise was substantially completed in 2025-26. It is the same products through the same kind of channel, so it is not a new business. It is what management points to for a return to growth after revenue fell 6.87% in 2025-26.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Undertaken over the two years to 2025-26; substantially completed during 2025-26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figure is attributed to the distribution change. From the reported results supplied, latest-quarter sales were ₹101 crore, up 11.0% on a year earlier, while sales of the last four quarters were flat at ₹324 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It affects the whole existing business and not a separable slice, and the documents give no target for the added sales.",
+    "earnings_effect": "Management says these investments 'may not immediately be reflected in headline financial numbers'. EBITDA margin rose to 37.31% in 2025-26 from 33.41% even as revenue fell.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During 2025-26, we substantially completed this exercise by expanding our presence across underpenetrated markets, strengthening channel partnerships and improving execution across our distribution ecosystem."
+     },
+     {
+      "doc": "R1",
+      "quote": "As the current financial year has unfolded, the business has showed encouraging signs of renewed momentum."
+     }
+    ],
+    "watch": "One quarter of 11% growth follows a year of decline, and new competitors are still entering the category."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "New organised competitors are entering opalware; the company says it will not respond with aggressive price cuts.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Increasing participation from organised players is heightening competitive pressures across the market."
+   },
+   {
+    "condition": "Geopolitical conflict disrupted exports and the supply chain in the last quarter of 2025-26; export earnings fell to ₹35.74 crore from ₹43.36 crore.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "This was further exacerbated by geopolitical tensions, particularly the ongoing conflict involving the United States, Israel and Iran, which significantly impacted the Company’s export operations during the last quarter of the financial year."
+   },
+   {
+    "condition": "Households are trading up from steel and occasional-use crockery to everyday premium tableware, expanding organised opalware.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Rising incomes, urbanisation, premiumisation of lifestyles and growing demand for quality tableware continue to expand the organised opalware market."
+   },
+   {
+    "condition": "Growth of e-commerce and quick commerce as a route to buyers.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The rapid growth of e-commerce channels offers opportunities to enhance online reach and deepen customer engagement."
+   },
+   {
+    "condition": "Lower dependence on imported tableware favours domestic makers.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Lower dependence on imports is creating greater opportunities for domestic manufacturers to strengthen their market presence."
+   }
+  ],
+  "summary": "Little at La Opala is genuinely new. The documents show no new business line, order, partnership, acquisition or added capacity; the only capacity change is that opalware operations at the Madhupur plant were suspended in 2025-26. The two adjacent items are the Cook Serve Store borosilicate range and online and quick-commerce selling, and the company gives no revenue, share or target for either, so neither can be sized against sales of ₹324 crore. What management presents as changed is a rebuilt distributor network, substantially completed in 2025-26, which is more of the same business. Revenue fell 6.87% to ₹309.06 crore in 2025-26 and profit after tax fell 4.43% to ₹92.30 crore, though EBITDA margin rose to 37.31%. The latest quarter's sales of ₹101 crore were up 11.0%, but four-quarter sales are flat, so the recovery is unproven. The main new industry condition works against the company: new organised entrants, to which it says it will not respond on price. Only the opening part of the annual report and filing headers were available; no call transcript or presentation text was supplied.",
+  "nothing_new_because": null
+ }
+}

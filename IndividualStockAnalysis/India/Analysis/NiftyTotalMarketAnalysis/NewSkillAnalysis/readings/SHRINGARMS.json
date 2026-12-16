@@ -1,0 +1,668 @@
+{
+ "symbol": "SHRINGARMS",
+ "stamp": "0fabb860566fb5aeb5588244a4822e74",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:52:47",
+ "usage": {
+  "input": 83685,
+  "output": 12741,
+  "seconds": 115
+ },
+ "cost_usd": 1.17912,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2752.0,
+   "sales_prev_ttm_cr": 1604.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 819.0,
+   "sales_growth_latest_quarter": 0.54820415879017,
+   "opm_pct": 7.0,
+   "industry": "Gems, Jewellery And Watches",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 1165
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852652",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106649390",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538130",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845537",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106739616",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Shringar House of Mangalsutra Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106440452",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Board meeting held on November 12, 2025.",
+    "doc_id": "106440551",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Press Release in respect of Unaudited Financial Results for the quarter and half-year endedSeptember 30, 2025\".",
+    "doc_id": "106440752",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106440758",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106506367",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a press release dated January 23, 2026, titled \"Press Release for inauguration of new Branch office in Pune Maharashtra\".",
+    "doc_id": "106506395",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Shringar House of Mangalsutra Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106530188",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106530267",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"Press Release on Financial results for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106530499",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Updates — 'Investor Presentation '.",
+    "doc_id": "106530506",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106542665",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Press Release — a press release dated February 23, 2026, titled \"Submission of Press release for shifting of manufacturing facility.\".",
+    "doc_id": "106542670",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — Intimation about demise of Shri. Natwarlal Thadeshwar, relative (Father) of Promoter, Mr. Chetan Thadeshwar and person belonging to the Promoter Group under Regulation 30 and 31A(6)(c) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Pursuant to Regulation 30 and 31A(6)(c) of SEBI LODR Regulations 2015",
+    "doc_id": "106544658",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106557530",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Product launch — Product launch",
+    "doc_id": "106582619",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Press Release — a press release dated April 07, 2026, titled \"Submission of Press Release for Launch of New Product Category Bridal Jewelry (Bridal Set)\".",
+    "doc_id": "106582638",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Shringar House of Mangalsutra Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106641953",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"Press Release in respect of Audited Financial Results for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106642232",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106661339",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Cessation — Cessation of Mr Jay Satikuvar as Other of the company w.e.f. Jun 11, 2026.",
+    "doc_id": "106661354",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Change in Management — change in Management- Appointment of Internal Auditor",
+    "doc_id": "106668187",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 19, 2026.",
+    "doc_id": "106668192",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Cessation — Cessation of Mr Hitesh Khandelwal as Other of the company w.e.f. August 17, 2026.",
+    "doc_id": "106678027",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106678036",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106678043",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Shringar House of Mangalsutra Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106739500",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Press Release in respect of Un-audited Financial Results for the quarter ended June 30, 2026\".",
+    "doc_id": "106739666",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106748068",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Cessation — Cessation of Mr Hitesh Khandelwal as Other of the company w.e.f. August 17, 2026.",
+    "doc_id": "106748077",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — the convening of the 17th Annual General Meeting of the Members of the Company for the Financial Year 2025-26.",
+    "doc_id": "106758540",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Letter to shareholders in relation to Integrated Annual Report of the Company for the financial year 2025-26 (Weblink)",
+    "doc_id": "106768159",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Press Release — a press release dated October 05, 2026, titled \"Press Release Intimation of Award received \".",
+    "doc_id": "106807238",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Shringar House of Mangalsutra Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106845369",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 04, 2026.",
+    "doc_id": "106845494",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Submission of Press Release in respect of Un-audited Financial Results for the quarter and Half yearly ended 30th September, 2026\".",
+    "doc_id": "106845546",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Disclosure pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding the proposed Incorporation of a Wholly Owned Subsidiary",
+    "doc_id": "106845554",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Shringar House of Mangalsutra designs and makes gold mangalsutras (18, 22 and 24 karat) in one Mumbai factory and sells them business-to-business to jewellery retailers; it calls itself the largest B2B mangalsutra maker in India. Sales were ₹2,245.8 crore in FY26 and ₹1,367.2 crore in the first half of FY27, with 51% from corporate chains (Titan/Tanishq, Malabar, Reliance, Aditya Birla's Indriya, Joyalukkas, Kalyan and others) and 49% from independent jewellers. Almost all reported revenue is outright sale of jewellery; job work on gold supplied by clients (Tanishq is entirely on this basis) adds only labour charges to revenue, ₹28 crore in FY26. Mangalsutras are still the bulk of the business, with bridal jewellery, started in April 2026, at about 10%.",
+  "new": [
+   {
+    "name": "Bridal jewellery segment",
+    "kind": "business_line",
+    "what": "The company launched bridal jewellery sets as a new product category on 7 April 2026, after six decades of making only mangalsutras. It sells them only to large chains, starting with Tanishq and Malabar, and says it now has tie-ups with three or four companies. Within about six months management puts bridal at roughly 10% of the business, and it has hired separate designers and artisans for it.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched 7 April 2026; first lot delivered to Titan in May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 10,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management says bridal could reach a level comparable to the core mangalsutra business within two to two-and-a-half years (November 2026); in May 2026 it said about one-third of revenue this year could come from bridal.",
+     "market": "Bridal jewellery market in India of INR 3,059 billion in 2023 (about ₹3.06 lakh crore), projected at INR 4,200 billion (about ₹4.2 lakh crore) by 2028 per the Redseer report cited in the presentation; management says bridal is 60% of the total jewellery market."
+    },
+    "numbers_note": "The 10% share is management's spoken figure. On the November call it was first described as a share of manufacturing volume and later as a share of turnover; no rupee revenue for bridal was given, and management offered to provide it separately. Part of bridal is job work, which does not show in revenue.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Bridal reached about 10% of the business within six months of launch, and management says it could match the mangalsutra business within two to two-and-a-half years, which would make it close to half of sales. This rests on management's statement, not on any order book or revenue figure.",
+    "earnings_effect": "No separate margin is stated for bridal. Management says it earns about the same under outright sale and job work, and that bridal growth would take the company above its 30% growth guidance. Employee cost rose to ₹6.7 crore in Q2 FY27 from ₹4.0 crore a year earlier, partly from hiring for bridal.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It is quite significant that, within just 4 to 6 months, this product has accounted for 10% of our total turnover and this is even before factoring in the figures from our job-work operations."
+     },
+     {
+      "doc": "T2",
+      "quote": "Looking ahead over the next three years, we anticipate the bridal segment growing to be on par with our Mangalsutra business or perhaps even surpassing it."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, within our entire manufacturing operations, the bridal jewellery segment accounts for approximately 10%."
+     }
+    ],
+    "watch": "The company has not disclosed bridal revenue in rupees, the 10% figure is loosely defined, and the May target of one-third of revenue this year sits well above the 10% reported six months in."
+   },
+   {
+    "name": "New Kandivali factory: capacity up from 2,500 kg to 4,000 kg",
+    "kind": "capacity",
+    "what": "The company moved its only factory from Lower Parel to a larger site in Kandivali, Mumbai, and restarted production there on 23 February 2026. Installed capacity rose 60%, from 2,500 kg to 4,000 kg a year, for about ₹15 crore funded from internal accruals. The old plant ran at 87% of blended capacity in FY26, so the new space is what lets the company add bridal jewellery and keep growing volumes.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Board approval 11 February 2026; production at the new site from 23 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 15,
+     "target": "Management expects to ramp up production in the coming quarters and reaffirmed guidance of approximately 30% growth over the next two to three years.",
+     "market": null
+    },
+    "numbers_note": "FY26 in-house production was 2,286 kg against blended capacity of 2,625 kg. Quantity sold in the first half of FY27 was 968 kg, up 10% on the year. The company also buys finished goods from outside, so capacity does not map one-to-one to sales.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The added 1,500 kg is 37.5% of the enlarged 4,000 kg capacity, and headroom over FY26 production of 2,286 kg is about 1,700 kg. If filled, the new capacity would carry more than a quarter of volumes, but it overlaps with the bridal segment and is not additional to it.",
+    "earnings_effect": "The company aims to improve profitability through higher capacity utilisation and efficiency, but no margin figure is given. Headcount and employee costs are rising with the larger plant, and depreciation rose to ₹1.4 crore in Q2 FY27 from ₹0.8 crore.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Firstly, we executed a major expansion of our manufacturing capabilities during the fourth quarter, resulting in a meaningful increase in production capacity from 2,500 kgs to 4,000 kgs."
+     },
+     {
+      "doc": "P1",
+      "quote": "Approx. ₹15 crore invested via internal accruals to expand capacity, upgrade machinery, improve efficiency, and meet growing demand."
+     },
+     {
+      "doc": "T1",
+      "quote": "Sir, as I mentioned, we have already increased our capacity from 2.5 to 4 tonnes; consequently, we will need to increase our headcount."
+     }
+    ],
+    "watch": "Volumes grew only 10% in the first half of FY27, so the 60% capacity increase is far from being filled and most of the revenue growth is coming from the gold price."
+   },
+   {
+    "name": "Wholly owned subsidiary for affordable jewellery (9-karat, silver, lab-grown diamonds) including online B2C",
+    "kind": "business_line",
+    "what": "On 4 November 2026 the board approved setting up a wholly owned subsidiary to make and sell jewellery the parent does not make: 9-karat gold, silver, platinum, lab-grown and real diamonds, priced around ₹50,000 and below. It will sell both to businesses and directly to consumers, starting online, which is the company's first step outside B2B. Management expects to incorporate it, register brands and launch within two to three months.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval on 4 November 2026; not yet incorporated at the time of the call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expects to execute everything within two to three months and says the profit potential is three to four times higher than the existing business, with turnover not matching the Shringar line at the initial stage.",
+     "market": null
+    },
+    "numbers_note": "Management said the subsidiary would start with a very small fund of about ₹2 crore to ₹5 crore at most; the upper figure is read from a garbled transcript. No revenue target was given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue target, and management itself says turnover will not match the main business at first. Initial funding of a few crore compares with trailing sales of ₹2,752 crore.",
+    "earnings_effect": "Management says the B2C segment offers significantly higher profitability, with profit potential three to four times higher, but turnover will be small initially.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Regarding the timeline, we just received board approval for this yesterday."
+     },
+     {
+      "doc": "T1",
+      "quote": "In fact, the profit potential here is three to four times higher."
+     },
+     {
+      "doc": "T1",
+      "quote": "Of course, the turnover won't match that of the Shringar line at this initial stage, we will be focusing on smaller, accessible B2C items."
+     }
+    ],
+    "watch": "Nothing has been built or sold yet, the company has no experience in consumer retail, diamonds or silver, and it said on the February 2026 call that it did not understand the diamond market."
+   },
+   {
+    "name": "Shift of the customer base to corporate jewellery chains",
+    "kind": "customer_class",
+    "what": "The share of revenue from organised chains has risen from 34% in FY25 to 49% in FY26 and 51% in the first half of FY27, and management is targeting 65%. The customers are not new, as most have bought from the company for over a decade, but the mix change is large and fast. It matters because chains pay on fixed dates and are opening stores quickly, which management says will speed up its cash cycle.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Share was 30% in FY23 and 34% in FY25; the sharp rise came in FY26",
+    "numbers": {
+     "revenue_cr": 1100,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 51,
+     "growth_pct": 57,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management is targeting to scale the corporate business share from 51% to 65% in the coming days.",
+     "market": "Leading brands plan to add an estimated 400-440 new retail outlets in the near to mid-term, per the CareEdge report cited in the presentation."
+    },
+    "numbers_note": "Corporate revenue of ₹1,100 crore is the FY26 figure from the presentation chart; 57% is the stated annual growth rate from FY23 to FY26; 51% is the share for the first half of FY27. Management also mentioned 63% as the level it is moving toward.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Corporate clients are already 51% of first-half FY27 revenue and management targets 65%.",
+    "earnings_effect": "No margin difference is stated. Management says corporate payments are faster and more reliable and that this will improve the business rolling cycle by at least 1.5 times, helping cash flow. Operating cash flow was still negative at ₹77.9 crore in the first half of FY27, against negative ₹412.1 crore a year earlier.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "By doing so, We are targeting to scale our corporate business share from 51% to 65% in the coming days."
+     },
+     {
+      "doc": "T3",
+      "quote": "The share of corporate client in our 9-month revenue was 50% up from 34% in financial year 25."
+     },
+     {
+      "doc": "T1",
+      "quote": "While the ratio during the IPO was only 35% with corporates, today we are at 51% and are moving toward 63%."
+     }
+    ],
+    "watch": "There are no fixed offtake agreements with these chains, Malabar alone was 17% of FY26 revenue, and trade receivables rose to ₹357.6 crore in September 2026 from ₹235.7 crore in March."
+   },
+   {
+    "name": "Conversion of chain customers from job work to outright sale",
+    "kind": "customer_class",
+    "what": "Some chains used to hand the company gold in advance and pay only labour charges, which keeps the gold value out of reported revenue. Management says Aditya Birla's Indriya and Reliance have moved to buying outright, and it is negotiating the same with Tanishq, which is still entirely on job work. Each conversion lifts reported sales sharply for the same weight of jewellery, but the company must then fund the gold itself.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Birla and Reliance conversions reported in May 2026; Tanishq negotiation ongoing",
+    "numbers": {
+     "revenue_cr": 28,
+     "revenue_period": "FY26 job-work revenue (labour charges only)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management said selling 0.7 tonnes to a client outright instead of on job work could add approximately INR1,200 crores to annual turnover from each such client.",
+     "market": null
+    },
+    "numbers_note": "Job-work revenue was ₹26 crore in FY25 and ₹28 crore in FY26. Management said Titan gets about 0.7 tonnes a year made on job work, and that about 30% of bullion needs comes through advance gold. The ₹1,200 crore figure is management's spoken illustration, not a contract.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management's own illustration is about ₹1,200 crore of added annual turnover per client converted at 0.7 tonnes, against trailing sales of ₹2,752 crore. This applies only if Tanishq converts, which is still under negotiation.",
+    "earnings_effect": "Management says outright sale earns more: an example margin of 6% against 4.5% to 5% when the client supplies the gold, and two to three times the profit on the same volume. It needs the company's own working capital and adds gold price exposure that must be hedged.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Definitely, today Birla is converted from job work to outright, Reliance is converted to job work to outright, and Indriya also Birla's that is also converted into outright."
+     },
+     {
+      "doc": "T2",
+      "quote": "We are in the negotiations with Tanishq as well for conversion of job work into outright."
+     },
+     {
+      "doc": "T2",
+      "quote": "Therefore, an outright sale is always more beneficial for us than undertaking job work."
+     }
+    ],
+    "watch": "Tanishq had not converted as of November 2026, and outright sales tie up working capital, which absorbed ₹408 crore in FY26 and a further ₹159.5 crore in the first half of FY27."
+   },
+   {
+    "name": "Lightweight gold jewellery collections (Aura, Shimmer, Imperia, Prism)",
+    "kind": "product",
+    "what": "At the IIJS Bharat Premiere 2026 trade show the company launched four lightweight gold jewellery collections under the theme 'SHRINGAR NXT', alongside its bridal collection. The presentation describes this as an expansion beyond mangalsutras into the broader gold jewellery segment. No sales figures are given for these collections.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched at IIJS Bharat Premiere 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, orders or target for these collections.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Marked a strategic expansion beyond its core mangalsutra portfolio, strengthening its presence in the broader gold jewellery segment through innovative designs and evolving product offerings."
+     }
+    ],
+    "watch": "This is a trade-show launch with no stated orders or sales, so it may prove to be a design refresh and not a separate business."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "First bridal jewellery orders, starting with Tanishq (Titan), with the first lot delivered in May 2026; no value was disclosed",
+    "customer": "Titan Company (Tanishq)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "But when I talk about bridal, it is just with the Titan initially because it is still a baby, it has just started but we have got good orders."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Three or four corporate jewellery chains (Tanishq and Malabar Gold and Diamonds are named)",
+    "what": "Supply tie-ups for the new bridal jewellery segment",
+    "opens": "Entry into bridal jewellery through existing large-chain customers",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "I am also pleased to share that in this new segment, we have already established tie-ups with three or four companies."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Five third-party facilitators (Nagpur, Agra, Durg, Ahmedabad, Pune)",
+    "what": "Facilitators carry and show the company's designs to local jewellers in markets it does not serve directly",
+    "opens": "Reach into smaller towns and jewellers not yet buying from the company",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "As part of this strategy, we have already partnered with 5 third-party facilitators, who will represent us in reaching both existing and potential clients with our design portfolio, enabling deeper market penetration and geographic expansion."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Organised jewellery chains are expanding store counts quickly and taking share from independent jewellers, and they are the company's main customers",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Unorganized jewellers are unable to keep pace with volume growth, whereas corporates are growing alongside volume."
+   },
+   {
+    "condition": "Gold prices have risen sharply, which lifts the company's revenue and its percentage-based making charges even though volumes grew only about 10%",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "If gold prices increase, our profitability actually improves."
+   },
+   {
+    "condition": "High and volatile gold prices are making consumers cautious and pushing demand toward lighter, cheaper pieces",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We are also seeing growing preferences for organized and branded jewellery, while volatility and uncertainty in gold price have made consumers more cautious about their spending."
+   },
+   {
+    "condition": "Gold import duty was raised back to 15% from 6% in 2026; management says it is absorbed into the gold price and has not hurt the business",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "Talking about the gold price duty, gold duty was initially set at 15%, later reduced to 6%, and has now been raised again to 15%."
+   },
+   {
+    "condition": "The number of weddings in India is rising each year, supporting demand for mangalsutras and bridal jewellery",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Thus, with the volume of weddings increasing by approximately 7% to 8% annually, the gold jewellery industry is also advancing and expanding at a corresponding pace."
+   }
+  ],
+  "summary": "The one genuinely new business here is bridal jewellery, launched in April 2026, which management says reached about 10% of the business within six months and could match the mangalsutra business in two to two-and-a-half years. No rupee figure for bridal has been disclosed, and the 10% is loosely defined. It is supported by a new factory that raised capacity from 2,500 kg to 4,000 kg for about ₹15 crore. A second new step, a subsidiary for 9-karat, silver and lab-grown diamond jewellery sold partly online to consumers, was only approved by the board on 4 November 2026 and has no sales or size attached. The largest change in the numbers is not a new product: corporate chains have gone from 34% of revenue in FY25 to 51%, and some have switched from job work to outright purchase, which inflates reported sales for the same weight of gold. Sales rose 59% in the first half of FY27 while volume rose only 10%, so most of the growth is the gold price, and the Q2 EBITDA margin was 6.7%. Still unproven are bridal's real revenue and margin, whether Tanishq converts to outright purchase, and whether operations can generate cash; operating cash flow was negative ₹77.9 crore in the first half of FY27, although management said on the call it had turned positive.",
+  "nothing_new_because": null
+ }
+}

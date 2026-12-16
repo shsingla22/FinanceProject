@@ -1,0 +1,82 @@
+--- CIM_19871_WebXMLFile_20261208_200816593_1.xml (the exchange's structured disclosure) ---
+NSESymbol: IXIGO ; Name Of The Company: LE TRAVENUES TECHNOLOGY LIMITED ; Scrip Code: 544192 ; MSEISymbol: NOTLISTED ; ISIN: INE0HV901016 ; Whether Disclosure Filed For Listed Entity: true ; Relationship With The Listed Entity: Listed Entity (self) ; Whether Event Or Information Is An Outcome Of Board Meeting: true ; Date Of Board Meeting: 2026-12-08 ; Start Time Of Board Meeting: 18:50:00 ; End Time Of Board Meeting: 19:15:00 ; Number Of Persons Or Entities For Whom Change Is Being Reported: 4 ; Date Of Report: 2026-12-08 ; Type Of Change: Cessation ; Category Of Cessation: Resignation ; Category For Change: Key Managerial Personnel ; Designation Of Designated Person: Others ; Description Of Other Designation: CEO - ixigo trains and ConfirmTkt ; Salutation Of Designated Person: Mr. ; Name Of Designated Person: Dinesh Kumar Kotha ; Effective Date Of Reason Of Change: 2026-12-08 ; Description Of Other Designation: COO - ixigo trains and ConfirmTkt ; Name Of Designated Person: Sripad Vaidya ; Type Of Change: Appointment ; Description Of Other Designation: CEO - Ground Transportation ; Name Of Designated Person: Lenin Koduru ; Brief Profile: Prior to this redesignation, Mr. Lenin Koduru served as CEO of AbhiBus (ixigo's bus business). He has been associated with AbhiBus since September 2008, with responsibility for technology and growth in the bus division. He holds a bachelor's degree in engineering from Karunya Institute of Technology and has experience in technology, banking and telecommunications. ; Description Of Other Designation: COO - Ground Transportation ; Name Of Designated Person: Rohit Sharma ; Brief Profile: Prior to this redesignation, Mr. Rohit Sharma served as COO of AbhiBus (ixigo's bus business). He has been associated with AbhiBus since October 2019, overseeing its operations and strategic initiatives. He has extensive experience in product management, business development, marketing and strategic planning. ; Salutation: Mr. ; Name Of The Person: Dinesh Kumar Kotha ; Designation Of Person: Others ; Description Of Other Designation Person: CEO - ixigo trains and ConfirmTkt ; Date On Which The Resignation Letter Was Received: 2026-12-08 ; Effective Date Of Resignation: 2026-12-08 ; Reason Of Resignation In Brief: Resignation to pursue opportunities outside the Company, following continued service beyond the Lock-in Period specified in the SPSHA. ; Name Of The Person: Sripad Vaidya ; Description Of Other Designation Person: COO - ixigo trains and ConfirmTkt ; Reason Of Resignation In Brief: Resignation to pursue opportunities outside the Company, following continued service beyond the Lock-in Period specified in the SPSHA
+
+--- Resignation_Letters_2.pdf ---
+Annexure E
+
+December 08, 2026
+To,
+The Chairman, Managing Director & Group CEO ,
+Le Travenues Technology Limited
+Second Floor, Veritas Building, Sector - 53,
+Golf Course Road. Gurugram - 122 002, Haryana , India.
+Dear Sir,
+
+Sub: Resignation from the office of Key Managerial Personnel and CEO - ixigo
+trains and ConfirmTkt
+My journey with Le Travenues Technology Limited (the "Company"), following the
+acquisition of Confirm Ticket Online Solutions Private Limited ("ConfirmTkt") pursuant to
+the Share Purchase and Shareholders Agreement dated January 31 , 2021, as amended
+("SPSHA") , has been a rewarding experience, particularly the opportunity to build and
+scale the trains business together.
+Over nearly six years, it has been a privilege to continue contributing to the Company's
+growth well beyond the lock-in period envisaged under our SPSHA. During this time, I
+have focused on building robust systems. processes and capabilities for the trains
+business, and I believe our group now has a well established solid foundation in our trains
+business across ixigo trains and ConfirmTkt.
+Having fulfilled the role and responsibilities I set out to deliver, and after much thought, I
+feel it is the right time for me to pursue new opportunities for growth outside the Company.
+Accordingly, I am submitting this letter to place on record my resignation from the office
+of Key Managerial Personnel effective December 08, 2026 and from the office of CEO ixigo trains and ConfirmTkt effective February 26, 2027 and request the management to
+initiate the process to relieve me of my responsibilities.
+I remain committed to ensuring a smooth transition and an orderly handover of my
+responsibilities and sincerely thank the Board, the management and my colleagues for
+their trust, support and collaboration throughout my tenure. I will always cherish having
+been part of the journey of ixigo.
+I wish the Company and the team continued success.
+Yours~r,y, (}
+
+/c~
+
+Dinesh Kumar Katha
+
+
+Annexure F
+
+December 08, 2026
+To,
+The Chairman, Managing Director & Group CEO,
+Le Travenues Technology limited
+Second Floor, Veritas Building, Sector - 53,
+Golf Course Road, Gurugram - 122 002, Haryana, India.
+Dear Sir.
+
+Sub: Resignation from the office of Kev Managerial Personnel and COO - ixigo
+trains and ConfirmTkt
+My journey with Le Travenues Technology Limited (the "Company"), following the
+acquisition of Confirm Ticket Online Solutions Private Limited ("ConfirmTkt") pursuant to
+the Share Purchase and Shareholders Agreement dated January 31, 2021, as amended
+("SPSHA"), has been a rewarding experience, particularly the opportunity to build and
+scale the trains business together.
+Over nearly six years, it has been a privilege to continue contributing to the Company's
+growth well beyond the lock-in period envisaged under our SPSHA. During this time, I
+have focused on building robust systems, processes and capabilities for the trains
+business, and I believe our group now has a well established solid foundation in our trains
+business across ixigo trains and ConfirmTkt.
+Having fulfilled the role and responsibilities I set out to deliver, and after much thought. I
+feel it is the right time for me to pursue new opportunities for growth outside the Company.
+Accordingly, I am submitting this letter to place on record my resignation from the office
+of Key Managerial Personnel effective December 08, 2026 and from the office of COO
+ixigo trains and ConfirmTkt effective February 26, 2027 and request the management to
+initiate the process to relieve me of my responsibilities.
+I remain committed to ensuring a smooth transition and an orderly handover of my
+responsibilities and sincerely thank the Board, the management and my colleagues for
+their trust, support and collaboration throughout my tenure. I will always cherish having
+been part of the journey of ixigo.
+I wish the Company and the team continued success.
+Yo
+�
+
+Sripad Vaidya
+
+

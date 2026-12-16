@@ -1,0 +1,399 @@
+{
+ "symbol": "MAHASTEEL",
+ "stamp": "9f02b596ddf4aec78be853d0a04666d3",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:49:39",
+ "usage": {
+  "input": 93802,
+  "output": 4979,
+  "seconds": 47
+ },
+ "cost_usd": 0.949576,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1010.58,
+   "sales_prev_ttm_cr": 831.62,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 255.72,
+   "sales_growth_latest_quarter": 0.3561011825847167,
+   "opm_pct": 2.4,
+   "industry": "Iron & Steel Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 1174
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Mahamaya Steel Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106442134",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of December 2025",
+    "doc_id": "106487530",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106487804",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Updates — ''.",
+    "doc_id": "106500826",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.",
+    "doc_id": "106501973",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of January 2026",
+    "doc_id": "106515735",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Mahamaya Steel Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106533780",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of February 2026",
+    "doc_id": "106550300",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of March 2026",
+    "doc_id": "106577273",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of April 2026",
+    "doc_id": "106608154",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Mahamaya Steel Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106641146",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Outcome of Board Meeting — Reappointment of Independent Director for 2nd term",
+    "doc_id": "106676741",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106676743",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106676746",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of June 2026",
+    "doc_id": "106683233",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of July 2026",
+    "doc_id": "106723766",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Standalone & Consolidated Unaudited Financial Results for the Quarter ended on 30th June, 2026",
+    "doc_id": "106741209",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 13, 2026.",
+    "doc_id": "106741225",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Disclosure of material issue — Mahamaya Steel Industries Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106741251",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Disclosure of material issue — Mahamaya Steel Industries Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106741262",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Disclosure of material issue — Mahamaya Steel Industries Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106741274",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106749403",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Saturday 22nd August, 2026.The Board of Directors at their meeting held on 22nd August, 2026, has interalia approved the following:1. The date of ensuing Annual General Meeting for the Financial Year will be Friday the 25th September, 2026.2. Appointment of Scrutinizer for scrutinizing the E-voting Process of ensuing Annual General Meeting. 3. Approval of draft of ",
+    "doc_id": "106753288",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 31, 2026.",
+    "doc_id": "106762044",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 31, 2026.",
+    "doc_id": "106762051",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 31, 2026.",
+    "doc_id": "106762053",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106762071",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106762075",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of August 2026",
+    "doc_id": "106772339",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106795517",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of September 2026",
+    "doc_id": "106804672",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of October 2026",
+    "doc_id": "106847070",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Mahamaya Steel Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106858497",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of November 2026",
+    "doc_id": "106875479",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Mahamaya Steel Industries makes steel structural products (joists, channels, angles, flats, rounds, crossing sleeper bars, blooms and billets) at one plant in Urla, Raipur, Chhattisgarh. It is an approved supplier to public-sector and large industrial buyers such as SAIL, BHEL, NTPC, DMRC and RDSO. The company reports a single segment, steel structurals, with no break-up of sales by product or customer. Revenue from operations in FY 2025-26 was ₹882.85 crore with profit before tax of ₹12.09 crore, and sales of the last four quarters to September 2026 were ₹1,011 crore at an operating margin of about 2% in the latest quarter.",
+  "new": [
+   {
+    "name": "130 MW captive solar power plant at Janjgir-Champa",
+    "kind": "capacity",
+    "what": "The company has started work on a 130 MW solar power plant in Janjgir-Champa, Chhattisgarh, to supply electricity to its own steel operations only. On 13 August 2026 the board approved buying about 350 acres of land there for about ₹70 crore. The August 2026 AGM notice asked shareholders to raise the borrowing limit to ₹900 crore and to allow promoter-group unsecured loans of up to ₹125 crore for the project. It matters because the stated outlay of about ₹600 crore is very large against annual sales of about ₹1,011 crore and profit before tax of ₹12.09 crore, and because power is a main cost for the business.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Described as a strategic initiative undertaken during financial year 2026-27; the land purchase was approved by the board on 13 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 600,
+     "target": "The plant is targeted for commissioning within the next 6-8 months, subject to requisite regulatory approvals (stated in the report dated 31 August 2026).",
+     "market": null
+    },
+    "numbers_note": "Capex is 'Rs. 600 Crores approx', to be funded by internal accruals and debt. The documents do not say whether the roughly ₹70 crore land cost is inside the ₹600 crore. The filing giving the 350 acres and ₹70 crore figures (F019) is badly garbled in the source text. Promoter loans of up to ₹125 crore carry interest of not more than 8.25% a year or none. The documents do not say whether the AGM resolutions were passed.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The plant is stated to be for captive consumption only, so it adds no sales of its own against the ₹1,011 crore sales base. Its effect is on power cost, and the documents give no figure for the saving.",
+    "earnings_effect": "Management says the plant will bring substantial savings in power cost, protect against tariff changes and improve operating margins, but gives no amount. The cost of the debt taken to fund the project is not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The project is estimated to entail a capital outlay of Rs. 600 Crores approx and is proposed to be funded"
+     },
+     {
+      "doc": "R1",
+      "quote": "the Company has commenced work on setting up a 130 MW Solar Power Plant for captive consumption"
+     },
+     {
+      "doc": "F019",
+      "quote": "Subject: Acquisition of Land for setting up Solar Power Plant"
+     }
+    ],
+    "watch": "A debt-funded outlay of about ₹600 crore sits against FY 2025-26 profit before tax of ₹12.09 crore, the power saving is not quantified, and no filing up to December 2026 reports construction progress or commissioning."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Government spending on roads, railways and housing is supporting steel demand in India.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Continued government spending on roads, railways, and housing will drive"
+   },
+   {
+    "condition": "The steel industry faced margin pressure from volatile raw material prices, rising energy costs and higher imports.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "industry faced margin pressure due to volatile raw material prices, rising energy costs, and increased"
+   },
+   {
+    "condition": "The company faces competition from imported steel and other domestic producers.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Competition: Pressure from imports and other domestic players."
+   },
+   {
+    "condition": "The industry is shifting towards green steel and renewable energy, which the company cites as the reason for its solar project.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Shift towards green steel and renewable energy opens up opportunities for cost and brand"
+   }
+  ],
+  "summary": "The one new thing at Mahamaya Steel is a 130 MW captive solar power plant at Janjgir-Champa, costing about ₹600 crore, on which work has begun and for which about 350 acres of land were approved for purchase in August 2026. It will add no sales, because the power is for the company's own use; management expects lower power costs and better operating margins but gives no figure. The outlay is very large against sales of about ₹1,011 crore and FY 2025-26 profit before tax of ₹12.09 crore, and shareholders were asked to raise the borrowing limit to ₹900 crore and allow promoter loans of up to ₹125 crore. Commissioning was targeted within 6 to 8 months of the August 2026 report, and no later filing confirms progress. A logistics park on about 100 acres of company-owned land is described as a future opportunity but has been deferred to coming years, so it is not counted as new. The steel business itself is more of the same: sales grew 35.6% in the latest quarter, though monthly volume fell to 11,772 tonnes in November 2026 from 17,818 tonnes in October. No call transcripts or presentations were provided, and the filings state no order book, no named order wins and no partnerships.",
+  "nothing_new_because": null
+ }
+}

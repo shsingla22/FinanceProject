@@ -1,0 +1,88 @@
+--- CIM_917_WebXMLFile_20261202_152654050_1.xml (the exchange's structured disclosure) ---
+NSESymbol: NCC ; Name Of The Company: NCC LIMITED ; Scrip Code: 500294 ; MSEISymbol: NOTLISTED ; ISIN: INE868B01028 ; Whether Disclosure Filed For Listed Entity: true ; Relationship With The Listed Entity: Listed Entity (self) ; Whether Event Or Information Is An Outcome Of Board Meeting: false ; Date Of Occurrence Of Event Or Information: 2026-12-01 ; Time Of Occurrence Of Event Or Information: 17:30:00 ; Number Of Persons Or Entities For Whom Change Is Being Reported: 1 ; Date Of Report: 2026-12-02 ; Type Of Change: Cessation ; Category Of Cessation: Resignation ; Category For Change: Senior Management Personnel ; Designation Of Designated Person: Sr.Vice President (Digitization & IT) ; Salutation Of Designated Person: Mr. ; Name Of Designated Person: K Srinivasa Rao ; Effective Date Of Reason Of Change: 2026-12-01 ; Salutation: Mr. ; Name Of The Person: K Srinivasa Rao ; Designation Of Person: Sr.Vice President (Digitization & IT) ; Date On Which The Resignation Letter Was Received: 2026-09-01 ; Effective Date Of Resignation: 2026-12-01 ; Reason Of Resignation In Brief: personal reasons
+
+--- CIMG_500294_02122026152600_2.pdf ---
+Ref. No.: NCCL/ Reg 30/ Sr. Management
+Date : 2nd December 2026
+National Stock Exchange of India Ltd
+Exchange Plaza, C-1, Block G,
+Bandra – Kurla Complex, Bandra (E),
+Mumbai - 400 051
+Symbol: NCC
+
+BSE Limited
+Phiroze Jeejeebhoy Towers,
+Dalal Street, Fort,
+Mumbai – 400 001
+Code: 500294
+
+Dear Sir,
+Sub: Resignation of Senior Management Personnel
+Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015 (‘Listing Regulations’), it is hereby informed that Mr. K Srinivasa Rao, Sr.
+Vice President (Digitization & IT), forming part of the Senior Management of the Company,
+has tendered his resignation due to personal reasons. Mr. K Srinivasa Rao was relieved from
+his duties with effect from the close of business hours on 1st December 2026.
+In this regard, the details as required under the SEBI Master Circular on the Listing Regulations
+are enclosed as Annexure A. A copy of his resignation letter is enclosed as Annexure B.
+Kindly take the above on record.
+Thanking you,
+Yours faithfully
+For NCC Limited
+signed by
+ACHUTHA Digitally
+ACHUTHAN KARTHIK
+Date: 2026.12.02
+N KARTHIK 15:06:34 +05'30'
+
+A Karthik
+Company Secretary
+Encl: As above
+
+NCC Limited
+CIN: L72200TG1990PLC011146
+NCC House, Madhapur, Hyderabad 500 081 T +91 40 2326 8888 F +91 40 23125555 ncclimited.com E-mail: ho.secr@nccltd.in
+
+
+Annexure A
+Disclosure requirements
+Reason for change viz. appointment, reappointment, resignation, removal,
+death or otherwise;
+Date
+of
+appointment/reappointment/cessation (as applicable) &
+term of appointment/re-appointment;
+
+Details
+Resignation of Mr. K Srinivasa Rao, Sr.
+Vice President (Digitization & IT),
+Senior Management Personnel.
+Close of business hours on 1st December
+2026.
+
+3
+
+Brief profile (in case of appointment);
+
+NA
+
+4
+
+Disclosure of relationships between
+directors (in case of appointment of a
+director).
+
+NA
+
+Sl.
+1
+2
+
+NCC Limited
+CIN: L72200TG1990PLC011146
+NCC House, Madhapur, Hyderabad 500 081 T +91 40 2326 8888 F +91 40 23125555 ncclimited.com E-mail: ho.secr@nccltd.in
+
+
+Annexure B
+
+

@@ -1,0 +1,353 @@
+{
+ "symbol": "TIRUMALCHM",
+ "stamp": "a9d1f8c81d897fbdd9d42e4d8ce294c6",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:44:57",
+ "usage": {
+  "input": 93605,
+  "output": 7342,
+  "seconds": 68
+ },
+ "cost_usd": 1.04252,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1983.0,
+   "sales_prev_ttm_cr": 1865.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 596.0,
+   "sales_growth_latest_quarter": 0.33932584269662924,
+   "opm_pct": 6.0,
+   "industry": "Commodity Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 1191
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — Intimation of Tax Payable Notice from GST Authority",
+    "doc_id": "106443585",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Disruption of Operations — its Step-Down subsidiary M/s. Optimistic Organic Sdn Bhd, Malaysia",
+    "doc_id": "106462236",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Updates — press release(s) to be published by step-down wholly owned subsidiary of the Company, TCL Specialties LLC, USA (TCL USA).",
+    "doc_id": "106466611",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Commencement of commercial production/operations — commencement of start-up activities of TCL Specialties LLC, USA (TCLS USA), a step-down wholly owned subsidiary of Thirumalai Chemicals Limited",
+    "doc_id": "106486428",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Outcome of Board Meeting — Thirumalai Chemicals Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106535705",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106535762",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Updates — 'Corporate Presentation for the Quarter and Nine Months ended December 2025'.",
+    "doc_id": "106549145",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Agreements — Agreements",
+    "doc_id": "106606387",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Outcome of Board Meeting — Thirumalai Chemicals Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106649789",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Action(s) initiated or orders passed — show cause notice received from regulatory authority.",
+    "doc_id": "106718706",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Financial Results for the quarter ended June 30, 2026",
+    "doc_id": "106724268",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Corporate Presentation for the quarter ended June 30, 2026'.",
+    "doc_id": "106730737",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106750366",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "General Updates — resignation of Statutory Auditors in Material Subsidiary of the Company",
+    "doc_id": "106761124",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-30",
+    "title": "Updates — outcome of the meeting of Fund Raising Committee of the Board of Directors held on August 30, 2026 ''.",
+    "doc_id": "106761817",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — outcome of the meeting of Fund Raising Committee of the Board of Directors held on September 30, 2026",
+    "doc_id": "106801858",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106803503",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106805016",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106825452",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Updates — 'Disclosure under Regulation 31A(8)(a) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106831233",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Thirumalai Chemicals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106846991",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106860171",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Updates — Corporate Presentation for the quarter ended September30, 2026.",
+    "doc_id": "106871832",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Thirumalai Chemicals makes Phthalic Anhydride (PA, from o-xylene) for plasticisers, resins, paints and pigments, plus food and specialty acids (Malic Acid, Fumaric Acid), Diethyl Phthalate and Maleic Anhydride. It has plants at Ranipet (Tamil Nadu) and Dahej (Gujarat, partly through subsidiary TCL Intermediates), a Maleic Anhydride and esters unit in Malaysia, and a new plant in West Virginia, USA. Consolidated revenue from operations for the year to March 2026 was ₹1,735.52 crore (₹1,359.73 crore standalone), with a consolidated loss after tax of ₹167.91 crore. The annual report describes revenue as 84% bulk commodity and 16% speciality chemicals, and the sustainability report puts exports at 14.29% of standalone turnover.",
+  "new": [
+   {
+    "name": "US greenfield plant in West Virginia (TCL Specialties LLC): Maleic Anhydride and food acids",
+    "kind": "capacity",
+    "what": "A step-down subsidiary has built a plant in West Virginia with about 40,000 tonnes a year of Maleic Anhydride and over 30,000 tonnes a year of Malic and Fumaric Acid. It announced its first sale of Maleic Anhydride on 2 January 2026, with the remaining units to start up progressively. It matters because it is the group's first manufacturing base in the US, where the company says about 75% of Malic and Fumaric Acid is imported. The annual report dated 30 May 2026 still describes pre-commissioning and start-up as underway and says a loan refinancing must close before full operations.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Pre-commissioning was announced on 11 December 2025 and the first Maleic Anhydride sale on 2 January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The December 2025 press release expected \"start-up and stabilization of the rest of the units progressively during H1 of the calendar year 2026\"; the annual report later calls fiscal 2027 \"the defining year of operational stabilization and growth for this asset\".",
+     "market": "The company says approximately 75% of the Malic and Fumaric Acid consumed in the US relies on imports; it gives no market value."
+    },
+    "numbers_note": "The documents give capacity in tonnes only. The project cost, its debt and any revenue are not stated in the part of the annual report provided; the financial statements were left out for length.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only sizing figures are capacities (about 40,000 tonnes a year of Maleic Anhydride and over 30,000 tonnes a year of food acids), with no selling price, revenue target or guidance. That cannot be turned into a share of the ₹1,983 crore of trailing sales without estimating prices the documents do not give.",
+    "earnings_effect": "It is in an investment and start-up phase: the annual report says delays deferred market entry and increased the capital outlay, and higher interest on project borrowings contributed to the FY26 loss. Management claims a lowest-cost position from nearby gas and butane supply, but gives no margin figure.",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "In this regard, we would like to inform you that TCLS USA has announced the commencement of the first phase of commercial operations at its facility with the first sale of Maleic Anhydride (MAN)."
+     },
+     {
+      "doc": "R1",
+      "quote": "The refinancing is on track to close within the next three months, clearing the path for commercial operations."
+     },
+     {
+      "doc": "R1",
+      "quote": "Currently, approximately 75% of the Malic and Fumaric Acid consumed in the US relies on imports."
+     }
+    ],
+    "watch": "The start-up has slipped repeatedly, the refinancing was still open at the end of May 2026, and the documents report no US revenue or stabilised food-acid production."
+   },
+   {
+    "name": "New Phthalic Anhydride plant at Dahej (TCL Intermediates Pvt. Ltd.)",
+    "kind": "capacity",
+    "what": "The subsidiary commissioned a new Phthalic Anhydride plant at Dahej, Gujarat, which the annual report says has reached 100% capacity utilisation after early stabilisation problems. It is the same product the company has made since 1973, with more volume and a location near western Indian customers and ports. The extra capacity arrived alongside competitors' additions, so it has not yet lifted profit.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "The annual report's timeline dates the launch of the new Dahej Phthalic Anhydride facility to 2024.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"Our expanded Dahej facility is expected to operate at higher utilization levels during the coming year\"",
+     "market": null
+    },
+    "numbers_note": "The plant's capacity, cost and revenue are not stated in the readable part of the documents; the subsidiary table in the annual report is garbled. The latest quarter's consolidated sales of ₹596 crore, up 33.9% on a year earlier, are not attributed to Dahej.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity or revenue figure is given for the subsidiary. The only pointer is that FY26 consolidated revenue from operations (₹1,735.52 crore) exceeded standalone (₹1,359.73 crore) by about ₹376 crore, but that gap covers all subsidiaries after intercompany eliminations.",
+    "earnings_effect": "So far negative to neutral: the annual report says the higher capital base and financing costs hurt FY26 results and that domestic oversupply pressured margins. Management expects operating leverage as utilisation rises; the latest quarter's operating margin was 6%.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The new Phthalic Anhydride facility at Dahej has been successfully commissioned and has achieved 100% capacity utilization after resolving initial stabilization challenges."
+     },
+     {
+      "doc": "R1",
+      "quote": "Concurrently, aggressive capacity additions by domestic competitors led to temporary market oversupply."
+     }
+    ],
+    "watch": "The plant imports o-xylene and sells a commodity into a domestic market that has just absorbed several new capacities, so full utilisation may not translate into profit."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Chinese Maleic Anhydride overcapacity disrupted the market; the Malaysian subsidiary suspended Maleic Anhydride production and its revenue fell from US$27.82 million to US$3.76 million.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "The Maleic Anhydride market was severely disrupted by massive capacity additions in China that lacked sustainable downstream consumption."
+   },
+   {
+    "condition": "Far East oversupply depressed Phthalic Anhydride prices while Middle East conflict pushed up raw material costs and working capital needs.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Subdued pricing in international markets—caused by an oversupply from the Far East—coincided with a sharp escalation in raw material costs and heightened working capital requirements, driven by geopolitical volatility in the Middle East."
+   },
+   {
+    "condition": "US tariffs cut the company's food-acid exports to the US and diverted Eastern producers' surplus into Europe and India at low prices.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Blocked from the US market, Eastern producers diverted and dumped large volumes of surplus capacity into alternative regions, including Europe and India."
+   },
+   {
+    "condition": "US customers are shifting towards domestic supply, which favours the new West Virginia plant.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Amid ongoing global supply chain vulnerabilities and tariff risks, American customers are increasingly prioritizing secure, domestic sourcing."
+   },
+   {
+    "condition": "Management says Phthalic Anhydride market conditions have stabilised after the FY26 trough.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "We are pleased to report that market conditions have since stabilized, enabling a recovery in operating margins."
+   }
+  ],
+  "summary": "Two things are new, and both are capacity rather than a new business. The first is the West Virginia plant (about 40,000 tonnes a year of Maleic Anhydride and over 30,000 tonnes of Malic and Fumaric Acid), which made its first Maleic Anhydride sale in January 2026 but was still in start-up and awaiting a refinancing in May 2026. The second is the new Phthalic Anhydride plant at Dahej, now reported at 100% utilisation. Neither has a stated revenue figure, so their size against the ₹1,983 crore of trailing sales cannot be set out from these documents; the 33.9% rise in the latest quarter's sales is not attributed to either. On earnings, the expansions have so far added interest and fixed cost: FY26 showed a consolidated EBITDA loss of ₹16.45 crore and a loss after tax of ₹167.91 crore, and the Malaysian Maleic Anhydride unit was shut. Management expects operating leverage and debt reduction as volumes rise, but the US ramp-up, its refinancing and commodity margins are all unproven. The company has also been raising cash through share and debenture issues, a related-party loan and sales of its Ultramarine & Pigments shares. No call transcripts were supplied and the presentations and several filings appear by title only, so this rests on the annual report and a few filing excerpts.",
+  "nothing_new_because": null
+ }
+}

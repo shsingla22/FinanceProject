@@ -1,0 +1,239 @@
+--- CIM_26469_WebXMLFile_20261130_154127742_1.xml (the exchange's structured disclosure) ---
+NSESymbol: MEESHO ; Name Of The Company: Meesho Limited (Formerly known as “Meesho Private Limited” and “Fashnear Technologies Private Limited”) ; Scrip Code: 544632 ; MSEISymbol: NOTLISTED ; ISIN: INE0VDM01015 ; Whether Disclosure Filed For Listed Entity: true ; Relationship With The Listed Entity: Listed Entity (self) ; Whether Event Or Information Is An Outcome Of Board Meeting: false ; Date Of Occurrence Of Event Or Information: 2026-11-30 ; Time Of Occurrence Of Event Or Information: 09:26:00 ; Number Of Persons Or Entities For Whom Change Is Being Reported: 2 ; Date Of Report: 2026-11-30 ; Type Of Change: Cessation ; Category Of Cessation: Resignation ; Category For Change: Director ; Designation Of Designated Person: Non - Executive Independent Director ; Position Of Director In Board Two: Not Applicable ; Position Of Director In Board Three: Not Applicable ; Salutation Of Designated Person: Mr. ; Name Of Designated Person: Rohit Bhagat ; Effective Date Of Reason Of Change: 2026-11-30 ; Designation Of Designated Person: Non-Executive - Nominee Director ; Name Of Designated Person: Mohit Bhatnagar ; Salutation: Mr. ; Name Of The Person: Rohit Bhagat ; Designation Of Person: Non - Executive Independent Director ; Date On Which The Resignation Letter Was Received: 2026-11-30 ; Effective Date Of Resignation: 2026-11-30 ; Reason Of Resignation In Brief: Mr. Rohit Bhagat (DIN: 02968574) has tendered his resignation as an Independent Director of the Company to avoid any perception of potential conflicts of interest in relation to his future assignments with other entities. Further, he has also confirmed in his resignation email that there are no other material reasons for his resignation other than those mentioned therein. ; Name Of The Person: Mohit Bhatnagar ; Designation Of Person: Non-Executive - Nominee Director ; Reason Of Resignation In Brief: Mr. Mohit Bhatnagar (DIN: 00381741) has tendered his resignation as a Non-Executive Non-Independent Director (Nominee Director) of the Company due to his pre-existing commitments and he has confirmed in his resignation email that there are no other material reasons for his resignation other than those mentioned therein. ; Name Of Director: Rohit Bhagat ; Name Of The Company In Which Holding Directorship: Nil ; Category Of Directorship: Nil ; Membership Of Board Committee: Nil
+
+--- CIMG_544632_30112026153959_2.pdf ---
+MEESHO LIMITED
+(Formerly known as “Meesho Private Limited” and “Fashnear Technologies Private Limited”)
+
+CIN: L74900KA2015PLC082263
+Registered Office: 3rd Floor, Wing-E, Helios Business Park, Kadubeesanahalli Village,
+Varthur Hobli, Outer Ring Road, Bengaluru, Karnataka 560103
+T: +91 9108021923 | E: cs@meesho.com | W: www.meesho.com
+
+November 30, 2026
+To
+Listing Department
+National Stock Exchange of India Limited
+Exchange Plaza, Bandra-Kurla Complex
+Bandra (East), Mumbai - 400 051
+Symbol: MEESHO
+
+To
+Department of Corporate Services
+BSE Limited
+Phiroze Jeejeebhoy Towers, Dalal Street
+Mumbai - 400 001
+Scrip Code: 544632
+
+Dear Sir / Madam,
+Subject: Intimation of resignation of Mr. Rohit Bhagat, Independent Director, and Mr. Mohit Bhatnagar,
+Non-Executive Non-Independent Director of Meesho Limited (the “Company”)
+Ref: Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations
+and Disclosure Requirements) Regulations, 2015 as amended (“SEBI Listing Regulations”)
+Pursuant to Regulation 30 read with Para A of Part A of Schedule III of the SEBI Listing Regulations, we hereby
+inform you that:
+a) Mr. Rohit Bhagat (DIN: 02968574) has tendered his resignation as an Independent Director of the Company
+with effect from November 30, 2026, vide his email dated November 30, 2026. Consequent to his resignation,
+he shall also cease to be a member of the Audit Committee and the chairperson of the Nomination and
+Remuneration Committee of the Board of the Company.
+b) Mr. Mohit Bhatnagar (DIN: 00381741) has tendered his resignation as a Non-Executive Non-Independent
+Director (Nominee Director) of the Company with effect from November 30, 2026, vide his email dated
+November 30, 2026. Consequent to his resignation, he shall also cease to be a member of the Nomination and
+Remuneration Committee and the chairperson of the Stakeholders’ Relationship Committee of the Board of
+the Company.
+The Board will reconstitute the relevant Board Committees in compliance with the applicable provisions of the
+SEBI Listing Regulations and the Companies Act, 2013, as amended, within the timelines prescribed under the
+SEBI Listing Regulations.
+The relevant disclosures as required under Regulation 30 of the SEBI Listing Regulations read with SEBI Master
+Circular No. HO/49/14/14(7)2025-CFD-POD2/I/3762/2026 dated January 30, 2026, are enclosed as Annexure I
+and copies of the resignation emails from Mr. Rohit Bhagat and Mr. Mohit Bhatnagar are enclosed as Annexure
+II and Annexure III, respectively.
+The above information will also be
+https://investor.meesho.com/announcements.
+
+made
+
+available
+
+on
+
+the
+
+Company’s
+
+You are requested to take the above information on record.
+Thanking you,
+For Meesho Limited
+(Formerly known as Meesho Private Limited and Fashnear Technologies Private Limited)
+Digitally signed by
+
+RAHUL
+RAHUL BHARDWAJ
+2026.11.30
+BHARDWAJ Date:
+11:59:36 +05'30'
+
+Rahul Bhardwaj
+Company Secretary & Compliance Officer
+Membership No.: A41649
+Encl: As above
+
+website
+
+at:
+
+
+MEESHO LIMITED
+(Formerly known as “Meesho Private Limited” and “Fashnear Technologies Private Limited”)
+
+CIN: L74900KA2015PLC082263
+Registered Office: 3rd Floor, Wing-E, Helios Business Park, Kadubeesanahalli Village,
+Varthur Hobli, Outer Ring Road, Bengaluru, Karnataka 560103
+T: +91 9108021923 | E: cs@meesho.com | W: www.meesho.com
+
+ANNEXURE I
+DISCLOSURE UNDER REGULATION 30 OF THE SEBI LISTING REGULATIONS READ WITH
+SEBI MASTER CIRCULAR NO. HO/49/14/14(7)2025-CFD-POD2/I/3762/2026 DATED JANUARY 30,
+2026
+1. Resignation of Mr. Rohit Bhagat (DIN: 02968574) as an Independent Director
+Sr.
+No.
+
+Particulars
+
+change viz. appointment, reresignation, removal, death or
+
+Details
+Mr. Rohit Bhagat (DIN: 02968574) has tendered
+his resignation as an Independent Director of the
+Company to avoid any perception of potential
+conflicts of interest in relation to his future
+assignments with other entities.
+
+1
+
+Reason for
+appointment,
+otherwise
+
+2
+
+Date of appointment/re-appointment/ cessation &
+term of appointment/re-appointment
+
+With effect from November 30, 2026.
+
+3
+
+Brief profile (in case of appointment)
+
+Not Applicable
+
+4
+
+Disclosure of relationships between Directors (in
+case of appointment of a director).
+
+Not Applicable
+
+Additional information in case of resignation of an Independent Director
+5
+
+Letter of Resignation along with detailed reasons for
+resignation
+
+Enclosed as Annexure II
+
+6
+
+Names of listed entities in which the resigning
+director holds directorships, indicating the category
+of directorship and membership of board
+committees, if any.
+
+Directorship in listed companies: Nil
+Committee membership(s) in listed companies: Nil
+
+7
+
+The independent director shall, along with the
+detailed reasons, also provide confirmation that
+there are no other material reasons other than those
+provided.
+
+Mr. Rohit Bhagat has confirmed in his resignation
+email that there are no other material reasons for his
+resignation other than those mentioned therein.
+
+2. Resignation of Mr. Mohit Bhatnagar (DIN: 00381741) as a Non-Executive Non-Independent Director –
+(Nominee Director)
+Sr.
+No.
+
+Particulars
+
+1
+
+Reason for
+appointment,
+otherwise
+
+change viz. appointment, reresignation, removal, death or
+
+2
+
+Date of appointment/re-appointment/ cessation &
+term of appointment/re-appointment
+
+Details
+Mr. Mohit Bhatnagar (DIN: 00381741) has
+tendered his resignation as a Non-Executive NonIndependent Director (Nominee Director) of
+the Company due to his pre-existing commitments
+and he has confirmed in his resignation email that
+there are no other material reasons for his
+resignation other than those mentioned therein.
+With effect from November 30, 2026.
+
+
+MEESHO LIMITED
+(Formerly known as “Meesho Private Limited” and “Fashnear Technologies Private Limited”)
+
+CIN: L74900KA2015PLC082263
+Registered Office: 3rd Floor, Wing-E, Helios Business Park, Kadubeesanahalli Village,
+Varthur Hobli, Outer Ring Road, Bengaluru, Karnataka 560103
+T: +91 9108021923 | E: cs@meesho.com | W: www.meesho.com
+
+Sr.
+No.
+
+Particulars
+
+Details
+
+3
+
+Brief profile (in case of appointment)
+
+Not Applicable
+
+4
+
+Disclosure of relationships between Directors (in
+case of appointment of a director).
+
+Not Applicable
+
+5
+
+Letter of Resignation along with detailed reasons for
+resignation
+
+Enclosed as Annexure III
+
+
+Annexure II
+
+
+Annexure III
+
+

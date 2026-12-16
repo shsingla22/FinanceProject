@@ -1,0 +1,287 @@
+{
+ "symbol": "PRAKASH",
+ "stamp": "f09e567ddaaf12b6d2a9efb4f0e7aad8",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:53:32",
+ "usage": {
+  "input": 91983,
+  "output": 5003,
+  "seconds": 45
+ },
+ "cost_usd": 0.9359839999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3647.0,
+   "sales_prev_ttm_cr": 3531.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 896.0,
+   "sales_growth_latest_quarter": 0.23928077455048413,
+   "opm_pct": 16.0,
+   "industry": "Iron & Steel",
+   "broad_industry": "Ferrous Metals",
+   "market_value_rank": 1159
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Prakash Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106443928",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — a press release dated November 14, 2025, titled \"Press Release \".",
+    "doc_id": "106443967",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106443989",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 18, 2025.",
+    "doc_id": "106471284",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Outcome of Board Meeting — Board meeting held on December 18, 2025.",
+    "doc_id": "106471286",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Disclosure of material issue — Prakash Industries Limited has informed regarding Disclosure of material issue i.e. Order of the Hon ble Supreme Court of India in the Syndicate Bank matter",
+    "doc_id": "106492080",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Disclosure of material issue — Prakash Industries Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106500010",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Outcome of Board Meeting — Prakash Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106535761",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Press Release — a press release dated February 14, 2026, titled \"Press Release\".",
+    "doc_id": "106535786",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Prakash Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106635935",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Press Release — a press release dated May 22, 2026, titled \"Press Release\".",
+    "doc_id": "106636022",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "Press Release — a press release dated Jun 13, 2026, titled \"Press Release\".",
+    "doc_id": "106662665",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Prakash Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736569",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"Press Release\".",
+    "doc_id": "106736594",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — the appointment of Statutory Auditor",
+    "doc_id": "106736692",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — the appointment of Senior Management Personnel of the Company",
+    "doc_id": "106736710",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Press Release — a press release dated September 11, 2026, titled \"Consent to Operate (CTO) for Expansion of Bhaskarpara Coal Mine production capacity from 1.0 MTPA to 1.2 MTPA\".",
+    "doc_id": "106778900",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Prakash Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106857510",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"Press Release\".",
+    "doc_id": "106857589",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Prakash Industries is an integrated steel producer that makes sponge iron, billets and ferro alloys and sells them business-to-business to secondary steel manufacturers and other industrial customers in 8 Indian states, with no exports. Metal and metal products are 95.82% of turnover. It has its own iron ore mine (Sirkaguttu, Odisha), its own coal mine (Bhaskarpara, Chhattisgarh), Coal India linkages and a captive power plant at its Champa steel plant. Net sales were ₹3,478.66 crore in FY2026 against ₹4,014.35 crore in FY2025, with the EBITDA margin rising to 15.6% from 13.6%.",
+  "new": [
+   {
+    "name": "Bhaskarpara coal mine expansion from 1.0 to 1.2 million tonnes a year",
+    "kind": "capacity",
+    "what": "The company's own coal mine reached its targeted extraction of about 1 million tonnes in FY2026. It has since received Environmental Clearance (12 June 2026) and Consent to Operate (10 September 2026) to raise output to 1.2 million tonnes a year. The coal is almost entirely used in its own steel making at Champa, so the gain is in input cost and supply security rather than in sales. Extraction in the first half of FY2027 was about 6.11 lakh tonnes (3.3 in the first quarter, 2.81 in the second).",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "About 1 million tonnes was extracted in FY2026; clearance for 1.2 MTPA came on 12 June 2026 and Consent to Operate on 10 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The Company is likely to achieve the coal extraction of 1.2 Mn tonnes in FY2027",
+     "market": null
+    },
+    "numbers_note": "The documents give tonnes only, with no rupee value for coal sold or cost saved. The capacity increase is 20% (1.0 to 1.2 MTPA). Extraction in the September 2026 quarter was 2.81 lakh tonnes against 1.97 lakh tonnes a year earlier, which was hit by a prolonged monsoon.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The coal is used captively: in the September 2025 quarter only 0.03 lakh tonnes of the 1.97 lakh tonnes extracted was sold. The documents give no rupee value for coal sales or savings, so there is nothing to size it against sales of ₹3,647 crore.",
+    "earnings_effect": "The documents do not state the margin effect of the mine directly. They say the captive iron ore and coal mines insulate the company from raw material price and supply volatility. EBITDA margin rose to 15.6% in FY2026 from 13.6%, and to 14.9% from 13.9% in the June 2026 quarter.",
+    "evidence": [
+     {
+      "doc": "F012",
+      "quote": "has accorded Environmental Clearance to its Bhaskarpara Coal Mine for Increase in production capacity from 1.0 MTPA to 1.2 MTPA."
+     },
+     {
+      "doc": "F017",
+      "quote": "has granted Consent to Operate (CTO) for expansion of Bhaskarpara Coal Mine production capacity from 1.0 MTPA to 1.2 MTPA."
+     },
+     {
+      "doc": "F019",
+      "quote": "During the quarter, the Company extracted ~ 2.81 lac MT of coal from its Bhaskarpara Coal Mine."
+     }
+    ],
+    "watch": "Monsoon cut extraction in the September 2025 quarter, and first-half FY2027 output of about 6.11 lakh tonnes means the second half must deliver about 5.9 lakh tonnes to reach 1.2 million tonnes."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Safeguard duty of 11% to 12% on certain steel imports from late 2025, protecting domestic producers from low-priced imports.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The Indian Government has imposed safeguard duty in the range of 11% – 12% on certain steel imports starting late 2025 to curb a surge in low-priced imports and to protect the domestic steel producers"
+   },
+   {
+    "condition": "Domestic steel demand is growing on infrastructure and construction spending.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The Finished steel consumption grew by ~7.6% to 163.7 MT in the year 2026, driven by infrastructure, construction, urbanization, automotive and manufacturing demand."
+   },
+   {
+    "condition": "GST reforms and the resumption of construction after an extended monsoon were expected to lift steel demand.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F002",
+    "quote": "however, the recent GST reforms alongwith resumption of construction and infra activities are expected to provide a significant boost to steel demand in the ensuing quarters."
+   },
+   {
+    "condition": "The company moved to the new tax regime from 1 April 2026 and lost its section 80-IA tax exemption, so profit after tax is lower for the same operating profit (June 2026 quarter: ₹71 crore against ₹91 crore, despite higher EBITDA).",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "F014",
+    "quote": "as the Company has opted for new tax regime under the Income Tax Act, 2025 w.e.f. 1st April, 2026 and as such tax exemption under section 80-IA of the Income Tax Act is not available to the Company henceforth."
+   },
+   {
+    "condition": "Volatile iron ore and coal prices, cheap imports, high financing costs and logistics constraints remain threats to the industry; the company says its own mines and Coal India linkages insulate it.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "However, your Company has insulated itself against these possible threats as the Company has an operational iron ore mine and coal mine to take care of its iron ore and coal requirements in steel making."
+   }
+  ],
+  "summary": "Very little is new at Prakash Industries: it remains a sponge iron, billet and ferro alloy maker with captive ore, coal and power, and the documents show no new product, market, order win or partnership. No call transcripts or presentations were supplied, and the annual report's financial statements and notes were left out for length. The one new development is the Bhaskarpara coal mine, which reached about 1 million tonnes in FY2026 and has since been cleared to produce 1.2 million tonnes a year, with management saying it is likely to reach that in FY2027. Because the coal is used almost entirely in its own steel making, this adds little to sales, and the documents give no rupee figure for it. Its effect is on cost and supply security: EBITDA margin rose to 15.6% in FY2026 from 13.6% even as sales fell to ₹3,479 crore from ₹4,014 crore, though the documents do not attribute the gain to the mine. Sales recovered in the September 2026 quarter (₹896 crore, up 24%, with EBITDA up 30%). Against this, the loss of the section 80-IA tax exemption from April 2026 is holding back profit after tax (₹65 crore against ₹62 crore in that quarter). Still unproven are whether the mine delivers 1.2 million tonnes through the monsoon-affected year and how much of the margin gain is due to captive coal.",
+  "nothing_new_because": null
+ }
+}

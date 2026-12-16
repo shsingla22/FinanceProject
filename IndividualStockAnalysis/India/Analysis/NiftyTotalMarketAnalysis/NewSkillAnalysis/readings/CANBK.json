@@ -1,0 +1,1275 @@
+{
+ "symbol": "CANBK",
+ "stamp": "2d231b4e6faed57bca67521da281e10a",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:46:42",
+ "usage": {
+  "input": 166361,
+  "output": 13030,
+  "seconds": 122
+ },
+ "cost_usd": 1.8520880000000002,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 130896.0,
+   "sales_prev_ttm_cr": 125842.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 35162.0,
+   "sales_growth_latest_quarter": 0.09634572212521819,
+   "opm_pct": 3.0,
+   "industry": "Public Sector Bank",
+   "broad_industry": "Banks",
+   "market_value_rank": 95
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106821310",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106715631",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106621877",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106513882",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-14",
+    "title": "Investor presentation",
+    "doc_id": "106816980",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-27",
+    "title": "Investor presentation",
+    "doc_id": "106711529",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'Exercising of Call Option of Basel III compliant Additional Tier I Bonds (ISIN: INE476A08100 & INE476A08118) - Intimation to Stock Exchanges regarding call option notice sent to bondholders'.",
+    "doc_id": "106435727",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106437593",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Updates — Intimation of Redemption & Interest Payment Due Date/Record Date of Basel III Compliant Tier II Bonds issued by Canara Bank on Private Placement Basis. ''.",
+    "doc_id": "106452109",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106453390",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Cessation — Cessation of Mr Prabhat Kiran as Other of the company w.e.f. November 24, 2025.",
+    "doc_id": "106453394",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106455238",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Updates — '' Canara Bank has informed the Exchange regarding ''Credit confirmation of Annual Interest Payment - Regulation 57 of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015 ISIN: INE476A08209",
+    "doc_id": "106457553",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106458162",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Updates — 'Issue of Basel III Compliant Tier I Bonds, Series I for Rs. 3,500 Crore.'.",
+    "doc_id": "106459359",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Updates — 'Credit confirmation of Annual Interest Payment'.",
+    "doc_id": "106459419",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Updates — ''.",
+    "doc_id": "106466349",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Updates — 'Credit confirmation of Annual Interest Payment & Redemption Payment'.",
+    "doc_id": "106471580",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Updates — Credit Confirmation of Annual Interest Payment.",
+    "doc_id": "106476391",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Updates — 'Compliance Certificates and Reports on Securities Exchange Board of India-Cybersecurity and Cyber Resilience Framework (SEBI-CSCRF)'.",
+    "doc_id": "106481202",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'Credit Confirmation of Annual Interest Payment & Redemption Payment'.",
+    "doc_id": "106483929",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Retirement — Retirement of Shri K. Satyanarayana Raju, MD & CEO",
+    "doc_id": "106484372",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Appointment — Appointment of Mr Hardeep Singh Ahluwalia as Managing Director & CEO of the company w.e.f. January 01, 2026.",
+    "doc_id": "106484396",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'Credit Confirmation of Annual Interest Payment & Redemption Payment'.",
+    "doc_id": "106484474",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Updates — 'Credit Confirmation of Annual Interest Payment & Redemption Payment'.",
+    "doc_id": "106489374",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — 'Credit Confirmation of Annual Interest Payment & Redemption Payment'.",
+    "doc_id": "106490780",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Updates — 'Intimation of Interest/Principal Payment due date/Record date of Basel III Compliant Tier I / Tier II/Long Term Bonds issued by Canara Bank on Private Placement Basis.'.",
+    "doc_id": "106497737",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-25",
+    "title": "Updates — 'Notice of Strike'.",
+    "doc_id": "106507486",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Canara Bank has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511026",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Board meeting held on January 29, 2026.",
+    "doc_id": "106511030",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Press Release - Unaudited (Reviewed) Financial Results (Standalone & Consolidated) for the Third Quarter & Nine Months ended 31.12.2025\".",
+    "doc_id": "106511056",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Updates — 'Disclosure of Security Cover Certificate for the Quarter ended December 31, 2025'.",
+    "doc_id": "106511082",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — 'Interest and Redemption payment'.",
+    "doc_id": "106516027",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106530687",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Updates — 'Notice of Strike '.",
+    "doc_id": "106530778",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Updates — 'Credit confirmation of Annual Interest Payment'.",
+    "doc_id": "106536707",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Updates — 'Issue of Basel III Compliant Tier II Bonds, Series I for Rs.5,000 Crore.'.",
+    "doc_id": "106546757",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Updates — ''.",
+    "doc_id": "106549455",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Updates — 'Credit confirmation of Annual Interest Payment '.",
+    "doc_id": "106549502",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Updates — 'Change in MCLR'.",
+    "doc_id": "106554923",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Updates — 'Credit confirmation of Annual Interest Payment'.",
+    "doc_id": "106560544",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — ''.Disclosure under Regulation 31(4), 31(5) and other applicable provisions of SEBI(Substantial Acquisition of Shares and Takeovers) Regulations, 2011",
+    "doc_id": "106577027",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'Disclosure under Regulation 31(4), 31(5) and other applicable provisions of SEBI(Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106577042",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106577633",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106577644",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106578289",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106584856",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Updates — 'Half Yearly Statement of Debt Securities as on March 31, 2026'.",
+    "doc_id": "106585528",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Cessation — Cessation of Ms Nalini Padmanabhan as Non- Executive Independent Director of the company w.e.f. April 11, 2026.",
+    "doc_id": "106586838",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Updates — 'Annual Disclosure of Outstanding Bonds as on 31.03.2026'.",
+    "doc_id": "106592838",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Updates — 'Credit Confirmation of Annual Interest Payment and Redemption Payment'.",
+    "doc_id": "106601403",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106607262",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Outcome of Board Meeting — Canara Bank has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106616640",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Press Release — a press release dated May 11, 2026, titled \"Press Release - Audited (Reviewed) Financial Results (Standalone & Consolidated)for the Q4 & FY ended 31.03.2026\".",
+    "doc_id": "106616661",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Updates — 'Disclosure of Security Cover Certificate for the Quarter Ended March 31, 2026'.",
+    "doc_id": "106616679",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Updates — 'Revision in Marginal Cost of Funds Based Lending Rate (MCLR)w.e.f. 12.05.2026'.",
+    "doc_id": "106617349",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106621333",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'BUSINESS RESPONSIBILITY &SUSTAINABILITY REPORT(BRSR)'.",
+    "doc_id": "106644119",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Appointment — Appointment of Mr Brajesh Kumar Singh as Managing Director & CEO of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106651627",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 02, 2026.",
+    "doc_id": "106652626",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106656409",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106656951",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Updates — 'Revision in Marginal Cost of Funds Based Lending Rate (MCLR) w.e.f. 12.06.2026'.",
+    "doc_id": "106660115",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Cessation — Cessation of Mr Rakesh Kashyap as CGM of the Bank w.e.f. June 30, 2026.",
+    "doc_id": "106680083",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — Change in Management",
+    "doc_id": "106680733",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106683630",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106683685",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Resignation — Resignation of Mr Mahesh M Pai as Chief General Manager of the company w.e.f. July 31, 2026, subject to approval of Competent Authority.",
+    "doc_id": "106690917",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106690930",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106691031",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — ''.Disclosure under SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106700526",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — 'Ratings by Fitch and Moody s'.",
+    "doc_id": "106701921",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Updates — 'Credit confirmation of Annual Interest Payment'.",
+    "doc_id": "106703560",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Updates — ''Credit confirmation of Annual Interest Payment\".",
+    "doc_id": "106703676",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Updates — 'Disclosure under SEBI (LODR) Regulations'.",
+    "doc_id": "106707024",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — Canara Bank has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106711518",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Press Release — a press release dated July 27, 2026, titled \"Press Release - Unaudited (Reviewed) Financial Results (Standalone & Consolidated) for the Quarter ended 30.06.2026\".",
+    "doc_id": "106711568",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Updates — 'Disclosure of Security Cover Certificate for the Quarter Ended June 30, 2026'.",
+    "doc_id": "106711577",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106719261",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106734300",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'Revision in Marginal Cost of Funds Based Lending Rate (MCLR)w.e.f. 12.08.2026'.",
+    "doc_id": "106737498",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — ''.Confirmation of annual interest payment",
+    "doc_id": "106759255",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Updates — 'Confirmation of Annual Interest Payment'.",
+    "doc_id": "106761515",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Updates — 'Disclosure with regard to Subsidiaries'.",
+    "doc_id": "106761529",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Cessation — Cessation of Mr Mahesh M Pai as Chief General Manager of the Bank w.e.f. September 01, 2026.",
+    "doc_id": "106764285",
+    "opened": false
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106764762",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106764767",
+    "opened": false
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 03, 2026.",
+    "doc_id": "106767632",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'Excercise of Call option by the Bank subject to RBI approval'.",
+    "doc_id": "106768709",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Updates — 'Excercising of call option'.",
+    "doc_id": "106769640",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106777806",
+    "opened": false
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Updates — 'Credit confirmation of Annual Interest Payment'.",
+    "doc_id": "106780635",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Updates — 'Exercising of Call Option of Basel III Compliant Additional Tier I Bond(ISIN: INE476A08126)-RBI Approval'.",
+    "doc_id": "106780745",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Updates — update on Issue of Additional Tier I Bonds.",
+    "doc_id": "106782395",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Updates — 'Ratings by Fitch Ratings - Rating Confirmation regarding ratings of Canara Bank s US$3,000,000,000 Medium Term Note Programme'.",
+    "doc_id": "106783444",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Updates — Update on Issue of Additional Tier I Bonds.",
+    "doc_id": "106785225",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Updates — 'Update on Issue of Additional Tier I Bonds '.",
+    "doc_id": "106786375",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Updates — 'Update regarding listing of Offering Circular .'.",
+    "doc_id": "106786613",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Updates — 'Update regarding listing of Offering Circular .'.",
+    "doc_id": "106788221",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106790025",
+    "opened": false
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Updates — 'Revision in Annual Interest Payment on Canara Bank Bonds ISIN: INE476A08191 due to Change in Bank Working Day'.",
+    "doc_id": "106794892",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-09-27",
+    "title": "Updates — 'Credit confirmation of Annual Interest Payment'.",
+    "doc_id": "106796271",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Updates — 'Update on Intimation of Interest/Principal Payment due date/Record date'.",
+    "doc_id": "106798489",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — 'Exercising of Call Option'.",
+    "doc_id": "106803173",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — ''.Provisional Business Figures of the Bank for 30.09.2026",
+    "doc_id": "106804855",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Provisional Business Figures of the Bank for the period ended 30.092026'.",
+    "doc_id": "106804882",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Provisional Figures of the Bank for the period ended 30th September 2026'.",
+    "doc_id": "106804955",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106805336",
+    "opened": false
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Updates — 'Half Yearly Statement of Debt Securities as on 30.09.2026'.",
+    "doc_id": "106806294",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Updates — 'Half Yearly Statement of Debt Securities as on 30.09.2026'.",
+    "doc_id": "106812372",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Outcome of Board Meeting — Canara Bank has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106816966",
+    "opened": false
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Press Release — a press release dated October 14, 2026, titled \"Press Release \".",
+    "doc_id": "106816987",
+    "opened": true
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Updates — 'Disclosure of Security Cover Certificate for the Quarter Ended September 30, 2026'.",
+    "doc_id": "106816995",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Updates — 'Credit confirmation of Annual Interest Payment & Redemption Payment'.",
+    "doc_id": "106826566",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Updates — ''. Exercising of Call Option of Basel III Compliant Additional Tier I Bond (ISIN: INE476A08134)-RBI Approval",
+    "doc_id": "106830325",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106835287",
+    "opened": false
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — 'Exercising of Call Option of Basel III Complaint Additional Tier I Bond'.",
+    "doc_id": "106837297",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'Intimation regarding shifting of Corporate Office of the Registrar and Share Transfer Agent (RTA) of the Bank'.",
+    "doc_id": "106842093",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Updates — 'Revision in Marginal Cost of Funds Based Lending Rate (MCLR) w.e.f. 12.11.2026'.",
+    "doc_id": "106852739",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Updates — 'CREDIT RATING'.",
+    "doc_id": "106867784",
+    "opened": true
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Updates — 'Credit confirmation of Annual Interest Payment'.",
+    "doc_id": "106872729",
+    "opened": true
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106875652",
+    "opened": false
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Updates — ''.Credit confirmation of Annual Interest Payment.",
+    "doc_id": "106876849",
+    "opened": true
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Updates — 'Credit confirmation of Annual Interest Payment & Redemption Payment'.",
+    "doc_id": "106877028",
+    "opened": true
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — ''.Revision in Marginal Cost of Funds Based Lending Rate (MCLR) w.e.f. 12.12.2026",
+    "doc_id": "106881381",
+    "opened": true
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Updates — 'Credit confirmation of Annual Interest Payment'.",
+    "doc_id": "106885104",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Canara Bank is a government-owned commercial bank (Government of India holds 62.93%) that takes deposits and lends across India through 10,146 branches, plus four overseas branches. At 30 September 2026 global business was ₹30,72,365 crore: advances of ₹13,75,060 crore and deposits of ₹16,97,305 crore. Domestic lending is 59% RAM (retail 24%, agriculture 22%, MSME 13%) and 41% corporate and others. Its 'sales' are interest income (₹35,159 crore in the September 2026 quarter) plus non-interest income (₹5,772 crore); quarterly net profit was ₹5,175 crore at a net interest margin of 2.55%.",
+  "new": [
+   {
+    "name": "FCNR(B) foreign-currency deposit raise and lending against it",
+    "kind": "product",
+    "what": "Under a regulatory dispensation that frees these deposits from CRR and SLR, the bank raised US$5.8 billion (about ₹55,000 crore) of FCNR(B) deposits in the September 2026 quarter, against its own July guidance of US$2.3-2.5 billion. Management says the money replaced bulk deposits that cost about 1% more, and US$3.2 billion of it was lent out as leveraged advances at a thin 40-50 basis point spread. Overseas advances rose 58.46% year on year to ₹1,10,307 crore. It matters because it funded 19.46% loan growth while deposits grew 13.13%, but it pushed CASA down to 29% and the thin-spread lending weighs on margin from the December quarter.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "July 2026 (US$775 million raised by the 27 July 2026 call; US$5.8 billion by 30 September 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "July 2026 guidance was \"2.3 to 2.5 billions of dollars\"; the bank actually raised US$5.8 billion. No further target is stated.",
+     "market": null
+    },
+    "numbers_note": "₹55,000 crore is management's own rupee figure for US$5.8 billion of deposits; this is funding, not revenue. The documents do not convert the US$3.2 billion of advances; at the rate implied by management's figures (about ₹95 per US$) it is roughly ₹30,000 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The deposits are funding, not sales. The US$3.2 billion lent against them is roughly ₹30,000 crore; even at the bank's average 8.03% yield on advances that is about ₹2,400 crore a year, under 2% of trailing sales of ₹130,896 crore. This is my arithmetic from stated figures, not a company number.",
+    "earnings_effect": "Mixed. Management says replacing bulk deposits saved about 100 basis points, plus 22-23 basis points from the CRR/SLR exemption. The US$3.2 billion of leveraged lending earns only 40-50 basis points against a bank margin of 2.55%, which is why management guides to holding margin at 2.55% despite a rate hike.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During this process, we have decreased the cost of deposit by 1% because the FCNR deposits were at 1% less than the bulk’s prevailing market price."
+     },
+     {
+      "doc": "T1",
+      "quote": "The spread in this, $3.2 billion, in leverage is only 40 basis or 50 basis points."
+     },
+     {
+      "doc": "T1",
+      "quote": "$3.2 billion. Out of $5.8 billion, $3.2 billion."
+     }
+    ],
+    "watch": "This was a one-time window tied to a dispensation; the deposits are term money that must be repaid or rolled over, and the documents do not say whether the bank can raise more or what replaces them at maturity."
+   },
+   {
+    "name": "Gold loans",
+    "kind": "product",
+    "what": "Gold loans are an old Canara business, mainly in southern India, but they are now a fast-growing fifth of the loan book. The portfolio rose from ₹2,21,000 crore in December 2025 to ₹2.45 lakh crore in March 2026 and ₹2.82 lakh crore in September 2026 (₹1.74 lakh crore agriculture gold, ₹1.08 lakh crore non-agriculture). The yield rose to 9.10% from 8.96% in a quarter, against 7.72% on corporate loans, and management expects further increases.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "A long-standing business; management says \"Gold loan we are doing for years all together\"",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management said in May 2026 that gold loan growth \"will be in double digit\" and in October 2026 that the yield can go up further; no figure is given.",
+     "market": null
+    },
+    "numbers_note": "The documents give the portfolio size and yield, not the interest income earned on it. Earlier calls gave growth of about 30% (January 2026) and 33-34% (May 2026); no year-on-year figure is stated for September 2026.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹2.82 lakh crore is about 20.5% of advances of ₹13.75 lakh crore. At the stated 9.10% yield that is roughly ₹25,700 crore a year, about a fifth of trailing sales of ₹130,896 crore (my arithmetic from stated figures).",
+    "earnings_effect": "Higher yield than the bank average (9.10% against 8.03% on all advances) with very low losses: gold slippages were ₹40 crore of ₹1,844 crore in the September 2026 quarter. Management says credit cost is hardly there.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, all together ₹2.82 lakh crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "The corporate the yield is 7.72% and on gold it is increased to 9.10%."
+     }
+    ],
+    "watch": "The RBI has already made the bank roll back agriculture-classified gold loans in metro and urban centres; competition from large NBFCs is rising; gold-loan fraud was reported in April 2026; and a fall in gold prices would test loan-to-value ratios of 60-65%."
+   },
+   {
+    "name": "Emergency credit line (ECLGS 5.0) lending",
+    "kind": "product",
+    "what": "The government announced a new emergency credit line scheme around May 2026 for borrowers hit by the West Asia situation. Canara identified about ₹90,000 crore of eligible accounts and potential lending of about ₹18,000 crore. It had sanctioned over ₹11,000 crore and disbursed over ₹10,000 crore by July 2026, and over ₹13,000 crore by October 2026. Management says this helped loan growth and earns about 1% more than other lending.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Scheme announced around May 2026; disbursements through the June and September 2026 quarters",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"Total domain is 18,000 crore. So we see 5,000 to 6,000 crore more there.\" (July 2026)",
+     "market": "About ₹90,000 crore of eligible accounts at the bank, with potential lending of about ₹18,000 crore"
+    },
+    "numbers_note": "The ₹13,000+ crore is loans disbursed, not revenue; the interest earned on it is not stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The whole eligible pool of about ₹18,000 crore is about 1.3% of advances of ₹13.75 lakh crore, and ₹13,000+ crore of it is already disbursed, so little is left to add.",
+    "earnings_effect": "Slightly positive: management says the bank earns about 1% more on this lending. It also supports borrowers who might otherwise become stressed.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Okay. So, ₹13,000+ crore."
+     },
+     {
+      "doc": "T2",
+      "quote": "Total domain is 18,000 crore. So we see 5,000 to 6,000 crore more there."
+     },
+     {
+      "doc": "T2",
+      "quote": "Considering there, we are getting 1% more also."
+     }
+    ],
+    "watch": "It is a one-time scheme that is nearly used up, and it lends to borrowers already identified as affected, so later repayment behaviour is unproven."
+   },
+   {
+    "name": "Corporate loan pipeline in green energy, battery storage and data centres",
+    "kind": "customer_class",
+    "what": "The bank holds a corporate pipeline of about ₹47,000 crore: ₹17,000 crore sanctioned but not disbursed and ₹30,000 crore of 'hot leads'. Management says it comes mainly from green energy, battery energy storage, power evacuation and data centres, plus one or two road projects. The bank already lends to power and data centres (including GPU-equipped ones), so these are newer demand pockets within corporate lending, not a new business. The pipeline was a similar size (about ₹50,000 crore) in June 2026.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Pipeline of about ₹50,000 crore stated in July 2026 and again in October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 47000,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹47,000 crore is a loan pipeline (₹17,000 crore sanctioned and undisbursed plus ₹30,000 crore of leads), not an order book or revenue. The bank's existing exposure to these sectors is not stated.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "If the whole ₹47,000 crore were disbursed it would be about 3.4% of advances of ₹13.75 lakh crore; at the stated corporate yield of 7.72% that is roughly ₹3,600 crore a year, under 3% of trailing sales of ₹130,896 crore (my arithmetic). Only ₹17,000 crore is actually sanctioned.",
+    "earnings_effect": "Not stated for these sectors specifically. Corporate loans yield 7.72%, below RAM lending, but management says it is no longer writing loans below 7% and that operating cost on corporate lending is lower.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "That is around ₹47,000 crore. Let’s say, around, in and out, ₹50,000 crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "This is basically all from green energy, battery energy storage, power evacuations, and data centers."
+     }
+    ],
+    "watch": "Most of the pipeline is leads, not sanctions; there is no breakdown by sector; and infrastructure credit actually fell 9.26% year on year to ₹1,31,631 crore in September 2026."
+   },
+   {
+    "name": "Digital and AI programme",
+    "kind": "technology",
+    "what": "The bank has set up a separate AI vertical, hired data scientists, and uses AI in fraud prevention, default prediction and invoice verification in digital lending. Management said in July 2026 that more than ₹3,000 crore is earmarked for digital spend this year, a substantial part for AI. It also runs its own UPI payment platform, ai1Pe, which management admits is not yet popular.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "AI vertical described in the January 2026 call; ₹3,000 crore earmark stated in July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"more than ₹3,000 crore we have earmarked for digital spend\" this year, with a substantial portion towards AI",
+     "market": null
+    },
+    "numbers_note": "The ₹3,000 crore is a spend earmark, not all capex. The January 2026 call put digital spend at about ₹1,000 crore a year under the previous management, so the two figures may not be like for like.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or saving attributed to the digital or AI spend. On the new UPI merchant charge, management says it does not see much earning.",
+    "earnings_effect": "A cost for now: technology charges added about ₹100 crore to other operating expenses in the December 2025 quarter. Management says the bank is currently out of pocket on UPI switching charges.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "This time also more than ₹3,000 crore we have earmarked for digital spend."
+     },
+     {
+      "doc": "T1",
+      "quote": "That has not been popularized very much."
+     }
+    ],
+    "watch": "Management itself says adoption of its digital journeys is low, and no financial payoff is quantified."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Move to expected credit loss (ECL) provisioning from 1 April 2027. Management's estimate of the one-time provision has risen to ₹12,000-15,000 crore (from about ₹10,000 crore in May 2026 and ₹10,000-12,000 crore in July 2026) because held-to-maturity investments will be marked to market at higher bond yields. It would cost about 1-1.2% of capital ratio, and management now says return on assets could reset to about 0.80% if the cost is not passed on.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "See, amount we have not calculated exactly, but what we roughly presume, it will be somewhere ₹12,000-₹15,000 crore."
+   },
+   {
+    "condition": "Interest rates have turned up: a 25 basis point repo rate hike after 100 basis points of cuts last year. With 53% of loans repo-linked these reprice immediately, and the bank has raised its MCLR in November and December 2026.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And our Repo rate linked book is 53%."
+   },
+   {
+    "condition": "Hardening bond yields have turned treasury from a gain to a loss. Profit on sale of investments fell to ₹153 crore in the September 2026 quarter from ₹1,217 crore a year earlier, with about ₹1,300 crore of available-for-sale losses taken to reserves.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "That is due to 44 basis points hardening of yield in one quarter."
+   },
+   {
+    "condition": "Regulatory dispensation on FCNR(B) deposits (exempt from CRR and SLR) made foreign-currency deposits cheaper than domestic bulk deposits, letting the bank raise US$5.8 billion.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So it will be costing less than what we are as of now holding in bulk deposit."
+   },
+   {
+    "condition": "Drought declared in parts of Karnataka and Maharashtra. Management expects restructuring and moratorium relief through the State Level Bankers' Committee and does not expect much effect on recovery.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Total exposure to drought-prone area is around ₹10,000 crore to ₹13,000 crore."
+   }
+  ],
+  "summary": "Little at Canara Bank is new in the sense of a business it was not already in; what has changed is the pace and funding of an existing lending franchise. The largest new element is the US$5.8 billion (about ₹55,000 crore) FCNR(B) deposit raise in the September 2026 quarter, which replaced costlier bulk deposits and funded 19.46% loan growth, but US$3.2 billion of it is lent at only a 40-50 basis point spread, so the income is under 2% of trailing sales of ₹130,896 crore. Gold loans are an old product that has become the growth engine: ₹2.82 lakh crore, about a fifth of the loan book, at a rising 9.10% yield and very low losses. The emergency credit line (over ₹13,000 crore disbursed of an ₹18,000 crore pool) and the roughly ₹47,000 crore corporate pipeline in green energy, battery storage and data centres are each small against the ₹13.75 lakh crore loan book. The larger swing factor for earnings is the ECL transition from April 2027: management's one-time estimate has risen to ₹12,000-15,000 crore and it now concedes return on assets could settle near 0.80% instead of above 1%. Treasury has also turned to a loss as bond yields rise, and last year's listing gains of about ₹1,930 crore on Canara HSBC Life and Canara Robeco will not repeat. Still unproven are whether the FCNR money can be retained or replaced cheaply, whether margin holds at 2.55% as the thin-spread lending flows through, and how the ECL charge will be spread; the sale of Canbank Factors for ₹80.50 crore is too small to matter.",
+  "nothing_new_because": null
+ }
+}

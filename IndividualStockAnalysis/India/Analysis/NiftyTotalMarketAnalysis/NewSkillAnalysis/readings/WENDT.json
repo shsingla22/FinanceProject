@@ -1,0 +1,436 @@
+{
+ "symbol": "WENDT",
+ "stamp": "9a3bfa111167d73ae68a479c07818f17",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:32:33",
+ "usage": {
+  "input": 93475,
+  "output": 11639,
+  "seconds": 102
+ },
+ "cost_usd": 1.21336,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 271.36,
+   "sales_prev_ttm_cr": 237.75,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 72.51,
+   "sales_growth_latest_quarter": 0.28154825026511143,
+   "opm_pct": 14.6,
+   "industry": "Abrasives & Bearings",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 1235
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 09, 2025 recommending re-appointment of Mr. Bhagya Chandra Rao as an Independent Director and approval of Postal Ballot Notice.",
+    "doc_id": "106464059",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "General Updates — Capital infusion in Wholly owned subsidiary.",
+    "doc_id": "106470718",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Appointment — Appointment of Mr. Amit Ingale as Executive Director & CEO of the Company w.e.f. January 19, 2026.",
+    "doc_id": "106500772",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — Wendt (India) Limited has submitted to the Exchange, the unaudited financial results for the period ended December 31, 2025 and declaration of interim dividend.",
+    "doc_id": "106503422",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Updates — 'Regulation 30(5) Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106503441",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Press Release — a press release dated January 21, 2026, titled \"Unaudited financial results for period ended 31st December 2025\".",
+    "doc_id": "106503445",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Appointment — Appointment of Mr. Vipin Malik as Head- Sales & Marketing of the company w.e.f. April 01, 2026.",
+    "doc_id": "106548816",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.",
+    "doc_id": "106548818",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — ESG rating assigned by CFC Finlease Private Limited",
+    "doc_id": "106577523",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Outcome of Board Meeting — Wendt (India) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026 and recommendation of final dividend 2025-26.",
+    "doc_id": "106599431",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Press Release — a press release dated April 24, 2026, titled \"Audited financial results for the year ended 31st March 2026\".",
+    "doc_id": "106599567",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Retirement — Retirement of Mr. Raghunatha Naidu B P, Head- Machines & Components business of the Company effective 30th May 2026.",
+    "doc_id": "106649585",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Acquisition — Capital infusion in Wholly owned subsidiary.",
+    "doc_id": "106671506",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'Business Responsibility and Sustainability Report'.",
+    "doc_id": "106684893",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Wendt (India) Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106709609",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Change in Management — change in Senior Management.",
+    "doc_id": "106709638",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"Unaudited Financial results for the quarter ended 30th June 2026\".",
+    "doc_id": "106709643",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Appointment — Appointment of Ms Lakshmi Tulasi Inturi as Other of the company w.e.f. August 03, 2026.",
+    "doc_id": "106722232",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — ESG rating assigned by Crisil ESG Ratings & Analytics Limited",
+    "doc_id": "106724541",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Outcome of Board Meeting — Outcome of the Board meeting",
+    "doc_id": "106823265",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Press Release — a press release dated October 21, 2026, titled \"Unaudited financial results for the quarter ended 30th September 2026\".",
+    "doc_id": "106823413",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "General Updates — capital infusion in Wendt GmbH, wholly owned subsidiary",
+    "doc_id": "106825515",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'change in the Corporate Office of the Registrar and Share Transfer Agent (RTA)'.",
+    "doc_id": "106842822",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Wendt (India) makes super abrasive (diamond and CBN) grinding wheels and tools, special-purpose CNC grinding and honing machines, and precision-ground components, sold business-to-business to about 1,400 customers in auto, auto ancillaries, steel, cutting tools, engineering, ceramics, defence and aerospace. In FY2025-26 standalone sales were ₹206.52 crore: Super Abrasives ₹147.63 crore (71%), Machines and Accessories ₹29.02 crore (14%) and Precision Products ₹29.87 crore (14-15%), with exports about 20% of turnover. Consolidated sales were ₹233.94 crore, including a Thai subsidiary (about ₹25.89 crore) and a German subsidiary set up in July 2025. The former German co-promoter sold its entire 37.5% stake in May 2025, leaving Carborundum Universal (37.5%) as sole promoter.",
+  "new": [
+   {
+    "name": "Wendt GmbH, Germany – own sales and service subsidiary for Europe",
+    "kind": "geography",
+    "what": "The company incorporated a wholly owned subsidiary in Tönisvorst, Germany, to distribute, sell and service super abrasive grinding wheels and peripheral grinding machines across Europe. It has put in EUR 2.2 million of equity in three tranches (July 2025, December 2025, October 2026). It matters because it gives the company its own European presence after the German co-promoter left, but it is loss-making so far.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Incorporated on 8th July 2025",
+    "numbers": {
+     "revenue_cr": 5.22,
+     "revenue_period": "FY2025-26 (from incorporation in July 2025 to March 2026)",
+     "share_of_sales_pct": 2.2,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Revenue is EUR 0.51 million, stated by the company as ₹522 lakhs; the share is against FY2025-26 consolidated sales of ₹233.94 crore. Equity infused is not capex: about ₹5.46 crore, ₹11.81 crore and ₹5.88 crore (about ₹23.15 crore in total, EUR 2.2 million). The FY2025-26 loss was ₹10.08 crore (EUR 0.98 million).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The subsidiary sold ₹5.22 crore in its first partial year, about 2% of the ₹271 crore trailing sales. The documents give no target, so the band assumes only modest growth from that base as peripheral machine sales and service are added.",
+    "earnings_effect": "Loss-making investment phase: it lost ₹10.08 crore in FY2025-26 on ₹5.22 crore of sales, a main reason consolidated profit after tax (₹14.55 crore) was well below standalone (₹22.75 crore). In the September 2026 quarter consolidated PAT (₹5.49 crore) was still below standalone (₹6.29 crore), and further capital was infused for operating needs.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The primary objective of this subsidiary is to facilitate the distribution, sale and after sales service of Super Abrasives grinding wheels and peripheral grinding machines across European Markets."
+     },
+     {
+      "doc": "R1",
+      "quote": "During the financial year, the subsidiary recorded a sales of 0.51 million Euros (Rs. 522 lakhs) and a loss of 0.98 million Euros (Rs. 1008 lakhs) attributable to initial establishment costs, market development activities"
+     },
+     {
+      "doc": "F022",
+      "quote": "The investment will be utilised to meet subsidiary’s ongoing operational requirements."
+     }
+    ],
+    "watch": "Losses were roughly twice its sales in the first year and the parent keeps funding fixed and operating costs, with no stated break-even date or sales target."
+   },
+   {
+    "name": "Peripheral (insert) grinding machines under licensed German technology",
+    "kind": "technology",
+    "what": "The company licensed technology from PG&F Super Abrasives GmbH (the former Wendt GmbH) to make peripheral grinding machines for insert grinding, and imported that technology in FY2025-26. Technology transfer and training of the Machine Tools team are complete, and manufacturing is to start once the technology is absorbed. It adds a machine type the company did not build before, aimed at the global market including service and upgrades of installed machines.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Licence agreement in FY2024-25; technology imported in FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The said technology is expected to be fully absorbed during FY 2026-27.",
+     "market": null
+    },
+    "numbers_note": "No revenue, order or investment figure is given for this product. For scale, the whole Machines and Accessories segment had FY2025-26 revenue of ₹29.02 crore (14% of standalone sales).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no sales, order book, capacity or target for peripheral grinding machines. The only reference point is that the entire machines segment is ₹29.02 crore against ₹271 crore of trailing sales.",
+    "earnings_effect": "Not stated for this product. The machines segment it sits in made an EBIT loss of ₹3.50 crore (-12.1% margin) in FY2025-26.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During the year under review, the Company imported technology for the manufacture of peripheral grinding machines."
+     },
+     {
+      "doc": "R1",
+      "quote": "This initiative is expected to enable the Company to strengthen its presence in the global market for peripheral insert grinding machines, with a strategic focus on equipment supply, service revenues, and upgrade opportunities for installed machines."
+     },
+     {
+      "doc": "R1",
+      "quote": "Technology transfer and training were successfully completed for the Machine Tools team for building Peripheral Grinding Machines, enabling entry into new business opportunities aligned with the Company’s long-term strategy."
+     }
+    ],
+    "watch": "No machine built with the new technology is reported as sold, and the machines segment is loss-making with customers deferring capital spending."
+   },
+   {
+    "name": "Solar glass grinding wheels",
+    "kind": "product",
+    "what": "The company set up a manufacturing line for solar glass grinding wheels and lists solar panel glass edge wheels among its new products. R&D has also developed wheels for laminated and tempered glass. This extends its super abrasives into the glass and solar industry.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Manufacturing setup established in FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue, capacity or investment figure for this product.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents say only that a manufacturing setup with scalable capacity was established. They give no sales, orders, capacity or target to size it by.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "A manufacturing setup for Solar Glass Grinding Wheels was established to support new business opportunities, with scalable capacity."
+     },
+     {
+      "doc": "R1",
+      "quote": "In pursuit of these objectives, the R&D team has made significant strides in developing products for solar, laminated and tempered glass."
+     }
+    ],
+    "watch": "No customers or sales are disclosed, so commercial demand for these wheels is unproven."
+   },
+   {
+    "name": "Grinding wheels for semiconductor wafers and solar (PV) ingots",
+    "kind": "product",
+    "what": "R&D is developing grinding wheels for semiconductor wafer grinding and photovoltaic ingot grinding, and is building its own testing machine so wheels can be tested in-house before customers validate them. The company says it is realigning its portfolio towards electronics, semiconductors and biomedical applications. This is an end-market it does not meaningfully serve today.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Reported as R&D progress in the FY2025-26 annual report",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figure is given for semiconductor products. Total R&D spend across all work rose to ₹7.72 crore in FY2025-26 (3.74% of turnover) from ₹5.56 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The products are still in development and awaiting customer validation. The documents give no revenue, order or target for them.",
+    "earnings_effect": "Not stated for these products. Company-wide R&D expenditure rose to ₹7.72 crore from ₹5.56 crore in a year when standalone profit fell 41%.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The R&D team has also made notable progress in developing grinding wheels for semiconductor applications, particularly for wafer grinding and Photovoltaic (PV) solar ingot grinding."
+     },
+     {
+      "doc": "R1",
+      "quote": "Efforts are underway to build an indigenous testing machine for wafers and ingots, enabling in-house testing before customer validation."
+     }
+    ],
+    "watch": "The wheels have not yet passed customer validation, and the company says success depends on technology it is still seeking through tie-ups."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "PG&F Super Abrasives GmbH (formerly Wendt GmbH), Germany",
+    "what": "Technology licence agreement, signed in FY2024-25, to manufacture peripheral grinding machines for insert grinding; the technology was imported in FY2025-26.",
+    "opens": "A machine type the company did not make before, with equipment, service and upgrade revenue in the global insert grinding market.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "During the previous financial year 2024-25, the Company entered into a technology license agreement with PG&F Super Abrasives GmbH (formerly known as Wendt GmbH) for the manufacture of peripheral grinding machines for insert grinding applications."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Customers deferred capital spending on machines in FY2025-26, cutting machine sales by 34%; quarterly sales have since recovered (September 2026 quarter standalone sales up 19%).",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The drop in sales was due to order finalisation and customers deferring capital expenditure amid a challenging economic environment."
+   },
+   {
+    "condition": "Super abrasives are growing faster than conventional abrasives in India as precision machining demand rises.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The Indian Super Abrasives segment, while currently forming a smaller proportion of the overall Abrasives market, is witnessing faster growth compared to conventional Abrasives."
+   },
+   {
+    "condition": "The shift to electric vehicles threatens demand tied to internal combustion engine parts, while opening other applications.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The increasing use of electric vehicles, while posing challenges to traditional internal combustion engine segments, also opens new avenues for the Company to expand its presence in emerging mobility solutions."
+   },
+   {
+    "condition": "Weak export markets led the company to cut prices in some markets in FY2025-26, which hurt margins; it says these cuts have since been rationalised.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "During the year, the Company also undertook calibrated pricing measures in certain markets to sustain volumes and support channel partners, which had an impact on margins."
+   },
+   {
+    "condition": "Competition from global players with heavy R&D budgets on one side and low-price regional players on the other.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Established global players with strong brands continue to invest significantly in research and development to drive innovation and technological advancement."
+   }
+  ],
+  "summary": "Only the FY2025-26 annual report and the year's exchange filings were supplied (no call transcripts or presentations), and they show four new things, all small or pre-revenue. The one with numbers is the German subsidiary, set up in July 2025 to sell wheels and peripheral grinding machines in Europe: it sold ₹5.22 crore (about 2% of sales) and lost ₹10.08 crore in FY2025-26, and has taken about ₹23 crore of equity so far. The second is licensed German technology for peripheral insert grinding machines, due to be fully absorbed in FY2026-27 with manufacturing to follow; no sales are reported yet. The other two are a new line for solar glass grinding wheels and R&D on semiconductor wafer and PV ingot wheels, neither with any disclosed revenue, orders or targets. So far the new ventures have cut earnings: consolidated profit after tax fell 63% to ₹14.55 crore in FY2025-26, and in the September 2026 quarter consolidated PAT (₹5.49 crore) was still below standalone (₹6.29 crore) even as sales grew. The company also put about ₹13.29 crore more into its existing Thai subsidiary in June 2026. No order wins or order book are disclosed, so what remains unproven is whether Europe breaks even, whether peripheral machines find buyers, and whether the solar and semiconductor wheels win customers.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,686 @@
+{
+ "symbol": "ITC",
+ "stamp": "3c58d85894ba5a3a26998272ac7721bd",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:25:12",
+ "usage": {
+  "input": 100076,
+  "output": 13561,
+  "seconds": 115
+ },
+ "cost_usd": 1.343048,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 77255.0,
+   "sales_prev_ttm_cr": 78552.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 20269.0,
+   "sales_growth_latest_quarter": 0.03932929955901954,
+   "opm_pct": 28.0,
+   "industry": "Diversified FMCG",
+   "broad_industry": "Diversified FMCG",
+   "market_value_rank": 22
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "General Updates — Voluntary Delisting of the Ordinary Shares of the Company from The Calcutta Stock Exchange Limited",
+    "doc_id": "106450581",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106469437",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "General Updates — Acquisition of Pulp and Paper Undertaking of Aditya Birla Real Estate Limited - Update",
+    "doc_id": "106470110",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Sale or disposal — Voluntary Liquidation of Prag Agro Farm Limited, a wholly owned subsidiary",
+    "doc_id": "106472199",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — ITC Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511800",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Board meeting held on January 29, 2026.",
+    "doc_id": "106511802",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — declaration of Interim Dividend",
+    "doc_id": "106511811",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — Unaudited Financial Results - Media Statement and Presentation",
+    "doc_id": "106511839",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Resignation — Resignation of Mr Alok Pande as Non- Executive Director of the company w.e.f. April 01, 2026.",
+    "doc_id": "106511844",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — Changes in the Board of Directors",
+    "doc_id": "106511846",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Appointment — Appointment of Mr Navin Agarwal as Non- Executive Director of the company w.e.f. April 01, 2026.",
+    "doc_id": "106561367",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Sale or disposal — dissolution of Blazeclan Americas Inc., a step-down subsidiary",
+    "doc_id": "106569488",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Acquisition — Acquisition of Sproutlife Foods Private Limited",
+    "doc_id": "106577011",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Cessation — Cessation of Ms Nirupama Rao as Non- Executive Independent Director of the company w.e.f. April 08, 2026.",
+    "doc_id": "106583090",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — Amalgamation of Sresta Natural Bioproducts Private Limited and Wimco Limited with the Company",
+    "doc_id": "106612530",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Acquisition — Acquisition of shares of Mother Sparsh Baby Care Private Limited.",
+    "doc_id": "106629422",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — ITC Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106633612",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106633633",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — Financial Results",
+    "doc_id": "106633666",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106633682",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'Financial Results'.",
+    "doc_id": "106633707",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — ITC Limited has informed the address delivered by the Chairman at the 115th Annual General Meeting of the Company on the theme ITC: Partnering India in its Defining Decade .",
+    "doc_id": "106708490",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106708509",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — ITC Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106719298",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Board meeting held on July 31, 2026.",
+    "doc_id": "106719303",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106719328",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — Acquisition of Pulp and Paper Undertaking of Aditya Birla Real Estate Limited - Update",
+    "doc_id": "106721001",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Acquisition — Strategic combination of ITC Infotech India Limited and Happiest Minds Technologies Limited",
+    "doc_id": "106763029",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Amalgamation of Blazeclan Technologies Private Limited and Cloudlytics Technologies Private Limited with ITC Infotech India Limited",
+    "doc_id": "106764408",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Acquisition — Acquisition of shares of Sproutlife Foods Private Limited",
+    "doc_id": "106798992",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Board meeting held on November 02, 2026.",
+    "doc_id": "106840252",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — ITC Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106840268",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — Media Statement and Presentation",
+    "doc_id": "106840335",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106840382",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "General Updates — Strategic combination of ITC Infotech India Limited and Happiest Minds Technologies Limited Update",
+    "doc_id": "106886586",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "ITC is a diversified Indian company selling cigarettes, branded packaged foods and other FMCG (personal care, stationery, incense sticks, matches), agri-commodities and leaf tobacco, and paperboards, paper and packaging; its wholly owned subsidiary ITC Infotech sells IT services. For FY 2025-26 the annual report gives gross revenue of ₹80,867.49 crore and EBITDA of ₹25,208.22 crore. The non-cigarette FMCG segment had revenue of ₹24,209.75 crore (up 10.1%) and segment results of ₹1,802.63 crore. Cigarettes are described as the leadership business, but the part of the report supplied does not give revenue for cigarettes, agri or paper.",
+  "new": [
+   {
+    "name": "Acquisition of Century Pulp & Paper",
+    "kind": "acquisition",
+    "what": "ITC bought the pulp and paper business of Aditya Birla Real Estate Limited (Century Pulp and Paper) as a going concern on a slump-sale basis. The agreement was signed on 31 March 2025, the Competition Commission approved it in December 2025, and the deal closed on 1 August 2026. It adds capacity to the existing Paperboards and Paper business, but the documents supplied give no price, capacity or revenue for it.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Business Transfer Agreement dated 31 March 2025; acquisition completed 1 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The filings supplied state no purchase price, capacity or revenue for the acquired business.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capacity or consideration is stated for Century Pulp and Paper in the documents, so it cannot be sized against ITC's ₹77,255 crore of trailing sales.",
+    "earnings_effect": "Not stated for the acquired business. The annual report says the existing paper segment had subdued realisations and elevated wood costs in FY26, with a significant improvement in the second half.",
+    "evidence": [
+     {
+      "doc": "F027",
+      "quote": "the Company has today completed the acquisition of the pulp and paper business of Aditya Birla Real Estate Limited, operated under the name of ‘Century Pulp and Paper’, along with the assets, liabilities, contracts, employees etc., as a going concern on a slump sale basis"
+     },
+     {
+      "doc": "R1",
+      "quote": "ITC has signed a Business Transfer Agreement to acquire the Pulp and Paper undertaking of Aditya Birla Real Estate Limited, a strong strategic fit with ITC's Paperboards and Paper business"
+     }
+    ],
+    "watch": "The paper industry is facing low-priced imports and soft demand, and the documents give no figures to judge what was paid or what the business earns."
+   },
+   {
+    "name": "ITC Infotech combination with Happiest Minds Technologies",
+    "kind": "acquisition",
+    "what": "ITC Infotech, the wholly owned IT services subsidiary, agreed on 31 August 2026 to buy 22.106% of listed Happiest Minds Technologies from its promoter group and then merge Happiest Minds into itself. Happiest Minds shareholders are to receive 25 ITC Infotech shares for every 81 held, and ITC Infotech's shares are proposed to be listed. On 14 December 2026 ITC Infotech completed the purchase of an 11% stake from one of the promoter entities.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Approved by the ITC Infotech board and endorsed by the ITC board on 31 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The filings supplied give share counts and percentages but no rupee value for the stake, and no revenue for either ITC Infotech or Happiest Minds.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Neither ITC Infotech's nor Happiest Minds' revenue is stated in the documents, so the combined IT business cannot be sized against ITC's ₹77,255 crore of sales.",
+    "earnings_effect": "Not stated for the combination. The annual report gives ITC Infotech's EBITDA margin as 18.5%, below the 28% operating margin of ITC's latest quarter.",
+    "evidence": [
+     {
+      "doc": "F028",
+      "quote": "acquisition of 3,36,61,700 equity shares of Happiest Minds Technologies Limited (‘HMTL’), representing 22.106% of its equity share capital (on a fully diluted basis), from HMTL’s promoter / promoter group"
+     },
+     {
+      "doc": "F035",
+      "quote": "they have acquired 1,67,50,229 equity shares of Happiest Minds Technologies Limited (‘HMTL’) from Ashok Soota Medical Research LLP (HMTL’s promoter / promoter group), representing 11% of the equity share capital of HMTL"
+     },
+     {
+      "doc": "R1",
+      "quote": "The company is amongst the fastest-growing IT services firms in India, with top quartile revenue growth in the last few years and industry-leading EBITDA margins at 18.5%."
+     }
+    ],
+    "watch": "The merger is not yet effective, only half of the promoter stake has been bought so far, and listing ITC Infotech would leave ITC owning less than all of it."
+   },
+   {
+    "name": "Acquired digital-first and organic food and baby-care brands (24 Mantra Organic, Yoga Bar, Mother Sparsh, Prasuma & Meatigo)",
+    "kind": "acquisition",
+    "what": "ITC has bought four young consumer businesses: Sresta (24 Mantra Organic packaged foods), Sproutlife (Yoga Bar protein and healthy snacks), Mother Sparsh (natural baby care) and Ample Foods (Prasuma and Meatigo frozen snacks and meats). In the past year Sresta was merged into ITC, Sproutlife became a 100% subsidiary with a merger into ITC approved, and the Mother Sparsh stake rose to 49.32%. They take ITC into organic food, protein snacking, frozen meats and baby care, where it had little presence.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Described in the FY26 annual report as acquisitions made \"in recent times\"; Sresta's appointed date is 13 June 2025 and Sproutlife became a subsidiary on 1 April 2026",
+    "numbers": {
+     "revenue_cr": 1350,
+     "revenue_period": "annual revenue run-rate, as stated in the FY26 annual report",
+     "share_of_sales_pct": 1.7,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹1,350 crore is a combined annual revenue run-rate of 'over ₹1350 crores', not reported revenue. The 1.7% share is my arithmetic (1,350 ÷ 77,255), not a company figure. Mother Sparsh is 49.32% owned, so its sales may not be consolidated.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "A run-rate of over ₹1,350 crore is about 1.7% of the ₹77,255 crore of trailing sales. The report says these brands delivered robust growth without giving a rate, so 2-5% in three years is a judgement resting on that growth continuing; it is close to the bottom of the band.",
+    "earnings_effect": "Not stated for these brands. The non-cigarette FMCG segment they sit in earned segment results of ₹1,802.63 crore on revenue of ₹24,209.75 crore in FY26.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "which delivered robust growth during the year and together are clocking ARR8 of over ` 1350 crores"
+     },
+     {
+      "doc": "F030",
+      "quote": "Consequent to the above, the Company now holds 100% of the entire share capital of Sproutlife."
+     },
+     {
+      "doc": "F016",
+      "quote": "Consequent to the above, the Company’s shareholding in Mother Sparsh aggregates 49.32% of its share capital (on a fully diluted basis)."
+     }
+    ],
+    "watch": "The growth rate and profitability of these brands are not disclosed, and at under 2% of sales they are too small to move ITC's results on their own."
+   },
+   {
+    "name": "Fresh Food Business (cloud kitchens)",
+    "kind": "business_line",
+    "what": "ITC runs a food-delivery business under four brands (ITC Master Chef Creations, ITC Aashirvaad Soul Creations, ITC Sunfeast Baked Creations and Sansho by ITC Master Chef). It operates from more than 70 cloud kitchens in five cities and is described as a new growth vector that draws on ITC's food brands and hotel cuisine expertise. No revenue is given.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Not dated in the documents; described in the FY26 annual report as a new vector",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only the footprint (4 brands, 70+ kitchens, 5 cities) and no revenue, target or investment to size it by.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "ITC's Fresh Food Business offerings are delivered through 70+ cloud kitchens in 5 cities currently — Bengaluru, Chennai, Hyderabad, Mumbai, and Pune."
+     }
+    ],
+    "watch": "With no sales or profit figures disclosed, there is nothing to show this is more than a small experiment against a company of ITC's size."
+   },
+   {
+    "name": "Nicotine derivatives and biological extracts (Agri Business)",
+    "kind": "business_line",
+    "what": "The Agri Business is moving beyond commodity trading into pharmacopoeia-grade nicotine and nicotine derivatives made at a facility in Mysuru. It is also making ashwagandha and turmeric extracts for the nutraceutical and cosmetics industries, backed by a 100-acre medicinal-plant farm in Madhya Pradesh. The report calls these new vectors of growth but gives no sales figures.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not dated in the documents",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capacity in tonnes or target is stated for nicotine derivatives or extracts.",
+    "earnings_effect": "Not stated; the report describes these only as higher value-added products than commodities.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "New vectors of growth are also being pursued in areas like nicotine extracts and derivatives and biological extracts, among others."
+     },
+     {
+      "doc": "R1",
+      "quote": "Largest integrated manufacturing facility in India for nicotine and nicotine derivative products in Mysuru"
+     }
+    ],
+    "watch": "Customers, volumes and prices are not disclosed, so the commercial traction of the Mysuru plant is unproven."
+   },
+   {
+    "name": "ITCMAARS farm services platform",
+    "kind": "technology",
+    "what": "ITCMAARS is an app-plus-field-network platform that gives farmers advisories, inputs, credit access and a marketplace, organised around Farmer Producer Organisations (FPOs). It has grown to over 2.6 million farmers and 2,184 FPOs across 11 states. The documents describe reach, not revenue.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Not dated in the documents; built on the older e-Choupal network",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Onboarding 4,000 FPOs and reaching 1 crore farmers by 2030",
+     "market": null
+    },
+    "numbers_note": "Only farmer and FPO counts are given; no revenue is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The target is in farmers and FPOs (1 crore farmers and 4,000 FPOs by 2030, against 2.6 million and 2,184 now), not in rupees, so it cannot be converted into a share of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "has scaled up rapidly and currently covers over 2.6 million farmers and over 2,184 FPOs, across 11 states and over 25,000 villages"
+     },
+     {
+      "doc": "R1",
+      "quote": "Onboarding 4,000 FPOs and reaching 1 crore farmers by 2030"
+     }
+    ],
+    "watch": "The documents never say how or how much ITC earns from the platform."
+   },
+   {
+    "name": "Moulded fibre products (ITC Fibre Innovations)",
+    "kind": "business_line",
+    "what": "A wholly owned subsidiary has started making moulded fibre packaging from wood, bamboo and bagasse at a plant in Madhya Pradesh. It is positioned as a recyclable alternative to single-use plastic for food service, pharmaceutical, cosmetics and electronics customers. No sales or capacity figures are given.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not dated in the documents",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capacity or investment is stated for the moulded fibre plant.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "has forayed into the Moulded Fibre Products (MFP) space with a state-of-the-art manufacturing facility in Madhya Pradesh"
+     }
+    ],
+    "watch": "Demand and pricing for plastic-substitute packaging are not evidenced by any customer or sales figure in the documents."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-01",
+    "kind": "acquisition",
+    "with": "Aditya Birla Real Estate Limited (Century Pulp and Paper)",
+    "what": "Completed purchase of its pulp and paper business as a going concern on a slump-sale basis.",
+    "opens": "Additional pulp, paper and paperboard capacity for the existing Paperboards and Paper business.",
+    "value_cr": null,
+    "doc": "F027",
+    "quote": "the Company has today completed the acquisition of the pulp and paper business of Aditya Birla Real Estate Limited, operated under the name of ‘Century Pulp and Paper’, along with the assets, liabilities, contracts, employees etc., as a going concern on a slump sale basis"
+   },
+   {
+    "date": "2026-08-31",
+    "kind": "acquisition",
+    "with": "Happiest Minds Technologies Limited and its promoter group (Mr. Ashok Soota, Ashok Soota Medical Research LLP)",
+    "what": "ITC Infotech to buy 22.106% of Happiest Minds and merge it into ITC Infotech, issuing 25 ITC Infotech shares for every 81 Happiest Minds shares.",
+    "opens": "A larger IT services business and a proposed stock-exchange listing of ITC Infotech.",
+    "value_cr": null,
+    "doc": "F028",
+    "quote": "acquisition of 3,36,61,700 equity shares of Happiest Minds Technologies Limited (‘HMTL’), representing 22.106% of its equity share capital (on a fully diluted basis), from HMTL’s promoter / promoter group"
+   },
+   {
+    "date": "2026-12-14",
+    "kind": "acquisition",
+    "with": "Ashok Soota Medical Research LLP (Happiest Minds promoter group)",
+    "what": "ITC Infotech completed the purchase of an 11% stake in Happiest Minds.",
+    "opens": "First step actually executed in the Happiest Minds combination.",
+    "value_cr": null,
+    "doc": "F035",
+    "quote": "they have acquired 1,67,50,229 equity shares of Happiest Minds Technologies Limited (‘HMTL’) from Ashok Soota Medical Research LLP (HMTL’s promoter / promoter group), representing 11% of the equity share capital of HMTL"
+   },
+   {
+    "date": "2026-09-28",
+    "kind": "acquisition",
+    "with": "Sproutlife Foods Private Limited (Yoga Bar)",
+    "what": "ITC bought the remaining shares and now owns 100%; on 2 November 2026 the board approved merging Sproutlife into ITC.",
+    "opens": "Full ownership of a protein and healthy-snacking brand.",
+    "value_cr": null,
+    "doc": "F030",
+    "quote": "Consequent to the above, the Company now holds 100% of the entire share capital of Sproutlife."
+   },
+   {
+    "date": "2026-04-01",
+    "kind": "acquisition",
+    "with": "Sproutlife Foods Private Limited (Yoga Bar)",
+    "what": "ITC gained the right to nominate a majority of Sproutlife's directors, making it a subsidiary.",
+    "opens": "Control of the Yoga Bar business.",
+    "value_cr": null,
+    "doc": "F013",
+    "quote": "Consequently, Sproutlife has become a subsidiary of the Company with effect from 1st April, 2026, in terms of Section 2(87)(i) of the Companies Act, 2013."
+   },
+   {
+    "date": "2026-05-19",
+    "kind": "acquisition",
+    "with": "Mother Sparsh Baby Care Private Limited",
+    "what": "Second-tranche purchase of 1,681 shares, taking ITC's holding to 49.32%.",
+    "opens": "A larger stake in a premium natural baby-care brand.",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "Consequent to the above, the Company’s shareholding in Mother Sparsh aggregates 49.32% of its share capital (on a fully diluted basis)."
+   },
+   {
+    "date": "2026-05-07",
+    "kind": "acquisition",
+    "with": "Sresta Natural Bioproducts Private Limited (24 Mantra Organic) and Wimco Limited",
+    "what": "Tribunal-sanctioned merger of both subsidiaries into ITC, effective 1 June 2026.",
+    "opens": "Brings the organic packaged foods business directly into ITC.",
+    "value_cr": null,
+    "doc": "F015",
+    "quote": "the Effective Date of the Scheme shall be the first day of the following month i.e. 1st June, 2026, in accordance with Clause 4.8 of the Scheme."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Sharp rise in cigarette taxes from 1 February 2026: GST moved from 28% of transaction value to 40% of retail sale price, plus a steep excise increase. Management expects an extremely challenging year and a risk of volumes shifting to illicit cigarettes.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "However, increase in GST rate from 28% of transaction value to 40% of retail sale price along with a steep hike in excise duties w.e.f. 1st February 2026 upon phasing out of Compensation Cess, have resulted in an unprecedented increase in tax incidence on cigarettes."
+   },
+   {
+    "condition": "A Minimum Import Price on virgin paperboard imports, together with lower wood prices, lifted paper realisations in the second half of FY26.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "aided by moderation in wood prices and increase in realisations pursuant to the imposition of Minimum Import Price (MIP) on imports of Virgin Paperboards"
+   },
+   {
+    "condition": "Low-priced Chinese and Indonesian paper supplies and soft domestic demand are holding down paper and paperboard prices.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "with low-priced Chinese and Indonesian supplies in global markets including India, soft domestic demand conditions, leading to subdued realisations"
+   },
+   {
+    "condition": "The West Asia conflict has pushed up input and fuel costs for the FMCG businesses.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The ongoing West Asia conﬂict has led to a sharp escalation in key inputs and fuel costs, intensifying inﬂationary pressures in the near term."
+   },
+   {
+    "condition": "Consumer buying is shifting to e-commerce, quick commerce and modern trade and to premium products, where ITC's FMCG sales are growing strongly.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Robust growth momentum continued in NewGen channels (viz. e-Commerce, Quick Commerce & Modern Trade) and premium portfolio."
+   }
+  ],
+  "summary": "Only the opening part of the FY26 annual report and the year's exchange filings were supplied; there were no call transcripts or presentations. ITC's new items are mostly acquisitions: Century Pulp and Paper (completed 1 August 2026), the planned merger of Happiest Minds into ITC Infotech with a proposed listing of that subsidiary, and four young consumer brands (24 Mantra Organic, Yoga Bar, Mother Sparsh, Prasuma/Meatigo). The four brands are the only item with a figure: a combined annual revenue run-rate of over ₹1,350 crore, about 1.7% of ITC's ₹77,255 crore of trailing sales. The paper and IT deals may be larger, but the documents give no price, revenue or profit for either. Fresh food cloud kitchens, nicotine derivatives, moulded fibre packaging and the ITCMAARS farm platform are described without any sales figures. None of these is shown to be large enough to move a company of this size, and their effect on earnings is not stated. The condition that matters most works against ITC: the cigarette tax increase from 1 February 2026, which management calls unprecedented. Trailing four-quarter sales are about 1.7% below the prior four quarters, though the documents do not attribute that fall to any cause.",
+  "nothing_new_because": null
+ }
+}

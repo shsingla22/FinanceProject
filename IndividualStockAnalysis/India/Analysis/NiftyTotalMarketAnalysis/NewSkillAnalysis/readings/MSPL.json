@@ -1,0 +1,656 @@
+{
+ "symbol": "MSPL",
+ "stamp": "147857b188dbd92e87375b7645992a77",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:43:49",
+ "usage": {
+  "input": 108858,
+  "output": 8942,
+  "seconds": 79
+ },
+ "cost_usd": 1.2285439999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3089.0,
+   "sales_prev_ttm_cr": 2865.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 807.0,
+   "sales_growth_latest_quarter": 0.19202363367799125,
+   "opm_pct": 9.0,
+   "industry": "Iron & Steel Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 1197
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — MSP Steel & Power Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106445764",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Updates — 'Open Market Purchase Of Shares By Promoter Entity'.",
+    "doc_id": "106454712",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Updates — 'Open Market Purchase of Equity Shares by promoter group'.",
+    "doc_id": "106458313",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106460844",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Updates — 'Open Market Purchase of Equity Shares'.",
+    "doc_id": "106460848",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — 'Open Market Purchase of Equity Shares by Promoter Entity'.",
+    "doc_id": "106463250",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — Corrigendum To The Notice Of The Extra Ordinary General Meeting",
+    "doc_id": "106465279",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Updates — 'Open Market Purchase Of Equity Shares By Promoter Entity'.",
+    "doc_id": "106466239",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — 'Open Market Purchase of Equity Shares by Promoter Entity'.",
+    "doc_id": "106468522",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Updates — 'Open Market Purchase of Equity Shares by Promoter Entity'.",
+    "doc_id": "106472582",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Updates — 'Open Market Purchase of Equity Shares by Promoter Entity'.",
+    "doc_id": "106475420",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Updates — 'Open Market Purchase of Equity Shares by Promoter Entity'.",
+    "doc_id": "106481424",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Updates — 'Open Market Purchase of Equity Shares by Promoter Entity'.",
+    "doc_id": "106485202",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Outcome of Board Meeting — MSP Steel & Power Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106535719",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Updates — 'Open Market Purchase of Equity Shares by Promoter Entity'.",
+    "doc_id": "106542509",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106543483",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — General Updates-Exit from CDR scheme",
+    "doc_id": "106545415",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Updates — 'Open Market Purchase of Equity Shares by Promoter Entity'.",
+    "doc_id": "106545497",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Pursuant to Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations) (as amended) read with Schedule III of the SEBI Listing Regulations, this is to inform that the Company has received approval Letter from Stock Exchange(s) for In-principle approval. Details of the Letters are mentioned herein below:1. ",
+    "doc_id": "106547416",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Updates — 'Open Market Purchase of Equity Shares by Promoter Entity'.",
+    "doc_id": "106548221",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Updates — 'Open Market Purchase of Equity Shares by Promoter Entity'.",
+    "doc_id": "106550374",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Updates — The Company has received disclosure in Form \"C\" pursuant to Regulation 7(2) of the SEBI (PIT) Regulations, 2015 from Promoter entities.",
+    "doc_id": "106552983",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Updates — 'Open Market Purchase of Equity Shares by Promoter Entity'.",
+    "doc_id": "106555078",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 14, 2026.",
+    "doc_id": "106557597",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Preferential issue — Preferential issue",
+    "doc_id": "106557600",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Updates — 'Open Market Purchase of Equity Shares by Promoter Entities'.",
+    "doc_id": "106558298",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Outcome of Board Meeting — MSP Steel & Power Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106650038",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Updates — 'Open Market Purchase of Equity Shares by Promoter Entity'.",
+    "doc_id": "106658860",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Updates — 'Open Market Purchase of Equity Shares by Promoter Entity'.",
+    "doc_id": "106660913",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Updates — 'Open Market Purchase of Equity Shares by Promoter Entity'.",
+    "doc_id": "106663470",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Updates — 'Submission of Disclosure under Regulation 7(2) read with Regulation 6(2) of the SEBI(Prohibition of Insider Trading) Regulations, 2015 (the Insider Trading Regulations )Open Market Purchase of Equity Shares by Promoter Entity'.",
+    "doc_id": "106666897",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106667013",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 19, 2026.",
+    "doc_id": "106667946",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Updates — 'Open Market Purchase of Equity Shares by Promoter Entity'.",
+    "doc_id": "106668727",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Updates — 'Open Market Purchase of Equity Shares by Promoter Entity'.",
+    "doc_id": "106669751",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — 'Open Market Purchase of Equity Shares by Promoter Entities'.",
+    "doc_id": "106674968",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — MSP Steel & Power Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106720015",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106766926",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Scheme of Arrangement — draft Scheme of Arrangement has been approved by Board of Directors.",
+    "doc_id": "106766930",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 02, 2026.",
+    "doc_id": "106766931",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — MSP Steel & Power Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106858688",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Appointment — Appointment of Mr. Asit Kumar Kayal as Non- Executive Director of the company w.e.f. November 13, 2026.",
+    "doc_id": "106858696",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Resignation — Resignation of Mr. Pradip Kumar Dey as Non- Executive Director of the company w.e.f. November 13, 2026.",
+    "doc_id": "106858704",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 13, 2026.",
+    "doc_id": "106858714",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106858739",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — 'Clarification w.r.t. volume movement'.",
+    "doc_id": "106874116",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "General Updates — execution of Share subscription and Shareholders Agreement",
+    "doc_id": "106876494",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Updates — 'MSP Steel And Power Limited has informed the Exchange regarding \"Change in Corporate Office of Registrar And Share Transfer Agent ('RTA') Of The Company I.E. Kfin Technologies Limited .\"'.",
+    "doc_id": "106880251",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Outcome of Board Meeting — The Company provides clarification w.r.t. its announcement dated 13 November 2026 and consequently submits revised disclosure pursuant to outcome of board meeting for resignation of Mr. Pradip Kumar Dey.",
+    "doc_id": "106886352",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "MSP Steel & Power is an integrated steel maker with a single plant at Raigarh, Chhattisgarh, making pellets, sponge iron, billets, TMT bars and structural steel, supported by an 87.5 MW captive power plant and its own railway siding. It sells TMT bars and structurals to homebuilders, infrastructure and industrial customers through 675+ dealers, and sells pellets to other steel makers. In FY2025-26 revenue was ₹2,842.96 crore, of which TMT bars including structural products were ₹1,801.26 crore (about 63%) and pellets ₹861.64 crore (about 30%). EBITDA was ₹180.73 crore (6.36% margin) and profit after tax ₹33.85 crore.",
+  "new": [
+   {
+    "name": "Next phase of capacity expansion (sponge iron, steel, waste-heat power)",
+    "kind": "capacity",
+    "what": "Management says it started the next phase of capacity expansion in FY2025-26, covering sponge iron, steel making and waste-heat-recovery power, with a stated ambition of a 1.5-million-ton integrated plant under Vision 2030. This follows the exit from Corporate Debt Restructuring in February 2026, which management says frees it to grow. The documents give no present capacity, no capex figure, no project timeline and no commissioning date.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Initiated during FY2025-26, after the CDR exit acknowledged by lenders on 19 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Our ambition is to manufacture world-class products, reach the 1.5-million-ton milestone, secure an A+ capital structure",
+     "market": null
+    },
+    "numbers_note": "The documents give no current installed capacity, so the 1.5-million-ton ambition cannot be converted into a growth percentage or a revenue figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only sizing given is the 1.5-million-ton ambition; no present capacity, added tonnage, capex or date is stated, so no share of the ₹3,089 crore trailing sales can be worked out.",
+    "earnings_effect": "Management says the expansion should strengthen integration and improve energy utilisation; the risk section warns that significant capital expenditure for expansion and fluctuating raw material costs can reduce profit margins. No margin or profit figure is stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "We have also evaluated and addressed opportunities to expand capacity in sponge iron, steel manufacturing and Waste Heat Recovery Based (WHRB) power generation."
+     },
+     {
+      "doc": "R1",
+      "quote": "During the year, we initiated the next phase of capacity expansion, continued to improve operational efficiencies and further strengthened our product portfolio."
+     }
+    ],
+    "watch": "No capex, funding plan, tonnage or timeline is disclosed, so the expansion is so far a statement of intent by a company that has only just left debt restructuring."
+   },
+   {
+    "name": "Scheme of Arrangement with MSP Sponge Iron Limited",
+    "kind": "acquisition",
+    "what": "On 2 September 2026 the Board approved a draft Scheme of Arrangement under which MSP Sponge Iron Limited is the demerged company and MSP Steel & Power is the resulting company, so a business would transfer into the listed company. The excerpt available does not describe what is being transferred, its sales, its profit or the share-swap terms. The scheme still needs regulatory and other approvals.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Draft scheme approved by the Board on 2 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The annexure with the scheme details is not in the text provided, so no figures are available.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state neither the size of the undertaking to be transferred from MSP Sponge Iron nor the consideration, so nothing can be set against the ₹3,089 crore trailing sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F039",
+      "quote": "the Board of Directors have accorded its approval to the draft Scheme, after considering the recommendations of Audit Committee and Committee of Independent Directors."
+     },
+     {
+      "doc": "F039",
+      "quote": "The Scheme, as above, will be subject to regulatory and other approvals, as may be required."
+     }
+    ],
+    "watch": "This is a transaction with an entity bearing the group's name; the terms, the dilution for existing shareholders and the approvals are all unknown from these documents."
+   },
+   {
+    "name": "MSP Premium TMT Bars ('Sarvagunn Sampann') and wider structural steel range",
+    "kind": "product",
+    "what": "In FY2025-26 the company launched a premium TMT bar under the 'Sarvagunn Sampann' proposition and widened its range of structural steel sections and strips. It claims up to 8% material saving for the premium bar. This is a higher-grade variant of what it already sells through the same dealer network, not a new business.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Introduced during FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give only the whole TMT-plus-structurals category (₹1,801.26 crore in FY2025-26); no sales figure is given for the premium bar or the new structural products.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or target is stated for the premium bar or the new structural sizes; they sit inside a category that is already about 63% of sales.",
+    "earnings_effect": "The chairman describes structurals and strips as higher value-added products, but no margin figure or margin comparison is stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The introduction of MSP Premium TMT Bars, an expanded range of structural steel products have enabled us to address a broader range of requirements across homebuilding, infrastructure and industrial applications."
+     },
+     {
+      "doc": "R1",
+      "quote": "Introduced MSP Premium TMT Bars with the Sarvagunn Sampann proposition, highlighting product differentiation through integrated branding and customer-centric communication."
+     }
+    ],
+    "watch": "There is no evidence in the documents that the premium bar earns a better price or has taken meaningful volume."
+   },
+   {
+    "name": "Group-captive solar power purchase (10 MWp, 25 years)",
+    "kind": "partnership",
+    "what": "The company signed a 25-year power purchase agreement with Elevate Solar Energy Private Limited for 10 MWp (DC) of solar power at ₹3.17 per unit under the group-captive open-access mechanism. On 1 December 2026 it signed a share subscription and shareholders' agreement to take 5.47% of Elevate Solar. It is a cost and renewable-energy measure, not a source of sales.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "PPA disclosed 18 June 2026; shareholders' agreement executed 1 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The tariff is ₹3.17 per unit; the amount to be invested for the 5.47% stake is not in the text provided.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is a purchase of power for the company's own use, so it adds nothing to sales; any benefit comes through lower energy cost, which the documents do not quantify.",
+    "earnings_effect": "The filing says the agreement is aimed at optimizing energy costs; no saving is quantified.",
+    "evidence": [
+     {
+      "doc": "F032",
+      "quote": "The PPA relates to the Procurement of Solar Power facility of a contracted quantity of 10MWp (DC) of Electricity per annum at tariff rate of Rs 3.17 per unit by the Company for a term of 25 (Twenty-five) Years from the execution date of the agreement."
+     },
+     {
+      "doc": "F032",
+      "quote": "The said agreement has been executed under the Group Captive Open Access Permissions mechanism, aimed at optimizing energy costs and increasing the Company’s renewable energy consumption."
+     }
+    ],
+    "watch": "10 MWp is small against the company's 87.5 MW captive power plant, and the saving against its present power cost is not stated."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-02",
+    "kind": "acquisition",
+    "with": "MSP Sponge Iron Limited",
+    "what": "Board-approved draft Scheme of Arrangement in which MSP Sponge Iron Limited is the demerged company and MSP Steel & Power is the resulting company.",
+    "opens": "Not stated in the text provided; the undertaking to be transferred and the terms are in an annexure that is not included.",
+    "value_cr": null,
+    "doc": "F039",
+    "quote": "The Scheme, as above, will be subject to regulatory and other approvals, as may be required."
+   },
+   {
+    "date": "2026-06-18",
+    "kind": "partnership",
+    "with": "Elevate Solar Energy Private Limited",
+    "what": "25-year power purchase agreement for 10 MWp (DC) of solar power at ₹3.17 per unit under the group-captive open-access mechanism; the date shown is the disclosure date.",
+    "opens": "Cheaper renewable power for the Raigarh plant; no new sales.",
+    "value_cr": null,
+    "doc": "F032",
+    "quote": "The PPA relates to the Procurement of Solar Power facility of a contracted quantity of 10MWp (DC) of Electricity per annum at tariff rate of Rs 3.17 per unit by the Company for a term of 25 (Twenty-five) Years from the execution date of the agreement."
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "partnership",
+    "with": "Elevate Solar Energy Private Limited and EG Green Parks Private Limited",
+    "what": "Share subscription and shareholders' agreement under which the company takes a 5.47% equity stake in Elevate Solar Energy, as required for the group-captive power arrangement.",
+    "opens": "Qualifies the company as a captive user of the solar power contracted in June 2026.",
+    "value_cr": null,
+    "doc": "F047",
+    "quote": "the Company will be acquiring 5.47% equity shares of M/s Elevate Solar Energy Private Limited"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Domestic steel demand is growing at about 6–7% a year on infrastructure, housing and public capital spending, while the industry is also adding capacity.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Domestic steel demand has remained healthy, growing at approximately 6–7% annually, alongside ongoing industry capacity additions."
+   },
+   {
+    "condition": "Indian steel prices recovered in early 2026 after three years of decline.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Steel prices in India recovered in early 2026 after a continuous downward trend over the preceding three years."
+   },
+   {
+    "condition": "More domestic coking coal is becoming available, which the chairman says helps integrated makers with coal washeries reduce import dependence and cost.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "One of the most encouraging shifts has been the growing availability of domestic coking coal."
+   },
+   {
+    "condition": "Margins across the industry were held back by volatile coking coal and raw material costs and by higher logistics and freight costs late in the year.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "However, final profit margins remained constrained due to fluctuating coking coal and raw material costs, volatile global pricing and elevated logistics and freight costs arising from geopolitical disruptions towards the end of the year."
+   },
+   {
+    "condition": "Cheap Chinese steel imports undercut domestic prices, and trade protection is applied inconsistently.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Inexpensive Chinese steel imports are squeezing Indian manufacturers by undercutting domestic prices and attracting cost-sensitive buyers."
+   }
+  ],
+  "summary": "Little here is a new business: MSP remains a single-plant integrated maker of TMT bars, structurals and pellets. The most important change is financial, not a product: lenders acknowledged its exit from Corporate Debt Restructuring on 19 February 2026, CARE upgraded it to BBB+, and promoters subscribed to warrants worth ₹98 crore in total (₹24.5 crore paid upfront) while promoter-group entities bought shares in the market through the year. On the back of this, management says it has begun a capacity expansion in sponge iron, steel and waste-heat power towards a 1.5-million-ton ambition, and the Board approved a draft scheme to take in a business from MSP Sponge Iron Limited, but the documents give no capacity, capex, revenue or terms for either, so their contribution to the ₹3,089 crore of trailing sales cannot be sized. The new premium TMT bar and wider structural range are extensions of existing products with no sales figures, and the 10 MWp solar power contract is a cost measure that adds no sales. The latest quarter shows sales of ₹807 crore, up 19.2%, at a 9% operating margin against 6.36% EBITDA margin for FY2025-26, but the documents do not attribute this to any of the new items. The risk table mentions entering stainless steel and aluminium foil markets, yet nothing else in the documents describes such a move, so it is not treated as a real initiative. No call transcripts or presentations were provided, so there is no management guidance beyond the annual report.",
+  "nothing_new_because": null
+ }
+}

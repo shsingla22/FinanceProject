@@ -1,0 +1,520 @@
+{
+ "symbol": "ASIANHOTNR",
+ "stamp": "d45dcc0974289f34cd0c2b56ed246160",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:28:42",
+ "usage": {
+  "input": 95408,
+  "output": 6470,
+  "seconds": 59
+ },
+ "cost_usd": 1.022064,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 363.07,
+   "sales_prev_ttm_cr": 308.04,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 91.55,
+   "sales_growth_latest_quarter": 0.19050715214564362,
+   "opm_pct": 25.42,
+   "industry": "Hotels & Resorts",
+   "broad_industry": "Leisure Services",
+   "market_value_rank": 1244
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Asian Hotels (North) Limited has submitted to the Exchange, the financial results for quarter and half year ended September 30, 2025.",
+    "doc_id": "106445561",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — General Updates- Intimation dated 28.11.2025 under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Levy of Fine attached",
+    "doc_id": "106457055",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "General Updates — General Updates about the change of fair value per share of Asian Hotels (North) Limited from Rs. 305.73 to Rs. 307.97 as recommended by Registered Valuer.",
+    "doc_id": "106468651",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Appointment — Appointment of Ms Karishma Kaur Gill as Non- Executive Independent Director of the company w.e.f. December 16, 2025.",
+    "doc_id": "106469678",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Defaults on Payment of Interest/Principal — Disclosure of defaults on payment of interest/repayment of principal amount on loans from banks/financial institutions as on December 31, 2025 attached",
+    "doc_id": "106490788",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 16, 2026 regarding raising of funds by way of issuance of unlisted, senior, secured, redeemable non-convertible debentures by way of private placement",
+    "doc_id": "106499583",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Issue of Securities — raising of funds by way of issuance of unlisted, senior, secured, redeemable non-convertible debentures by way of private placement",
+    "doc_id": "106499584",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — Board comments on the fine levied by the Exchanges",
+    "doc_id": "106499589",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Updates — Receipt of In-principle Approval under Regulation 28(1) of SEBI LODR Regulations for proposed preferential issue of the Company'.",
+    "doc_id": "106501343",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "General Updates — Update regarding clearance of defaults on payment of interest/repayment of principal on loans from banks/financial institutions and unlisted debt securities",
+    "doc_id": "106525160",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Resignation — Resignation of Mr Vipin Vasudeva as Other of the company w.e.f. January 21, 2026.",
+    "doc_id": "106525192",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Asian Hotels (North) Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025 along with Limited Review Report for the period ended December 31, 2025.",
+    "doc_id": "106534683",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — General Updates. Intimation dated 27.02.2026 under Regulation 30 of SEBI (LODR) regarding Levy of Fine attached",
+    "doc_id": "106546957",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — General Updates. Intimation dated 27.02.2026 under Regulation 30 of SEBI (LODR) regarding withdrawal of Crediting rating attached",
+    "doc_id": "106546974",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "General Updates — General Updates. Intimation dated 03.03.2026 under Regulation 30 of SEBI (LODR) regarding levy of Fine attached.",
+    "doc_id": "106549034",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "General Updates — receipt of Listing Approval of 23180000 equity shares of Rs. 10/- each allotted on preferential basis",
+    "doc_id": "106551454",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Cessation — Cessation (completion of second and final term) of Mr Deena Nath Pathak as Non- Executive Independent Director of the company w.e.f. March 15, 2026.",
+    "doc_id": "106557110",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — General Updates regarding receipt of Trading Approval of 23180000 equity shares allotted on preferential basis",
+    "doc_id": "106562624",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Appointment — Appointment of Mr Yogesh Chander Modi as Non- Executive Independent Director of the company w.e.f. March 25, 2026.",
+    "doc_id": "106568394",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Cessation — Cessation of Mr Arjun Raghavendra Murlidharan as Non- Executive Independent Director of the company and consequently cessation as a Director of the Company and Chairman of the Board of Directors of the Company w.e.f. closure of business hours on April 03, 2026.",
+    "doc_id": "106579440",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "Resignation — Resignation of Mr Tarun Srivastava as Company Secretary & Compliance Officer (Key Managerial Personnel) of the company w.e.f. closure of business hours on April 04, 2026.",
+    "doc_id": "106579758",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Appointment — Appointment of Mr Sachin Goel as Director of Finance in the Senior Management of the company w.e.f. April 17, 2026.",
+    "doc_id": "106593085",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Appointment — Appointment of Dr. Sharad Sharma, Whole Time Director as Chairman of the Board of Directors of the company w.e.f. May 08, 2026.",
+    "doc_id": "106615169",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106615211",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Asian Hotels (North) Limited has submitted to the Exchange, the Standalone & Consolidated financial results for the quarter and year ended March 31, 2026 along with Auditors' Report and a declaration for unmodified opinion",
+    "doc_id": "106645664",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Resignation — Resignation of Mr. Sunil Upadhyay as Chief Financial Officer of the company w.e.f. closing of business hours on May 31, 2026.",
+    "doc_id": "106645746",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Appointment — Appointment of Mr. Sachin Goel as Chief Financial Officer of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106645751",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Appointment — re-appointment of M/s. Agarawal U R S & Co. as Internal Auditors of the company for the Financial Year 2026-27",
+    "doc_id": "106645772",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Appointment — re-appointment of Dr. Arun Gopal Agarwal as Whole Time Director designated as CEO & Executive Director of the company w.e.f. July 30, 2026 for a period of one year.",
+    "doc_id": "106645855",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Appointment — Appointment of Ms. Kriti Narula Sehgal as Company Secretary & Compliance Officer of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106645865",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Updates — 'Board Comments on the fine levied by the Stock Exchanges'.",
+    "doc_id": "106646169",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Outcome of Board Meeting — Asian Hotels (North) Limited has submitted to the Exchange, the Standalone and Consolidated financial results for the quarter and year ended March 31, 2026.",
+    "doc_id": "106649290",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Resignation — Resignation of Mr. Sachin Goel as Chief Financial Officer (KMP & SMP) of the company w.e.f. July 07, 2026.",
+    "doc_id": "106690267",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106690417",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106727529",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Asian Hotels (North) Limited has submitted to the Exchange, the Un-audited Standalone and Consolidated Financial Results for the period ended June 30, 2026.",
+    "doc_id": "106735473",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Appointment — re-appointment of Mr. Krishna Kumar Acharya as Executive Director of the company w.e.f. August 12, 2026 for a period of 2 years.",
+    "doc_id": "106735521",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Appointment — Appointment of Ms Gauri Dhawan as Head of Marketing, PR and Branding, one of the Senior Management Personnel of the Company w.e.f. September 01, 2026.",
+    "doc_id": "106756353",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Appointment — Appointment of Mr Sunil Upadhyay as Chief Financial Officer of the company w.e.f. October 05, 2026.",
+    "doc_id": "106807487",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106831046",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Asian Hotels (North) Limited has submitted to the Exchange, the Un-audited Standalone and Consolidated financial results for the period ended September 30, 2026.",
+    "doc_id": "106856986",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Appointment — Appointment of Mr. Sumeet Suri as General Manager, Hyatt Regency Delhi, one of the Senior Management Personnel of the company w.e.f. March 01, 2027.",
+    "doc_id": "106864060",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — change in Corporate Office address of the Company's Registrar and Share Transfer Agent (RTA).",
+    "doc_id": "106875907",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106886617",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Asian Hotels (North) owns one hotel, the Hyatt Regency Delhi at Bhikaji Cama Place, New Delhi, and reports 'Hotel Services' as its sole operating segment. Revenue from operations was ₹341.08 crore in FY 2025-26, up 7.19%, with room revenue up 12.26% and food and beverage (including wines and liquor) up 4.07%; the documents do not give the split between rooms and food. Foreign-exchange earnings were ₹80.75 crore. The company made a net loss of ₹102.25 crore in FY 2025-26, mainly from a ₹104.96 crore exceptional charge for penal interest on borrowings.",
+  "new": [
+   {
+    "name": "AHNL Realty Private Limited (real estate subsidiary)",
+    "kind": "business_line",
+    "what": "The company incorporated a wholly owned subsidiary on August 8, 2025 to buy, sell, develop and deal in land and residential or commercial property. This is a business outside its single hotel. The subsidiary had not started significant commercial operations by March 31, 2026, and the documents name no project, land or budget for it.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Incorporated August 8, 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The amount invested in the subsidiary is in Note 5 of the financial statements, which was not in the text supplied.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, project, land bank, capital commitment or target for the subsidiary, so there is nothing to size it against the ₹363 crore of trailing sales. Consolidated and standalone revenue for FY 2025-26 are identical at ₹341.08 crore, so it contributed no sales.",
+    "earnings_effect": "Not stated; the annual report says its financial contribution to the group was not material (consolidated expenses were about ₹0.75 lakh higher than standalone).",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During the financial year, the Company incorporated a wholly owned subsidiary, AHNL Realty Private Limited, on August 8, 2025 under the provisions of Companies Act, 2013."
+     },
+     {
+      "doc": "R1",
+      "quote": "The subsidiary was established to undertake real estate business and support the Company’s strategic growth initiatives."
+     },
+     {
+      "doc": "R1",
+      "quote": "The subsidiary had not commenced significant commercial operations as of the reporting date."
+     }
+    ],
+    "watch": "It is so far only a registered company with a stated purpose; no project, funding or timetable has been disclosed, so it may never become a meaningful business."
+   },
+   {
+    "name": "Recapitalisation and new majority owner (Elana Holdings Pte. Ltd.)",
+    "kind": "acquisition",
+    "what": "This is a financing and ownership change, not a new source of sales. The company issued 2,31,80,000 shares at ₹330 each to Elana Holdings Pte. Ltd., raising ₹764.94 crore, which made Elana the holding company with 54.37%. The money repaid lenders the company had defaulted to, and the defaults were cleared in February 2026. It also issued ₹300 crore of secured non-convertible debentures on February 2, 2026.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Board approval October 14, 2025; shareholder approval November 8, 2025; allotment completed February 3, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "It is expected that these initiatives will yield positive results, leading to improved financial performance during the financial year 2026–27 compared to the previous year.",
+     "market": null
+    },
+    "numbers_note": "Equity raised was ₹764.94 crore (2,31,80,000 shares at ₹330); debentures raised were ₹300 crore; the rated bank facilities fell from ₹685.05 crore to nil. None of these are revenue figures. The company does not state the expected saving in finance cost.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This adds nothing to sales; it changes the balance sheet and the interest bill only. Sales still come from the one hotel (₹363 crore in the last four quarters against ₹308 crore in the four before).",
+    "earnings_effect": "Management expects lower finance costs in FY 2026-27 from the reduced debt, though it gives no figure. FY 2025-26 carried a loss before exceptional items and tax of ₹36.81 crore and a ₹104.96 crore exceptional charge for penal interest. The new ₹300 crore of debentures will carry interest.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During the financial year, the Company issued and allotted 2,31,80,000 equity shares via Preferential issue to Elana Holdings PTE. Ltd., amounting to 54.37% of its total issued capital."
+     },
+     {
+      "doc": "F010",
+      "quote": "Consequently, the default with respect to aforesaid lenders stands fully resolved and the Company's account has been regularized."
+     },
+     {
+      "doc": "R1",
+      "quote": "This expectation is supported by the significant reduction in the Company’s debt levels, which is expected to lower finance costs and strengthen its overall financial position."
+     }
+    ],
+    "watch": "The auditors still flag a material uncertainty about going concern, and a Delhi High Court order of August 3, 2026 made the company deposit about ₹159.66 crore, which stays subject to the final outcome of the case."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-03",
+    "kind": "acquisition",
+    "with": "Elana Holdings Pte. Ltd.",
+    "what": "Elana subscribed to a preferential issue of 2,31,80,000 equity shares at ₹330 each and now holds 54.37% of the company.",
+    "opens": "It opens no new business; it gave the company a majority owner and ₹764.94 crore, which was used to repay defaulted loans.",
+    "value_cr": 764.94,
+    "doc": "R1",
+    "quote": "During the financial year, the Company issued and allotted 2,31,80,000 equity shares via Preferential issue to Elana Holdings PTE. Ltd., amounting to 54.37% of its total issued capital."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Domestic leisure, business, wedding and conference travel is growing, which supports hotel occupancy and room rates.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Domestic tourism remains the primary growth engine for the Indian hospitality sector, supported by rising disposable incomes, improved connectivity, increasing travel aspirations, and demand for experiential travel."
+   },
+   {
+    "condition": "New hotel supply and alternative accommodation are adding competition for occupancy and pricing.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The Indian hospitality sector continues to witness significant capacity additions by domestic and international hotel operators, alternate accommodation providers, and online travel platforms."
+   },
+   {
+    "condition": "Currency movements have hurt the company, which had foreign borrowings and a foreign-exchange outgo of ₹168.76 crore in FY 2025-26.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Foreign exchange fluctuations have also impacted the operations of the Company."
+   }
+  ],
+  "summary": "Very little is new in what this company sells: it remains a single hotel, the Hyatt Regency Delhi, and no call transcript or presentation was supplied, only the opening part of the annual report and the exchange filings. The one new business is a wholly owned real estate subsidiary, AHNL Realty, set up in August 2025; it has no significant operations and no disclosed project or budget, so its size cannot be judged. The change that matters for earnings is financial: Elana Holdings put in ₹764.94 crore for 54.37% and the company cleared its loan defaults in February 2026, while also issuing ₹300 crore of debentures. Management expects lower finance costs and better results in FY 2026-27 but gives no figure. The hotel itself is growing, with sales of ₹363 crore in the last four quarters against ₹308 crore before, and a 25% operating margin in the latest quarter. Still unproven are the going-concern uncertainty the auditors flag, the pending court case behind the ₹159.66 crore deposit, and whether the real estate subsidiary will do anything at all.",
+  "nothing_new_because": null
+ }
+}

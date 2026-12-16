@@ -1,0 +1,857 @@
+{
+ "symbol": "GMRAIRPORT",
+ "stamp": "fec523b1f0e43abd849e348c614dcd22",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:51:17",
+ "usage": {
+  "input": 37862,
+  "output": 14951,
+  "seconds": 126
+ },
+ "cost_usd": 0.900936,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 15999.0,
+   "sales_prev_ttm_cr": 12391.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4100.0,
+   "sales_growth_latest_quarter": 0.11716621253406001,
+   "opm_pct": 36.0,
+   "industry": "Airport & Airport services",
+   "broad_industry": "Transport Infrastructure",
+   "market_value_rank": 111
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106845058",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106749862",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652943",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540407",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451066",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106834967",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106742059",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — GMR AIRPORTS LIMITED has submitted to the Exchange, un-audited Financial Results of the Company (Standalone and Consolidated), for the quarter and half year ended September 30, 2025",
+    "doc_id": "106442853",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting - November 13, 2025.",
+    "doc_id": "106442909",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Resignation — Resignation of as Independent Director of the company.",
+    "doc_id": "106442939",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — Press Release on Un-audited Financial Results (Standalone and Consolidated) for the quarter and half year ended September 30, 2025",
+    "doc_id": "106442978",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Appointment — Appointment of Mr Normand Boivin as Non- Executive Independent Director of the company w.e.f. November 13, 2025.",
+    "doc_id": "106443045",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Appointment — Appointment of Dr Mathilde Lemoine as Non- Executive Independent Director of the company w.e.f. November 13, 2025.",
+    "doc_id": "106443046",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Appointment — Appointment of Mr Salil Anil Gupte as Non- Executive Independent Director of the company w.e.f. November 13, 2025.",
+    "doc_id": "106443047",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Appointment — Appointment of Mr Regis Sebastien Lacote as Non- Executive Director of the company w.e.f. November 13, 2025.",
+    "doc_id": "106443048",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Appointment — Appointment of Ms Christelle Florence Nicole Jacquemet de Robillard as Non- Executive Director of the company w.e.f. November 13, 2025.",
+    "doc_id": "106443049",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Appointment — Appointment of Mr Matthieu Daubert as Non- Executive Director of the company w.e.f. November 13, 2025.",
+    "doc_id": "106443050",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-11-16",
+    "title": "General Updates — SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Monthly Traffic Updates",
+    "doc_id": "106446866",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "General Updates — SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Monthly Traffic Updates",
+    "doc_id": "106468701",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Resignation — Intimation regarding Resignation of Alternate Director of the Company",
+    "doc_id": "106469889",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Acquisition — Intimation under Regulations 30 & 51 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) Acquisition of equity stake in Delhi Duty Free Services Private Limited ( DDFS )",
+    "doc_id": "106473245",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — Monthly Traffic Updates",
+    "doc_id": "106499102",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — GMR AIRPORTS LIMITED has submitted to the Exchange the Outcome of Meeting of Board Meeting - February 13, 2026.",
+    "doc_id": "106534821",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"Press Release on Un-audited Financial Results of the Company (Standalone and Consolidated) for the quarter ended December 31, 2025\".",
+    "doc_id": "106534894",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "General Updates — Monthly Traffic Updates",
+    "doc_id": "106535453",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Bagging/Receiving of orders/contracts — Cargo Terminal Concession",
+    "doc_id": "106557055",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "General Updates — Monthly Traffic Updates",
+    "doc_id": "106557750",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "General Updates — Monthly Traffic Updates",
+    "doc_id": "106590422",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — 'Monthly Traffic Updates'.",
+    "doc_id": "106624715",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — GMR AIRPORTS LIMITED has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106644468",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 27, 2026, titled \"GMR AIRPORTS LIMITED has informed the Exchange regarding a press release dated May 27, 2026, titled \"Press Release on Audited Financial Results of the Company (Standalone and Consolidated) for the quarter and year ended March 31, 2026.\".",
+    "doc_id": "106644497",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "General Updates — Monthly Traffic Update for May 2026",
+    "doc_id": "106663437",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Commencement of commercial production/operations — Commencement of Operations at Nagpur Airport",
+    "doc_id": "106674937",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Updates — 'Monthly Traffic Updates'.",
+    "doc_id": "106699318",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Update on Tariff Matter",
+    "doc_id": "106716323",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Acquisition — Agreement to subscribe equity stake in TIM Goa Airport Advertising Private Limited",
+    "doc_id": "106730166",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — GMR AIRPORTS LIMITED has submitted to the Exchange about Outcome of Board Meeting - August 12, 2026",
+    "doc_id": "106740081",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Press Release on Un-audited Financial Results (Standalone and Consolidated) for the quarter ended June 30, 2026\".",
+    "doc_id": "106740155",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Updates — ' Monthly Traffic Updates'.",
+    "doc_id": "106745181",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106747156",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — 'Update on Tariff'.",
+    "doc_id": "106756728",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Issue of Securities — Issuance of Non-Convertible Bonds",
+    "doc_id": "106773684",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — 'Notice for Voluntarily Redemption of Non-Convertible Bonds'.",
+    "doc_id": "106773695",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — Monthly Traffic Update- August 2026",
+    "doc_id": "106780973",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106784821",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-20",
+    "title": "Updates — 'Update on Tariff Matters'.",
+    "doc_id": "106785629",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of Award by GMR Hospitality Limited, Indian subsidiary of the Company",
+    "doc_id": "106790175",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Updates — 'voluntary redemption of Non-Convertible Bonds along with accrued interest and redemption premium under Regulations 30, 51 and 57 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106798829",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Resignation — Resignation of Mr. Alexis Benjamin Riols as Executive Director & Deputy CEO and Continuation as Non-Executive Director of the Company",
+    "doc_id": "106811893",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Acquisition — Incorporation of Wholly Owned Subsidiary",
+    "doc_id": "106816662",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Updates — 'Monthly Traffic Update'.",
+    "doc_id": "106820712",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — GMR AIRPORTS LIMITED has submitted to the Exchange, Outcome for Meeting Held On October 28, 2026",
+    "doc_id": "106833283",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Appointment — Appointment of Mr Sanjeev Gupta as Executive Director of the company w.e.f. October 29, 2026.",
+    "doc_id": "106833302",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Cessation — Change in Director",
+    "doc_id": "106833303",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106833312",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Press Release on Un-audited Financial Results (Standalone and Consolidated) for the quarter ended and half year ended September 30, 2026\".",
+    "doc_id": "106833469",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-15",
+    "title": "General Updates — Monthly Traffic Updates",
+    "doc_id": "106861580",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "General Updates — Update on Tariff Matter",
+    "doc_id": "106868330",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'Intimation regarding shifting of Corporate Office of Registrar to an Issue and Share Transfer Agent of the Company'.",
+    "doc_id": "106875646",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-12-06",
+    "title": "Updates — 'Update on Tariff Matter'.",
+    "doc_id": "106879812",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-12-13",
+    "title": "Updates — 'Monthly Traffic Updates'.",
+    "doc_id": "106885802",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "GMR Airports Ltd. runs airports under long-term concessions: Delhi, Hyderabad, Mopa (Goa) and, since mid-2026, Nagpur and Bhogapuram (Vizag) in India, plus Medan (Indonesia) and Cebu (Philippines) abroad. It earns regulated aeronautical charges from airlines and passengers and non-aeronautical income such as duty free, cargo, food and beverage and advertising. The documents do not give a segment split of sales. In the September 2026 quarter total income was INR 4,188 crore, EBITDA INR 1,569 crore and PAT INR 65 crore, and Delhi handled 18.1 million of the 28 million passengers at GAL-owned airports.",
+  "new": [
+   {
+    "name": "Delhi Duty Free taken into the parent (GAL Platform)",
+    "kind": "business_line",
+    "what": "The listed parent is building a 'GAL Platform' to run airport-adjacent businesses itself instead of leaving them inside each airport company. It was appointed the new concessionaire for the Delhi duty-free business and in December 2025 bought 49.90% of Delhi Duty Free Services (DDFS) from its own subsidiary DIAL, taking its direct holding to 66.93%. It also says it will explore duty-free opportunities elsewhere in India.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Named in the November 2025 results press release; DDFS stake bought on 20 December 2025.",
+    "numbers": {
+     "revenue_cr": 2177.32,
+     "revenue_period": "FY2025 (revenue from operations of DDFS, the earlier duty-free operator)",
+     "share_of_sales_pct": null,
+     "growth_pct": 12.2,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 183.22,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Revenue is DDFS's own FY2025 figure, not what GAL now books as concessionaire. Growth is computed from the stated FY2025 (Rs. 2,177.32 crore) and FY2024 (Rs. 1,940.98 crore) revenues. The Rs. 183.22 crore is the purchase price of the DDFS shares, paid within the group, not capital expenditure.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "DDFS revenue of Rs. 2,177.32 crore in FY2025 is about 13.6% of the Rs. 15,999 crore of sales in the last four quarters. The documents do not say how much of the 29% rise in sales over the prior four quarters came from duty free.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "Steady progress on creation of “GAL Platform” to foray into Airport adjacency businesses"
+     },
+     {
+      "doc": "F014",
+      "quote": "This is to inform that the Company has acquired 3,04,15,621 equity shares, representing 49.90% of the issued and paid-up share capital of its subsidiary company i.e. Delhi Duty Free Services Private Limited (“DDFS”) from Delhi International Airport Limited (“DIAL”), another subsidiary of the Company, at an aggregate purchase consideration of Rs. 1,83,22,37,010."
+     },
+     {
+      "doc": "F014",
+      "quote": "Revenue from operations of DDFS for FY 2025, 2024 and 2023 was Rs. 2,177.32 Crore, Rs. 1,940.98 Crore and Rs. 1,541.83 Crore respectively."
+     }
+    ],
+    "watch": "Duty free at Delhi already existed within the group, so much of this may be revenue moving between group entities, and the documents give no margin or current revenue for it."
+   },
+   {
+    "name": "Delhi Cargo Terminal 1 concession",
+    "kind": "business_line",
+    "what": "The parent now operates Cargo Terminal 1 at Delhi airport. DIAL ended the previous operator's concession on 15 May 2025 on a government directive and handed it to GAL on an interim basis. GAL then won the competitive bid and received the Letter of Award in March 2026 to upgrade, finance and operate the terminal.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Interim operation from May 2025; Letter of Award intimated on 13 March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, tonnage, concession fee or investment figure for the cargo terminal.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F019",
+      "quote": "the Company has emerged as the Selected Bidder to upgrade, modernize, finance, operate, manage and maintain the Cargo Terminal 1 at the Indira Gandhi International Airport, New Delhi (Delhi Cargo Terminal 1 Concession)"
+     },
+     {
+      "doc": "F019",
+      "quote": "DIAL had terminated the then existing cargo concession Agreement on May 15, 2025 with M/s Celebi and had granted the said concession on the existing terms of the Concession to the Company (GAL) on an interim basis to ensure business continuity."
+     }
+    ],
+    "watch": "The concession requires GAL to upgrade and finance the terminal, and neither the spend nor the revenue share payable to DIAL is disclosed."
+   },
+   {
+    "name": "Food and beverage outlets at Delhi Terminal 3 (GMR Hospitality)",
+    "kind": "order",
+    "what": "Subsidiary GMR Hospitality Limited was selected by DIAL to design, finance, set up and run the food and beverage outlets at Terminal 3 of Delhi airport. The licence runs initially up to May 2036 and may be extended by 10 years. It is a related-party arrangement in which GHL pays DIAL a revenue share with a minimum monthly guarantee.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Award and licence agreement intimated on 23 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Estimated licence fees payable by GHL to DIAL of about Rs. 49 crore for FY 2026-27 and about Rs. 109 crore for FY 2027-28.",
+     "market": null
+    },
+    "numbers_note": "The Rs. 49 crore and Rs. 109 crore are licence fees paid by one subsidiary to another, not the outlets' sales; the sales are not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the licence fee is given; Rs. 109 crore in FY 2027-28 is about 0.7% of the Rs. 15,999 crore of sales. The outlet sales on which that fee is charged are not disclosed.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F040",
+      "quote": "has emerged as the Selected Bidder for designing, financing, developing, setting up, operating, managing and maintain the Food & Beverages Outlets at the Terminal 3 of the Indira Gandhi International Airport, New Delhi for an initial period of upto May 2036"
+     },
+     {
+      "doc": "F040",
+      "quote": "The estimated aggregate amount of license fees for the FY 2026-27 and FY 2027-28 shall be ~ Rs. 49 crs and ~Rs. 109 crs. respectively."
+     }
+    ],
+    "watch": "GHL owes DIAL a minimum monthly guarantee whatever the outlets sell, and Delhi passenger traffic was down 7.6% year on year in November 2026."
+   },
+   {
+    "name": "Nagpur airport taken over",
+    "kind": "capacity",
+    "what": "Wholly-owned subsidiary GMR Nagpur International Airport Limited took over operations of Dr. Babasaheb Ambedkar International Airport, Nagpur, on 25 June 2026. The concession from MIHAN India Limited is to upgrade, develop and operate the airport. The regulator has set ad-hoc aeronautical charges until 31 March 2027 or until regular tariffs are fixed.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "25 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue or capex is stated. Passenger figures are read from the monthly traffic tables: 270,024 in November 2026 and 213,168 in September 2026.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "This is a passenger-share proxy only. Nagpur handled 213,168 of the 9,240,144 passengers in September 2026 (about 2.3%) and 270,024 in November 2026. No revenue figure is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F026",
+      "quote": "This is to inform that GMR Nagpur International Airport Limited (GNIAL), a wholly-owned subsidiary of the Company, has taken over the operations of Dr. Babasaheb Ambedkar International Airport w.e.f. June 25, 2026."
+     },
+     {
+      "doc": "F053",
+      "quote": "The Airports Economic Regulatory Authority (AERA) has issued a Tariff order bearing no. 26/ 2026-27, in the matter of determination of ad-hoc aeronautical charges / Tariff for Nagpur International Airport w.e.f. June 25, 2026 until March 31, 2027 or the determination of the regular aeronautical charges/tariff for the 1st Control period, whichever earlier."
+     }
+    ],
+    "watch": "Tariffs are only ad hoc so far, the upgrade spend is undisclosed, and Nagpur traffic was down year on year in each of September, October and November 2026."
+   },
+   {
+    "name": "Bhogapuram (Vizag) greenfield airport opened",
+    "kind": "capacity",
+    "what": "Subsidiary GMR Visakhapatnam International Airport Limited began commercial operations at the greenfield Alluri Sitarama Raju International Airport at Bhogapuram on 17 August 2026. It holds a design, build, finance, operate and transfer concession from the Government of Andhra Pradesh. The regulator first set ad-hoc charges and then a regular tariff for the first control period, levied from 1 December 2026.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "17 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue or capex is stated. Passenger figures are read from the monthly traffic tables: 177,828 in September, 191,429 in October and 199,473 in November 2026.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is a passenger-share proxy only. Vizag handled 177,828 of the 9,240,144 passengers in September 2026 (about 1.9%) and 199,473 in November 2026. No revenue figure is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F033",
+      "quote": "This is to inform that GVIAL has commenced the operations at the Bhogapuram’s Alluri Sitarama Raju International Airport w.e.f. today i.e. August 17, 2026."
+     },
+     {
+      "doc": "F051",
+      "quote": "The Aeronautical charges/Tariff as per the said order shall be levied by GVIAL, effective December 01, 2026."
+     }
+    ],
+    "watch": "A newly built airport carries its full financing and depreciation cost from day one, while traffic is small and the documents give no revenue or profit for it."
+   },
+   {
+    "name": "Advertising at Goa (Mopa) airport — 49% of TIM Goa Airport Advertising",
+    "kind": "partnership",
+    "what": "The company agreed to subscribe up to 49% of TIM Goa Airport Advertising Private Limited for up to about INR 16.59 crore. That company will take over the advertising business at Mopa airport from its parent, TIMES Innovative Media Limited, through a novation.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Agreement intimated on 6 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 16.59,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The INR 16.59 crore is the maximum investment (equity, loan or convertible instruments), not revenue. The filing's revenue figures for the advertising business are cut off in the text provided.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The total commitment is up to about INR 16.59 crore for a 49% stake, against company sales of Rs. 15,999 crore, and a 49% holding would not normally be consolidated into sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F029",
+      "quote": "the Company has entered into an agreement to subscribe upto 49% of the issued and paid-up share capital in TIM Goa Airport Advertising Private Limited (“TGAAPL”) for an aggregate cash consideration amount of upto ~INR 16.59/- cr."
+     }
+    ],
+    "watch": "The target company had recorded no revenue of its own and Mopa passenger traffic was down 16.5% year on year in November 2026."
+   },
+   {
+    "name": "GMR Aero Realty Limited (real estate subsidiary)",
+    "kind": "business_line",
+    "what": "The company incorporated a wholly-owned subsidiary on 13 October 2026 to pursue real estate and land development opportunities. It has INR 1 crore of initial capital and has not started operations.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Incorporated on 13 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The INR 1 crore is initial paid-up share capital only.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no land bank, project, revenue or target for this subsidiary.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F043",
+      "quote": "shall be engaged in carrying out any Real Estate, Land Development and other related opportunities that may come up from time to time"
+     },
+     {
+      "doc": "F043",
+      "quote": "GARL is yet to commence business operations."
+     }
+    ],
+    "watch": "This is a shell with no business yet, so it is an intention, not a revenue source."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-03-13",
+    "what": "Letter of Award to upgrade, modernise, finance, operate and maintain Cargo Terminal 1 at Delhi airport, won in competitive bidding after running it on an interim basis since May 2025.",
+    "customer": "Delhi International Airport Limited (DIAL), a subsidiary of the company",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F019",
+    "quote": "the Company has emerged as the Selected Bidder to upgrade, modernize, finance, operate, manage and maintain the Cargo Terminal 1 at the Indira Gandhi International Airport, New Delhi (Delhi Cargo Terminal 1 Concession)"
+   },
+   {
+    "date": "2026-09-23",
+    "what": "Licence won by subsidiary GMR Hospitality Limited to set up and run the food and beverage outlets at Terminal 3, Delhi airport, up to May 2036 and extendable by 10 years. Estimated licence fees payable to DIAL are about Rs. 49 crore in FY 2026-27 and Rs. 109 crore in FY 2027-28; no contract value is stated.",
+    "customer": "Delhi International Airport Limited (DIAL), a subsidiary of the company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F040",
+    "quote": "The estimated aggregate amount of license fees for the FY 2026-27 and FY 2027-28 shall be ~ Rs. 49 crs and ~Rs. 109 crs. respectively."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-20",
+    "kind": "acquisition",
+    "with": "Delhi International Airport Limited (seller, a subsidiary); target Delhi Duty Free Services Private Limited",
+    "what": "Bought 49.90% of DDFS from DIAL, taking the parent's direct holding to 66.93%.",
+    "opens": "Puts the Delhi duty-free business directly under the parent, which is the new concessionaire and intends to explore duty-free opportunities in India.",
+    "value_cr": 183.22,
+    "doc": "F014",
+    "quote": "This is to inform that the Company has acquired 3,04,15,621 equity shares, representing 49.90% of the issued and paid-up share capital of its subsidiary company i.e. Delhi Duty Free Services Private Limited (“DDFS”) from Delhi International Airport Limited (“DIAL”), another subsidiary of the Company, at an aggregate purchase consideration of Rs. 1,83,22,37,010."
+   },
+   {
+    "date": "2026-08-06",
+    "kind": "joint_venture",
+    "with": "TIMES Innovative Media Limited (parent of TIM Goa Airport Advertising Private Limited)",
+    "what": "Agreement to subscribe up to 49% of TIM Goa Airport Advertising Private Limited through equity, loans or convertible instruments.",
+    "opens": "A share in the advertising business at Mopa (Goa) airport.",
+    "value_cr": 16.59,
+    "doc": "F029",
+    "quote": "the Company has entered into an agreement to subscribe upto 49% of the issued and paid-up share capital in TIM Goa Airport Advertising Private Limited (“TGAAPL”) for an aggregate cash consideration amount of upto ~INR 16.59/- cr."
+   },
+   {
+    "date": "2026-06-25",
+    "kind": "licence",
+    "with": "MIHAN India Limited",
+    "what": "Handover agreements executed for the assets and operations of Nagpur airport under the existing concession agreement.",
+    "opens": "A fourth operating airport in India for the group.",
+    "value_cr": null,
+    "doc": "F026",
+    "quote": "This is to inform that GMR Nagpur International Airport Limited (GNIAL), a wholly-owned subsidiary of the Company, has taken over the operations of Dr. Babasaheb Ambedkar International Airport w.e.f. June 25, 2026."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The appellate tribunal (TDSAT) decided every issue in Delhi airport's favour in its appeal against the regulator's tariff order for the fourth control period (April 2024 to March 2029). The regulator must implement the decision within three months unless it appeals. The money effect is not stated.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F039",
+    "quote": "TDSAT has issued judgment on the stated appeal allowing all issues in favour of DIAL including appeal pertaining to non-implementation of previous TDSAT order."
+   },
+   {
+    "condition": "Passenger traffic is weak. GAL-owned airports handled 28 million passengers in Q2 FY27, up only 1% year on year, and the November 2026 traffic table shows year-on-year falls at Delhi (-7.6%), Hyderabad (-13.3%) and Mopa (-16.5%). EBITDA grew only 2% in the quarter.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F049",
+    "quote": "GAL owned airports handled 28mn passengers in Q2FY27, up 1% YoY"
+   },
+   {
+    "condition": "The regulator issued the tariff order for Hyderabad airport's fourth control period (April 2026 to March 2031), with revised charges levied from 1 September 2026. The filing does not say whether charges rose or fell; the company separately reported improved aero revenue in the September 2026 quarter.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "F034",
+    "quote": "The revised Aeronautical charges as per the said order shall be levied by GHIAL, effective September 01, 2026."
+   },
+   {
+    "condition": "A Ministry of Civil Aviation directive led Delhi airport to end the previous cargo operator's concession in May 2025, which opened the Cargo Terminal 1 concession to GAL.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F019",
+    "quote": "DIAL had terminated the then existing cargo concession Agreement on May 15, 2025 with M/s Celebi and had granted the said concession on the existing terms of the Concession to the Company (GAL) on an interim basis to ensure business continuity."
+   }
+  ],
+  "summary": "The call transcripts and presentations supplied contain only cover letters, so this picture rests on the exchange filings and press-release extracts. The main new thing is the 'GAL Platform': the parent is taking airport-adjacent businesses at Delhi into its own hands — duty free (DDFS had Rs. 2,177 crore of revenue in FY2025, about 13.6% of the Rs. 15,999 crore of sales), Cargo Terminal 1, and Terminal 3 food and beverage outlets. Two new airports also started in 2026, Nagpur (taken over 25 June) and the greenfield Bhogapuram/Vizag airport (opened 17 August), but each carries only about 2% of group passengers and neither has a stated revenue. Smaller steps are a 49% stake in Goa airport advertising for up to INR 16.59 crore and a real-estate subsidiary that has not started business. On regulation, a tribunal ruling in Delhi airport's favour on tariffs and new tariff orders for Hyderabad, Vizag and Nagpur could lift aeronautical income, but no amounts are given. None of the documents states the margin or profit effect of any of these. Much of the adjacency revenue already existed inside the group, and passenger traffic is currently muted or falling, with Q2 FY27 EBITDA up only 2% and PAT of INR 65 crore.",
+  "nothing_new_because": null
+ }
+}

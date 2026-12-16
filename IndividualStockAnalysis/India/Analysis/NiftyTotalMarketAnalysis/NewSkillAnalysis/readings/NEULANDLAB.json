@@ -1,0 +1,744 @@
+{
+ "symbol": "NEULANDLAB",
+ "stamp": "a660c05ed180203c390157c1fee08b73",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:17:21",
+ "usage": {
+  "input": 122663,
+  "output": 16987,
+  "seconds": 155
+ },
+ "cost_usd": 1.660784,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2308.0,
+   "sales_prev_ttm_cr": 1533.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 450.0,
+   "sales_growth_latest_quarter": -0.1245136186770428,
+   "opm_pct": 22.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 299
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850940",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106735213",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106626331",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106533309",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106439155",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106841989",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-05",
+    "title": "Investor presentation",
+    "doc_id": "106726504",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Updates — 'Re-Lodgement Of Transfer Request Of Physical Shares'.",
+    "doc_id": "106451741",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — Disclosure Under Regulation 30 of SEBI Listing Regulation",
+    "doc_id": "106456949",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — 'Re-Lodgement Of Transfer Request Of Physical Shares'.",
+    "doc_id": "106463091",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Updates — 'Re-Lodgement of Transfer Request of Physical Shares'.",
+    "doc_id": "106486254",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — 'Intimation regarding conversion of Statutory Auditor s Firm to a Limited Liability Partnership (LLP)'.",
+    "doc_id": "106513179",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Unaudited Financial Results of the Company for the quarter and nine months ended December 31, 2025",
+    "doc_id": "106526306",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Press Release on the Financial Results of the Company for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106526328",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release (Revised) — a revised press release dated February 09, 2026, titled \"Revised Press Release - Rectification of typo error\".",
+    "doc_id": "106526613",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Updates — 'Re-Lodgement of Transfer Request of Physical Shares'.",
+    "doc_id": "106530059",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — a press release dated April 01, 2026, titled \"Press Release\".",
+    "doc_id": "106577133",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Updates — 'Compliance Certificate Pursuant To SEBI Exemption Order Dated January 3, 2025 For The Financial Year Ended March 31, 2026'.",
+    "doc_id": "106585184",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Board Meeting Outcome for Audited Financial Results And Recommendation Of Final Dividend For Financial Year 2025-26",
+    "doc_id": "106618630",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release — a press release dated May 12, 2026, titled \"Press Release on the Financial Results of the Company for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106618690",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release (Revised) — a revised press release dated May 12, 2026, titled \"Press Release on the Financial Results of the Company for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106618834",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Appointment of Dr. Mauricio Futran (DIN: 11699767), as an Additional Director of the Company, categorized as Non-Executive Non-Independent Director",
+    "doc_id": "106618869",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI Listing Regulations",
+    "doc_id": "106618882",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Updates — 42nd Annual General Meeting Of The Shareholders Of The Company Is Scheduled To Be Held On Tuesday, August 4, 2026'.",
+    "doc_id": "106618952",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release (Revised) — a revised press release dated May 12, 2026, titled \"Correction in Press Release Header\".",
+    "doc_id": "106619214",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Neuland Laboratories Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106619246",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for FY 2025-26'.",
+    "doc_id": "106692605",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — 'Letter to the Shareholders of the Company in relation to the Notice of 42nd Annual General Meeting and the Integrated Annual Report of the Company for FY 2025-26'.",
+    "doc_id": "106692661",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI Listing Regulations'.",
+    "doc_id": "106720230",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Neuland Laboratories Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106726427",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026, titled \"Press Release on the Financial Results of the Company for the quarter ended June 30, 2026\".",
+    "doc_id": "106726473",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Capacity addition — Disclosure under Regulation 30 of SEBI Listing Regulations - Enhancement of manufacturing capacity",
+    "doc_id": "106726560",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Updates — 'Intimation Regarding Completion Of US FDA Inspection'.",
+    "doc_id": "106745222",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI Listing Regulations'.",
+    "doc_id": "106773029",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Press Release — a press release dated September 15, 2026, titled \"Press Release\".",
+    "doc_id": "106780319",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Updates — 'We refer to our letter dated August 14, 2026 regarding the US FDA inspection conducted at our Unit 3 manufacturing facility and would like to inform that the US FDA has issued an EIR against the inspection conducted from August 10, 2026 to August 14, 2026. The US FDA has concluded that this inspection is closed.",
+    "doc_id": "106817859",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Neuland Laboratories Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841859",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Disclosure Under Regulation 30 Of SEBI Listing Regulations",
+    "doc_id": "106841887",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Press Release on the Financial Results of the Company for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106841959",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Change in Corporate Office Address of Registrar and Share Transfer Agent (RTA)'.",
+    "doc_id": "106846726",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI Listing Regulations'.",
+    "doc_id": "106878931",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Neuland Laboratories makes active pharmaceutical ingredients (APIs) and intermediates in three plants around Hyderabad and exports about 92% of what it sells, mainly to Europe (63% of FY26 end-market revenue) and North America (31%). It has two businesses: CMS, a contract development and manufacturing (CDMO) service for innovator drug companies, and GDS, generic APIs split into Prime (mature products such as Ezetimibe and Mirtazapine) and Specialty (complex, small-volume products). FY26 was the first year CMS brought in more revenue than GDS. In the September 2026 quarter CMS was about ₹246 crore (₹214 crore commercial, ₹32 crore development) of ₹457 crore total income, and the top five customers were 68% of revenue.",
+  "new": [
+   {
+    "name": "Commercial-scale peptide API manufacturing (Module 1 at Unit 1)",
+    "kind": "business_line",
+    "what": "Neuland has done peptide process development for over 15 years but only at small scale; it has now built its first commercial-scale peptide API block (Module 1 of a planned four), commissioned in September 2026. A couple of customer projects are lined up to go through validation (PPQ) batches in it, and the board is working on the configuration of Module 2. It matters because it moves the company from grams and kilos of development work to commercial supply of peptide APIs, which management says could in time become a business as large as today's Neuland.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Investment decided about two years before the August 2026 call; Module 1 commissioned and declared operational in September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 250,
+     "target": "PPQ-related peptide revenues in 6 to 9 months from November 2026; commercial revenues roughly one-and-a-half to two years out, which management called a reasonable expectation.",
+     "market": "Outside consultants told the company the peptide CDMO space is a US$5 billion to US$6 billion market opportunity (T3); management also cites about 1,000 synthetic peptides between IND and commercial stage, up from 500 in January 2025."
+    },
+    "numbers_note": "Capex of about ₹250 crore is what management says it has spent on Module 1 alone; in November 2025 it said the full four-module suite would cost over ₹1,000 crore. US$5-6 billion is about ₹42,500-51,000 crore at 85 per US$ (rate assumed, not stated in the documents). Peptide revenue today is development billing that management calls not substantial; no figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no peptide revenue, order value or capacity in rupees to size it against ₹2,308 crore of sales; management only says commercial revenue is one-and-a-half to two years away and that the category could create another Neuland over a few years or more.",
+    "earnings_effect": "Investment phase: management says the plant will certainly have idle time over the next one to one-and-a-half years and Neuland bears that cost; headcount and staff cost are rising for peptides, and return on capital is expected to dip. Margin on peptide work is not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have commissioned our new peptide block at Unit One, which has seen encouraging traction and has given us greater confidence and visibility as we plan the next modules of our peptide expansion."
+     },
+     {
+      "doc": "T1",
+      "quote": "Maybe 6 to 9 months away, Chirag, to see like PPQ-related revenues coming from peptides. We already bill peptide revenues around development, but they are not substantial."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think once we have that number we will let you know, but I think so far we spent maybe around Rs.250 Crores just for Module 1, so you can probably do some approximate math."
+     }
+    ],
+    "watch": "No peptide project has yet completed validation or signed a commercial supply agreement, peptide synthesis is easy to get wrong at scale, and management itself expects global overcapacity after the GLP-1 euphoria."
+   },
+   {
+    "name": "Commercial CMS (innovator CDMO) molecules becoming the main business",
+    "kind": "business_line",
+    "what": "The CDMO business is 15 years old, but only in FY26 did it overtake generics, driven by about three commercial innovator molecules whose volumes ramped sharply. Commercial CMS revenue was ₹488 crore in Q4 FY26 and ₹418 crore in Q1 FY27, then fell to ₹214 crore in Q2 FY27 because shipments are lumpy. Management says no patent expiry in the meaningful markets for these molecules comes before 2030.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "CDMO business built over about 15 years; FY26 was the first year CMS revenue exceeded GDS.",
+    "numbers": {
+     "revenue_cr": 1367,
+     "revenue_period": "Four quarters to September 2026 (commercial CMS only: ₹247 crore + ₹488 crore + ₹418 crore + ₹214 crore)",
+     "share_of_sales_pct": 59,
+     "growth_pct": 55,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management says it has always aspired to grow at about 20% and expects FY27 and FY28 to grow, without giving a number; it asks investors to plan on 25% plus EBITDA margin.",
+     "market": null
+    },
+    "numbers_note": "Revenue is the sum of the quarterly commercial CMS figures in the Q2 FY27 presentation; share is that sum against the ₹2,308 crore sales figure supplied. Growth is H1 FY27 commercial CMS of ₹639 crore against ₹411 crore in H1 FY26, as read from the presentation chart. Standalone figures.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Commercial CMS is already about ₹1,367 crore of the last four quarters' ₹2,308 crore sales, and management says these molecules drive growth for the next two to three years with no key patent expiry before 2030.",
+    "earnings_effect": "CMS margins are stated to be significantly higher than Prime generics. EBITDA margin was 40.5% in Q4 FY26 and 35.5% in Q1 FY27 when commercial CMS shipments were large, and fell to 22.9% in Q2 FY27 when they halved.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "FY2026 was the first year where we actually had greater revenues contributing from CMS in comparison with GDS."
+     },
+     {
+      "doc": "T2",
+      "quote": "I think a big part of our growth is coming from CMS commercial and CMS commercial is being driven by a handful of molecules."
+     },
+     {
+      "doc": "T1",
+      "quote": "in the meaningful markets and markets which contribute significantly to our customers, we do not see any expiries happening before 2030"
+     }
+    ],
+    "watch": "About three molecules and five customers (68% of revenue) carry the business, so one lost customer or a shifted shipment moves a whole quarter, as Q2 FY27 showed."
+   },
+   {
+    "name": "Newly commercialised CMS molecule (a CNS product) and further launches expected",
+    "kind": "product",
+    "what": "One more innovator molecule, described as a CNS product of typical volume, moved to commercial supply in FY26, with first shipments at the end of the December 2025 quarter. In August 2026 management expected one more commercialisation in FY27 and one or two the year after; in November 2026 it said the last launch was about a year ago and more are expected in the next one to two years. Phase 3 projects in the pipeline rose from 8 to 13 over the year.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Validated earlier; commercial shipments began late in Q3 FY26 (October-December 2025).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "One more commercialisation in FY27 and one or maybe two the following year (August 2026); more molecules contributing to commercial revenue from FY28 onwards.",
+     "market": null
+    },
+    "numbers_note": "The company does not disclose revenue by molecule.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given for the new molecule, and management says new commercialisations do not arrive at a size that changes the growth trajectory.",
+    "earnings_effect": "Not stated for this molecule; management says margins differ widely between CMS molecules.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "I think we had one new commercialization this year, but we've also had ramp-up of volumes of previously commercialized products."
+     },
+     {
+      "doc": "T3",
+      "quote": "But these don't really come in at a quantum that really changes the trajectory of the growth."
+     },
+     {
+      "doc": "T2",
+      "quote": "As I had mentioned in the past, we expect to have one more commercialization this year, probably have 1 or maybe even 2 next year."
+     }
+    ],
+    "watch": "Launch timing depends on customers' approvals and decisions, and the size of each new molecule is unknown even to the company in advance."
+   },
+   {
+    "name": "Expanded capacity for a key CMS molecule (new block at Unit 3) and added capacity at Unit 1",
+    "kind": "capacity",
+    "what": "A customer needed more of one of the top CMS products than Unit 2 could make, so Neuland built and validated a dedicated block at Unit 3; it was commissioned in the September 2025 quarter and began shipping in the December 2025 quarter. In July 2026 the company told the exchange that commercial production had started on additional capacities at Unit 1 and Unit 3. Management says it now has more than enough capacity for this product for the next couple of years.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Block commissioned and product validated in Q2 FY26; shipments from Q3 FY26; further capacity in commercial production from July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "An analyst on the November 2025 call put the block's cost at ₹128 crore and the capacity increase at 50 to 150 tonnes; management did not confirm either and declined to give utilisation. In May 2026 the CFO said two units ran at 85% to 90% utilisation and the last unit at about 65%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The revenue from this block is part of commercial CMS and is not disclosed separately; management refuses product-level capacity or utilisation figures.",
+    "earnings_effect": "Not stated separately; the FY26 ramp-up of CMS volumes lifted full-year EBITDA margin to 29.4% from 22.9%.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "The block is commissioned and we expect to start shipping product from it going forward."
+     },
+     {
+      "doc": "T4",
+      "quote": "That ramp-up has started and it actually we've seen volumes being shipped in Q3 as well, but the ramp-up is still very early."
+     }
+    ],
+    "watch": "Neuland is not the sole supplier of this product, and management says it does not know whether the new capacity will ever be fully used."
+   },
+   {
+    "name": "Sterile API collaboration with Gland Pharma",
+    "kind": "partnership",
+    "what": "Neuland has tied up with Gland Pharma so that Gland's aseptic sterile manufacturing is combined with Neuland's complex API chemistry for a few niche generic products in the Specialty GDS portfolio. The board approved a ₹40 crore corporate guarantee in Gland's favour under a loan licence agreement for dedicated capacity. It gives Neuland sterile API supply without building and running a sterile plant itself.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced around the Q1 FY27 results; board approval of the guarantee on August 5, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The only figure is the ₹40 crore corporate guarantee Neuland gives Gland Pharma; no revenue or investment figure is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or target for the sterile products; Specialty GDS as a whole was about 8% of revenue in recent quarters.",
+    "earnings_effect": "Described as asset-light for Neuland; margin effect is not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Another important development regarding which you would have seen our press release is our strategic collaboration with Gland Pharma."
+     },
+     {
+      "doc": "T2",
+      "quote": "And I think it's also a great opportunity for us because it's an asset-light arrangement for us."
+     }
+    ],
+    "watch": "It covers only a few niche generic products so far, and Specialty GDS was muted in Q2 FY27 because customers had manufacturing difficulties."
+   },
+   {
+    "name": "New integrated process R&D centre at Genome Valley, Hyderabad",
+    "kind": "capacity",
+    "what": "The board approved ₹189 crore in November 2025 to move R&D into a new 140,000 square foot centre on leased premises at Genome Valley. It will do process design for small molecules and peptides and, unlike the old set-up, will also make small volumes of API on site instead of moving to a plant's pilot facility. It adds no new modality; management says oligonucleotides, ADCs and high-potency APIs come later.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval November 28, 2025; inauguration planned, with full operation expected by early 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 189,
+     "target": "Fully operational by early next year (stated November 2026).",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is an enabling facility for winning development projects, not a revenue line; development CMS revenue was ₹32 crore in Q2 FY27 and no target is given.",
+    "earnings_effect": "Adds cost first: management says headcount will keep rising at the R&D centre and staff cost moved up substantially in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are also planning to inaugurate our new process R&D center at Genome Valley in Hyderabad, which we expect to be fully operational by early next year."
+     },
+     {
+      "doc": "F002",
+      "quote": "have approved a capital expenditure of Rs. 189 Crs. for setting up a Research & Development (R&D) Center"
+     }
+    ],
+    "watch": "Its payoff depends on converting a record flow of proposals into late-stage projects, which the documents do not quantify."
+   },
+   {
+    "name": "Kakinada land for a fourth manufacturing site (plus more land at Unit 1)",
+    "kind": "capacity",
+    "what": "In September 2026 the board approved ₹126 crore to buy about 134 acres at Kakinada, Andhra Pradesh, with a right of first refusal on a further 66 acres; the three existing sites together are 60 acres. The state has sanctioned a ₹149.47 crore capital subsidy, conditional on a plant being built. In November 2026 the board also approved ₹47.1 crore for six acres next to Unit 1. No plant, scope or investment for Kakinada has been decided.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Board approval September 7, 2026; state incentive order December 3, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 126,
+     "target": "Capex over the next three years indicated at around ₹1,700 crore to ₹1,800 crore in total, a broad number management keeps revisiting.",
+     "market": null
+    },
+    "numbers_note": "₹126 crore is for the land and related costs only. The ₹149.47 crore subsidy is available only if the facility is built and the policy conditions are met.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only land has been approved and management says it is a long-term investment that would be the first to be slowed if the commercial business weakened; nothing sizes its revenue within three years.",
+    "earnings_effect": "No near-term return; management expects return on capital employed to dip during the longer investment cycle, though not margins.",
+    "evidence": [
+     {
+      "doc": "F027",
+      "quote": "approved capital expenditure of ₹126 crores towards the purchase of approximately 134 acres of land situated at Auro Industrial City, Kakinada, Andhra Pradesh, including other related expenditure."
+     },
+     {
+      "doc": "T1",
+      "quote": "I would probably urge investors to look at the investment in Kakinada more from a long-term return perspective rather than something that will give us returns in the immediate timeframe."
+     },
+     {
+      "doc": "F034",
+      "quote": "The approval includes a capital subsidy of Rs. 149.47 crore, the availment of which is subject to establishment of the proposed manufacturing facility"
+     }
+    ],
+    "watch": "The facility's scope and investment are still subject to evaluation and approvals, so this is land and intent, not capacity."
+   },
+   {
+    "name": "Big pharma as a customer class",
+    "kind": "customer_class",
+    "what": "Neuland's CDMO business was built with venture-backed biotech companies; it has now started working with large pharmaceutical companies and says RFP activity in FY27 is the strongest to date. Management expects peptides to be the way into big pharma companies that do not yet know Neuland. It has set up key-account management and dedicated teams for larger projects.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Management said in February 2026 that it had started working with big pharma; described as meaningful headway by November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue from big pharma customers is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management speaks of now seeing numerous ₹100 crore molecules and even ₹1,000 crore molecules as prospects, but gives no revenue, order or conversion figure for big pharma.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have made meaningful headway in establishing relationships with big pharma, and we are continuing to make steady progress in this direction."
+     },
+     {
+      "doc": "T1",
+      "quote": "One development that has been particularly encouraging is the level of RFP activity that we have seen in this financial year, and it has been the strongest to date."
+     }
+    ],
+    "watch": "Management calls building these relationships gradual, and big pharma rarely buys from a single supplier."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "A couple of customer peptide projects lined up to use the new peptide Module 1, starting with validation (PPQ) batches under master service agreements; no value disclosed.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "we are fortunate that a couple of those projects are moving forward and we expect this facility to be used by these couple of projects"
+   },
+   {
+    "date": null,
+    "what": "At least two new CMS projects won in FY27 that are fairly advanced in the clinic, some of them peptide projects; development quantities to be delivered this year, no value disclosed.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "I think in FY27, we've seen at least 2 new projects come in."
+   },
+   {
+    "date": null,
+    "what": "Early-stage peptide development contract announced jointly with a client; management says it should not be linked to near or mid-term revenue.",
+    "customer": "LIR Life Sciences (named by the analyst on the May 2026 call, not by management)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "it's a very early-stage program, and I would not really associate any near or mid-term revenue coming out of those projects"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-05",
+    "kind": "partnership",
+    "with": "Gland Pharma Limited",
+    "what": "Strategic collaboration and loan licence arrangement under which Gland provides aseptic sterile manufacturing for a few of Neuland's niche generic APIs; Neuland gives a ₹40 crore corporate guarantee for the dedicated capacity.",
+    "opens": "Sterile APIs for the Specialty GDS business without Neuland building or running its own sterile plant, with scope to add more products.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We believe this partnership creates differentiated platform in sterile APIs by combining complementary strengths of both organizations."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The number of synthetic peptide drugs in development has doubled in under two years, lifting demand for peptide CDMO capacity.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The same number in January 2025 it was only 500, so the world of drug discovery and development is also changing."
+   },
+   {
+    "condition": "A record flow of proposals from innovators, which management attributes to supply chains diversifying away from China, better funding and India being viewed favourably.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "It just seems like it is a combination of China plus one, a combination of maybe favorable funding, India being seen in favorable light."
+   },
+   {
+    "condition": "Geopolitical conflicts have raised raw material price volatility and freight and logistics costs in the first half of FY27.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The geopolitical environment and the ongoing conflicts in different parts of the world have led to volatility in certain raw material prices and escalation in freight and logistics costs."
+   },
+   {
+    "condition": "Many CDMOs worldwide are adding peptide capacity after the GLP-1 boom; management expects overcapacity, possibly already present in China, and a correction.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "there is always going to be some overcapacity because of the euphoria created because of these GLP-1s that euphoria creates excess capacity."
+   },
+   {
+    "condition": "India lacks enough trained people for peptide CDMO work, which makes scaling harder for every entrant including Neuland.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "I think it is a challenge. Not for CDMO. I think we have talent for generic, but not for CDMO."
+   }
+  ],
+  "summary": "The one genuinely new thing at Neuland is commercial-scale peptide API manufacturing: Module 1 (about ₹250 crore spent) was commissioned in September 2026, but peptide revenue today is small development billing, validation revenue is 6 to 9 months away and commercial revenue one-and-a-half to two years away. What is already large is not new in kind: commercial CDMO supply of about three innovator molecules has grown to roughly ₹1,367 crore of the last four quarters' ₹2,308 crore sales, helped by a new block at Unit 3 and one newly commercialised CNS molecule. That business carries much higher margins than generics, which is why EBITDA margin reached 40.5% in Q4 FY26, and also why it fell to 22.9% in Q2 FY27 when commercial shipments halved to ₹214 crore and revenue fell 11.4% on the year. Around this the company has a sterile API tie-up with Gland Pharma, a ₹189 crore R&D centre, first work with big pharma and 134 acres at Kakinada; none of these has a stated revenue figure, and management says idle peptide cost and lower return on capital come first. Management expects growth in FY27 and FY28 and aspires to about 20% a year, but gives no order book or guidance number. Still unproven are whether the peptide projects clear validation and convert to supply contracts, whether new molecules arrive fast enough to dilute reliance on three molecules and five customers (68% of revenue), and what happens after 2030 when the key molecules' patents start to expire.",
+  "nothing_new_because": null
+ }
+}

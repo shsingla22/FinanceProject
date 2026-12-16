@@ -1,0 +1,512 @@
+{
+ "symbol": "BFUTILITIE",
+ "stamp": "2892b3f8e6722a37c2d21601e6441de3",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:45:57",
+ "usage": {
+  "input": 106085,
+  "output": 2729,
+  "seconds": 27
+ },
+ "cost_usd": 0.95784,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 17.509999999999998,
+   "sales_prev_ttm_cr": 17.95,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 6.5,
+   "sales_growth_latest_quarter": -0.18444165621079045,
+   "opm_pct": -47.54,
+   "industry": "Road AssetsToll, Annuity, Hybrid-Annuity",
+   "broad_industry": "Transport Infrastructure",
+   "market_value_rank": 1185
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — BF Utilities Limited has submitted to the Exchange, the Unaudited Standalone financial results for the period ended September 30, 2025.",
+    "doc_id": "106438899",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — Update On Unaudited Consolidated Financial Results For The Quarter And Half Year Ended September 30, 2025",
+    "doc_id": "106438951",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Updates — Intimation of 25th Annual General Meeting",
+    "doc_id": "106447413",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Outcome of Board Meeting — BF Utilities Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2025.",
+    "doc_id": "106469260",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "General Updates — Announcement under Regulation 30 of SEBI (LODR)",
+    "doc_id": "106470353",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Agreements — Agreement entered by Promoter Group entities",
+    "doc_id": "106517831",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'Another Special Window for Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106519684",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — BF Utilities Limited has submitted to the Exchange, the Unaudited Standalone financial results for the period ended December 31, 2025.",
+    "doc_id": "106533322",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Appointment — Re-appointment of Ms G. D. Apte & Co as Statutory Auditors of the company w.e.f. April 01, 2026 for the second term of 5 consecutive years subject to approval by the Members of the Company at the ensuing 26th AGM of the Company.",
+    "doc_id": "106533336",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Update on Unaudited Consolidated Financial Results for the quarter ended December 31, 2025",
+    "doc_id": "106533374",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Board comments on fine levied by the Exchange",
+    "doc_id": "106533378",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Outcome of Board Meeting — BF Utilities Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106542358",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Outcome of Board Meeting — BF Utilities Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106542365",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106542722",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "General Updates — Outcome of Board Meeting for unaudited Consolidated Financial Results for the quarter ended December 31, 2025",
+    "doc_id": "106547310",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "General Updates — intimation of fine",
+    "doc_id": "106548257",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "General Updates — Clarification with respect to disclosure of Intimation of fine dated March 02, 2026",
+    "doc_id": "106549537",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 17, 2026 for appointment of Mrs. Mugdha Rajesh Vartak (DIN: 11613408) as an Additional, Non-Executive Woman Independent Director of the Company",
+    "doc_id": "106559487",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Appointment — Appointment of Mrs Mugdha Rajesh Vartak (DIN: 11613408) as Non- Executive Independent Director of the company w.e.f. March 17, 2026.",
+    "doc_id": "106559500",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106559507",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — Comments of Board",
+    "doc_id": "106559511",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — 'Newspaper Publication Another Special Window for Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106578266",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Change in Management — appointment of Mrs. Mugdha Rajesh Vartak (DIN: 11613408) as a Non Executive, Independent Director of the Company by way of postal ballot.",
+    "doc_id": "106612705",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — BF Utilities Limited has submitted to the Exchange, the Standalone Audited financial results for the quarter and year ended March 31, 2026.",
+    "doc_id": "106645097",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — update on audited Consolidated Financial results for the quarter and year ended March 31, 2026",
+    "doc_id": "106645151",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.",
+    "doc_id": "106645165",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — intimation of fine",
+    "doc_id": "106645181",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Cessation — Cessation of Mr Shrikrishna Kiran Adivarekar as Non- Executive, Independent Director of the Company w.e.f. close of business hours on May 29, 2026",
+    "doc_id": "106647216",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — update on intimation of fine",
+    "doc_id": "106647255",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — General Updates- intimation of fine",
+    "doc_id": "106683452",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — intimation of fine",
+    "doc_id": "106701523",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — BF Utilities Limited has submitted to the Exchange, the Unaudited Standalone financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106743860",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — General Updates on consolidated Financial Results for the quarter ended June 30, 2026",
+    "doc_id": "106743890",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Board comments on fine levied by the Exchange",
+    "doc_id": "106743914",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — Extension of time for holding Annual General Meeting for the financial year ended March 31, 2026",
+    "doc_id": "106750534",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — intimation of fine",
+    "doc_id": "106756960",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Appointment — appointment of Mr. Ajay Charuchandra Kirtane (DIN: 02711040) as an Additional, Non-Executive Independent Director of the Company",
+    "doc_id": "106772942",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106772950",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — Reg 30 intimation of fine",
+    "doc_id": "106779046",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — General Updates -intimation of fine",
+    "doc_id": "106780788",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — General Updates- fine paid",
+    "doc_id": "106781971",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — intimation of fine",
+    "doc_id": "106800761",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Outcome of Board Meeting — BF Utilities Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106802610",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Change in Management — completion of first term of M/s. G. D. Apte & Co., Chartered Accountants, Statutory Auditors of the Company",
+    "doc_id": "106802687",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Change in Management — re-appointment of Mr. B. S. Mitkari (DIN: 03632549), as Director of the Company, liable to retire by rotation, subject to approval of the members, at the ensuing Annual General Meeting.",
+    "doc_id": "106802709",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — comments of board",
+    "doc_id": "106802959",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — 'comments of Board'.",
+    "doc_id": "106802971",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Change in Management — Appointment of Mr. Ajay Kirtane (DIN: 02711040) as Non-Executive, Independent Director of the Company",
+    "doc_id": "106822115",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Updates — 'Intimation of 26th Annual General Meeting to be held on November 28, 2026",
+    "doc_id": "106834481",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — BF Utilities Limited has submitted to the Exchange, the Unaudited Standalone financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106850592",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — update on consolidated financial results for the quarter and half year ended September 30, 2026",
+    "doc_id": "106850648",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "General Updates — intimation of fine",
+    "doc_id": "106873380",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "BF Utilities generates wind power from wind farms in Satara district, Maharashtra, and sells it to a single customer; it generated about 21 million units in FY2025-26, roughly flat on the year before. On its own it is small: standalone total income was ₹33.3 crore in FY2025-26 (₹41.7 crore the year before), with profit after tax of ₹2.2 crore. Almost all of the consolidated total income of ₹992.5 crore and profit after tax of ₹340.1 crore comes from its Nandi subsidiaries in Bangalore, chiefly Nandi Economic Corridor Enterprises (42.16% held, turnover ₹929.1 crore). The part of the annual report supplied does not describe the subsidiaries' operations or give segment shares, and the ₹18 crore sales figure given above appears to be standalone, because consolidated results for the June and September 2026 quarters have not been filed.",
+  "new": [],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "The toll concession of the material subsidiary Nandi Highway Developers ended on 7 September 2024 and was not renewed, so that subsidiary has no operating revenue; the auditors flag doubt over its going-concern status and possible impairment.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The toll operations of one of our Material Subsidiaries viz. Nandi Highway Developers Limited (NHDL) have successfully concluded w.e.f. September 07, 2024"
+   },
+   {
+    "condition": "Operating conditions for the company's wind mills remain difficult, and generation was flat.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The working conditions for wind mill continue to be difficult."
+   },
+   {
+    "condition": "The wind business depends on government policy.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The Company operates in a highly regulated environment. Any change in Government Policies will adversely affect the operations of the Company."
+   },
+   {
+    "condition": "All power is sold to a single buyer.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The Company has only one customer for sale of power."
+   },
+   {
+    "condition": "India's wind sector had record capacity additions in FY2025-26, but the documents show no capacity addition by this company, so the benefit to it is slight.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "India achieved its highest-ever annual wind capacity addition of 6.05 GW, marking a 46% increase over FY 2024-25."
+   }
+  ],
+  "summary": "Nothing in these documents is genuinely new at BF Utilities: there is no new business line, product, geography, capacity, order win or partnership. The annual report states there was no change in the nature of business, and the only stated aim is to improve wind generation, cut cost and improve realisation. With nothing new, there is nothing to size against sales or earnings. The year's filings are dominated instead by compliance problems: repeated exchange fines for late consolidated results because the Nandi subsidiaries did not submit their accounts in time, fines for board composition, a SEBI settlement of about ₹3.6 crore over related-party transactions, and a spell in the exchanges' \"Z\" category. The large unresolved items are negatives. A Singapore arbitration claims ₹500 crore plus an 18% return, and damages on a further ₹70.9 crore of shares, from the company and other promoters. The auditors gave an adverse opinion on the consolidated accounts and a qualified opinion on the standalone ones. One subsidiary's toll concession has ended with no replacement business, and a ₹37 crore interest-free advance to a subsidiary has been outstanding for more than fourteen years. The filings also record a Bharat Forge group shareholders' agreement that binds the company to a non-compete on ferrous casting, which restricts it and opens nothing.",
+  "nothing_new_because": "The documents describe an unchanged wind-power business and existing Nandi subsidiaries, with the year's filings consisting of delayed results, regulatory fines, director changes and an ongoing arbitration, not any new product, market, capacity, order or tie-up."
+ }
+}

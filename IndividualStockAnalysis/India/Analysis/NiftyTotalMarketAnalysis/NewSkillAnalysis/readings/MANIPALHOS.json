@@ -1,0 +1,626 @@
+{
+ "symbol": "MANIPALHOS",
+ "stamp": "77d03e1bfd24daa636555d2264872d9f",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:54:50",
+ "usage": {
+  "input": 76017,
+  "output": 16804,
+  "seconds": 146
+ },
+ "cost_usd": 1.2802959999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 11847.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3399.0,
+   "sales_growth_latest_quarter": 0.3733333333333333,
+   "opm_pct": 26.0,
+   "industry": "Hospital",
+   "broad_industry": "Healthcare Services",
+   "market_value_rank": 122
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106862625",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106759702",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106858893",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-20",
+    "title": "Investor presentation",
+    "doc_id": "106751536",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — 'Intimation under Regulation 8(2) of the Securities Exchange Board of India(Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106726099",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — 'Intimation under Regulation 6(1) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106726118",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — 'Intimation under Regulation 7(1) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements Regulations), 2015'.",
+    "doc_id": "106726153",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — 'Intimation under Regulation 30 (5) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements Regulations), 2015'.",
+    "doc_id": "106727343",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Acquisition — Business Transfer Agreement with Kindorama Healthcare Private Limited ( Seller ) on August 17, 2026 ( BTA ), for acquiring the entire operations of the Kinder Women s Hospital and Fertility Centre, situated in Doddanekundi Industrial Area, Bengaluru, Karnataka.",
+    "doc_id": "106747529",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Press Release — a press release, titled \"Manipal Health Enterprises to Acquire Kinder Women s Hospital in Bengaluru.\".",
+    "doc_id": "106748796",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Outcome of Board Meeting — Manipal Health Enterprises Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106751355",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Change in Management — Appointment of M/s Price Waterhouse Chartered Accountants LLP, Chartered Accountants as the Statutory Auditors of the Company",
+    "doc_id": "106751462",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Press Release — Press Release and Investor Presentation for the Earnings Conference Call with Analysts and Investors of Manipal Health Enterprises Limited (the Company )",
+    "doc_id": "106751524",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106751555",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — Communication to the shareholders on weblink of notice of 16th Annual General Meetingand Annual Report for the financial year 2025-26.",
+    "doc_id": "106770561",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Updates — ''.",
+    "doc_id": "106782365",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Updates — 'Press Release'.",
+    "doc_id": "106784943",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Updates — 'Manipal Health Enterprises Limited has informed the Exchange regarding Proceedings of Annual General Meeting held on September 29, 2026 '.",
+    "doc_id": "106801155",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106836870",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Agreements — Agreements",
+    "doc_id": "106845051",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Press Release'.",
+    "doc_id": "106845077",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press Release - Intimation under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015\".",
+    "doc_id": "106845137",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Manipal Health Enterprises Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106858839",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"Press Release for the Earnings Conference Call with Analysts and Investors of Manipal Health Enterprises Limited\".",
+    "doc_id": "106858879",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Acquisition — completion of acquisition of Kinder Women s Hospital and Fertility Centre",
+    "doc_id": "106859760",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106875860",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Manipal Health Enterprises runs what it calls India's largest multi-specialty hospital network by bed capacity: 50 hospitals with 13,440 licensed beds (7,331 operational) across 14 states and union territories, as of September 30, 2026. It sells tertiary and quaternary hospital care, mainly to cash and privately insured patients (about 80% of the payer mix), with government schemes around 13-14% and international patients about 3%. Six high-acuity specialties (cardiac, oncology, neuro, gastro, orthopaedics, renal) made up 64.2% of H1 FY27 revenue. Q2 FY27 hospital revenue by region was Karnataka ₹1,495 crore, East India ₹692 crore, Maharashtra and Goa ₹574 crore and Rest of India ₹576 crore, out of total revenue of ₹3,399 crore.",
+  "new": [
+   {
+    "name": "Sahyadri Hospitals acquisition (Pune and Maharashtra)",
+    "kind": "acquisition",
+    "what": "Manipal acquired Sahyadri Hospitals on October 3, 2025, which gave it a nine-hospital cluster in Pune and made it the largest private network in western India by its own description. Sahyadri is in the FY27 consolidated numbers but not the prior-year ones, so it explains a large part of the reported 37% revenue growth. Management is running its acquisition playbook: central procurement, digital patient sourcing, new clinical teams (a 42-clinician liver transplant team joined on November 1), brownfield beds at Nashik, Hadapsar and Deccan Gymkhana, a greenfield at Wakad, and rebranding to Manipal planned for Q4 FY27.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Acquired on October 3, 2025; a third tranche of 9.84% was bought on December 1, 2026, taking the holding to 99.82%.",
+    "numbers": {
+     "revenue_cr": 707,
+     "revenue_period": "H1 FY27 (Q2 FY27: ₹375 crore)",
+     "share_of_sales_pct": 10.9,
+     "growth_pct": 17.8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "EBITDA margin of 23%, 24% over a four to five-year period from the point of acquisition; no revenue target given.",
+     "market": null
+    },
+    "numbers_note": "The share of sales is my calculation (₹707 crore of ₹6,490 crore H1 FY27 revenue); the documents do not state it. The 17.8% growth is against the previous owner's management reporting for H1 FY26. H1 FY27 EBITDA was ₹131 crore, an 18.5% margin.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Sahyadri's Q2 FY27 revenue of ₹375 crore annualises to about ₹1,500 crore, roughly 13% of the ₹11,847 crore trailing sales. It is growing 13-18% with beds being added, so it should stay in the low-to-mid teens as a share of the total.",
+    "earnings_effect": "Sahyadri's margin is below the rest of the network (19.5% in Q2 FY27 against about 27% excluding Sahyadri), so it dilutes the group margin today. It has risen from 15.5% in FY26 to 17.5% in Q1 and 19.5% in Q2, and management guides to 23-24%. Post-tax interest on the debentures raised for the acquisition cost ₹75 crore in Q2 FY27; those debentures were redeemed in mid-September 2026.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Sahyadri reported a strong Q2 performance with revenue of INR375 crores in the second quarter of FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "Just to recap, FY26, we closed at 15.5%, Q1 at 17.5%, and Q2 at 19.5% margin."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are comfortable with our projection of 23%, 24% in four to five years, but we could be pleasantly surprised, you know."
+     }
+    ],
+    "watch": "Management says the early gains came from low-hanging fruit such as procurement, and better insurance pricing will come only after rebranding and the next negotiation cycle, so further margin gains may be slower."
+   },
+   {
+    "name": "Three new Bengaluru greenfield hospitals (Kanakapura, Yelahanka, Electronic City)",
+    "kind": "capacity",
+    "what": "Manipal opened three greenfield hospitals in its home market within about a year. Kanakapura and Yelahanka each have about 150 beds commissioned, with around 100 occupied. Electronic City (300 licensed beds, the 50th hospital) opened in late July or early August 2026. All three have full oncology facilities and serve only cash and insured patients.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Kanakapura just over a year before November 2026; Yelahanka less than a year; Electronic City in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue for the three hospitals. Karnataka region revenue rose from ₹1,221 crore in Q2 FY26 to ₹1,495 crore in Q2 FY27, which includes these hospitals and the existing ones.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "This is my illustration, not a company figure: about 650 beds across the three sites at 75% occupancy and the ex-Sahyadri revenue per occupied bed of ₹76,600 a day gives roughly ₹1,360 crore a year. That is about 11% of today's ₹11,847 crore sales and less of a larger base three years out.",
+    "earnings_effect": "Kanakapura reached a 25% EBITDA margin and Yelahanka 24% in Q2 FY27, close to the network average, having dragged on margins in Q1 when they were at 13%. Electronic City lost ₹13 crore at EBITDA level in Q2 FY27 and is still ramping.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "A 25% EBITDA margin in our South Bangalore Kanakapura Hospital, just over one year old."
+     },
+     {
+      "doc": "T1",
+      "quote": "Electronic City, quarter 2 has seen an EBITDA loss of INR13 crores, but I think it's ramping up quite well."
+     },
+     {
+      "doc": "P1",
+      "quote": "The 300-licensed-bed Electronic City hospital in Bengaluru opened during the quarter, taking the network’s licensed bed capacity to 13,440 as of September 30, 2026."
+     }
+    ],
+    "watch": "Electronic City is still loss-making and its oncology team was only due to join in late November 2026, so it has yet to show it can match the fast break-even of the other two."
+   },
+   {
+    "name": "Raipur greenfield hospital",
+    "kind": "geography",
+    "what": "Manipal is building a greenfield hospital in Raipur, a city where it has no hospital today, due to open in Q4 FY27. Phase 1 is 350 beds with room to go beyond 500, and only about a third of the beds will be commissioned at first. It will be a standalone hospital without the support of a local cluster.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Expected to open in Q4 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "350 beds in Phase 1, with the ability to go to 500 beds plus.",
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue or capex figure for Raipur alone.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "This is my illustration, not a company figure: about 200 occupied beds at the network's revenue per occupied bed of ₹70,600 a day would be roughly ₹515 crore a year, about 4% of current sales. Phased commissioning and a slower ramp could keep it below that within three years.",
+    "earnings_effect": "Management says break-even will take longer than in Bengaluru because Raipur is a single hospital in a new market, so expect early losses.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our greenfield in Raipur would be coming on stream in the quarter 4 this year."
+     },
+     {
+      "doc": "T1",
+      "quote": "In Raipur, we have 350 beds in Phase 1, and we have the ability to go to 500 beds plus."
+     },
+     {
+      "doc": "T1",
+      "quote": "Alankar, we have been saying that it may not breakeven at the same breakneck speed as what we have done in Bangalore."
+     }
+    ],
+    "watch": "Manipal has no existing brand or doctor network in Raipur, and neither the ramp-up speed nor the payer mix there is known."
+   },
+   {
+    "name": "Mumbai (Juhu) greenfield hospital",
+    "kind": "geography",
+    "what": "Manipal is building a 602-bed hospital at Juhu, its first in Mumbai. Management expects the major bed addition from FY29 onwards, when Mumbai comes on stream. It will be commissioned in phases, starting with about a third of the beds.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Under construction; expected on stream from FY29.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "602 beds of capacity.",
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue or capex figure for Mumbai alone. The company's overall capex plan is around ₹4,000 crore over 3-4 years for about 3,000 beds.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The hospital opens only from FY29 and starts with about a third of 602 beds, so three years from now it will be in its first year or two and small against sales of over ₹11,847 crore. At full capacity it would be much larger.",
+    "earnings_effect": "Management warns that doctor practices and costs in Mumbai are very different and break-even will take time, so it will be a drag on margins when it opens.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In Mumbai, Juhu, we have 602 beds, which would be the capacity there."
+     },
+     {
+      "doc": "T1",
+      "quote": "Mumbai is a new market. The doctor practices, doctor costs are very different, and hence it will take its time to breakeven whenever it comes up."
+     },
+     {
+      "doc": "T1",
+      "quote": "Rest, I think so the major addition will start coming from FY29 onwards."
+     }
+    ],
+    "watch": "It is a large single hospital in a market where Manipal has no brand or cluster, and it is more than two years from opening."
+   },
+   {
+    "name": "Gurugram 500-bed hospital on leased land",
+    "kind": "capacity",
+    "what": "In November 2026 Manipal registered a long-term lease of 3.5 acres in Gurugram from TIL Investments Private Limited to build a multi-specialty tertiary care hospital. Phase 1 is planned for 500 beds, with construction taking three to four years. The company already has three hospitals in Delhi and has said it wants a larger presence in the National Capital Region.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Lease deed disclosed on November 4, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Phase 1 planned for 500 beds, with construction expected to complete in about three to four years.",
+     "market": null
+    },
+    "numbers_note": "The excerpted filing does not show lease rent or project cost.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Construction alone is expected to take three to four years, so the hospital will contribute little or nothing to sales three years out.",
+    "earnings_effect": "Not stated; it is a capex and construction phase with no revenue for several years.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Phase 1 of the project is planned for 500 beds, with construction expected to complete in about three to four years."
+     },
+     {
+      "doc": "F016",
+      "quote": "Company has entered into a Lease Deed with TIL Investments Private Limited for the lease of land situated in the revenue estate of Village Kherki Daula, Tehsil Manesar, District Gurugram, Haryana, for the purpose of constructing, operating, managing and maintaining a hospital."
+     }
+    ],
+    "watch": "Only the land lease is in place; cost, timing and returns are all still to be shown."
+   },
+   {
+    "name": "Kinder Hospital acquisition (Whitefield, Bengaluru)",
+    "kind": "acquisition",
+    "what": "Manipal bought the entire operations and assets, including land and building, of Kinder Women's Hospital and Fertility Centre in Bengaluru; the deal closed on November 13, 2026. It will shut the 100-bed women-and-children facility for some months and reopen it as a multi-specialty hospital. It becomes Manipal's third site in the fast-growing Whitefield area, expected around the end of Q2 FY28.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Business Transfer Agreement signed August 17, 2026; completed November 13, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "100 more beds, over and above the roughly 550 planned for H2 FY27 and FY28.",
+     "market": null
+    },
+    "numbers_note": "Management gave Kinder's existing revenue loosely as about ₹22 crore and also as ₹3-4 crore a month. The two do not agree, and management called the existing revenue irrelevant because the hospital will be remodelled. The purchase price is not in the excerpts.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is my illustration, not a company figure: 100 beds at 75% occupancy and ₹76,600 a day would be roughly ₹210 crore a year, under 2% of ₹11,847 crore sales.",
+    "earnings_effect": "There is no rent because land and building are owned. The hospital will be closed for renovation first, so it adds nothing in the near term.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are pleased to inform you that the transaction has been completed."
+     },
+     {
+      "doc": "T1",
+      "quote": "It will come up end of Q2. That will actually give us 100 more beds."
+     },
+     {
+      "doc": "T2",
+      "quote": "I think current revenue is about INR22 crores or something. Yes, INR 3-4 crores a month was the current run rate."
+     }
+    ],
+    "watch": "The value depends entirely on a remodelling that has not started, and the timeline has already moved from possibly FY27 (August call) to FY28 (November call)."
+   },
+   {
+    "name": "Oncology becoming the fastest-growing specialty",
+    "kind": "product",
+    "what": "Oncology is an existing specialty that is now growing faster than the rest of the network. Manipal has added oncology capacity in all three new Bengaluru hospitals, a linear accelerator and PET-CT at Nashik, a refurbished oncology annex at Dhakuria in Kolkata, and senior oncology teams in Kolkata and Electronic City. The reported growth rate includes Sahyadri, which was not in the prior-year base.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Existing specialty; share rose from 10.8% to 12.2% between Q1 FY26 and Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 12,
+     "growth_pct": 51,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The share is management's 'about 12%' from the November call. The 51% is H1 FY27 year-on-year growth on a consolidated basis, which the company says reflects the expanded network as well as operating performance.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Oncology is already about 12% of revenue and growing faster than the 37.7% consolidated growth, with new capacity and teams being added, so its share should keep rising within the teens.",
+    "earnings_effect": "Not stated specifically for oncology; management says more complex, high-acuity work lifts revenue per occupied bed. Government price caps on some cancer drugs are described as a very small impact.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So my first question is on the oncology business, which has grown 51% on year-on-year basis."
+     },
+     {
+      "doc": "T1",
+      "quote": "onco revenue for the network is about 12% currently, and the chemotherapy is a fraction of that."
+     },
+     {
+      "doc": "T1",
+      "quote": "In addition, let me also tell you that in the last 10 days or so, we have taken on board a very leading onco team into our hospital operations in Kolkata."
+     }
+    ],
+    "watch": "The growth is flattered by the Sahyadri consolidation, and the documents do not give like-for-like oncology growth."
+   },
+   {
+    "name": "Digital patient channel and out-of-hospital care",
+    "kind": "technology",
+    "what": "Revenue sourced through digital channels is now nearly a quarter of the total. Manipal is rolling the same approach into Sahyadri, where digital contribution has gone from about 1% to 11% of revenue. It also runs small out-of-hospital services: e-pharmacy (about 34,000 orders in H1 FY27), telehealth (over 38,000 virtual consultations) and an AI chatbot. This is a way of bringing patients to existing hospitals, not a separate business.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Not stated for the network; introduced at Sahyadri after the October 2025 acquisition.",
+    "numbers": {
+     "revenue_cr": 710,
+     "revenue_period": "Q1 FY27",
+     "share_of_sales_pct": 23,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Digital revenue is hospital revenue attributed to digital channels, not additional sales on top of hospital revenue. The documents give no revenue for e-pharmacy, telehealth or home care.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management states digital revenue is already nearly 23% of overall revenue (H1 FY27). The band describes the channel's share, not incremental sales.",
+    "earnings_effect": "Not stated; management cites digital revenue as one of the levers behind Sahyadri's margin improvement.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Digital revenue contributed to nearly 23% of our overall revenue in the first half of FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "so from about a percent of digital contribution to overall revenues, we've moved that up to 11%."
+     },
+     {
+      "doc": "T2",
+      "quote": "Our digital revenue grew significantly and contributed about INR710 crores during the quarter, representing about 23% of our overall revenue."
+     }
+    ],
+    "watch": "The documents do not show how much of this revenue is truly incremental, and the out-of-hospital services are tiny against the group."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-12-01",
+    "kind": "acquisition",
+    "with": "Summit Bidco Pte. Limited (seller of Sahyadri Hospitals Private Limited shares)",
+    "what": "Manipal's wholly owned subsidiary bought a third tranche of 9.84% of Sahyadri Hospitals under the share purchase agreement of July 9, 2025, taking its holding to 99.82%. The original acquisition completed on October 3, 2025.",
+    "opens": "Near-full ownership of the nine-hospital Pune cluster, which makes Manipal the largest private network in western India by its own description.",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "MHPL has successfully completed the acquisition of 3,271,960 equity shares, constituting 9.84% of the issued and paid-up equity share capital of SHPL, from Summit Bidco Pte. Limited, being the third tranche under the share purchase agreement dated July 9, 2025"
+   },
+   {
+    "date": "2026-11-13",
+    "kind": "acquisition",
+    "with": "Kindorama Healthcare Private Limited",
+    "what": "Acquisition of the entire business operations and assets of Kinder Women's Hospital and Fertility Centre in Bengaluru, agreed on August 17, 2026 and completed on November 13, 2026.",
+    "opens": "A third site with 100 beds in the Whitefield area of Bengaluru, to be remodelled as a multi-specialty hospital.",
+    "value_cr": null,
+    "doc": "F021",
+    "quote": "we wish to inform you that the Company has successfully completed the aforesaid acquisition on November 13, 2026 in accordance with the terms and conditions of the BTA."
+   },
+   {
+    "date": "2026-11-04",
+    "kind": "partnership",
+    "with": "TIL Investments Private Limited (Thakral group)",
+    "what": "A long-term land lease in Gurugram on which Manipal will build and operate a hospital. It is a lease, not a joint venture.",
+    "opens": "A planned 500-bed Phase 1 tertiary care hospital in Gurugram, adding to Manipal's presence in the National Capital Region.",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "Company has entered into a Lease Deed with TIL Investments Private Limited for the lease of land situated in the revenue estate of Village Kherki Daula, Tehsil Manesar, District Gurugram, Haryana, for the purpose of constructing, operating, managing and maintaining a hospital."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "West Bengal's state health scheme (Swasthya Sathi) is being replaced by Ayushman Bharat or its equivalent after a change of government. This cut government-scheme patient volumes in Manipal's East India hospitals by 17% in H1 FY27, though cash and insured patients more than made up for it.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Like you know, the reduction in volume is because of the schemes changing over, the Swasthya Sathi scheme getting changed over to the Ayushman Bharat or its equivalent scheme in the state."
+   },
+   {
+    "condition": "Price caps on certain cancer drugs. Management says the affected drugs are a small part of chemotherapy, which is itself a fraction of oncology's roughly 12% share of revenue.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So we don't expect anything adverse to happen from this drug price capping."
+   },
+   {
+    "condition": "Slow collections from government-scheme patients across the hospital sector, cited as one reason for a small margin dip in Q1 FY27.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "some of the collection, particularly the scheme patients collection has been a little slow, like the whole sector has been talking about."
+   },
+   {
+    "condition": "Patients increasingly choose hospitals and doctors online, which Manipal exploits through digital channels that bring in nearly 23% of revenue.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Much of healthcare decision-making has now moved to the World Wide Web, and it was very much under-leveraged in Sahyadri"
+   },
+   {
+    "condition": "Management describes general growth in demand for hospital care in India, without giving figures.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The healthcare sector in general is poised to grow."
+   }
+  ],
+  "summary": "Nothing here is a new line of business: Manipal remains a hospital operator and has said it will stay out of diagnostics, retail pharmacy and medical colleges. What is new is scale and geography. The biggest item is Sahyadri Hospitals, bought in October 2025, which is already about 11% of sales (₹707 crore in H1 FY27) and explains much of the 37% reported growth; excluding it, growth was 23% in Q1 FY27 and about 22% in Q2 by my calculation. Sahyadri's margin has risen from 15.5% to 19.5% against management's 23-24% target over four to five years, and three new Bengaluru hospitals are ramping quickly (two at 24-25% margins, the third lost ₹13 crore in Q2). Further out are Raipur (350 beds, Q4 FY27), a remodelled Kinder hospital (100 beds, FY28), Mumbai Juhu (602 beds, from FY29) and Gurugram (500 beds, three to four years of construction), inside a capex plan of around ₹4,000 crore for about 3,000 beds. On earnings, the nearest clear lever is interest: ₹5,310 crore of debentures were redeemed with IPO money in mid-September 2026, net debt fell to ₹343 crore, and management says the benefit to finance costs (₹300 crore in Q2) starts in Q3. Still unproven are whether Sahyadri can keep closing the margin gap once the easy procurement gains are used up, whether standalone hospitals in Raipur and Mumbai can break even anywhere near as fast as Bengaluru, and how much of the growth is organic, since the company gives no numerical guidance.",
+  "nothing_new_because": null
+ }
+}

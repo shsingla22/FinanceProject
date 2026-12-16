@@ -1,0 +1,57 @@
+10th December 2026
+To,
+Corporate Relations Department,
+Bombay Stock Exchange Limited,
+Phiroze Jeejeebhoy Towers,
+Dalal Street, Fort, Mumbai - 400 001
+Scrip Code: 505242
+
+To,
+Listing Department,
+National Stock Exchange of India Limited
+“Exchange Plaza”, Bandra-Kurla Complex,
+Bandra East, Mumbai 400 051.
+Scrip Code: DYNAMATECH
+
+Dear Sir/Madam,
+Sub: Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and
+Disclosure Requirements) Regulations, 2015 – Intimation of Cyber Security Incident.
+Further to our communication dated 9 th Dec 2026 with regard to above subject matter, please find
+below the fresh disclosure providing the details of date and time of the incident.
+Pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and
+Disclosure Requirements) Regulations, 2015 (“Listing Regulations”), we wish to inform you that the
+Company has experienced a cybersecurity incident involving a ransomware attack, which has
+impacted certain IT assets of the Company. The affected IT assets have been isolated.
+Immediately upon becoming aware of the incident, the Company's technical team, in coordination
+with a specialised team of cybersecurity experts and the management, promptly initiated necessary
+precautionary measures and response protocols to contain and mitigate the impact of the incident.
+The Company is investigating the incident, and appropriate containment and remediation
+measures are being undertaken in a controlled manner to address the incident, and the Company’s
+business continues to operate without disruption.
+This disclosure is being made as a matter of good governance.
+The said incident occurred on 9th December 2026 at 4:30 PM (IST) and has been intimated by
+email to CERT-In in terms of the Information Technology Act, 2000.
+The aforesaid information is also available on the website of the company at www.dynamatics.com.
+We request you to kindly take the above information on records.
+Thanking you,
+Yours faithfully,
+For Dynamatic Technologies Limited
+
+Shivaram V
+
+Digitally signed by Shivaram V
+DN: c=IN, o=Personal, title=6238,
+pseudonym=7c575bcb37d741a6be53442b67fb3685,
+2.5.4.20=c7f6295cda1b0ceb8526d05d9f81d8e36b4e1f8c06f572a798666ca
+cba9146d2, postalCode=560104, st=Karnataka,
+serialNumber=95d91418d3772401a22562e854e1e576b38541707bd357b
+b622ae4d42449d3a8, cn=Shivaram V
+Date: 2026.12.10 16:11:28 +05'30'
+
+Shivaram V
+Chief Legal Officer and Company Secretary
+Membership No.: ACS 19173
+
+Proprietary Information of Dynamatic Technologies
+
+

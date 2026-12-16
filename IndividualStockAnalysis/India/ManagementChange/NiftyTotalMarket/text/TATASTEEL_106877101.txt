@@ -1,0 +1,120 @@
+--- CIM_234_WebXMLFile_20261202_221749654_1.xml (the exchange's structured disclosure) ---
+NSESymbol: TATASTEEL ; Name Of The Company: Tata Steel Limited ; Scrip Code: 500470 ; MSEISymbol: NOTLISTED ; ISIN: INE081A01020 ; Whether Disclosure Filed For Listed Entity: true ; Relationship With The Listed Entity: Listed Entity (self) ; Whether Event Or Information Is An Outcome Of Board Meeting: false ; Date Of Occurrence Of Event Or Information: 2026-12-02 ; Time Of Occurrence Of Event Or Information: 17:30:00 ; Number Of Persons Or Entities For Whom Change Is Being Reported: 1 ; Date Of Report: 2026-12-02 ; Type Of Change: Cessation ; Category Of Cessation: Resignation ; Category For Change: Senior Management Personnel ; Designation Of Designated Person: Vice President - Financial Control & Business Analytics ; Salutation Of Designated Person: Mr. ; Name Of Designated Person: Sandeep Bhattacharya ; Effective Date Of Reason Of Change: 2026-12-03 ; Salutation: Mr. ; Name Of The Person: Sandeep Bhattacharya ; Designation Of Person: Vice President - Financial Control & Business Analytics ; Date On Which The Resignation Letter Was Received: 2026-12-02 ; Effective Date Of Resignation: 2026-12-03 ; Reason Of Resignation In Brief: Resigned from the position of Vice President - Financial Control & Business Analytics of the Company due to personal reasons to prioritize his well-being
+
+--- CIMG_500470_02122026221605_2.pdf ---
+Ref.: SEC/1597/2026-27
+December 2, 2026
+The Secretary, Listing Department
+BSE Limited
+Phiroze Jeejeebhoy Towers,
+Dalal Street,
+Mumbai - 400 001.
+Maharashtra, India.
+Scrip Code: 500470
+
+The Manager, Listing Department
+National Stock Exchange of India Limited
+Exchange Plaza, 5th Floor, Plot No. C/1,
+G Block, Bandra-Kurla Complex, Bandra,
+Mumbai - 400 051.
+Maharashtra, India.
+Symbol: TATASTEEL
+
+Dear Madam, Sirs,
+Sub: Intimation of resignation of Senior Management Personnel of Tata Steel Limited
+under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015
+We would like to inform that Mr. Sandeep Bhattacharya, Vice President - Financial Control &
+Business Analytics and Senior Management Personnel of Tata Steel Limited (‘Company’) has
+tendered his resignation from the services of the Company, w.e.f. close of business hours on
+December 2, 2026, due to personal reasons to prioritize his well-being.
+The details as required in terms of the Master Circular No. HO/49/14/14(7)2025-CFDPOD2/I/3762/2026 dated January 30, 2026, issued by the Securities and Exchange Board of
+India (‘SEBI’) are enclosed herewith as Annexure A along with a copy of resignation letter
+tendered by Mr. Sandeep Bhattacharya is enclosed as Annexure B.
+This disclosure is being made in terms of Regulation 30 and Regulation 51 read with Para A,
+Part A of Schedule III of the SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015, as amended.
+This is for your information and record.
+Yours faithfully,
+Tata Steel Limited
+signed by PARVATHEESAM
+PARVATHEESAM Digitally
+KANCHINADHAM
+KANCHINADHAM Date: 2026.12.02 19:44:59 +05'30'
+Parvatheesam Kanchinadham
+Company Secretary and Chief Legal Officer
+Encl.: As above.
+
+
+Annexure A
+Details as required under Regulation 30 of SEBI (Listing Obligations and disclosure
+Requirements) Regulations, 2015 read with the Master Circular No. HO/49/14/14(7)2025CFD-POD2/I/3762/2026 dated January 30, 2026, issued by SEBI are as under:
+
+SN
+
+Particulars
+
+Details
+
+1
+
+Name of the Senior Management
+Personnel (SMP)
+
+Mr. Sandeep Bhattacharya
+
+2
+
+Reason for change viz. appointment,
+re-appointment, resignation,
+removal, death or otherwise
+
+Resigned from the position of Vice
+President - Financial Control & Business
+Analytics of the Company due to personal
+reasons to prioritize his well-being
+
+3
+
+Date of appointment / reappointment / cessation (as
+applicable) & term of appointment /
+re-appointment
+
+Effective from close of business hours on
+December 2, 2026
+
+4
+
+Brief profile (in case of appointment)
+
+Not Applicable
+
+5
+
+Disclosure of relationships between
+directors (in case of appointment of
+a director)
+
+Not Applicable
+
+
+Resignation Letter
+Date:2nd December, 2026
+ED&CFO
+Subject: Resignation from the position of Vice President Financial Control and Business analytics
+Dear Sir,
+Please accept this letter as formal notice of my resignation with effect from 02.12.2026, my last working
+day will be from today.
+I am sincerely grateful for the opportunities I have received during my association with the organisation.
+My time here has been one of immense professional and personal learning, and I deeply value the
+guidance and support extended to me by you and my colleagues.
+Over the last six months, I have been focusing on my well-being and, owing to personal reasons, have
+decided to prioritise the same. This has not been an easy decision, given how much I have valued my
+association with this organisation.
+I would be happy to assist in ensuring a smooth transition of my responsibilities. Thank you once again
+for your understanding and support. I wish you and Tata Steel continued success and hope to stay in
+touch. Yours sincerely,
+
+Sandeep Bhattacharya
+
+

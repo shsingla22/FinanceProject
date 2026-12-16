@@ -1,0 +1,823 @@
+{
+ "symbol": "BRITANNIA",
+ "stamp": "fdefd22d39155c2d066d5dfc4eeb751b",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:43:14",
+ "usage": {
+  "input": 116752,
+  "output": 10749,
+  "seconds": 97
+ },
+ "cost_usd": 1.363976,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 20287.0,
+   "sales_prev_ttm_cr": 18488.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 5598.0,
+   "sales_growth_latest_quarter": 0.15637265027886804,
+   "opm_pct": 18.0,
+   "industry": "Packaged Foods",
+   "broad_industry": "Food Products",
+   "market_value_rank": 84
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106857621",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106740043",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106617472",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537202",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106438004",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106849229",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106730232",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106435293",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — Press Release dated 10th November, 2025 regarding change in Director(s)",
+    "doc_id": "106435398",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — Intimation under Regulation 30(5) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106437540",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — Pursuant to Regulation 30 read with Clause 3 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015, this is to inform you that NSE Sustainability Ratings and Analytics Limited, a SEBI Registered ESG Rating Provider has independently assigned an ESG Rating of 67 under the rating category Aspiring to the Company for FY 2024-25 as compared to the ESG Rating of 66 for FY 2023-24, b",
+    "doc_id": "106465107",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "General Updates — Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106468252",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Change in Management — Pursuant to Regulation 30 read with Clause 7 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015, this is to inform you that the Board of Directors, based on the recommendation of the Nomination and Remuneration Committee, have approved the following: Appointment of Mr. Abhishek Sinha as the Chief Sales Transformation Officer of the Company with effect from 15th December, 202",
+    "doc_id": "106468647",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Action(s) taken or orders passed — Pursuant to Regulation 30 read with Clause 20 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015, this is to inform you that the Company has received an Order from the Office of the Deputy Commissioner of State Tax, Mumbai Audit Zone III 504, Mazgaon, Mumbai.",
+    "doc_id": "106472375",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) taken or orders passed — Pursuant to Regulation 30 read with Clause 20 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015, this is to inform you that the Company has received an Order from the Office of the Deputy Commissioner of Commercial Taxes, Large Taxpayers Unit-1, Bengaluru",
+    "doc_id": "106482314",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) taken or orders passed — Pursuant to Regulation 30 read with Clause 20 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015, this is to inform you that the Company has received an Order from the Office of the Superintendent, Range-1, Mundra Division, CGST Kutch Gandhidham.",
+    "doc_id": "106483987",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) taken or orders passed — Pursuant to Regulation 30 read with Clause 20 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015, this is to inform you that the Company has received an Order from the Office of the Assistant Commissioner, Ward 205, Zone 11, Delhi.",
+    "doc_id": "106484342",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) taken or orders passed — Pursuant to Regulation 30 read with Clause 20 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015, this is to inform you that the Company has received an Order from the Office of the Assistant Commissioner GST & Central Excise, Bhubaneshwar-II division, Bhubaneshwar.",
+    "doc_id": "106484552",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) taken or orders passed — Pursuant to Regulation 30 read with Clause 20 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015, this is to inform you that the Company has received an Order from the Office of the Assistant Commissioner GST & Central Excise, Bhubaneshwar-II division, Bhubaneshwar.",
+    "doc_id": "106484556",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Action(s) taken or orders passed — Pursuant to Regulation 30 read with Clause 20 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015, this is to inform you that the Company has received an Order from the Office of the Principal Commissioner of CGST & Central Excise, Chennai North Commissionerate.",
+    "doc_id": "106485398",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Change in Management — Pursuant to Regulation 30 read with Clause 7 of Para A of Part A of Schedule III of the SEBI ListingRegulations, 2015, this is to inform you that Mr. Annu Gupta, Chief Business Officer - InternationalBusiness, has submitted his resignation to pursue an opportunity outside Britannia.",
+    "doc_id": "106514094",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Resignation — Pursuant to Regulation 30 read with Clause 7C of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015, this is to inform you that Mr. T. V. Thulsidass (ICSI Membership No.: A20927), Company Secretary & Compliance Officer and Key Managerial Personnel of the Company has resigned from the Company due to personal reasons.",
+    "doc_id": "106522519",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Britannia Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528723",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Britannia s Consolidated Sales for the quarter grew 9% while Net profit grew 17% \".",
+    "doc_id": "106528780",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Change in Management — Pursuant to Regulation 30 read with Clause 7 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015, this is to inform you that based on the recommendation of the Nomination and Remuneration Committee, the Board of Directors of the Company at their Meeting held today i.e., 10th February, 2026, have inter-alia, approved the following:Appointment of Mr. Puneet Das as the Chief Mar",
+    "doc_id": "106528882",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Appointment — Appointment of Ms. Sona Rajora as Company Secretary & Compliance Officer of the company w.e.f. February 11, 2026.",
+    "doc_id": "106528960",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Action(s) taken or orders passed — Pursuant to Regulation 30 read with Clause 20 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015, this is to inform you that the Company has received an Order from the Office of the Commissioner of CGST & Central Excise, Thane, 3rd & 5th Floor, Accel House, Road No. 22, Wagle Industrial Estate, Thane 400604.",
+    "doc_id": "106548766",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — With reference to the subject cited above and our letter dated 5th March, 2026, this is to inform you that the one-to-one meet (virtual) with an Institutional Investor scheduled to be held on Friday, 13th March, 2026 at 11:00 A.M. (IST), has been cancelled due to unavoidable circumstances.",
+    "doc_id": "106555939",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification.",
+    "doc_id": "106556733",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-15",
+    "title": "General Updates — Pursuant to Regulation 30 read with Clause 7 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015 and our letter dated 12th February, 2026, this is to inform you that the Members of the Company have approved, by way of Postal Ballot (conducted through remote E-voting process), the Ordinary Resolution as set out in the Notice of Postal Ballot dated 10th February, 2026, for appo",
+    "doc_id": "106557852",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Change in Management — Pursuant to Regulation 30 read with Clause 7 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015, this is to inform you that Mr. Abhishek Sinha, Chief Sales Transformation Officer, has submitted his resignation to pursue an opportunity outside Britannia.",
+    "doc_id": "106571051",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on 31st March, 2026.",
+    "doc_id": "106576335",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Change in Management — Change in Senior Management Personnel of the Company.",
+    "doc_id": "106592517",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106598651",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Britannia Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106613580",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Press Release — a press release dated May 07, 2026, titled \"Britannia's Consolidated Sales for the quarter grew 7% while Net profit grew 22%\".",
+    "doc_id": "106613601",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — 'Approval of the convening of 107th AGM of the Company on Friday, 7th August, 2026 through Video Conferencing/ Other Audio Visual Means'.",
+    "doc_id": "106613628",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — ' the approval of the Board for the Closure of Register of Members of the Company from Saturday, 1 August 2026 to Friday, 7 August 2026 (Both Days Inclusive) for the purpose of Annual General Meeting of the Company'.",
+    "doc_id": "106613636",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Change in Management — Pursuant to Regulation 30 read with Clause 7 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015, this is to inform you that based on the recommendation of the Nomination and Remuneration Committee, the Board of Directors of the Company at their Meeting held today i.e., 7th May, 2026, have inter-alia, approved the Elevation of Mr. Rahul Mahajan from National Sales Head - Gene",
+    "doc_id": "106613655",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Change in Management — Pursuant to Regulation 30 read with Clause 7 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015, this is to inform you that Mr. Manjunath Desai, Vice President - Consumer Insight, Media and Competitive Intelligence, has submitted his resignation to pursue an external opportunity.",
+    "doc_id": "106660916",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106660921",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Change in Management — Pursuant to Regulation 30 read with Clause 7 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015, this is to inform you that based on the recommendation of the Nomination and Remuneration Committee, the Board of Directors of the Company vide their Circular Resolution passed on Tuesday, 30th June, 2026 at 10:09 P.M. IST, have approved the Elevation of Mr. Shailesh Kumar from G",
+    "doc_id": "106682508",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — 'Annual Report for FY 2025-26 and Notice of the 107th AGM'.",
+    "doc_id": "106700938",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Communication to the Shareholders describing the brief provisions of the Income Tax Act, 2025 and the documents required for Deduction of Tax at Source (TDS) on Final Dividend for the financial year ended 31 March 2026.",
+    "doc_id": "106700956",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Pursuant to Regulation 30 read with Clause 7 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015 and our letter dated 31st March, 2026, this is to inform you that the Members of the Company have approved the Ordinary Resolution as set out in the Notice of Postal Ballot dated 30th June, 2026, for the re-appointment of Mr. N. Venkataraman (DIN: 05220857) as the Whole-Time Direc",
+    "doc_id": "106720286",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-02",
+    "title": "Change in Management — Pursuant to Regulation 30 read with Clause 7 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015, this is to inform you that based on the recommendation of the Nomination and Remuneration Committee, the Board of Directors of the Company vide their Circular Resolution passed today i.e., 2nd August, 2026 at 5:55 P.M. IST, have approved the appointment of Mr. Siddharth Parakh as",
+    "doc_id": "106721284",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Britannia Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106729475",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Britannia s Consolidated Sales for the quarter grew 9.5%, while Net profit grew 14.1%\".",
+    "doc_id": "106729551",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106729701",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Change in Management — Pursuant to Regulation 30 read with Clause 7 of Para A of Part A of Schedule III of the SEBI ListingRegulations, 2015, this is to inform you that based on the recommendation of the Nomination andRemuneration Committee, the Board of Directors of the Company at their Meeting held todayi.e., 6th August, 2026, have inter-alia, approved the following:1. Elevation of Mr. Piyush Bhandari from General Man",
+    "doc_id": "106729783",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — Pursuant to Regulation 30 read with Clause 3 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015, this is to inform you that Crisil ESG Ratings & Analytics Limited, a SEBI Registered Category - I ESG Rating Provider, has independently assigned Crisil ESG Rating of 66 under the category Strong and Crisil Core ESG Rating of 64 to the Company vide its Report dated 26th August, 2",
+    "doc_id": "106759646",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Change in Management — Pursuant to Regulation 30 read with Clause 7 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015, this is to inform you that Mr. Susheel Navanale, Chief Information Officer of the Company will retire from the services of the Company with effect from close of business hours on 30th September, 2026. In this regard, the Board of Directors, based on the recommendation of the Nomi",
+    "doc_id": "106763362",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — Update on Analyst/Institutional Investor Meet (Group Meet) scheduled to be held on Thursday,17th September, 2026.",
+    "doc_id": "106782372",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — Pursuant to Regulation 30 read with Clause 3 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015, this is to inform you that Niche Ninety Nine Capability and Certifications (OPC) Private Limited (Niche99 ESG Ratings), a SEBI Registered Category - II ESG Rating Provider, has independently assigned an ESG Rating of 69.03 to the Company under the category - Leader, on the basis ",
+    "doc_id": "106784814",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 29, 2026.",
+    "doc_id": "106800859",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106800887",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "General Updates — Disclosure of Environmental, Social and Governance ( ESG ) Rating under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations, 2015 )",
+    "doc_id": "106811454",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — Disclosure of Environmental, Social and Governance (ESG) Rating under Regulation 30 of theSecurities and Exchange Board of India (Listing Obligations and Disclosure Requirements)Regulations, 2015.",
+    "doc_id": "106820134",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — This is to inform you that the Company has received an intimation from KFin Technologies Limited, the RTA of the Company on 3 November 2026, regarding the shifting of its Corporate Office to a new address with effect from 1 December 2026",
+    "doc_id": "106844550",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — The Board of Directors of the Company at their Meeting held today i.e., 5 November 2026, have inter-alia, considered and approved the Unaudited Consolidated and Standalone Financial Results of the Company for the quarter and half year ended 30 September 2026 and authorised Mr. Nusli N. Wadia, Chairman of the Company, to sign the Results to be submitted to the Stock Exchanges.",
+    "doc_id": "106848255",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Britannia s Consolidated Sales for the quarter grew 16.6% while Net profit grew 10.8%\".",
+    "doc_id": "106848437",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Pursuant to Regulation 30 read with Clause 7 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015 and our letters dated 6 August 2026 and 6 October 2026, this is to inform you that the Members of the Company have approved the Special Resolution as set out in the Notice of Postal Ballot dated 6 August 2026, for the appointment of Mr. Sonny Iqbal (DIN: 02962053) as a Non-Executi",
+    "doc_id": "106851816",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Change in Management — Pursuant to Regulation 30 read with Clause 7 of Para A of Part A of Schedule III of the SEBI ListingRegulations, 2015, this is to inform you that Mr. Rahul Mahajan, Vice President - Sales, has decided to pursue an opportunity outside Britannia and has resigned from the services of the Company.",
+    "doc_id": "106865312",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106866545",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Change in Management — Pursuant to Regulation 30 read with Clause 7 of Para A of Part A of Schedule III of the SEBI ListingRegulations, 2015, this is to inform you that Mr. Puneet Das, Chief Marketing Officer, has decided to pursue an opportunity outside Britannia and has resigned from the services of the Company.",
+    "doc_id": "106872624",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106873350",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — Disclosure of Environmental, Social and Governance (ESG) Rating under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106878129",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Acquisition — Pursuant to Regulation 30 read with Clause 1 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015, this is to inform you that Britannia Industries Limited, as a part of its Treasury investment operations, has today i.e., 8 December 2026, at 5:58 P.M. IST, received an allotment of 20,000 Cumulative Non-Convertible Redeemable Preference Shares of face value of Rs. 1,00,000/- eac",
+    "doc_id": "106881873",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Britannia sells packaged bakery and dairy foods, mainly in India; biscuits are about 78%-80% of sales, by management's statement on the Q2 FY27 call. The rest is bakery adjacencies (cake, rusk, wafers, croissant), dairy (cheese through the Bel joint venture, ghee, milk drinks) and an international business centred on the Middle East, Africa and North America. General trade is by far the largest channel, e-commerce is about 7% of the business, and upwards of 60% of the biscuit portfolio sells at the ₹5 and ₹10 price points. Sales for the four quarters to September 2026 were ₹20,287 crore.",
+  "new": [
+   {
+    "name": "E-commerce and quick commerce channel",
+    "kind": "customer_class",
+    "what": "Online selling, of which quick commerce is now 80%-85%, has gone from 4% of domestic sales in FY25 to 6% in FY26 and about 7% in Q2 FY27. The company treats it as a separate business unit and plans products designed for the channel. It matters because almost no ₹5/₹10 packs sell there, so the mix tilts to premium and impulse products such as croissant, cake, rusk, Little Hearts and Jim Jam.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Share was 4% of domestic sales in FY 2024-25; it has been called out as a strategic priority since the Q3 FY26 call (February 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 7,
+     "growth_pct": 50,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"I think this certainly will move very quickly maybe to the early teens or twins, right, is how we see this going forward in FY '27.\" (Q3 FY26 call); on the Q2 FY27 call management said the 7% share 'will go up even more' in the season.",
+     "market": "Category penetration on quick commerce described as only about 20% of shoppers (Q3 FY26 call)."
+    },
+    "numbers_note": "No rupee revenue is disclosed. The 6% share was stated against domestic sales; the latest ~7% is stated loosely as 'of our overall size'. Growth of 'upwards of 50%' was stated for Q4 FY26 (May 2026 call); later calls say only 'very strong double-digit'.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Share has risen from 4% (FY25) to 6% (FY26) to about 7% (Q2 FY27), with growth last quantified at upwards of 50% against company growth of 13% in H1 FY27. Management spoke of the share moving to the early teens.",
+    "earnings_effect": "Management said e-commerce profitability is more or less the same as general trade across the portfolio. It sees the channel as a way to premiumise and plans digital-first launches it expects to be margin accretive. It is also investing ahead in people and capability.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So e-com today is trending at 7%, and obviously, while we exit the year, we are also entering the big season."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, in the domestic business, the salience of e-commerce has moved to 6% of overall sales in 25-26 from 4% of overall sales in 24-25."
+     },
+     {
+      "doc": "T2",
+      "quote": "So like I said, Q-com is now literally 80% to 85% of overall e-commerce."
+     }
+    ],
+    "watch": "Part of the growth is consumers switching channel rather than buying more, and the early-teens share spoken of in February 2026 for FY27 compares with about 7% reached by September 2026."
+   },
+   {
+    "name": "Croissant",
+    "kind": "product",
+    "what": "A packaged croissant range (Treat Triple Choco, Dubai Kunafa and other variants) that management calls a big success story among its newer bakery formats. It sells strongly on quick commerce as an impulse product. With cake, it was the star performer in the adjacent bakery business, which grew more than 20% in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Start date not stated; already described as growing in high double digits in November 2025, with new variants launched in FY26 and Q1 FY27.",
+    "numbers": {
+     "revenue_cr": 200,
+     "revenue_period": "annual run-rate as indicated on the Q1 FY27 call (August 2026)",
+     "share_of_sales_pct": 1,
+     "growth_pct": 30,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹200 crore is not a reported figure: management told an analyst to 'double' his ₹100 crore annual run-rate number. The 1% share is that run-rate against ₹20,287 crore of trailing sales.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "A run-rate of about ₹200 crore is roughly 1% of ₹20,287 crore trailing sales. Compounding at the stated 30% plus for three years gives roughly ₹440 crore, which stays around or under 2% of a company itself growing at double digits.",
+    "earnings_effect": "Management said the croissant margin is equal to or slightly above the company margin.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So Abneesh I think if you're quoting a number of INR 100 crores ARR, I think you should just double it and it's growing at 30% plus."
+     },
+     {
+      "doc": "T2",
+      "quote": "And the overall margin that we are making in Croissant is kind of equal or slightly accretive to the company margin."
+     },
+     {
+      "doc": "T1",
+      "quote": "Croissant, I think we also shared in the last call, has really been a big success story, and we see a lot of opportunity in those kind of formats going ahead."
+     }
+    ],
+    "watch": "It is small against a ₹20,000 crore company, the run-rate is an informal indication, and an analyst named a competing brand (Bauli) as also doing well."
+   },
+   {
+    "name": "50-50 Cheeze Dipped and Caramel Dipped sandwich crackers",
+    "kind": "product",
+    "what": "A cheese or caramel layer between two crackers, launched under the 50-50 brand around December 2025 to January 2026 in answer to a competitor, Malkist, which created the segment. It was advertised heavily, including during the Indian Premier League. Management says it became the second-largest player in sandwich crackers within three months.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched towards December 2025 or January 2026; national roll-out was under way in February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No sales, share or growth figure is given for the product.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or market size. Management itself describes sandwich crackers as a small segment of the wider cracker category, which suggests a small contribution.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "has already become the second biggest player in the sandwich cracker segment in 3 months of its launch and continues to grow month-on-month."
+     },
+     {
+      "doc": "T1",
+      "quote": "We responded with our product called Cheeze Dipped, which was launched earlier this year, or maybe towards December or January, and Cheeze Dipped has also done well."
+     },
+     {
+      "doc": "T1",
+      "quote": "we are competing with Malkist in this segment, and this is a small segment of the larger ecosystem of crackers."
+     }
+    ],
+    "watch": "Competition is fierce; management says Malkist has changed strategy and raised its investment, and no figures show the product's size."
+   },
+   {
+    "name": "Health, wellness and protein 'future platform'",
+    "kind": "business_line",
+    "what": "Management has named a platform of health-based and protein-based products as a strategic pillar, intended to take Britannia beyond its current bakery range. Products are in development and no launch date has been given, for competitive reasons. The existing NutriChoice range, including no-added-sugar and Zero variants, is the base; the earlier management had spoken of ready-to-drink protein drinks.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "First set out on the Q3 FY26 call in February 2026 as a 'future platform'; ready-to-drink protein drinks were mentioned in November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue, investment or target is stated. NutriChoice Zero is said only to be growing in 'very strong double digits'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Nothing has been launched under the platform and the documents give no revenue, capacity, investment or target to size it by.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Kunal, yes, as you would see in the strategic pillars that we shared earlier this year, one is the future platform, and the future platform includes the health-based products and protein-based products, and you will see them in due course of time."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are obviously in the process of developing that."
+     },
+     {
+      "doc": "T5",
+      "quote": "We definitely want to do protein drinks in ready to drink format."
+     }
+    ],
+    "watch": "After three quarters of statements there is still no product, date or number, so this remains intent plus internal development."
+   },
+   {
+    "name": "Sattvam Ghee and non-cheese dairy",
+    "kind": "product",
+    "what": "A cow ghee brand launched about a year before August 2026 and relaunched in early 2026. Management credits it, with Winkin' Cow milk drinks, for driving double-digit growth in dairy. A strategy to extend non-cheese dairy into other value-added products is being worked out but nothing further has been launched.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched 'about last year' as stated in August 2026; relaunch mentioned in February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figure is given for ghee or for dairy as a whole; dairy is said only to be growing in double digits.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no revenue for ghee or dairy. All non-biscuit businesses together are only about 20%-22% of sales, so ghee alone is a small part.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We've launched the Rusk on the side, which is Butter Toastea and then Sattvam Ghee, which we launched about last year and also our slice business from the Bel JV Laughing Cow."
+     },
+     {
+      "doc": "T3",
+      "quote": "Dairy business, also double-digit growth and fueled by Ghee, which has done excellently for us in the last 1 year."
+     },
+     {
+      "doc": "T1",
+      "quote": "If you take a look at our dairy business also, Sattvam Ghee is trending very well, and also our milk drink did well."
+     }
+    ],
+    "watch": "Milk prices were up 16% on the year in Q2 FY27 and had not eased, and the earlier management said dairy was performing below expectations."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Broad input-cost inflation: in Q2 FY27 palm oil was up 17%, milk 16%, laminate 18% and industrial fuel 45% on the year. The 3.5% price increase taken covered only part of it, and operating profit grew 8.5% against sales growth of 16.6%.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Yes, it is a scenario where you are seeing a high level of inflation, and inflation is there to stay."
+   },
+   {
+    "condition": "Price increases, largely by cutting grammage in ₹5 and ₹10 packs, which take 1.5 to 2 months to reach the market. 3.5% came through in Q2 FY27 and more is in the works.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "There is more price increase in activation which is in the works, and it will take the course of time that it takes to hit the market."
+   },
+   {
+    "condition": "Strong consumption in general trade, especially semi-urban and rural. General trade growth in Q2 FY27 was 2.6 times the FY26 rate, helped also by the end, in May-June 2026, of competitors' ₹4.5/₹9 pricing after the GST change.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Our observation also is that GT, and especially semi-urban GT and rural GT, has shown strong consumption, and we see that happening."
+   },
+   {
+    "condition": "GST rate cut on most of the portfolio from 22 September 2025, passed on mainly as extra grammage at ₹5/₹10. Management expects a gradual benefit and better compliance by small local makers; the transition disrupted wholesale and rural trade until mid-2026.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "See, in the medium to longer term, the GST rate cut is obviously going to benefit the industry, and Britannia being a leader is also going to benefit that maybe even more."
+   },
+   {
+    "condition": "West Asia conflict: it hit international sales and profit in Q4 FY26 and Q1 FY27. International growth recovered in Q2 FY27 but freight and operating costs in the Middle East remain high.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Although the cost of operations across Middle East still remains high, largely driven by costs and freight, where you are having to pay a large premium for transporting goods from the region and even across the region."
+   }
+  ],
+  "summary": "Little at Britannia is new in the sense of a business it was not in; biscuits are still 78%-80% of sales. The one new thing of real size is the e-commerce and quick-commerce channel, which has gone from 4% of domestic sales in FY25 to about 7% in Q2 FY27 and could plausibly reach the low teens as a share of sales, with a richer mix and profitability management calls similar to general trade. The new products are small against ₹20,287 crore of sales: croissant runs at roughly ₹200 crore a year (about 1%), growing over 30% at company-level or slightly better margins, and Cheeze Dipped crackers and Sattvam Ghee have no disclosed figures. The health and protein platform and any acquisition remain intentions, with nothing launched or bought. The bigger change in the past year is in conditions, not products: general trade demand recovered after the GST transition and the end of competitors' ₹4.5/₹9 pricing, lifting Q2 FY27 sales 16.6% on 13% volume growth. Earnings have not kept pace, with operating profit up only 8.5% in that quarter because input costs rose faster than prices. Still unproven are whether further price increases close that gap, what the future platforms will be, and how a new entrant in biscuits (Reliance, starting in Tamil Nadu, Britannia's largest state) affects it.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,1145 @@
+{
+ "symbol": "SUNPHARMA",
+ "stamp": "8aed11d3f7d6e9d035e7d0b4d7edcafc",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:23:16",
+ "usage": {
+  "input": 181924,
+  "output": 18500,
+  "seconds": 163
+ },
+ "cost_usd": 2.195392,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 61632.0,
+   "sales_prev_ttm_cr": 54963.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 16199.0,
+   "sales_growth_latest_quarter": 0.11887000966984385,
+   "opm_pct": 29.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 11
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106845480",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106728916",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106648041",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106610463",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106520358",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-26",
+    "title": "Investor presentation",
+    "doc_id": "106872055",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-22",
+    "title": "Investor presentation",
+    "doc_id": "106788249",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Philogen provides update on Fibromun clinical study developments\".",
+    "doc_id": "106438577",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release",
+    "doc_id": "106439423",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Press Release — a press release dated November 17, 2025, titled \"AstraZeneca Pharma India Limited and Sun Pharma partner to help patients living with Hyperkalaemia in India\".",
+    "doc_id": "106447553",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "Scheme of Arrangement — Effective date of Composite Scheme of Arrangement",
+    "doc_id": "106452530",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Press Release — a press release dated November 26, 2025",
+    "doc_id": "106454565",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Press Release — a press release dated December 01, 2025, titled \"Sun Pharma introduces its global innovative drug, Ilumya® inIndia for treatment of moderate-to-severe Plaque Psoriasis\".",
+    "doc_id": "106457807",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Capacity addition — Approval of proposal for Greenfield Project",
+    "doc_id": "106459576",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 US FDA determines Baska facility inspection classification as OAI",
+    "doc_id": "106470963",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Press Release — a press release dated January 15, 2026",
+    "doc_id": "106498537",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "News Verification — The Exchange has sought clarification from Sun Pharmaceutical Industries Limited with respect to recent news item captioned Sun Pharma Eyes Stronger US Presence With USD 10 Billion Organon Acquisition. The response from the Company is awaited.",
+    "doc_id": "106500498",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "News Verification — The Exchange has sought clarification from Sun Pharmaceutical Industries Limited with respect to recent news item captioned Sun Pharma Eyes Stronger US Presence With USD 10 Billion Organon Acquisition. The response from the Company is attached.",
+    "doc_id": "106501962",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a press release dated January 23, 2026, titled Sun Pharma receives DCGI approval to manufacture and market generic semaglutide injection in India for chronic weight management, .",
+    "doc_id": "106505638",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — Sun Pharmaceutical Industries Limited has submitted to the Exchange the Unaudited Financial Results for the quarter and nine months ended 31 December 2025.",
+    "doc_id": "106514439",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106514680",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — 'Sustainability Report for the financial year 2024-25'.",
+    "doc_id": "106516492",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Press Release — a press release dated March 16, 2026, titled \"Sun Pharma Announces US FDA Acceptance of Supplemental Biologics License (sBLA) Application for ILUMYA® (tildrakizumab-asmn) for the Treatment of Adults with Active Psoriatic Arthritis\".",
+    "doc_id": "106558277",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Updates — 'Shareholder Satisfaction Survey on RTA Services'.",
+    "doc_id": "106558986",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Press Release — a press release dated March 21, 2026, titled \"Sun Pharma launches its semaglutide injection under the brand names, Noveltreat and Sematrinity in India\".",
+    "doc_id": "106562990",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Press Release — a press release dated March 27, 2026, titled \"Sun Pharma Highlights Advances in Alopecia Areata, Psoriasis, and Acne Research at 2026 AAD Annual Meeting\".",
+    "doc_id": "106572492",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "General Updates — Updates on Fibromun and Nidlegy",
+    "doc_id": "106572676",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "Appointment — Appointment of Independent Director",
+    "doc_id": "106579636",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "News Verification — The Exchange has sought clarification from Sun Pharmaceutical Industries Limited with respect to recent news item captioned Sun Pharma slips nearly 4% after $12 billion Organon deal enters final stage. The response from the Company is awaited.",
+    "doc_id": "106586090",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "News Verification — The Exchange has sought clarification from Sun Pharmaceutical Industries Limited with respect to recent news item captioned Sun Pharma slips nearly 4% after $12 billion Organon deal enters final stage. The response from the Company is attached.",
+    "doc_id": "106586607",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Updates — Completion and Results of Postal Ballot dated 17 March 2026",
+    "doc_id": "106593159",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "General Updates — Incorporation of a Subsidiary Company",
+    "doc_id": "106599325",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "General Updates — Definitive Agreement to Acquire Organon",
+    "doc_id": "106600644",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Press Release — a press release dated April 27, 2026, titled \"Investor call to discuss the acquisition of Organon & Co.\".",
+    "doc_id": "106600645",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — Completion and Result of Postal Ballot dated 07 April 2026",
+    "doc_id": "106615264",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106618856",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — Receipt of requests for reclassification of shareholder category",
+    "doc_id": "106622135",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Sun Pharmaceutical Industries Limited has submitted to the Exchange, the Audited Financial Results for the quarter and year ended 31 March 2026.",
+    "doc_id": "106635883",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Financial Results and Recommendation of Dividend for FY 2025-26",
+    "doc_id": "106635921",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Additional Outcome of the Board Meeting",
+    "doc_id": "106636650",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"At the ASCO® 2026 Annual Meeting, Sun Pharma to Present Pivotal Long-Term Follow-up Data on UNLOXCYT (cosibelimab-ipdl)\".",
+    "doc_id": "106641839",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — Filing of Application for reclassification with stock exchanges",
+    "doc_id": "106642335",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — Intimation of 34th Annual General Meeting and Record Date for Final Dividend and connected matters",
+    "doc_id": "106660935",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-14",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (LODR) Regulations 2015",
+    "doc_id": "106662897",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "General Updates — Acquisition of Innovcare Lifesciences Private Limited",
+    "doc_id": "106668860",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Press Release — a press release dated July 15, 2026, titled \"Sun Pharma receives approval to manufacture and market generic semaglutide in South Africa\".",
+    "doc_id": "106697990",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"Sun Pharma Notes Organon Shareholder Approval for Proposed Acquisition\".",
+    "doc_id": "106709050",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — Update on Nidlegy",
+    "doc_id": "106711902",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Sun Pharma receives approval to manufacture and market semaglutide in Brazil\".",
+    "doc_id": "106716263",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Unaudited Standalone and Consolidated Financial Results for Q1 of FY 2026-27",
+    "doc_id": "106719005",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Conclusion of the Board Meeting held today, i.e., 31 July 2026",
+    "doc_id": "106719709",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Voting Results and Scrutinizer Report of 34th AGM held on 31 July 2026",
+    "doc_id": "106720241",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — Receipt of No-objection letters from the Stock Exchanges for Reclassification of Promoter Group",
+    "doc_id": "106729822",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — Update on Lipitor Antitrust Litigation",
+    "doc_id": "106746373",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Press Release — a press release dated September 01, 2026, titled \"Sun Pharma Participates in White House Signing Ceremony Highlighting U.S. Medicines Pricing and Access Commitments\".",
+    "doc_id": "106763472",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — Incorporation of a Subsidiary Company",
+    "doc_id": "106776359",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI LODR",
+    "doc_id": "106779324",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "General Updates — Receipt of approval of the shareholders for reclassification of shareholder category",
+    "doc_id": "106796186",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Press Release — a press release for Lerodalcibep licensing agreement.",
+    "doc_id": "106796336",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Updates — 'Completion and Result of Postal Ballot dated 25 August 2026'.",
+    "doc_id": "106798950",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Updates — 'ESG Overview for FY 2025-26'.",
+    "doc_id": "106801062",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Press Release — a press release dated October 01, 2026, titled \"New LEQSELVI® (deuruxolitinib) Two-YearData in Severe Alopecia Areata Showed Sustained Efficacy and Safety at EADV Congress 2026\".",
+    "doc_id": "106805144",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Press Release — Sun Pharma Establishes Endowed Professorship at Mount Sinai to Advance Dermatologic Care",
+    "doc_id": "106808727",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held on 12 October 2026",
+    "doc_id": "106815003",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Resignation — Resignation of Director of the Company",
+    "doc_id": "106815017",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106815039",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-10-20",
+    "title": "Press Release — a press release dated October 20, 2026.",
+    "doc_id": "106822793",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Press Release — a press release dated October 23, 2026.",
+    "doc_id": "106826784",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"ILUMYA® (tildrakizumab-asmn) approved in the U.S. for the Treatment of Adults with Active Psoriatic Arthritis\".",
+    "doc_id": "106835654",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Unaudited Financial Results for the quarter and half year ended 30 September 2026",
+    "doc_id": "106836275",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Appointment of Statutory Auditors Pursuant to Mandatory Auditor Rotation",
+    "doc_id": "106836401",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "General Updates — Completion and Results of Postal Ballot dated 01 October 2026",
+    "doc_id": "106838574",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "News Verification — The Exchange has sought clarification from Sun Pharmaceutical Industries Limited with respect to recent news item captioned India orders Sun Pharma to halt eye-care drug production at plant after quality lapses. The response from the Company is awaited.",
+    "doc_id": "106839459",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Rumour Verification - Regulation 30(11) — Clarification regarding news report relating to the Company s Assam facility",
+    "doc_id": "106840669",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "News Verification — The Exchange has sought clarification from Sun Pharmaceutical Industries Limited with respect to recent news item captioned India orders Sun Pharma to halt eye-care drug production at plant after quality lapses. The response from the Company is attached.",
+    "doc_id": "106843482",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Change in Management — Resignation of Senior Management Personnel",
+    "doc_id": "106875511",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106875535",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — Completion of Acquisition of Organon & Co.",
+    "doc_id": "106885243",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — Update about Subsidiary Company",
+    "doc_id": "106885324",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sun Pharma is India's largest drug company and sells branded generics, generics, patented 'Innovative Medicines' (dermatology, ophthalmology, onco-dermatology) and APIs in over 100 countries. FY26 sales were Rs 582 billion (about ₹58,220 crore): India formulations 33%, US formulations 29%, Emerging Markets 19%, Rest of World 15%, API and others 4%. Innovative Medicines were 22% of FY26 sales (US$1,420 million) and 21.1% of Q2 FY27 sales. On 11 December 2026 it completed the acquisition of Organon & Co., which management said roughly doubles revenue and adds women's health, established brands, biosimilars and a China business.",
+  "new": [
+   {
+    "name": "Acquisition of Organon & Co.",
+    "kind": "acquisition",
+    "what": "Sun signed a definitive agreement in April 2026 to buy US-listed Organon for US$14 per share in cash and filed completion on 11 December 2026. Organon brings women's health (contraception, fertility), over 50 established brands, six biosimilars and a commercial presence in 140 countries. Management said the combined company has revenue of US$12.4 billion against Sun's US$6.2 billion, so the deal roughly doubles the company. Sun moves from net cash to net debt to pay for it.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Definitive agreement 27 April 2026; completion filed 11 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Cost synergies of about US$350 million over two to four years; management said the deal will be EPS accretive from the beginning; combined mix stated as 51% established brands and branded generics, 27% innovative medicines, 15% generics, 6% biosimilars.",
+     "market": "Women's health global market stated as US$35 billion with a CAGR of 6% to 10%."
+    },
+    "numbers_note": "Enterprise value US$11.75 billion is about ₹1,08,887 crore at INR/USD 92.67, the spot rate used in the November 2026 presentation (P1). Organon's own revenue is not stated directly; it is implied at about US$6.2 billion (combined US$12.4 billion less Sun's US$6.2 billion). All figures are from the April 2026 pro-forma call; post-closing financials are not in the documents.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management put combined revenue at US$12.4 billion against Sun's own US$6.2 billion, so Organon is about half of the enlarged company's sales from the first full year. Organon itself was said to be growing only 1% to 2%.",
+    "earnings_effect": "Management said Organon has had a stable EBITDA margin of about 30% and about US$1 billion of free cash flow before financing, and that the deal is EPS accretive from the start. Against that, Sun goes to net debt of about 2.3 times EBITDA, with borrowing cost expected to be in line with Organon's weighted average (about 5.5% on net debt as stated in April). Acquisition costs are being booked as exceptional items and are back-ended to closing; amortisation and goodwill were not disclosed.",
+    "evidence": [
+     {
+      "doc": "F071",
+      "quote": "announcing the completion of the acquisition of Organon"
+     },
+     {
+      "doc": "T4",
+      "quote": "I think the combined company's revenues will be $12.4 billion."
+     },
+     {
+      "doc": "T4",
+      "quote": "value of $3.99 billion and an enterprise value of $11.75 billion."
+     }
+    ],
+    "watch": "Organon has almost no growth, the deal loads a previously net-cash company with large debt, and the revenue turnaround, synergies and integration are all still unproven."
+   },
+   {
+    "name": "Biosimilars platform (via Organon)",
+    "kind": "business_line",
+    "what": "Organon brings six biosimilars, including Renflexis (infliximab) and Hadlima (adalimumab), in a segment Sun was not in apart from a few products in India. Management plans to in-license more biosimilars ahead of patent expiries and sell them through the combined front end.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Comes with the Organon acquisition completed 11 December 2026",
+    "numbers": {
+     "revenue_cr": 6487,
+     "revenue_period": "Organon biosimilars, latest annual figure cited on the April 2026 call ('close to $700 million')",
+     "share_of_sales_pct": 6,
+     "growth_pct": 13,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "More than US$320 billion of patented drugs losing exclusivity by 2035, which management translated into a potential US$70 billion biosimilar market."
+    },
+    "numbers_note": "US$700 million converted at INR/USD 92.67 (P1 spot rate). The 6% share is of the combined Sun plus Organon revenue as stated by management; 13% is the stated growth of the segment over five years.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management said biosimilars are 6% of combined revenue (close to US$700 million of US$12.4 billion) and have grown more than 13% a year, with in-licensing planned to add to it.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Now coming to biosimilar which is a new platform for us."
+     },
+     {
+      "doc": "T4",
+      "quote": "portfolio was $400 million is now grown to close to $700 million."
+     },
+     {
+      "doc": "T4",
+      "quote": "the growth areas becomes 6% of our total revenues."
+     }
+    ],
+    "watch": "Growth depends on in-licensing new biosimilars, and management itself said US reimbursement and interchangeability rules are still evolving."
+   },
+   {
+    "name": "China commercial presence (via Organon)",
+    "kind": "geography",
+    "what": "Sun had almost no presence in China and out-licensed its products there to partners. Organon has more than US$800 million of sales in China with eight large brands growing in single digits. Management wants to use it to launch Sun's innovative products directly and to source in-licensing deals.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Comes with the Organon acquisition completed 11 December 2026",
+    "numbers": {
+     "revenue_cr": 7414,
+     "revenue_period": "Organon's current China sales as cited on the April 2026 call ('more than $800 million')",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "China pharmaceutical market stated as US$150 billion, growing 5% to 7%."
+    },
+    "numbers_note": "US$800 million converted at INR/USD 92.67 (P1 spot rate); the document says 'more than', so this is a floor.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "More than US$800 million of China sales against combined revenue of US$12.4 billion is about 6.5% of the enlarged company, with single-digit growth stated for the main brands.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "know we have almost negligible presence in China, but China is a huge market."
+     },
+     {
+      "doc": "T4",
+      "quote": "Organon in China is more than $800 million"
+     },
+     {
+      "doc": "T4",
+      "quote": "portfolio in China has already undergone VBP, so that impact is already factored in."
+     }
+    ],
+    "watch": "The China business is mostly off-patent established brands under volume-based procurement, and launching Sun's own innovative products there has not started."
+   },
+   {
+    "name": "Generic semaglutide (GLP-1) in India, South Africa and Brazil",
+    "kind": "product",
+    "what": "Sun launched generic semaglutide injection in India on 21 March 2026 as Noveltreat (weight management) and Sematrinity (type 2 diabetes), with an auto-injector it says no other Indian company offers. It then won approvals in South Africa and Brazil; it launched in South Africa itself and through a partner in Brazil. The API and formulation are made in-house, and an oral version has completed its clinical study and awaits approval.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "India launch 21 March 2026; South Africa and Brazil approvals July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The company gives no revenue for semaglutide and declined to say what India volume growth would be without it.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, price or target is given. The only pointers are that Sun is number 2 among generic injectable players in India, that India formulations grew 17.3% in Q2 FY27, and that management says a new product takes 3 to 4 years to build.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "During the quarter, the company became number 2 generic semaglutide injectable player."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our partner also launched semaglutide generics in Brazil during the quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "And usually, our experience is it takes 3, 4 years for you to build any new product."
+     }
+    ],
+    "watch": "The market is crowded with generics, pricing is undisclosed, and management would not say whether current volume growth is sustainable."
+   },
+   {
+    "name": "Unloxcyt (cosibelimab) for advanced skin cancer in the US",
+    "kind": "product",
+    "what": "Unloxcyt is a PD-L1 checkpoint inhibitor for advanced cutaneous squamous cell carcinoma, obtained through the Checkpoint Therapeutics acquisition and launched in the US in January 2026. It is an infused, Medicare Part B product sold to cancer centres and health systems. In October 2026 it received a Category 2A preferred designation in the NCCN guidelines, and long-term data were presented at ESMO.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "US availability announced 15 January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No product revenue is disclosed; the company does not give product-wise guidance.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales figure or target is given. Investor relations said the new launches are still smaller than Odomzo, Cequa and Winlevi, and all Innovative Medicines together were US$356 million in Q2 FY27 (21.1% of sales).",
+    "earnings_effect": "Investment phase. Launch spending on Unloxcyt and Leqselvi was guided at around US$100 million last year, and management says it is now part of base operating cost, not a one-off.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Unloxcyt was launched earlier this year."
+     },
+     {
+      "doc": "T1",
+      "quote": "But at the same time, Kunal, they're still smaller."
+     },
+     {
+      "doc": "T5",
+      "quote": "We would mostly anticipate new patients."
+     }
+    ],
+    "watch": "Nearly a year after launch the revenue contribution is still small, and it is sold only in the US so far."
+   },
+   {
+    "name": "Leqselvi (deuruxolitinib) for severe alopecia areata in the US",
+    "kind": "product",
+    "what": "Leqselvi is an oral JAK inhibitor for severe alopecia areata that came with the Concert Pharma acquisition and was launched in the US over a year ago. Prescribers passed 1,000 in June 2026 and the product now has the majority of covered lives. Two-year data were presented in October 2026 and a Phase III trial in adolescents is running.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in the US in FY26 (described in October 2026 as over a year since launch)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No product revenue is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales figure or target is given; the only indicators are prescriber counts and access, and management said the product is still smaller than the established innovative brands.",
+    "earnings_effect": "Investment phase. The launch required added US field force, and the launch spend is described as a continuing part of base cost.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Leqselvi with prescriptions and the number of prescribers expanding each month."
+     },
+     {
+      "doc": "T2",
+      "quote": "We do already for Leqselvi now have the majority of the covered lives available to us."
+     },
+     {
+      "doc": "T3",
+      "quote": "And you should anticipate that, that just becomes part of our base spend in support of these brands"
+     }
+    ],
+    "watch": "Management will not give a timeline for meaningful revenue, patients need a metabolism test before starting, and a new competitor is expected."
+   },
+   {
+    "name": "Ilumya new indication: psoriatic arthritis (US)",
+    "kind": "product",
+    "what": "Ilumya, Sun's largest innovative product, was approved in the US on 30 October 2026 for adults with active psoriatic arthritis, with a soft launch planned for November 2026. It will be the only physician-administered IL-23 for this use, and the existing sales force will start calling on rheumatologists. The approval comes as US Ilumya growth slowed in Q2 FY27, partly from execution problems.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "US approval 30 October 2026; soft launch planned November 2026",
+    "numbers": {
+     "revenue_cr": 7377,
+     "revenue_period": "FY26, global Ilumya sales across all indications (US$796 million), before the new indication",
+     "share_of_sales_pct": null,
+     "growth_pct": 16.7,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Return Ilumya to more typical growth patterns over the next few quarters.",
+     "market": "About one-third of patients with plaque psoriasis also have psoriatic arthritis."
+    },
+    "numbers_note": "The revenue and growth figures are for the whole existing Ilumya franchise in FY26, not the new indication, which had no sales in the documents. Converted at INR/USD 92.67 (P1 spot rate).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The existing franchise was US$796 million in FY26 against company sales of about US$6.2 billion, but the company gives no figure for what the new indication adds beyond the one-third comorbidity statistic.",
+    "earnings_effect": "Launch expenses are said to be already in the budget and covered by the existing sales force, with no extra one-off cost.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This quarter, we saw a slowdown in Ilumya business in the US driven by a mix of factors."
+     },
+     {
+      "doc": "T3",
+      "quote": "Global Ilumya sales for FY '26 were US$ 796 million, having growth of 16.7% for the year."
+     },
+     {
+      "doc": "P1",
+      "quote": "Approved in the US for Psoriatic Arthritis"
+     }
+    ],
+    "watch": "US Ilumya growth has just slowed for market and execution reasons, so the new indication may only offset that weakness."
+   },
+   {
+    "name": "Lerodalcibep (Lyrokaul) PCSK9 inhibitor licence, outside US and China",
+    "kind": "partnership",
+    "what": "In September 2026 Sun licensed from LIB Therapeutics the rights to commercialise and manufacture lerodalcibep, a once-monthly cholesterol drug, everywhere except the US and China. It is approved in the EU and is in pre-launch while country-by-country pricing and reimbursement, which takes 6 to 12 months, proceeds. This takes Sun's innovative portfolio into cardiology for the first time.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Licensing agreement announced 28 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Deal terms and spending are not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, market size or deal value is given; management only named it as the next product that could alter innovative growth outside the US and China.",
+    "earnings_effect": "Launch spending is not quantified and is said to sit within existing guidance and budget; some markets will need new field capability.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Ex US, ex China, and we have approval in Europe, yes."
+     },
+     {
+      "doc": "T1",
+      "quote": "So right now, what we said, we are in a prelaunch phase"
+     }
+    ],
+    "watch": "No sales yet, reimbursement must be won country by country, and emerging-market approvals are still to be filed."
+   },
+   {
+    "name": "Greenfield sterile formulations plant in Madhya Pradesh",
+    "kind": "capacity",
+    "what": "A wholly-owned subsidiary's board approved ₹3,000 crore for a new formulations plant in Madhya Pradesh in December 2025. Management described it as a sterile-only facility to supply major global markets as volumes grow, with US generics only part of the volume.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval disclosed 2 December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3000,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the ₹3,000 crore investment is stated; no capacity, revenue or commissioning date is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F007",
+      "quote": "has approved the proposal for an investment of INR 3,000 crores for setting up a greenfield"
+     },
+     {
+      "doc": "T3",
+      "quote": "This is a sterile-only facility."
+     }
+    ],
+    "watch": "No timeline or output is disclosed, and existing sites such as Baska still carry adverse US FDA classifications that hold back US generic approvals."
+   },
+   {
+    "name": "Pipeline: Nidlegy (Europe) and GL0034 (GLP-1 agonist)",
+    "kind": "product",
+    "what": "Partner Philogen resubmitted Nidlegy to the European regulator in July 2026 for locally advanced melanoma; Sun holds commercial rights for Europe, Australia and New Zealand. Sun's own GLP-1 agonist GL0034 entered global Phase II in type 2 diabetes, with the study expected to take 12 to 18 months from January 2026. The other Philogen drug, Fibromun, missed its primary endpoints in soft tissue sarcoma and glioblastoma trials.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Nidlegy resubmitted July 2026; GL0034 Phase II initiated in the December 2025 quarter",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY27 R&D spend of 6% to 7% of sales, with spend running lower in the first half (4.8% in Q2 FY27).",
+     "market": null
+    },
+    "numbers_note": "No revenue exists for either candidate.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Neither product is approved; the Chairman said Nidlegy will not be an opportunity comparable to Unloxcyt because it is licensed only for Europe and a few other markets.",
+    "earnings_effect": "Cost only for now: R&D spend is expected to ramp up significantly in the second half of FY27 as trials start.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So what I understand is that the product is filed and we are awaiting approval."
+     },
+     {
+      "doc": "T1",
+      "quote": "launching in other markets, whereas Nidlegy, we've licensed only for Europe and a few other markets."
+     },
+     {
+      "doc": "T5",
+      "quote": "We have also initiated global Phase-II trials of GL0034 in the indication of type-2 diabetes."
+     }
+    ],
+    "watch": "Approval and trial outcomes are uncertain, as Fibromun's failed trials have already shown."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-12-11",
+    "kind": "acquisition",
+    "with": "Organon & Co.",
+    "what": "All-cash acquisition at US$14 per share, signed 27 April 2026 and completed 11 December 2026, funded by US$2 to 2.5 billion of Sun's own cash and committed bank financing.",
+    "opens": "Women's health, biosimilars, a large established-brands portfolio, China and South Korea, and a combined presence in more than 150 markets.",
+    "value_cr": 108887,
+    "doc": "F026",
+    "quote": "Organon stockholders to receive US$ 14.00 per share in cash"
+   },
+   {
+    "date": "2026-09-28",
+    "kind": "licence",
+    "with": "LIB Therapeutics",
+    "what": "Global licensing, commercialisation and manufacturing agreement for lerodalcibep (Lyrokaul), a once-monthly PCSK9 inhibitor, outside the US and China; the drug is approved in the EU.",
+    "opens": "An innovative cardiology product for Europe and emerging markets, outside Sun's dermatology, ophthalmology and onco-dermatology focus.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "strengthened our innovative medicine portfolio and expanded our presence in the rapidly growing PCSK9 market"
+   },
+   {
+    "date": "2026-06-20",
+    "kind": "acquisition",
+    "with": "Innovcare Lifesciences Private Limited",
+    "what": "Agreement to acquire 100% of a Mumbai company that markets and distributes pharmaceutical, nutraceutical and cosmeceutical products.",
+    "opens": "A small domestic bolt-on in marketing and distribution; the visible excerpt gives no value.",
+    "value_cr": null,
+    "doc": "F038",
+    "quote": "Sun Pharma has agreed to acquire 100% outstanding shares of Innovcare Lifesciences Private Limited, a"
+   },
+   {
+    "date": "2025-11-17",
+    "kind": "partnership",
+    "with": "AstraZeneca Pharma India Limited",
+    "what": "Partnership in India for patients living with hyperkalaemia.",
+    "opens": "An in-licensed patented therapy for the India business; no value stated.",
+    "value_cr": null,
+    "doc": "F003",
+    "quote": "AstraZeneca Pharma India Limited and Sun Pharma partner to"
+   },
+   {
+    "date": "2026-07-27",
+    "kind": "licence",
+    "with": "Philogen S.p.A.",
+    "what": "Existing licence partner resubmitted the Nidlegy marketing application to the European regulator; its other drug Fibromun missed primary endpoints in sarcoma and glioblastoma trials during the year.",
+    "opens": "A possible skin-cancer launch in Europe, Australia and New Zealand if approved.",
+    "value_cr": null,
+    "doc": "F041",
+    "quote": "This is to inform that our partner Philogen has provided an update on Nidlegy."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Sun signed a pricing agreement with the US government: it extends Most Favored Nation pricing to state Medicaid programmes, and in return Section 232 tariffs on its innovative products are delayed for over two years and it is exempt from two Medicare pricing models.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "state Medicaid programs. This agreement delays Section 232 tariffs on innovative products for over 2 years and"
+   },
+   {
+    "condition": "US generics sales are shrinking as generic lenalidomide revenue erodes and competition rises in certain products; US sales fell 8.2% year on year in Q2 FY27.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "business reported sales of USD455 million for the quarter, declining by 8.2%. This decline is largely due to"
+   },
+   {
+    "condition": "US FDA compliance problems at Sun's plants (Baska classified Official Action Indicated in December 2025) are holding back new US generic approvals.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F008",
+    "quote": "classification status of this facility is Official Action Indicated (OAI)."
+   },
+   {
+    "condition": "Expiry of the semaglutide patent in India opened the GLP-1 market to generics in March 2026, widening access.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "generic product for SEMA is launched, it would also improve the access and the market will expand."
+   },
+   {
+    "condition": "A large wave of biologic patent expiries to 2035 is creating a biosimilar market that Sun can now address through Organon's platform.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "more than $320 billion patented drugs are losing LOE by 2035"
+   }
+  ],
+  "summary": "The one thing that changes the size of Sun Pharma is the Organon acquisition, completed on 11 December 2026, which was earlier than the Q4 FY27 closing management indicated on the October call. Management's April figures put combined revenue at US$12.4 billion against Sun's own US$6.2 billion, so Organon is about half of the enlarged company. It brings businesses Sun did not have: biosimilars (close to US$700 million, 6% of combined sales), a China business of more than US$800 million, and women's health. Management says the deal is EPS accretive from the start and targets about US$350 million of cost synergies over two to four years, but Organon grows only 1% to 2% and Sun moves from US$3.3 billion net cash to net debt of about 2.3 times EBITDA. The organic new products are generic semaglutide, Unloxcyt, Leqselvi, the psoriatic arthritis indication for Ilumya and the lerodalcibep licence; none has a disclosed revenue figure and the company says the US launches are still small. Meanwhile US generics are shrinking, US Ilumya growth slowed in the latest quarter, and FY27 guidance stays at high single-digit growth despite 11% in the first half. Still unproven are whether Sun can revive Organon's growth, how fast the debt is repaid, and when the new innovative launches show up in the numbers.",
+  "nothing_new_because": null
+ }
+}

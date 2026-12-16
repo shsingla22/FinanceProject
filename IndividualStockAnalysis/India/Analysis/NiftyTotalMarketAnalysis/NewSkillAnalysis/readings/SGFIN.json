@@ -1,0 +1,778 @@
+{
+ "symbol": "SGFIN",
+ "stamp": "19d792ef0cd785ed09ccf7f2e8834330",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:19:25",
+ "usage": {
+  "input": 98689,
+  "output": 13855,
+  "seconds": 124
+ },
+ "cost_usd": 1.343712,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 488.0,
+   "sales_prev_ttm_cr": 239.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 161.0,
+   "sales_growth_latest_quarter": 1.1466666666666665,
+   "opm_pct": 49.0,
+   "industry": "Non Banking Financial Company (NBFC)",
+   "broad_industry": "Finance",
+   "market_value_rank": 916
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106823381",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106702426",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106597293",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106509316",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-16",
+    "title": "Investor presentation",
+    "doc_id": "106820038",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-14",
+    "title": "Investor presentation",
+    "doc_id": "106696982",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — 'issuance of commercial paper of Rs 25 crores'.",
+    "doc_id": "106442254",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Adoption of new line(s) of business — approval from Reserve Bank of India ( RBI ) to undertake factoring business",
+    "doc_id": "106470648",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Press Release — a press release dated January 01, 2026, titled \"Loan Book Disclosure\".",
+    "doc_id": "106485345",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "General Updates — Receipt of Certificate of Registration for Factoring Business",
+    "doc_id": "106490575",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — issuance of Commercial Paper of Rs 30 Crore",
+    "doc_id": "106491729",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — SG Finserve Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106506091",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Change in Management — change in Senior Management Personnel",
+    "doc_id": "106506100",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a press release dated January 23, 2026, titled \"FINANCIAL RESULTS FOR THE QUARTER AND NINE MONTHS ENDED 31ST DECEMBER 2025 \".",
+    "doc_id": "106506153",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — 'Intimation regarding receipt of RBI approval for appointment of Director'.",
+    "doc_id": "106510117",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 16, 2026.",
+    "doc_id": "106536514",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Updates — 'amendment in terms of non-convertible debentures issued by SG Finserve Limited ( Company ) bearing the ISIN: INE618R07012 pursuant to Regulation 51(2) of SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106545823",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — a press release dated April 01, 2026, titled \"Loan Book Disclosure\".",
+    "doc_id": "106577121",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Appointment — Appointment of Mr Deepak Kumar as Non- Executive Director of the company w.e.f. April 16, 2026.",
+    "doc_id": "106591381",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Press Release — a press release dated April 16, 2026, titled \"Press Release\".",
+    "doc_id": "106591394",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Outcome of Board Meeting — SG Finserve Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106598393",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Updates — 'Disclosures under Regulation 7(2)(B) Of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106604319",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "General Updates — Incorporation Of Wholly Owned Subsidiary",
+    "doc_id": "106668717",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106682030",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Press Release — a press release dated July 01, 2026, titled \"Loan Book Disclosure\".",
+    "doc_id": "106682918",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — issuance of Commercial Paper of Rs 30 Crore",
+    "doc_id": "106692249",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Outcome of Board Meeting — SG Finserve Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106696963",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Resignation — Resignation of Mr. Kush Mishra as Company Secretary & Compliance Officer of the company w.e.f. July 18, 2026.",
+    "doc_id": "106696965",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Appointment — Appointment of Mr. Ankit Sharma as Company Secretary & Compliance Officer of the company w.e.f. July 19, 2026.",
+    "doc_id": "106696966",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Press Release — a press release dated July 14, 2026, titled \"Press Release\".",
+    "doc_id": "106696987",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106697000",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Incorporation of Wholly Owned Subsidiary",
+    "doc_id": "106701215",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Press Release — a press release dated July 20, 2026, titled \"Press Release\".",
+    "doc_id": "106702923",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Press Release — a press release dated October 01, 2026, titled \"Loan Book Disclosure\".",
+    "doc_id": "106804470",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — issuance of Commercial Paper of Rs 30 Crore",
+    "doc_id": "106805304",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — SG Finserve Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106820005",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — disclosure under Reg 30 of SEBI LODR - Acquisition",
+    "doc_id": "106820019",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Change in Management — appointment of Internal Auditor",
+    "doc_id": "106820022",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Press Release — a press release dated October 16, 2026, titled \"Press Release\".",
+    "doc_id": "106820036",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — announcement under Regulation 30 of SEBI (LODR) Reg. 2015",
+    "doc_id": "106842462",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106859069",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106868280",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — the Incorporation of Wholly Owned Subsidiary \"SG ARC Limited\"",
+    "doc_id": "106875450",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "SG Finserve is a non-bank lender (NBFC) in the APL Apollo Group that lends only to businesses, mainly short-tenor supply chain finance to dealers, distributors and vendors of large 'anchor' companies. Its loan book was ₹5,694 crore at 30 September 2026 across about 800 borrowers and more than 60 anchor brands. Supply chain finance is about 70% of the book, the group's own ecosystem is now about 25%, steel and building products are about 35% and auto about 20%. It earns a yield of about 13% (interest plus fees), borrows at about 8% from 19 banks and NBFCs, and reports nil NPAs.",
+  "new": [
+   {
+    "name": "Factoring and TReDS",
+    "kind": "product",
+    "what": "The RBI granted a factoring registration in January 2026 and the company began bilateral factoring in March 2026 and TReDS (exchange-based invoice discounting) in the June quarter. It finances business-to-business receivables, including for hospitals and for industries where dealer finance does not apply. It has grown from ₹175 crore at March 2026 to about 15% of the loan book at September 2026.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "RBI approval 17 December 2025; certificate of registration 7 January 2026; first transactions March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management's estimate: receivables on the balance sheets of the top 1,000 corporates of around ₹25 lakh crore (₹25,00,000 crore)"
+    },
+    "numbers_note": "The documents give the factoring loan book, not its income: ₹175 crore at March 2026, ₹225 crore at June 2026 (about 5% of the book) and about 15% of the ₹5,694 crore book at September 2026. No factoring revenue is disclosed.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Factoring is already about 15% of the loan book, and management says its yield is at par with or slightly above channel finance, so its share of income should be close to its share of the book. Management gives no separate factoring target.",
+    "earnings_effect": "Yield is at par with dealer finance on TReDS and sometimes slightly higher on bilateral factoring. Management says adding it has neither diluted nor enhanced the overall portfolio yield.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Around 15% contribution to our book is coming from the factoring."
+     },
+     {
+      "doc": "T2",
+      "quote": "I think INR225 crores was the factoring outstanding in June. We had INR175 crores outstanding in the month of March."
+     },
+     {
+      "doc": "F004",
+      "quote": "We now wish to inform you that the RBI has, on January 07, 2026, issued the Certificate of Registration"
+     }
+    ],
+    "watch": "The book went from about 5% to about 15% of loans in one quarter, so its credit quality has not been tested, and management itself calls TReDS a very competitive market."
+   },
+   {
+    "name": "Digital merchant lending with BharatPe",
+    "kind": "customer_class",
+    "what": "In July 2026 the company launched small-ticket digital loans to merchants who use BharatPe's QR payments. BharatPe Money is the lending service provider and Succesship Technologies supplies the technology. About 10,000 loans were disbursed in the first quarter of operation, and the book was ₹121 crore at 30 September 2026. This is the company's first lending to small merchants outside a traditional anchor-dealer supply chain.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Partnership announced 20 July 2026; commercialised in the September 2026 quarter",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Digital lending should contribute around 10% of overall AUM on the journey to ₹10,000 crore in the next 2 to 3 years",
+     "market": null
+    },
+    "numbers_note": "The ₹121 crore is the loan book at 30 September 2026 as stated on the call, about 2% of the ₹5,694 crore book. No income figure is given.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management targets about 10% of AUM in 2 to 3 years, which is roughly ₹1,000 crore of a ₹10,000 crore book against ₹121 crore today. Management declined to disclose the yield, so the share of income is taken as close to the share of AUM.",
+    "earnings_effect": "Commercial terms are not disclosed. Management says gross NPAs may occur but are cushioned by better commercials and first-loss guarantees (FLDG) from the lending service provider, and no extra provision has been created for this book.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "If I were to look at our journey of INR10,000 crores in next 2 to 3 years, I think digital lending should contribute around 10% to our overall AUM."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have already disbursed around 10,000 loans using digital lending, following RBI guidelines, leveraging LSP framework."
+     },
+     {
+      "doc": "F027",
+      "quote": "Digital Lending solution enables faster, transparent and paperless merchant loans"
+     }
+    ],
+    "watch": "Small-ticket merchant lending normally produces NPAs, and the company's nil-NPA claim here rests on partner guarantees whose size the documents do not state."
+   },
+   {
+    "name": "Loan against property (secured business loans)",
+    "kind": "product",
+    "what": "The company started a loan-against-property product in Delhi NCR in the September 2026 quarter, with tickets above ₹25 lakh and a specialist team. It is aimed at businesses in its ecosystem that it cannot serve through supply chain finance but that can offer hard collateral. Four loans had been disbursed by the time of the October call.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "September 2026 quarter (Q2 FY27)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The loan book outstanding is ₹17 crore across four loans. No income figure or target is given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The book is ₹17 crore against a ₹5,694 crore loan book, about 0.3%. Management says it will not be a rapid-pace product and gives no target.",
+    "earnings_effect": "Not stated. Management says the two-to-three-year tenor adds stability to a book that otherwise turns over in under two months.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So far, we have disbursed only four loan against property products with a book outstanding of INR17 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "But LAP is not going to be a rapid-pace product."
+     }
+    ],
+    "watch": "These are longer-tenor loans without the anchor linkage that underpins the company's nil-NPA record, and the product has only four loans of history."
+   },
+   {
+    "name": "Project finance / capex funding",
+    "kind": "product",
+    "what": "The September 2026 results carry a disclosure on project finance loans. An analyst put it at 12 accounts, none yet in commercial operation, and management confirmed the loans were recently disbursed and the projects have not started. 'Capex Funding' now appears in the company's product list.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Disbursed recently, per the October 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no amount for the project finance book. The count of 12 accounts comes from an analyst's question, which management did not dispute.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No size, target or yield is given for project finance loans.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "These are loans given on the project finance side. This has been disbursed recently. The projects are yet to start. The project probably will start in 6 to 9 months."
+     }
+    ],
+    "watch": "Loans to projects that have not started operating carry a very different risk from 45-to-60-day invoice-backed loans, and the exposure is not sized."
+   },
+   {
+    "name": "Category III Alternative Investment Fund (asset management subsidiary)",
+    "kind": "business_line",
+    "what": "The company incorporated SG Alternative Investment Fund Limited in July 2026 as a wholly owned investment manager. SEBI registered its SG Finserve Multistrategy Investment Trust as a Category III AIF in November 2026. This is sooner than the October call implied, when management was still awaiting approval. It will raise outside money for an equity fund and earn management fees; a compliance head is hired but the chief investment officer and team are not.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval 23 January 2026; subsidiary incorporated 16 July 2026; SEBI registration November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no fund size, fee rate or revenue target.",
+    "earnings_effect": "It is meant to be fee income with little of the company's own equity deployed. No revenue or cost figures are stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It will be Cat III equity-based AIF. But the role of SG Finserve is only to enable this."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are not deploying too much equity into the AIF. AIF is only a fees generating avenue for us."
+     },
+     {
+      "doc": "F036",
+      "quote": "The formal receipt of the copy of the Certificate of Registration is awaited from SEBI."
+     }
+    ],
+    "watch": "The CEO says neither he nor his team has the capability to run an AIF, and no investment team has been hired or money raised."
+   },
+   {
+    "name": "Insurance broking subsidiary",
+    "kind": "business_line",
+    "what": "SG Insurance Brokers Limited was incorporated in June 2026 as a wholly owned subsidiary. It is to earn broking fees by cross-selling insurance such as keyman, group health and trade credit cover to the company's existing borrowers and anchors. It still needs an IRDAI licence, a team and processes.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval 23 January 2026; incorporated 19 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, fee or volume figures are given; management describes it as a cross-sell fee business, not a main business.",
+    "earnings_effect": "It is fee-based with no underwriting risk. No figures are stated.",
+    "evidence": [
+     {
+      "doc": "F017",
+      "quote": "a WoS named \"SG Insurance Brokers Limited\" is incorporated on June 19, 2026."
+     },
+     {
+      "doc": "T2",
+      "quote": "No. We are not going to underwrite. It is only a broker, only fee-based business."
+     },
+     {
+      "doc": "T2",
+      "quote": "But I think I don't expect it to happen before Q4. Not even Q3."
+     }
+    ],
+    "watch": "The licence is not yet in hand and nothing has been sold."
+   },
+   {
+    "name": "GIFT City finance subsidiary for cross-border supply chain finance",
+    "kind": "geography",
+    "what": "The company is setting up a wholly owned finance company in GIFT City to fund the import and export trade of its existing anchors and MSME customers. Today its business is entirely domestic. It needs approval from both the RBI and IFSCA, and management expects about a year before it operates.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval referred to on the July and October 2026 calls",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 48,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The approximately ₹48 crore board-approved investment is stated in an analyst's question on the October 2026 call; management did not dispute it.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No loan book or income target is given, and the unit is about a year from operating.",
+    "earnings_effect": "Not stated, beyond management noting tax advantages of operating from GIFT City.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For that reason, we are setting up our wholly owned subsidiary in GIFT City. But it has a dual approval requirement from RBI and IFSCA, so it's a long gestation."
+     }
+    ],
+    "watch": "Two regulators must approve it, and the company has no experience of import or export financing."
+   },
+   {
+    "name": "Asset reconstruction company (SG ARC Limited)",
+    "kind": "business_line",
+    "what": "A wholly owned subsidiary, SG ARC Limited, was incorporated on 30 November 2026 to undertake securitisation and asset reconstruction. Management lists it among long-term steps towards becoming a full financial institution. No business plan, capital commitment or licence is described.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval 23 January 2026; incorporated 30 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no figures for this business.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F037",
+      "quote": "of Companies, a WoS named \"SG ARC Limited\" is incorporated on November 30, 2026."
+     },
+     {
+      "doc": "T4",
+      "quote": "So, definitely, zero NPA is for supply chain funding business and ARC is a much more risky business."
+     }
+    ],
+    "watch": "In January 2026 management assured investors that nothing would be invested in these new verticals for two to three years, yet the subsidiaries have been incorporated within the year."
+   },
+   {
+    "name": "Leverage ceiling raised to 4x debt-to-equity",
+    "kind": "capacity",
+    "what": "In October 2026 management raised its self-imposed borrowing limit from 3x to 4x debt-to-equity, and the board approved more borrowing. On net worth of about ₹1,600 crore, management says this supports a loan book of about ₹11,000 crore without new equity, against ₹5,694 crore today. It is more lending capacity for the same business, not a new product.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Announced on the 16 October 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "AUM of about ₹7,000 crore by March 2027 and ₹10,000 to ₹11,000 crore in 2 to 3 years; AUM growth of 30% to 35% and profit growth of 35% to 40% a year; FY27 profit after tax slightly better than ₹225 crore",
+     "market": null
+    },
+    "numbers_note": "The earlier targets were a 3x cap and ₹5,500 crore of AUM by March 2027, which was passed in September 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is balance-sheet capacity, not a revenue line. It allows the loan book, and so income at a roughly 13% yield, to about double from ₹5,694 crore to about ₹11,000 crore.",
+    "earnings_effect": "Higher leverage raises interest cost as a share of income (42% in Q1 to 44.5% in Q2 FY27) and lowers return on assets slightly, but lifts return on equity, which reached about 15% in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But now considering the growth which has front-loaded, we are revising our leverage to debt-to-equity of 4x."
+     },
+     {
+      "doc": "T1",
+      "quote": "Leverage. Our asset-to-equity has gone up from 2.8x to 3.7x in last two quarters."
+     }
+    ],
+    "watch": "More borrowing on a book that doubled in a year leaves less cushion if the nil-NPA record breaks, and equity dilution returns as a question at about ₹11,000 crore of AUM."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-20",
+    "kind": "partnership",
+    "with": "BharatPe Money (Resilient Digi Services Private Limited) and Succesship Technologies Private Limited",
+    "what": "BharatPe Money acts as lending service provider and Succesship as technology partner for SG Finserve's digital merchant loans.",
+    "opens": "Small-ticket digital lending to merchants using BharatPe QR payments, a customer class the company did not serve.",
+    "value_cr": null,
+    "doc": "F027",
+    "quote": "Digital Lending solution enables faster, transparent and paperless merchant loans"
+   },
+   {
+    "date": "2026-10-16",
+    "kind": "acquisition",
+    "with": "SG Enterprise Solutions Private Limited (shares bought from related party SG Green Buildings Private Limited)",
+    "what": "The board approved buying 24.5% of SG Enterprise Solutions, which becomes an associate. On the call management described a group shared-services company and a small 15% strategic stake to build an in-house AI and digital stack; the documents do not make clear how those map to this filing.",
+    "opens": "Group shared services and an in-house technology stack in place of external software vendors; management says the aim is to hold or reduce cost.",
+    "value_cr": null,
+    "doc": "F031",
+    "quote": "1. Approved the acquisition of 24.5% equity shares of SG Enterprise Solutions Private Limited"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "RXIL and M1xchange (TReDS platforms)",
+    "what": "The company joined two RBI-licensed TReDS exchanges as a financier.",
+    "opens": "Exchange-based factoring of MSME invoices alongside its bilateral factoring.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "On the TReDS, we have already onboarded two TReDS platforms, RXIL and M1xchange."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The RBI has issued draft guidelines on revolving credit by NBFCs. Management says its loans are tenor-based with no rollover, so only documentation and reporting changes would be needed.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The way the draft guidelines are worded, if it were to come into force as final guidelines, we are ready because we are not doing anything which anyways is prohibited by RBI."
+   },
+   {
+    "condition": "The RBI raised the repo rate in the September 2026 quarter. Management says its borrowing cost has not yet risen, helped by a rating upgrade, and any rise would be passed on through its benchmark rate.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Repo has gone up. The repo may translate into our average cost of borrowing going up or it may not, because our rating also got upgraded to a AA-, which used to be A+ a quarter back."
+   },
+   {
+    "condition": "Geopolitical uncertainty has reduced the extra working capital that existing traders and end users ask for, pushing the company to find growth from new customers, products and geographies.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The geopolitical uncertainty is a reality. Thankfully, we are not seeing that as a challenge to our credit cost. But certainly, it has a challenge to our business."
+   },
+   {
+    "condition": "Factoring and TReDS are growing in India from a low base, with very few banks and NBFCs offering them.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Factoring, personally I believe, the factoring is going to grow at a very, very massive pace and success of TReDS should help the banks and NBFC to gain the confidence and do bilateral factoring also besides the TReDS."
+   },
+   {
+    "condition": "Supply chain finance is under-penetrated: the company holds under 5% of the financing arranged by its 60 anchor brands, which management says it can double without adding anchors.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Today, our wallet share, on an average across the 60 brands, is less than 5% when I look at the kind of supply chain financing has been arranged by them across all the banks and NBFCs."
+   }
+  ],
+  "summary": "The one new thing already visible in the numbers is factoring and TReDS: licensed in January 2026, it reached about 15% of the ₹5,694 crore loan book by September 2026 at yields in line with the core business. Digital merchant lending through BharatPe started in July 2026, stands at ₹121 crore, and management targets about 10% of AUM in two to three years. Loan against property (₹17 crore) and recently disbursed project finance loans are small or unsized. The fee businesses (a SEBI-registered Category III AIF, an insurance broker, an asset reconstruction company and a GIFT City unit) are licences and shell subsidiaries with no revenue or targets, so their contribution cannot be sized. The larger near-term driver of earnings is more of the same business: the leverage ceiling went from 3x to 4x, and management guides to about ₹7,000 crore of AUM by March 2027, ₹10,000 to ₹11,000 crore in two to three years, and FY27 profit slightly above ₹225 crore. Still unproven are the credit quality of a book that doubled in a year and now includes merchant, property and project loans outside the anchor-linked model, and the nil-NPA record at higher leverage. The spread into riskier businesses such as an ARC comes after management said in January 2026 that it would not invest in these for two to three years, and a ₹5.1 crore cyber fraud in November 2026 raises a controls question.",
+  "nothing_new_because": null
+ }
+}

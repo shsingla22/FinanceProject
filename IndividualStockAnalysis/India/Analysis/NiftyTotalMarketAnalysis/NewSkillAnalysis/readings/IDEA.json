@@ -1,0 +1,1096 @@
+{
+ "symbol": "IDEA",
+ "stamp": "83626cc368013019b49973cb8dc1a0ae",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:36:50",
+ "usage": {
+  "input": 100307,
+  "output": 18632,
+  "seconds": 165
+ },
+ "cost_usd": 1.547736,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 46228.0,
+   "sales_prev_ttm_cr": 44349.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 11884.0,
+   "sales_growth_latest_quarter": 0.06154533273782947,
+   "opm_pct": 42.0,
+   "industry": "Telecom - Cellular & Fixed line services",
+   "broad_industry": "Telecom - Services",
+   "market_value_rank": 59
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106866054",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748367",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106639587",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447817",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-12",
+    "title": "Investor presentation",
+    "doc_id": "106857538",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-15",
+    "title": "Investor presentation",
+    "doc_id": "106780375",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Vodafone Idea Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435365",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'Quarterly Report for the second quarter and half year ended 30 September 2025'.",
+    "doc_id": "106435439",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Incorporation — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015 regarding investment in special purpose vehicle to be incorporated for the purpose of owning and operating a Captive Power Plant",
+    "doc_id": "106435670",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding order passed under Central Goods and Services Tax Act, 2017",
+    "doc_id": "106443830",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding order passed under Central Goods and Services Tax Act, 2017",
+    "doc_id": "106458151",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "News Verification — The Exchange has sought clarification from Vodafone Idea Limited with respect to recent news item captioned Vodafone Idea shares jump 4% on anticipation of AGR relief by year-end. The response from the Company is awaited.",
+    "doc_id": "106458907",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "News Verification — The Exchange has sought clarification from Vodafone Idea Limited with respect to recent news item captioned Vodafone Idea shares jump 4% on anticipation of AGR relief by year-end. The response from the Company is attached.",
+    "doc_id": "106459444",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding order passed under Central Goods and Services Tax Act, 2017",
+    "doc_id": "106469420",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Press Release — a press release dated December 18, 2025, titled \"Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Release to media - Issuance of Non-Convertible Debentures aggregating to Rs. 3,300 Crore by Vodafone Idea Telecom Infrastructure Limited ( VITIL ), wholly owned subsidiary of the Company\".",
+    "doc_id": "106471551",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding orders passed under Central Goods and Services Tax Act, 2017",
+    "doc_id": "106472742",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Action(s) taken or orders passed — disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding order passed under the Central Goods and Services Tax Act, 2017",
+    "doc_id": "106473756",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosures Requirements) Regulations, 2015 regarding orders passed under Central Goods and Services Tax Act, 2017",
+    "doc_id": "106477409",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosures Requirements) Regulations, 2015 regarding orders passed under Central Goods and Services Tax Act, 2017",
+    "doc_id": "106479097",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding order passed under Central Goods and Services Tax Act, 2017",
+    "doc_id": "106482438",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding order passed under Central Goods and Services Tax Act, 2017",
+    "doc_id": "106482853",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding order passed under Central Goods and Services Tax Act, 2017",
+    "doc_id": "106483797",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "News Verification — The Exchange has sought clarification from Vodafone Idea Limited with respect to recent news item captioned Vodafone Idea AGR dues of &#8377;87,695 crore frozen by cabinet; Stock gives up gains. The response from the Company is awaited.",
+    "doc_id": "106483885",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "News Verification — The Exchange has sought clarification from Vodafone Idea Limited with respect to recent news item captioned Vodafone Idea AGR dues of &#8377;87,695 crore frozen by cabinet; Stock gives up gains. The response from the Company is attached.",
+    "doc_id": "106484141",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Agreements — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015 - Amendment agreement dated 31 December 2025 to the Implementation Agreement dated 20 March 2017 with its promoter / promoter group shareholders.",
+    "doc_id": "106484383",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Action(s) taken or orders passed — Vodafone Idea Limited has informed the Exchange Intimation about Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding order passed under Central Goods and Services Tax Act, 2017",
+    "doc_id": "106485216",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Action(s) taken or orders passed — Vodafone Idea Limited has informed the Exchange Intimation about Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding order passed under Finance Act, 1994",
+    "doc_id": "106488904",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — update on AGR matter",
+    "doc_id": "106492314",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106506683",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — Vodafone Idea Limited has informed the Exchange that Board of Directors at their meeting held on 27 January 2026, inter-alia, approved the Unaudited Financial Results (Standalone and Consolidated) for the third quarter and nine months ended 31 December 2025",
+    "doc_id": "106508654",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — Quarterly Report for Third Quarter and Nine months ended 31 December 2025.",
+    "doc_id": "106508660",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "General Updates — Outcome of Board Meeting Financial Results and Disclosure under Regulation 30 of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106508732",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106516254",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106519457",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106520954",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106540347",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Rating of the Company for FY 2025",
+    "doc_id": "106540397",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106546856",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Resignation — Resignation of Mr. Gautam Pendse as Other of the company w.e.f. March 06, 2026.",
+    "doc_id": "106551569",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding order passed under Central Goods and Services Tax Act, 2017",
+    "doc_id": "106557184",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106568418",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106593109",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Action(s) taken or orders passed — announcement under Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106598015",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — update on AGR matter",
+    "doc_id": "106606299",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — Change in Chairperson of the Company",
+    "doc_id": "106610160",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "News Verification — The Exchange has sought clarification from Vodafone Idea Limited with respect to recent news item captioned Why Vodafone Idea shares rallied 10% today; stock up 34% in one month. The response from the Company is awaited.",
+    "doc_id": "106616758",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "News Verification — The Exchange has sought clarification from Vodafone Idea Limited with respect to recent news item captioned Why Vodafone Idea shares rallied 10% today; stock up 34% in one month. The response from the Company is attached.",
+    "doc_id": "106617257",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Outcome of Board Meeting — Board of Directors of the Company at their meeting held on 16 May 2026, inter-alia, have approved the Audited Financial Results (Standalone and Consolidated) of the Company for the Fourth Quarter and Financial year ended 31 March 2026",
+    "doc_id": "106626475",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Outcome of Board Meeting — Issuance of Warrants on Preferential Basis aggregating upto Rs 4,730 Crores to Suryaja Investments Pte. Ltd., Singapore, (an Aditya Birla Group entity and Promoter Group Company)",
+    "doc_id": "106626505",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "General Updates — Quarterly Report for Fourth Quarter and Financial year ended 31 March 2026",
+    "doc_id": "106626515",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Change in Management — the change in Senior Management Personnel",
+    "doc_id": "106626522",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106626556",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Acquisition — Vodafone Idea Limited has informed the Exchange that the Company has entered into a Power Purchase Agreement and a Share Purchase Agreement on 20 May 2026 for acquisition of not less than 26% paid up equity share capital of MTK Quantum Green Energy Pvt. Ltd.",
+    "doc_id": "106631718",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — Vodafone Idea Limited has submitted Annual Secretarial Compliance Report for the Financial Year Ended 31 March 2026",
+    "doc_id": "106641708",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106657811",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Disclosure of material issue — Vodafone Idea Limited has informed regarding Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015 regarding Update on material litigation",
+    "doc_id": "106658145",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Disclosure of material issue — Vodafone Idea Limited has informed regarding Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015 regarding Update on material litigation",
+    "doc_id": "106658280",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Acquisition — completion of acquisition in MTK Quantum Green Energy Private Limited",
+    "doc_id": "106681612",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Updates — Grant of Stock Options",
+    "doc_id": "106696147",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 Of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106717795",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — the 31st Annual General Meeting to be held on Thursday, 27 August 2026 through Video Conference",
+    "doc_id": "106718096",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 Of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106720641",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — Letter being sent to Shareholders.",
+    "doc_id": "106725262",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Vodafone Idea Limited has informed the Exchange that Board of Directors at their meeting held on 10 August 2026, interalia, approved the Unaudited Financial Results (Standalone and Consolidated) for the First Quarter ended 30 June 2026.",
+    "doc_id": "106735284",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Updates — Quarterly report for the First Quarter ended 30 June 2026.",
+    "doc_id": "106735344",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106735387",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Change in Management — Please find enclosed the attached document",
+    "doc_id": "106735403",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "News Verification — The Exchange has sought clarification from Vodafone Idea Limited with respect to recent news item captioned Delhi HC raps I-T dept over Rs 53 crore Vodafone Idea refund delay. The response from the Company is awaited.",
+    "doc_id": "106755531",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "News Verification — The Exchange has sought clarification from Vodafone Idea Limited with respect to recent news item captioned Delhi HC raps I-T dept over Rs 53 crore Vodafone Idea refund delay. The response from the Company is attached.",
+    "doc_id": "106756238",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — ESG Rating of the Company for FY 2026 by CRISIL ESG Ratings and Analytics Limited",
+    "doc_id": "106762169",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — change in Logo of the Company",
+    "doc_id": "106764276",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Press Release — media release on new brand identity.",
+    "doc_id": "106764692",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 Of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106780385",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Appointment — Appointment of Ms Gopika Pant as Independent Woman Director of the company w.e.f. September 17, 2026.",
+    "doc_id": "106780549",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 Of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106782128",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Appointment — Appointment of Mr. Manoj Murali as Chief Operating Officer of the Company.",
+    "doc_id": "106820417",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Action(s) taken or orders passed — the Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106839452",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — Grant of Stock Options",
+    "doc_id": "106856514",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Vodafone Idea Limited has informed the Exchange that Board of Directors at their meeting held on 12 November 2026, inter alia, approved the Unaudited Financial Results (Standalone and Consolidated) for the Second Quarter and Half Year ended 30 September 2026.",
+    "doc_id": "106857325",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — Quarterly report for the Second Quarter ended 30 September 2026",
+    "doc_id": "106857378",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106857456",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Rating of the Company for FY 2026",
+    "doc_id": "106875567",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106878868",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Action(s) taken or orders passed — announcement under Regulation 30 of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106882859",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - ESG Rating of the Company",
+    "doc_id": "106884958",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Vodafone Idea (brand Vi) is a mobile telecom operator in India selling prepaid and postpaid voice and data, with 194.4 million subscribers at 30 September 2026, of which 131.0 million are on 4G/5G, and customer ARPU of Rs 198. It also runs an enterprise arm, Vi Business (mobility, connectivity, IoT, cloud, security). The documents give no segment split; an analyst on the latest call put B2B revenue at almost INR 15 billion (about Rs 1,500 crore) a quarter, roughly 13% of quarterly sales of Rs 11,884 crore. Seventeen key circles account for about 99% of revenue.",
+  "new": [
+   {
+    "name": "Rs 45,000 crore network rollout (4G coverage parity in 17 circles)",
+    "kind": "capacity",
+    "what": "After years of under-investment, the company is spending Rs 45,000 crore over three years to match peers' 4G coverage in 17 key circles and build 5G. In Q2 FY27 capex more than doubled to Rs 3,946 crore, nearly 9,000 broadband towers were added (over 22,500 in twelve months) and 4G population coverage reached 88%. The April 2026 AGR settlement, promoter warrants and over Rs 10,500 crore of funding secured to H1 FY27 are what made the step-up possible. Management says churn is substantially lower where the network has been rolled out.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "The investment cycle restarted after FY24; the three-year Rs 45,000 crore plan runs to FY29, with the 4G rollout due to conclude by FY28.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 45000,
+     "target": "Three-year targets: \"sustained net addition, double-digit revenue growth and 3x on the cash EBITDA\"; revenue CAGR of around 16.8% for 3 years; roughly 55,000-57,000 4G sites and 86,000-90,000 5G sites; 3,000 to 3,500 unique 4G towers a month.",
+     "market": "Management said the next 60,000 to 70,000 4G sites bring another 125 million population under coverage, and that about 1.4 crore customers a month port between operators, of which Vi gets about 3 million."
+    },
+    "numbers_note": "The Rs 45,000 crore is three-year capex guidance, not revenue. Capex was Rs 3,946 crore in Q2 FY27 and nearly Rs 6,000 crore in H1 FY27, and capex orders placed exceed Rs 13,200 crore. No revenue is attributed to the rollout separately.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Guided revenue CAGR of about 16.8% for three years on FY26 revenue of Rs 44,873 crore implies about Rs 71,500 crore in FY29, so added revenue would be about 37% of FY29 sales. That guidance also assumes tariff increases and ARPU upgrades, so the share owed to the rollout itself is my judgement of a part of it, not a stated figure.",
+    "earnings_effect": "Cash EBITDA margin was 21.0% in Q2 FY27 and management's ambition is north of 35% with cash EBITDA tripling in three years. Near term, network cost rises with the rollout (up Rs 99 crore quarter on quarter) and the company still lost Rs 5,513 crore before exceptional items in the quarter.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have also placed capex orders worth over Rs. 13,200 Crore against our three-year capex guidance of Rs. 45,000 Crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "We remain on track to conclude our 4G network rollout by FY28 to gain coverage parity with our peers in 17 key circles."
+     },
+     {
+      "doc": "T2",
+      "quote": "On the top line, when we had looked at the total cash EBITDA of 3x, we had taken a guidance of a CAGR of around 16.8% for 3 years, which also continues as we speak."
+     }
+    ],
+    "watch": "Revenue is growing about 6% against guidance of about 16.8% a year, prepaid net additions are still negative, and the largest funding piece (the SBI-led public sector bank consortium) is not yet closed and is taking longer than expected."
+   },
+   {
+    "name": "5G services",
+    "kind": "technology",
+    "what": "Vi launched 5G in Mumbai in March 2025 and has since expanded quickly: 29 cities by September 2025, over 80 by March 2026, over 200 by June 2026 and 400 cities and towns by September 2026, across all 17 circles where it holds 5G spectrum. It is a late entrant against two peers with national 5G networks. Management links 5G presence to better subscriber upgrades and retention.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "March 2025 (Mumbai launch)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "86,000 to 90,000 5G sites within the three-year plan; the 5G rollout may run into the third year because it needs fibre.",
+     "market": null
+    },
+    "numbers_note": "The company does not disclose 5G subscribers or 5G revenue separately; 4G and 5G are reported together (131.0 million subscribers). 5G capex is part of the Rs 45,000 crore plan. Over 16,000 5G sites were live as of the August 2026 call.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no 5G revenue, subscriber count or price premium to size it by. 5G plans were moved from an introductory Rs 299 to Rs 349 in early markets.",
+    "earnings_effect": "Not stated separately; it is part of the investment phase that raises network cost.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our 5G services are now available in 400 Indian cities and towns, and our 4G population coverage has increased to 88%."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, we are now, as we speak, over 16,000 sites in 5G, and we intend to kind of cover another 200-plus cities over the next 2 quarters."
+     }
+    ],
+    "watch": "Competitors already carry a large share of data on 5G and are launching priority (\"Fast lane\") 5G plans aimed at postpaid customers, where Vi is strongest."
+   },
+   {
+    "name": "Enterprise shift beyond mobility: private networks, cloud, fixed-line 'build and sell'",
+    "kind": "business_line",
+    "what": "Vi Business is moving from enterprise mobility towards IoT, cloud, managed services and fixed-line connectivity. In Q2 FY27 it deployed a full-stack private network for Hindalco at a bauxite mine, announced a partnership with AWS, launched verified business calling (iD+) and Vi Business WhatsApp, and expanded data-centre and long-distance capacity. Management admits it is not a significant player outside mobility connectivity and has changed its fixed-line approach to building capacity ahead of sales.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Called out as a key growth engine on the Q2 FY27 call (November 2026); Dedicated Enterprise Corridors were first described in November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "An analyst, not management, put total B2B revenue at almost INR 15 billion (Rs 1,500 crore) a quarter, about 13% of Q2 FY27 sales. That is the whole enterprise business, mostly existing connectivity, not the new offerings. Management declined to size the addressable market.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The whole B2B business is about 13% of sales on the analyst's figure, but the documents give no revenue, order value or target for the new private-network, cloud or fixed-line offerings.",
+    "earnings_effect": "Not stated; investments are going into fixed-line and data-centre capacity.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Vi Business deployed a dedicated, full-stack private network at Baphlimali Bauxite Mine in Odisha."
+     },
+     {
+      "doc": "T1",
+      "quote": "Parallelly, we are also evolving our connectivity strategy towards a build-and-sell approach."
+     },
+     {
+      "doc": "T1",
+      "quote": "From a TAM point of view, we are not a significant player as far as the non-mobility connectivity and the other part of the business are concerned."
+     }
+    ],
+    "watch": "Current enterprise traction comes from the existing connectivity business; the new offerings have one named deployment and no disclosed revenue."
+   },
+   {
+    "name": "IoT / machine-to-machine connections (smart meters, connected cars)",
+    "kind": "business_line",
+    "what": "M2M connections for meter reading, vehicle tracking, connected cars and point-of-sale machines are now a main driver of subscriber additions. M2M and postpaid drove the 1.3 million net additions in Q2 FY27, and management said M2M net additions doubled over the prior year. The smart-metering business aims to deploy 12 million connections in three years.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Not dated; management said in August 2026 that M2M net additions had doubled over the last year.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The Smart Metering business aims to deploy 12 million solutions in next three years.",
+     "market": null
+    },
+    "numbers_note": "The company does not break out M2M subscribers or revenue. The postpaid base including M2M was 33.9 million at September 2026. Blended ARPU (Rs 178) is below customer ARPU excluding M2M (Rs 198), which indicates M2M connections earn much less per connection.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No M2M revenue or ARPU is given; only a target of 12 million smart-meter connections, which cannot be turned into revenue from the documents.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We see a good traction and over the last 1 year, we have actually doubled our net addition as far as the machine-to-machine is concerned, and that trajectory is very strong."
+     },
+     {
+      "doc": "T4",
+      "quote": "The Smart Metering business aims to deploy 12 million solutions in next three years"
+     },
+     {
+      "doc": "T2",
+      "quote": "We have a dominant position in the connected car space as far as IoT is concerned."
+     }
+    ],
+    "watch": "M2M additions lift the subscriber count but add little revenue per connection, and analysts noted that subscriber growth excluding M2M was weak."
+   },
+   {
+    "name": "Nonstop Hero truly unlimited data plans",
+    "kind": "product",
+    "what": "Nonstop Hero is a prepaid plan with unlimited data round the clock, launched in the past year or so. It is the main tool for moving daily-quota customers to a higher price, and management credits it for part of the ARPU rise from Rs 180 to Rs 198 in a year without a tariff hike.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Described in May 2026 as launched \"last year\"; already called a flagship plan on the November 2025 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 25,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expects about a 10% organic ARPU increase to continue over the next few quarters, across all upgrade levers.",
+     "market": "34% of customers were still on 2G as of August 2026; a 2G-to-4G upgrade adds roughly Rs 230 to Rs 240 of ARPU and a quota-to-Nonstop Hero upgrade adds Rs 20 to Rs 35."
+    },
+    "numbers_note": "The 25% is sequential growth of the plan stated for the three quarters to Q4 FY26; the base it grew from is not given. Management said about 3-4% of customers are upgraded each quarter across all cohorts.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The uplift of Rs 20 to Rs 35 a month is about 10-18% on customer ARPU of Rs 198 for each upgraded user, but the number of Nonstop Hero users is not disclosed.",
+    "earnings_effect": "Not stated directly; ARPU-led revenue growth is the main lever management cites for cash EBITDA growth (up 11.2% year on year in Q2 FY27).",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Our Non-stop hero proposition, which offers unlimited data to our subscribers continues to witness great traction and has been recording a sequential growth of over 25% for last three quarters."
+     },
+     {
+      "doc": "T2",
+      "quote": "Between unlimited data customer, which is the quota customer, the way we call it, a 1.5/day GB customer, when you migrate to a NonStop Hero, which is a truly unlimited you see a delta of Rs. 20 to Rs. 35."
+     }
+    ],
+    "watch": "Sequential ARPU growth slowed in Q2 FY27 (Rs 195 to Rs 198), which management put down to seasonality."
+   },
+   {
+    "name": "Free international roaming on key plans and India's first prepaid family plan",
+    "kind": "product",
+    "what": "At the end of September 2026 Vi bundled international roaming free into key prepaid and postpaid plans, and launched a prepaid family plan that shares data among family members. Both are meant to set Vi apart and to attract and retain higher-value customers.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "End of September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, take-up or price figures for either offer.",
+    "earnings_effect": "Not stated; making roaming free gives up a separately charged service in exchange for hoped-for adoption and retention.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In end of September this year, we launched an industry-first initiative by making international roaming free on our key plans across both postpaid and prepaid."
+     },
+     {
+      "doc": "T1",
+      "quote": "In another industry-first initiative, we also launched India’s first prepaid family plan, enabling customers to share data among family members across country."
+     }
+    ],
+    "watch": "Too recent for any result to be reported, and competitors can copy plan features."
+   },
+   {
+    "name": "Vi Finance and other services on the Vi App",
+    "kind": "product",
+    "what": "In Q2 FY26 the company added Vi Finance to its app, distributing personal loans, fixed deposits and credit cards through partners such as Aditya Birla Capital and InstaMoney. It sits alongside games, shopping, bill payments, an OTT aggregator and an ad platform. This is distribution of third-party financial products, an area the telecom business was not in.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Quarter ended September 2025 (Q2 FY26)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Planned expansion into other categories over next 1 year (presentation).",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, user or transaction figures are given for Vi Finance or the other app services.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We have entered into a strategic partnership with Aditya Birla Capital and recently with InstaMoney to offer instant personal loans ranging from under 50k to up to 5 Lakhs."
+     }
+    ],
+    "watch": "It was not mentioned as a growth driver on the latest call, and no monetisation figure has been disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Multi-year managed-services engagement for a dedicated private network at Baphlimali Bauxite Mine, Odisha, covering spectrum, core, RAN and managed services (reported for Q2 FY27).",
+    "customer": "Hindalco Industries",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "Vi Business deployed a dedicated, full-stack private network at Baphlimali Bauxite Mine in Odisha."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Amazon Web Services (AWS)",
+    "what": "Partnership to take Vi Business from connectivity into broader digital transformation services for enterprises, alongside technology partners Cisco and Meta.",
+    "opens": "Cloud and digital infrastructure offerings for enterprise customers.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Our partnership with AWS is an important step in our evolution from a connectivity provider to a broader digital transformation partner for enterprises."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Meta",
+    "what": "Silent mobile verification across WhatsApp, Facebook and Instagram; Vi Business WhatsApp was launched later with Meta support.",
+    "opens": "Authentication and business-messaging services for enterprises and platforms.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We also partnered with Meta to enable silent mobile verification across Meta Platforms like WhatsApp, Facebook and Instagram enabling safer, seamless and password-less digital experiences for millions of users."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Spotify",
+    "what": "Spotify Premium bundled for postpaid Vi Max subscribers, later extended to select prepaid plans.",
+    "opens": "A content bundle to differentiate postpaid and prepaid plans.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "Towards this, we partnered with Spotify to offer our postpaid Vi Max subscribers a premium music stream experience."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "PhysicsWallah",
+    "what": "Co-branded Vi Edu+ prepaid plan combining unlimited data with digital learning benefits in Uttar Pradesh and Rajasthan.",
+    "opens": "A student-focused prepaid proposition.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "For Prepaid subscribers, we launched ‘Vi Edu+’, a co-branded Nonstop Hero proposition in partnership with PhysicsWallah across Uttar Pradesh and Rajasthan, combining unlimited connectivity with digital learning benefits for students."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Andhra Pradesh MSME development Corporation (APMSMEDC)",
+    "what": "Memorandum of Understanding to digitally enable small businesses in Andhra Pradesh.",
+    "opens": "Access to over 1,00,000 MSMEs as potential enterprise customers.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "Vi Business signed a Memorandum of Understanding with the Andhra Pradesh MSME development Corporation (APMSMEDC) to digitally empower over 1,00,000 MSMEs in the state."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Aditya Birla Capital and InstaMoney",
+    "what": "Distribution of instant personal loans through Vi Finance on the Vi App.",
+    "opens": "Financial-services distribution to Vi's subscriber base.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We have entered into a strategic partnership with Aditya Birla Capital and recently with InstaMoney to offer instant personal loans ranging from under 50k to up to 5 Lakhs."
+   },
+   {
+    "date": "2026-05-20",
+    "kind": "acquisition",
+    "with": "MTK Quantum Green Energy Pvt. Ltd.",
+    "what": "Purchase of a 26% stake in a special purpose vehicle that will own and operate a captive power plant, with a power purchase agreement. A later filing (F052, 30 June 2026) says the stake was acquired for Rs 4.33 crore.",
+    "opens": "Captive power supply for the company's operations; not a new revenue line.",
+    "value_cr": 4.33,
+    "doc": "F047",
+    "quote": "Vodafone Idea Limited has informed the Exchange that the Company has entered into a Power Purchase Agreement and a Share Purchase Agreement on 20 May 2026 for acquisition of not less than 26% paid up equity share capital of MTK Quantum Green Energy Pvt. Ltd."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The government reassessed and settled the company's AGR dues at Rs 64,046 crore (from Rs 87,695 crore frozen), with almost all of it payable in six instalments of Rs 10,608 crore from March 2036 to March 2041. This removed the main overhang on bank funding, led to credit-rating upgrades to A- and produced a one-time accounting gain of Rs 55,622 crore in Q4 FY26.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "Our AGR dues have been finalised at Rs 64,046 Crore as of December 31, 2025 — a reduction from the earlier frozen figure of Rs 87,695 Crore."
+   },
+   {
+    "condition": "No industry tariff increase is in sight for the next quarter or two, and its timing is not in the company's control. The three-year guidance assumes some price corrections, so ARPU growth for now rests on upgrades alone.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So irrespective of the tariff increase timeline because that's not in our hands alone, we are working on ARPU upgrade and premiumization across these cohorts, and not only in prepaid but also in postpaid."
+   },
+   {
+    "condition": "A TRAI mandate led the industry to launch voice-and-SMS-only plans (INR 185 for 28 days), which could let Vi's large 2G base trade down. Management has seen minimal disruption in the first weeks.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "At this stage, it's too early to make any assumptions, but our sense in the initial days is minimal disruption."
+   },
+   {
+    "condition": "Spectrum in eight circles falls due in December 2026 with no auction scheduled. A 4 December 2026 filing (F077) says DoT extended 22 MHz in Bihar, Odisha, Himachal Pradesh and Jammu & Kashmir for three months on payment of a prescribed amount.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "On the second one, on the spectrum, which is due in the month of December, there are eight circles where the spectrum is due."
+   },
+   {
+    "condition": "Structural demand growth: low rural tele-density, rising smartphone and data use (Vi's data traffic rose 27.1% year on year) and a three-private-player market.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "We believe the telecom industry is well positioned for growth as need for connectivity is driven by a fast-growing economy, a growing and young population, rising technology adoption across all age groups and lower rural tele-density."
+   }
+  ],
+  "summary": "Nothing at Vodafone Idea is a new business large enough to change its sales mix; what is new is that the company can invest again. The government's April 2026 settlement cut its AGR dues to Rs 64,046 crore and pushed nearly all payments to 2036-2041, and it has secured over Rs 10,500 crore of funding. That is paying for a Rs 45,000 crore three-year network rollout: capex doubled to Rs 3,946 crore in Q2 FY27, 4G coverage reached 88% and 5G reached 400 cities. So far the numbers show modest gains: revenue up 6.2%, ARPU up 9.7% to Rs 198, cash EBITDA up 11.2% and 1.3 million net subscriber additions, led by low-revenue M2M and postpaid, with prepaid still shrinking. Management's targets are far bigger — about 16.8% revenue growth a year, triple cash EBITDA and a cash EBITDA margin north of 35% by FY29, against 21% now — but they assume tariff increases that have not happened. The newer enterprise offerings (private networks, an AWS partnership, fixed-line capacity), IoT, the Nonstop Hero plans, free international roaming and Vi Finance have no disclosed revenue and cannot be sized from the documents. Still unproven are the public sector bank loan, positive prepaid additions, and whether the brand refresh and rising network costs (marketing spend is to stay elevated through FY27) pay back; the company lost Rs 5,513 crore before exceptional items in the quarter.",
+  "nothing_new_because": null
+ }
+}

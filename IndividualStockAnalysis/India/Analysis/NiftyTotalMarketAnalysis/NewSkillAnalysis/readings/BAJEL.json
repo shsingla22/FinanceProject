@@ -1,0 +1,899 @@
+{
+ "symbol": "BAJEL",
+ "stamp": "108c9d5a013b53cdd6f5980a9aeddb5f",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:49:30",
+ "usage": {
+  "input": 48588,
+  "output": 14383,
+  "seconds": 126
+ },
+ "cost_usd": 0.964024,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2651.1,
+   "sales_prev_ttm_cr": 2645.2799999999997,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 514.11,
+   "sales_growth_latest_quarter": -0.1624554029617321,
+   "opm_pct": 3.56,
+   "industry": "Heavy Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 1177
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106654201",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2025-11-14",
+    "title": "Investor presentation",
+    "doc_id": "106445139",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Update on Board Meeting regarding intimation under Regulation 29(1) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI Listing Regulations ).'.",
+    "doc_id": "106437813",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Bajel Projects Limited has submitted to the Exchange, the Un-audited Standalone & Consolidated Financial Results for the second quarter ended September 30, 2025.",
+    "doc_id": "106444798",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — a press release dated November 14, 2025.",
+    "doc_id": "106445102",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Bajel Projects Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521504",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — General Updates on Intimation of grant of Employee stock option under Bajel ESOP scheme 2024",
+    "doc_id": "106521546",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, of Bajel Projects Limited ( the Company ) for the third quarter ended on December 31st , 2025.",
+    "doc_id": "106521875",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — Investor Presentation on the Unaudited Financial Results of Bajel Projects Limited ( the Company ) for the third quarter ended on December 31st , 2025.",
+    "doc_id": "106521886",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106523174",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106523962",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Memorandum of Understanding/Agreements — Bajel Projects Limited has informed the Exchange that it has entered into a Joint Venture Agreement (JV Agreement) with Al Sharif Contracting and Commercial Development Company, based in the Kingdom of Saudi Arabia.",
+    "doc_id": "106537946",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Press Release — a press release dated February 17, 2026, titled \"Announcement under Regulation 30 SEBI (LODR) - Press Release \".",
+    "doc_id": "106537972",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Agreements — the Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Execution of binding Collaboration Agreement with National Investment and Infrastructure Fund (NIIF) and Anantgrid Private Limited (Anantgrid)",
+    "doc_id": "106553742",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Agreements — Corrigendum to the intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Execution of Collaboration Agreement with National Investment and Infrastructure Fund (NIIF) and Anantgrid Private Limited (Anantgrid)",
+    "doc_id": "106553789",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Press Release — a press release dated March 10, 2026.",
+    "doc_id": "106553801",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106557120",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106558214",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106603818",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106620536",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Bagging/Receiving of orders/contracts — Regulation 30 (LODR) for Bagging of Order for Substation.",
+    "doc_id": "106620930",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Bajel Projects Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106643986",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — the Grant of 2,62,000 (Two Lakh Sixty Two Thousand Only) Stock Options under the Bajel Projects Limited, Employee Stock Option Plan 2024 ( ESOP 2024 / Scheme ) to 5 eligible employees.",
+    "doc_id": "106644045",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — Dividend declaration",
+    "doc_id": "106644106",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Appointment — Appointment of Ms. Pooja Bajaj as Non- Executive, Non-Independent Director of the company w.e.f. May 27, 2026.",
+    "doc_id": "106644290",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — \"Announcement under Regulation 30 (LODR) 2015 - Press Release \".",
+    "doc_id": "106644343",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — Investor Presentation for Fourth Quarter & Financial Year ended on 31st March 2026",
+    "doc_id": "106644412",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — - Updated Key Managerial Personnel under Regulation 30 (5) of SEBI LODR 2015",
+    "doc_id": "106644469",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — the 4Th AGM Of The Company Will Be Held On Friday, August 7, 2026",
+    "doc_id": "106644473",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Bagging/Receiving of orders/contracts — Bagging of order of EHV Substation.",
+    "doc_id": "106653218",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — Announcement under Regulation 30 (LODR)-Intimation of Revision In Proposed Date of Annual General Meeting",
+    "doc_id": "106687620",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — Newspaper Advertisements: Information regarding 4th Annual General Meeting ( AGM ) to be held through Video Conferencing ( VC )/ Other Audio-Visual Means ( OAVM)",
+    "doc_id": "106690412",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — Communication on Tax Deduction at Source (TDS) on Dividends",
+    "doc_id": "106691822",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106702030",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — the Business Responsibility and Sustainability Report for FY2025-26",
+    "doc_id": "106702043",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106702058",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "General Updates — the Newspaper publication under Regulation 30 of the SEBI Listing Regulations",
+    "doc_id": "106702501",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-19",
+    "title": "General Updates — Incorporation of a Wholly-Owned Subsidiary Company.",
+    "doc_id": "106702851",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — a press release dated July 22, 2026, titled \"Press Release - Bajel Projects Limited Formalises Landmark 500 kV Transmission Line Agreement with EETC in Cairo, Egypt.\".",
+    "doc_id": "106706429",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Bajel Projects Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106732122",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"Press Release on the Financial Results of Bajel Projects Limited ( the Company ) for the First quarter ended June 30, 2026\".",
+    "doc_id": "106732223",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — Investor Presentation",
+    "doc_id": "106732238",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — Investor Presentation",
+    "doc_id": "106732254",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Bagging/Receiving of orders/contracts — Bagging of order for Transmission Line.",
+    "doc_id": "106733129",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Bagging/Receiving of orders/contracts — Bagging of order for Transmission Line.",
+    "doc_id": "106733147",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106734151",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts.",
+    "doc_id": "106738427",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026.",
+    "doc_id": "106738968",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Press Release — a press release dated August 21, 2026, titled \"AnantGrid Projects One Private Limited, an associate of Bajel Projects, declared Successful Bidder for the Lakadia Part A Inter-State Transmission Project under the TBCB route\".",
+    "doc_id": "106752069",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Retirement — Retirement of Executive Director",
+    "doc_id": "106763122",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Retirement — Retirement of Executive Director",
+    "doc_id": "106763312",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Grant of 2,84,000 (Two Lakh Eighty Four Thousand Only) Stock Options under the Bajel Projects Limited, Employee Stock Option Plan 2024 ( ESOP 2024 / Scheme ).",
+    "doc_id": "106764424",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — 'Outcome of the Board Meeting held on 7th August 2026 for FY 26-27 June Quarter '.",
+    "doc_id": "106772199",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — Allotment of 22,050 equity shares of Rs.2 each on exercise of options by eligible employees",
+    "doc_id": "106799999",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts.",
+    "doc_id": "106812783",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Press Release — a Press Release dated October 09, 2026.",
+    "doc_id": "106813133",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106828957",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106828962",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"Bagging of order for Substation\".",
+    "doc_id": "106828995",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"Bagging of Award - Bajel Projects Secures Its Highest-Ever Transmission Order Worth &#8377; 1,500 Crore for Strengthening the Critical Renewable Energy Transmission Corridor\".",
+    "doc_id": "106829017",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Board Meeting Outcome for Approval of the Unaudited Standalone & Consolidated Financial Results of the company for 2nd quarter and half year ended September 30, 2026..",
+    "doc_id": "106850297",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Granting of 2,50,000 (Two Lakhs Fifty Thousand Only) Stock Options under the Bajel Projects Limited Employee Stock Option Plan 2024 ( ESOP 2024 / Scheme ).",
+    "doc_id": "106850367",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Announcement under Regulation 30 (LODR)-Press Release / Media Release\".",
+    "doc_id": "106850595",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Investor Presentation",
+    "doc_id": "106850617",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — Unaudited Standalone & Consolidated Financial Results of the Company for the 2nd quarter and half year ended September 30, 2026, along with Limited Review Report as provided by Statutory Auditors thereon.",
+    "doc_id": "106866231",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bajel Projects is a Bajaj Group power transmission and distribution EPC contractor, demerged from Bajaj Electricals and listed in December 2023. It builds transmission lines and substations up to 765 kV and distribution networks for utilities such as Power Grid Corporation (PGCIL) and state transmission companies. It also makes lattice towers, monopoles, high masts and lighting poles at its Ranjangaon plant near Pune. The documents give no sales split by segment; the EPC order book of ₹3,375 crore at 30 September 2025 was 93% power transmission, 7% power distribution (including data centre work) and 0.3% international EPC.",
+  "new": [
+   {
+    "name": "MENA entry: Egypt 500 kV line order, Saudi joint venture and Abu Dhabi subsidiary",
+    "kind": "geography",
+    "what": "Bajel's international EPC work was previously small jobs in Zambia, Togo and Kenya, at 0.3% of the order book in September 2025. In 2026 it won an Ultra-Mega order for two lots of a 500 kV overhead line from Egyptian Electricity Transmission Company and signed the agreement in Cairo in July. It also signed a 50:50 joint venture in Saudi Arabia for high-voltage EPC and incorporated a wholly owned subsidiary in Abu Dhabi. This is its first large overseas contract and first presence in the Middle East.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Saudi JV agreement signed 17 February 2026; Egypt order announced 29 April 2026 and agreement signed 22 July 2026; Abu Dhabi subsidiary incorporated 18 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The Egypt order is described only as 'Ultra Mega'; the excerpts do not state its value or the rupee threshold of that band. Other orders the company labels Ultra-Mega are stated at ₹400 crore+, ₹600 crore+ and ₹700 crore+ (inclusive of GST).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "This is a judgement, not a stated figure: if the Egypt order is similar to the smallest other Ultra-Mega order (₹400 crore+) and is executed over two to three years, it adds roughly ₹150-200 crore a year against sales of ₹2,651 crore. The Saudi JV is 50% owned and has no stated orders, so it is not counted.",
+    "earnings_effect": "Not stated. The company did say that Q2 FY27 revenue was held back by delayed project starts caused by the war in the Middle East.",
+    "evidence": [
+     {
+      "doc": "F037",
+      "quote": "this is to inform you that the company has now entered into an Agreement with Egyptian Electricity Transmission Company (EETC) in Cairo, Egypt."
+     },
+     {
+      "doc": "F010",
+      "quote": "Both parties will hold 50% stake in the proposed entity."
+     },
+     {
+      "doc": "F036",
+      "quote": "has incorporated a wholly owned subsidiary namely BAJEL T AND D PROJECTS AND CONTRACTING - L.L.C - S.P.C in Abu Dhabi, United Arab Emirates on July 18, 2026."
+     }
+    ],
+    "watch": "The Egypt order value is undisclosed, execution in a new country is unproven, and the company has already blamed the Middle East war for delayed project starts."
+   },
+   {
+    "name": "NIIF / AnantGrid collaboration: a stake in transmission project development",
+    "kind": "partnership",
+    "what": "In March 2026 Bajel signed a collaboration agreement with National Investment and Infrastructure Fund (NIIF) and its transmission developer AnantGrid to pursue power transmission opportunities in India. By August 2026 AnantGrid Projects One, owned 26% by Bajel and 74% by NIIF, was declared successful bidder for the Lakadia Part A inter-state transmission project under tariff-based competitive bidding. This puts Bajel on the owner side of transmission projects for the first time, as a minority partner.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Collaboration agreement announced 10 March 2026; Letter of Intent for Lakadia Part A announced 21 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Government estimate of Rs. 4.25 lakh crore of transmission investment for 2022-27 and Rs. 4.90 lakh crore for 2027-32 (P1)"
+    },
+    "numbers_note": "The documents give no project cost, tariff or equity commitment for Lakadia Part A. The ₹1,500 crore order of October 2026 is flagged as a related-party transaction, but the excerpt does not name the awarding entity, so it is listed separately and not attributed to this partnership.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "A 26% associate would not add to Bajel's reported sales directly; any sales effect would come through EPC contracts from the project company, and the documents do not state that link or any value.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "the signing of a collaboration agreement with National Investment and Infrastructure Fund (NIIF), a sovereign-linked alternative asset manager anchored by the Government of India and AnantGrid Private Limited (Anantgrid), a power transmission developer promoted by NIIF."
+     },
+     {
+      "doc": "F047",
+      "quote": "AnantGrid Projects One Private Limited (AGPOPL) — a company jointly owned by Bajel Project Limited (26%) and National Investment and Infrastructure Fund (74%) has received a Letter of Intent (LoI) from PFC Consulting Limited (PFCCL) declaring it the successful bidder"
+     }
+    ],
+    "watch": "Bajel's equity commitment, the project's returns and whether Bajel gets the EPC work are not stated in the documents."
+   },
+   {
+    "name": "Highest-ever single order of ₹1,500 crore (related party)",
+    "kind": "order",
+    "what": "In October 2026 Bajel announced an Ultra Mega EPC order for a transmission line and substation on a renewable energy transmission corridor, which it calls its highest-ever transmission order. Unlike its other order filings, this one states that the contract falls within related-party transactions. The work itself is the company's existing business, but the order equals more than half of a year's sales.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "Announced 26 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1500,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹1,500 crore figure carries the company's asterisk for classification inclusive of GST, so the revenue value net of GST would be lower. It was announced after the 30 September 2026 order book of about ₹5,000 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹1,500 crore (inclusive of GST) against trailing sales of ₹2,651 crore; if executed over two to three years it is roughly ₹500-750 crore a year, or about 19-28% of current sales before removing GST. The execution period is not stated.",
+    "earnings_effect": "Not stated for this order. Company-wide Q2 FY27 EBITDA margin was 4.8%.",
+    "evidence": [
+     {
+      "doc": "F056",
+      "quote": "Bajel Projects Secures Its Highest-Ever Transmission Order Worth ₹ 1,500 Crore* for Strengthening the Critical Renewable Energy Transmission Corridor"
+     },
+     {
+      "doc": "F056",
+      "quote": "Further, the order/contract would fall within the purview of related party transactions."
+     }
+    ],
+    "watch": "The awarding entity, timeline and margin are not given in the excerpt, and it is a related-party contract."
+   },
+   {
+    "name": "Data centre substations and lines",
+    "kind": "customer_class",
+    "what": "Bajel has begun building power infrastructure for data centres. Its November 2025 presentation shows one ongoing 220/33 kV GIS substation and transmission line for a data centre, and its August 2026 release calls this a recent foray reflected in the order book. It is the same substation skill sold to a new type of customer.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Shown as an ongoing project in the November 2025 presentation; called a 'recent foray' in August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No data centre figure is given. At 30 September 2025 data centre orders were inside the power distribution slice, which in total was 7% of the ₹3,375 crore order book.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no data centre order value or revenue. The only bound is that distribution including data centre was 7% of the ₹3,375 crore order book in September 2025.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Data Center substation & line - construction of 220/33 KV GIS Substation and associated Transmission line"
+     },
+     {
+      "doc": "F039",
+      "quote": "This robust order book reﬂects the Company's recent foray into the data centre segment as well as its international expansion into the MENA region."
+     },
+     {
+      "doc": "P1",
+      "quote": "*Power Distribution includes unexecuted orders of Data Center"
+     }
+    ],
+    "watch": "Only one data centre project is described and no value or customer is named."
+   },
+   {
+    "name": "Ranjangaon plant capacity expansion",
+    "kind": "capacity",
+    "what": "The company began expanding capacity at its Ranjangaon tower and monopole plant in 2025. Its presentation shows a proposed galvanizing capacity of 1,10,000 MTPA, and the plant produced a record 25,315 MT in the first half of FY26. This supports its own EPC projects and product exports; it does not open a new product.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "2025, per the company's timeline",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "1,10,000 MTPA proposed galvanization capacity",
+     "market": null
+    },
+    "numbers_note": "No capex figure or current capacity is stated. The presentation labels H1 FY26 production of 25,315 as both MT and MTPA.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give tonnage only, with no revenue for manufacturing or third-party product sales to size it against ₹2,651 crore of sales.",
+    "earnings_effect": "Not stated; the presentation lists efficiency improvement in supply chain and manufacturing as a margin lever without figures.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Expansion of capacity begins at Ranjangaon Manufacturing Unit"
+     },
+     {
+      "doc": "P1",
+      "quote": "Proposed increase in Galvanization capacity"
+     }
+    ],
+    "watch": "Timing, cost and how much of the added output is sold to outside customers are not disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-26",
+    "what": "Ultra Mega EPC order for a transmission line and substation on a renewable energy transmission corridor; the company's highest-ever order, flagged as a related-party transaction",
+    "customer": null,
+    "value_cr": 1500,
+    "new_segment": false,
+    "doc": "F056",
+    "quote": "Bajel Projects Secures Its Highest-Ever Transmission Order Worth ₹ 1,500 Crore* for Strengthening the Critical Renewable Energy Transmission Corridor"
+   },
+   {
+    "date": "2026-03-13",
+    "what": "400/220 kV substation at Saswad, Pune; value stated as ₹700 crore+",
+    "customer": "MSETCL",
+    "value_cr": 700,
+    "new_segment": false,
+    "doc": "F015",
+    "quote": "Bajel Projects Secures a 700 Crore+^ Ultra-Mega Order* from MSETCL for 400/220 kV Substation at Saswad, Pune"
+   },
+   {
+    "date": "2026-08-12",
+    "what": "765 kV double-circuit transmission line package TL05 in Chhattisgarh under the WR-ER Inter-Regional Network Expansion Scheme; value stated as ₹600 crore+",
+    "customer": null,
+    "value_cr": 600,
+    "new_segment": false,
+    "doc": "F046",
+    "quote": "has bagged an Ultra-mega Order Worth INR 600+ Crore for 765kV Transmission Line Package (TL05) under WR-ER Inter-Regional Network Expansion Scheme."
+   },
+   {
+    "date": "2026-08-10",
+    "what": "Two transmission line packages, TL02 (Ultra-Mega, ₹400 crore+) and TL06 (Mega, ₹300 crore+), under the WR-ER scheme; combined value shown",
+    "customer": "Power Grid Corporation of India Limited",
+    "value_cr": 700,
+    "new_segment": false,
+    "doc": "F044",
+    "quote": "Bajel Projects Secures an Ultra-Mega Order worth INR 400 Cr+ and a Mega Order worth INR 300Cr+ under the WR-ER Inter-Regional Network Expansion Scheme"
+   },
+   {
+    "date": "2026-04-29",
+    "what": "Ultra-Mega order for a 500 kV overhead transmission line (Lots 1 and 5) in Egypt; value not stated",
+    "customer": "Egyptian Electricity Transmission Company (named in F037)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F017",
+    "quote": "Bajel Projects Wins Ultra-Mega Order from a Middle East and North Africa (MENA) based International Client for a 500 kV Overhead Transmission Line"
+   },
+   {
+    "date": "2026-02-06",
+    "what": "Ultra Mega order for a 765 kV inter-regional transmission corridor; value not stated",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F009",
+    "quote": "Bajel Projects wins an Ultra Mega order for 765kV inter-regional corridor, relieving regional transmission congestion"
+   },
+   {
+    "date": "2026-10-09",
+    "what": "Supply and installation of 220 kV GIS substations at Salsette and Powai, Mumbai; value stated as ₹200 crore+",
+    "customer": null,
+    "value_cr": 200,
+    "new_segment": false,
+    "doc": "F054",
+    "quote": "secures a Major Order worth INR 200 Cr+ for 220kV GIS Substations in Mumbai."
+   },
+   {
+    "date": "2026-10-26",
+    "what": "400 kV GIS substation order in Mumbai; value stated as ₹200 crore+",
+    "customer": null,
+    "value_cr": 200,
+    "new_segment": false,
+    "doc": "F055",
+    "quote": "Bajel Projects Bags ₹200+ Crore* Major Order for Mumbai’s Critical 400 kV GIS Infrastructure"
+   },
+   {
+    "date": "2026-05-13",
+    "what": "Major order for a 765 kV AIS substation package in Maharashtra; value not stated",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F019",
+    "quote": "Bajel Projects Limited bags a Major order for the 765kV AIS Substation Package in Maharashtra"
+   },
+   {
+    "date": "2026-05-13",
+    "what": "Major order for a 400 kV transmission line under the Bellary–Davanagere renewable evacuation scheme; value not stated",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F018",
+    "quote": "Bajel Projects Limited bags a Major order for 400kV transmission line under Bellary–Davanagere RE evacuation scheme"
+   }
+  ],
+  "order_book": {
+   "value_cr": 5000,
+   "as_of": "2026-09-30 (end of Q2 FY27); approximate, and before the ₹1,500 crore order announced on 26 October 2026",
+   "doc": "F061",
+   "quote": "Bajel Projects has achieved its highest ever Unexecuted Order Book (UEOB) of ~Rs. 5000 Cr at the end of Q2 FY27 representing a growth of 48% when compared to end of Q2 FY26."
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-17",
+    "kind": "joint_venture",
+    "with": "Al Sharif Contracting and Commercial Development Company (Saudi Arabia)",
+    "what": "Agreement to set up a 50:50 joint venture entity in Saudi Arabia for EPC of high-voltage and extra-high-voltage transmission lines, substations and underground cabling.",
+    "opens": "Entry into the Saudi Arabian power transmission EPC market, where Bajel had no presence.",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "Both parties will hold 50% stake in the proposed entity."
+   },
+   {
+    "date": "2026-03-10",
+    "kind": "partnership",
+    "with": "National Investment and Infrastructure Fund (NIIF) and AnantGrid Private Limited",
+    "what": "Collaboration agreement to jointly pursue power transmission opportunities in India.",
+    "opens": "Participation in transmission project development alongside a sovereign-linked fund, beyond pure contracting.",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "With India’s target of 500GW of renewable energy by 2030 and increasing domestic / industrial demand, robust transmission infrastructure is the need of the hour."
+   },
+   {
+    "date": "2026-08-21",
+    "kind": "joint_venture",
+    "with": "National Investment and Infrastructure Fund (74% holder of AnantGrid Projects One Private Limited)",
+    "what": "Bajel holds 26% of AnantGrid Projects One, which received a Letter of Intent as successful bidder for the Lakadia Part A inter-state transmission project under tariff-based competitive bidding.",
+    "opens": "A minority ownership stake in an inter-state transmission project.",
+    "value_cr": null,
+    "doc": "F047",
+    "quote": "AnantGrid Projects One Private Limited (AGPOPL) — a company jointly owned by Bajel Project Limited (26%) and National Investment and Infrastructure Fund (74%) has received a Letter of Intent (LoI) from PFC Consulting Limited (PFCCL) declaring it the successful bidder"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Large government-planned spending on India's transmission network through 2032.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "The Government has estimated a substantial investment of Rs. 4.25 lakh crore for the period 2022-27 and Rs.4.90 lakh crore for 2027-32, to significantly strengthen India's transmission infrastructure."
+   },
+   {
+    "condition": "Renewable energy targets and rising demand require new transmission corridors, the source of several of Bajel's 765 kV and evacuation orders.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "F014",
+    "quote": "With India’s target of 500GW of renewable energy by 2030 and increasing domestic / industrial demand, robust transmission infrastructure is the need of the hour."
+   },
+   {
+    "condition": "War in the Middle East and domestic right-of-way problems are delaying project starts and held back Q2 FY27 revenue.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F061",
+    "quote": "For Q2 FY27, the Company recorded modest Revenue from Operations of ~Rs. 514 Cr due to delayed start of projects resulting from war in the middle east and domestic RoW issues."
+   },
+   {
+    "condition": "High commodity prices and other cost pressures; the company says its margin held despite them.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F061",
+    "quote": "The EBITDA margin remained steady despite high commodity prices and other cost pressures."
+   }
+  ],
+  "summary": "Three things are genuinely new at Bajel: a move into the Middle East and North Africa, a 26% stake alongside NIIF in a transmission project company, and first work for data centres. In MENA it has an Ultra-Mega 500 kV line order in Egypt, a 50:50 Saudi joint venture and an Abu Dhabi subsidiary. None of these has a stated revenue figure yet, and the Egypt order value is undisclosed, so sizing them is judgement: the Egypt order might add 5-10% to sales, while the data centre and NIIF contributions cannot be sized. The largest number is a ₹1,500 crore related-party order won in October 2026, the company's highest ever, which could be 10-25% of annual sales while it is executed, though it is the existing business and its awarder is not named in the excerpt. The order book reached about ₹5,000 crore at September 2026, up 48% in a year and roughly 1.9 times trailing sales of ₹2,651 crore. That has not reached the numbers: latest-quarter sales fell 16% to ₹514 crore on delayed project starts, and EBITDA margin is only 4.8%, with no margin stated for any new venture. The earnings call transcript (T1) was supplied only as a covering letter with no content, so nothing here reflects management's spoken commentary or guidance.",
+  "nothing_new_because": null
+ }
+}

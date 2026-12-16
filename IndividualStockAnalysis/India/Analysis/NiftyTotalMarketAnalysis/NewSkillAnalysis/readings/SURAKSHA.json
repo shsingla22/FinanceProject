@@ -1,0 +1,618 @@
+{
+ "symbol": "SURAKSHA",
+ "stamp": "a11e29ef32d57ef4fa54b9edbbd3859b",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:36:36",
+ "usage": {
+  "input": 119345,
+  "output": 14576,
+  "seconds": 131
+ },
+ "cost_usd": 1.5378,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 346.0,
+   "sales_prev_ttm_cr": 277.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 99.0,
+   "sales_growth_latest_quarter": 0.25316455696202533,
+   "opm_pct": 35.0,
+   "industry": "Healthcare Service Provider",
+   "broad_industry": "Healthcare Services",
+   "market_value_rank": 1224
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106866075",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106747041",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643469",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106532075",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106444199",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-12",
+    "title": "Investor presentation",
+    "doc_id": "106857716",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106740018",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Suraksha Diagnostic Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435070",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a press release dated November 10, 2025, titled \"Press release in respect of unaudited (standalone and consolidated) financial results of the Company for quarter and six months ended 30 September 2025\".",
+    "doc_id": "106435393",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — 'Change in name of Statutory Auditor of the Company pursuant to conversion into LLP'.",
+    "doc_id": "106499197",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — the Financial Results for the period ended December 31, 2025.",
+    "doc_id": "106521798",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Unaudited (standalone and consolidated) financial results of the Company for quarter and nine months ended 31 December 2025\".",
+    "doc_id": "106521884",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Resignation — Resignation of Mr K S Ravindra as Group Chief Financial Officer (CFO), designated as KMP of the company w.e.f. May 31, 2026.",
+    "doc_id": "106547983",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Suraksha Diagnostic Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106634379",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — appointment/re-appointment of Internal Auditor and Cost Auditor for the financial year 2026-27.",
+    "doc_id": "106634410",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 21, 2026.",
+    "doc_id": "106634440",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Audited (standalone and consolidated) financial results of the Company for quarter and financial year ended 31 March 2026\".",
+    "doc_id": "106634815",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Cessation — Cessation of Ms Mamta Jain as Company Secretary & Compliance Officer of the company w.e.f. July 15, 2026.",
+    "doc_id": "106658633",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106658642",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106734163",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Suraksha Diagnostic Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106739857",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 12, 2026.",
+    "doc_id": "106739872",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Appointment — Appointment of Mr. Dinesh Gupta as Chief Financial Officer of the company w.e.f. August 24, 2026.",
+    "doc_id": "106739914",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \" Unaudited (standalone and consolidated) financial results of the Company for quarter ended June 30, 2026\".",
+    "doc_id": "106740037",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — Pursuant to Regulation 36(1)(b) of the SEBI Listing Regulations, a letter to those Members whose e-mail addresses are not registered with the Company/Registrar and Share Transfer Agent (RTA), i.e. KFin Technologies Limited/Depository Participants (DPs)/Depositories is being dispatched by the Company.",
+    "doc_id": "106759627",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Updates — 'Board Comments on the Delay in Filing of the Shareholding Pattern with theNational Stock Exchange of India Limited (NSE)'.",
+    "doc_id": "106817494",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'Intimation regarding change in the Corporate Office of the Registrar and Share Transfer Agent (RTA) of the Company with effect from December 01, 2026.'.",
+    "doc_id": "106842592",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held today i.e. 10th November 2026",
+    "doc_id": "106854276",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Press Release — a press release dated November 10, 2026, titled \"Press release in respect of Unaudited (Standalone and Consolidated) Financial Results of theCompany for quarter and half year ended September 30, 2026\".",
+    "doc_id": "106854345",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Updates — 'Corrigendum to the Press Release -Interview published in The Times of India dated November11, 2026, regarding Financial Performance for the Quarter and Half Year ended September 30, 2026.'.",
+    "doc_id": "106854979",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — 'Clarification regarding Non-Publication of Newspaper Advertisement under Regulation 47 of SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106856689",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release (Revised) — a revised press release dated November 10, 2026, titled \"Corrigendum to the Press Release-Financial Performance for the Quarter and Half Year endedSeptember 30, 2026 dated November 10, 2026\".",
+    "doc_id": "106857364",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Suraksha Diagnostic runs an integrated diagnostics chain in Eastern India, offering pathology, radiology and doctor consultation under one roof through a hub-and-spoke network of 77 centres at 30 September 2026. In FY26 pathology was about 50% of revenue, radiology 44% and doctor consultancy and pharmacy 6%; about 90% of H1 FY27 revenue came from walk-in patients (B2C). Greater Kolkata gave 67% and the rest of West Bengal 29% of H1 FY27 revenue, with Assam and Bihar making up the remaining roughly 4%. Sales of the last four quarters were ₹346 crore, and the latest quarter's EBITDA margin was 36.7% as the company reports it.",
+  "new": [
+   {
+    "name": "Suraksha Genomics (genetic and molecular testing)",
+    "kind": "business_line",
+    "what": "A dedicated genomics vertical launched in July 2025, covering prenatal tests, inherited disease, pharmacogenomics and cancer panels. Management says it is the only complete genomic lab based in Eastern India, so samples no longer have to be sent out of the region. The company has also bought a Genexus fast-sequencing machine that cuts cancer-panel turnaround from weeks to 48-72 hours; in August 2026 it was in final validation. Genomics matters because these are high-value tests that lift revenue per patient and bring in hospital (B2B) work.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Launched July 2025 (Q2 FY26)",
+    "numbers": {
+     "revenue_cr": 1.46,
+     "revenue_period": "Q2 FY27 (quarter ended September 2026)",
+     "share_of_sales_pct": 1.5,
+     "growth_pct": 115,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 22,
+     "target": "In February 2026 management expected an annual run rate of \"around INR4 CR, INR4 plus CR for next financial year\"; in August 2026 it expected \"around 20-odd percent quarterly growth for this financial year\".",
+     "market": "Management said the Indian genomics market \"should be reaching a figure of around 450 million by the year 2030\" (currency not stated) and that mature genomics-only labs in India have turnovers of ₹100 crore to ₹250 crore."
+    },
+    "numbers_note": "₹14.6 million converted to ₹1.46 crore. The 1.5% share is my arithmetic: ₹14.6 million against Q2 FY27 revenue from operations of ₹990.7 million. Capex of about ₹22 crore is the amount management said was spent over three years. Q1 FY27 genomics revenue was ₹1.37 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Genomics is running at about ₹5.8 crore a year (₹1.46 crore a quarter) against company sales of ₹346 crore, or about 1.5-1.7%. It has grown about 22% a quarter for five quarters, and management says no major further capex is needed for 2-3 years, so continued fast growth could take it to a low-single-digit share. Management has declined to give a revenue target.",
+    "earnings_effect": "Genomics margin is currently about 15% to 20%, well below the company's 36.7% EBITDA margin, because the tests have higher material cost and volumes are small. Management says it lifts revenue per patient and contributes to mature-centre growth. It expects the B2B share of genomics (20% today) to rise, and B2B carries lower margins.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Scaling fast — revenue up 115% year-on-year to ₹14.6 million in Q2 FY27, with five consecutive quarters of sequential growth averaging ~22%"
+     },
+     {
+      "doc": "T2",
+      "quote": "Genomic margins right now would be somewhere around 15% to 20%."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, what we can tell you is the mature genomic labs in the country today only dealing in genomics have turnovers between Rs. 100 crores to Rs. 250 crores."
+     }
+    ],
+    "watch": "The base is tiny, doctors in the East are slow to prescribe these tests, and management itself says volumes and competition may take some edge off prices."
+   },
+   {
+    "name": "Entry into Jharkhand and Tripura, and build-out in Assam and Bihar",
+    "kind": "geography",
+    "what": "Until now almost all revenue came from West Bengal. In August 2026 the company opened its first centre in Jharkhand, a hub with MRI at Dhanbad, and plans a second Jharkhand hub and at least five spokes. A hub at Agartala in Tripura was being fitted out to open in the second half of FY27. A hub is being added in Patna, Bihar, and spokes are being added around the existing Guwahati hub in Assam. Management says about half of future centre additions will be in new territories.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Jharkhand entered August 2026; Tripura hub due in H2 FY27; Assam and Bihar were already present with small operations",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 4,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"So, the core territory will remain more or less, but of course we can expect around a 10% dilution.\" The company also aims for 100 centres by end FY28.",
+     "market": "The East India diagnostics market is put at ₹170-180 billion in FY24E, growing 10.5-12.5% a year to ₹260-280 billion by FY28P (CRISIL, as cited in the presentation)."
+    },
+    "numbers_note": "The 4% share is H1 FY27 revenue from outside West Bengal (Assam 3%, Bihar 1%) as shown in the presentation; Jharkhand had only just opened. Management says a hub costs about ₹10-10.5 crore and a spoke ₹1.5-2 crore; no capex figure is given for the new states alone.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "States outside West Bengal were about 4% of H1 FY27 revenue. Management expects the core territory's share to dilute by about 10% but gave no timeline when asked. With one Jharkhand hub just opened and three more outside-Bengal hubs planned in FY27, a share in the high single digits within three years is the reading the documents support; management's eventual figure would be slightly higher.",
+    "earnings_effect": "New centres carry pre-operative costs and take time to earn; centres under two years old made an 11.8% EBITDA margin in Q2 FY27 against 42% for mature centres. Management says overall margin will not come under pressure because earlier centres are maturing, and it guides to a steady-state margin of around 34% to 35% next year.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During the quarter, we commissioned five new centers and marked our entry into Jharkhand, an important milestone in our expansion beyond West Bengal."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, the core territory will remain more or less, but of course we can expect around a 10% dilution."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, Jharkhand, like we have already opened one hub, we plan to open another one this year and then we will fill it up with at least 5 spokes."
+     }
+    ],
+    "watch": "An investor on the latest call noted that regional diagnostic chains rarely scale outside their home market, and the revenue mix has not moved materially since the IPO."
+   },
+   {
+    "name": "Fetomat fetal medicine platform",
+    "kind": "acquisition",
+    "what": "Suraksha acquired a 63% stake in Fetomat Wellness, a fetal medicine unit, adding two centres in Q1 FY26. It gives the company a new clinical vertical and feeds the genomics lab, because many prenatal tests are genomic tests. Management plans to offer fetal services inside its own centres and to buy the remaining stake in three to five years.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Two Fetomat centres added in Q1 FY26 (April-June 2025)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"So, we would probably acquire the balance stake in three to five years.\"",
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue for Fetomat. The cash flow statement shows ₹32.71 million (₹3.27 crore) paid for acquisition of a subsidiary in H1 FY26, without naming it.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, target or capacity figure is given for Fetomat, so it cannot be sized against the company's ₹346 crore of sales.",
+    "earnings_effect": "Not stated for Fetomat itself; in November 2025 the then CFO said the performance of a subsidiary was weighing on margin and would pick up in coming quarters.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Suraksha has also gone ahead and taken into its own fold a fetal medicine unit called Fetomat, and as you will know that fetal medicine is one of the most talked about emerging sectors in healthcare."
+     },
+     {
+      "doc": "T4",
+      "quote": "So certainly it has given a foothold in genomics for to Suraksha after the acquisition."
+     }
+    ],
+    "watch": "There is no disclosed revenue or profit for Fetomat, so its contribution cannot be checked."
+   },
+   {
+    "name": "AIIR immunology and rheumatology centre",
+    "kind": "partnership",
+    "what": "Suraksha has built the Asian Institute of Immunology and Rheumatology (AIIR) through a collaboration, serving autoimmune patients with consultation, tests, diagnostics and pharmacy. A new AIIR centre with a day-care facility was inaugurated in June 2026. It extends the company from diagnostics into speciality outpatient care.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "One AIIR centre was already counted in September 2025; the new centre opened in June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, target or capacity for AIIR.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, the potential collaboration means Suraksha has joined hands and built Asian Institute of Immunology and Rheumatology."
+     },
+     {
+      "doc": "P2",
+      "quote": "Inaugurated our New AIIR centre in June 2026"
+     }
+    ],
+    "watch": "The collaboration partner, ownership and financial terms are not disclosed."
+   },
+   {
+    "name": "Roche automation in the pathology lab",
+    "kind": "capacity",
+    "what": "The company moved its main biochemistry track from Siemens to Roche and installed Roche automation that management says can process three times the previous volume. Management also says it negotiated a better deal on supplies. This is the existing pathology business made cheaper and larger, not a new line.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Reported in the May 2026 call (FY26)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No cost or saving figure is given for the Roche shift itself.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It adds headroom and lowers cost for the existing pathology business (about half of sales); it is not a separate revenue stream.",
+    "earnings_effect": "Management credits the better Roche deal for some of the margin expansion in mature centres (40.9% in Q1 FY27 and 42% in Q2 FY27). When asked how much of the gain was one-time, it did not quantify it and said 42% is the highest mature-centre margin to expect.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "In the pathology lab, the latest automation from Roche has been introduced which enables us to perform 3x more than the previous one."
+     },
+     {
+      "doc": "T2",
+      "quote": "And we have shifted our main track or the main biochemistry business from Siemens to Roche. There also we have negotiated a better deal."
+     }
+    ],
+    "watch": "The saving is not quantified and management says mature-centre margin cannot go higher than 42%."
+   },
+   {
+    "name": "Alzheimer's blood test and AI-based early detection from brain MRI",
+    "kind": "technology",
+    "what": "The company has introduced a blood test for Alzheimer's and started a research project to detect the disease early from routine brain MRI using artificial intelligence. It signed an MoU with IIT Kharagpur for two research projects, and a later call said the work is being done with the help of CSIR. This is research, with no revenue disclosed.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "MoU reported May 2026; blood test introduced by August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, pricing or volume is given; the AI project is at first-trial stage.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Suraksha has signed an MoU with IIT Kharagpur to undertake two research projects."
+     },
+     {
+      "doc": "T2",
+      "quote": "Here we would like to mention that we have just introduced a blood test for Alzheimer test with excellent feedback from the doctors."
+     }
+    ],
+    "watch": "It is a research trial with no stated commercial plan, and the documents name two different research partners."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Public-private partnership MRI facility (1.5T helium-free MRI) at Calcutta Medical College. Management says it does not seek PPP work because it is low-margin with receivable problems.",
+    "customer": "Calcutta Medical College (government)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Another important development during the quarter has been the integration of the next generation 1.5T helium-free MRI technology at the prestigious Calcutta Medical College."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Fetomat Wellness Private Limited",
+    "what": "Acquisition of a 63% stake in a fetal medicine unit, with two centres added in Q1 FY26.",
+    "opens": "A fetal medicine vertical and a source of prenatal genomic tests for the genomics lab.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Suraksha has also gone ahead and taken into its own fold a fetal medicine unit called Fetomat, and as you will know that fetal medicine is one of the most talked about emerging sectors in healthcare."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Asian Institute of Immunology and Rheumatology (AIIR)",
+    "what": "A collaboration through which Suraksha built AIIR; a new AIIR centre with day-care opened in June 2026.",
+    "opens": "Speciality care for autoimmune diseases, covering consultation, tests and pharmacy.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "So, the potential collaboration means Suraksha has joined hands and built Asian Institute of Immunology and Rheumatology."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "IIT Kharagpur (a later call says the Alzheimer's project is done with the help of CSIR)",
+    "what": "MoU for two research projects, the first an AI solution for early detection of Alzheimer's from routine brain MRI.",
+    "opens": "AI-based diagnostics research; no commercial product yet.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "Suraksha has signed an MoU with IIT Kharagpur to undertake two research projects."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "United Group",
+    "what": "Use of AI engines for CT scan and MRI reporting.",
+    "opens": "Quicker radiology reporting and better turnaround time.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "In radiology, Suraksha has started application of AI for CT scan and MRI reporting with AI engines from United Group."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Roche",
+    "what": "Shift of the main biochemistry track from Siemens to Roche, with new lab automation.",
+    "opens": "Three times the previous pathology processing capacity and better supply terms.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "And we have shifted our main track or the main biochemistry business from Siemens to Roche. There also we have negotiated a better deal."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Organised diagnostic chains have a lower share in Eastern India than elsewhere; the market is mostly small local centres, leaving room for Suraksha to add centres.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "East being East, it is still underpenetrated for an organized player."
+   },
+   {
+    "condition": "Genomic testing is prescribed far less in the East than in other regions, and no other major player does it in-house there.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "East is very underpenetrated market as far as the genomics is concerned."
+   },
+   {
+    "condition": "Government (CGHS) test rates were raised in mid-October 2025; public-sector corporate work is about 15% of the business and management put the top-line benefit at about 1.5.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "Yes, there has been a CGHS rate increase in the mid of October 25 which has an incremental benefit to it."
+   },
+   {
+    "condition": "The October-December quarter is seasonally weak for diagnostics, and this year Durga Puja falls in it, so management expects revenue to fall from the Q2 level before recovering in Q4.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "See, Q3 is always a muted quarter for the whole industry."
+   },
+   {
+    "condition": "GST on pathology inputs was cut from 12% to 5% from 22 September 2025; management sees lower input prices but calls the effect not very meaningful because materials are only 12-13% of revenue.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T5",
+    "quote": "Yes, we do see a reduction."
+   }
+  ],
+  "summary": "The one genuinely new business at Suraksha is genomics, launched in July 2025, but at ₹1.46 crore in the September 2026 quarter it is only about 1.5% of sales and could plausibly reach a low-single-digit share in three years. The second new thing is geography: the company opened its first Jharkhand hub in August 2026, is about to open in Tripura and is adding centres in Assam and Bihar. States outside West Bengal are about 4% of revenue today, and management expects the core territory's share to dilute by around 10% with no timeline. Fetomat (fetal medicine), the AIIR rheumatology centre and the Alzheimer's AI research are small adjacent additions with no disclosed revenue. Most of the 25% sales growth and the margin rise to 36.7% comes from more centres of the same kind maturing: centres under two years old moved from a -16.8% to an 11.8% EBITDA margin in a year, and the Roche supply deal helped mature centres reach 42%. On earnings, genomics currently earns only 15-20% margins and new-state centres start with losses, so the new things dilute margin before they add to it. Management guides to 15-18% revenue growth, a 34-35% margin next year and flat revenue per patient. Still unproven are whether genomics can scale against slow doctor adoption and price competition, and whether the hub-and-spoke model works outside Bengal.",
+  "nothing_new_because": null
+ }
+}
