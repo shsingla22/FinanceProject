@@ -234903,3 +234903,187 @@ FISCHER,Mar 2023,Profit Growth %,Net Profit,
 FISCHER,Mar 2024,Profit Growth %,Net Profit,3550.0
 FISCHER,Mar 2025,Profit Growth %,Net Profit,7.0
 FISCHER,Mar 2026,Profit Growth %,Net Profit,2076.0
+FLAIR,Mar 2017,Sales,,419.0
+FLAIR,Mar 2018,Sales,,573.0
+FLAIR,Mar 2021,Sales,,298.0
+FLAIR,Mar 2022,Sales,,577.0
+FLAIR,Mar 2023,Sales,,942.0
+FLAIR,Mar 2024,Sales,,979.0
+FLAIR,Mar 2025,Sales,,1080.0
+FLAIR,Mar 2026,Sales,,1250.0
+FLAIR,Mar 2017,Expenses,,333.0
+FLAIR,Mar 2018,Expenses,,478.0
+FLAIR,Mar 2021,Expenses,,275.0
+FLAIR,Mar 2022,Expenses,,480.0
+FLAIR,Mar 2023,Expenses,,758.0
+FLAIR,Mar 2024,Expenses,,787.0
+FLAIR,Mar 2025,Expenses,,895.0
+FLAIR,Mar 2026,Expenses,,1025.0
+FLAIR,Mar 2017,Operating Profit,,86.0
+FLAIR,Mar 2018,Operating Profit,,95.0
+FLAIR,Mar 2021,Operating Profit,,23.0
+FLAIR,Mar 2022,Operating Profit,,98.0
+FLAIR,Mar 2023,Operating Profit,,184.0
+FLAIR,Mar 2024,Operating Profit,,192.0
+FLAIR,Mar 2025,Operating Profit,,185.0
+FLAIR,Mar 2026,Operating Profit,,225.0
+FLAIR,Mar 2017,OPM %,,20.0
+FLAIR,Mar 2018,OPM %,,17.0
+FLAIR,Mar 2021,OPM %,,8.0
+FLAIR,Mar 2022,OPM %,,17.0
+FLAIR,Mar 2023,OPM %,,20.0
+FLAIR,Mar 2024,OPM %,,20.0
+FLAIR,Mar 2025,OPM %,,17.0
+FLAIR,Mar 2026,OPM %,,18.0
+FLAIR,Mar 2017,Other Income,,4.0
+FLAIR,Mar 2018,Other Income,,6.0
+FLAIR,Mar 2021,Other Income,,13.0
+FLAIR,Mar 2022,Other Income,,10.0
+FLAIR,Mar 2023,Other Income,,12.0
+FLAIR,Mar 2024,Other Income,,15.0
+FLAIR,Mar 2025,Other Income,,24.0
+FLAIR,Mar 2026,Other Income,,21.0
+FLAIR,Mar 2017,Interest,,9.0
+FLAIR,Mar 2018,Interest,,17.0
+FLAIR,Mar 2021,Interest,,12.0
+FLAIR,Mar 2022,Interest,,9.0
+FLAIR,Mar 2023,Interest,,9.0
+FLAIR,Mar 2024,Interest,,11.0
+FLAIR,Mar 2025,Interest,,5.0
+FLAIR,Mar 2026,Interest,,6.0
+FLAIR,Mar 2017,Depreciation,,12.0
+FLAIR,Mar 2018,Depreciation,,15.0
+FLAIR,Mar 2021,Depreciation,,22.0
+FLAIR,Mar 2022,Depreciation,,24.0
+FLAIR,Mar 2023,Depreciation,,27.0
+FLAIR,Mar 2024,Depreciation,,37.0
+FLAIR,Mar 2025,Depreciation,,45.0
+FLAIR,Mar 2026,Depreciation,,53.0
+FLAIR,Mar 2017,Profit before tax,,69.0
+FLAIR,Mar 2018,Profit before tax,,69.0
+FLAIR,Mar 2021,Profit before tax,,2.0
+FLAIR,Mar 2022,Profit before tax,,74.0
+FLAIR,Mar 2023,Profit before tax,,159.0
+FLAIR,Mar 2024,Profit before tax,,159.0
+FLAIR,Mar 2025,Profit before tax,,159.0
+FLAIR,Mar 2026,Profit before tax,,187.0
+FLAIR,Mar 2017,Tax %,,27.0
+FLAIR,Mar 2018,Tax %,,29.0
+FLAIR,Mar 2021,Tax %,,55.0
+FLAIR,Mar 2022,Tax %,,24.0
+FLAIR,Mar 2023,Tax %,,26.0
+FLAIR,Mar 2024,Tax %,,25.0
+FLAIR,Mar 2025,Tax %,,25.0
+FLAIR,Mar 2026,Tax %,,24.0
+FLAIR,Mar 2017,Net Profit,,50.0
+FLAIR,Mar 2018,Net Profit,,49.0
+FLAIR,Mar 2021,Net Profit,,1.0
+FLAIR,Mar 2022,Net Profit,,56.0
+FLAIR,Mar 2023,Net Profit,,118.0
+FLAIR,Mar 2024,Net Profit,,118.0
+FLAIR,Mar 2025,Net Profit,,119.0
+FLAIR,Mar 2026,Net Profit,,141.0
+FLAIR,Mar 2017,EPS in Rs,,5.24
+FLAIR,Mar 2018,EPS in Rs,,5.14
+FLAIR,Mar 2021,EPS in Rs,,0.1
+FLAIR,Mar 2022,EPS in Rs,,5.87
+FLAIR,Mar 2023,EPS in Rs,,12.34
+FLAIR,Mar 2024,EPS in Rs,,11.29
+FLAIR,Mar 2025,EPS in Rs,,11.35
+FLAIR,Mar 2026,EPS in Rs,,13.26
+FLAIR,Mar 2017,Dividend Payout %,,0.0
+FLAIR,Mar 2018,Dividend Payout %,,0.0
+FLAIR,Mar 2021,Dividend Payout %,,0.0
+FLAIR,Mar 2022,Dividend Payout %,,0.0
+FLAIR,Mar 2023,Dividend Payout %,,0.0
+FLAIR,Mar 2024,Dividend Payout %,,0.0
+FLAIR,Mar 2025,Dividend Payout %,,9.0
+FLAIR,Mar 2026,Dividend Payout %,,4.0
+FLAIR,Mar 2017,Material Cost %,Expenses,50.0
+FLAIR,Mar 2018,Material Cost %,Expenses,56.2
+FLAIR,Mar 2021,Material Cost %,Expenses,55.85
+FLAIR,Mar 2022,Material Cost %,Expenses,53.37
+FLAIR,Mar 2023,Material Cost %,Expenses,54.03
+FLAIR,Mar 2024,Material Cost %,Expenses,49.62
+FLAIR,Mar 2025,Material Cost %,Expenses,49.28
+FLAIR,Mar 2026,Material Cost %,Expenses,48.98
+FLAIR,Mar 2017,Employee Cost %,Expenses,12.21
+FLAIR,Mar 2018,Employee Cost %,Expenses,13.78
+FLAIR,Mar 2021,Employee Cost %,Expenses,19.6
+FLAIR,Mar 2022,Employee Cost %,Expenses,15.29
+FLAIR,Mar 2023,Employee Cost %,Expenses,12.6
+FLAIR,Mar 2024,Employee Cost %,Expenses,15.1
+FLAIR,Mar 2025,Employee Cost %,Expenses,16.12
+FLAIR,Mar 2026,Employee Cost %,Expenses,17.32
+FLAIR,Mar 2017,Other Expenses %,Expenses,17.3
+FLAIR,Mar 2018,Other Expenses %,Expenses,13.39
+FLAIR,Mar 2021,Other Expenses %,Expenses,16.76
+FLAIR,Mar 2022,Other Expenses %,Expenses,14.38
+FLAIR,Mar 2023,Other Expenses %,Expenses,13.87
+FLAIR,Mar 2024,Other Expenses %,Expenses,15.69
+FLAIR,Mar 2025,Other Expenses %,Expenses,17.46
+FLAIR,Mar 2026,Other Expenses %,Expenses,15.71
+FLAIR,Mar 2017,Exceptional items,Other Income,0.0
+FLAIR,Mar 2018,Exceptional items,Other Income,0.0
+FLAIR,Mar 2021,Exceptional items,Other Income,0.0
+FLAIR,Mar 2022,Exceptional items,Other Income,0.0
+FLAIR,Mar 2023,Exceptional items,Other Income,0.0
+FLAIR,Mar 2024,Exceptional items,Other Income,0.0
+FLAIR,Mar 2025,Exceptional items,Other Income,-0.18
+FLAIR,Mar 2026,Exceptional items,Other Income,0.0
+FLAIR,Mar 2017,Other income normal,Other Income,4.18
+FLAIR,Mar 2018,Other income normal,Other Income,6.21
+FLAIR,Mar 2021,Other income normal,Other Income,12.88
+FLAIR,Mar 2022,Other income normal,Other Income,10.16
+FLAIR,Mar 2023,Other income normal,Other Income,11.63
+FLAIR,Mar 2024,Other income normal,Other Income,14.53
+FLAIR,Mar 2025,Other income normal,Other Income,24.6
+FLAIR,Mar 2026,Other income normal,Other Income,20.77
+FLAIR,Mar 2017,Minority share,Net Profit,0.0
+FLAIR,Mar 2018,Minority share,Net Profit,0.0
+FLAIR,Mar 2021,Minority share,Net Profit,0.0
+FLAIR,Mar 2022,Minority share,Net Profit,0.0
+FLAIR,Mar 2023,Minority share,Net Profit,0.0
+FLAIR,Mar 2024,Minority share,Net Profit,0.0
+FLAIR,Mar 2025,Minority share,Net Profit,0.0
+FLAIR,Mar 2026,Minority share,Net Profit,-2.0
+FLAIR,Mar 2017,Exceptional items AT,Net Profit,0.0
+FLAIR,Mar 2018,Exceptional items AT,Net Profit,0.0
+FLAIR,Mar 2021,Exceptional items AT,Net Profit,0.0
+FLAIR,Mar 2022,Exceptional items AT,Net Profit,0.0
+FLAIR,Mar 2023,Exceptional items AT,Net Profit,0.0
+FLAIR,Mar 2024,Exceptional items AT,Net Profit,0.0
+FLAIR,Mar 2025,Exceptional items AT,Net Profit,-0.0
+FLAIR,Mar 2026,Exceptional items AT,Net Profit,0.0
+FLAIR,Mar 2017,Profit excl Excep,Net Profit,50.0
+FLAIR,Mar 2018,Profit excl Excep,Net Profit,49.0
+FLAIR,Mar 2021,Profit excl Excep,Net Profit,1.0
+FLAIR,Mar 2022,Profit excl Excep,Net Profit,56.0
+FLAIR,Mar 2023,Profit excl Excep,Net Profit,118.0
+FLAIR,Mar 2024,Profit excl Excep,Net Profit,118.0
+FLAIR,Mar 2025,Profit excl Excep,Net Profit,119.0
+FLAIR,Mar 2026,Profit excl Excep,Net Profit,141.0
+FLAIR,Mar 2017,Profit for PE,Net Profit,50.0
+FLAIR,Mar 2018,Profit for PE,Net Profit,49.0
+FLAIR,Mar 2021,Profit for PE,Net Profit,1.0
+FLAIR,Mar 2022,Profit for PE,Net Profit,56.0
+FLAIR,Mar 2023,Profit for PE,Net Profit,118.0
+FLAIR,Mar 2024,Profit for PE,Net Profit,119.0
+FLAIR,Mar 2025,Profit for PE,Net Profit,120.0
+FLAIR,Mar 2026,Profit for PE,Net Profit,140.0
+FLAIR,Mar 2017,Profit for EPS,Net Profit,50.0
+FLAIR,Mar 2018,Profit for EPS,Net Profit,49.0
+FLAIR,Mar 2021,Profit for EPS,Net Profit,1.0
+FLAIR,Mar 2022,Profit for EPS,Net Profit,56.0
+FLAIR,Mar 2023,Profit for EPS,Net Profit,118.0
+FLAIR,Mar 2024,Profit for EPS,Net Profit,119.0
+FLAIR,Mar 2025,Profit for EPS,Net Profit,120.0
+FLAIR,Mar 2026,Profit for EPS,Net Profit,140.0
+FLAIR,Mar 2017,Profit Growth %,Net Profit,
+FLAIR,Mar 2018,Profit Growth %,Net Profit,-2.0
+FLAIR,Mar 2021,Profit Growth %,Net Profit,
+FLAIR,Mar 2022,Profit Growth %,Net Profit,5697.0
+FLAIR,Mar 2023,Profit Growth %,Net Profit,110.0
+FLAIR,Mar 2024,Profit Growth %,Net Profit,1.0
+FLAIR,Mar 2025,Profit Growth %,Net Profit,1.0
+FLAIR,Mar 2026,Profit Growth %,Net Profit,17.0

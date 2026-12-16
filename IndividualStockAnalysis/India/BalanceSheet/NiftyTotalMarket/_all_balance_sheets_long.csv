@@ -331130,3 +331130,309 @@ FISCHER,Mar 2024,Other asset items,Other Assets,5.0
 FISCHER,Mar 2025,Other asset items,Other Assets,67.0
 FISCHER,Mar 2026,Other asset items,Other Assets,115.0
 FISCHER,Sep 2026,Other asset items,Other Assets,127.0
+FLAIR,Mar 2017,Equity Capital,,3.0
+FLAIR,Mar 2018,Equity Capital,,3.0
+FLAIR,Mar 2021,Equity Capital,,23.0
+FLAIR,Mar 2022,Equity Capital,,23.0
+FLAIR,Mar 2023,Equity Capital,,47.0
+FLAIR,Mar 2024,Equity Capital,,53.0
+FLAIR,Mar 2025,Equity Capital,,53.0
+FLAIR,Mar 2026,Equity Capital,,53.0
+FLAIR,Sep 2026,Equity Capital,,53.0
+FLAIR,Mar 2017,Reserves,,171.0
+FLAIR,Mar 2018,Reserves,,259.0
+FLAIR,Mar 2021,Reserves,,238.0
+FLAIR,Mar 2022,Reserves,,295.0
+FLAIR,Mar 2023,Reserves,,388.0
+FLAIR,Mar 2024,Reserves,,846.0
+FLAIR,Mar 2025,Reserves,,966.0
+FLAIR,Mar 2026,Reserves,,1089.0
+FLAIR,Sep 2026,Reserves,,1144.0
+FLAIR,Mar 2017,Borrowings,,94.0
+FLAIR,Mar 2018,Borrowings,,89.0
+FLAIR,Mar 2021,Borrowings,,130.0
+FLAIR,Mar 2022,Borrowings,,126.0
+FLAIR,Mar 2023,Borrowings,,123.0
+FLAIR,Mar 2024,Borrowings,,69.0
+FLAIR,Mar 2025,Borrowings,,62.0
+FLAIR,Mar 2026,Borrowings,,66.0
+FLAIR,Sep 2026,Borrowings,,57.0
+FLAIR,Mar 2017,Other Liabilities,,86.0
+FLAIR,Mar 2018,Other Liabilities,,89.0
+FLAIR,Mar 2021,Other Liabilities,,89.0
+FLAIR,Mar 2022,Other Liabilities,,113.0
+FLAIR,Mar 2023,Other Liabilities,,126.0
+FLAIR,Mar 2024,Other Liabilities,,140.0
+FLAIR,Mar 2025,Other Liabilities,,138.0
+FLAIR,Mar 2026,Other Liabilities,,159.0
+FLAIR,Sep 2026,Other Liabilities,,222.0
+FLAIR,Mar 2017,Total Liabilities,,354.0
+FLAIR,Mar 2018,Total Liabilities,,440.0
+FLAIR,Mar 2021,Total Liabilities,,481.0
+FLAIR,Mar 2022,Total Liabilities,,558.0
+FLAIR,Mar 2023,Total Liabilities,,684.0
+FLAIR,Mar 2024,Total Liabilities,,1108.0
+FLAIR,Mar 2025,Total Liabilities,,1218.0
+FLAIR,Mar 2026,Total Liabilities,,1367.0
+FLAIR,Sep 2026,Total Liabilities,,1476.0
+FLAIR,Mar 2017,Fixed Assets,,119.0
+FLAIR,Mar 2018,Fixed Assets,,144.0
+FLAIR,Mar 2021,Fixed Assets,,186.0
+FLAIR,Mar 2022,Fixed Assets,,196.0
+FLAIR,Mar 2023,Fixed Assets,,250.0
+FLAIR,Mar 2024,Fixed Assets,,327.0
+FLAIR,Mar 2025,Fixed Assets,,427.0
+FLAIR,Mar 2026,Fixed Assets,,482.0
+FLAIR,Sep 2026,Fixed Assets,,504.0
+FLAIR,Mar 2017,CWIP,,2.0
+FLAIR,Mar 2018,CWIP,,8.0
+FLAIR,Mar 2021,CWIP,,0.0
+FLAIR,Mar 2022,CWIP,,2.0
+FLAIR,Mar 2023,CWIP,,2.0
+FLAIR,Mar 2024,CWIP,,20.0
+FLAIR,Mar 2025,CWIP,,23.0
+FLAIR,Mar 2026,CWIP,,60.0
+FLAIR,Sep 2026,CWIP,,34.0
+FLAIR,Mar 2017,Investments,,0.0
+FLAIR,Mar 2018,Investments,,0.0
+FLAIR,Mar 2021,Investments,,16.0
+FLAIR,Mar 2022,Investments,,0.0
+FLAIR,Mar 2023,Investments,,0.0
+FLAIR,Mar 2024,Investments,,0.0
+FLAIR,Mar 2025,Investments,,31.0
+FLAIR,Mar 2026,Investments,,120.0
+FLAIR,Sep 2026,Investments,,94.0
+FLAIR,Mar 2017,Other Assets,,233.0
+FLAIR,Mar 2018,Other Assets,,288.0
+FLAIR,Mar 2021,Other Assets,,279.0
+FLAIR,Mar 2022,Other Assets,,360.0
+FLAIR,Mar 2023,Other Assets,,433.0
+FLAIR,Mar 2024,Other Assets,,760.0
+FLAIR,Mar 2025,Other Assets,,737.0
+FLAIR,Mar 2026,Other Assets,,705.0
+FLAIR,Sep 2026,Other Assets,,843.0
+FLAIR,Mar 2017,Total Assets,,354.0
+FLAIR,Mar 2018,Total Assets,,440.0
+FLAIR,Mar 2021,Total Assets,,481.0
+FLAIR,Mar 2022,Total Assets,,558.0
+FLAIR,Mar 2023,Total Assets,,684.0
+FLAIR,Mar 2024,Total Assets,,1108.0
+FLAIR,Mar 2025,Total Assets,,1218.0
+FLAIR,Mar 2026,Total Assets,,1367.0
+FLAIR,Sep 2026,Total Assets,,1476.0
+FLAIR,Mar 2017,Land,Fixed Assets,3.9
+FLAIR,Mar 2018,Land,Fixed Assets,3.9
+FLAIR,Mar 2021,Land,Fixed Assets,3.43
+FLAIR,Mar 2022,Land,Fixed Assets,19.53
+FLAIR,Mar 2023,Land,Fixed Assets,23.88
+FLAIR,Mar 2024,Land,Fixed Assets,30.77
+FLAIR,Mar 2025,Land,Fixed Assets,34.93
+FLAIR,Mar 2026,Land,Fixed Assets,35.21
+FLAIR,Sep 2026,Land,Fixed Assets,
+FLAIR,Mar 2017,Building,Fixed Assets,22.37
+FLAIR,Mar 2018,Building,Fixed Assets,25.61
+FLAIR,Mar 2021,Building,Fixed Assets,46.35
+FLAIR,Mar 2022,Building,Fixed Assets,45.91
+FLAIR,Mar 2023,Building,Fixed Assets,45.91
+FLAIR,Mar 2024,Building,Fixed Assets,46.04
+FLAIR,Mar 2025,Building,Fixed Assets,76.67
+FLAIR,Mar 2026,Building,Fixed Assets,82.58
+FLAIR,Sep 2026,Building,Fixed Assets,
+FLAIR,Mar 2017,Plant Machinery,Fixed Assets,125.34
+FLAIR,Mar 2018,Plant Machinery,Fixed Assets,157.08
+FLAIR,Mar 2021,Plant Machinery,Fixed Assets,187.53
+FLAIR,Mar 2022,Plant Machinery,Fixed Assets,202.18
+FLAIR,Mar 2023,Plant Machinery,Fixed Assets,173.74
+FLAIR,Mar 2024,Plant Machinery,Fixed Assets,228.34
+FLAIR,Mar 2025,Plant Machinery,Fixed Assets,270.27
+FLAIR,Mar 2026,Plant Machinery,Fixed Assets,339.93
+FLAIR,Sep 2026,Plant Machinery,Fixed Assets,
+FLAIR,Mar 2017,Equipments,Fixed Assets,2.25
+FLAIR,Mar 2018,Equipments,Fixed Assets,2.92
+FLAIR,Mar 2021,Equipments,Fixed Assets,5.83
+FLAIR,Mar 2022,Equipments,Fixed Assets,7.02
+FLAIR,Mar 2023,Equipments,Fixed Assets,84.99
+FLAIR,Mar 2024,Equipments,Fixed Assets,107.12
+FLAIR,Mar 2025,Equipments,Fixed Assets,147.15
+FLAIR,Mar 2026,Equipments,Fixed Assets,158.19
+FLAIR,Sep 2026,Equipments,Fixed Assets,
+FLAIR,Mar 2017,Computers,Fixed Assets,0.0
+FLAIR,Mar 2018,Computers,Fixed Assets,0.0
+FLAIR,Mar 2021,Computers,Fixed Assets,1.74
+FLAIR,Mar 2022,Computers,Fixed Assets,2.23
+FLAIR,Mar 2023,Computers,Fixed Assets,2.65
+FLAIR,Mar 2024,Computers,Fixed Assets,3.22
+FLAIR,Mar 2025,Computers,Fixed Assets,3.95
+FLAIR,Mar 2026,Computers,Fixed Assets,4.54
+FLAIR,Sep 2026,Computers,Fixed Assets,
+FLAIR,Mar 2017,Furniture n fittings,Fixed Assets,9.06
+FLAIR,Mar 2018,Furniture n fittings,Fixed Assets,11.15
+FLAIR,Mar 2021,Furniture n fittings,Fixed Assets,5.33
+FLAIR,Mar 2022,Furniture n fittings,Fixed Assets,5.96
+FLAIR,Mar 2023,Furniture n fittings,Fixed Assets,19.31
+FLAIR,Mar 2024,Furniture n fittings,Fixed Assets,24.76
+FLAIR,Mar 2025,Furniture n fittings,Fixed Assets,37.66
+FLAIR,Mar 2026,Furniture n fittings,Fixed Assets,41.7
+FLAIR,Sep 2026,Furniture n fittings,Fixed Assets,
+FLAIR,Mar 2017,Vehicles,Fixed Assets,5.33
+FLAIR,Mar 2018,Vehicles,Fixed Assets,6.54
+FLAIR,Mar 2021,Vehicles,Fixed Assets,5.61
+FLAIR,Mar 2022,Vehicles,Fixed Assets,6.24
+FLAIR,Mar 2023,Vehicles,Fixed Assets,11.73
+FLAIR,Mar 2024,Vehicles,Fixed Assets,12.34
+FLAIR,Mar 2025,Vehicles,Fixed Assets,12.7
+FLAIR,Mar 2026,Vehicles,Fixed Assets,13.21
+FLAIR,Sep 2026,Vehicles,Fixed Assets,
+FLAIR,Mar 2017,Intangible Assets,Fixed Assets,4.02
+FLAIR,Mar 2018,Intangible Assets,Fixed Assets,4.26
+FLAIR,Mar 2021,Intangible Assets,Fixed Assets,4.47
+FLAIR,Mar 2022,Intangible Assets,Fixed Assets,4.57
+FLAIR,Mar 2023,Intangible Assets,Fixed Assets,5.07
+FLAIR,Mar 2024,Intangible Assets,Fixed Assets,5.28
+FLAIR,Mar 2025,Intangible Assets,Fixed Assets,5.4
+FLAIR,Mar 2026,Intangible Assets,Fixed Assets,5.65
+FLAIR,Sep 2026,Intangible Assets,Fixed Assets,2.46
+FLAIR,Mar 2017,Other fixed assets,Fixed Assets,0.03
+FLAIR,Mar 2018,Other fixed assets,Fixed Assets,0.07
+FLAIR,Mar 2021,Other fixed assets,Fixed Assets,14.26
+FLAIR,Mar 2022,Other fixed assets,Fixed Assets,13.78
+FLAIR,Mar 2023,Other fixed assets,Fixed Assets,20.33
+FLAIR,Mar 2024,Other fixed assets,Fixed Assets,43.15
+FLAIR,Mar 2025,Other fixed assets,Fixed Assets,56.8
+FLAIR,Mar 2026,Other fixed assets,Fixed Assets,61.48
+FLAIR,Sep 2026,Other fixed assets,Fixed Assets,
+FLAIR,Mar 2017,Gross Block,Fixed Assets,172.3
+FLAIR,Mar 2018,Gross Block,Fixed Assets,211.53
+FLAIR,Mar 2021,Gross Block,Fixed Assets,274.55
+FLAIR,Mar 2022,Gross Block,Fixed Assets,307.42
+FLAIR,Mar 2023,Gross Block,Fixed Assets,387.61
+FLAIR,Mar 2024,Gross Block,Fixed Assets,501.02
+FLAIR,Mar 2025,Gross Block,Fixed Assets,645.53
+FLAIR,Mar 2026,Gross Block,Fixed Assets,742.49
+FLAIR,Sep 2026,Gross Block,Fixed Assets,
+FLAIR,Mar 2017,Accumulated Depreciation,Fixed Assets,53.22
+FLAIR,Mar 2018,Accumulated Depreciation,Fixed Assets,67.7
+FLAIR,Mar 2021,Accumulated Depreciation,Fixed Assets,88.86
+FLAIR,Mar 2022,Accumulated Depreciation,Fixed Assets,111.41
+FLAIR,Mar 2023,Accumulated Depreciation,Fixed Assets,137.69
+FLAIR,Mar 2024,Accumulated Depreciation,Fixed Assets,173.7
+FLAIR,Mar 2025,Accumulated Depreciation,Fixed Assets,218.36
+FLAIR,Mar 2026,Accumulated Depreciation,Fixed Assets,260.48
+FLAIR,Sep 2026,Accumulated Depreciation,Fixed Assets,
+FLAIR,Mar 2017,Long term Borrowings,Borrowings,0.0
+FLAIR,Mar 2018,Long term Borrowings,Borrowings,0.0
+FLAIR,Mar 2021,Long term Borrowings,Borrowings,110.03
+FLAIR,Mar 2022,Long term Borrowings,Borrowings,73.41
+FLAIR,Mar 2023,Long term Borrowings,Borrowings,41.8
+FLAIR,Mar 2024,Long term Borrowings,Borrowings,30.67
+FLAIR,Mar 2025,Long term Borrowings,Borrowings,21.21
+FLAIR,Mar 2026,Long term Borrowings,Borrowings,28.66
+FLAIR,Sep 2026,Long term Borrowings,Borrowings,19.16
+FLAIR,Mar 2017,Short term Borrowings,Borrowings,0.0
+FLAIR,Mar 2018,Short term Borrowings,Borrowings,0.0
+FLAIR,Mar 2021,Short term Borrowings,Borrowings,20.29
+FLAIR,Mar 2022,Short term Borrowings,Borrowings,52.92
+FLAIR,Mar 2023,Short term Borrowings,Borrowings,73.79
+FLAIR,Mar 2024,Short term Borrowings,Borrowings,12.43
+FLAIR,Mar 2025,Short term Borrowings,Borrowings,8.44
+FLAIR,Mar 2026,Short term Borrowings,Borrowings,8.55
+FLAIR,Sep 2026,Short term Borrowings,Borrowings,13.3
+FLAIR,Mar 2017,Lease Liabilities,Borrowings,0.0
+FLAIR,Mar 2018,Lease Liabilities,Borrowings,0.0
+FLAIR,Mar 2021,Lease Liabilities,Borrowings,0.0
+FLAIR,Mar 2022,Lease Liabilities,Borrowings,0.0
+FLAIR,Mar 2023,Lease Liabilities,Borrowings,7.83
+FLAIR,Mar 2024,Lease Liabilities,Borrowings,25.75
+FLAIR,Mar 2025,Lease Liabilities,Borrowings,32.18
+FLAIR,Mar 2026,Lease Liabilities,Borrowings,29.08
+FLAIR,Sep 2026,Lease Liabilities,Borrowings,24.66
+FLAIR,Mar 2017,Other Borrowings,Borrowings,94.22
+FLAIR,Mar 2018,Other Borrowings,Borrowings,89.44
+FLAIR,Mar 2021,Other Borrowings,Borrowings,-0.01
+FLAIR,Mar 2022,Other Borrowings,Borrowings,0.0
+FLAIR,Mar 2023,Other Borrowings,Borrowings,0.0
+FLAIR,Mar 2024,Other Borrowings,Borrowings,0.0
+FLAIR,Mar 2025,Other Borrowings,Borrowings,0.0
+FLAIR,Mar 2026,Other Borrowings,Borrowings,0.0
+FLAIR,Sep 2026,Other Borrowings,Borrowings,
+FLAIR,Mar 2017,Non controlling int,Other Liabilities,0.0
+FLAIR,Mar 2018,Non controlling int,Other Liabilities,0.0
+FLAIR,Mar 2021,Non controlling int,Other Liabilities,0.0
+FLAIR,Mar 2022,Non controlling int,Other Liabilities,0.0
+FLAIR,Mar 2023,Non controlling int,Other Liabilities,0.0
+FLAIR,Mar 2024,Non controlling int,Other Liabilities,-0.0
+FLAIR,Mar 2025,Non controlling int,Other Liabilities,-1.0
+FLAIR,Mar 2026,Non controlling int,Other Liabilities,1.0
+FLAIR,Sep 2026,Non controlling int,Other Liabilities,2.0
+FLAIR,Mar 2017,Trade Payables,Other Liabilities,51.0
+FLAIR,Mar 2018,Trade Payables,Other Liabilities,61.0
+FLAIR,Mar 2021,Trade Payables,Other Liabilities,41.0
+FLAIR,Mar 2022,Trade Payables,Other Liabilities,50.0
+FLAIR,Mar 2023,Trade Payables,Other Liabilities,64.0
+FLAIR,Mar 2024,Trade Payables,Other Liabilities,66.0
+FLAIR,Mar 2025,Trade Payables,Other Liabilities,54.0
+FLAIR,Mar 2026,Trade Payables,Other Liabilities,67.0
+FLAIR,Sep 2026,Trade Payables,Other Liabilities,107.0
+FLAIR,Mar 2017,Advance from Customers,Other Liabilities,4.0
+FLAIR,Mar 2018,Advance from Customers,Other Liabilities,2.0
+FLAIR,Mar 2021,Advance from Customers,Other Liabilities,0.0
+FLAIR,Mar 2022,Advance from Customers,Other Liabilities,0.0
+FLAIR,Mar 2023,Advance from Customers,Other Liabilities,0.0
+FLAIR,Mar 2024,Advance from Customers,Other Liabilities,0.0
+FLAIR,Mar 2025,Advance from Customers,Other Liabilities,0.0
+FLAIR,Mar 2026,Advance from Customers,Other Liabilities,0.0
+FLAIR,Sep 2026,Advance from Customers,Other Liabilities,
+FLAIR,Mar 2017,Other liability items,Other Liabilities,31.0
+FLAIR,Mar 2018,Other liability items,Other Liabilities,25.0
+FLAIR,Mar 2021,Other liability items,Other Liabilities,48.0
+FLAIR,Mar 2022,Other liability items,Other Liabilities,63.0
+FLAIR,Mar 2023,Other liability items,Other Liabilities,62.0
+FLAIR,Mar 2024,Other liability items,Other Liabilities,75.0
+FLAIR,Mar 2025,Other liability items,Other Liabilities,85.0
+FLAIR,Mar 2026,Other liability items,Other Liabilities,91.0
+FLAIR,Sep 2026,Other liability items,Other Liabilities,114.0
+FLAIR,Mar 2017,Inventories,Other Assets,75.0
+FLAIR,Mar 2018,Inventories,Other Assets,91.0
+FLAIR,Mar 2021,Inventories,Other Assets,131.0
+FLAIR,Mar 2022,Inventories,Other Assets,184.0
+FLAIR,Mar 2023,Inventories,Other Assets,214.0
+FLAIR,Mar 2024,Inventories,Other Assets,226.0
+FLAIR,Mar 2025,Inventories,Other Assets,287.0
+FLAIR,Mar 2026,Inventories,Other Assets,354.0
+FLAIR,Sep 2026,Inventories,Other Assets,393.0
+FLAIR,Mar 2017,Trade receivables,Other Assets,86.0
+FLAIR,Mar 2018,Trade receivables,Other Assets,119.0
+FLAIR,Mar 2021,Trade receivables,Other Assets,116.0
+FLAIR,Mar 2022,Trade receivables,Other Assets,147.0
+FLAIR,Mar 2023,Trade receivables,Other Assets,171.0
+FLAIR,Mar 2024,Trade receivables,Other Assets,215.0
+FLAIR,Mar 2025,Trade receivables,Other Assets,259.0
+FLAIR,Mar 2026,Trade receivables,Other Assets,273.0
+FLAIR,Sep 2026,Trade receivables,Other Assets,331.0
+FLAIR,Mar 2017,Cash Equivalents,Other Assets,7.0
+FLAIR,Mar 2018,Cash Equivalents,Other Assets,1.0
+FLAIR,Mar 2021,Cash Equivalents,Other Assets,1.0
+FLAIR,Mar 2022,Cash Equivalents,Other Assets,0.0
+FLAIR,Mar 2023,Cash Equivalents,Other Assets,1.0
+FLAIR,Mar 2024,Cash Equivalents,Other Assets,234.0
+FLAIR,Mar 2025,Cash Equivalents,Other Assets,114.0
+FLAIR,Mar 2026,Cash Equivalents,Other Assets,11.0
+FLAIR,Sep 2026,Cash Equivalents,Other Assets,1.0
+FLAIR,Mar 2017,Loans n Advances,Other Assets,8.0
+FLAIR,Mar 2018,Loans n Advances,Other Assets,21.0
+FLAIR,Mar 2021,Loans n Advances,Other Assets,5.0
+FLAIR,Mar 2022,Loans n Advances,Other Assets,8.0
+FLAIR,Mar 2023,Loans n Advances,Other Assets,13.0
+FLAIR,Mar 2024,Loans n Advances,Other Assets,15.0
+FLAIR,Mar 2025,Loans n Advances,Other Assets,18.0
+FLAIR,Mar 2026,Loans n Advances,Other Assets,18.0
+FLAIR,Sep 2026,Loans n Advances,Other Assets,11.0
+FLAIR,Mar 2017,Other asset items,Other Assets,57.0
+FLAIR,Mar 2018,Other asset items,Other Assets,56.0
+FLAIR,Mar 2021,Other asset items,Other Assets,26.0
+FLAIR,Mar 2022,Other asset items,Other Assets,20.0
+FLAIR,Mar 2023,Other asset items,Other Assets,34.0
+FLAIR,Mar 2024,Other asset items,Other Assets,69.0
+FLAIR,Mar 2025,Other asset items,Other Assets,59.0
+FLAIR,Mar 2026,Other asset items,Other Assets,48.0
+FLAIR,Sep 2026,Other asset items,Other Assets,106.0
